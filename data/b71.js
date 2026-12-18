@@ -18,8 +18,7 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3212C',
 rows: [
 { brand: 'ACDelco', part: 'A3212C', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20' },
-{ brand: 'FRAM', part: 'CA12166', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12166+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA12166', price: '—', where: 'eBay', nolisting: true },
 { brand: 'ACDelco', part: 'A3212C (GM 23321606)', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -45,11 +44,11 @@ title: 'Oil Filter (Cartridge) — 2014–2021 Toyota Tundra (5.7L V8)',
 oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA4',
 rows: [
 { brand: 'Toyota (OEM)', part: '04152-YZZA4', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA4+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257173221806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57041', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57041+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147299749619?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH10295', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10295+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/285759421314?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element (not a spin-on). Toyota’s service filter for the 5.7L is <b>04152-YZZA4</b>, replacing the production number 04152-38020; maker cross catalogs (Bosch/WIX/FRAM) tie WIX 57041 and FRAM CH10295 to it. <b>Do NOT use 04152-YZZA5</b> — that cartridge is for the 4.0L V6 truck.'
 },
@@ -59,13 +58,13 @@ title: 'Oil Filter (Cartridge) — 2014–2022 Toyota Sequoia (5.7L V8)',
 oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA4',
 rows: [
 { brand: "Toyota (OEM)", part: "04152-YZZA4", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA4+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257173221806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "04152-YZZA4 (5-pack)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B007OW6LSC?tag=redemptionm06-20" },
 { brand: "WIX", part: "57041", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57041+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147299749619?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CH10295", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10295+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/285759421314?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element (not a spin-on). Toyota\'s service filter for the Sequoia 5.7L is <b>04152-YZZA4</b> (production number 04152-38020), verified for the Sequoia by name; WIX 57041 and FRAM CH10295 are the maker crosses. <b>Do NOT use 04152-YZZA5</b> (V6 cartridge) or the spin-on 90915-YZZN1.'
 }

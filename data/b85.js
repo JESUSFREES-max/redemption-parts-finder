@@ -5,9 +5,9 @@ title: 'Cabin Air Filter — 2012–2015 Chevrolet Sonic',
 oemBrand: 'GM (OEM)', oemPart: '13271190 / ACDelco CF181',
 rows: [
 { brand: 'GM (OEM)', part: '13271190', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13271190+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/327155241201?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24191', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24191+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198742415408?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10775', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10775+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -19,7 +19,7 @@ title: 'Cabin Air Filter — 2013–2022 Chevrolet Trax',
 oemBrand: 'GM (OEM)', oemPart: '13271190 / ACDelco CF181',
 rows: [
 { brand: 'GM (OEM)', part: '13271190', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13271190+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/327155241201?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP9356', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP9356+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -31,9 +31,9 @@ title: 'Cabin Air Filter — 2013–2022 Buick Encore',
 oemBrand: 'GM (OEM)', oemPart: '13271190 / ACDelco CF181',
 rows: [
 { brand: 'GM (OEM)', part: '13271190', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13271190+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/327155241201?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24590', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24590+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/125840593731?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. GM <b>13271190</b> / ACDelco <b>CF181</b> from the genuine Encore manuals, all years; WIX 24590 fitment names the 2013–2022 Encore. <b>Traps:</b> CF184 and CF185 are not this car — CF185 belongs to the Encore GX.'
 }
@@ -47,7 +47,7 @@ rows: [
 { brand: "FRAM", part: "CF10285", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20" },
 { brand: "Toyota (OEM)", part: "87139-07010", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-07010+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/840087508836?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The Sequoia takes <b>87139-07010</b> per Toyota\'s cabin-filter chart — note this is NOT the Tundra\'s 87139-07020, even though both cross to FRAM CF10285 (the Amazon row). Order by the Sequoia number.'
 },

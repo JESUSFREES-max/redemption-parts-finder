@@ -17,11 +17,11 @@ title: 'Spark Plugs — 2019–2025 Toyota RAV4 (2.5L)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
 rows: [
 { brand: 'DENSO', part: 'FC16HR-Q8', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FC16HR-Q8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377575675905?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '96210 (DILKAR6T8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126600650019?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407409115908?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium. The factory plug is the <b>DENSO FC16HR-Q8</b> (DENSO stock 3524; Toyota 90919-01289 is the same plug in a Toyota box) — the owner\'s manual names it, so the DENSO maker row is first pick. Factory gap: <b>0.031 in. (0.8 mm)</b> — Toyota says use only iridium-tipped plugs and do not adjust the gap. The verified NGK equivalent is <b>DILKAR6T8</b> (stock 96210). <b>Warnings:</b> the 2013–2018 SK16HR11 family (90919-01233, gap 0.043 in.) is a different plug — do not use it; and 90919-01276 is not this car\'s Toyota number.'
 },
@@ -31,11 +31,11 @@ title: 'Spark Plugs — 2023–2025 Toyota Corolla Cross Hybrid (2.0L)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
 rows: [
 { brand: 'DENSO', part: 'FC16HR-Q8', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FC16HR-Q8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377575675905?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '96210 (DILKAR6T8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126600650019?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407409115908?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. The hybrid owner\'s manuals (2023/2024/2025) name <b>90919-01289 = DENSO FC16HR-Q8</b> for the M20A-FXS, gap 0.031 in. — do not adjust iridium plugs. <b>Mirror trap:</b> 90919-01297 / FC20HR-Q8 is the GAS car\'s plug and is wrong here.'
 },
@@ -45,11 +45,11 @@ title: 'Spark Plugs — 2021–2024 Toyota Venza (Hybrid 2.5L)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
 rows: [
 { brand: 'DENSO', part: '3524 (FC16HR-Q8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+3524+FC16HR-Q8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406910532155?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '96210 (DILKAR6T8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126600650019?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407409115908?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3524 (FC16HR-Q8) (each — spark plug sold individually; buy 4 for the job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3524' }
 ],
@@ -61,11 +61,11 @@ title: 'Spark Plugs — 2024–2025 Toyota Grand Highlander Hybrid (2.5L)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
 rows: [
 { brand: 'DENSO', part: '3524 (FC16HR-Q8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+3524+FC16HR-Q8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406910532155?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '96210 (DILKAR6T8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126600650019?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407409115908?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3524 (FC16HR-Q8) (each — spark plug sold individually; buy 4 for the job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3524' }
 ],
@@ -77,11 +77,11 @@ title: 'Spark Plugs — 2023–2025 Toyota Crown (2.5L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
 rows: [
 { brand: 'DENSO', part: '3524 (FC16HR-Q8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+3524+FC16HR-Q8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406910532155?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '96210 (DILKAR6T8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126600650019?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407409115908?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3524 (FC16HR-Q8) (each — spark plug sold individually; buy 4 for the job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3524' }
 ],
@@ -93,9 +93,9 @@ title: 'Spark Plugs — 2025 Toyota Crown Signia (2.5L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
 rows: [
 { brand: 'DENSO', part: 'FC16HR-Q8', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FC16HR-Q8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377575675905?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407409115908?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.031 in. (0.8 mm) — do NOT adjust the gap. The Crown Signia\'s own owner\'s manual specifies the <b>DENSO FC16HR-Q8</b> for this car, and DENSO\'s genuine-parts cross pairs it with Toyota <b>90919-01289</b> — the same plug in a Toyota box. DENSO maker row first. <b>Warnings:</b> the Crown sedan shares this powertrain, but every number here was verified for the SIGNIA by name — do not assume other Crown sedan parts carry over (its cabin filter number does NOT, see the cabin entry). No NGK row: the NGK equivalent rests on conflicting retailer sources, so it is held. Oil and air filters for this car are not published yet — their candidate numbers are retailer-verified only, so they are held rather than guessed.'
 },
@@ -105,11 +105,11 @@ title: 'Spark Plugs — 2021–2026 Toyota Sienna (Hybrid 2.5L)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
 rows: [
 { brand: "DENSO", part: "3524 (FC16HR-Q8)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+3524+FC16HR-Q8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406910532155?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "NGK", part: "96210 (DILKAR6T8)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126600650019?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-01289", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407409115908?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.031 in (0.8 mm), about 120,000-mile interval. Toyota <b>90919-01289</b> = <b>DENSO FC16HR-Q8 (stock 3524)</b> — the Sienna owner\'s manual names FC16HR-Q8 and DENSO\'s own catalog pairs it to 90919-01289; DENSO maker row first. <b>Traps:</b> the old van\'s plugs 90919-01247 and 90919-01263 do NOT fit this engine.'
 },

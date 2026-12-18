@@ -7,11 +7,10 @@ rows: [
 { brand: 'MANN-FILTER', part: 'W 712/95', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00K3KTMRO?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL7503', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL7503+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'PH11457', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH11457+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487064877?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH11457', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Volkswagen (OEM)', part: '04E-115-561-H', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+04E+115+561+H+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/115469532525?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mann', part: '04E-115-561-H', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/enmbOz' }
 ],
@@ -32,10 +31,9 @@ partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.4T', 
 title: 'Cabin Air Filter — 2019–2021 Volkswagen Jetta (1.4T)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-644-A',
 rows: [
-{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-644-A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MANN-FILTER', part: 'CU 26 009', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+009+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407417533916?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Does your Jetta have electronic climate control regulation?',
@@ -45,9 +43,9 @@ options: [
 { label: 'Electronic climate control regulation', oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-669',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-819-669', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-669+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/227588943947?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 26 009', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CUK+26+009+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/353566326039?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'The upgraded odor/allergen element — the only cabin filter Volkswagen\'s 2021 Jetta chart lists.' }
 ]

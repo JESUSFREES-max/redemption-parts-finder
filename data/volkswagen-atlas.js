@@ -7,7 +7,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 8009 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B012730PP2?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '03H-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+03H+115+562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/324192817648?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>03H 115 562</b>, listed for the 3.6L in Volkswagen of America\'s Atlas charts for 2018, 2019, 2020 and 2021. MANN HU 8009 z is the maker-verified equivalent and first pick. <b>Warnings:</b> \'03H 115 562 B\' does not exist in any VW source; the 2.0T Atlas takes a different filter (06K 115 562 family). Scoped 2018–2021 — the 2022–2023 charts were not verified, so those years are not claimed here.'
 },
@@ -19,7 +19,7 @@ rows: [
 { brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+3QF+129+620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/227597110841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — VW <b>3QF 129 620</b>; Volkswagen\'s Atlas charts list this one element under BOTH Atlas engines. <b>Do NOT use the Tiguan\'s 5Q0-129-620-B</b> — different filter. FRAM CA12293 is verified in the FRAM-group maker bulletin cross for 3QF129620.'
 },
@@ -29,11 +29,10 @@ title: 'Cabin Air Filter — 2018–2021 Volkswagen Atlas (3.6L VR6)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-644-A',
 rows: [
 { brand: 'MANN-FILTER', part: 'CU 26 009', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+009+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407417533916?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10159', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10159+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-644-A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487066802?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. Volkswagen\'s Atlas charts list ONE cabin filter for this car — pollen element <b>5Q0 819 644 A</b> (unlike the Tiguan\'s three variants). MANN CU 26 009 is the direct maker cross; the charcoal upgrade is MANN CUK 26 009.'
 },
@@ -57,7 +56,7 @@ rows: [
 { brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+3QF+129+620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/227597110841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — VW <b>3QF 129 620</b>, listed inside the 2.0L section of Volkswagen\'s Atlas charts for every year 2018–2021 (same element as the 3.6L car); FRAM\'s maker bulletin names \'Atlas 2.0 TSI\' for CA12293 explicitly.'
 },
@@ -67,11 +66,10 @@ title: 'Cabin Air Filter — 2018–2021 Volkswagen Atlas (2.0L Turbo)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-644-A',
 rows: [
 { brand: 'MANN-FILTER', part: 'CU 26 009', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+009+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407417533916?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10159', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10159+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-644-A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487066802?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — the Atlas cabin filter is a single vehicle-level part in Volkswagen\'s charts, <b>5Q0 819 644 A</b>, same for both engines. MANN CU 26 009 direct cross; CUK 26 009 is the charcoal upgrade.'
 },

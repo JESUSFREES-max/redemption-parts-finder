@@ -9,7 +9,7 @@ url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
 { brand: 'Kia (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51334', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51334+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The Optima\'s 2.4L is the same Theta II G4KJ engine as the Sonata\'s, and WIX catalog data ties this application to the 26300-35503 → <b>26300-35505</b> chain. Same filter as the Sportage in this catalog.'
 },
@@ -21,9 +21,9 @@ rows: [
 { brand: 'FRAM', part: 'CA11942', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01HU1MUNG?tag=redemptionm06-20' },
 { brand: 'Kia (OEM)', part: '28113-C1100', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+28113-C1100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/256017746997?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'C 28 036', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+28+036+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/353053024903?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox, Kia <b>28113-C1100</b> (Kia catalog suffix variant -C1100AS, same element) — FRAM\'s CA11942 application explicitly scopes it to the 2016–2020 Optima 2.4L. <b>Not</b> the 2021+ K5 filter.'
 },
@@ -36,8 +36,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-C1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12159', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12159+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'MANN-FILTER', part: 'CU 26 019', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+019+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'MANN-FILTER', part: 'CU 26 019', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Kia <b>97133-C1000</b> (service variant -C1010) — maker cross data for the Optima JF lists this number together with the MANN CUK 26 019 and FRAM CF12159. <b>Do not confuse it with 97133-D3000</b> — that is the Sportage\'s filter. The filter sits behind the glove box.'
 },

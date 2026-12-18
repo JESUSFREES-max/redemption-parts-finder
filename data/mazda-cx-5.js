@@ -8,7 +8,7 @@ rows: [
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/128067924738?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57002', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57002+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'W 6018', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+6018+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -22,9 +22,9 @@ rows: [
 { brand: 'FRAM', part: 'CA11259', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00J5ZL42O?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE07-13-3A0A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE07-13-3A0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/190841967501?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49247', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49247+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/354427189074?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. One element serves the whole 2017–2022 non-turbo 2.5L run (FRAM\'s catalog scopes CA11259 to the CX-5 2.5L through 2022). The 2.5L Turbo takes a different element.'
 },

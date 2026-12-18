@@ -103,7 +103,7 @@ title: 'Spark Plugs — 2022–2025 Toyota Corolla Cross (2.0L Gas)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01297',
 rows: [
 { brand: 'DENSO', part: 'FC20HR-Q8', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FC20HR-Q8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/860052318352?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01297', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01297+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -120,7 +120,7 @@ rows: [
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/128067924738?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57002', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57002+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'W 6018', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+6018+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -136,7 +136,7 @@ url: 'https://www.amazon.com/dp/B00KWELWOW?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57002', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57002+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'W 6018', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+6018+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -152,7 +152,7 @@ url: 'https://www.amazon.com/dp/B00KWELWOW?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57002', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57002+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'W 6018', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+6018+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
@@ -168,7 +168,7 @@ url: 'https://www.amazon.com/dp/B00KWELWOW?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57002', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57002+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Mazda <b>PE01-14-302A</b>, also sold under the current US number <b>1WPE-14-302</b> (one genuine Mazda listing carries both), named for the CX-50 2.5L in Mazda dealer data. WIX 57002 is the SkyActiv-spec cross. <b>Traps:</b> the 2.5T takes PY8W-14-302 / 1WPY-14-302, and the 2025+ CX-50 Hybrid uses a Toyota-pattern filter — neither fits this car.'
 }
@@ -180,7 +180,7 @@ title: 'Oil Filter (Cartridge) — 2017–2022 Chevrolet Colorado (3.6L V6 LGZ)'
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF2257G',
 rows: [
 { brand: 'ACDelco', part: 'PF2257G (GM 55594651)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF2257G+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/305440208023?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element (not a spin-on). GM’s own Colorado owner manuals (2019 and 2022 read directly) list <b>55594651 / ACDelco PF2257G</b> for the 3.6L LGZ. <b>Do NOT use PF2129 or PF2130</b> — those cartridges fit the 2015–2016 LFX engine only — and do not use a PF63 spin-on.'
 },
@@ -190,7 +190,7 @@ title: 'Oil Filter (Cartridge) — 2017–2022 GMC Canyon (3.6L V6 LGZ)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF2257G',
 rows: [
 { brand: 'ACDelco', part: 'PF2257G (GM 55594651)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF2257G+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/305440208023?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element (not a spin-on). GM’s own 2017 Canyon owner manual lists <b>55594651 / ACDelco PF2257G</b> for the 3.6L LGZ, and GM’s Colorado manuals (2019, 2022) confirm the same number across the LGZ years. <b>Do NOT use PF2130</b> — that cartridge fits the 2015–2016 LFX Canyon only.'
 }
@@ -202,7 +202,7 @@ title: 'Spark Plugs — 2019–2024 Chevrolet Blazer (3.6L V6)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-130 (GM 12646780)',
 rows: [
 { brand: "ACDelco (OEM)", part: "41-130", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722322849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.031–0.035 in, preset — do not re-gap. ACDelco <b>41-130</b> (GM 12646780) from the genuine Blazer manuals for the 3.6L LGX, unchanged across all years. OEM row only — no NGK or DENSO equivalent was verified in maker catalogs. <b>Trap:</b> the Traverse 3.6L takes 41-109 — a different plug that does NOT fit this engine, even though the Traverse is the platform sibling.'
 },

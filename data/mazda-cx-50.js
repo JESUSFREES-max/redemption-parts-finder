@@ -9,7 +9,7 @@ url: 'https://www.amazon.com/dp/B00KWELWOW?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57002', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57002+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Mazda <b>PE01-14-302A</b>, also sold under the current US number <b>1WPE-14-302</b> (one genuine Mazda listing carries both), named for the CX-50 2.5L in Mazda dealer data. WIX 57002 is the SkyActiv-spec cross. <b>Traps:</b> the 2.5T takes PY8W-14-302 / 1WPY-14-302, and the 2025+ CX-50 Hybrid uses a Toyota-pattern filter — neither fits this car.'
 },
@@ -19,7 +19,7 @@ title: 'Engine Air Filter — 2023–2024 Mazda CX-50 (2.5L Non-Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PAH9-13-3A0A',
 rows: [
 { brand: 'Mazda (OEM)', part: 'PAH9-13-3A0A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PAH9-13-3A0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/204207731879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Mazda <b>PAH9-13-3A0A</b> (also listed as <b>PAJ8-13-3A0A</b> for this car), named for the CX-50 in CX-50-specific listings. OEM kept first and shown alone: the FRAM CA12668 bulletin names the CX-30, not the CX-50, and the WIX numbers conflict (WA9950 vs WA11107) — both are held rather than guessed. <b>Trap:</b> PE07-13-3A0A / FRAM CA11259 is the older Mazda3/CX-5 element and does NOT fit.'
 },
@@ -31,7 +31,7 @@ rows: [
 { brand: 'WIX', part: 'WP10545', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D14WV533?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'BDGF-61-J6X', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+BDGF-61-J6X+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/286877662495?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Mazda <b>BDGF-61-J6X</b>; the WIX WP10545 listing names the CX-50 and this OEM number by name, and is the cheaper, faster first pick here. <b>Trap:</b> KD45-61-J6X is the CX-5 cabin filter — it does NOT fit this car.'
 },
@@ -41,9 +41,9 @@ title: 'Spark Plugs — 2023–2024 Mazda CX-50 (2.5L Non-Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110',
 rows: [
 { brand: 'NGK', part: '94124 (ILKAR7L11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PE5R-18-110', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/323957030462?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, pre-gapped 0.044 in — do not adjust. Mazda USA\'s 2023 and 2024 CX-50 manuals specify <b>PE5R-18-110</b> (or PE5S-18-110) for the 2.5L with NO cylinder-deactivation split in these years; NGK\'s ILKAR7L11 (94124) is the plug-maker equivalent. <b>Traps:</b> the 2025 CX-50 changes to P5SP-18-110 — do not back-apply it here — and the 2.5T takes PY8V-18-110.'
 },

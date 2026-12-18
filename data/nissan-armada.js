@@ -11,7 +11,7 @@ url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '15208-9E01A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-9E01A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154653615067?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Nissan <b>15208-9E01A</b> (supersedes 15208-9E000). ECOGARD\'s own catalog names the 2017–2024 Armada 5.6L for this filter and interchanges FRAM PH7317 / WIX 57356 against it; FRAM\'s own page lists the Armada 2017–24. OEM Amazon row first. <b>Warnings:</b> 15208-65F0E and the 65F1A/65F1B family are Nissan\'s smaller car filters with a different bypass spec (Nissan bulletin NPSB/24-808) — they do NOT fit this V8, and the short-can PH6607/WIX 51358 family is a wrong cross.'
 },
@@ -23,11 +23,10 @@ rows: [
 { brand: 'Nissan (OEM)', part: '16546-1LA0A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-1LA0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10298', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10298+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/154728848675?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11002', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11002+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Champion', part: 'AF5193', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+AF5193+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'Champion', part: 'AF5193', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Panel filter — Nissan <b>16546-1LA0A</b>: maker JS Filters assigns its Armada (USA) Y62 application to this OE family (the later suffix 16546-1LK0E appears in the same OE lists), and the Service-Pro/Champion application table names the Armada 5.6L for WIX <b>WA10298</b> / FRAM <b>CA11002</b>. <b>Big warning:</b> the Titan\'s 16546-EZ31A / FRAM CA12168 does NOT fit — same engine, different airbox. 16546-7S000 is the old 2005–2015 Armada.'
 },
@@ -37,9 +36,9 @@ title: 'Cabin Air Filter — 2017–2024 Nissan Armada',
 oemBrand: 'WIX', oemPart: '24479',
 rows: [
 { brand: 'WIX', part: '24479', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24479+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/154728918806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10743', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10743+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/236625979578?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Single panel behind the glove box. Maker JS Filters names the Armada Y62 for this filter family, and FRAM fitment data lists the Armada 2017–2024 for <b>CF10743</b>; WIX <b>24479</b> is the same verified pair this catalog publishes for the Frontier. Nissan\'s catalog number for this filter is not published here until it is verified in the Nissan catalog. <b>Warning:</b> WIX 24854 is a conflicting claim in secondary guides — it is NOT verified for this truck.'
 },
@@ -49,11 +48,11 @@ title: 'Spark Plugs — 2017–2024 Nissan Armada (5.6L V8)',
 oemBrand: 'Nissan (OEM)', oemPart: '22401-1LA1C',
 rows: [
 { brand: 'NGK', part: '1406 (DILKAR7B11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILKAR7B11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364066642178?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '22401-1LA1C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+22401-1LA1C+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820422712666?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3442 (FXE22HR11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/307210841811?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3442 (FXE22HR11) (each — spark plug sold individually; buy 8 for the V8 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3442' }
 ],

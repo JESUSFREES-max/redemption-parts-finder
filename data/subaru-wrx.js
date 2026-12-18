@@ -5,7 +5,7 @@ title: 'Oil Filter — 2022–2024 Subaru WRX (2.4L FA24 Turbo)',
 oemBrand: 'Subaru (OEM)', oemPart: '15208AA170',
 rows: [
 { brand: 'Subaru (OEM)', part: '15208AA170', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+15208AA170+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/285887762353?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57055', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/374839725567?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -35,9 +35,8 @@ rows: [
 { brand: 'Subaru (OEM)', part: '72880FL000', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880FL000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Baldwin', part: 'PA10432', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Baldwin+PA10432+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'WIX', part: 'WP2242', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP2242+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406486987046?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WP2242', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — the WRX shares the FORESTER SK filter: Subaru <b>72880FL000</b> (Baldwin\'s own bulletin names the 2022 WRX for its PA10432 cross to this number, and a Subaru dealer storefront lists it for the WRX 2.4L Turbo). <b>Trap:</b> 72880FL00A — the Outback/Crosstrek/Ascent filter that looks like the obvious copy — is a DIFFERENT filter; its FRAM CF12436 / WIX WP10320 crosses must not be used here.'
 },
@@ -47,7 +46,7 @@ title: 'Spark Plugs — 2022–2024 Subaru WRX (2.4L FA24 Turbo)',
 oemBrand: 'NGK (plug maker)', oemPart: 'SILKFR8A6 (96698)',
 rows: [
 { brand: 'NGK', part: '96698 (SILKFR8A6)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96698+SILKFR8A6+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377170281259?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. The WRX owner\'s manual specifies <b>NGK SILKFR8A6</b> (stock 96698), pre-gapped 0.024 in. — do not adjust iridium plugs. The Subaru-boxed 22401- number is not stated in any primary source found, so it is withheld rather than guessed (same treatment as the Outback XT/Ascent turbo entries); 22401AA970 is a DIFFERENT plug (SILKFR8B7SY), not a shortcut. <b>Traps:</b> DENSO ZXE27HBR8 is the naturally-aspirated BRZ/GR86 plug, and NGK ILKAR8H6 was the previous WRX\'s plug — neither is this car. No DENSO equivalent exists in DENSO\'s own cross list.'
 },

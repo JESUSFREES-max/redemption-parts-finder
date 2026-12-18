@@ -7,7 +7,7 @@ rows: [
 { brand: 'Toyota (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00A1X8J6S?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57047', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57047+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -19,11 +19,11 @@ title: 'Engine Air Filter — 2013–2018 Toyota Avalon (3.5L V6)',
 oemBrand: 'Toyota (OEM)', oemPart: '17801-0P051',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-0P051', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0P051+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407349199137?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10755', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10755+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49430', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49430+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/363641470700?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-0P051</b> (service number 17801-YZZ11) from the Fast Moving Parts Catalog\'s Avalon line, with FRAM CA10755 and WIX 49430 as the verified crosses for this element. OEM kept first. <b>Traps:</b> the Avalon Hybrid takes 17801-0V020 / FRAM CA10677 — a different element — and 17801-0P010 is the Tacoma/Tundra filter, not this car.'
 },
@@ -35,9 +35,9 @@ rows: [
 { brand: 'EPAuto', part: 'CP285 (CF10285)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01AXAB7YE?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-50100', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-50100+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/282504816647?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24511', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24511+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198798961225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. This generation\'s own Toyota number is <b>87139-50100</b> (service replacements 87139-YZZ20 standard / 87139-YZZ10 charcoal) per the Fast Moving Parts Catalog — most listings lump it with the older cars\' 87139-07010, which is NOT this car\'s number. The EPAuto CP285 row names this OEM number and leads as the cheaper, faster verified option; WIX 24511\'s own interchange names 87139-50100 directly.'
 },
@@ -49,9 +49,9 @@ rows: [
 { brand: 'DENSO', part: '3426 (FK20HR11)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002FOF1QW?tag=redemptionm06-20' },
 { brand: 'NGK', part: '6176 (DILFR6D11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+6176+DILFR6D11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/134527815180?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01247', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01247+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/171999613368?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3426 (FK20HR11) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3426' }
 ],

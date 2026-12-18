@@ -133,7 +133,7 @@ url: 'https://www.amazon.com/dp/B09T4QG64B?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '28113-L1000', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/256882057352?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5108', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K&N+33-5108+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145953900521?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Hyundai <b>28113-L1000</b> serves BOTH engines, verified in Hyundai dealer-catalog data and maker crosses (WIX WA11090 and K&N 33-5108 name the Sonata). WIX Amazon row first. <b>Warning:</b> the Sonata Hybrid takes 28113-L5100 — a different filter.'
 },
@@ -145,9 +145,9 @@ rows: [
 { brand: 'WIX', part: 'WA11090', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B09T4QG64B?tag=redemptionm06-20' },
 { brand: 'Kia (OEM)', part: '28113-L1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+28113-L1000+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/256882057352?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5108', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K&N+33-5108+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145953900521?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Kia <b>28113-L1000</b> serves BOTH K5 engines, verified FOR THE K5 by name (WIX\'s own WA11090 listing names the K5; K&N 33-5108 crosses this OEM number for the K5). WIX Amazon row first.'
 },
@@ -188,9 +188,9 @@ rows: [
 url: "https://www.amazon.com/dp/B09T4QG64B?tag=redemptionm06-20" },
 { brand: 'FRAM', part: 'CA12816', price: '—', where: 'eBay', nolisting: true },
 { brand: "ECOGARD", part: "XA11892", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XA11892+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/117200541465?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Kia (OEM)", part: "28113-L1000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+28113-L1000+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256882057352?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Kia <b>28113-L1000</b>: Premium Guard\'s PA99540 application data names the 2022–2027 Carnival 3.5L for this number, with WIX WA11090, FRAM CA12816 and ECOGARD XA11892 as the maker crosses; WIX\'s own listing names the Carnival for WA11090 and leads here. <b>Trap:</b> 28113-L5100 / WA11259 is the 2025 Carnival Hybrid 1.6T filter — a different application.'
 },
@@ -306,7 +306,7 @@ rows: [
 { brand: 'NGK', part: 'DILZKAR8E7H', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-A1008', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-A1008+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.03 in. (0.7 mm) — do NOT adjust; about a 40,000-mile interval on this turbo engine. The Grand Highlander manuals specify <b>NGK DILZKAR8E7H</b> for the 2.4L Turbo, and Toyota\'s Fast Moving Parts chart pairs it with Toyota-box <b>90919-A1008</b> for this exact car. <b>Warnings:</b> DENSO makes no OE plug for this engine, and the Hybrid\'s DENSO FC16HR-Q8 does NOT fit the gas car.'
 },
@@ -318,7 +318,7 @@ rows: [
 { brand: 'NGK', part: 'DILZKAR8E7H', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-A1008', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-A1008+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.03 in. (0.7 mm) — do NOT adjust; about a 40,000-mile interval on this turbo engine. Toyota\'s Fast Moving Parts chart pairs <b>90919-A1008</b> with <b>NGK DILZKAR8E7H</b> for the Crown Hybrid MAX, and the Crown manual specifies the same plug. NGK maker row first. <b>Warnings:</b> DENSO makes no OE plug for this engine, the 2.5L Hybrid\'s DENSO FC16HR-Q8 does NOT fit, and secondary guides pushing 90919-01303 for this car conflict with Toyota\'s own chart — 01303 is not published here.'
 },
@@ -330,7 +330,7 @@ rows: [
 { brand: "NGK", part: "DILZKAR8E7H", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-A1008", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-A1008+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.027 in (0.7 mm) preset — do not adjust; 40,000-mile interval. Toyota <b>90919-A1008</b> = NGK DILZKAR8E7H, named in the Tacoma owner\'s manual and Toyota\'s Fast Moving Parts Catalog for the T24A engine (both powertrains). There is no DENSO plug for this engine — the OE supplier is NGK. <b>Trap:</b> 90919-01303 circulates for this truck on reseller pages only — it is not the FMPC number.'
 },
@@ -342,7 +342,7 @@ rows: [
 { brand: "NGK", part: "DILZKAR8E7H", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-A1008", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-A1008+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.027 in (0.7 mm) preset — do not adjust; 40,000-mile interval. Toyota <b>90919-A1008</b> = NGK DILZKAR8E7H, named in the 4Runner owner\'s manual and Toyota\'s Fast Moving Parts Catalog for the T24A engine (both powertrains). There is no DENSO plug for this engine. <b>Red-flag trap:</b> pages listing 90919-01276 at a 0.043 in gap for this truck are quoting the old 2.0L turbo plug and the old V6 gap — wrong on both counts.'
 },
@@ -354,7 +354,7 @@ rows: [
 { brand: "NGK", part: "DILZKAR8E7H", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-A1008", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-A1008+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.028 in (0.7 mm) preset — do not adjust; 40,000-mile interval. Toyota <b>90919-A1008</b> = NGK DILZKAR8E7H, named in the Land Cruiser owner\'s manual (which prints 0.028 in for this truck) and Toyota\'s Fast Moving Parts Catalog. There is no DENSO plug for this engine — the OE supplier is NGK. <b>Trap:</b> 90919-01303 circulates on reseller pages only — it is not the FMPC number.'
 },

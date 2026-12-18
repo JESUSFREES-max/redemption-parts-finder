@@ -101,7 +101,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-5BA-A00+air+filter&mkcid=
 { brand: 'A-Premium', part: '17220-5BA-A00', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BLGYXR39?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10416', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10416+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257757834195?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'PHILTOP', part: 'CA12051', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B097YBJLN7?tag=redemptionm06-20' }
 ],
@@ -146,7 +146,7 @@ title: 'Spark Plugs — 2022–2025 Honda Civic (2.0L)',
 oemBrand: 'Honda (OEM)', oemPart: '12290-RDF-A01',
 rows: [
 { brand: 'NGK', part: '96964', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96964+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377170233872?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '96964 (ONE plug — buy 4)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01MFAJYXY?tag=redemptionm06-20' },
 { brand: 'Honda (OEM)', part: '12290-RDF-A01', price: 'See today\'s price', where: 'eBay',

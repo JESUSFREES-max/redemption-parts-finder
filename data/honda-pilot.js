@@ -88,7 +88,7 @@ title: 'Engine Air Filter — 2023–2025 Honda Pilot (3.5L V6)',
 oemBrand: 'Honda (OEM)', oemPart: '17220-61A-A00',
 rows: [
 { brand: 'Honda (OEM)', part: '17220-61A-A00', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-61A-A00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/276668970485?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. This generation takes a NEW element, Honda <b>17220-61A-A00</b> (the same element as the 2022+ Acura MDX 3.5L). <b>Warning:</b> the 2016–2022 Pilot filter <b>17220-5J6-A10 does NOT fit</b> this car — do not order it. No aftermarket cross has been verified from a maker\'s own catalog for this generation yet, so the OEM row stands alone for now.'
 },
@@ -98,7 +98,7 @@ title: 'Cabin Air Filter — 2023–2025 Honda Pilot',
 oemBrand: 'Honda (OEM)', oemPart: '80292-TYA-A41',
 rows: [
 { brand: 'Honda (OEM)', part: '80292-TYA-A41', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+80292-TYA-A41+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/387230780697?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. This generation takes a NEW element, Honda <b>80292-TYA-A41</b> — the prior generation\'s 80292-SDA-407 is a different size family and does NOT carry over. No aftermarket row is shown yet: the size-family candidates have not been confirmed for this Pilot in a maker\'s own catalog, and this site does not publish a cross on inference.'
 },

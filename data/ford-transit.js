@@ -7,9 +7,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-500S', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
 { brand: "Motorcraft", part: "FL-500S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355123?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57502", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57502+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077229?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/407351619008?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -21,7 +21,7 @@ title: 'Engine Air Filter — 2020–2024 Ford Transit (3.5L V6 / 3.5L EcoBoost)
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1916',
 rows: [
 { brand: "Motorcraft", part: "FA-1916", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1916+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407351963212?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel element, the same for both engines in every year — the Ford Transit owner’s manuals list Motorcraft <b>FA-1916</b> in every Motorcraft table read (2020, 2021, 2022, 2024). <b>Trap:</b> FA-1921 is only the foam pre-filter insert, not the main element. No aftermarket cross was verified from a maker catalog, so only the genuine row is shown.'
 },
@@ -31,9 +31,9 @@ title: 'Cabin Air Filter — 2020–2024 Ford Transit (3.5L V6 / 3.5L EcoBoost)'
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-74',
 rows: [
 { brand: "Motorcraft", part: "FP-74", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-74+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427354964?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10655", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10655+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/366769145626?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Motorcraft <b>FP-74</b> (Ford service number BK2Z19N619A) in every Transit manual table read, both engines, all years; the WIX cross is from WIX application data naming the Transit by name. <b>Trap:</b> FP-70 is the Transit Connect cabin filter — a different, smaller van.'
 },
@@ -53,7 +53,7 @@ title: 'Spark Plugs — 2024 Ford Transit (3.5L V6 PFDi)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
 rows: [
 { brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406684428096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. The 2024 Transit manual’s 3.5L Duratec (PFDi) Motorcraft table, read directly, lists <b>SP-589</b> — a real change from the SP-520 the 2020–2022 manuals print. Do not back-apply SP-589 to the earlier vans. No aftermarket cross was verified from a maker catalog.'
 },
@@ -73,7 +73,7 @@ title: 'Spark Plugs — 2024 Ford Transit (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-580-X',
 rows: [
 { brand: "Motorcraft", part: "SP-580-X", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-580-X+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820239518517?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. The 2024 Transit manual’s EcoBoost Motorcraft table, read directly, prints <b>SP-580-X</b> — Ford’s current service form of the SP-580 plug (engineering number CYFS12YT4X), not a different plug. Factory gap 0.030–0.033 in. <b>Trap:</b> F-150/Expedition EcoBoost numbers (SP-578/SP-594/SP-550) do not fit this van.'
 },

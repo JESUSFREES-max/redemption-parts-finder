@@ -37,7 +37,7 @@ title: 'Cabin Air Filter — 2019–2025 Subaru Ascent',
 oemBrand: 'Subaru (OEM)', oemPart: '72880FL00A',
 rows: [
 { brand: 'Subaru (OEM)', part: '72880FL00A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880FL00A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147582362319?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12436', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: '—', where: 'eBay', nolisting: true }
@@ -50,7 +50,7 @@ title: 'Spark Plugs — 2019–2025 Subaru Ascent (2.4L Turbo only)',
 oemBrand: 'Subaru (OEM)', oemPart: 'Subaru number not yet verified',
 rows: [
 { brand: 'NGK', part: '96698 (SILKFR8A6)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96698+SILKFR8A6+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377170281259?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, Laser Iridium. Subaru\'s Ascent manuals specify NGK <b>SILKFR8A6</b> (stock 96698) for the 2.4L turbo (FA24) — that type is the specification, and the Ascent was sold with no other engine. Subaru\'s own box number for this plug is not printed yet: it waits for a dealer catalog session rather than a guess, so confirm it by VIN at a Subaru dealer if you want the Subaru-boxed plug. <b>No DENSO row exists:</b> DENSO\'s own Subaru cross list has no equivalent for this plug. <b>Warnings:</b> NGK ILKAR8H6 (96024) is a colder WRX/performance plug — it is NOT this car\'s factory specification; and 22401AA781 / SILZKAR7B11 is the old Outback 2.5L (FB25) plug mislisted for the Ascent — the Ascent has never had a 2.5L engine, so any listing pairing it with FB25/2.5L plug data is a copy-over error.'
 },

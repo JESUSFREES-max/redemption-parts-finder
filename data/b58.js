@@ -19,9 +19,8 @@ rows: [
 { brand: 'Subaru (OEM)', part: '72880FL000', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880FL000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Baldwin', part: 'PA10432', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Baldwin+PA10432+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'WIX', part: 'WP2242', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP2242+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406486987046?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WP2242', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — the WRX shares the FORESTER SK filter: Subaru <b>72880FL000</b> (Baldwin\'s own bulletin names the 2022 WRX for its PA10432 cross to this number, and a Subaru dealer storefront lists it for the WRX 2.4L Turbo). <b>Trap:</b> 72880FL00A — the Outback/Crosstrek/Ascent filter that looks like the obvious copy — is a DIFFERENT filter; its FRAM CF12436 / WIX WP10320 crosses must not be used here.'
 },

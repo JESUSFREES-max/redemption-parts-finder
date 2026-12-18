@@ -7,9 +7,9 @@ rows: [
 { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
 { brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> in every genuine first-generation Envision manual read (GM 12640445 through 2019, then 12696048 for 2020 — the Envision changed a year later than the Equinox and Terrain). WIX WL10290 and FRAM PH12060 are the maker crosses for PF64. <b>Traps:</b> FRAM PH10060 looks identical but bypasses at a much lower pressure — never substitute; PF66 belongs to the 2021 and newer Envision and uses a different thread.'
 },
@@ -18,8 +18,7 @@ partId: 'engine-air-filter', make: 'Buick', model: 'Envision', y0: 2016, y1: 201
 title: 'Engine Air Filter — 2016–2017 Buick Envision',
 oemBrand: 'ACDelco (OEM)', oemPart: 'A3201C (GM 22971580)',
 rows: [
-{ brand: "ACDelco (OEM)", part: "A3201C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3201C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "ACDelco (OEM)", part: "A3201C", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Panel filter — ACDelco <b>A3201C</b> (GM 22971580) from the genuine Envision manuals. OEM row only: no maker cross was verified for the Envision by name. <b>Trap:</b> the Equinox and Terrain air filters (A3226C/A3240C) do NOT fit this car despite the shared platform — the Envision uses its own element.'
 },
@@ -43,7 +42,7 @@ url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. ACDelco <b>CF185</b> (GM 13508023) in every genuine first-generation Envision manual read; FRAM fitment data names the Envision for CF11966 and WIX 24211 is the maker cross for this GM number. <b>Trap:</b> CF184 is not the Envision filter, and 2021 and newer cars take CF206 instead.'
 },
@@ -52,12 +51,12 @@ partId: 'spark-plugs', make: 'Buick', model: 'Envision', engine: '2.0L Turbo', y
 title: 'Spark Plugs — 2016–2020 Buick Envision (2.0L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-125 (GM 12647827)',
 rows: [
-{ brand: "ACDelco (OEM)", part: "41-125", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-125+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "ACDelco (OEM)", part: "41-125 (4-pack)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/275809848540?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "DENSO", part: "ITV16", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/162160213183?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "NGK", part: "94489 (ILTR6M9G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94489+ILTR6M9G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300936949?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.030–0.035 in, preset — do not re-gap. ACDelco <b>41-125</b> (GM 12647827) from the genuine Envision manuals for the 2.0L Turbo. DENSO gives ITV16 for this exact OEM number in its own cross-reference, and the NGK cross document lists 94489 / ILTR6M9G for 41-125. <b>Trap:</b> the 2.5L engine takes 41-115 with a wider gap — the two plugs do not interchange.'
 },
@@ -67,9 +66,9 @@ title: 'Spark Plugs — 2017–2020 Buick Envision (2.5L)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-115 (GM 12627160)',
 rows: [
 { brand: "NGK", part: "96329 (ILTR5L11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96329+ILTR5L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/307174465000?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-115", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-115+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928010?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.037–0.043 in, preset — do not re-gap. ACDelco <b>41-115</b> (GM 12627160) from the genuine Envision manuals for the 2.5L, which exists only from 2017 — there is no 2016 2.5L. The NGK cross document lists 96329 / ILTR5L11 for 41-115. <b>Trap:</b> the 2.0L Turbo plug (41-125) has a different gap and heat range — do not cross them.'
 },
@@ -79,11 +78,11 @@ title: 'Oil Filter — 2021–2023 Buick Envision (2.0L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b> from the genuine second-generation Envision manuals (GM 55501357 in 2021, then 55495105 for 2022–2023). WIX WL10351 is the WIX PF66 interchange and FRAM names the 2021 and newer Envision for PH12447. <b>Warning:</b> the first-generation PF64 does NOT fit this car — the cans look the same but the threads differ (PF64 is M22, PF66 is 1-16). Listings that show PF64 for a 2021 and newer Envision are carrying old data forward.'
 },
@@ -93,7 +92,7 @@ title: 'Engine Air Filter — 2021–2023 Buick Envision',
 oemBrand: 'ACDelco (OEM)', oemPart: 'A3233C (GM 84215222)',
 rows: [
 { brand: "ACDelco (OEM)", part: "A3233C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3233C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198742414805?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3233C</b> (GM 84215222), identical in the genuine 2021, 2022 and 2023 Envision manuals. OEM row only: no maker cross was verified for this car by name. <b>Trap:</b> the Terrain and Equinox A3240C is a different number and was never verified for the Envision.'
 },
@@ -115,7 +114,7 @@ title: 'Spark Plugs — 2021–2023 Buick Envision (2.0L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-103-IP (GM 55504354)',
 rows: [
 { brand: "ACDelco (OEM)", part: "41-103-IP", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-103-IP+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116209382?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.026–0.030 in, preset — do not re-gap. ACDelco <b>41-103-IP</b> (GM 55504354) from the genuine second-generation Envision manuals for the 2.0L Turbo LSY. OEM row only — no NGK or DENSO number was verified for this car by name. <b>Trap:</b> neither first-generation plug (41-125 / 41-115) carries over to this engine.'
 },

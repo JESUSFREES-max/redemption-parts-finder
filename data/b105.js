@@ -19,11 +19,11 @@ title: 'Cabin Air Filter — 2014–2020 Dodge Durango (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: '68079487AB',
 rows: [
 { brand: 'Mopar', part: '68079487AB', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68079487AB+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/133695937081?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'A-Premium', part: '68079487AB', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BQVVBPS3?tag=redemptionm06-20' },
 { brand: 'WIX', part: '24017', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24017+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487080489?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 27 008', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+27+008+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -107,7 +107,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkr
 { brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The 2022 Express owner’s manual, read directly, lists GM <b>84000015</b> / ACDelco <b>A3221C</b> for the 6.6L V8 — the one part carried over from the old 6.0L, whose six-screw housing the 6.6L kept for 2021–2022. <b>Trap:</b> from 2023 the 6.6L converges on A3228C — do not carry A3221C past 2022.'
 },
@@ -121,7 +121,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkr
 { brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The 2022 Savana owner’s manual, read directly, lists GM <b>84000015</b> / ACDelco <b>A3221C</b> for the 6.6L V8 — the one part carried over from the old 6.0L, whose six-screw housing the 6.6L kept for 2021–2022. <b>Trap:</b> from 2023 the 6.6L converges on A3228C — do not carry A3221C past 2022.'
 }

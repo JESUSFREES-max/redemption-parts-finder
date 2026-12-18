@@ -7,9 +7,8 @@ rows: [
 { brand: 'ACDelco', part: 'PF2130 (GM 19303249)', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF2130+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57090', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57090+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CH8765ECO', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH8765ECO+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/134350795164?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CH8765ECO', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARTRIDGE element (not a spin-on). GM’s own Canyon owner manuals (2015 and 2016) list <b>19303249 / ACDelco PF2130</b> for the 3.6L LFX; WIX’s catalog data names GM 19303249 as the number its 57090 replaces. <b>Do NOT use PF2257G</b> — that cartridge is for the 2017+ LGZ engine — and do not use a PF63/PF64 spin-on on this truck.'
 },
@@ -23,7 +22,7 @@ url: 'https://www.amazon.com/dp/B00S0A6FRE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA11959', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11959+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10256', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10256+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487065610?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Panel filter in the engine airbox. GM’s Canyon manual table lists <b>94775933 / ACDelco A3195C</b> (all engines); the maker catalog table pairs FRAM CA11959 and WIX WA10256 with it for the 2015–2019 trucks — the same filter verified for the Colorado.'
 },
@@ -33,11 +32,11 @@ title: 'Cabin Air Filter — 2015–2016 GMC Canyon',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF196',
 rows: [
 { brand: 'ACDelco', part: 'CF196 (GM 23135671)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF196+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198726773490?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Behind the glove box. GM’s Canyon manual table lists <b>23135671 / ACDelco CF196</b>; maker cross lists pair FRAM CF11966 and WIX 24211 with that GM number. Note the FRAM number (CF11966) is a different brand number for the same panel — not a typo for CF196.'
 },
@@ -48,12 +47,12 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-109',
 rows: [
 { brand: 'ACDelco', part: '41-109', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00496LZIW?tag=redemptionm06-20' },
-{ brand: 'NGK', part: '90117 (ILTR6E11)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+90117+ILTR6E11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '90117 (ILTR6E11) (6-pack)', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/298316122938?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'ITV16', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/162160213183?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco', part: '41-109 (GM 12622561)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-109+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145827928095?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Set of 6, iridium, gap 0.037–0.043 in. GM’s Canyon manual tables list <b>12622561 / ACDelco 41-109</b> for the 3.6L LFX; NGK’s official cross-reference ties its ILTR6E11 (90117) to the 41-109, and DENSO’s cross ties the ITV16 to it. Do NOT use the 2017+ LGZ plug (41-130).'
 },
@@ -63,7 +62,7 @@ title: 'Oil Filter (Cartridge) — 2017–2022 GMC Canyon (3.6L V6 LGZ)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF2257G',
 rows: [
 { brand: 'ACDelco', part: 'PF2257G (GM 55594651)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF2257G+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/305440208023?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element (not a spin-on). GM’s own 2017 Canyon owner manual lists <b>55594651 / ACDelco PF2257G</b> for the 3.6L LGZ, and GM’s Colorado manuals (2019, 2022) confirm the same number across the LGZ years. <b>Do NOT use PF2130</b> — that cartridge fits the 2015–2016 LFX Canyon only.'
 },
@@ -77,7 +76,7 @@ url: 'https://www.amazon.com/dp/B00S0A6FRE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA11959', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11959+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10256', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10256+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487065610?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. GM’s Canyon manual table lists <b>94775933 / ACDelco A3195C</b> (all engines) — the same filter verified for the Colorado; the maker catalog table pairs FRAM CA11959 and WIX WA10256 with it.'
 },
@@ -87,11 +86,11 @@ title: 'Cabin Air Filter — 2017–2022 GMC Canyon',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF196',
 rows: [
 { brand: 'ACDelco', part: 'CF196 (GM 23135671)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF196+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198726773490?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. GM’s Canyon manual table lists <b>23135671 / ACDelco CF196</b>; maker cross lists pair FRAM CF11966 and WIX 24211 with that GM number.'
 },
@@ -101,7 +100,7 @@ title: 'Spark Plugs — 2017–2022 GMC Canyon (3.6L V6 LGZ)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-130',
 rows: [
 { brand: 'ACDelco', part: '41-130 (GM 12646780)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722322849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.031–0.035 in. GM’s 2017 Canyon manual lists <b>12646780 / ACDelco 41-130</b> for the 3.6L LGZ, confirmed across the LGZ years in GM’s Colorado manuals. <b>Do NOT use 41-109</b> — that is the 2015–2016 LFX plug.'
 },
@@ -113,11 +112,11 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'PF64', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10290', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. GM’s Canyon owner manuals list <b>ACDelco PF64</b> for the 2.5L four (GM 12640445 in the early manuals; later manuals list newer GM numbers for the same PF64 service filter) — confirmed for the Canyon itself in the 2017 manual and across the generation in GM’s Colorado manuals. <b>Do NOT use the 3.6L cartridges.</b>'
 },
@@ -127,7 +126,7 @@ title: 'Spark Plugs — 2015–2022 GMC Canyon (2.5L L4)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-115',
 rows: [
 { brand: 'ACDelco', part: '41-115 (GM 12627160)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-115+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928010?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.037–0.043 in. GM’s 2017 Canyon manual lists <b>12627160 / ACDelco 41-115</b> for the 2.5L, and GM’s Colorado manuals confirm the same number across the generation. <b>Do NOT use 41-109 or 41-130</b> — those are the 3.6L plugs.'
 },
@@ -137,13 +136,13 @@ title: 'Oil Filter — 2023–2026 GMC Canyon (2.7L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF66 (GM 55495105 for 2023 / 12727115 for 2024)',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Purolator", part: "LX12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Purolator+LX12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920083614185?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b> from the Canyon\'s OWN manual tables: the 2023 manual prints GM 55495105 for it and the 2024 manual prints GM 12727115 — same filter, the GM number changed; FRAM and WIX applications run the Canyon through 2026. <b>Trap:</b> PF64 is the same can size but threads M22x1.5 vs PF66 1-16 — the old truck\'s PF64/PF2257G/PF2129/PF2130 never fit this one.'
 },
@@ -155,7 +154,7 @@ rows: [
 { brand: "K&N", part: "33-5143", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0CX1ZRMT7?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3258C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3258C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145827739913?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84848112", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84848112+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -171,7 +170,7 @@ url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box; 22,500-mile interval. ACDelco <b>CF185</b> (GM 13508023) from the genuine 2023 and 2024 Canyon manual tables — the manuals specify CF185 for this truck even though its sibling CF184 sits in the same cross family; application data runs the Canyon 2.7L through 2026. The old truck\'s CF196 is the same size family but is not this truck\'s OE number.'
 },
@@ -183,7 +182,7 @@ rows: [
 { brand: "NGK", part: "94956 (ILNFR9B7G)", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94956+ILNFR9B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-106-IP+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820126560958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12688094", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12688094+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

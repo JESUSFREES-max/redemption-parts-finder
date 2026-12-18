@@ -67,9 +67,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Ford\'s owner\'s-manual Motorcraft tables list <b>FL-910-S</b> for the 1.5L in both the 2020 and 2024 manuals; WIX\'s interchange crosses it to their 51348 and the FRAM PH3614. This 1.5L is the newer 3-cylinder — not the 2013–19 1.5L 4-cylinder, whose numbers do not carry over. Ford\'s manuals list this same filter for the 2.5L Hybrid.'
 },
@@ -81,9 +81,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter, 3/4-16 thread. Ford\'s 2020 manual lists <b>FL-910-S</b> for the 2.0L, and WIX\'s own product bulletin groups the 2019–2022 2.0L with the FL-910-S equivalent. <b>2023 is a split year</b> — see the 2023 entry and check your thread before ordering.'
 },
@@ -95,9 +95,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Which thread does the oil filter you removed have?',
@@ -109,9 +109,9 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'FL-2127', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2127+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820427355096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'Late-build 2023 2.0L cars take the <b>FL-2127</b> spin-on (Ford NU2Z-6731-F) with the M22×1.5 thread — the same filter the 2024–2025 entry uses. WIX\'s bulletin crosses it to their WL10290, and WIX data crosses the ACDelco PF64 to the same spec.' }
 ]
@@ -126,9 +126,9 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'FL-2127', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2127+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820427355096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter (one dealer page mislabels it a cartridge — it is a spin-on can), Ford <b>FL-2127</b> (NU2Z-6731-F) per the 2024 manual\'s Motorcraft table. <b>Warning:</b> its M22×1.5 thread will NOT fit the earlier FL-910-S cars despite the near-identical can — the two do not interchange.'
 },
@@ -140,7 +140,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FA-1939', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1939+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10981', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10981+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147299104628?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter, Motorcraft <b>FA-1939</b> (Ford JX6Z-9601-A) — Ford\'s 2020 manual lists it for both EcoBoost engines, and WIX\'s application data ties their WA10981 to that Ford number for both engines. <b>Warnings:</b> the 2013–19 filters FA-1910 / FA-1908 do NOT fit this generation, and the 2.5L Hybrid takes a different filter (FA-1948). The 2023 filter is held until that year\'s manual table is verified — the number changes by 2024 (see the 2024–2025 entries).'
 },
@@ -150,7 +150,7 @@ title: 'Engine Air Filter — 2024–2025 Ford Escape (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-2065',
 rows: [
 { brand: 'Motorcraft', part: 'FA-2065', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2065+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375925122412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter, Motorcraft <b>FA-2065</b> (Ford PZ1Z-9601-B) per the 2024 manual\'s Motorcraft table and Ford\'s own catalog page. The 2020–2022 FA-1939 does not carry into these years, and the 2.0L takes a different filter (FA-2064). No aftermarket cross was verified from a maker catalog yet, so the OEM row stands alone for now.'
 },
@@ -160,7 +160,7 @@ title: 'Engine Air Filter — 2024–2025 Ford Escape (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-2064',
 rows: [
 { brand: 'Motorcraft', part: 'FA-2064', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2064+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375925122774?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter, Motorcraft <b>FA-2064</b> per the 2024 manual\'s Motorcraft table. The 1.5L takes a different filter (FA-2065), and the 2020–2022 FA-1939 does not carry into these years. No aftermarket cross was verified from a maker catalog yet, so the OEM row stands alone for now.'
 },
@@ -170,9 +170,8 @@ title: 'Cabin Air Filter — 2020–2025 Ford Escape',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-100-A',
 rows: [
 { brand: 'Motorcraft', part: 'FP-100-A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-100-A+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF12772', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12772+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375925122836?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12772', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Motorcraft <b>FP-100-A</b> is Ford\'s current service number for this filter across 2020–2025, all engines including the Hybrid (Motorcraft fitment data; the 2020 manual prints the earlier number FP-89 for the same housing — a listing under FP-89 can be the same part). FRAM\'s fitment verifies their CF12772 for the 2020–2026 Escape. <b>Warning:</b> the 2013–19 FP-70 does NOT fit this generation.'
 },
@@ -182,7 +181,7 @@ title: 'Spark Plugs — 2020–2022 Ford Escape (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-550',
 rows: [
 { brand: 'Motorcraft', part: 'SP-550', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-550+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137808367744?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 3 — this 1.5L is a 3-cylinder. Ford\'s 2020 manual lists <b>SP-550</b> for it. <b>Warnings:</b> SP-539 belongs to the older 2013–19 1.5L 4-cylinder and does not carry over; SP-530 is the 2.5L Hybrid\'s plug, not an EcoBoost plug. No NGK equivalent is shown — retailer feeds conflict on this engine, so the plug waits for an NGK catalog read rather than a guess.'
 },
@@ -191,8 +190,8 @@ partId: 'spark-plugs', make: 'Ford', model: 'Escape', engine: '2.0L EcoBoost', y
 title: 'Spark Plugs — 2020–2022 Ford Escape (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-578',
 rows: [
-{ brand: 'NGK', part: '95927', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '95927 (4-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-578', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -204,7 +203,7 @@ title: 'Spark Plugs — 2024–2025 Ford Escape (1.5L & 2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-597-X',
 rows: [
 { brand: 'Motorcraft', part: 'SP-597-X', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-597-X+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406687996417?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Ford\'s 2024 manual lists <b>SP-597-X</b> for BOTH EcoBoost engines, gap 0.026–0.030 in (the 1.5L takes 3 plugs, the 2.0L takes 4). <b>Warning:</b> some AI-generated pages claim an "SP-538" for these years — that number is not in Ford\'s manual; do not use it. The 2023 plug is held until that year\'s manual table is verified.'
 },

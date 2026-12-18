@@ -5,7 +5,7 @@ title: 'Spark Plugs — 2024–2025 Mazda CX-90 (3.3L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'H302-18-110',
 rows: [
 { brand: "Mazda (OEM)", part: "H302-18-110", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+H302-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/800444540062?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium — replace at 40,000 miles on this engine. Mazda\'s CX-90 owner\'s manual specifies the Mazda Genuine plug <b>H302-18-110</b> for the 3.3L e-SKYACTIV G (the 2024 manual also lists H301-18-110 — the two are the manual\'s named pair for this engine). Genuine-only for now: no NGK or DENSO maker cross for this plug is verified yet, so no aftermarket row is shown rather than guessed. <b>Trap:</b> PE5R-18-110-A is the PHEV four-cylinder\'s plug — see its own entry.'
 },
@@ -15,7 +15,7 @@ title: 'Spark Plugs — 2024–2025 Mazda CX-90 (2.5L PHEV)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110-A',
 rows: [
 { brand: "NGK", part: "94124 (ILKAR7L11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Mazda (OEM)", part: "PE5R-18-110-A", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

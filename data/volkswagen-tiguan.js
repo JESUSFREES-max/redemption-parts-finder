@@ -5,9 +5,9 @@ title: 'Oil Filter (Cartridge) — 2018 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/322267766691?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+HU+6013+z+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/363011858731?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge filter. Volkswagen of America\'s own fluid/capacity chart names <b>06K-115-562</b> for the 2018 Tiguan 2.0L Turbo (DGUA); MANN\'s catalog verifies its HU 6013 z cartridge for the Tiguan 2.0 TSI. Scoped to 2018 only — the 2019–2024 filter number is held until the VW catalog confirms the supersession.'
 },
@@ -17,7 +17,7 @@ title: 'Engine Air Filter — 2018 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-129-620-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-129-620-B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-129-620-B+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407109219332?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Volkswagen of America\'s own fluid/capacity chart names <b>5Q0-129-620-B</b> for the 2018 Tiguan 2.0L Turbo (DGUA). Scoped to 2018 only — later years are held until the VW catalog settles the 5Q0 vs 5QM number split.'
 },
@@ -27,7 +27,7 @@ title: 'Oil Filter (Cartridge) — 2019 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '06L-115-562-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '06L-115-562-B', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06L-115-562-B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198728432649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Genuine Volkswagen Audi', part: '06L-115-562-B', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/4a4q6Z' }
 ],
@@ -39,9 +39,9 @@ options: [
 { label: 'Built through April 28, 2018', oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/322267766691?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+HU+6013+z+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/363011858731?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'Early-build 2019 Tiguans take the <b>06K-115-562</b> cartridge — the same filter this site lists for the 2018 Tiguan. Most US 2019s were built after the split, so check the door-jamb date before ordering.' }
 ]
@@ -54,7 +54,7 @@ title: 'Oil Filter (Cartridge) — 2021 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '06L-115-562-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '06L-115-562-B', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06L-115-562-B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198728432649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Genuine Volkswagen Audi', part: '06L-115-562-B', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/4a4q6Z' }
 ],
@@ -66,7 +66,7 @@ title: 'Engine Air Filter — 2019 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-129-620-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-129-620-B', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-129-620-B+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407109219332?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Volkswagen of America\'s own fluid/capacity chart names <b>5Q0-129-620-B</b> for the 2019 Tiguan 2.0L Turbo. Scoped to 2019 only — the neighbouring years are held until their own VW charts are verified (the same number is verified separately for 2018, 2019 and 2021). <b>Do not substitute</b> the -C, -D or 5QM variants listed for other VW models.'
 },
@@ -76,7 +76,7 @@ title: 'Engine Air Filter — 2021 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-129-620-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-129-620-B', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-129-620-B+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407109219332?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Volkswagen of America\'s own fluid/capacity chart names <b>5Q0-129-620-B</b> for the 2021 Tiguan 2.0L Turbo. Scoped to 2021 only — the neighbouring years are held until their own VW charts are verified (the same number is verified separately for 2018, 2019 and 2021). <b>Do not substitute</b> the -C, -D or 5QM variants listed for other VW models.'
 },
@@ -85,8 +85,7 @@ partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Tiguan', y0: 2019, y1: 2
 title: 'Cabin Air Filter — 2019 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-644-A',
 rows: [
-{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-644-A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: '—', where: 'eBay', nolisting: true }
 ],
 qualifier: {
 question: 'Which cabin filter does your Tiguan have?',
@@ -96,7 +95,7 @@ options: [
 { label: 'Odor & allergen filter (electronic climate control)', oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-669',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-819-669', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-669+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/227588943947?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'The upgraded odor-and-allergen element. Volkswagen\'s 2021 Tiguan chart lists this same number as that car\'s only cabin filter.' },
 { label: 'Harmful-substance (charcoal) filter', oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-653',
@@ -115,7 +114,7 @@ title: 'Cabin Air Filter — 2021 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-669',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-819-669', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-669+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/227588943947?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Volkswagen of America\'s own fluid/capacity chart for the 2021 Tiguan lists a single cabin filter: <b>5Q0-819-669</b> (the number the 2019 chart calls the odor & allergen filter). Scoped to 2021 only — 2020 and 2022 are held until their own VW charts are verified.'
 },

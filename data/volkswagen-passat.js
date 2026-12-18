@@ -11,7 +11,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter&mkcid=1&mkr
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11784+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287406594890?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>06K-115-562</b> on every Passat chart (the 2016 chart\'s \'06K115408\' line is the housing-cap number block; the 2017 chart prints 562 for the identical engines). MANN HU 6013 z Amazon first, as on every 06K-115-562 entry. Oil: VW 502 00, 5W-40/5W-30, 5.5 L (5.7 qt). <b>Trap:</b> there is NO build-date split on this car — 06L-115-562-B is the Tiguan/DKFA number and does NOT belong here.'
 },
@@ -27,7 +27,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter&mkcid=1&mkr
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11784+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287406594890?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>06K-115-562</b>; the filter never changed on this car, only the oil spec did (2018: VW 502 00 5W-40/5W-30; 2019–2021: VW 508 00 0W-20). Capacity 5.7 L (6.0 qt). MANN HU 6013 z Amazon first. <b>Trap:</b> 06L-115-562-B — the post-split Tiguan number that aggregator sites claim for the Passat — appears on NO Passat chart; do not use it.'
 },
@@ -37,13 +37,13 @@ title: 'Engine Air Filter — 2016–2017 Volkswagen Passat (1.8T)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5C0-129-620',
 rows: [
 { brand: 'MANN-FILTER', part: 'C 35 154', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+35+154+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407410479404?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '5C0-129-620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=VW+5C0-129-620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA9711', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA9711+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49020', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49020+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407384786254?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — VW <b>5C0-129-620</b> (no suffix) from the Passat charts, with MANN C 35 154, FRAM CA9711 and WIX 49020 as the maker crosses for this exact number. <b>Traps:</b> the -B suffix element belongs to the 2.0T car, and the MQB numbers 5Q0-129-620-B / 5QM-129-620 (Tiguan/GTI/Jetta) do NOT fit this car.'
 },
@@ -56,10 +56,9 @@ rows: [
 url: 'https://www.amazon.com/dp/B00252GGM2?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '5C0-129-620-B', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=VW+5C0-129-620-B+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CA10057', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10057+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA10057', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: '49020', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49020+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407384786254?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — VW <b>5C0-129-620-B</b> from the Passat charts; MANN C 35 154/1 (the with-prefilter version of the same footprint) Amazon first, FRAM CA10057 cross. WIX sells one US number (49020) across both Passat air variants. <b>Traps:</b> the no-suffix element is the 1.8T car\'s, 1K0-129-620-B is the VR6 element, and the MQB 5Q0/5QM numbers do NOT fit.'
 },
@@ -73,9 +72,9 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=VW+1K0-819-644-B+cabin+air+filter&mkc
 { brand: 'MANN-FILTER', part: 'CUK 2939', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001DRNNKI?tag=redemptionm06-20' },
 { brand: 'MANN-FILTER', part: 'CU 2939', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+2939+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/153477368233?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24489', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24489+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487079615?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10373', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10373+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -87,11 +86,11 @@ options: [
 { label: 'Odor & allergen', oemBrand: 'Volkswagen (OEM)', oemPart: '1K1-819-669',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '1K1-819-669', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+1K1-819-669+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335323472595?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 2939', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001DRNNKI?tag=redemptionm06-20' },
 { brand: 'WIX', part: '24489', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24489+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487079615?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'The odor &amp; allergen grade — MANN CUK 2939 (activated carbon) and WIX 24489 cross this number in maker data.' },
 { label: 'Odor & harmful substance (charcoal)', oemBrand: 'Volkswagen (OEM)', oemPart: '1K1-819-653-B',
@@ -103,7 +102,7 @@ url: 'https://www.amazon.com/dp/B001DRNNKI?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CF10373', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10373+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24489', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24489+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487079615?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'The charcoal grade (the 2018 chart\'s JZW 819 653 B \'ECO\' line is a VW-economy variant of this same element, not a different filter).' }
 ]
@@ -116,9 +115,8 @@ title: 'Spark Plugs — 2016–2021 Volkswagen Passat (1.8T / 2.0T)',
 oemBrand: 'NGK (plug maker)', oemPart: 'SILFER8C7ES (94712)',
 rows: [
 { brand: 'NGK', part: '94712 (SILFER8C7ES)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94712+SILFER8C7ES+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Volkswagen (OEM)', part: '06K-905-601-G', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-905-601-G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/327426669854?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '06K-905-601-G', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 4, 40,000-mile / 4-year interval (VW\'s US schedules put the Passat in the 40k plug group — NOT the GTI\'s 80k). NGK\'s US fitment data names the Passat by year AND engine code (2016–17 CPKA/CPRA, 2018–19 DDSA, 2020 DDSB, 2021 DTDA) for <b>SILFER8C7ES</b> (stock 94712, formerly 91006), and NGK\'s OE data pairs it with VW 06K-905-601-G/M — confirm the boxed number by VIN. <b>Conflict on record:</b> the PLFER7A8EG family is documented for European-code GTIs and is claimed for this car by generic resellers, but no source names a US Passat engine code for it, so it is NOT published here. No gap is printed — no VW source for this car states one.'
 },

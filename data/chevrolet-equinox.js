@@ -165,11 +165,11 @@ rows: [
 { brand: "ACDelco", part: "PF64", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
 { brand: "ACDelco", part: "PF64", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> (GM 12706595) from the genuine 2024 Equinox manual Maintenance Replacement Parts table; the 2023 car carries the same LSD engine. <b>Traps:</b> FRAM PH10060 bypasses at a much lower pressure — never substitute; PF66 is the 3-cylinder filter with a different thread.'
 },
@@ -179,13 +179,13 @@ title: 'Engine Air Filter — 2023–2024 Chevrolet Equinox',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3240C (GM 84390002)',
 rows: [
 { brand: "ACDelco", part: "A3240C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3240C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366507331345?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84390002", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84390002+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267664906376?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA12260", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10771", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10771+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/125877184883?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3240C</b> (GM 84390002) from the genuine 2024 Equinox manual table. The old A3226C split ended in 2020 — do not list it for this car; FRAM CA12260 crosses both GM numbers, which is why it appears here.'
 },
@@ -199,7 +199,7 @@ url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. ACDelco <b>CF185</b> (GM 13508023) from the genuine 2024 Equinox manual table. <b>Trap:</b> CF184 / GM 13356914 is a related number in the same cross family — the manual spec for this car is CF185.'
 },
@@ -209,9 +209,9 @@ title: 'Spark Plugs — 2023–2024 Chevrolet Equinox (1.5L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: "NGK", part: "91970 (ILNAR8B7G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco", part: "41-156", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12683541", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -225,11 +225,11 @@ rows: [
 { brand: "ACDelco", part: "PF64", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
 { brand: "ACDelco", part: "PF64", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> carries over to the new generation: the genuine 2025/2026 manuals carry NO parts table, so this rests on the 2024 manual table for the same LSD engine plus maker applications naming the 2025–2026 Equinox (WIX lists the Equinox 2018–2026 for WL10290). <b>Traps:</b> PF66 and PF68 do NOT fit this car; FRAM PH10060 bypasses too low — never substitute.'
 },
@@ -239,13 +239,13 @@ title: 'Engine Air Filter — 2025–2026 Chevrolet Equinox (New Generation)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3240C (GM 84390002)',
 rows: [
 { brand: "ACDelco", part: "A3240C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3240C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366507331345?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84390002", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84390002+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267664906376?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA12260", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10771", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10771+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/125877184883?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3240C</b> (GM 84390002) carries over: listings name the Equinox through 2025 for A3240C and no change is documented for 2026 (the 2026 manual confirms the same LSD engine). There is NO A3226C split on this generation. <b>Note:</b> pages calling themselves the 2025 Equinox manual online are often the Equinox EV manual — a different vehicle.'
 },
@@ -259,7 +259,7 @@ url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. ACDelco <b>CF185</b> (GM 13508023) carries over — FRAM names the Equinox 2025 and 2026 for CF11966, the verified cross for this filter. <b>Trap:</b> CF184 / GM 13356914 is not this car\'s spec.'
 },
@@ -269,9 +269,9 @@ title: 'Spark Plugs — 2025–2026 Chevrolet Equinox (1.5L Turbo, New Generatio
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: "NGK", part: "91970 (ILNAR8B7G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco", part: "41-156", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12683541", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

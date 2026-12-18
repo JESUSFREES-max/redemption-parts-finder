@@ -30,7 +30,7 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-58010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-58010+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/840109821526?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -44,7 +44,7 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-58010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-58010+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/840109821526?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -58,7 +58,7 @@ rows: [
 { brand: "FRAM", part: "CF12157", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20" },
 { brand: "Toyota (OEM)", part: "87139-58010", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-58010+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/840109821526?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Toyota <b>87139-58010</b> charcoal element (premium replacement 87139-YZZ93) is the Sienna\'s headline number in Toyota\'s Fast Moving Parts Catalog (2021–); FRAM fitment names the Sienna 2021–2026 for CF12157. FRAM Amazon row first. <b>Traps:</b> Toyota lists NO pollen row for this van — do not copy the RAV4\'s 87139-0R030 across — and the old van\'s 87139-YZZ10 / CF10285 does NOT fit.'
 },
@@ -203,7 +203,7 @@ url: "https://www.amazon.com/dp/B007RW2WWS?tag=redemptionm06-20" },
 { brand: "EPAuto", part: "GP835", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DFS18F84?tag=redemptionm06-20" },
 { brand: "WIX", part: "49350", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49350+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077821?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Lexus <b>17801-38051</b> (factory number; service 17801-38050) verified for the GX 460 by name, with FRAM CA10835, EPAuto GP835 and WIX 49350 as the maker crosses naming the GX 460.'
 }
@@ -215,7 +215,7 @@ title: 'Oil Filter — 2022–2024 Subaru BRZ (2.4L FA24)',
 oemBrand: 'Subaru (OEM)', oemPart: '15208AA170',
 rows: [
 { brand: 'Subaru (OEM)', part: '15208AA170', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+15208AA170+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/285887762353?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57055', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/374839725567?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -227,7 +227,7 @@ title: 'Oil Filter — 2022–2024 Subaru WRX (2.4L FA24 Turbo)',
 oemBrand: 'Subaru (OEM)', oemPart: '15208AA170',
 rows: [
 { brand: 'Subaru (OEM)', part: '15208AA170', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+15208AA170+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/285887762353?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57055', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/374839725567?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

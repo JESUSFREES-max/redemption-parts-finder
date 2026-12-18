@@ -30,7 +30,7 @@ title: 'Engine Air Filter — 2019–2020 GMC Savana (4.3L V6)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
 rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -58,7 +58,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ACDelco', part: '41-114 (ONE plug — buy 6)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 { brand: "GM (OEM)", part: "12622441", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198350728619?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Iridium plug — ACDelco <b>41-114</b> is GM part number <b>12622441</b>, the same plug two ways, per the 2019 GMC Savana owner\'s manual (GMNA 12146167), read directly — its Maintenance Replacement Parts table. Set of 6. Factory gap 0.037–0.043 in, preset — do not re-gap.'
 },
@@ -68,7 +68,7 @@ title: 'Spark Plugs — 2019–2020 GMC Savana (6.0L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-110',
 rows: [
 { brand: "ACDelco", part: "41-110", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/201250880024?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Iridium plug, ACDelco <b>41-110</b> per the 2019 GMC Savana owner\'s manual (GMNA 12146167), read directly — its Maintenance Replacement Parts table. Set of 8. Factory gap 0.037–0.043 in, preset — do not re-gap. <b>Note:</b> the GM box number for this plug differs between the two manuals read (12680072 in the 2019 Savana manual, 12621258 in the 2020 Express manual) — the ACDelco 41-110 number is the same in both, so order by 41-110 and confirm the GM number by VIN if buying the GM box.'
 },
@@ -109,11 +109,11 @@ title: 'Engine Air Filter — 2021–2022 GMC Savana (4.3L V6)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
 rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The 2022 Savana owner’s manual, read directly, lists GM <b>84065602</b> / ACDelco <b>A3228C</b> for the 4.3L V6 (2021 corroborated — the 2021 manuals’ separate eight-screw 4.3L airbox procedure matches this split). <b>Trap:</b> the 6.6L V8 takes A3221C in these years — a different element in a different housing.'
 },
@@ -127,7 +127,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkr
 { brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The 2022 Savana owner’s manual, read directly, lists GM <b>84000015</b> / ACDelco <b>A3221C</b> for the 6.6L V8 — the one part carried over from the old 6.0L, whose six-screw housing the 6.6L kept for 2021–2022. <b>Trap:</b> from 2023 the 6.6L converges on A3228C — do not carry A3221C past 2022.'
 },
@@ -137,11 +137,11 @@ title: 'Engine Air Filter — 2023–2024 GMC Savana (4.3L V6 / 6.6L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
 rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84612001", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84612001+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'One element for BOTH engines — the 2023 and 2024 Savana owner’s manuals, read directly, print a single air-filter row: GM <b>84612001</b> / ACDelco <b>A3228C</b>, and the 2023 manual’s single six-screw procedure for both engines confirms the housings unified. <b>Trap:</b> do not back-apply this row to 2021–2022, when the 6.6L took A3221C.'
 },

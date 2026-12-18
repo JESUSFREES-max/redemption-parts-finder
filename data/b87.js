@@ -5,9 +5,9 @@ title: 'Spark Plugs — 2015–2016 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-537',
 rows: [
 { brand: 'Motorcraft', part: 'SP-537', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-537+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820214304747?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '95927 (ILTR6S8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+ILTR6S8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.027–0.031 in. Ford\'s 2015–2016 manuals list Motorcraft <b>SP-537</b> for the 2.0L; NGK\'s catalog lists its Laser Iridium ILTR6S8 (stock 95927) for this application. Later Edges take SP-550 / SP-594 — see those entries.'
 },
@@ -17,7 +17,7 @@ title: 'Spark Plugs — 2015–2019 Ford Mustang (2.3L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-537',
 rows: [
 { brand: 'Motorcraft', part: 'SP-537', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-537+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820214304747?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.028–0.031 in (the 2015 manual prints 0.027–0.031). The Ford Mustang manuals list Motorcraft <b>SP-537</b> for the 2.3L EcoBoost in 2015, 2017 and 2019. From 2020 the plug changed to SP-550 — see that entry.'
 }
@@ -29,13 +29,13 @@ title: 'Cabin Air Filter — 2017–2022 Hyundai Ioniq Hybrid',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-G2000',
 rows: [
 { brand: 'Hyundai (OEM)', part: '97133-G2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-G2000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267216639658?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP2064', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP2064+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/128235334532?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 24 004', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+24+004+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10889', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10889+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/187148547741?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Hyundai <b>97133-G2000</b> — WIX\'s catalog data lists this OE number for the Ioniq against their WP2064, and Bosch\'s catalog cross pairs it with the MANN and FRAM rows shown. <b>Warning:</b> 97133-F2100 / F2200 is a different, later housing (Tucson/Kona) that some listings merge in — it does not fit the 2017–2022 Ioniq.'
 },

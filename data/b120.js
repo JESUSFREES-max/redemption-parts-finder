@@ -5,7 +5,7 @@ title: 'Engine Air Filter — 2019–2024 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912A',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/376248616278?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s manual tables (2019, 2020 and 2024 read directly) list Motorcraft <b>FA-1912A</b> for the 2.0L. No aftermarket number is verified from a maker catalog yet, so only the genuine row is shown. (The 2017–2018 table is still being verified — text us at 360-772-8205 for those years.)'
 },
@@ -15,7 +15,7 @@ title: 'Engine Air Filter — 2019–2020 Ford Fusion (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912A',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/376248616278?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FA-1912A</b> for the 1.5L EcoBoost. The 2017–2018 cars take FA-1912 with no \'A\' — see that entry. No aftermarket number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -25,7 +25,7 @@ title: 'Engine Air Filter — 2019–2020 Ford Fusion (2.5L)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912A',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/376248616278?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FA-1912A</b> for the 2.5L. The 2018 car takes FA-1912 with no \'A\' — see that entry. No aftermarket number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -35,7 +35,7 @@ title: 'Engine Air Filter — 2019–2020 Ford Fusion (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912A',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/376248616278?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FA-1912A</b> for the 2.0L EcoBoost (Ford\'s own online manual table agrees). No aftermarket number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -67,7 +67,7 @@ title: 'Spark Plugs — 2017–2020 Hyundai Elantra (2.0L)',
 oemBrand: 'Hyundai (OEM)', oemPart: 'OEM number not yet verified',
 rows: [
 { brand: 'NGK', part: 'ILZKR8C8G', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+ILZKR8C8G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377601950595?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'SXU22HCR11S', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+SXU22HCR11S+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -79,7 +79,7 @@ title: 'Spark Plugs — 2019–2024 Kia Forte (2.0L)',
 oemBrand: 'Kia (OEM)', oemPart: 'OEM number not yet verified',
 rows: [
 { brand: 'NGK', part: 'ILZKR8C8G', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+ILZKR8C8G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377601950595?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'SXU22HCR11S', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+SXU22HCR11S+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

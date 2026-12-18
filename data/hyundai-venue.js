@@ -7,11 +7,11 @@ rows: [
 { brand: 'ECOGARD', part: 'S11830', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '26350-2M000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800907510409?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10473', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12782', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH12782+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920083614097?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit (element + O-ring + drain plug) — Hyundai <b>26350-2M000</b>. ECOGARD\'s own article names the Venue for its S11830 cross of this number, and WIX application data names the Venue 1.6L for WL10473 in every year 2020–2025. ECOGARD leads on price and shipping — the same first pick as this cartridge\'s Sonata/K5 entries. Install note: drain the housing cap first (the cap plug twists 90° to lock and is cotter-pinned). Oil: 0W-20, 4.02 qt. <b>Major trap:</b> the spin-on 26300-35505 does NOT fit — the Venue has no spin-on filter at all; 26350-2S000 (2.5L cars) is a different element.'
 },
@@ -25,7 +25,7 @@ url: 'https://www.amazon.com/dp/B08H8G5NR1?tag=redemptionm06-20' },
 { brand: 'ECOGARD', part: 'XA11891', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XA11891+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Hyundai (OEM)', part: '28113-K2100', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-K2100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267800119369?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5103', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=K%26N+33-5103+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -38,10 +38,9 @@ oemBrand: 'Hyundai (OEM)', oemPart: '97133-D1000',
 rows: [
 { brand: 'ECOGARD', part: 'XC10490', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01N7K57CS?tag=redemptionm06-20' },
-{ brand: 'FRAM', part: 'CF12160', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12160+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12160', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Hyundai (OEM)', part: '97133-D1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-D1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/168300100748?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-D1000</b>, the Venue\'s own number for this element. ECOGARD\'s own listing names the Venue 2020–2025 for XC10490 and states it replaces this OE number — that row leads. <b>Traps:</b> 97133-L1000 is a different, later filter (Sonata/K5) — listings that bundle the two numbers together are mixing filters. No WIX row: three different WIX numbers circulate for this element and no WIX catalog source settles one for the Venue, so that row is held. Spark plugs for this car are not published yet — no primary source names the Venue\'s plug, and retailer claims conflict, so plugs are held rather than guessed.'
 },

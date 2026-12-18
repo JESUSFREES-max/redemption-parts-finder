@@ -9,7 +9,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MAHLE', part: 'OX 1349', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MAHLE+OX+1349+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406969098646?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Hyundai <b>26350-2S000</b> (current kit 26350-2S001) for BOTH 2.5L engines; ECOGARD\'s own maker article names its S11914 as the direct replacement for this number on the 2021–2022 Santa Fe 2.5L. <b>Complete change:</b> the 2019–2020 car\'s spin-on 26300-35505 does NOT fit this generation. Oil differs by engine: 2.5L NA 0W-20, 2.5L Turbo 0W-30.'
 },
@@ -23,7 +23,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MAHLE', part: 'OX 1349', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MAHLE+OX+1349+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406969098646?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Kia <b>26350-2S000</b> (current kit 26350-2S001) for BOTH 2.5L engines, verified FOR THE MQ4 SORENTO by name in ECOGARD\'s maker article (its S11914 names the 2021–2022 Sorento 2.5L). <b>Traps:</b> the old Sorento\'s spin-on 26300-35505 and the 3.3L kits (26320-3CAA0 / 26320-3CKB0) do NOT fit this car. Oil: 2.5L NA 0W-20, 2.5L Turbo 0W-30, 6.1 qt.'
 },
@@ -36,7 +36,7 @@ rows: [
 url: 'https://www.amazon.com/dp/B0DH32KFYG?tag=redemptionm06-20' },
 { brand: 'ECOGARD', part: 'S11914', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: 'WL10514', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10514+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364068189156?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'CARTRIDGE service kit (element + cap drain plug + O-ring + washer) — Hyundai <b>26350-2S000</b>, superseded by <b>26350-2S001</b> (the kit you receive today will likely say 2S001), verified for the Sonata 2.5L in Hyundai dealer data and ECOGARD\'s maker article naming this car. <b>Warnings:</b> the old Hyundai spin-on 26300-35505 does NOT fit this generation, and the 1.6L Turbo takes a different cartridge (26350-2M000).'
@@ -50,7 +50,7 @@ rows: [
 url: 'https://www.amazon.com/dp/B0DH32KFYG?tag=redemptionm06-20' },
 { brand: 'ECOGARD', part: 'S11914', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: 'WL10514', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10514+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364068189156?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'CARTRIDGE service kit (element + cap drain plug + O-ring + washer) — Kia <b>26350-2S000</b>, superseded by <b>26350-2S001</b>, verified FOR THE K5 by name in ECOGARD\'s maker article. <b>Note:</b> in the US the 2021–2024 K5 2.5 is ONLY the 2.5T GT — there is no 2.5L NA K5 in these years. <b>Warnings:</b> the old Kia spin-on 26300-35505 does NOT fit, and the 1.6L Turbo takes a different cartridge (26350-2M000).'
@@ -64,7 +64,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: "WIX", part: "WL10514", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10514+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/364068189156?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Hyundai <b>26350-2S000</b> (current kit may say 26350-2S001), verified FOR THE TUCSON 2.5L in ECOGARD\'s maker article and Purolator application data. <b>Traps:</b> the old Tucson\'s spin-on 26300-35505 does NOT fit this generation, and the Hybrid takes a different cartridge — see its own entry.'
 },
@@ -78,7 +78,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: "MAHLE", part: "OX 1349", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=MAHLE+OX+1349+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406969098646?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Hyundai <b>26350-2S000</b> (current kit 26350-2S001) for BOTH 2.5L engines on the redesigned MX5 Santa Fe; WIX / Premium Guard application data for this filter family names the Santa Fe 2.5L through 2026, including the 2024 car. <b>Traps:</b> the Hybrid takes a different cartridge — see its own entry — and no Santa Fe spin-on fits this generation. Oil differs by engine: 2.5L NA 0W-20, 2.5L Turbo 0W-30.'
 },
@@ -113,8 +113,7 @@ partId: 'cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2024, y
 title: 'Cabin Air Filter — 2024 Ford F-250/F-350 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-119',
 rows: [
-{ brand: "Motorcraft", part: "FP-119", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-119+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "Motorcraft", part: "FP-119", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. The 2024 Super Duty manual lists Motorcraft <b>FP-119</b> for every engine — the second cabin change in two years (FP-79 to 2022, FP-92 for 2023, FP-119 for 2024). Do not order FP-92 for a 2024 truck. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -123,8 +122,7 @@ partId: 'cabin-air-filter', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y
 title: 'Cabin Air Filter — 2024 Ford F-350 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-119',
 rows: [
-{ brand: "Motorcraft", part: "FP-119", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-119+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "Motorcraft", part: "FP-119", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. The 2024 Super Duty manual lists Motorcraft <b>FP-119</b> for every engine — the second cabin change in two years (FP-79 to 2022, FP-92 for 2023, FP-119 for 2024). Do not order FP-92 for a 2024 truck. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -133,8 +131,7 @@ partId: 'cabin-air-filter', make: 'Ford', model: 'F-450 Super Duty', y0: 2024, y
 title: 'Cabin Air Filter — 2024 Ford F-450 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-119',
 rows: [
-{ brand: "Motorcraft", part: "FP-119", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-119+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "Motorcraft", part: "FP-119", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. The 2024 Super Duty manual lists Motorcraft <b>FP-119</b> for every engine, and the manual covers the F-450 by name with no model exception. Do not order FP-92 for a 2024 truck. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -143,8 +140,7 @@ partId: 'cabin-air-filter', make: 'Ford', model: 'F-550 Super Duty', y0: 2024, y
 title: 'Cabin Air Filter — 2024 Ford F-550 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-119',
 rows: [
-{ brand: "Motorcraft", part: "FP-119", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-119+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "Motorcraft", part: "FP-119", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. The 2024 Super Duty manual lists Motorcraft <b>FP-119</b> for every engine, and the manual covers the F-550 by name with no model exception. Do not order FP-92 for a 2024 truck. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 }

@@ -175,9 +175,9 @@ url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10050', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01KHL0LU0?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-2062-A (FT4Z-6731-A)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2062-A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358793422361?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11955', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11955+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137775413737?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element on top of the engine (not a spin-on). Ford’s owner’s-manual Motorcraft tables list <b>FL-2062</b> for the 2.7L EcoBoost in 2015, 2018 and 2020; Ford now sells it as <b>FL-2062-A</b> (Ford FT4Z-6731-A). <b>Do NOT use FL-500-S</b> — that spin-on fits the 3.5L/5.0L/3.3L trucks, not the 2.7L.'
 },
@@ -189,11 +189,11 @@ rows: [
 { brand: 'Motorcraft', part: 'FA-1883', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FA-1883', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1883+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10262', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49883', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49883+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873004534?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Ford’s manuals list <b>FA-1883</b> (Ford 7C3Z-9601-A) for every 2015–2020 F-150 engine, the 2.7L included — the same filter verified for the 5.0L and 3.5L trucks in this catalog.'
 },
@@ -203,11 +203,11 @@ title: 'Cabin Air Filter — 2015–2020 Ford F-150 (2.7L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: 'Motorcraft', part: 'FP-92 (KL3Z-19N619-AA)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10266', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12150', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford’s manuals for these years list <b>FP-79</b>; Ford now services the same filter as <b>FP-92</b> (KL3Z-19N619-AA) — order FP-92. WIX WP10266 is the particulate version; WP10653 is the carbon version.'
 },
@@ -241,9 +241,9 @@ rows: [
 { brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
 { brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355123?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57502', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57502+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077229?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH10575', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/407351619008?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -257,7 +257,7 @@ rows: [
 { brand: 'Ford (Motorcraft)', part: 'FA-1883', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
 { brand: 'Ford (Motorcraft)', part: 'FA-1883', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1883+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Ford’s manuals list <b>FA-1883</b> for every gasoline F-150 engine of these years, the 3.3L included — the same filter verified for the 5.0L and EcoBoost trucks.'
 },
@@ -267,7 +267,7 @@ title: 'Cabin Air Filter — 2018–2020 Ford F-150 (3.3L V6)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
 rows: [
 { brand: 'Motorcraft', part: 'FP-79', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/264066728444?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Ford’s manuals list <b>FP-79</b> as the cabin filter for these F-150 years across engines — the same filter verified for the 5.0L trucks. (2021+ trucks take FP-92 — see the 2.7L EcoBoost entry’s note.)'
 },
@@ -287,7 +287,7 @@ title: 'Oil Filter (Cartridge) — 2018–2021 Ford F-150 (3.0L Power Stroke Die
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-2081',
 rows: [
 { brand: 'Motorcraft', part: 'FL-2081', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2081+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820427354944?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge filter (Ford JL3Z-6731-A). Ford\'s owner\'s-manual Motorcraft tables list <b>FL-2081</b> for the 3.0L diesel in every year 2018–2021. Oil: SAE 5W-30 FA-4 (WSS-M2C214-B1), 6.5 qt with filter. <b>Traps:</b> FL-2051/FL-2124-S are the 6.7L Super Duty diesel filter, FL-2062 is the 2.7L EcoBoost cartridge, and FL-500-S fits the gas engines only — none of them fit this truck.'
 },
@@ -299,7 +299,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FA-1883', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FA-1883', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1883+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10262', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -311,7 +311,7 @@ title: 'Cabin Air Filter — 2018–2021 Ford F-150 (3.0L Power Stroke Diesel)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
 rows: [
 { brand: 'Motorcraft', part: 'FP-79', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/264066728444?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'COCOAUTO (Engine + Cabin Filter Kit)', part: 'FP-79', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D8JLT2YP?tag=redemptionm06-20' }
 ],
@@ -323,7 +323,7 @@ title: 'Fuel Filter Kit — 2018–2021 Ford F-150 (3.0L Power Stroke Diesel)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FD-4627',
 rows: [
 { brand: 'Motorcraft', part: 'FD-4627', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FD-4627+fuel+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/307310633465?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Kit (Ford JL3Z-9N184-A) — it includes <b>both</b> fuel filters: the engine-mounted primary and the frame-mounted secondary. Ford\'s owner\'s-manual Motorcraft tables list <b>FD-4627</b> for the 3.0L diesel in every year 2018–2021. <b>Traps:</b> FD-4615 and FD-4625 are 6.7L Super Duty kits, and FD-4629 is a different single-filter listing — do not substitute them.'
 },

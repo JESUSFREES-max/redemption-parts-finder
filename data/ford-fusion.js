@@ -7,7 +7,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-910S', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-910S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/185618622921?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Ford\'s Fusion owner\'s manuals (2017, 2018, 2019 and 2020 read directly) list Motorcraft <b>FL-910S</b> for the 1.5L EcoBoost in every year. <b>Do NOT use FL-500S</b> — web guides list it for this car, but no Fusion manual does. The Hybrid/Energi cars are not covered here.'
 },
@@ -27,7 +27,7 @@ title: 'Engine Air Filter — 2019–2020 Ford Fusion (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912A',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/376248616278?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FA-1912A</b> for the 1.5L EcoBoost. The 2017–2018 cars take FA-1912 with no \'A\' — see that entry. No aftermarket number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -47,7 +47,7 @@ title: 'Cabin Air Filter — 2019–2020 Ford Fusion (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71A',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/358436302170?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FP-71A</b> for the 1.5L EcoBoost. The 2017–2018 cars take FP-71 with no \'A\' — see that entry. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -57,7 +57,7 @@ title: 'Spark Plugs — 2017–2020 Ford Fusion (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-539',
 rows: [
 { brand: 'Motorcraft', part: 'SP-539', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-539+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/266175762804?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.025–0.029 in. Ford\'s Fusion manuals list Motorcraft <b>SP-539</b> for the 1.5L EcoBoost in all four years (2017–2020). The 2.5L takes SP-530 and the 2.0L EcoBoost takes SP-550 — do not mix them. No maker-catalog equivalent is verified yet, so only the genuine row is shown.'
 },
@@ -69,7 +69,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-910S', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-910S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/185618622921?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Ford\'s Fusion manuals (2018, 2019 and 2020 read directly) list Motorcraft <b>FL-910S</b> for the 2.5L — the same filter as the EcoBoost cars. <b>Do NOT use FL-500S</b> — web guides list it for this car, but no Fusion manual does. The 2017 2.5L table is still being verified — text us at 360-772-8205 for that year. Hybrid cars are not covered here (the Hybrid\'s air filter is a different number).'
 },
@@ -89,7 +89,7 @@ title: 'Engine Air Filter — 2019–2020 Ford Fusion (2.5L)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912A',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/376248616278?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FA-1912A</b> for the 2.5L. The 2018 car takes FA-1912 with no \'A\' — see that entry. No aftermarket number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -109,7 +109,7 @@ title: 'Cabin Air Filter — 2019–2020 Ford Fusion (2.5L)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71A',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/358436302170?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FP-71A</b> for the 2.5L. The 2018 car takes FP-71 with no \'A\' — see that entry. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -119,7 +119,7 @@ title: 'Spark Plugs — 2018–2020 Ford Fusion (2.5L)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-530',
 rows: [
 { brand: 'Motorcraft', part: 'SP-530', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-530+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407351963189?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-530', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B009TKP5AW?tag=redemptionm06-20' }
 ],
@@ -133,7 +133,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-910S', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-910S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/185618622921?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FL-910S</b> for the 2.0L EcoBoost — the same filter as the 1.5L and 2.5L cars. <b>Do NOT use FL-500S</b> (a web-guide claim no Fusion manual supports). The 2017–2018 2.0L table is still being verified — text us at 360-772-8205 for those years. The 2.7L Sport takes a different filter (FL-2062).'
 },
@@ -143,7 +143,7 @@ title: 'Engine Air Filter — 2019–2020 Ford Fusion (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912A',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/376248616278?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FA-1912A</b> for the 2.0L EcoBoost (Ford\'s own online manual table agrees). No aftermarket number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -153,7 +153,7 @@ title: 'Cabin Air Filter — 2019–2020 Ford Fusion (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71A',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/358436302170?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FP-71A</b> for the 2.0L EcoBoost. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -163,7 +163,7 @@ title: 'Spark Plugs — 2019–2020 Ford Fusion (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-550',
 rows: [
 { brand: 'Motorcraft', part: 'SP-550', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-550+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137808367744?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.027–0.031 in. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>SP-550</b> for the 2.0L EcoBoost; Ford\'s current <b>SP-550X</b> listing is the same plug in current packaging. The 1.5L takes SP-539 and the 2.5L takes SP-530 — do not mix them.'
 },

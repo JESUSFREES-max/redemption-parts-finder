@@ -17,9 +17,9 @@ title: 'Spark Plugs — 2014–2018 Mazda Mazda3 (2.0L / 2.5L SkyActiv)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110',
 rows: [
 { brand: 'NGK', part: '94124 (ILKAR7L11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PE5R-18-110', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/323957030462?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.044 in. Mazda\'s owner\'s manual names the genuine plug <b>PE5R-18-110</b> (or PE5S-18-110) for both SkyActiv engines; NGK\'s catalog crosses its ILKAR7L11 (stock 94124) to both numbers — the same plug this catalog verifies for the CX-5. Do not substitute the earlier Mazda3 plugs.'
 },
@@ -29,9 +29,9 @@ title: 'Spark Plugs — 2014–2018 Mazda Mazda6 (2.5L SkyActiv-G, Non-Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110',
 rows: [
 { brand: 'NGK', part: '94124 (ILKAR7L11)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PE5R-18-110', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/323957030462?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Set of 4, iridium, gap ~0.044 in. Mazda’s own owner manuals specify <b>PE5R-18-110 or PE5S-18-110</b> for the SkyActiv-G 2.5 and explicitly separate it from the 2.5T plug (PY8V-18-110); NGK’s cross data ties its ILKAR7L11 (94124) to both genuine numbers. <b>Turbo (2018 2.5T) cars take PY8V-18-110 — not this plug.</b>'
 },
@@ -41,9 +41,9 @@ title: 'Spark Plugs — 2020–2022 Mazda CX-30 (2.5L Non-Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110',
 rows: [
 { brand: 'NGK', part: '94124 (ILKAR7L11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PE5R-18-110', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/323957030462?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, pre-gapped 0.044 in — do not adjust. Mazda USA\'s CX-30 manuals specify <b>PE5R-18-110</b> (or PE5S-18-110) for the 2.5L; NGK\'s ILKAR7L11 (94124) is the plug-maker equivalent for this plug family. <b>2023–2024 owners:</b> see the separate 2023–24 entry — cars with cylinder deactivation take a different plug.'
 },
@@ -53,9 +53,9 @@ title: 'Spark Plugs — 2023–2024 Mazda CX-50 (2.5L Non-Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110',
 rows: [
 { brand: 'NGK', part: '94124 (ILKAR7L11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PE5R-18-110', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/323957030462?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, pre-gapped 0.044 in — do not adjust. Mazda USA\'s 2023 and 2024 CX-50 manuals specify <b>PE5R-18-110</b> (or PE5S-18-110) for the 2.5L with NO cylinder-deactivation split in these years; NGK\'s ILKAR7L11 (94124) is the plug-maker equivalent. <b>Traps:</b> the 2025 CX-50 changes to P5SP-18-110 — do not back-apply it here — and the 2.5T takes PY8V-18-110.'
 },

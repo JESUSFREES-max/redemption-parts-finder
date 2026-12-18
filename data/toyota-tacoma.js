@@ -74,7 +74,7 @@ rows: [
 { brand: "Toyota (OEM)", part: "90915-YZZN1", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DVV74BZR?tag=redemptionm06-20" },
 { brand: "WIX", part: "WL10332", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH4967", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0007D5DZC?tag=redemptionm06-20" }
 ],
@@ -88,7 +88,7 @@ rows: [
 { brand: "NGK", part: "DILZKAR8E7H", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-A1008", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-A1008+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.027 in (0.7 mm) preset — do not adjust; 40,000-mile interval. Toyota <b>90919-A1008</b> = NGK DILZKAR8E7H, named in the Tacoma owner\'s manual and Toyota\'s Fast Moving Parts Catalog for the T24A engine (both powertrains). There is no DENSO plug for this engine — the OE supplier is NGK. <b>Trap:</b> 90919-01303 circulates for this truck on reseller pages only — it is not the FMPC number.'
 },
@@ -100,7 +100,7 @@ rows: [
 { brand: "FRAM", part: "CA10755", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10755+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "49430", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49430+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/363641470700?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Purolator", part: "A36116", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Purolator+A36116+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -113,10 +113,8 @@ oemBrand: 'Toyota (OEM)', oemPart: 'CF12964 family (Toyota OE number pending VIN
 rows: [
 { brand: "FRAM", part: "CF12964", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12964+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: "WIX", part: "WP10652", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10652+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: "Premium Guard", part: "PC99474X", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Premium+Guard+PC99474X+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "WIX", part: "WP10652", price: '—', where: 'eBay', nolisting: true },
+{ brand: "Premium Guard", part: "PC99474X", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box, inside a removable case. Maker fitment for the 2024–2026 Tacoma is consistent across FRAM, WIX and Premium Guard. <b>Honest note:</b> Toyota\'s OE number is unresolved between an element number and a kit number, so the verified maker rows carry this entry until a VIN check lands. <b>Trap:</b> the old truck\'s 87139-YZZ09 / CF10374 does not carry over.'
 },

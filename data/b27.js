@@ -9,9 +9,9 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=VW+1K0-819-644-B+cabin+air+filter&mkc
 { brand: 'MANN-FILTER', part: 'CUK 2939', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001DRNNKI?tag=redemptionm06-20' },
 { brand: 'MANN-FILTER', part: 'CU 2939', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+2939+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/153477368233?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24489', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24489+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487079615?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10373', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10373+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -23,11 +23,11 @@ options: [
 { label: 'Odor & allergen', oemBrand: 'Volkswagen (OEM)', oemPart: '1K1-819-669',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '1K1-819-669', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+1K1-819-669+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335323472595?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 2939', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001DRNNKI?tag=redemptionm06-20' },
 { brand: 'WIX', part: '24489', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24489+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487079615?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'The odor &amp; allergen grade — MANN CUK 2939 (activated carbon) and WIX 24489 cross this number in maker data.' },
 { label: 'Odor & harmful substance (charcoal)', oemBrand: 'Volkswagen (OEM)', oemPart: '1K1-819-653-B',
@@ -39,7 +39,7 @@ url: 'https://www.amazon.com/dp/B001DRNNKI?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CF10373', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10373+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24489', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24489+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487079615?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'The charcoal grade (the 2018 chart\'s JZW 819 653 B \'ECO\' line is a VW-economy variant of this same element, not a different filter).' }
 ]

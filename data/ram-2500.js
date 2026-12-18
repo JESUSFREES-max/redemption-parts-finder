@@ -9,7 +9,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+MO-339+04892339AA+oil+filter&mk
 { brand: 'WIX', part: '57060', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH10060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920196973245?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Mopar <b>MO-339</b> (04892339AA, current suffix 4892339BE), verified for the 2500 6.4L by name in maker lookup data (WIX 57060 is its cross; the FRAM row is interchange-grade). Oil: 0W-40 full synthetic MS-A0921, 7.0 qt. <b>Traps:</b> MO-899 is the SRT car 6.4L filter, the Pentastar cartridge does not fit this truck, and 5083285AA is the Cummins diesel filter.'
 },
@@ -19,13 +19,13 @@ title: 'Engine Air Filter — 2019–2024 Ram 2500 (6.4L Hemi V8)',
 oemBrand: 'Mopar (OEM)', oemPart: '68517554AA',
 rows: [
 { brand: 'Mopar (OEM)', part: '68517554AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68517554AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/920232259146?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '46930', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+46930+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/325522375941?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10261', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10261+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/206743387539?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5005', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K+N+33-5005+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/277274282073?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Mopar <b>68517554AA</b> (superseding 53034051AB), with WIX 46930 and FRAM CA10261 as the maker crosses naming the 2500 6.4L. This HD air box is genuinely shared with the 6.7L Cummins — the one diesel-shared part on this truck. <b>Trap:</b> the Ram 1500 filter (68441763AA / WIX 42725) is a different air box and does NOT fit.'
 },
@@ -35,13 +35,13 @@ title: 'Cabin Air Filter — 2019–2024 Ram 2500',
 oemBrand: 'Mopar (OEM)', oemPart: '68406048AA',
 rows: [
 { brand: 'Mopar (OEM)', part: '68406048AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68406048AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/133438797435?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: '68318365AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68318365AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/133380643138?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11671', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11671+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/188004766146?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24579', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24579+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407312651376?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Mopar <b>68406048AA</b> is the activated-carbon version of this element; <b>68318365AA</b> is the particle version of the same element — both verified for the Ram 2500 6.4L by name, with FRAM CF11671 and WIX 24579 as the maker crosses.'
 },
@@ -51,13 +51,13 @@ title: 'Spark Plugs — 2019–2024 Ram 2500 (6.4L Hemi V8)',
 oemBrand: 'Mopar (OEM)', oemPart: 'SP138239AC',
 rows: [
 { brand: 'Mopar (OEM)', part: 'SP138239AC', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP138239AC+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/168882896163?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '4469 (LFR5AIX-11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+4469+LFR5AIX-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/297467430347?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'ILFR5T11', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+ILFR5T11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/125877379797?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Champion', part: '9055 (REC12WMPB5)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9055+REC12WMPB5+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/236489341886?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: '16 plugs — two per cylinder — gap 0.044 in, 100,000-mile interval. Mopar <b>SP138239AC</b> is verified by name for the 2500 6.4L through 2022, with Ram dealer schedule pages carrying the same number for the unchanged 2025–26 HD 6.4L. NGK 4469 and Champion 9055 are verified for this truck by name (check the Champion gap against the 0.044 spec). <b>Trap:</b> SP143877AB / NGK 92145 is the 5.7L Ram 1500 plug — bundle listings blur the two engines, but it is a different plug. Copper plugs cannot meet the 100k interval.'
 },

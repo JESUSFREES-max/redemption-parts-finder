@@ -5,7 +5,7 @@ title: 'Oil Filter — 2022–2024 Subaru BRZ (2.4L FA24)',
 oemBrand: 'Subaru (OEM)', oemPart: '15208AA170',
 rows: [
 { brand: 'Subaru (OEM)', part: '15208AA170', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+15208AA170+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/285887762353?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57055', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/374839725567?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -17,11 +17,11 @@ title: 'Engine Air Filter — 2022–2024 Subaru BRZ (2.4L FA24)',
 oemBrand: 'Subaru (OEM)', oemPart: '16546AA170',
 rows: [
 { brand: 'Subaru (OEM)', part: '16546AA170', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+16546AA170+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/327335628709?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10807', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10807+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480624686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12289', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12289+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/297987645193?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Subaru <b>16546AA170</b> (K&N\'s maker catalog names this OE number for the BRZ; WIX fit data names the 2022–2025 BRZ for WA10807). <b>Traps:</b> 16546AA16A is the Outback/Forester/Ascent element — NOT the BRZ — and 15208AA170 is this car\'s OIL filter, not its air filter.'
 },
@@ -32,8 +32,7 @@ oemBrand: 'Subaru (OEM)', oemPart: '72880AJ010',
 rows: [
 { brand: 'Subaru (OEM)', part: '72880AJ010', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880AJ010+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF10549', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10549+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10549', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: '24212', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24212+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 1827', price: 'See today\'s price', where: 'eBay',
@@ -47,7 +46,7 @@ title: 'Spark Plugs — 2022–2024 Subaru BRZ (2.4L FA24)',
 oemBrand: 'Subaru (OEM)', oemPart: '22401AA801',
 rows: [
 { brand: 'DENSO', part: 'ZXE27HBR8', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ZXE27HBR8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/327408102424?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'VXEBH27', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VXEBH27+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Subaru (OEM)', part: '22401AA801', price: 'See today\'s price', where: 'eBay',

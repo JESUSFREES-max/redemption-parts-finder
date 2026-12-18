@@ -5,7 +5,7 @@ title: 'Spark Plugs — 2025 Mazda CX-70 (3.3L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'H302-18-110',
 rows: [
 { brand: "Mazda (OEM)", part: "H302-18-110", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+H302-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/800444540062?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium — replace at 40,000 miles on this engine. Mazda\'s CX-70 owner\'s manual specifies the Mazda Genuine plug pair <b>H301-18-110 or H302-18-110</b> for the 3.3L e-SKYACTIV G; H302-18-110 is the headline number. Genuine-only for now: no NGK or DENSO maker cross is verified yet. <b>Trap:</b> PE5R-18-110-A is the PHEV four-cylinder\'s plug — see its own entry.'
 },
@@ -15,7 +15,7 @@ title: 'Spark Plugs — 2025 Mazda CX-70 (2.5L PHEV)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110-A',
 rows: [
 { brand: "NGK", part: "94124 (ILKAR7L11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Mazda (OEM)", part: "PE5R-18-110-A", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

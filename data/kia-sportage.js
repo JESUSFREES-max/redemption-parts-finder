@@ -35,11 +35,10 @@ title: 'Cabin Air Filter — 2017–2022 Kia Sportage',
 oemBrand: 'Kia (OEM)', oemPart: '97133-D3000',
 rows: [
 { brand: 'Kia (OEM)', part: '97133-D3000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-D3000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF12160', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12160+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/266003659101?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12160', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MANN-FILTER', part: 'CU 23 019', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+23+019+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/206277721781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Maker cross groups (MANN, FRAM, Hengst) group Kia <b>97133-D3000</b> with 97133-D1000 / D3200 for this one filter — the Sportage catalog number is D3000.'
 },
@@ -49,7 +48,7 @@ title: 'Spark Plugs — 2017–2022 Kia Sportage (2.4L only)',
 oemBrand: 'Kia (OEM)', oemPart: '18849-11070',
 rows: [
 { brand: 'NGK', part: '92315 (SILZKR7E11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+92315+SILZKR7E11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298679663853?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Kia (OEM)', part: '18849-11070', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+18849-11070+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -61,7 +60,7 @@ title: 'Spark Plugs — 2017–2018 Kia Sportage (2.0L Turbo only)',
 oemBrand: 'Kia (OEM)', oemPart: '18857-09085',
 rows: [
 { brand: 'Kia (OEM)', part: '18857-09085', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+18857-09085+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/117178198489?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'SILZKR8H9G', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+SILZKR8H9G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

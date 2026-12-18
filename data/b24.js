@@ -22,14 +22,13 @@ oemBrand: 'Honda (OEM)', oemPart: '80292-TF0-G01',
 rows: [
 { brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
-{ brand: 'Honda (OEM)', part: '80292-TF0-G01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+80292-TF0-G01+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Honda (OEM)', part: '80292-TF0-G01', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Honda (OEM)', part: '80291-TF3-E01', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/407153964672?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
 { brand: 'WIX', part: '49101', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49101+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'EPAuto', part: 'CP182', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B074BHR574?tag=redemptionm06-20' }
 ],
@@ -43,7 +42,7 @@ title: 'Cabin Air Filter — 2019–2024 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71A',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/358436302170?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s manual tables list Motorcraft <b>FP-71A</b> (Ford DG9Z-19N619-AA) for the 2019+ Edge; 2020+ cars also list the FP-80 odor-control version of the same filter. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -53,7 +52,7 @@ title: 'Cabin Air Filter — 2019–2020 Ford Fusion (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71A',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/358436302170?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FP-71A</b> for the 1.5L EcoBoost. The 2017–2018 cars take FP-71 with no \'A\' — see that entry. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -63,7 +62,7 @@ title: 'Cabin Air Filter — 2019–2020 Ford Fusion (2.5L)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71A',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/358436302170?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FP-71A</b> for the 2.5L. The 2018 car takes FP-71 with no \'A\' — see that entry. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -73,7 +72,7 @@ title: 'Cabin Air Filter — 2019–2020 Ford Fusion (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71A',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/358436302170?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FP-71A</b> for the 2.0L EcoBoost. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 },

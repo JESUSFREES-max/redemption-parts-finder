@@ -38,7 +38,7 @@ url: 'https://www.amazon.com/dp/B000C9WL6A?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/358451154034?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH6607', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH6607+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/373463596630?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter, <b>1.8L only</b>. Nissan <b>15208-65F0E</b> — the same filter this catalog verifies for the Altima and Rogue. <b>Do NOT use the FRAM PH7317 / WIX 57356 size on this car</b> — that larger filter belongs to other Nissans; the B17 Sentra takes the smaller 6607/51358 size. The 2017–2019 SR Turbo / NISMO (1.6L turbo) is a different engine and is not covered by this entry.'
 },
@@ -50,9 +50,9 @@ rows: [
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51358', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51358+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/363466196313?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F0E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/154653624293?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Spin-on filter. The Pathfinder 3.5L takes the same <b>15208-65F0E</b> this catalog verifies for the Altima, Rogue and Sentra (ECOGARD’s maker catalog lists the Pathfinder 3.5L 2004–2020 against this number family). <b>Do NOT substitute 15208-65F1A/65F1B</b> — Nissan’s own bulletin says those are NOT interchangeable with 65F0E (different bypass relief). Pathfinder air/cabin/plugs are still being verified — not published yet.'
 },
@@ -66,9 +66,9 @@ url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51365XP', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00C5TCEMG?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH6607', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH6607+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/373463596630?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F0E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154653624293?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Nissan <b>15208-65F0E</b>, verified for the Murano in maker catalog crosses (FRAM PH6607 and WIX 51365 name this car). OEM Amazon row first. <b>Warnings:</b> FRAM PH7317 / WIX 57356 does NOT fit this car, and <b>15208-65F1A/B is NOT a substitute</b> — Nissan bulletin NPSB/24-808 gives it a different relief-valve spec. The 2025+ Murano is a different (2.0L turbo) car — not covered here.'
 },
@@ -82,9 +82,9 @@ url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51365XP', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00C5TCEMG?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH6607', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH6607+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/373463596630?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F0E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154653624293?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'When was your Maxima built?',
@@ -96,7 +96,7 @@ rows: [
 { brand: 'Nissan (OEM)', part: '15208-65F1B', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan Value Advantage', part: 'A5208-65F1PNW', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+A5208-65F1PNW+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198815768734?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'Cars built Oct 2020 – Jul 2022 take <b>15208-65F1B</b> (Value Advantage A5208-65F1PNW is Nissan\'s approved equivalent) — its bypass relief valve opens at <b>250 kPa</b>. The common 65F0E-spec crosses (FRAM PH6607, WIX 51365XP) are built to the 98 kPa spec and are <b>not</b> published for this variant until the makers confirm a cross for this number — the same hold as the Rogue 65F1E entry. <b>Trap:</b> 15208-65F1E is the Rogue\'s number, not this car\'s.' }
 ]
@@ -111,7 +111,7 @@ rows: [
 { brand: "Nissan (OEM)", part: "15208-65F0E", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20" },
 { brand: "WIX", part: "51358", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51358+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/363466196313?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Nissan <b>15208-65F0E</b>; Nissan bulletin NPSB/24-808\'s higher-pressure table does not include this 2.5L engine. <b>Traps:</b> WIX 57356 and FRAM PH7317 do NOT fit this car (standing catalog trap); the VC-Turbo Altima takes a different filter — see its own entry.'
 },
@@ -123,9 +123,9 @@ rows: [
 { brand: "Nissan (OEM)", part: "15208-65F0E", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20" },
 { brand: "WIX", part: "51358", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51358+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/363466196313?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Nissan (OEM)", part: "15208-65F0E", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F0E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154653624293?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The R53 Pathfinder 3.5L VQ35DD takes the same <b>15208-65F0E</b> as the previous generation — WIX application data names its 51358 for this exact vehicle and engine. <b>Do NOT substitute 15208-65F1A/65F1B</b> — Nissan bulletin NPSB/24-808 says those are NOT interchangeable with 65F0E (different bypass relief).'
 },
@@ -278,7 +278,7 @@ title: 'Cabin Air Filter — 2020–2025 Subaru Outback',
 oemBrand: 'Subaru (OEM)', oemPart: '72880FL00A',
 rows: [
 { brand: 'Subaru (OEM)', part: '72880FL00A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880FL00A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147582362319?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12436', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: '—', where: 'eBay', nolisting: true }
@@ -291,7 +291,7 @@ title: 'Cabin Air Filter — 2019–2025 Subaru Ascent',
 oemBrand: 'Subaru (OEM)', oemPart: '72880FL00A',
 rows: [
 { brand: 'Subaru (OEM)', part: '72880FL00A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880FL00A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147582362319?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12436', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: '—', where: 'eBay', nolisting: true }
@@ -304,7 +304,7 @@ title: 'Cabin Air Filter — 2020–2024 Subaru Legacy',
 oemBrand: 'Subaru (OEM)', oemPart: '72880FL00A',
 rows: [
 { brand: 'Subaru (OEM)', part: '72880FL00A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880FL00A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147582362319?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12436', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: '—', where: 'eBay', nolisting: true }
@@ -317,7 +317,7 @@ title: 'Cabin Air Filter — 2017–2023 Subaru Impreza',
 oemBrand: 'Subaru (OEM)', oemPart: '72880FL00A',
 rows: [
 { brand: 'Subaru (OEM)', part: '72880FL00A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880FL00A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147582362319?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12436', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: '—', where: 'eBay', nolisting: true }
@@ -362,15 +362,15 @@ title: 'Engine Air Filter — 2017–2022 Jeep Compass (2.4L, MP)',
 oemBrand: 'Mopar (OEM)', oemPart: '68247339AA',
 rows: [
 { brand: 'Mopar', part: '68247339AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68247339AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147673230548?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12066', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12066+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'A-Premium', part: '68247339AA', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BLYNVGYT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10337', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10337+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300940509?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'C 21 002', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+21+002+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298179416612?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Flexible panel filter, Mopar <b>68247339AA</b> — Bosch\'s maker catalog cross (for their F 026 400 502) lists this OE number with the FRAM, MANN and WIX equivalents shown. All trims including Trailhawk take the same element (the Compass shares it with the Renegade). One aggregated list showed a WIX WA9804 cross — Bosch\'s own catalog says WA10337, so WA9804 is not used. <b>2017 warning:</b> two different Compasses were sold as 2017s — these numbers fit the NEW-body MP Compass only (VIN starts <b>3C4NJ</b>, Tigershark SOHC engine). If your 2017 VIN starts 1C4NJ, you have the older Compass and these parts do not fit.'
 },
@@ -380,15 +380,15 @@ title: 'Engine Air Filter — 2015–2021 Jeep Renegade (2.4L Tigershark)',
 oemBrand: 'Mopar (OEM)', oemPart: '68247339AA',
 rows: [
 { brand: 'Mopar', part: '68247339AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68247339AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147673230548?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12066', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12066+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'A-Premium', part: '68247339AA', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BLYNVGYT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10337', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10337+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300940509?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'C 21 002', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+21+002+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298179416612?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Flexible panel filter, Mopar <b>68247339AA</b> — Bosch\'s maker catalog cross (for their F 026 400 502) lists this OE number with Renegade fitment and the FRAM, MANN and WIX equivalents shown, and K&N\'s own cross for their 33-5034 names the same number for the Renegade. Same element as the Compass MP. One aggregated list showed a WIX WA9804 cross — Bosch\'s own catalog says WA10337, so WA9804 is not used.'
 }

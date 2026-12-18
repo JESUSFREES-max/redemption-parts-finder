@@ -38,8 +38,7 @@ url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
 url: 'https://www.ebay.com/itm/304283294235?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
-{ brand: 'Honda (OEM)', part: '80291-T5R-A01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+80291-T5R-A01+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'Honda (OEM)', part: '80291-T5R-A01', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. Honda element <b>80291-T5R-A01</b>; the FRAM-group (Purflux) catalog crosses FRAM <b>CF11182</b> to this Honda number for the HR-V.'
 },
@@ -49,9 +48,9 @@ title: 'Spark Plugs — 2016–2022 Honda HR-V (1.8L)',
 oemBrand: 'Honda (OEM)', oemPart: '12290-R1A-A01',
 rows: [
 { brand: 'NGK', part: '95710 (DILZKR7B11GS)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95710+DILZKR7B11GS+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364215208007?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3483 (DXU22HCR-D11S)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+3483+DXU22HCR-D11S+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/307248897620?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Honda (OEM)', part: '12290-R1A-A01', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+12290-R1A-A01+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '95710 (DILZKR7B11GS)', price: 'See today\'s price', where: 'Amazon',

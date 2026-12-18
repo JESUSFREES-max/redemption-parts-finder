@@ -9,7 +9,7 @@ url: 'https://www.amazon.com/dp/B000C9WL6A?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/358451154034?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH6607', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH6607+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/373463596630?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter, <b>1.8L only</b>. Nissan <b>15208-65F0E</b> — the same filter this catalog verifies for the Altima and Rogue. <b>Do NOT use the FRAM PH7317 / WIX 57356 size on this car</b> — that larger filter belongs to other Nissans; the B17 Sentra takes the smaller 6607/51358 size. The 2017–2019 SR Turbo / NISMO (1.6L turbo) is a different engine and is not covered by this entry.'
 },
@@ -21,9 +21,9 @@ rows: [
 { brand: 'FRAM', part: 'CA6900', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA6900+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '46044', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+46044+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487078991?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '16546-30P00', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-30P00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/358169390808?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox, <b>1.8L only</b>. WIX\'s catalog lists its 46044 against Nissan <b>16546-30P00</b> for the B17 Sentra 1.8L. The 2017–2019 SR Turbo / NISMO (1.6L turbo) takes a different filter and is not covered here.'
 },

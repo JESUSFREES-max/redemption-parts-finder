@@ -19,9 +19,9 @@ title: 'Engine Air Filter — 2014–2020 Dodge Durango (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: '04861756AA',
 rows: [
 { brand: 'Mopar', part: '04861756AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+04861756AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/226087533703?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49756', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49756+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/117078664139?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49756', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B006G4HU1Q?tag=redemptionm06-20' }
 ],
@@ -56,7 +56,7 @@ title: 'Spark Plugs — 2019–2023 Ford Ranger (2.3L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-594',
 rows: [
 { brand: 'Motorcraft', part: 'SP-594', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-594+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406781982115?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594 (6-pack)', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'Set of 4, iridium, gap 0.028–0.031 in. Ford\'s current plug for this engine is <b>SP-594</b> (2022–2023 manuals; Ford\'s catalog lists it as replacing the SP-578 the 2019–2021 manuals named, and the earliest 2019 printing\'s SP-550). Buy SP-594 — it supersedes the older numbers. The Amazon row is a 6-pack (two spares for a 4-cylinder truck).'
@@ -67,9 +67,9 @@ title: 'Spark Plugs — 2024 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-594',
 rows: [
 { brand: 'Motorcraft', part: 'SP-594', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-594+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406781982115?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '95927 (ILTR6S8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+ILTR6S8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium. Ford\'s 2024 manual (2.0L table) lists Motorcraft <b>SP-594</b> — the plug changed from the SP-550 of 2019–2022. NGK\'s catalog lists its ILTR6S8 (stock 95927) for the Edge 2.0L including 2024.'
 },
@@ -79,7 +79,7 @@ title: 'Spark Plugs — 2021–2024 Ford Bronco (2.3L EcoBoost)',
 oemBrand: 'Motorcraft', oemPart: 'SP-594',
 rows: [
 { brand: 'Motorcraft', part: 'SP-594', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-594+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406781982115?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594 (6-pack)', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.028–0.031 in. The Bronco manuals list <b>SP-578 for 2021</b> and <b>SP-594 for 2022–2024</b>; Ford supersedes SP-578 to SP-594, so SP-594 is the plug to order for every year — the same treatment this catalog uses on the Ranger, which shares this engine. Rows mirror the Ranger entry. No NGK row: the NGK equivalent rests on retailer data only for the Bronco and is held.'
@@ -90,7 +90,7 @@ title: 'Spark Plugs — 2021–2024 Ford Bronco (2.7L EcoBoost)',
 oemBrand: 'Motorcraft', oemPart: 'SP-594',
 rows: [
 { brand: 'Motorcraft', part: 'SP-594', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-594+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406781982115?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594 (6-pack)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B084T7SFG3?tag=redemptionm06-20' }
 ],
@@ -101,10 +101,10 @@ partId: 'spark-plugs', make: 'Ford', model: 'Bronco Sport', engine: '2.0L EcoBoo
 title: 'Spark Plugs — 2022–2024 Ford Bronco Sport (2.0L EcoBoost)',
 oemBrand: 'Motorcraft', oemPart: 'SP-594',
 rows: [
-{ brand: 'NGK', part: '95927', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '95927 (4-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-594+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406781982115?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594 (6-pack)', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.028–0.031 in. The Bronco Sport 2.0L plug changed EARLIER than the Escape\'s: <b>SP-594 from 2022</b> in this car\'s own manuals, and it never takes the Escape\'s SP-597-X in these years. The NGK 95927 row rests on the plug-level NGK verification for SP-578 plus Ford\'s SP-578 to SP-594 supersession — the same pairing this catalog carries on the 2024 Edge.'
@@ -114,10 +114,10 @@ partId: 'spark-plugs', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2
 title: 'Spark Plugs — 2022–2024 Ford Maverick (2.0L EcoBoost)',
 oemBrand: 'Motorcraft', oemPart: 'SP-594',
 rows: [
-{ brand: 'NGK', part: '95927', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '95927 (4-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-594+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406781982115?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594 (6-pack)', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.028–0.031 in. The Maverick 2.0L takes <b>SP-594 for the whole run</b> in its own manuals — never SP-578, and SP-597-X is a 2025+ number here. NGK\'s data (via NAPA\'s NGK listing) names the Maverick 2022–2024 for its 95927 / ILTR6S8 equivalent.'
@@ -218,9 +218,9 @@ title: 'Spark Plugs — 2019–2022 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-550',
 rows: [
 { brand: 'Motorcraft', part: 'SP-550', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-550+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/137808367744?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '95927 (ILTR6S8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+ILTR6S8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium. Ford\'s 2019–2022 manuals list Motorcraft <b>SP-550</b> for the 2.0L (the SP-594 in the 2022 manual belongs to the 2.7L — do not cross them). NGK\'s catalog lists its ILTR6S8 (stock 95927) across the Edge 2.0L years. The 2023–2024 plug changed again — the 2024 entry is separate, and 2023 is still being verified.'
 },
@@ -230,7 +230,7 @@ title: 'Spark Plugs — 2019–2020 Ford Fusion (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-550',
 rows: [
 { brand: 'Motorcraft', part: 'SP-550', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-550+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137808367744?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.027–0.031 in. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>SP-550</b> for the 2.0L EcoBoost; Ford\'s current <b>SP-550X</b> listing is the same plug in current packaging. The 1.5L takes SP-539 and the 2.5L takes SP-530 — do not mix them.'
 },
@@ -240,7 +240,7 @@ title: 'Spark Plugs — 2020–2023 Ford Mustang (2.3L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-550',
 rows: [
 { brand: 'Motorcraft', part: 'SP-550', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-550+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137808367744?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.028–0.031 in. The Ford Mustang manuals list Motorcraft <b>SP-550</b> for the 2.3L EcoBoost in 2020, 2022 and 2023. The 2015–2019 cars take SP-537 — do not mix them.'
 },
@@ -250,7 +250,7 @@ title: 'Spark Plugs — 2020–2022 Ford Escape (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-550',
 rows: [
 { brand: 'Motorcraft', part: 'SP-550', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-550+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137808367744?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 3 — this 1.5L is a 3-cylinder. Ford\'s 2020 manual lists <b>SP-550</b> for it. <b>Warnings:</b> SP-539 belongs to the older 2013–19 1.5L 4-cylinder and does not carry over; SP-530 is the 2.5L Hybrid\'s plug, not an EcoBoost plug. No NGK equivalent is shown — retailer feeds conflict on this engine, so the plug waits for an NGK catalog read rather than a guess.'
 },
@@ -260,7 +260,7 @@ title: 'Spark Plugs — 2018–2019 Ford Expedition (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-550',
 rows: [
 { brand: "Motorcraft", part: "SP-550", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-550+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137808367744?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.028–0.031 in. The 2018–2019 Expedition manuals list <b>SP-550</b> — a plug the F-150 3.5L never took, so engine-only lookups will offer you the wrong plug. <b>Do NOT use SP-534/SP-580</b> (2015–2017) <b>or SP-578/SP-594</b> (2020+) here. No Amazon listing was verified to this catalog\'s standard for this plug, so this row is eBay only.'
 },

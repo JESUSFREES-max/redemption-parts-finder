@@ -9,7 +9,7 @@ url: "https://www.amazon.com/dp/B0BZSZWPDF?tag=redemptionm06-20" },
 { brand: "Lexus (OEM)", part: "04152-YZZA3", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+04152-YZZA3+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57173", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57173+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070795?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CH10158", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10158+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -27,7 +27,7 @@ url: "https://www.amazon.com/dp/B007RW2WWS?tag=redemptionm06-20" },
 { brand: "EPAuto", part: "GP835", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DFS18F84?tag=redemptionm06-20" },
 { brand: "WIX", part: "49350", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49350+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077821?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Lexus <b>17801-38051</b> (factory number; service 17801-38050) verified for the GX 460 by name, with FRAM CA10835, EPAuto GP835 and WIX 49350 as the maker crosses naming the GX 460.'
 },
@@ -43,7 +43,7 @@ url: "https://www.amazon.com/dp/B00KTHKHCA?tag=redemptionm06-20" },
 { brand: "FRAM", part: "CF10285", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20" },
 { brand: "WIX", part: "24511", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24511+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198798961225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The GX 460 takes <b>87139-50100</b> — WIX\'s own interchange lists that number for 24511, and EPAuto\'s CP285 listing names the GX 460 2010–2023 for it (Amazon row first). <b>Trap:</b> the GX 550\'s 87139-60030 does NOT fit this truck.'
 },
@@ -55,9 +55,9 @@ rows: [
 { brand: "DENSO", part: "3421 (SK20HR11)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20" },
 { brand: "NGK", part: "6619 (LFR6AIX-11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+6619+LFR6AIX-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820130063059?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Lexus (OEM)", part: "90919-01191", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01191+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/800724451921?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.043–0.044 in. Lexus\'s own spark-plug chart keeps the GX 460 on <b>90919-01191 = DENSO SK20HR11</b> for the whole run. <b>Do NOT copy the 4Runner split</b> — 90919-01233 / SK16HR11 does NOT fit the GX, and 90919-01237 is the older GX 470 plug.'
 },

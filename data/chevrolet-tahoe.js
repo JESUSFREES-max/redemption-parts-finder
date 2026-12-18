@@ -120,7 +120,7 @@ url: 'https://www.amazon.com/dp/B07J5LR4XV?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'A3244C (GM 84121219)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/860135047928?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10942', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10942+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377170259360?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Does your Tahoe have the high-capacity air cleaner?',
@@ -148,7 +148,7 @@ url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco', part: 'CF185 (GM 13508023)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/157929799649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -159,14 +159,13 @@ partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Tahoe', y0: 2022, y1: 202
 title: 'Cabin Air Filter — 2022–2024 Chevrolet Tahoe (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF206C (GM 13540923)',
 rows: [
-{ brand: 'ACDelco', part: 'CF206C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF206C+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: 'CF206C', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM (OEM)', part: '13540923', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13540923+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198609512759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2022, 2023 and 2024 Tahoe/Suburban manuals all list GM <b>13540923</b> / ACDelco <b>CF206C</b> — a real change from the CF185 headline of the 2021 truck, though the FRAM CF11966 / WIX 24211 panel family serves both. <b>Trap:</b> do not confuse CF206C with the plain CF206 listed for the Buick Envision — this Tahoe takes the C-suffix filter.'
 },
@@ -180,7 +179,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ACDelco', part: '41-114 (ONE plug — buy 8)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 { brand: 'GM (OEM)', part: '12622441', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198350728619?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, iridium, gap 0.037–0.043 in preset (do not re-gap), 97,500-mile interval. All four 2021–2024 Tahoe/Suburban manuals list GM <b>12622441</b> / ACDelco <b>41-114</b> — the same plug as the 2015–2020 truck, verified in each new-generation manual. GM lists the same plug and gap for the 6.2L V8.'
 },

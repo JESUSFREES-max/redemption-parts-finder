@@ -5,7 +5,7 @@ title: 'Oil Filter — 2021–2025 Nissan Rogue (T33)',
 oemBrand: 'Nissan (OEM)', oemPart: '15208-65F1E',
 rows: [
 { brand: 'Nissan (OEM)', part: '15208-65F1E', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/358710767646?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Nissan\'s own parts store lists <b>15208-65F1E</b> for the 2018–2025 Rogue, superseding 15208-65F1A / 65F1B — it covers both the 2021 2.5L and the 2022+ 1.5L VC-Turbo. <b>Big warning:</b> the older Rogue\'s 15208-65F0E is widely listed for this car, but Nissan bulletin NPSB/24-808 says it is <b>not a valid replacement</b> here — its bypass valve opens at 98 kPa against this filter\'s 250 kPa spec, which may cause premature engine wear. The common WIX 51358 / FRAM PH7317 crosses run to the old spec, so no aftermarket row is shown until the makers\' own catalogs confirm a cross for this number.'
 },
@@ -50,11 +50,10 @@ rows: [
 { brand: 'Nissan (OEM)', part: '16546-1LA0A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-1LA0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10298', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10298+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/154728848675?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11002', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11002+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Champion', part: 'AF5193', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+AF5193+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'Champion', part: 'AF5193', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Panel filter — Nissan <b>16546-1LA0A</b>: maker JS Filters assigns its Armada (USA) Y62 application to this OE family (the later suffix 16546-1LK0E appears in the same OE lists), and the Service-Pro/Champion application table names the Armada 5.6L for WIX <b>WA10298</b> / FRAM <b>CA11002</b>. <b>Big warning:</b> the Titan\'s 16546-EZ31A / FRAM CA12168 does NOT fit — same engine, different airbox. 16546-7S000 is the old 2005–2015 Armada.'
 },

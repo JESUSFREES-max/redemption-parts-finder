@@ -47,11 +47,11 @@ title: 'Engine Air Filter — 2015–2020 GMC Yukon (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3181C',
 rows: [
 { brand: 'ACDelco', part: 'A3181C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3181C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/326484815766?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco', part: 'A3181C', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00PM374FO?tag=redemptionm06-20' },
 { brand: 'GM (OEM)', part: '22845992', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22845992+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/305257517277?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'ACDelco A3181C is GM part number <b>22845992</b> — the same filter two ways, listed identically in every GMC Yukon manual from 2015 through 2020. The 2021 and newer Yukon takes a different filter.'
 },
@@ -61,11 +61,11 @@ title: 'Engine Air Filter — 2015–2020 Chevrolet Suburban (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3181C',
 rows: [
 { brand: "ACDelco", part: "A3181C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3181C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/326484815766?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco", part: "A3181C", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B00PM374FO?tag=redemptionm06-20" },
 { brand: "GM (OEM)", part: "22845992", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22845992+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/305257517277?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'ACDelco A3181C is GM part number <b>22845992</b> — the same filter two ways, per GM\'s Tahoe/Suburban manuals (identical in the 2019 and 2020 tables, not engine-split). The 2021 and newer Suburban takes a different filter.'
 },
@@ -75,11 +75,11 @@ title: 'Engine Air Filter — 2015–2020 GMC Yukon XL (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3181C',
 rows: [
 { brand: 'ACDelco', part: 'A3181C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3181C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/326484815766?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco', part: 'A3181C', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00PM374FO?tag=redemptionm06-20' },
 { brand: 'GM (OEM)', part: '22845992', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22845992+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/305257517277?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'ACDelco A3181C is GM part number <b>22845992</b> — the same filter two ways, listed identically in every GMC Yukon XL manual from 2015 through 2020. The 2021 and newer Yukon takes a different filter.'
 }
@@ -91,7 +91,7 @@ title: 'Spark Plugs — 2022–2024 Ford Expedition (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-596',
 rows: [
 { brand: "Motorcraft", part: "SP-596", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-596+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406807389422?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.028–0.031 in. All three manuals (2022, 2023, 2024) list <b>SP-596</b> — a NEW number for this generation: <b>SP-578/SP-594 do NOT continue</b> past 2021 on the Expedition, whatever F-150 tables suggest. No NGK equivalent was verified from NGK\'s own catalog for SP-596 yet, so only the genuine row is shown.'
 },

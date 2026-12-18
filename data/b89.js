@@ -23,11 +23,11 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'PF64', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10290', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. GM’s Colorado owner manuals list <b>ACDelco PF64</b> for the 2.5L four across the generation (GM number 12640445 in the early manuals; the 2022 manual lists 12696048/12706595 — the ACDelco PF64 service filter is the same). <b>Do NOT use the 3.6L cartridges</b> (PF2129/PF2130/PF2257G) — the 2.5L takes this spin-on.'
 },
@@ -39,11 +39,11 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'PF64', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10290', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. GM’s Canyon owner manuals list <b>ACDelco PF64</b> for the 2.5L four (GM 12640445 in the early manuals; later manuals list newer GM numbers for the same PF64 service filter) — confirmed for the Canyon itself in the 2017 manual and across the generation in GM’s Colorado manuals. <b>Do NOT use the 3.6L cartridges.</b>'
 },
@@ -55,7 +55,7 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The GM Malibu manuals list ACDelco <b>PF64</b> for the 1.5L from 2018 on (GM 12640445 in 2018–2019, GM 12696048 in 2020–2022 — the ACDelco number stays PF64). First pick is the genuine ACDelco filter on Amazon. The 2016–2017 1.5L takes UPF64R — see that entry.'
 },
@@ -67,7 +67,7 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The GM Malibu manuals list ACDelco <b>PF64</b> for the 2.0L turbo in every year 2016–2022 (GM 12640445 through 2019, GM 12696048 from 2020 — the ACDelco number stays PF64). First pick is the genuine ACDelco filter on Amazon.'
 },
@@ -79,11 +79,11 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The GM Cruze manuals list GM <b>12640445</b> / ACDelco <b>PF64</b> for the 1.4L LE2 from 2018. First pick is the genuine ACDelco filter on Amazon. The 2016–2017 cars take UPF64R — see that entry. <b>Traps:</b> PF48-class filters have too low a bypass pressure for this engine, and PF66 has a different thread and does not fit.'
 },
@@ -93,11 +93,11 @@ title: 'Oil Filter — 2019–2022 Chevrolet Trax (1.4L Turbo LE2)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF64',
 rows: [
 { brand: 'ACDelco (OEM)', part: 'PF64', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> from the genuine Trax manuals for the direct-injected LE2 engine (VIN 8th digit M); the GM number supersedes across the years (12683286, then 12696048, then 12706595) while the ACDelco number stays PF64. WIX WL10290 is WIX\'s own Trax application. <b>Traps:</b> FRAM PH10060 looks identical but bypasses at a much lower pressure — the LE2 takes PH12060; and the LUV engine\'s cartridge filters do not fit this engine at all. (The 2020 manual omits the LE2 row — this entry is keyed to the engine, so check your VIN digit.)'
 },
@@ -109,9 +109,9 @@ rows: [
 { brand: 'ACDelco (OEM)', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> from the genuine Encore manuals for the LE2 engine (GM 12640445 in 2018, superseded to 12683286 in 2019 — the ACDelco number stays PF64). WIX WL10290 is from WIX\'s own Encore application data. <b>Traps:</b> FRAM PH10060 bypasses at a much lower pressure — never substitute; 2016–2017 LE2 cars take the UPF64R instead; the LUV cartridge filters do not fit this engine.'
 },
@@ -123,9 +123,9 @@ rows: [
 { brand: 'ACDelco (OEM)', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> in every genuine Terrain manual read, 2018–2024, both gas engines (the GM number progresses 12640445, then 12696048, then 12706595 while the ACDelco number stays PF64). WIX\'s catalog names the Terrain for WL10290. <b>Traps:</b> FRAM PH10060 looks identical but bypasses at 9–15 psi instead of the PF64 spec — never substitute; PF66 uses a different thread and does not fit.'
 },
@@ -137,9 +137,9 @@ rows: [
 { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
 { brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> in every genuine first-generation Envision manual read (GM 12640445 through 2019, then 12696048 for 2020 — the Envision changed a year later than the Equinox and Terrain). WIX WL10290 and FRAM PH12060 are the maker crosses for PF64. <b>Traps:</b> FRAM PH10060 looks identical but bypasses at a much lower pressure — never substitute; PF66 belongs to the 2021 and newer Envision and uses a different thread.'
 },
@@ -151,11 +151,11 @@ rows: [
 { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> from the genuine Trailblazer manuals for the 1.2L Turbo LIH (GM 12706595, progressing to 25206377 for 2024). <b>Warning:</b> the 1.3L engine takes PF66 — the cans are the same size but PF64 is M22 thread and PF66 is 1-16 thread, so the wrong one will not thread on. FRAM PH10060 also looks identical but bypasses at a much lower pressure — never substitute.'
 },
@@ -167,11 +167,11 @@ rows: [
 { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> from the genuine Encore GX manuals for the 1.2L Turbo LIH (GM 12696048 for 2020–2021, then 12706595 from 2022, then 25206377 for 2024 — the GX progression differs from the Trailblazer). <b>Warning:</b> the 1.3L engine takes PF66 — same-size can, different thread (PF64 is M22, PF66 is 1-16). FRAM PH10060 bypasses at a much lower pressure — never substitute. Note: the Encore GX is a different vehicle from the original Encore, whose parts do not carry over.'
 },

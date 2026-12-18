@@ -7,11 +7,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b> (previous version 90915-YZZF2), verified on autoparts.toyota.com and in maker catalogs naming the Venza 2021–2024 (WIX WL10332, FRAM PH4967). Oil: SAE 0W-16, 4.5 qt with filter for this car. <b>Warnings:</b> WIX 51394 is the WRONG WIX for this filter, the 04152-YZZA1 cartridge does NOT fit, and 2009–2015 first-generation Venza parts do not carry over.'
 },
@@ -23,9 +23,9 @@ rows: [
 { brand: 'FRAM', part: 'CA12289', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B09F6YNL4K?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '17801-F0020', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0020+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257841324907?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10807', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10807+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480624686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-F0020</b>, the hybrid element, verified for the Venza 2021–2024 in Toyota dealer data and maker catalogs (FRAM CA12289 and WIX WA10807 name the Venza). FRAM Amazon row first. <b>Warning:</b> the GAS-car filter 17801-F0050 does NOT fit — the US Venza is hybrid-only.'
 },
@@ -37,7 +37,7 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-0E040+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/840093472122?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -49,11 +49,11 @@ title: 'Spark Plugs — 2021–2024 Toyota Venza (Hybrid 2.5L)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
 rows: [
 { brand: 'DENSO', part: '3524 (FC16HR-Q8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+3524+FC16HR-Q8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406910532155?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '96210 (DILKAR6T8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126600650019?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407409115908?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3524 (FC16HR-Q8) (each — spark plug sold individually; buy 4 for the job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3524' }
 ],

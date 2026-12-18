@@ -61,7 +61,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: "WIX", part: "WL10514", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10514+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/364068189156?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Hyundai <b>26350-2S000</b> (current kit may say 26350-2S001), verified FOR THE TUCSON 2.5L in ECOGARD\'s maker article and Purolator application data. <b>Traps:</b> the old Tucson\'s spin-on 26300-35505 does NOT fit this generation, and the Hybrid takes a different cartridge — see its own entry.'
 },
@@ -73,9 +73,9 @@ rows: [
 { brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
 { brand: "Hyundai (OEM)", part: "26350-2M000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800907510409?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10473", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Hyundai <b>26350-2M000</b>; WIX\'s WL10473 application data names the Tucson Hybrid/PHEV year by year, 2022–2025. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine.'
 },
@@ -98,11 +98,10 @@ title: 'Engine Air Filter — 2022–2025 Hyundai Tucson (1.6L Turbo Hybrid)',
 oemBrand: 'Hyundai (OEM)', oemPart: '28113-L5100',
 rows: [
 { brand: "Hyundai (OEM)", part: "28113-L5100", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-L5100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: "FRAM", part: "CA12817", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12817+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267141635087?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CA12817", price: '—', where: 'eBay', nolisting: true },
 { brand: "WIX", part: "WA11259", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA11259+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/318916368107?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Hyundai <b>28113-L5100</b>, the Hybrid-only element (cross data also shows an alternate number 28113-P0400 for this same hybrid filter — it is NOT a fits-all-Tucsons number). <b>Trap:</b> the gas car\'s 28113-L1000 does NOT fit the Hybrid.'
 },
@@ -112,11 +111,10 @@ title: 'Cabin Air Filter — 2022–2025 Hyundai Tucson',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-L1000',
 rows: [
 { brand: "ECOGARD", part: "XC11893", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12820", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: "Hyundai (OEM)", part: "97133-L1000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "Hyundai (OEM)", part: "97133-L1000", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-L1000</b> (also cataloged as 97133-L0000 — one filter, two numbers), verified FOR THE TUCSON in ECOGARD\'s and FRAM\'s application data naming Tucson 2022–2025, both engines. <b>Trap:</b> the old Tucson\'s 97133-D1000 does NOT fit this generation. Spark plugs for this generation are not listed yet — the manuals print no plug number and the candidates conflict, so they are held rather than guessed.'
 },

@@ -7,7 +7,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FA-1939', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1939+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10981', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10981+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147299104628?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter, Motorcraft <b>FA-1939</b> (Ford JX6Z-9601-A) — Ford\'s 2020 manual lists it for both EcoBoost engines, and WIX\'s application data ties their WA10981 to that Ford number for both engines. <b>Warnings:</b> the 2013–19 filters FA-1910 / FA-1908 do NOT fit this generation, and the 2.5L Hybrid takes a different filter (FA-1948). The 2023 filter is held until that year\'s manual table is verified — the number changes by 2024 (see the 2024–2025 entries).'
 },
@@ -19,7 +19,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FA-1939', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1939+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10981', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10981+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147299104628?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Motorcraft <b>FA-1939</b> (Ford JX6Z-9601-A) for both engines, UNCHANGED through the 2024 manual. <b>Differs from the Escape:</b> the Escape\'s 2024 change to FA-2065/FA-2064 does NOT apply to the Bronco Sport. WIX ties its WA10981 to JX6Z-9601-A in its own application data.'
 },
@@ -31,7 +31,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FA-1939', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1939+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10981', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10981+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147299104628?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Motorcraft <b>FA-1939</b> (JX6Z-9601-A) for the whole run in the Maverick manuals. <b>Differs from the Escape:</b> the Escape\'s 2024 change to FA-2065/FA-2064 never happens on the Maverick (FA-2064 is a 2025 Maverick number). WIX ties WA10981 to JX6Z-9601-A in its own application data.'
 },

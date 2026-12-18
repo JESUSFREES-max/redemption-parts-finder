@@ -7,9 +7,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Motorcraft <b>FL-910-S</b> in every Bronco owner\'s manual 2021–2024 for the 2.3L. <b>Trap:</b> the 2.7L takes a cartridge (FL-2062-A) — the two Bronco engines do NOT share an oil filter, and FL-500-S fits neither.'
 },
@@ -23,9 +23,9 @@ url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01KHL0LU0?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-2062-A (FT4Z-6731-A)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2062-A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358793422361?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11955', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11955+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137775413737?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element on top of the engine — Motorcraft <b>FL-2062-A</b> (Ford FT4Z-6731-A) in every Bronco manual 2021–2024 for the 2.7L; the manuals print the -A suffix from 2021 on. Rows mirror this catalog\'s F-150 2.7L entry for the same filter. <b>Trap:</b> FL-910-S (the 2.3L\'s spin-on) and FL-500-S do NOT fit this engine.'
 },
@@ -35,7 +35,7 @@ title: 'Engine Air Filter — 2021–2024 Ford Bronco (2.3L & 2.7L EcoBoost)',
 oemBrand: 'Motorcraft', oemPart: 'FA-2022',
 rows: [
 { brand: 'Motorcraft', part: 'FA-2022', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2022+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375925122396?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Premium Guard', part: 'PA99846', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Premium+Guard+PA99846+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -47,9 +47,9 @@ title: 'Cabin Air Filter — 2021–2024 Ford Bronco',
 oemBrand: 'Motorcraft', oemPart: 'FP-93',
 rows: [
 { brand: 'Motorcraft', part: 'FP-93', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-93+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/128007505743?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Premium Guard', part: 'PC99806P', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Premium+Guard+PC99806P+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/278173229751?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Motorcraft <b>FP-93</b> (Ford MB3Z-19N619-A) in every Bronco manual 2021–2024. <b>Trap:</b> FRAM CF12772 belongs to the Bronco Sport / Explorer FP-89 family — retailer fitment lists conflate the two Broncos; it is NOT this truck\'s filter. Premium Guard keeps the families separate and their PC99806P is the maker-verified cross.'
 },
@@ -59,7 +59,7 @@ title: 'Spark Plugs — 2021–2024 Ford Bronco (2.3L EcoBoost)',
 oemBrand: 'Motorcraft', oemPart: 'SP-594',
 rows: [
 { brand: 'Motorcraft', part: 'SP-594', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-594+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406781982115?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594 (6-pack)', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.028–0.031 in. The Bronco manuals list <b>SP-578 for 2021</b> and <b>SP-594 for 2022–2024</b>; Ford supersedes SP-578 to SP-594, so SP-594 is the plug to order for every year — the same treatment this catalog uses on the Ranger, which shares this engine. Rows mirror the Ranger entry. No NGK row: the NGK equivalent rests on retailer data only for the Bronco and is held.'
@@ -70,7 +70,7 @@ title: 'Spark Plugs — 2021–2024 Ford Bronco (2.7L EcoBoost)',
 oemBrand: 'Motorcraft', oemPart: 'SP-594',
 rows: [
 { brand: 'Motorcraft', part: 'SP-594', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-594+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406781982115?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594 (6-pack)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B084T7SFG3?tag=redemptionm06-20' }
 ],

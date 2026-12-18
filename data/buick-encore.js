@@ -7,7 +7,7 @@ rows: [
 { brand: 'ACDelco (OEM)', part: 'PF2257G', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002E51W06?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57674', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57674+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/125645067700?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'What does your oil filter cap look like?',
@@ -30,9 +30,9 @@ title: 'Engine Air Filter — 2013–2022 Buick Encore',
 oemBrand: 'GM (OEM)', oemPart: '95021102 / ACDelco A3184C',
 rows: [
 { brand: 'GM (OEM)', part: '95021102', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+95021102+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/327336123759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10255', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10255+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/364192524458?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — GM <b>95021102</b> / ACDelco <b>A3184C</b> from the genuine Encore manuals (2013, 2018 and 2020 read), with WIX WA10255 from a catalog listing naming the 2013–2022 Encore against this GM number. <b>Trap:</b> the Sonic — a platform sibling — uses a different air filter; do not import Sonic air numbers onto this car.'
 },
@@ -42,9 +42,9 @@ title: 'Cabin Air Filter — 2013–2022 Buick Encore',
 oemBrand: 'GM (OEM)', oemPart: '13271190 / ACDelco CF181',
 rows: [
 { brand: 'GM (OEM)', part: '13271190', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13271190+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/327155241201?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24590', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24590+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/125840593731?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. GM <b>13271190</b> / ACDelco <b>CF181</b> from the genuine Encore manuals, all years; WIX 24590 fitment names the 2013–2022 Encore. <b>Traps:</b> CF184 and CF185 are not this car — CF185 belongs to the Encore GX.'
 },
@@ -54,9 +54,9 @@ title: 'Spark Plugs — 2013–2022 Buick Encore (1.4L Turbo LUV)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-121 (GM 55576026)',
 rows: [
 { brand: 'NGK', part: '91039 (IFR7X7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91039+IFR7X7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298665171372?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco (OEM)', part: '41-121', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-121+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928077?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-121</b> (GM 55576026; the 2013 manual\'s GM 55585517 is superseded to it) from the genuine Encore manuals; NGK\'s spec sheet states its IFR7X7G / 91039 replaces ACDelco 41-121. <b>Trap:</b> the LE2 engine in some 2016–2019 Encores uses a physically different 12 mm plug — if your Encore is an LE2 (VIN 8th digit M), these plugs do not fit.'
 },
@@ -66,11 +66,11 @@ title: 'Oil Filter — 2016–2017 Buick Encore (1.4L Turbo LE2)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'UPF64R (GM 12670058)',
 rows: [
 { brand: 'ACDelco (OEM)', part: 'UPF64R', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+UPF64R+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157892897745?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — the LE2 (VIN 8th digit M) does NOT use the base engine\'s cartridge. The genuine 2016 and 2017 Encore manuals specify ACDelco <b>UPF64R</b> (GM 12670058), the Ultraguard version of the PF64 family. WIX WL10290 is from WIX\'s own Encore application data; FRAM PH12060 is FRAM\'s PF64 equivalent naming the Encore. <b>Traps:</b> FRAM PH10060 looks identical but bypasses at a much lower pressure — never substitute; the LUV cartridge filters (PF2257G/PF2263G) do not fit this engine at all.'
 },
@@ -82,9 +82,9 @@ rows: [
 { brand: 'ACDelco (OEM)', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> from the genuine Encore manuals for the LE2 engine (GM 12640445 in 2018, superseded to 12683286 in 2019 — the ACDelco number stays PF64). WIX WL10290 is from WIX\'s own Encore application data. <b>Traps:</b> FRAM PH10060 bypasses at a much lower pressure — never substitute; 2016–2017 LE2 cars take the UPF64R instead; the LUV cartridge filters do not fit this engine.'
 },
@@ -94,7 +94,7 @@ title: 'Spark Plugs — 2016 Buick Encore (1.4L Turbo LE2)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-123 (GM 12637199)',
 rows: [
 { brand: 'NGK', part: '91970 (ILNAR8B7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco (OEM)', part: '41-123', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-123+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -106,9 +106,8 @@ title: 'Spark Plugs — 2017–2018 Buick Encore (1.4L Turbo LE2)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-153 (GM 12673527)',
 rows: [
 { brand: 'NGK', part: '91970 (ILNAR8B7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'ACDelco (OEM)', part: '41-153', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-153+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco (OEM)', part: '41-153', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-153</b> (GM 12673527) from the genuine 2017 and 2018 Encore manuals for the LE2 engine. NGK\'s ILNAR8B7G / 91970 is the maker cross. <b>Traps:</b> 2016 LE2 cars take 41-123 and 2019 takes 41-157 — the LE2 plug number changes by year; the LUV engine\'s 41-121 is a different 14 mm plug.'
 },
@@ -117,8 +116,7 @@ partId: 'spark-plugs', make: 'Buick', model: 'Encore', engine: '1.4L Turbo (LE2)
 title: 'Spark Plugs — 2019 Buick Encore (1.4L Turbo LE2)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-157 (GM 12686362)',
 rows: [
-{ brand: 'ACDelco (OEM)', part: '41-157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-157+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'ACDelco (OEM)', part: '41-157', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-157</b> (GM 12686362) from the genuine 2019 Encore manual for the LE2 engine. OEM row only — no NGK or DENSO number was verified for the 2019 Encore LE2 by name. <b>Traps:</b> 2017–2018 LE2 cars take 41-153 and 2016 takes 41-123; the LUV engine\'s 41-121 does not fit.'
 },

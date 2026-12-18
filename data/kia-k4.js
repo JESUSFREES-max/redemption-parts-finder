@@ -7,7 +7,7 @@ rows: [
 { brand: "ECOGARD", part: "S11913", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+S11913+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Premium Guard", part: "PG99602EX", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Premium+Guard+PG99602EX+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127914274560?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Kia (OEM)", part: "26350-2J001", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26350-2J001+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -21,9 +21,9 @@ rows: [
 { brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
 { brand: "Kia (OEM)", part: "26350-2M000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/285276021502?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10473", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Kia <b>26350-2M000</b>; WIX\'s WL10473 fitment table names the 2025 and 2026 K4 GT-Line Turbo 1.6L directly. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. Oil: 0W-20, 5.1 qt. <b>Trap:</b> the 2.0L\'s 26350-2J001 cartridge does NOT fit this engine, and vice versa.'
 },
@@ -33,11 +33,10 @@ title: 'Cabin Air Filter — 2025–2026 Kia K4',
 oemBrand: 'Kia (OEM)', oemPart: '97133-L1000',
 rows: [
 { brand: "ECOGARD", part: "XC11893", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12820", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: "Kia (OEM)", part: "97133-L1000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-L1000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "Kia (OEM)", part: "97133-L1000", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — Kia <b>97133-L1000</b> (also cataloged as 97133-L0000 — one filter, two numbers, not a split), verified FOR THE K4 BY NAME in ECOGARD\'s XC11893 application table (2025–2026, both engines). <b>Trap:</b> the Forte\'s cabin filter 97133-F2000 does NOT fit the K4. Engine air filter and spark plugs for this car are not listed yet — no primary source names them for the K4, so they are held rather than guessed.'
 },

@@ -10,8 +10,7 @@ url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
 url: 'https://www.ebay.com/itm/304283294235?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
-{ brand: 'Honda (OEM)', part: '80291-T5R-A01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+80291-T5R-A01+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'Honda (OEM)', part: '80291-T5R-A01', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. Honda element <b>80291-T5R-A01</b>; the FRAM-group (Purflux) catalog crosses FRAM <b>CF11182</b> to this Honda number for the HR-V.'
 },

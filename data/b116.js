@@ -33,7 +33,7 @@ rows: [
 { brand: 'FRAM', part: 'CF10285', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-07020', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-07020+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/174137138296?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2014–2021 Tundra takes <b>87139-07020</b> (service number 87139-YZZ20) — the same element this catalog verifies for the RAV4 and Highlander; FRAM’s own application list includes the 2007–2021 Tundra 5.7L for CF10285. <b>Do NOT order 87139-0C010</b> — that is the 2022+ Tundra filter.'
 },
@@ -79,7 +79,7 @@ title: 'Spark Plugs — 2022–2023 Ford Mustang (5.0L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
 rows: [
 { brand: 'Motorcraft', part: 'SP-589', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406684428096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, iridium, factory gap 0.049–0.053 in. The Ford Mustang manuals list Motorcraft <b>SP-589</b> for the 5.0L in 2022 and 2023; the Mach 1 takes this same plug. The 2021 plug is held (not confirmed from a manual yet) — if your car is a 2021, text De the VIN and he will confirm the exact plug.'
 },
@@ -89,7 +89,7 @@ title: 'Spark Plugs — 2022 Ford F-250/F-350 Super Duty (7.3L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
 rows: [
 { brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406684428096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.049–0.053 in. (1.25–1.35 mm). The 2022 manual\'s 7.3L table lists <b>SP-589</b> — a change from the 2020–2021 SP-586, published as printed; no Ford supersession covering the earlier trucks was verified.'
 },
@@ -99,7 +99,7 @@ title: 'Spark Plugs — 2023–2025 Ford F-250/F-350 Super Duty (6.8L & 7.3L V8 
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
 rows: [
 { brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406684428096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8. Both gas V8s in all three manuals (2023, 2024, 2025) take <b>SP-589</b> — the 6.2L and its SP-526 are gone, and the old 7.3L SP-586/SP-589 split does not carry over. Gap: 7.3L 0.049–0.053 in. per all three manuals; the 6.8L gap (0.051 in.) is printed in the corrected 2024 and 2025 manuals — the 2023 book\'s 6.8L spec page mistakenly describes the old V10 and must not be used. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
 },
@@ -109,7 +109,7 @@ title: 'Spark Plugs — 2023–2025 Ford F-350 Super Duty (6.8L & 7.3L V8 Gas)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
 rows: [
 { brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406684428096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8. Both gas V8s in all three manuals (2023, 2024, 2025) take <b>SP-589</b> — the 6.2L and its SP-526 are gone, and the old 7.3L SP-586/SP-589 split does not carry over. Gap: 7.3L 0.049–0.053 in. per all three manuals; the 6.8L gap (0.051 in.) is printed in the corrected 2024 and 2025 manuals — the 2023 book\'s 6.8L spec page mistakenly describes the old V10 and must not be used. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
 },
@@ -119,7 +119,7 @@ title: 'Spark Plugs — 2022 Ford F-250/F-350 Super Duty (7.3L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
 rows: [
 { brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406684428096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.049–0.053 in. (1.25–1.35 mm). The 2022 manual\'s 7.3L table lists <b>SP-589</b> — a change from the 2020–2021 SP-586, published as printed; no Ford supersession covering the earlier trucks was verified.'
 },
@@ -129,7 +129,7 @@ title: 'Spark Plugs — 2023–2025 Ford F-450 Super Duty (7.3L V8 Gas, Chassis 
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
 rows: [
 { brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406684428096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.049–0.053 in. All three manuals\' (2023, 2024, 2025) 7.3L tables list <b>SP-589</b>. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-450 in its own pages and its Motorcraft tables are keyed by engine with no F-450 exception, so these are the F-450\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. Chassis cab only — there is no gas F-450 pickup, and no 6.8L F-450 at all. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
 },
@@ -139,7 +139,7 @@ title: 'Spark Plugs — 2023–2025 Ford F-550 Super Duty (7.3L V8 Gas, Chassis 
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
 rows: [
 { brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406684428096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.049–0.053 in. All three manuals\' (2023, 2024, 2025) 7.3L tables list <b>SP-589</b>. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-550 in its own pages and its Motorcraft tables are keyed by engine with no F-550 exception, so these are the F-550\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. Every F-550 is a chassis cab, and there is no 6.8L F-550 at all. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
 },
@@ -149,7 +149,7 @@ title: 'Spark Plugs — 2024 Ford Transit (3.5L V6 PFDi)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
 rows: [
 { brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406684428096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. The 2024 Transit manual’s 3.5L Duratec (PFDi) Motorcraft table, read directly, lists <b>SP-589</b> — a real change from the SP-520 the 2020–2022 manuals print. Do not back-apply SP-589 to the earlier vans. No aftermarket cross was verified from a maker catalog.'
 },
@@ -214,8 +214,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-C1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12159', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12159+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'MANN-FILTER', part: 'CU 26 019', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+019+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'MANN-FILTER', part: 'CU 26 019', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Hyundai <b>97133-C1000</b> (service variant -C1010, same housing), confirmed in maker catalogs (JS Filters and Purflux cross data name this number for the LF Sonata). <b>Do not confuse it with 97133-D1000</b> — that is the Tucson\'s filter. The filter sits behind the glove box.'
 },
@@ -228,8 +227,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-C1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12159', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12159+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'MANN-FILTER', part: 'CU 26 019', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+019+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'MANN-FILTER', part: 'CU 26 019', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Kia <b>97133-C1000</b> (service variant -C1010) — maker cross data for the Optima JF lists this number together with the MANN CUK 26 019 and FRAM CF12159. <b>Do not confuse it with 97133-D3000</b> — that is the Sportage\'s filter. The filter sits behind the glove box.'
 }

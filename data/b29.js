@@ -37,7 +37,7 @@ title: 'Engine Air Filter — 2024–2025 Ford Escape (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-2065',
 rows: [
 { brand: 'Motorcraft', part: 'FA-2065', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2065+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375925122412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter, Motorcraft <b>FA-2065</b> (Ford PZ1Z-9601-B) per the 2024 manual\'s Motorcraft table and Ford\'s own catalog page. The 2020–2022 FA-1939 does not carry into these years, and the 2.0L takes a different filter (FA-2064). No aftermarket cross was verified from a maker catalog yet, so the OEM row stands alone for now.'
 },

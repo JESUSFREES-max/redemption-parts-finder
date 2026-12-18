@@ -25,11 +25,11 @@ rows: [
 { brand: 'ECOGARD', part: 'XA10486', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01LWM3AMJ?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '17220-5J6-A10', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-5J6-A10+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/292897310828?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12061', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12061+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10339', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10339+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377170222177?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Acura <b>17220-5J6-A10</b>, verified FOR THE MDX by name in ECOGARD\'s maker listing (2016–2020 MDX 3.5L, replaces this Honda number). ECOGARD Amazon row first. <b>Split:</b> 2014–2015 MDX takes the earlier 17220-5J6-A00 element — see that entry; check the number on the old element on 2016 cars.'
 },
@@ -53,11 +53,10 @@ rows: [
 { brand: 'EPAuto', part: 'CP134', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B014TZAUU6?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '80292-SDA-407', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+80292-SDA-407+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF10134', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10134+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800772756472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10134', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: '24815', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24815+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154728923894?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — the current Honda service number is <b>80292-SDA-407</b> (superseding the factory 80292-SDA-A01), verified FOR THE MDX by name in maker application data listing every year 2014–2020 (FRAM CF10134 family). EPAuto Amazon row first. <b>Note:</b> the 2019+ RDX uses a different cabin family (CF11182) — never cross the two Acuras.'
 },
@@ -67,9 +66,9 @@ title: 'Spark Plugs — 2014–2020 Acura MDX (3.5L)',
 oemBrand: 'Acura (OEM)', oemPart: '12290-R9P-A01',
 rows: [
 { brand: 'NGK', part: '95350 (DILZKR7B11G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95350+DILZKR7B11G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Acura (OEM)', part: '12290-R9P-A01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+12290-R9P-A01+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'VFXUHC22FG', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VFXUHC22FG+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -100,8 +99,7 @@ rows: [
 url: 'https://www.amazon.com/dp/B0DT2WJ4J9?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '17220-61A-A00', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-61A-A00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'JS Filters', part: 'A2840', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=JS+Filters+A2840+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'JS Filters', part: 'A2840', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Panel filter — Acura <b>17220-61A-A00</b>, a NEW number for this generation: filter maker JS Filters assigns its A2840 to the MDX 3.5L by name and cross-references exactly this one OEM number, and a Honda dealer page confirms 61A-A00 as the genuine element for the platform sibling sharing that element. EPAuto Amazon row first. <b>Warnings:</b> the 2014–2020 elements 17220-5J6-A00/-A10 do NOT fit, and the Type S 3.0L Turbo takes a different element.'
 },
@@ -113,11 +111,11 @@ rows: [
 { brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11182+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/237082286841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
 { brand: 'WIX', part: '49101', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49101+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Acura (OEM)', part: '80292-TYA-A41', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+80292-TYA-A41+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -129,11 +127,11 @@ title: 'Spark Plugs — 2022–2025 Acura MDX (3.5L V6)',
 oemBrand: 'Acura (OEM)', oemPart: '12290-R9P-A01',
 rows: [
 { brand: 'NGK', part: 'DILZKR7B11G', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKR7B11G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'VFXUHC22FG', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VFXUHC22FG+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Acura (OEM)', part: '12290-R9P-A01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+12290-R9P-A01+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium. The 2024 MDX owner\'s manual specifications name <b>NGK DILZKR7B11G</b> for this 3.5L, and DENSO\'s own cross catalog ties Acura <b>12290-R9P-A01</b> to that exact plug type — a confirmed carryover from the 2014–2020 MDX. <b>Warning:</b> the 2023+ Honda Pilot\'s plug (DILZKAR7H11H) is for a different engine and does NOT fit, and Type S plugs are not covered here.'
 },

@@ -37,7 +37,7 @@ url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Every Acadia manual checked lists <b>13508023 / ACDelco CF185</b> — the same cabin filter as the Traverse. CF179C is the old-body Acadia Limited filter — not this one.'
 },
@@ -49,7 +49,7 @@ rows: [
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF185+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/960312251945?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The GM Malibu manuals list ACDelco <b>CF185</b> for every engine, every year 2016–2022 (GM 13356916 in 2016, GM 13508023 from 2017 — the ACDelco number stays CF185). First pick is the genuine ACDelco filter on Amazon. Same CF185 element as the Equinox and Acadia.'
 },
@@ -61,7 +61,7 @@ rows: [
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Which climate control does your Impala have?',
@@ -71,9 +71,9 @@ options: [
 { label: 'Dual-zone automatic climate control (RPO CJ2) — CF184', oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF184',
 rows: [
 { brand: 'ACDelco', part: 'CF184', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF184+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267375778053?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'CJ2 dual-zone cars take GM <b>13356914 / ACDelco CF184</b> per the 2014/2015 manual tables.' }
 ]
@@ -88,7 +88,7 @@ rows: [
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WP10192', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10192+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300936982?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Which trim level is your Impala?',
@@ -98,9 +98,9 @@ options: [
 { label: 'Base — CF201', oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF201',
 rows: [
 { brand: 'ACDelco', part: 'CF201', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF201+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/155934941973?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10192', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10192+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300936982?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'Base cars take GM <b>23393247 / ACDelco CF201</b> per the 2020 manual table.' }
 ]
@@ -115,11 +115,11 @@ rows: [
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF185+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/960312251945?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11966+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. ACDelco <b>CF185</b> for 2017–2019 (GM 13356916 in 2017, GM 13508023 in 2018–2019 — the ACDelco number stays CF185), from the GM Cruze manuals read by year. First pick is the genuine ACDelco filter on Amazon. FRAM CF11966 is verified for the Cruze by name.'
 },

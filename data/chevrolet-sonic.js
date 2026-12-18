@@ -7,9 +7,9 @@ rows: [
 { brand: 'ACDelco (OEM)', part: 'PF2257G', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002E51W06?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57674', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57674+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/125645067700?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH10246', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10246+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137775545068?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'What does your oil filter cap look like?',
@@ -21,9 +21,9 @@ rows: [
 { brand: 'ACDelco (OEM)', part: 'PF2263G', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01FRF81G2?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10283', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10283+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198762817222?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12246', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH12246+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137775910013?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'The UFI-housing element — ribbed element with O-ring seal and the bypass valve in the filter itself.' }
 ]
@@ -48,9 +48,9 @@ title: 'Cabin Air Filter — 2012–2015 Chevrolet Sonic',
 oemBrand: 'GM (OEM)', oemPart: '13271190 / ACDelco CF181',
 rows: [
 { brand: 'GM (OEM)', part: '13271190', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13271190+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/327155241201?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24191', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24191+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198742415408?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10775', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10775+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -64,7 +64,7 @@ rows: [
 { brand: 'ACDelco (OEM)', part: 'CF184', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KUL790S?tag=redemptionm06-20' },
 { brand: 'GM (OEM)', part: '13356914', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13356914+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/197695994483?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. GM <b>13356914</b> / ACDelco <b>CF184</b> from the genuine Sonic manuals for 2016–2020 (the split is at 2016, not 2017). No aftermarket row is published — the FRAM and Bosch numbers circulating for this filter are listing-grade only. <b>Trap:</b> CF181 fits 2012–2015 only; pages quoting the recycled 2015 manual get 2016+ cars wrong.'
 },
@@ -73,8 +73,7 @@ partId: 'spark-plugs', make: 'Chevrolet', model: 'Sonic', engine: '1.8L', y0: 20
 title: 'Spark Plugs — 2015 Chevrolet Sonic (1.8L)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-120 (GM 55580961)',
 rows: [
-{ brand: 'ACDelco (OEM)', part: '41-120', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-120+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'ACDelco (OEM)', part: '41-120', price: '—', where: 'eBay', nolisting: true }
 ],
 qualifier: {
 question: 'What is the 8th character of your VIN?',
@@ -84,7 +83,7 @@ options: [
 { label: 'G — 1.8L LWE engine', oemBrand: 'ACDelco (OEM)', oemPart: '41-122 (GM 55585534)',
 rows: [
 { brand: 'ACDelco (OEM)', part: '41-122', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-122+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116237955?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'The LWE engine takes 41-122 from 2015 on — the same plug the whole 1.8L range moved to for 2016.' }
 ]
@@ -97,7 +96,7 @@ title: 'Spark Plugs — 2016–2018 Chevrolet Sonic (1.8L)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-122 (GM 55585534)',
 rows: [
 { brand: 'ACDelco (OEM)', part: '41-122', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-122+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116237955?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-122</b> (GM 55585534) from the Sonic manuals for 2016–2018 — GM moved the LUW engine to the LWE plug for 2016, so both 1.8L codes take this plug in these years. OEM row only. <b>Trap:</b> 41-120 is the 2015-and-earlier LUW plug, and the turbo car\'s hotter-running plug family is a different heat range — never swap 1.8 and 1.4T plugs.'
 },
@@ -107,9 +106,9 @@ title: 'Spark Plugs — 2015–2020 Chevrolet Sonic (1.4L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-121 (GM 55585517)',
 rows: [
 { brand: 'NGK', part: '91039 (IFR7X7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91039+IFR7X7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298665171372?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco (OEM)', part: '41-121', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-121+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928077?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-121</b> from the Sonic manuals for the 1.4L turbo (GM 55585517; the 2020 manual supersedes the GM number to 55576026 with the same ACDelco plug). NGK\'s cross data ties its IFR7X7G / 91039 to this ACDelco number and to the 2020 GM number. <b>Trap:</b> the 1.8L plug is a different heat range — never swap them. The 2012–2014 turbo plug is not published yet: the early manuals print no engine-split plug line.'
 },

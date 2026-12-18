@@ -7,9 +7,9 @@ rows: [
 { brand: 'Mopar', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11665', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11665+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920083614148?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element in the housing on top of the engine (also sold as Mopar MO-349); FCA TSB 09-003-13 charts this cartridge for the 2014+ Pentastar applications and ProMaster owner-manual maintenance tables name it for this van. It supersedes 68191349AA/AB. <b>Traps:</b> the 2011–2013 Pentastar cartridge 68079744AD does NOT fit, and the ProMaster City is a different vehicle — none of its parts apply here. Oil spec changed mid-run: 5W-20 on 2019–2021 vans, 0W-20 on 2022+.'
 },
@@ -29,11 +29,11 @@ title: 'Spark Plugs — 2022–2024 Ram ProMaster (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: 'SP225755AB',
 rows: [
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+7751+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300924022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002QCT4AC?tag=redemptionm06-20' },
 { brand: 'Mopar', part: 'SP225755AB', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP225755AB+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/255320795469?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. ProMaster owner-manual maintenance tables name Mopar <b>SP225755AB</b> for the 2022+ vans (the next-generation Pentastar with the 9-speed); the NGK equivalent is <b>7751 (ILZKR7B11)</b>, the same plug FCA TSB 09-013-20 assigns the upgraded Pentastar. 100,000-mile interval. <b>2019–2021 ProMaster plugs are not published yet</b> — the earlier engine takes a different plug and no primary source naming it for this van has been verified, so it is held rather than guessed.'
 },

@@ -24,7 +24,7 @@ rows: [
 url: 'https://www.ebay.com/itm/198693899165?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '17801-0P051', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: '49430', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49430+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/363641470700?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'EPAuto', part: 'GP075', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01GIK5924?tag=redemptionm06-20' }
 ],
@@ -52,9 +52,9 @@ rows: [
 { brand: 'DENSO', part: '3426 (FK20HR11)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002FOF1QW?tag=redemptionm06-20' },
 { brand: 'DENSO', part: 'FK20HR11', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FK20HR11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/128031481302?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01247', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01247+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/171999613368?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3426 (FK20HR11) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3426' }
 ],
@@ -68,7 +68,7 @@ rows: [
 { brand: 'DENSO', part: '3491 (FK20HBR8)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00NPZS6RQ?tag=redemptionm06-20' },
 { brand: 'DENSO', part: 'FK20HBR8', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FK20HBR8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267832203707?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01263+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3491 (FK20HBR8) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
@@ -84,7 +84,7 @@ rows: [
 { brand: "Toyota (OEM)", part: "90915-YZZN1", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DVV74BZR?tag=redemptionm06-20" },
 { brand: "WIX", part: "WL10332", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH4967", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0007D5DZC?tag=redemptionm06-20" }
 ],
@@ -98,9 +98,9 @@ rows: [
 { brand: "FRAM", part: "CA12289", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B09F6YNL4K?tag=redemptionm06-20" },
 { brand: "Toyota (OEM)", part: "17801-F0020", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0020+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257841324907?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10807", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10807+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480624686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-F0020</b> (service MVP number 17801-YZZ16) from the Sienna\'s OWN row in Toyota\'s Fast Moving Parts Catalog (2021–); FRAM fitment names the Sienna 2021–2026 for CA12289. FRAM Amazon row first. <b>Trap:</b> the GAS-car element 17801-F0050 does NOT fit — every US Sienna in these years is a hybrid. The old van\'s 17801-0P051 does not carry over.'
 },
@@ -112,7 +112,7 @@ rows: [
 { brand: "FRAM", part: "CF12157", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20" },
 { brand: "Toyota (OEM)", part: "87139-58010", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-58010+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/840109821526?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Toyota <b>87139-58010</b> charcoal element (premium replacement 87139-YZZ93) is the Sienna\'s headline number in Toyota\'s Fast Moving Parts Catalog (2021–); FRAM fitment names the Sienna 2021–2026 for CF12157. FRAM Amazon row first. <b>Traps:</b> Toyota lists NO pollen row for this van — do not copy the RAV4\'s 87139-0R030 across — and the old van\'s 87139-YZZ10 / CF10285 does NOT fit.'
 },
@@ -122,11 +122,11 @@ title: 'Spark Plugs — 2021–2026 Toyota Sienna (Hybrid 2.5L)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
 rows: [
 { brand: "DENSO", part: "3524 (FC16HR-Q8)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+3524+FC16HR-Q8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406910532155?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "NGK", part: "96210 (DILKAR6T8)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126600650019?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-01289", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407409115908?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.031 in (0.8 mm), about 120,000-mile interval. Toyota <b>90919-01289</b> = <b>DENSO FC16HR-Q8 (stock 3524)</b> — the Sienna owner\'s manual names FC16HR-Q8 and DENSO\'s own catalog pairs it to 90919-01289; DENSO maker row first. <b>Traps:</b> the old van\'s plugs 90919-01247 and 90919-01263 do NOT fit this engine.'
 },

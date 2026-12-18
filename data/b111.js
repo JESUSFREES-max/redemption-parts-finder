@@ -7,9 +7,9 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'FL-2127', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2127+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820427355096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter (one dealer page mislabels it a cartridge — it is a spin-on can), Ford <b>FL-2127</b> (NU2Z-6731-F) per the 2024 manual\'s Motorcraft table. <b>Warning:</b> its M22×1.5 thread will NOT fit the earlier FL-910-S cars despite the near-identical can — the two do not interchange.'
 },

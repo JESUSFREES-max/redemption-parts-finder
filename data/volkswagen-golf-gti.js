@@ -7,7 +7,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/322267766691?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -21,7 +21,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06L-115-562-B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06L-115-562-B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198728432649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Genuine Volkswagen Audi', part: '06L-115-562-B', price: 'See today\'s price', where: 'ECS Tuning',
@@ -35,11 +35,10 @@ title: 'Engine Air Filter — 2015–2021 Volkswagen Golf GTI (2.0L Turbo)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5QM-129-620',
 rows: [
 { brand: 'MANN-FILTER', part: 'C 30 005', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+30+005+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/355279138078?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '5QM-129-620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CA11499', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11499+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA11499', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Mahle', part: '5Q0129620B / LX 3502 (1 engine air filter)', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/KBQWox' }
 ],
@@ -50,14 +49,12 @@ partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1:
 title: 'Cabin Air Filter — 2015–2021 Volkswagen Golf GTI',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-644-A',
 rows: [
-{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-644-A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MANN-FILTER', part: 'CU 26 009', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+009+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407417533916?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10159', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10159+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF11643', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11643+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487066802?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11643', price: '—', where: 'eBay', nolisting: true }
 ],
 qualifier: {
 question: 'Does your GTI have electronic climate control regulation?',
@@ -67,9 +64,9 @@ options: [
 { label: 'Electronic climate control regulation', oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-669',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-819-669', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-669+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/227588943947?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 26 009', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CUK+26+009+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/353566326039?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'The upgraded odor/allergen element for cars with electronic climate regulation.' }
 ]
@@ -82,7 +79,7 @@ title: 'Spark Plugs — 2015–2018 Volkswagen Golf GTI (2.0L Turbo, CXCA/CXCB)'
 oemBrand: 'NGK', oemPart: 'PLFER7A8EG',
 rows: [
 { brand: 'NGK', part: '94833 (PLFER7A8EG)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94833+PLFER7A8EG+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/860089887919?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '06K-905-601-D', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-905-601-D+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

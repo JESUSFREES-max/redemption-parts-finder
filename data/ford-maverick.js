@@ -7,9 +7,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Motorcraft <b>FL-910-S</b> in the Maverick\'s own manuals for the whole run. <b>Differs from the Escape:</b> the platform-mate Escape\'s 2.0L switched thread (FL-2127) during 2023 — on the Maverick that change does not arrive until 2025 (Ford\'s Oil Quick Reference), so there is NO thread split on a 2022–2024 Maverick. Do not let an Escape listing talk you into FL-2127.'
 },
@@ -21,9 +21,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Motorcraft <b>FL-910-S</b>, shared with the EcoBoost in the Maverick manuals. Rows mirror the 2.0L entry.'
 },
@@ -35,7 +35,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FA-1939', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1939+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10981', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10981+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147299104628?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Motorcraft <b>FA-1939</b> (JX6Z-9601-A) for the whole run in the Maverick manuals. <b>Differs from the Escape:</b> the Escape\'s 2024 change to FA-2065/FA-2064 never happens on the Maverick (FA-2064 is a 2025 Maverick number). WIX ties WA10981 to JX6Z-9601-A in its own application data.'
 },
@@ -45,7 +45,7 @@ title: 'Engine Air Filter — 2022–2024 Ford Maverick (2.5L Hybrid)',
 oemBrand: 'Motorcraft', oemPart: 'FA-1948',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1948', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1948+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406789287209?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — the Hybrid takes its OWN element, Motorcraft <b>FA-1948</b> (LX6Z-9601-A), in the Maverick manuals. <b>Warning:</b> the EcoBoost\'s FA-1939 and its WIX WA10981 cross do NOT fit the Hybrid. OEM row only: the aftermarket crosses seen (FRAM CA12813, WIX WA11407) rest on retailer-tier or internally inconsistent sources and are held.'
 },
@@ -54,10 +54,8 @@ partId: 'cabin-air-filter', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2024,
 title: 'Cabin Air Filter — 2022–2024 Ford Maverick',
 oemBrand: 'Motorcraft', oemPart: 'FP-89',
 rows: [
-{ brand: 'Motorcraft', part: 'FP-89', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-89+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF12772', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12772+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'Motorcraft', part: 'FP-89', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12772', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Motorcraft <b>FP-89</b> in EVERY Maverick manual 2022–2024 — this truck never got the Bronco Sport\'s FP-99/FP-100-A printing changes (FP-100-A exists only as a service supersession; FP-131 is 2025-only). FRAM\'s fitment lists CF12772 for the Maverick 2022–2026 by name.'
 },
@@ -66,10 +64,10 @@ partId: 'spark-plugs', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2
 title: 'Spark Plugs — 2022–2024 Ford Maverick (2.0L EcoBoost)',
 oemBrand: 'Motorcraft', oemPart: 'SP-594',
 rows: [
-{ brand: 'NGK', part: '95927', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '95927 (4-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-594+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406781982115?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594 (6-pack)', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.028–0.031 in. The Maverick 2.0L takes <b>SP-594 for the whole run</b> in its own manuals — never SP-578, and SP-597-X is a 2025+ number here. NGK\'s data (via NAPA\'s NGK listing) names the Maverick 2022–2024 for its 95927 / ILTR6S8 equivalent.'
@@ -82,7 +80,7 @@ rows: [
 { brand: 'Motorcraft', part: 'SP-530', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B009TKP5AW?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'SP-530', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-530+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407351963189?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.049–0.053 in. — the Hybrid plug gap is much wider than the EcoBoost\'s; do not cross them. The Maverick manuals print <b>SP-530</b> for the Hybrid (SP-530-X is ford.com\'s current-packaging form of the same plug). No NGK row: the NGK equivalent rests on a same-engine Escape Hybrid feed, not a Maverick-by-name read, and is held at this catalog\'s standard.'
 },

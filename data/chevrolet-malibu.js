@@ -5,7 +5,7 @@ title: 'Oil Filter — 2016–2017 Chevrolet Malibu (1.5L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'UPF64R',
 rows: [
 { brand: 'ACDelco', part: 'UPF64R', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+UPF64R+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157892897745?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '12670058', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12670058+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -19,7 +19,7 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The GM Malibu manuals list ACDelco <b>PF64</b> for the 1.5L from 2018 on (GM 12640445 in 2018–2019, GM 12696048 in 2020–2022 — the ACDelco number stays PF64). First pick is the genuine ACDelco filter on Amazon. The 2016–2017 1.5L takes UPF64R — see that entry.'
 },
@@ -31,7 +31,7 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The GM Malibu manuals list ACDelco <b>PF64</b> for the 2.0L turbo in every year 2016–2022 (GM 12640445 through 2019, GM 12696048 from 2020 — the ACDelco number stays PF64). First pick is the genuine ACDelco filter on Amazon.'
 },
@@ -43,7 +43,7 @@ rows: [
 { brand: 'ACDelco', part: 'A3208C', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3208C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '23430312', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+23430312+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/313407060613?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. The GM Malibu manuals list GM <b>23430312</b> / ACDelco <b>A3208C</b> for the 1.5L in every year 2016–2022 — this number never changed. The 2.0L takes A3210C — the two look similar but are different elements.'
 },
@@ -67,7 +67,7 @@ rows: [
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF185+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/960312251945?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The GM Malibu manuals list ACDelco <b>CF185</b> for every engine, every year 2016–2022 (GM 13356916 in 2016, GM 13508023 from 2017 — the ACDelco number stays CF185). First pick is the genuine ACDelco filter on Amazon. Same CF185 element as the Equinox and Acadia.'
 },
@@ -88,8 +88,7 @@ partId: 'spark-plugs', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo',
 title: 'Spark Plugs — 2017–2018 Chevrolet Malibu (1.5L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-153',
 rows: [
-{ brand: 'ACDelco', part: '41-153', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-153+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: '41-153', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM', part: '12673527', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12673527+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -100,10 +99,8 @@ partId: 'spark-plugs', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo',
 title: 'Spark Plugs — 2019 Chevrolet Malibu (1.5L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-157',
 rows: [
-{ brand: 'ACDelco', part: '41-157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-157+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'GM', part: '12686362', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12686362+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'ACDelco', part: '41-157', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'GM', part: '12686362', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 4, iridium, factory gap 0.024–0.028 in. The GM 2019 Malibu manual lists GM <b>12686362</b> / ACDelco <b>41-157</b> for the 1.5L — 2019 only in the manuals checked. The 2020–2021 cars take 41-156; the 2022 manual dual-lists two plug numbers, so 2022 is held until a GM catalog read settles which applies.'
 },
@@ -113,7 +110,7 @@ title: 'Spark Plugs — 2020–2021 Chevrolet Malibu (1.5L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-156',
 rows: [
 { brand: 'ACDelco', part: '41-156', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '12683541', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -124,8 +121,8 @@ partId: 'spark-plugs', make: 'Chevrolet', model: 'Malibu', engine: '2.0L Turbo',
 title: 'Spark Plugs — 2016–2022 Chevrolet Malibu (2.0L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-125',
 rows: [
-{ brand: 'ACDelco', part: '41-125', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-125+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: '41-125 (4-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/275809848540?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '12647827', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12647827+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

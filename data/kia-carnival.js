@@ -5,7 +5,7 @@ title: 'Oil Filter — 2022–2025 Kia Carnival (3.5L V6)',
 oemBrand: 'Kia (OEM)', oemPart: '26320-3N000',
 rows: [
 { brand: "Premium Guard", part: "PG99676EX", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Premium+Guard+PG99676EX+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/128059823533?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Kia (OEM)", part: "26320-3N000", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26320-3N000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -20,9 +20,9 @@ rows: [
 url: "https://www.amazon.com/dp/B09T4QG64B?tag=redemptionm06-20" },
 { brand: 'FRAM', part: 'CA12816', price: '—', where: 'eBay', nolisting: true },
 { brand: "ECOGARD", part: "XA11892", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XA11892+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/117200541465?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Kia (OEM)", part: "28113-L1000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+28113-L1000+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256882057352?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Kia <b>28113-L1000</b>: Premium Guard\'s PA99540 application data names the 2022–2027 Carnival 3.5L for this number, with WIX WA11090, FRAM CA12816 and ECOGARD XA11892 as the maker crosses; WIX\'s own listing names the Carnival for WA11090 and leads here. <b>Trap:</b> 28113-L5100 / WA11259 is the 2025 Carnival Hybrid 1.6T filter — a different application.'
 },

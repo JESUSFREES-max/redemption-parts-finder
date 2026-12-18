@@ -14,10 +14,8 @@ partId: 'cabin-air-filter', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2
 title: 'Cabin Air Filter — 2021–2022 Ford Bronco Sport',
 oemBrand: 'Motorcraft', oemPart: 'FP-89',
 rows: [
-{ brand: 'Motorcraft', part: 'FP-89', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-89+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF12772', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12772+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'Motorcraft', part: 'FP-89', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12772', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Motorcraft <b>FP-89</b> in the 2021–2022 Bronco Sport manuals. FRAM\'s own fitment names the Bronco Sport 2021–2026 for CF12772, covering both cabin eras of this car.'
 },
@@ -26,10 +24,8 @@ partId: 'cabin-air-filter', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2024,
 title: 'Cabin Air Filter — 2022–2024 Ford Maverick',
 oemBrand: 'Motorcraft', oemPart: 'FP-89',
 rows: [
-{ brand: 'Motorcraft', part: 'FP-89', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-89+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF12772', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12772+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'Motorcraft', part: 'FP-89', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12772', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Motorcraft <b>FP-89</b> in EVERY Maverick manual 2022–2024 — this truck never got the Bronco Sport\'s FP-99/FP-100-A printing changes (FP-100-A exists only as a service supersession; FP-131 is 2025-only). FRAM\'s fitment lists CF12772 for the Maverick 2022–2026 by name.'
 },
@@ -88,7 +84,7 @@ title: 'Spark Plugs — 2020–2021 Chevrolet Malibu (1.5L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-156',
 rows: [
 { brand: 'ACDelco', part: '41-156', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '12683541', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -102,7 +98,7 @@ title: 'Cabin Air Filter — 2023–2025 Honda Pilot',
 oemBrand: 'Honda (OEM)', oemPart: '80292-TYA-A41',
 rows: [
 { brand: 'Honda (OEM)', part: '80292-TYA-A41', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+80292-TYA-A41+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/387230780697?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. This generation takes a NEW element, Honda <b>80292-TYA-A41</b> — the prior generation\'s 80292-SDA-407 is a different size family and does NOT carry over. No aftermarket row is shown yet: the size-family candidates have not been confirmed for this Pilot in a maker\'s own catalog, and this site does not publish a cross on inference.'
 },
@@ -114,11 +110,11 @@ rows: [
 { brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11182+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/237082286841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
 { brand: 'WIX', part: '49101', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49101+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Acura (OEM)', part: '80292-TYA-A41', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+80292-TYA-A41+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

@@ -66,7 +66,7 @@ url: 'https://www.ebay.com/itm/128007656041?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: 'WL10033', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/363788039663?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Kia (OEM)', part: '26320-3CKB0', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26320-3CKB0+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147685460066?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge filter (service kit). <b>2019–2020 only:</b> the 2018 Sorento 3.3L takes the earlier kit (26320-3CAA0, listed separately on this site). Do not mix them.'
 },
@@ -141,7 +141,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MAHLE', part: 'OX 1349', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MAHLE+OX+1349+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406969098646?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Kia <b>26350-2S000</b> (current kit 26350-2S001) for BOTH 2.5L engines, verified FOR THE MQ4 SORENTO by name in ECOGARD\'s maker article (its S11914 names the 2021–2022 Sorento 2.5L). <b>Traps:</b> the old Sorento\'s spin-on 26300-35505 and the 3.3L kits (26320-3CAA0 / 26320-3CKB0) do NOT fit this car. Oil: 2.5L NA 0W-20, 2.5L Turbo 0W-30, 6.1 qt.'
 },
@@ -172,7 +172,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+filter&mkci
 { brand: 'MANN-FILTER', part: 'CU 23 024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+23+024+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'XC11893', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Kia <b>97133-L1000</b>; the FRAM-group catalog bulletin ties CF12820 to this number and the Sorento IV, and FRAM fitment lists the Sorento 2021–2026 by name. <b>Traps:</b> the old Sorento\'s 97133-C5000 does NOT fit, and 97133-L1100 is not this car\'s headline number. Spark plugs are not listed yet — no Kia or NGK primary source names an MQ4 plug, so they are held rather than guessed.'
 },
@@ -184,9 +184,9 @@ rows: [
 { brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
 { brand: "Hyundai/Kia (OEM)", part: "26350-2M000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800907510409?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10473", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Kia <b>26350-2M000</b> for the facelift Sorento Hybrid and Plug-In Hybrid; WIX\'s WL10473 application data names the Sorento 1.6L Hybrid/PHEV year by year for 2024 and 2025. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine.'
 },

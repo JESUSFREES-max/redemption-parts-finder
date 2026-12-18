@@ -23,7 +23,7 @@ rows: [
 { brand: 'EPAuto', part: 'GP943 (28113-A9100)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07MLHNLZ5?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '28113-A9100', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-A9100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/187332924633?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11943', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: 'WA10271', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/155437793821?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
@@ -35,8 +35,7 @@ partId: 'cabin-air-filter', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 20
 title: 'Cabin Air Filter — 2020–2025 Hyundai Palisade (3.8L V6)',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-S8000',
 rows: [
-{ brand: 'Hyundai (OEM)', part: '97133-S8000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-S8000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Hyundai (OEM)', part: '97133-S8000', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CF12936', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12936+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10080', price: 'See today\'s price', where: 'eBay',

@@ -5,11 +5,11 @@ title: 'Oil Filter (Cartridge) — 2015–2016 Chevrolet Colorado (3.6L V6 LFX)'
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF2129',
 rows: [
 { brand: 'ACDelco', part: 'PF2129 (GM 25177917)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF2129+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156962435447?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH8765', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH8765+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Purolator', part: 'L25274', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Purolator+L25274+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/307257974091?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element (not a spin-on). GM\'s 2015 Colorado manual table lists <b>25177917 / ACDelco PF2129</b> for the 3.6L LFX; the Hengst maker catalog crosses FRAM CH8765 and Purolator L25274 to it. <b>Do NOT use a PF63 spin-on on this truck</b> — that filter belongs to other GM vehicles. Scope is the manual-verified 2015–2016 LFX years; the 2017+ LGZ engine is still being verified (a PF2130 supersession is reported but not yet confirmed from a GM source).'
 },
@@ -23,7 +23,7 @@ url: 'https://www.amazon.com/dp/B00S0A6FRE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA11959', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11959+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10256', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10256+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487065610?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. GM\'s manual table lists <b>94775933 / ACDelco A3195C</b> for the Colorado (all engines); the FRAM/WIX catalog table pairs FRAM CA11959 and WIX WA10256 with it for the 2015–2019 trucks.'
 },
@@ -33,11 +33,11 @@ title: 'Cabin Air Filter — 2015–2016 Chevrolet Colorado',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF196',
 rows: [
 { brand: 'ACDelco', part: 'CF196 (GM 23135671)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF196+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198726773490?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. GM\'s manual table lists <b>23135671 / ACDelco CF196</b>; maker cross lists pair FRAM CF11966 and WIX 24211 with that GM number for the Colorado.'
 },
@@ -48,12 +48,12 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-109',
 rows: [
 { brand: 'ACDelco', part: '41-109', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00496LZIW?tag=redemptionm06-20' },
-{ brand: 'NGK', part: '90117 (ILTR6E11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+90117+ILTR6E11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '90117 (ILTR6E11) (6-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/298316122938?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'ITV16', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/162160213183?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco', part: '41-109 (GM 12622561)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-109+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928095?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.037–0.043 in. GM\'s 2015 Colorado manual table lists <b>12622561 / ACDelco 41-109</b> for the 3.6L — the same plug this catalog verifies for the Traverse. NGK\'s official cross-reference ties its ILTR6E11 (90117) to the 41-109, and DENSO\'s cross ties the ITV16 to it. Scope is the manual-verified 2015–2016 LFX years.'
 },
@@ -63,7 +63,7 @@ title: 'Oil Filter (Cartridge) — 2017–2022 Chevrolet Colorado (3.6L V6 LGZ)'
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF2257G',
 rows: [
 { brand: 'ACDelco', part: 'PF2257G (GM 55594651)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF2257G+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/305440208023?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element (not a spin-on). GM’s own Colorado owner manuals (2019 and 2022 read directly) list <b>55594651 / ACDelco PF2257G</b> for the 3.6L LGZ. <b>Do NOT use PF2129 or PF2130</b> — those cartridges fit the 2015–2016 LFX engine only — and do not use a PF63 spin-on.'
 },
@@ -77,7 +77,7 @@ url: 'https://www.amazon.com/dp/B00S0A6FRE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA11959', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11959+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10256', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10256+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487065610?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. GM’s Colorado manuals list <b>94775933 / ACDelco A3195C</b> for all engines — the air filter did not change when the LGZ replaced the LFX, and the FRAM/WIX maker tables pair CA11959 and WA10256 with it.'
 },
@@ -87,11 +87,11 @@ title: 'Cabin Air Filter — 2017–2022 Chevrolet Colorado',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF196',
 rows: [
 { brand: 'ACDelco', part: 'CF196 (GM 23135671)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF196+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198726773490?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. GM’s Colorado manuals list <b>23135671 / ACDelco CF196</b> across the whole generation; maker cross lists pair FRAM CF11966 and WIX 24211 with that GM number.'
 },
@@ -101,7 +101,7 @@ title: 'Spark Plugs — 2017–2022 Chevrolet Colorado (3.6L V6 LGZ)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-130',
 rows: [
 { brand: 'ACDelco', part: '41-130 (GM 12646780)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722322849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.031–0.035 in. GM’s Colorado manuals list <b>12646780 / ACDelco 41-130</b> for the 3.6L LGZ — the same plug this catalog verifies for the GMC Acadia 3.6L. <b>Do NOT use 41-109</b> — that is the 2015–2016 LFX plug (and the Traverse plug). No NGK/DENSO equivalent published yet: none was verified in the plug makers’ own catalogs for 41-130 this pass.'
 },
@@ -113,11 +113,11 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'PF64', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10290', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. GM’s Colorado owner manuals list <b>ACDelco PF64</b> for the 2.5L four across the generation (GM number 12640445 in the early manuals; the 2022 manual lists 12696048/12706595 — the ACDelco PF64 service filter is the same). <b>Do NOT use the 3.6L cartridges</b> (PF2129/PF2130/PF2257G) — the 2.5L takes this spin-on.'
 },
@@ -127,7 +127,7 @@ title: 'Spark Plugs — 2015–2022 Chevrolet Colorado (2.5L L4)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-115',
 rows: [
 { brand: 'ACDelco', part: '41-115 (GM 12627160)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-115+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928010?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.037–0.043 in. GM’s Colorado manuals list <b>12627160 / ACDelco 41-115</b> for the 2.5L in every year checked (2015, 2019, 2022). <b>Do NOT use 41-109 or 41-130</b> — those are the 3.6L plugs.'
 },
@@ -137,13 +137,13 @@ title: 'Oil Filter — 2023–2026 Chevrolet Colorado (2.7L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF66 (GM 12727115)',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Purolator", part: "LX12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Purolator+LX12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920083614185?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b> (GM 12727115) from the genuine 2023 and 2024 Colorado manual parts tables; FRAM and WIX applications run the Colorado through 2026 (the 2025/2026 manuals dropped the parts table). <b>Trap:</b> PF64 is the same can size but threads M22x1.5 vs PF66 1-16 — the old truck\'s PF64/PF2257G/PF2129/PF2130 never fit this one.'
 },
@@ -155,7 +155,7 @@ rows: [
 { brand: "K&N", part: "33-5143", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0CX1ZRMT7?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3258C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3258C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145827739913?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84848112", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84848112+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -171,7 +171,7 @@ url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box; 22,500-mile interval. ACDelco <b>CF185</b> (GM 13508023) from the genuine 2023 and 2024 Colorado manual tables — the manuals specify CF185 for this truck even though its sibling CF184 sits in the same cross family; application data runs the Colorado 2.7L through 2026. The old truck\'s CF196 is the same size family but is not this truck\'s OE number.'
 },
@@ -183,7 +183,7 @@ rows: [
 { brand: "NGK", part: "94956 (ILNFR9B7G)", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94956+ILNFR9B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-106-IP+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820126560958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12688094", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12688094+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

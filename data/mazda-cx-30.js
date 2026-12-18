@@ -7,9 +7,9 @@ rows: [
 { brand: 'Mazda (OEM)', part: '1WPE-14-302', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KWELWOW?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: '1WPE-14-302', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+1WPE-14-302+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/201344946107?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57002', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57002+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The current US Mazda number is <b>1WPE-14-302</b> — the same filter long sold as <b>PE01-14-302A</b> (one genuine Mazda listing carries both numbers), verified for the CX-30 by name in genuine-Mazda dealer data. WIX 57002 is the SkyActiv-spec cross (DENSO\'s cross table). <b>Turbo owners:</b> the 2.5T takes 1WPY-14-302 / PY8W-14-302 — do not use this one. No FRAM row: no FRAM catalog entry naming the CX-30 was verified.'
 },
@@ -19,9 +19,8 @@ title: 'Engine Air Filter — 2020–2024 Mazda CX-30 (2.5L Non-Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PAH9-13-3A0A',
 rows: [
 { brand: 'Mazda (OEM)', part: 'PAH9-13-3A0A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PAH9-13-3A0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CA12668', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12668+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/204207731879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA12668', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Panel filter — Mazda <b>PAH9-13-3A0A</b> (also listed as <b>PAJ8-13-3A0A</b> for this car). FRAM Group\'s own catalog bulletin names the CX-30 for its CA12668 cross of this number. <b>Trap:</b> PE07-13-3A0A / FRAM CA11259 is the older Mazda3/CX-5 element and does NOT fit. No WIX row: WIX numbers conflict (WA9950 vs WA11107) and are held until a WIX lookup settles it.'
 },
@@ -33,7 +32,7 @@ rows: [
 { brand: 'WIX', part: 'WP10545', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D14WV533?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'BDGF-61-J6X', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+BDGF-61-J6X+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/286877662495?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Mazda <b>BDGF-61-J6X</b> (value-line BDGF61J6XMV is the same element); WIX\'s WP10545 listing names the CX-30 2.5L and this OEM number, and is the cheaper, faster first pick here. <b>Trap:</b> KD45-61-J6X is the CX-5 cabin filter — it does NOT fit this car.'
 },
@@ -43,9 +42,9 @@ title: 'Spark Plugs — 2020–2022 Mazda CX-30 (2.5L Non-Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110',
 rows: [
 { brand: 'NGK', part: '94124 (ILKAR7L11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PE5R-18-110', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/323957030462?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, pre-gapped 0.044 in — do not adjust. Mazda USA\'s CX-30 manuals specify <b>PE5R-18-110</b> (or PE5S-18-110) for the 2.5L; NGK\'s ILKAR7L11 (94124) is the plug-maker equivalent for this plug family. <b>2023–2024 owners:</b> see the separate 2023–24 entry — cars with cylinder deactivation take a different plug.'
 },
@@ -55,7 +54,7 @@ title: 'Spark Plugs — 2023–2024 Mazda CX-30 (2.5L Non-Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110-A',
 rows: [
 { brand: 'NGK', part: '94124 (ILKAR7L11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PE5R-18-110-A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

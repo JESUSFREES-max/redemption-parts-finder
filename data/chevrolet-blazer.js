@@ -7,11 +7,11 @@ rows: [
 { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> (GM 12696048 in all three years, including 2019) from the genuine Blazer manuals for the 2.5L, which was dropped after 2021. <b>Traps:</b> FRAM PH10060 looks identical but bypasses at a much lower pressure — never substitute; the 2.0L Turbo takes PF66 and the 3.6L takes PF63E/UPF63R — three different filters on one model.'
 },
@@ -21,11 +21,11 @@ title: 'Oil Filter — 2020–2024 Chevrolet Blazer (2.0L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b> from the genuine Blazer manuals for the 2.0L Turbo LSY (GM 55495105, progressing to 12727115 for 2024 — the ACDelco number stays PF66). There is no 2.0L in the 2019 Blazer. <b>Warning:</b> PF64 does NOT fit — the cans look the same but PF64 is M22 thread and PF66 is 1-16 thread.'
 },
@@ -50,7 +50,7 @@ title: 'Oil Filter — 2020–2025 Chevrolet Blazer (3.6L V6)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'UPF63R (GM 12693541)',
 rows: [
 { brand: "ACDelco (OEM)", part: "UPF63R", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+UPF63R+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820376338080?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>UPF63R</b> (GM 12693541) from the genuine Blazer manuals for the 3.6L LGX from 2020. The 2025 scope rests on GM bulletin 19-NA-020, which names the Blazer 2019–2025 with the 3.6L for this filter (the 2025 manual dropped its parts table, so no other 2025 part is published yet). OEM row only — no WIX or FRAM cross was verified for UPF63R. <b>Warning per the bulletin:</b> replace with UPF63R, NOT a plain PF63.'
 },
@@ -61,8 +61,7 @@ oemBrand: 'ACDelco (OEM)', oemPart: 'A3212C (GM 23321606)',
 rows: [
 { brand: "ACDelco (OEM)", part: "A3212C", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20" },
-{ brand: "FRAM", part: "CA12166", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12166+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CA12166", price: '—', where: 'eBay', nolisting: true },
 { brand: "ACDelco (OEM)", part: "A3212C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -78,7 +77,7 @@ url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. ACDelco <b>CF185</b> (GM 13508023) in every genuine Blazer manual read, 2019–2024, all engines; FRAM CF11966 and WIX 24211 are the maker crosses for this GM number. <b>Trap:</b> CF184 is not the Blazer filter.'
 },
@@ -88,9 +87,9 @@ title: 'Spark Plugs — 2019–2021 Chevrolet Blazer (2.5L)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-115 (GM 12627160)',
 rows: [
 { brand: "NGK", part: "96329 (ILTR5L11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96329+ILTR5L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/307174465000?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-115", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-115+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928010?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.037–0.043 in, preset — do not re-gap. ACDelco <b>41-115</b> (GM 12627160) from the genuine Blazer manuals for the 2.5L, which exists only 2019–2021. The NGK cross document lists 96329 / ILTR5L11 for 41-115. <b>Trap:</b> the 2.0L and 3.6L plugs do not interchange with this one.'
 },
@@ -100,7 +99,7 @@ title: 'Spark Plugs — 2020–2024 Chevrolet Blazer (2.0L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-103-IP (GM 55504354)',
 rows: [
 { brand: "ACDelco (OEM)", part: "41-103-IP", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-103-IP+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116209382?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.026–0.030 in, preset — do not re-gap. ACDelco <b>41-103-IP</b> (GM 55504354) from the genuine Blazer manuals for the 2.0L Turbo LSY. OEM row only — no NGK or DENSO number was verified for this car by name. <b>Trap:</b> there is no 2.0L in the 2019 Blazer.'
 },
@@ -110,7 +109,7 @@ title: 'Spark Plugs — 2019–2024 Chevrolet Blazer (3.6L V6)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-130 (GM 12646780)',
 rows: [
 { brand: "ACDelco (OEM)", part: "41-130", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722322849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.031–0.035 in, preset — do not re-gap. ACDelco <b>41-130</b> (GM 12646780) from the genuine Blazer manuals for the 3.6L LGX, unchanged across all years. OEM row only — no NGK or DENSO equivalent was verified in maker catalogs. <b>Trap:</b> the Traverse 3.6L takes 41-109 — a different plug that does NOT fit this engine, even though the Traverse is the platform sibling.'
 },

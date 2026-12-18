@@ -7,7 +7,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-910-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/326377133603?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The Ford Mustang manuals list Motorcraft <b>FL-910-S</b> for the 2.3L EcoBoost in every manual checked (2015, 2017, 2019, 2020, 2022, 2023) — this number never changed. First pick is the genuine Motorcraft filter on Amazon. The V8 and the 2015–2017 V6 take FL-500-S.'
 },
@@ -19,7 +19,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-500-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-500-S', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820427355123?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The Ford Mustang manuals list Motorcraft <b>FL-500-S</b> for the 5.0L V8 in every manual checked (2015, 2017, 2018, 2019, 2020, 2022, 2023) — this number never changed. The 2015–2017 3.7L V6 takes this same FL-500-S. First pick is the genuine Motorcraft filter on Amazon. The 2.3L EcoBoost takes FL-910-S.'
 },
@@ -49,7 +49,7 @@ title: 'Cabin Air Filter — 2017–2023 Ford Mustang',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-78',
 rows: [
 { brand: 'Motorcraft', part: 'FP-78', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-78+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820427354946?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The Ford Mustang manuals list Motorcraft <b>FP-78</b> in every manual checked from 2017 on (2017, 2019, 2020, 2022, 2023). The 2015 car takes FP53 — see that entry.'
 },
@@ -59,7 +59,7 @@ title: 'Spark Plugs — 2015–2019 Ford Mustang (2.3L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-537',
 rows: [
 { brand: 'Motorcraft', part: 'SP-537', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-537+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820214304747?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.028–0.031 in (the 2015 manual prints 0.027–0.031). The Ford Mustang manuals list Motorcraft <b>SP-537</b> for the 2.3L EcoBoost in 2015, 2017 and 2019. From 2020 the plug changed to SP-550 — see that entry.'
 },
@@ -69,7 +69,7 @@ title: 'Spark Plugs — 2020–2023 Ford Mustang (2.3L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-550',
 rows: [
 { brand: 'Motorcraft', part: 'SP-550', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-550+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137808367744?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.028–0.031 in. The Ford Mustang manuals list Motorcraft <b>SP-550</b> for the 2.3L EcoBoost in 2020, 2022 and 2023. The 2015–2019 cars take SP-537 — do not mix them.'
 },
@@ -119,7 +119,7 @@ title: 'Spark Plugs — 2022–2023 Ford Mustang (5.0L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
 rows: [
 { brand: 'Motorcraft', part: 'SP-589', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406684428096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, iridium, factory gap 0.049–0.053 in. The Ford Mustang manuals list Motorcraft <b>SP-589</b> for the 5.0L in 2022 and 2023; the Mach 1 takes this same plug. The 2021 plug is held (not confirmed from a manual yet) — if your car is a 2021, text De the VIN and he will confirm the exact plug.'
 },

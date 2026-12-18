@@ -5,7 +5,7 @@ title: 'Spark Plugs — 2022–2025 Nissan Frontier (3.8L V6)',
 oemBrand: 'Nissan (OEM spec)', oemPart: 'FXE22HR-11',
 rows: [
 { brand: 'DENSO', part: 'FXE22HR-11', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298639302410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'IXEH22TT', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'DF7H-11B (1317)', price: 'See today\'s price', where: 'eBay',
@@ -19,9 +19,9 @@ title: 'Cabin Air Filter — 2022–2025 Nissan Frontier (3.8L V6)',
 oemBrand: 'WIX', oemPart: '24479',
 rows: [
 { brand: 'WIX', part: '24479', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24479+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/154728918806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10743', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10743+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/236625979578?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Single panel behind the glove box (glove box comes out). WIX\'s catalog lists <b>24479</b> for the 2022–2026 Frontier; FRAM CF10743 appears in WIX\'s own cross list. The 2005–2021 Frontier used a different two-piece filter — it does not fit this truck. Nissan\'s catalog number for this filter is not published here until it is verified in the Nissan catalog.'
 },
@@ -37,7 +37,7 @@ url: "https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20" },
 { brand: "FRAM", part: "PH7317", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Nissan (OEM)", part: "15208-9E01A", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-9E01A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154653615067?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The 3.8L VQ38DD takes Nissan <b>15208-9E01A</b> (superseding 15208-9E000): WIX application data names its 57356 for this exact truck and engine, and maker fit lists name the Frontier 3.8L for this filter. <b>Traps:</b> the smaller car filter 15208-65F0E does NOT fit this truck despite generic listings lumping the Frontier in, and 15208-65F1A/65F1B are not substitutes (Nissan bulletin NPSB/24-808). The Frontier engine air filter is not published yet — its candidate number could not be verified in a Nissan or maker catalog, so it is held rather than guessed.'
 },

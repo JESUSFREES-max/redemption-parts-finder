@@ -19,7 +19,7 @@ rows: [
 url: 'https://www.ebay.com/itm/198693899165?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '17801-0P051', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: '49430', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49430+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/363641470700?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'EPAuto', part: 'GP075', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01GIK5924?tag=redemptionm06-20' }
 ],
@@ -31,9 +31,9 @@ title: 'Engine Air Filter — 2016–2022 Lexus RX 350 (3.5L V6)',
 oemBrand: 'Lexus (OEM)', oemPart: '17801-0P051',
 rows: [
 { brand: 'Lexus (OEM)', part: '17801-0P051', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+17801-0P051+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/266254665157?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49430', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49430+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/363641470700?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10755', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10755+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'EPAuto', part: 'GP075', price: 'See today\'s price', where: 'Amazon',
@@ -47,11 +47,11 @@ title: 'Engine Air Filter — 2013–2018 Toyota Avalon (3.5L V6)',
 oemBrand: 'Toyota (OEM)', oemPart: '17801-0P051',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-0P051', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0P051+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407349199137?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10755', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10755+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49430', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49430+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/363641470700?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-0P051</b> (service number 17801-YZZ11) from the Fast Moving Parts Catalog\'s Avalon line, with FRAM CA10755 and WIX 49430 as the verified crosses for this element. OEM kept first. <b>Traps:</b> the Avalon Hybrid takes 17801-0V020 / FRAM CA10677 — a different element — and 17801-0P010 is the Tacoma/Tundra filter, not this car.'
 }
@@ -63,13 +63,13 @@ title: 'Engine Air Filter — 2014–2017 Lexus IS 250 / IS 350',
 oemBrand: 'Lexus (OEM)', oemPart: '17801-31170',
 rows: [
 { brand: 'Lexus (OEM)', part: '17801-31170', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+17801-31170+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/263670243551?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49240', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49240+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257810052063?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10996', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10996+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '143-3652', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+143-3652+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406880352369?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Lexus <b>17801-31170</b>, named for the IS 250/350 in maker fitment data (HKS sheet; MANN C 24 150 OE references), with WIX 49240, FRAM CA10996 and DENSO 143-3652 as the maker crosses. OEM kept first — no clear separation. <b>Trap:</b> 17801-0P051 / FRAM CA10755 is the larger Camry/Highlander element and does NOT fit this car, despite look-alike 17801-311xx numbers in listings. 2018+ IS 350 air is held pending a catalog check for the FKS cars.'
 },
@@ -79,13 +79,13 @@ title: 'Engine Air Filter — 2013–2020 Lexus GS 350',
 oemBrand: 'Lexus (OEM)', oemPart: '17801-31170',
 rows: [
 { brand: 'Lexus (OEM)', part: '17801-31170', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+17801-31170+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/263670243551?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49240', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49240+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257810052063?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10996', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10996+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '143-3652', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+143-3652+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406880352369?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Lexus <b>17801-31170</b>, assigned to all GS 350 body codes in maker catalog data (the same verified element as the IS 250/350 entry), with WIX 49240, FRAM CA10996 and DENSO 143-3652 as the maker crosses. OEM kept first. <b>Traps:</b> 17801-31130 is the Camry/RX element and 17801-0P051 is the larger Highlander/ES element — neither fits this car.'
 }

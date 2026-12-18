@@ -29,7 +29,7 @@ title: 'Spark Plugs — 2022–2025 Honda Civic (2.0L)',
 oemBrand: 'Honda (OEM)', oemPart: '12290-RDF-A01',
 rows: [
 { brand: 'NGK', part: '96964', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96964+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377170233872?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '96964 (ONE plug — buy 4)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01MFAJYXY?tag=redemptionm06-20' },
 { brand: 'Honda (OEM)', part: '12290-RDF-A01', price: 'See today\'s price', where: 'eBay',
@@ -44,10 +44,8 @@ partId: 'spark-plugs', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo',
 title: 'Spark Plugs — 2019 Chevrolet Malibu (1.5L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-157',
 rows: [
-{ brand: 'ACDelco', part: '41-157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-157+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'GM', part: '12686362', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12686362+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'ACDelco', part: '41-157', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'GM', part: '12686362', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 4, iridium, factory gap 0.024–0.028 in. The GM 2019 Malibu manual lists GM <b>12686362</b> / ACDelco <b>41-157</b> for the 1.5L — 2019 only in the manuals checked. The 2020–2021 cars take 41-156; the 2022 manual dual-lists two plug numbers, so 2022 is held until a GM catalog read settles which applies.'
 },
@@ -56,12 +54,10 @@ partId: 'spark-plugs', make: 'Chevrolet', model: 'Cruze', y0: 2019, y1: 2019,
 title: 'Spark Plugs — 2019 Chevrolet Cruze (1.4L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-157',
 rows: [
-{ brand: 'ACDelco', part: '41-157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-157+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'GM', part: '12686362', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12686362+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: '41-157', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'GM', part: '12686362', price: '—', where: 'eBay', nolisting: true },
 { brand: 'NGK', part: '91970 (ILNAR8B7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.024–0.028 in (preset — do not re-gap). GM <b>12686362</b> / ACDelco <b>41-157</b> from the 2019 GM Cruze manual — the plug changed for 2019 only. The NGK 91970 row rests on NGK cross data listing GM 12686362 among the numbers it replaces; the ACDelco row is the manual-verified pick. <b>Trap:</b> do not pull the 2016–2018 41-153 forward into 2019, and 41-122 fits the older Cruze Limited only.'
 }
@@ -76,8 +72,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+04892339AA+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57060', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'PH10125', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10125+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH10125', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MANN-FILTER', part: 'W 815/81', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+815+81+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -93,7 +88,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+04892339AA+oil+filter&mkcid=1&m
 { brand: 'WIX', part: '57060', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH10060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920196973245?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter, Mopar MO-339 family — WIX\'s own interchange catalog crosses both <b>04892339AA</b> and its current supersession 4892339BE to the WIX 57060. Note the Compass takes the FRAM PH10060 cross, NOT the Cherokee 2.4L\'s PH10125 — same engine family, different filter spec per the maker catalogs. <b>2017 warning:</b> two different Compasses were sold as 2017s — these numbers fit the NEW-body MP Compass only (VIN starts <b>3C4NJ</b>, Tigershark SOHC engine). If your 2017 VIN starts 1C4NJ, you have the older Compass and these parts do not fit.'
 },
@@ -107,7 +102,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+04892339AA+oil+filter&mkcid=1&m
 { brand: 'WIX', part: '57060', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH10060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920196973245?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter, Mopar MO-339 family — WIX\'s own application list names the <b>Jeep Renegade 2015–2021 2.4L</b> for their 57060, which crosses Mopar <b>04892339AA</b> (current supersession 4892339BE). Same filter as the Compass MP in this catalog, verified for the Renegade by name. <b>Warnings:</b> guides naming FRAM PH10575 / WIX 57502 have the wrong family — the verified FRAM cross is PH10060; and 68157291AA is not an oil filter at all (it is a Ram Cummins fuel filter). The 2.4L was dropped for 2022 — 2022 Renegades are 1.3L Turbo only and take different parts.'
 },
@@ -151,8 +146,7 @@ partId: 'spark-plugs', make: 'Ford', model: 'F-250 Super Duty', motor: 'Gas', en
 title: 'Spark Plugs — 2020–2021 Ford F-250/F-350 Super Duty (7.3L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-586',
 rows: [
-{ brand: "Motorcraft", part: "SP-586", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-586+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "Motorcraft", part: "SP-586", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 8, gap 0.049–0.053 in. (1.25–1.35 mm). The 2020 and 2021 manuals\' 7.3L tables list <b>SP-586</b>. <b>Do NOT use SP-589 here</b> — that is the 2022 truck\'s plug in Ford\'s table; no Ford supersession of SP-586 to SP-589 was verified, so the years are published as printed.'
 },
@@ -161,8 +155,7 @@ partId: 'spark-plugs', make: 'Ford', model: 'F-350 Super Duty', motor: 'Gas', en
 title: 'Spark Plugs — 2020–2021 Ford F-250/F-350 Super Duty (7.3L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-586',
 rows: [
-{ brand: "Motorcraft", part: "SP-586", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-586+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "Motorcraft", part: "SP-586", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 8, gap 0.049–0.053 in. (1.25–1.35 mm). The 2020 and 2021 manuals\' 7.3L tables list <b>SP-586</b>. <b>Do NOT use SP-589 here</b> — that is the 2022 truck\'s plug in Ford\'s table; no Ford supersession of SP-586 to SP-589 was verified, so the years are published as printed.'
 }

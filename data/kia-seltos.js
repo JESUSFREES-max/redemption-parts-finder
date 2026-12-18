@@ -11,7 +11,7 @@ url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH3593A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3593A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'X4459', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4459+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198820310772?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on — Kia <b>26300-35505</b>, verified FOR THE SELTOS by name (not copied from the Kona). WIX row leads on price and shipping. <b>Trap:</b> FRAM lists two numbers against this filter family — PH3593A is the one published here; the 1.6L Turbo car\'s parts do not carry to this 2.0L. Spark plugs held — retailer-tier candidate only.'
 },
@@ -21,13 +21,13 @@ title: 'Engine Air Filter — 2021–2024 Kia Seltos 2.0L',
 oemBrand: 'Kia (OEM)', oemPart: '28113-Q5000',
 rows: [
 { brand: 'Kia (OEM)', part: '28113-Q5000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+28113-Q5000+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/117268843064?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01MU394WL?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA12057', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12057+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267526826676?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10420', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10420+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/146799489121?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Kia <b>28113-Q5000</b>, the Seltos\'s own headline number (the Kona\'s 28113-F2000 is the platform-mate reference for the same element, but this entry headlines the Kia number verified for the Seltos). OEM leads: no cheaper-and-faster separation was proven among the Seltos-verified rows. No ECOGARD row — ECOGARD\'s own fit list does not name the Seltos.'
 },
@@ -36,12 +36,11 @@ partId: 'cabin-air-filter', make: 'Kia', model: 'Seltos', engine: '2.0L', y0: 20
 title: 'Cabin Air Filter — 2021–2024 Kia Seltos',
 oemBrand: 'Kia (OEM)', oemPart: '97133-J9000',
 rows: [
-{ brand: 'FRAM', part: 'CF12160', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12160+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12160', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Kia (OEM)', part: '97133-J9000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-J9000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/186904360485?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10265', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10265+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480627632?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Kia <b>97133-J9000</b> (current Kia service kit K2C79-AC001 replaces it), verified FOR THE SELTOS by name — the same physical CF12160-family element as the Kona, under the Seltos\'s own number. No ECOGARD row: its candidate numbers conflict, so that row is held.'
 },

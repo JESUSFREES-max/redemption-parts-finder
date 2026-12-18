@@ -5,7 +5,7 @@ title: 'Oil Filter — 2016–2017 Chevrolet Malibu (1.5L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'UPF64R',
 rows: [
 { brand: 'ACDelco', part: 'UPF64R', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+UPF64R+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157892897745?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '12670058', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12670058+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -17,13 +17,12 @@ title: 'Oil Filter — 2016–2017 Chevrolet Cruze (1.4L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'UPF64R',
 rows: [
 { brand: 'ACDelco', part: 'UPF64R', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+UPF64R+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'GM', part: '12674698', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12674698+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157892897745?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'GM', part: '12674698', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The GM Cruze manuals list GM <b>12674698</b> / ACDelco <b>UPF64R</b> (the high-efficiency Ultraguard filter) for the 1.4L LE2 in 2016–2017. The 2018+ cars take PF64 instead — see that entry. GM specified the UPF64R for these two years, so do not substitute a plain PF64 here. <b>Trap:</b> PF48-class filters (FRAM PH10060 type) have roughly half this filter\'s bypass pressure. <b>2016 warning:</b> the 2016 Cruze Limited (old body, 1.4L LUV / 1.8L) is a DIFFERENT car — it takes the PF2257G cartridge, A3144C air filter and 41-122 plugs; do not use these rows on a Limited.'
 }

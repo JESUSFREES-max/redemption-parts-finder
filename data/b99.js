@@ -23,9 +23,9 @@ rows: [
 { brand: 'EPAuto', part: 'CP285 (CF10285)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01AXAB7YE?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-50100', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-50100+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/282504816647?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24511', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24511+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198798961225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. This generation\'s own Toyota number is <b>87139-50100</b> (service replacements 87139-YZZ20 standard / 87139-YZZ10 charcoal) per the Fast Moving Parts Catalog — most listings lump it with the older cars\' 87139-07010, which is NOT this car\'s number. The EPAuto CP285 row names this OEM number and leads as the cheaper, faster verified option; WIX 24511\'s own interchange names 87139-50100 directly.'
 },
@@ -41,7 +41,7 @@ url: "https://www.amazon.com/dp/B00KTHKHCA?tag=redemptionm06-20" },
 { brand: "FRAM", part: "CF10285", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20" },
 { brand: "WIX", part: "24511", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24511+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198798961225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The GX 460 takes <b>87139-50100</b> — WIX\'s own interchange lists that number for 24511, and EPAuto\'s CP285 listing names the GX 460 2010–2023 for it (Amazon row first). <b>Trap:</b> the GX 550\'s 87139-60030 does NOT fit this truck.'
 },
@@ -108,7 +108,7 @@ rows: [
 { brand: 'DENSO', part: '3421 (SK20HR11)', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20' },
 { brand: 'NGK', part: '4904 (ILFR6T11)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+4904+ILFR6T11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/128074034638?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01191', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01191+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -122,7 +122,7 @@ rows: [
 { brand: "DENSO", part: "3421 (SK20HR11)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20" },
 { brand: "NGK", part: "4904 (ILFR6T11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+4904+ILFR6T11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/128074034638?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-01191", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01191+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -136,9 +136,9 @@ rows: [
 { brand: "DENSO", part: "3421 (SK20HR11)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20" },
 { brand: "NGK", part: "6619 (LFR6AIX-11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+6619+LFR6AIX-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820130063059?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Lexus (OEM)", part: "90919-01191", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01191+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/800724451921?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.043–0.044 in. Lexus\'s own spark-plug chart keeps the GX 460 on <b>90919-01191 = DENSO SK20HR11</b> for the whole run. <b>Do NOT copy the 4Runner split</b> — 90919-01233 / SK16HR11 does NOT fit the GX, and 90919-01237 is the older GX 470 plug.'
 }
@@ -150,7 +150,7 @@ title: 'Engine Air Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
 rows: [
 { brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377322921695?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) is listed first in every 2020–2022 Super Duty gas-engine manual table. <b>Traps:</b> FA-1927 is the 2017–2019 truck, FA-1923 is the F-650/F-750 medium-duty airbox, and FA-2042 belongs to a different Ford table — none fit this pickup. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -160,7 +160,7 @@ title: 'Engine Air Filter — 2023–2025 Ford F-250/F-350 Super Duty (Gas V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
 rows: [
 { brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377322921695?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) in the 2023, 2024 and 2025 gas-engine tables — unchanged. The 6.7L diesel takes FA-2031 plus a foam pre-filter — see the diesel entry. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -170,7 +170,7 @@ title: 'Engine Air Filter — 2023–2025 Ford F-350 Super Duty (Gas V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
 rows: [
 { brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377322921695?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) in the 2023, 2024 and 2025 gas-engine tables — unchanged. The 6.7L diesel takes FA-2031 plus a foam pre-filter — see the diesel entry. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -180,7 +180,7 @@ title: 'Engine Air Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
 rows: [
 { brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377322921695?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) is listed first in every 2020–2022 Super Duty gas-engine manual table. <b>Traps:</b> FA-1927 is the 2017–2019 truck, FA-1923 is the F-650/F-750 medium-duty airbox, and FA-2042 belongs to a different Ford table — none fit this pickup. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -190,7 +190,7 @@ title: 'Engine Air Filter — 2023–2025 Ford F-450 Super Duty (7.3L V8 Gas, Ch
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
 rows: [
 { brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377322921695?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter, Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) in all three manuals\' (2023, 2024, 2025) gas tables. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-450 in its own pages and its Motorcraft tables are keyed by engine with no F-450 exception, so these are the F-450\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. Chassis cab only — the F-450 pickup is diesel-only. The diesel takes FA-2031 plus a foam pre-filter. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -200,7 +200,7 @@ title: 'Engine Air Filter — 2023–2025 Ford F-550 Super Duty (7.3L V8 Gas, Ch
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
 rows: [
 { brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377322921695?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter, Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) in all three manuals\' (2023, 2024, 2025) gas tables. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-550 in its own pages and its Motorcraft tables are keyed by engine with no F-550 exception, so these are the F-550\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. Every F-550 is a chassis cab — there is no F-550 pickup. The diesel takes FA-2031 plus a foam pre-filter. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },

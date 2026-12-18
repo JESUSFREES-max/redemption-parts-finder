@@ -69,11 +69,11 @@ title: 'Cabin Air Filter — 2015–2020 Ford F-150 (2.7L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: 'Motorcraft', part: 'FP-92 (KL3Z-19N619-AA)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10266', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12150', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford’s manuals for these years list <b>FP-79</b>; Ford now services the same filter as <b>FP-92</b> (KL3Z-19N619-AA) — order FP-92. WIX WP10266 is the particulate version; WP10653 is the carbon version.'
 },
@@ -83,11 +83,11 @@ title: 'Cabin Air Filter — 2022–2024 Ford Expedition (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: "Motorcraft", part: "FP-92 (KL3Z-19N619-AA)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2022–2024 Expedition manuals list Motorcraft <b>FP-92</b> — a CHANGE from the 2018–2021 trucks\' FP-79 (Ford services the FP-79 filter as FP-92, KL3Z-19N619-AA). <b>Trap:</b> a dealer page listing FP-130 for this generation contradicts the manuals read directly — do not use it.'
 },
@@ -97,11 +97,11 @@ title: 'Cabin Air Filter — 2023 Ford F-250/F-350 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2023 Super Duty manual lists Motorcraft <b>FP-92</b> in its 7.3L and 6.7L diesel tables — a CHANGE from the 2020–2022 trucks\' FP-79. (The 2023 manual\'s 6.8L table omits the cabin row; the cab and filter housing are shared across the line.) <b>Trap:</b> 2024 trucks already moved on to FP-119 — see that entry.'
 },
@@ -111,11 +111,11 @@ title: 'Cabin Air Filter — 2025 Ford F-250/F-350 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2025 Super Duty manual (Edition 202409) lists Motorcraft <b>FP-92</b> for every engine — Ford went BACK to FP-92 for 2025 after a single year of FP-119 on the 2024 trucks (FP-79 to 2022, FP-92 for 2023, FP-119 for 2024, FP-92 again for 2025). Do not order FP-119 for a 2025 truck. WIX WP10266 and FRAM CF12150 are the maker crosses carried from the verified 2023 FP-92 entry.'
 },
@@ -125,11 +125,11 @@ title: 'Cabin Air Filter — 2023 Ford F-350 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2023 Super Duty manual lists Motorcraft <b>FP-92</b> in its 7.3L and 6.7L diesel tables — a CHANGE from the 2020–2022 trucks\' FP-79. (The 2023 manual\'s 6.8L table omits the cabin row; the cab and filter housing are shared across the line.) <b>Trap:</b> 2024 trucks already moved on to FP-119 — see that entry.'
 },
@@ -139,11 +139,11 @@ title: 'Cabin Air Filter — 2025 Ford F-350 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2025 Super Duty manual (Edition 202409) lists Motorcraft <b>FP-92</b> for every engine — Ford went BACK to FP-92 for 2025 after a single year of FP-119 on the 2024 trucks (FP-79 to 2022, FP-92 for 2023, FP-119 for 2024, FP-92 again for 2025). Do not order FP-119 for a 2025 truck. WIX WP10266 and FRAM CF12150 are the maker crosses carried from the verified 2023 FP-92 entry.'
 },
@@ -153,11 +153,11 @@ title: 'Cabin Air Filter — 2023 Ford F-450 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2023 Super Duty manual lists Motorcraft <b>FP-92</b> in its 7.3L and 6.7L diesel tables, and the manual covers the F-450 by name with no model exception. <b>Trap:</b> 2024 trucks moved to FP-119 — see that entry.'
 },
@@ -167,11 +167,11 @@ title: 'Cabin Air Filter — 2025 Ford F-450 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2025 Super Duty manual (Edition 202409) lists Motorcraft <b>FP-92</b> for every engine, and the manual covers the F-450 by name with no model exception — Ford went BACK to FP-92 for 2025 after a single year of FP-119 on the 2024 trucks (FP-79 to 2022, FP-92 for 2023, FP-119 for 2024, FP-92 again for 2025). Do not order FP-119 for a 2025 truck. WIX WP10266 and FRAM CF12150 are the maker crosses carried from the verified 2023 FP-92 entry.'
 },
@@ -181,11 +181,11 @@ title: 'Cabin Air Filter — 2023 Ford F-550 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2023 Super Duty manual lists Motorcraft <b>FP-92</b> in its 7.3L and 6.7L diesel tables, and the manual covers the F-550 by name with no model exception. <b>Trap:</b> 2024 trucks moved to FP-119 — see that entry.'
 },
@@ -195,11 +195,11 @@ title: 'Cabin Air Filter — 2025 Ford F-550 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2025 Super Duty manual (Edition 202409) lists Motorcraft <b>FP-92</b> for every engine, and the manual covers the F-550 by name with no model exception — Ford went BACK to FP-92 for 2025 after a single year of FP-119 on the 2024 trucks (FP-79 to 2022, FP-92 for 2023, FP-119 for 2024, FP-92 again for 2025). Do not order FP-119 for a 2025 truck. WIX WP10266 and FRAM CF12150 are the maker crosses carried from the verified 2023 FP-92 entry.'
 },
@@ -298,7 +298,7 @@ title: 'Cabin Air Filter — 2021 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-669',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-819-669', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-669+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/227588943947?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Volkswagen of America\'s own fluid/capacity chart for the 2021 Tiguan lists a single cabin filter: <b>5Q0-819-669</b> (the number the 2019 chart calls the odor & allergen filter). Scoped to 2021 only — 2020 and 2022 are held until their own VW charts are verified.'
 },
@@ -331,11 +331,10 @@ title: 'Engine Air Filter — 2015–2021 Volkswagen Golf GTI (2.0L Turbo)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5QM-129-620',
 rows: [
 { brand: 'MANN-FILTER', part: 'C 30 005', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+30+005+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/355279138078?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '5QM-129-620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CA11499', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11499+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA11499', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Mahle', part: '5Q0129620B / LX 3502 (1 engine air filter)', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/KBQWox' }
 ],
@@ -347,11 +346,10 @@ title: 'Engine Air Filter — 2015–2018 Volkswagen Golf (1.8T)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5QM-129-620',
 rows: [
 { brand: 'MANN-FILTER', part: 'C 30 005', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+30+005+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/355279138078?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '5QM-129-620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=VW+5QM-129-620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CA11499', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11499+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA11499', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Mahle', part: '5Q0129620B / LX 3502 (1 engine air filter)', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/KBQWox' }
 ],
@@ -388,7 +386,7 @@ title: 'Fuel Filter Kit — 2023–2025 Ford F-250/F-350 Super Duty (6.7L Power 
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FD-4625AA',
 rows: [
 { brand: "Motorcraft", part: "FD-4625AA", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FD-4625AA+fuel+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407042317740?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Frame + engine-mounted filter kit. All three manuals\' (2023, 2024, 2025) diesel tables list <b>FD-4625AA</b>. <b>Trap:</b> a dealer page listing FD-4647 for this truck contradicts the manuals — do not use it.'
 },
@@ -398,7 +396,7 @@ title: 'Fuel Filter Kit — 2023–2025 Ford F-350 Super Duty (6.7L Power Stroke
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FD-4625AA',
 rows: [
 { brand: "Motorcraft", part: "FD-4625AA", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FD-4625AA+fuel+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407042317740?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Frame + engine-mounted filter kit. All three manuals\' (2023, 2024, 2025) diesel tables list <b>FD-4625AA</b>. <b>Trap:</b> a dealer page listing FD-4647 for this truck contradicts the manuals — do not use it.'
 },
@@ -408,7 +406,7 @@ title: 'Fuel Filter Kit — 2023–2025 Ford F-450 Super Duty (6.7L Power Stroke
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FD-4625AA',
 rows: [
 { brand: "Motorcraft", part: "FD-4625AA", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FD-4625AA+fuel+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407042317740?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Frame + engine-mounted filter kit. All three manuals\' (2023, 2024, 2025) diesel tables list <b>FD-4625AA</b>. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-450 in its own pages and its Motorcraft tables are keyed by engine with no F-450 exception, so these are the F-450\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. <b>Trap:</b> a dealer page and aftermarket kits citing FD-4647 for this truck contradict both Ford manuals — do not use it.'
 },
@@ -418,7 +416,7 @@ title: 'Fuel Filter Kit — 2023–2025 Ford F-550 Super Duty (6.7L Power Stroke
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FD-4625AA',
 rows: [
 { brand: "Motorcraft", part: "FD-4625AA", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FD-4625AA+fuel+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407042317740?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Frame + engine-mounted filter kit. All three manuals\' (2023, 2024, 2025) diesel tables list <b>FD-4625AA</b>. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-550 in its own pages and its Motorcraft tables are keyed by engine with no F-550 exception, so these are the F-550\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. <b>Trap:</b> a dealer page and aftermarket kits citing FD-4647 for this truck contradict both Ford manuals — do not use it.'
 }

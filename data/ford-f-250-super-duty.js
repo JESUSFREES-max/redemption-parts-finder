@@ -5,11 +5,11 @@ title: 'Oil Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.3L V8 G
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-820-S',
 rows: [
 { brand: "Motorcraft", part: "FL-820-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-820-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358793422350?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "51372", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51372+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077256?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH2", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH2+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287655071991?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Every Super Duty owner\'s manual Motorcraft table read (2020, 2021, 2022) lists <b>FL-820-S</b> for BOTH gas V8s (6.2L and 7.3L); WIX 51372 and FRAM PH2 are the maker crosses from WIX\'s interchange catalog. <b>Traps:</b> the F-150\'s FL-500-S does NOT fit, and the 6.7L diesel\'s FL-2051-S is a different filter.'
 },
@@ -19,7 +19,7 @@ title: 'Engine Air Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
 rows: [
 { brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377322921695?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) is listed first in every 2020–2022 Super Duty gas-engine manual table. <b>Traps:</b> FA-1927 is the 2017–2019 truck, FA-1923 is the F-650/F-750 medium-duty airbox, and FA-2042 belongs to a different Ford table — none fit this pickup. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -29,11 +29,11 @@ title: 'Cabin Air Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.3
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
 rows: [
 { brand: "Motorcraft", part: "FP-79", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/264066728444?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2020–2022 Super Duty manuals list Motorcraft <b>FP-79</b> for both gas engines. <b>Trap:</b> dealer pages selling FP-92 for this truck are describing the 2023+ Super Duty — the 2020–22 manual says FP-79.'
 },
@@ -52,8 +52,7 @@ partId: 'spark-plugs', make: 'Ford', model: 'F-250 Super Duty', motor: 'Gas', en
 title: 'Spark Plugs — 2020–2021 Ford F-250/F-350 Super Duty (7.3L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-586',
 rows: [
-{ brand: "Motorcraft", part: "SP-586", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-586+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "Motorcraft", part: "SP-586", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 8, gap 0.049–0.053 in. (1.25–1.35 mm). The 2020 and 2021 manuals\' 7.3L tables list <b>SP-586</b>. <b>Do NOT use SP-589 here</b> — that is the 2022 truck\'s plug in Ford\'s table; no Ford supersession of SP-586 to SP-589 was verified, so the years are published as printed.'
 },
@@ -63,7 +62,7 @@ title: 'Spark Plugs — 2022 Ford F-250/F-350 Super Duty (7.3L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
 rows: [
 { brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406684428096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.049–0.053 in. (1.25–1.35 mm). The 2022 manual\'s 7.3L table lists <b>SP-589</b> — a change from the 2020–2021 SP-586, published as printed; no Ford supersession covering the earlier trucks was verified.'
 },
@@ -73,11 +72,11 @@ title: 'Oil Filter — 2023–2025 Ford F-250/F-350 Super Duty (6.8L & 7.3L V8 G
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-820-S',
 rows: [
 { brand: "Motorcraft", part: "FL-820-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-820-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358793422350?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "51372", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51372+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077256?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH2", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH2+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287655071991?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The 2023, 2024 and 2025 Super Duty manuals list <b>FL-820-S</b> for BOTH gas V8s (the new 6.8L and the 7.3L) — unchanged from 2020–2022; WIX 51372 and FRAM PH2 are the maker crosses. <b>Traps:</b> the F-150\'s FL-500-S does NOT fit, and the 6.7L diesel takes FL-2124-S — see the diesel entry.'
 },
@@ -87,7 +86,7 @@ title: 'Engine Air Filter — 2023–2025 Ford F-250/F-350 Super Duty (Gas V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
 rows: [
 { brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377322921695?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) in the 2023, 2024 and 2025 gas-engine tables — unchanged. The 6.7L diesel takes FA-2031 plus a foam pre-filter — see the diesel entry. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -97,11 +96,11 @@ title: 'Cabin Air Filter — 2023 Ford F-250/F-350 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2023 Super Duty manual lists Motorcraft <b>FP-92</b> in its 7.3L and 6.7L diesel tables — a CHANGE from the 2020–2022 trucks\' FP-79. (The 2023 manual\'s 6.8L table omits the cabin row; the cab and filter housing are shared across the line.) <b>Trap:</b> 2024 trucks already moved on to FP-119 — see that entry.'
 },
@@ -110,8 +109,7 @@ partId: 'cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2024, y
 title: 'Cabin Air Filter — 2024 Ford F-250/F-350 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-119',
 rows: [
-{ brand: "Motorcraft", part: "FP-119", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-119+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "Motorcraft", part: "FP-119", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. The 2024 Super Duty manual lists Motorcraft <b>FP-119</b> for every engine — the second cabin change in two years (FP-79 to 2022, FP-92 for 2023, FP-119 for 2024). Do not order FP-92 for a 2024 truck. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -121,11 +119,11 @@ title: 'Cabin Air Filter — 2025 Ford F-250/F-350 Super Duty',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2025 Super Duty manual (Edition 202409) lists Motorcraft <b>FP-92</b> for every engine — Ford went BACK to FP-92 for 2025 after a single year of FP-119 on the 2024 trucks (FP-79 to 2022, FP-92 for 2023, FP-119 for 2024, FP-92 again for 2025). Do not order FP-119 for a 2025 truck. WIX WP10266 and FRAM CF12150 are the maker crosses carried from the verified 2023 FP-92 entry.'
 },
@@ -135,7 +133,7 @@ title: 'Spark Plugs — 2023–2025 Ford F-250/F-350 Super Duty (6.8L & 7.3L V8 
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
 rows: [
 { brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406684428096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8. Both gas V8s in all three manuals (2023, 2024, 2025) take <b>SP-589</b> — the 6.2L and its SP-526 are gone, and the old 7.3L SP-586/SP-589 split does not carry over. Gap: 7.3L 0.049–0.053 in. per all three manuals; the 6.8L gap (0.051 in.) is printed in the corrected 2024 and 2025 manuals — the 2023 book\'s 6.8L spec page mistakenly describes the old V10 and must not be used. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
 },
@@ -145,7 +143,7 @@ title: 'Oil Filter — 2023–2025 Ford F-250/F-350 Super Duty (6.7L Power Strok
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-2124-S',
 rows: [
 { brand: "Motorcraft", part: "FL-2124-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2124-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406732494999?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The 2023, 2024 and 2025 Super Duty diesel tables list <b>FL-2124-S</b> — it supersedes the FL-2051-S of the 2011–2022 trucks, which must not be carried forward. Diesel oil capacity is 15.0 qt, spec WSS-M2C171-F1. The gas V8s take FL-820-S — see that entry.'
 },
@@ -155,9 +153,9 @@ title: 'Engine Air Filter — 2023–2025 Ford F-250/F-350 Super Duty (6.7L Powe
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-2031',
 rows: [
 { brand: "Motorcraft", part: "FA-2031", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2031+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/304343006891?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Motorcraft", part: "FA-1952 (foam pre-filter)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1952+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/157616430550?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The diesel airbox takes Motorcraft <b>FA-2031</b> PLUS the <b>FA-1952</b> foam pre-filter, per all three manuals\' (2023, 2024, 2025) 6.7L tables — replace both together. The gas trucks\' FA-1950 does not fit the diesel airbox.'
 },
@@ -167,7 +165,7 @@ title: 'Fuel Filter Kit — 2023–2025 Ford F-250/F-350 Super Duty (6.7L Power 
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FD-4625AA',
 rows: [
 { brand: "Motorcraft", part: "FD-4625AA", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FD-4625AA+fuel+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407042317740?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Frame + engine-mounted filter kit. All three manuals\' (2023, 2024, 2025) diesel tables list <b>FD-4625AA</b>. <b>Trap:</b> a dealer page listing FD-4647 for this truck contradicts the manuals — do not use it.'
 },

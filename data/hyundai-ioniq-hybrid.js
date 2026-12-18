@@ -118,7 +118,7 @@ url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51334', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51334+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. WIX\'s catalog data for the Ioniq 1.6L lists the OE number 26300-35503 — the chain runs -35503 / -35504 / current <b>26300-35505</b>. Same filter family as the Tucson / Sonata in this catalog. <b>Warning:</b> the shorter 26300-0250x can (WIX 51358) threads on but is a different, smaller filter — not this car\'s spec. The all-electric Ioniq has no engine oil filter.'
 },
@@ -140,13 +140,13 @@ title: 'Cabin Air Filter — 2017–2022 Hyundai Ioniq Hybrid',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-G2000',
 rows: [
 { brand: 'Hyundai (OEM)', part: '97133-G2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-G2000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267216639658?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP2064', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP2064+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/128235334532?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 24 004', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+24+004+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10889', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10889+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/187148547741?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Hyundai <b>97133-G2000</b> — WIX\'s catalog data lists this OE number for the Ioniq against their WP2064, and Bosch\'s catalog cross pairs it with the MANN and FRAM rows shown. <b>Warning:</b> 97133-F2100 / F2200 is a different, later housing (Tucson/Kona) that some listings merge in — it does not fit the 2017–2022 Ioniq.'
 },

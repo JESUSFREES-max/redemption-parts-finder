@@ -18,9 +18,9 @@ title: 'Engine Air Filter — 2014–2020 Chevrolet Impala (3.6L V6, new body �
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3176C',
 rows: [
 { brand: 'ACDelco', part: 'A3176C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3176C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/940167567125?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10039', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10039+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257814755466?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — GM <b>22753242 / ACDelco A3176C</b>, identical in the 2014, 2015, 2018 and 2020 Impala manual tables, and WIX\'s own list names the Impala 3.6L for WA10039 across the whole run. OEM kept first — no verified option clearly separates on price/shipping. <b>Traps:</b> A3174C is the 2.5L filter, and A2962C is the Impala Limited filter — neither fits this car.'
 },
@@ -32,7 +32,7 @@ rows: [
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Which climate control does your Impala have?',
@@ -42,9 +42,9 @@ options: [
 { label: 'Dual-zone automatic climate control (RPO CJ2) — CF184', oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF184',
 rows: [
 { brand: 'ACDelco', part: 'CF184', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF184+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267375778053?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'CJ2 dual-zone cars take GM <b>13356914 / ACDelco CF184</b> per the 2014/2015 manual tables.' }
 ]
@@ -59,7 +59,7 @@ rows: [
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WP10192', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10192+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300936982?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Which trim level is your Impala?',
@@ -69,9 +69,9 @@ options: [
 { label: 'Base — CF201', oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF201',
 rows: [
 { brand: 'ACDelco', part: 'CF201', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF201+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/155934941973?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10192', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10192+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300936982?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'Base cars take GM <b>23393247 / ACDelco CF201</b> per the 2020 manual table.' }
 ]
@@ -85,8 +85,8 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-109',
 rows: [
 { brand: 'ACDelco', part: '41-109', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00496LZIW?tag=redemptionm06-20' },
-{ brand: 'NGK', part: '90117 (ILTR6E11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+90117+ILTR6E11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'NGK', part: '90117 (ILTR6E11) (6-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/298316122938?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.037–0.043 in. — preset, do not re-gap. GM <b>12622561 / ACDelco 41-109</b> in the 2014, 2015 and 2020 manual tables, unchanged across the run. NGK\'s own cross-reference maps 41-109 to its Laser Iridium <b>90117 / ILTR6E11</b>. ACDelco leads — it is the cheaper, faster-shipping verified option here. <b>Traps:</b> 41-115 is the 2.5L plug. No DENSO row: DENSO\'s own cross conflicts (ITV16 vs ITV20TT claims), so it is held.'
 },

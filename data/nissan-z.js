@@ -7,7 +7,7 @@ rows: [
 { brand: 'Nissan (OEM)', part: '15208-65F1B', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan Value Advantage', part: 'A5208-65F1PNW', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+A5208-65F1PNW+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198815768734?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on — Nissan <b>15208-65F1B</b> (paired number 15208-65F1A), verified in Nissan\'s own bulletin NPSB/24-808 for the Z VR30DDTT with a 250 kPa relief valve. <b>Major trap:</b> 15208-65F0E — the standard Nissan filter and its whole WIX 51358 / FRAM PH7317 cross family — is explicitly NOT a valid replacement on this car (98 kPa bypass; Nissan warns it may cause premature engine wear), so no conventional aftermarket row is listed. Oil: SAE 0W-20, 5.6 qt with filter. Air filters (twin elements), cabin filter and spark plugs for this car are not listed yet — no primary Nissan source names their numbers, so they are held rather than guessed.'
 },

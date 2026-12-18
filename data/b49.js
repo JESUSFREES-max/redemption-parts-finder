@@ -39,11 +39,10 @@ rows: [
 { brand: 'MANN-FILTER', part: 'W 712/95', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00K3KTMRO?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL7503', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL7503+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'PH11457', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH11457+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487064877?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH11457', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Volkswagen (OEM)', part: '04E-115-561-H', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+04E+115+561+H+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/115469532525?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mann', part: '04E-115-561-H', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/enmbOz' }
 ],
@@ -59,9 +58,8 @@ url: 'https://www.amazon.com/dp/B00K3KTMRO?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '04E-115-561-H', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=VW+04E-115-561-H+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL7503', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL7503+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'PH11457', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH11457+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487064877?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH11457', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Mann', part: '04E-115-561-H', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/enmbOz' }
 ],
@@ -88,10 +86,9 @@ oemBrand: 'FRAM / WIX family', oemPart: 'CF12552 family (Nissan OE number pendin
 rows: [
 { brand: "EPAuto", part: "CP552 (CF12552)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DFSQ7SBV?tag=redemptionm06-20" },
-{ brand: "FRAM", part: "CF12552", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12552+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12552", price: '—', where: 'eBay', nolisting: true },
 { brand: "WIX", part: "WP10447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10447+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300959711?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box; one filter family covers both engines and the whole L34 run — FRAM and WIX fitment names the Altima 2019–2025 for the <b>CF12552 / WP10447</b> family. <b>Honest note:</b> Nissan\'s OE number sits among three related numbers and supersessions that a dealer catalog must sort out, so the verified maker rows carry this entry. <b>Trap:</b> the old car\'s 27277-3JC1A is a 2013–2018 number — it does not fit this generation.'
 },
@@ -102,10 +99,9 @@ oemBrand: 'FRAM / WIX family', oemPart: 'CF12552 family (Nissan OE number pendin
 rows: [
 { brand: "EPAuto", part: "CP552 (CF12552)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DFSQ7SBV?tag=redemptionm06-20" },
-{ brand: "FRAM", part: "CF12552", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12552+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12552", price: '—', where: 'eBay', nolisting: true },
 { brand: "WIX", part: "WP10447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10447+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300959711?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The verified maker family for this Pathfinder is <b>FRAM CF12552 / WIX WP10447</b> — EPAuto\'s own listing names the Pathfinder for its CP552, and maker fitment names the 2022–2025 Pathfinder for CF12552. <b>Honest note:</b> Nissan\'s OE number for this filter sits among three related numbers and supersessions that a dealer catalog must sort out, so no Nissan OE row is printed until that is verified. Combo-kit lists claiming CF12312 for this car conflict with the maker data and are not used.'
 },

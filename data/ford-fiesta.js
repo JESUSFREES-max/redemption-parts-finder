@@ -7,9 +7,9 @@ rows: [
 { brand: 'Motorcraft (OEM)', part: 'FL-910S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Motorcraft <b>FL-910S</b> (BE8Z-6731-AB) from Ford\'s own Fiesta owner-manual Motorcraft tables, read for 2011, 2014, 2016 and 2019 — the same filter for every year and every Fiesta engine. WIX 51348 is WIX\'s own catalog cross for FL-910S. <b>Traps:</b> FL-820S and FL-500S are other Fords\' filters and do not fit this car.'
 },
@@ -19,7 +19,7 @@ title: 'Engine Air Filter — 2011–2013 Ford Fiesta (1.6L)',
 oemBrand: 'Motorcraft (OEM)', oemPart: 'FA-1904',
 rows: [
 { brand: 'Motorcraft (OEM)', part: 'FA-1904', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1904+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/156273177912?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Motorcraft <b>FA-1904</b> from the 2011 Fiesta owner-manual Motorcraft table (the 2011–2012 manuals read directly; the 2013 car uses the same air box). OEM row only: the aftermarket numbers circulating for this filter rest on cross-catalog data, not a maker catalog naming this car, so none is published yet. <b>Trap:</b> 2014 and later Fiestas take FA-1914 — a different element.'
 },
@@ -29,7 +29,7 @@ title: 'Engine Air Filter — 2014–2019 Ford Fiesta (1.6L)',
 oemBrand: 'Motorcraft (OEM)', oemPart: 'FA-1914',
 rows: [
 { brand: 'Motorcraft (OEM)', part: 'FA-1914', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1914+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/157415539832?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Motorcraft <b>FA-1914</b> from the Fiesta owner-manual Motorcraft tables for 2014, 2016 and 2019. OEM row only: no aftermarket equivalent was verified in a maker catalog for this car in this pass. <b>Traps:</b> the 2011–2013 cars take FA-1904, and FA-1915 / FA-1908 numbers seen in listings were never verified for the Fiesta.'
 },
@@ -39,9 +39,9 @@ title: 'Cabin Air Filter — 2011–2019 Ford Fiesta',
 oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-69',
 rows: [
 { brand: 'Motorcraft (OEM)', part: 'FP-69', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-69+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358436302158?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11670', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11670+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147110177482?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the instrument panel. Motorcraft <b>FP-69</b> (BE8Z-19N619-A) is printed in the 2014–2019 Fiesta manuals; for 2011–2013 the manuals print no cabin row, and the fit rests on FRAM\'s 2011–2019 Fiesta application data plus the BE8Z (2011 Fiesta) service number. FRAM CF11670 is FRAM\'s application for this car. <b>Note:</b> some early base cars were fitted with a protective screen instead of a filter. <b>Trap:</b> FP-70 is the Focus cabin filter — not this car.'
 },
@@ -51,7 +51,7 @@ title: 'Spark Plugs — 2014–2019 Ford Fiesta (1.6L)',
 oemBrand: 'Motorcraft (OEM)', oemPart: 'SP-525',
 rows: [
 { brand: 'Motorcraft (OEM)', part: 'SP-525', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-525+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/366729563675?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.029–0.033 in. Motorcraft <b>SP-525</b> is the middle (1.6L Duratec Ti-VCT) column of the 2014 and 2016 Fiesta manual tables and the only plug in the 2019 manual\'s by-engine 1.6L table. OEM row only — no NGK or DENSO number was verified in a maker catalog for the US 1.6L car. <b>Traps:</b> SP-532 is the Fiesta ST 1.6L EcoBoost plug, and SP-550 is an F-150 V6 EcoBoost plug — neither belongs on this engine. The 2011–2013 plug is not published yet: those manuals print no plug number.'
 },

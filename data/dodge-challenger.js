@@ -7,7 +7,7 @@ rows: [
 { brand: 'Mopar', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element in the housing on top of the engine (also sold as Mopar MO-349), named for the Challenger 3.6L in Mopar\'s own kit data; FCA TSB 09-003-13 puts every 2014+ Pentastar on this 68191349xx cartridge, and WIX\'s bulletin introduced WL10010 for the 2014 Challenger 3.6L by name. Current number supersedes 68191349AA / AB. <b>Trap:</b> the 2011–2013 cartridge (68079744AC) is a different element — FCA warns the wrong filter can damage the engine. This engine takes 5W-20.'
 },
@@ -17,9 +17,9 @@ title: 'Engine Air Filter — 2015–2023 Dodge Challenger (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: '04861746AB',
 rows: [
 { brand: 'Mopar (OEM)', part: '04861746AB', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+04861746AB+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/133441587522?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49746', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49746+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198715401127?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11257', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11257+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -33,7 +33,7 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68071668AA', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68071668AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24048', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24048+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/154728916894?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11668', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11668+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -45,11 +45,11 @@ title: 'Spark Plugs — 2015–2023 Dodge Challenger (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: 'SP149125AE',
 rows: [
 { brand: 'Champion', part: '9407 (RER8ZWYCB4)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9407+RER8ZWYCB4+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168462314?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: 'SP149125AE', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP149125AE+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/133438797236?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '9723 (SILZKR7B11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+9723+SILZKR7B11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/361397787206?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.044 in, 100,000-mile interval. The factory plug for this car is Mopar <b>SP149125AE</b> = Champion <b>RER8ZWYCB4</b> (stock 9407), named for the Challenger 3.6L in factory spec data — Champion is the OE supplier here, so its row leads. NGK\'s Laser Iridium SILZKR7B11 (9723) is the verified equivalent. <b>Traps:</b> SP225755AB is the later PUG-truck/SUV plug — no primary source names it for this car, so it is NOT listed here; NGK 92145 is the 5.7L HEMI plug.'
 },

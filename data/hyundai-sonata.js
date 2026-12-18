@@ -9,7 +9,7 @@ url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51334', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51334+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. WIX\'s catalog data for the Sonata 2.4L application lists the OE number 26300-35503 — the direct predecessor of the current <b>26300-35505</b> (the chain runs -35503 / -35504 / -35505). Same filter as the Tucson / Santa Fe in this catalog.'
 },
@@ -21,9 +21,9 @@ rows: [
 { brand: 'FRAM', part: 'CA11942', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01HU1MUNG?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '28113-C1100', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-C1100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/256017746997?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'C 28 036', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+28+036+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/353053024903?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox, Hyundai <b>28113-C1100</b> — MAHLE\'s catalog cross (LX 4432) and FRAM\'s CA11942 application both name this Sonata generation. <b>Not</b> the 2020+ Sonata filter (28113-L1000) — different car.'
 },
@@ -36,8 +36,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-C1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12159', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12159+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'MANN-FILTER', part: 'CU 26 019', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+019+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'MANN-FILTER', part: 'CU 26 019', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Hyundai <b>97133-C1000</b> (service variant -C1010, same housing), confirmed in maker catalogs (JS Filters and Purflux cross data name this number for the LF Sonata). <b>Do not confuse it with 97133-D1000</b> — that is the Tucson\'s filter. The filter sits behind the glove box.'
 },
@@ -50,7 +49,7 @@ rows: [
 url: 'https://www.amazon.com/dp/B0DH32KFYG?tag=redemptionm06-20' },
 { brand: 'ECOGARD', part: 'S11914', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: 'WL10514', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10514+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364068189156?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'CARTRIDGE service kit (element + cap drain plug + O-ring + washer) — Hyundai <b>26350-2S000</b>, superseded by <b>26350-2S001</b> (the kit you receive today will likely say 2S001), verified for the Sonata 2.5L in Hyundai dealer data and ECOGARD\'s maker article naming this car. <b>Warnings:</b> the old Hyundai spin-on 26300-35505 does NOT fit this generation, and the 1.6L Turbo takes a different cartridge (26350-2M000).'
@@ -63,9 +62,9 @@ rows: [
 { brand: 'ECOGARD', part: 'S11830', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '26350-2M000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800907510409?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10473', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Hyundai <b>26350-2M000</b>, verified for the Sonata 1.6T in Hyundai dealer data and maker catalogs (ECOGARD S11830 article names the Sonata; WIX WL10473 names Sonata 2020–23 1.6L). ECOGARD Amazon row first. Drain the cap plug first (it locks into the element with a twist, plus a cotter pin). <b>Warning:</b> the 2.5L cartridge 26350-2S000 is a different element — never substitute.'
 },
@@ -79,7 +78,7 @@ url: 'https://www.amazon.com/dp/B09T4QG64B?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '28113-L1000', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/256882057352?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5108', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K&N+33-5108+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145953900521?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Hyundai <b>28113-L1000</b> serves BOTH engines, verified in Hyundai dealer-catalog data and maker crosses (WIX WA11090 and K&N 33-5108 name the Sonata). WIX Amazon row first. <b>Warning:</b> the Sonata Hybrid takes 28113-L5100 — a different filter.'
 },
@@ -90,8 +89,7 @@ oemBrand: 'Hyundai (OEM)', oemPart: '97133-L1000',
 rows: [
 { brand: 'Capume', part: '97133-L1000', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BLGQHF22?tag=redemptionm06-20' },
-{ brand: 'Hyundai (OEM)', part: '97133-L1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Hyundai (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CF12820', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -107,7 +105,7 @@ url: 'https://www.amazon.com/dp/B08LH4ZL1Z?tag=redemptionm06-20' },
 { brand: 'NGK', part: '95077 (SILZKR8J8GS)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95077+SILZKR8J8GS+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Hyundai (OEM)', part: '18875-08085', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+18875-08085+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256680287715?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, Laser Iridium, gap 0.7–0.8 mm. Hyundai <b>18875-08085</b> = <b>NGK SILZKR8J8GS (stock 95077)</b> for the Smartstream 1.6 T-GDi, per NGK engine-family data and the Hyundai factory plug specification for this car. <b>Warnings:</b> the old Gamma 1.6T plug NGK 94595 does NOT fit this engine despite retailer listings, and the 2.5L plug is a different, still-unverified number — no 2.5L plug is published yet rather than guessed.'
 },

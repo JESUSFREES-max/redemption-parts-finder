@@ -7,7 +7,7 @@ rows: [
 { brand: 'Mopar', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element in the housing on top of the engine — WIX\'s bulletin lists the 2014 Cherokee 3.2L among the principal applications for this cartridge. Current Mopar number <b>68191349AC</b> (supersedes 68191349AA / AB). <b>The 2.4L Cherokee uses a spin-on filter instead</b> — see the 2.4L entry.'
 },
@@ -20,8 +20,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+04892339AA+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57060', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'PH10125', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10125+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH10125', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MANN-FILTER', part: 'W 815/81', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+815+81+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -35,7 +34,7 @@ rows: [
 { brand: 'NGK', part: '9723', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00JH5GLTS?tag=redemptionm06-20' },
 { brand: 'Mopar', part: 'SP149125AE', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP149125AE+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/133438797236?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. The Mopar dealer catalog for the 2018 Cherokee lists <b>SP149125AE</b> (current suffix AF) for the 3.2L — the plug inside is the Champion 9407 (RER8ZWYCB4), and the <b>NGK 9723 (SILZKR7B11)</b> is the NGK equivalent. Note the Cherokee 3.2L did <b>not</b> follow the Grand Cherokee 3.6L\'s switch to the SP225755 plug. Factory gap for the 3.2L: 0.043 in. <b>Other Cherokee years are held</b> — no Mopar source confirmed their plug number yet.'
 },
@@ -45,7 +44,7 @@ title: 'Engine Air Filter — 2014–2018 Jeep Cherokee (2.4L)',
 oemBrand: 'Mopar (OEM)', oemPart: '52022378AA',
 rows: [
 { brand: 'Mopar', part: '52022378AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+52022378AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/133393178230?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. K&N\'s own cross data ties their 33-5009 to Mopar <b>52022378AA</b> for this car, and WIX application data carries the same OE number through 2018. <b>2019 and newer Cherokees take a different filter</b> — see the 2019 entry. Only the genuine row is shown; no aftermarket number was verified from a maker catalog this pass.'
 },
@@ -55,7 +54,7 @@ title: 'Engine Air Filter — 2019 Jeep Cherokee (2.4L)',
 oemBrand: 'Mopar (OEM)', oemPart: '68245310AA',
 rows: [
 { brand: 'WIX', part: 'WA10937', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10937+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487004229?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar', part: '68245310AA', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68245310AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -67,7 +66,7 @@ title: 'Cabin Air Filter — 2014–2018 Jeep Cherokee',
 oemBrand: 'Mopar (OEM)', oemPart: '68223044AB',
 rows: [
 { brand: 'Mopar', part: '68223044AB', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68223044AB+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/336695671605?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Current Mopar number <b>68223044AB</b> (supersedes 68223044AA — Crown Automotive\'s own data sheet documents the AA number for the 2014–2015 KL, and cross data carries it through 2018). The filter sits behind the glove box. <b>The 2019 cabin filter is not published yet</b> — three conflicting candidate numbers exist and no Mopar source settles it, so we hold it rather than guess.'
 },

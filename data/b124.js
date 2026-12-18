@@ -24,11 +24,11 @@ url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '80292-TBA-A11', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+80292-TBA-A11+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11182+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/237082286841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
 { brand: 'WIX', part: '49101', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49101+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Acura <b>80292-TBA-A11</b> (superseded in Honda\'s chain by 80291-TF3-E01, the same element), verified for the RDX by name in maker catalogs (WIX 49101 and FRAM CF11182 applications name the 2019+ RDX). ECOGARD Amazon row first. <b>Trap:</b> 80292-TZ5-A41 / FRAM CF10134 is the PREVIOUS-generation RDX (and MDX) cabin family — it does NOT fit this car.'
 }
@@ -40,9 +40,9 @@ title: 'Engine Air Filter — 2017–2020 Hyundai Elantra (2.0L)',
 oemBrand: 'Hyundai (OEM)', oemPart: '28113-F2000',
 rows: [
 { brand: 'Hyundai (OEM)', part: '28113-F2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-F2000+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/183853502807?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5050', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K&N+33-5050+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/334951902647?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox, Hyundai <b>28113-F2000</b> — WIX catalog data prints this OE number for the Elantra 2.0L, and K&N\'s own catalog data lists their washable 33-5050 for the car. FRAM/WIX aftermarket numbers are not shown — they surfaced only in retailer cross lists, not maker catalogs.'
 },
@@ -52,9 +52,9 @@ title: 'Engine Air Filter — 2019–2024 Kia Forte (2.0L)',
 oemBrand: 'Kia (OEM)', oemPart: '28113-F2000',
 rows: [
 { brand: 'Kia (OEM)', part: '28113-F2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+28113-F2000+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/204669752596?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5050', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K&N+33-5050+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/334951902647?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox, Kia <b>28113-F2000</b> — the same element as the Elantra AD (WIX catalog data prints this OE number on both the 2019 and 2024 Forte pages; a Baldwin catalog entry confirms it independently). K&N\'s 33-5050 is the maker-verified washable option.'
 },
@@ -66,11 +66,11 @@ rows: [
 { brand: 'ECOGARD', part: 'XA10578', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B072FRWWLH?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '28113-F2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-F2000+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/183853502807?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10420', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10420+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/146799489121?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12057', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12057+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267526826676?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01MU394WL?tag=redemptionm06-20' }
 ],
@@ -84,11 +84,11 @@ rows: [
 { brand: 'ECOGARD', part: 'XA10578', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B072FRWWLH?tag=redemptionm06-20' },
 { brand: 'Kia (OEM)', part: '28113-F2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+28113-F2000+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/204669752596?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10420', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10420+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/146799489121?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12057', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12057+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267526826676?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01MU394WL?tag=redemptionm06-20' }
 ],

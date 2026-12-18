@@ -48,12 +48,12 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-109',
 rows: [
 { brand: 'ACDelco', part: '41-109', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00496LZIW?tag=redemptionm06-20' },
-{ brand: 'NGK', part: '90117 (ILTR6E11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+90117+ILTR6E11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '90117 (ILTR6E11) (6-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/298316122938?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'ITV16', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/162160213183?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco', part: '41-109 (GM 12622561)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-109+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928095?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.037–0.043 in. GM\'s manual tables list <b>12622561 / ACDelco 41-109</b> unchanged across 2019–2023 (Amazon carries the same 41-109 under the newer GM number 12681660). DENSO\'s official cross-reference ties its ITV16 to the 41-109; NGK\'s cross is the ILTR6E11 (stock 90117). The genuine plug is also the cheapest verified option, so it leads.'
 },
@@ -63,11 +63,11 @@ title: 'Oil Filter — 2024–2026 Chevrolet Traverse (2.5L Turbo, New Generatio
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b>, verified for the 2.5L LK0 Traverse by name in FRAM and WIX maker application lists (Traverse 2024 on). The genuine 2024/2025/2026 manuals carry NO parts table — never cite one. No single GM number is printed: PF66 has carried several, pending a GM EPC confirmation. <b>Traps:</b> PF64 looks the same but threads M22x1.5 vs PF66 1-16 — it does NOT fit; PF63E/UPF63R were the old 3.6L car\'s filters. <b>2024 Traverse Limited is the OLD 3.6L car</b> — use the 2019–2023 Traverse entries for it, not this one.'
 },
@@ -79,9 +79,9 @@ rows: [
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10192", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10192+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300936982?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box; 22,500-mile interval. The cabin filter did NOT change with the generation — a distributor catalog record names this car by year and engine for the <b>CF11966 / 24211</b> cross family, and FRAM fitment runs through 2026. <b>Honest note:</b> which ACDelco number (CF185 vs the CF184 family) headlines this car is not yet confirmed from a GM catalog, so the verified maker rows carry this entry until that check lands.'
 },

@@ -336,7 +336,7 @@ rows: [
 { brand: 'Mopar', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element in the housing on top of the engine. WIX\'s own bulletin introduced the WL10010 as the direct replacement for this cartridge with the 2014 Durango 3.6L as a principal application. The current Mopar number is <b>68191349AC</b> (supersedes 68191349AA / AB). <b>2011–2013 Durangos use a different cartridge</b> — do not mix them.'
 },
@@ -348,7 +348,7 @@ rows: [
 { brand: 'Mopar', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element in the housing on top of the engine — WIX\'s bulletin lists the 2014 Cherokee 3.2L among the principal applications for this cartridge. Current Mopar number <b>68191349AC</b> (supersedes 68191349AA / AB). <b>The 2.4L Cherokee uses a spin-on filter instead</b> — see the 2.4L entry.'
 },
@@ -360,7 +360,7 @@ rows: [
 { brand: 'Mopar', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element (Mopar MO-349) — a genuine carryover from the WK2, but verified FOR THE WL by name in dealer application tables for the 2021–2025 Grand Cherokee L / WL 3.6L (not assumed). Note the WL takes <b>5.0 qt</b> of oil — the old WK2 took 6.0 qt — even though the filter is the same.'
 },
@@ -372,7 +372,7 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Top-mount cartridge — Mopar <b>68191349AC</b>, verified FOR THE GLADIATOR by name in dealer maintenance tables (not copied from the Wrangler). 5.0 qt of 0W-20 (MS-6395).'
 },
@@ -384,7 +384,7 @@ rows: [
 { brand: 'Mopar', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element in the housing on top of the engine (also sold as Mopar MO-349), named for the Charger 3.6L in Mopar\'s own kit data; FCA TSB 09-003-13 puts every 2014+ Pentastar on this 68191349xx cartridge, and WIX\'s bulletin introduced WL10010 for the 2014 Charger 3.6L by name. Current number supersedes 68191349AA / AB. <b>Trap:</b> the 2011–2013 cartridge (68079744AC) is a different element — FCA warns the wrong filter can damage the engine. This engine takes 5W-20.'
 },
@@ -396,7 +396,7 @@ rows: [
 { brand: 'Mopar', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element in the housing on top of the engine (also sold as Mopar MO-349), named for the Challenger 3.6L in Mopar\'s own kit data; FCA TSB 09-003-13 puts every 2014+ Pentastar on this 68191349xx cartridge, and WIX\'s bulletin introduced WL10010 for the 2014 Challenger 3.6L by name. Current number supersedes 68191349AA / AB. <b>Trap:</b> the 2011–2013 cartridge (68079744AC) is a different element — FCA warns the wrong filter can damage the engine. This engine takes 5W-20.'
 },
@@ -408,9 +408,9 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11665', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11665+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920083614148?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Top-mount cartridge element. FCA TSB 09-003-13 charts <b>68191349AA</b> (current suffix <b>68191349AC</b>, MO-349) for 2014 and later Grand Caravans, and WIX\'s own WL10010 bulletin names the 2014 Grand Caravan 3.6L by name; FRAM CH11665 is the verified cross. <b>Warning:</b> the 2011–2013 cartridge (68079744AD) is a DIFFERENT design — not interchangeable, and FCA warns the wrong filter can cause permanent engine damage. Oil: 5W-20 MS-6395, 6 qt with filter.'
 },
@@ -422,9 +422,9 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11665', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11665+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920083614148?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Top-mount cartridge — Mopar <b>68191349AC</b> (MO-349). WIX\'s own WL10010 bulletin names the 2014 Dodge Journey 3.6L for this filter. <b>Warning:</b> the 2011–2013 cartridge (68079744AD) is NOT interchangeable — FCA says the wrong filter can cause permanent engine damage. There is no 2020 3.6L Journey — the V6 was dropped for 2020.'
 },
@@ -436,9 +436,9 @@ rows: [
 { brand: 'Mopar', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11665', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11665+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920083614148?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element in the housing on top of the engine (also sold as Mopar MO-349); FCA TSB 09-003-13 charts this cartridge for the 2014+ Pentastar applications and ProMaster owner-manual maintenance tables name it for this van. It supersedes 68191349AA/AB. <b>Traps:</b> the 2011–2013 Pentastar cartridge 68079744AD does NOT fit, and the ProMaster City is a different vehicle — none of its parts apply here. Oil spec changed mid-run: 5W-20 on 2019–2021 vans, 0W-20 on 2022+.'
 },
@@ -518,7 +518,7 @@ title: 'Spark Plugs — 2017–2022 Kia Sportage (2.4L only)',
 oemBrand: 'Kia (OEM)', oemPart: '18849-11070',
 rows: [
 { brand: 'NGK', part: '92315 (SILZKR7E11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+92315+SILZKR7E11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298679663853?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Kia (OEM)', part: '18849-11070', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+18849-11070+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -566,12 +566,12 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-109',
 rows: [
 { brand: 'ACDelco', part: '41-109', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00496LZIW?tag=redemptionm06-20' },
-{ brand: 'NGK', part: '90117 (ILTR6E11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+90117+ILTR6E11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '90117 (ILTR6E11) (6-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/298316122938?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'ITV16', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/162160213183?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco', part: '41-109 (GM 12622561)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-109+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928095?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.037–0.043 in. GM\'s manual tables list <b>12622561 / ACDelco 41-109</b> unchanged across 2019–2023 (Amazon carries the same 41-109 under the newer GM number 12681660). DENSO\'s official cross-reference ties its ITV16 to the 41-109; NGK\'s cross is the ILTR6E11 (stock 90117). The genuine plug is also the cheapest verified option, so it leads.'
 },
@@ -582,12 +582,12 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-109',
 rows: [
 { brand: 'ACDelco', part: '41-109', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00496LZIW?tag=redemptionm06-20' },
-{ brand: 'NGK', part: '90117 (ILTR6E11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+90117+ILTR6E11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '90117 (ILTR6E11) (6-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/298316122938?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'ITV16', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/162160213183?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco', part: '41-109 (GM 12622561)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-109+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928095?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.037–0.043 in. GM\'s 2015 Colorado manual table lists <b>12622561 / ACDelco 41-109</b> for the 3.6L — the same plug this catalog verifies for the Traverse. NGK\'s official cross-reference ties its ILTR6E11 (90117) to the 41-109, and DENSO\'s cross ties the ITV16 to it. Scope is the manual-verified 2015–2016 LFX years.'
 },
@@ -598,12 +598,12 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-109',
 rows: [
 { brand: 'ACDelco', part: '41-109', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00496LZIW?tag=redemptionm06-20' },
-{ brand: 'NGK', part: '90117 (ILTR6E11)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+90117+ILTR6E11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '90117 (ILTR6E11) (6-pack)', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/298316122938?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'ITV16', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/162160213183?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco', part: '41-109 (GM 12622561)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-109+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145827928095?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Set of 6, iridium, gap 0.037–0.043 in. GM’s Canyon manual tables list <b>12622561 / ACDelco 41-109</b> for the 3.6L LFX; NGK’s official cross-reference ties its ILTR6E11 (90117) to the 41-109, and DENSO’s cross ties the ITV16 to it. Do NOT use the 2017+ LGZ plug (41-130).'
 },
@@ -614,8 +614,8 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-109',
 rows: [
 { brand: 'ACDelco', part: '41-109', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00496LZIW?tag=redemptionm06-20' },
-{ brand: 'NGK', part: '90117 (ILTR6E11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+90117+ILTR6E11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'NGK', part: '90117 (ILTR6E11) (6-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/298316122938?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.037–0.043 in. — preset, do not re-gap. GM <b>12622561 / ACDelco 41-109</b> in the 2014, 2015 and 2020 manual tables, unchanged across the run. NGK\'s own cross-reference maps 41-109 to its Laser Iridium <b>90117 / ILTR6E11</b>. ACDelco leads — it is the cheaper, faster-shipping verified option here. <b>Traps:</b> 41-115 is the 2.5L plug. No DENSO row: DENSO\'s own cross conflicts (ITV16 vs ITV20TT claims), so it is held.'
 },
@@ -626,12 +626,12 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-109',
 rows: [
 { brand: "ACDelco", part: "41-109", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B00496LZIW?tag=redemptionm06-20" },
-{ brand: "NGK", part: "90117 (ILTR6E11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+90117+ILTR6E11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "NGK", part: "90117 (ILTR6E11) (6-pack)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/298316122938?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "DENSO", part: "ITV16", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/162160213183?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco", part: "41-109 (GM 12622561)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-109+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928095?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.037–0.043 in. (0.95–1.10 mm) — the manuals say the gap is preset and re-gapping is NOT recommended. GM lists <b>12622561 / ACDelco 41-109</b> for the Enclave 3.6L across 2018–2024. Shop note: the rear bank needs the upper intake manifold removed, so budget the labor before starting.'
 }
@@ -643,7 +643,7 @@ title: 'Spark Plugs — 2022–2025 Nissan Frontier (3.8L V6)',
 oemBrand: 'Nissan (OEM spec)', oemPart: 'FXE22HR-11',
 rows: [
 { brand: 'DENSO', part: 'FXE22HR-11', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298639302410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'IXEH22TT', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'DF7H-11B (1317)', price: 'See today\'s price', where: 'eBay',
@@ -657,7 +657,7 @@ title: 'Spark Plugs — 2022–2025 Nissan Pathfinder (3.5L V6)',
 oemBrand: 'Nissan (OEM spec)', oemPart: 'FXE22HR-11',
 rows: [
 { brand: "DENSO", part: "FXE22HR-11", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298639302410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "DENSO", part: "IXEH22TT", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "NGK", part: "DF7H-11B (1317)", price: "See today's price", where: "eBay",
@@ -683,7 +683,7 @@ title: 'Spark Plugs — 2021–2022 Chevrolet Trax (1.4L Turbo LE2)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: 'ACDelco (OEM)', part: '41-156', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-156</b> (GM 12683541) from the genuine 2021 and 2022 Trax manuals for the LE2 engine. OEM row only. <b>Traps:</b> 41-153 is the 2019 LE2 plug, and 41-121 belongs to the LUV engine — the two 1.4L engines never share plugs.'
 },
@@ -693,9 +693,9 @@ title: 'Spark Plugs — 2020–2024 GMC Terrain (1.5L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: 'NGK', part: '91970 (ILNAR8B7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco (OEM)', part: '41-156', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-156</b> (GM 12683541) from the genuine Terrain manuals for the 1.5L from 2020 — the number does not change when the engine code changes from LYX to LSD for 2023. NGK\'s ILNAR8B7G / 91970 is the maker cross, named for the Terrain. <b>Trap:</b> 2018–2019 1.5L cars take 41-153.'
 },
@@ -705,9 +705,9 @@ title: 'Spark Plugs — 2023–2024 Chevrolet Trailblazer (1.2L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: "NGK", part: "91970 (ILNAR8B7G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-156", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 3 (three-cylinder engine), gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-156</b> (GM 12683541) from the genuine Trailblazer manuals for the 1.2L Turbo; NGK 91970 / ILNAR8B7G is the verified cross for this plug. <b>Trap:</b> the 1.3L plug (41-106-IP) does not interchange.'
 },
@@ -717,9 +717,9 @@ title: 'Spark Plugs — 2020–2024 Buick Encore GX (1.2L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: "NGK", part: "91970 (ILNAR8B7G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-156", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 3 (three-cylinder engine), gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-156</b> (GM 12683541) from the genuine Encore GX manuals for the 1.2L Turbo; NGK 91970 / ILNAR8B7G is the verified cross for this plug. <b>Trap:</b> the 1.3L plug (41-106-IP) does not interchange, and the original Encore plug (41-121) is a different part entirely.'
 },
@@ -729,9 +729,9 @@ title: 'Spark Plugs — 2024–2026 Chevrolet Trax (1.2L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: "NGK", part: "91970 (ILNAR8B7G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-156", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 3 (three-cylinder engine), gap 0.024–0.028 in (0.6–0.7 mm), preset — do not re-gap; 60,000-mile interval. ACDelco <b>41-156</b> (GM 12683541) from the genuine 2024 Trax manual; NGK 91970 / ILNAR8B7G is the verified cross for this exact GM plug number (verified on the Encore GX 1.2L entry, which uses the identical plug). <b>Trap:</b> the 1.3L sibling plug (41-106-IP) does not interchange.'
 },
@@ -741,9 +741,9 @@ title: 'Spark Plugs — 2024–2026 Buick Envista (1.2L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: "NGK", part: "91970 (ILNAR8B7G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-156", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 3 (three-cylinder engine), gap 0.024–0.028 in (0.6–0.7 mm), preset — do not re-gap; 60,000-mile interval. ACDelco <b>41-156</b> (GM 12683541) from the genuine 2024 Envista manual; NGK 91970 / ILNAR8B7G is the verified cross for this exact GM plug number (verified on the Encore GX 1.2L entry, which uses the identical plug). <b>Trap:</b> 41-106-IP is the 1.3L sibling plug and does not interchange.'
 },
@@ -753,9 +753,9 @@ title: 'Spark Plugs — 2023–2024 Chevrolet Equinox (1.5L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: "NGK", part: "91970 (ILNAR8B7G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco", part: "41-156", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12683541", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -767,9 +767,9 @@ title: 'Spark Plugs — 2025–2026 Chevrolet Equinox (1.5L Turbo, New Generatio
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: "NGK", part: "91970 (ILNAR8B7G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco", part: "41-156", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12683541", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -783,7 +783,7 @@ title: 'Oil Filter — 2020–2025 Chevrolet Blazer (3.6L V6)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'UPF63R (GM 12693541)',
 rows: [
 { brand: "ACDelco (OEM)", part: "UPF63R", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+UPF63R+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820376338080?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>UPF63R</b> (GM 12693541) from the genuine Blazer manuals for the 3.6L LGX from 2020. The 2025 scope rests on GM bulletin 19-NA-020, which names the Blazer 2019–2025 with the 3.6L for this filter (the 2025 manual dropped its parts table, so no other 2025 part is published yet). OEM row only — no WIX or FRAM cross was verified for UPF63R. <b>Warning per the bulletin:</b> replace with UPF63R, NOT a plain PF63.'
 },
@@ -818,7 +818,7 @@ title: 'Spark Plugs — 2023–2024 Chevrolet Trailblazer (1.3L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-106-IP (GM 12688094)',
 rows: [
 { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-106-IP+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820126560958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 3 (three-cylinder engine), gap 0.026–0.030 in, preset — do not re-gap. ACDelco <b>41-106-IP</b> (GM 12688094) from the genuine Trailblazer manuals for the 1.3L Turbo. OEM row only — no NGK number was verified for this car by name. <b>Traps:</b> plain 41-106 listings (and the NGK 92085 paired with them) do NOT fit this engine; the 1.2L plug does not interchange.'
 },
@@ -828,7 +828,7 @@ title: 'Spark Plugs — 2020–2024 Buick Encore GX (1.3L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-106-IP (GM 12688094)',
 rows: [
 { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-106-IP+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820126560958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 3 (three-cylinder engine), gap 0.026–0.030 in, preset — do not re-gap. ACDelco <b>41-106-IP</b> (GM 12688094) from the genuine Encore GX manuals for the 1.3L Turbo. OEM row only — no NGK number was verified for this car by name. <b>Trap:</b> plain 41-106 listings (and the NGK 92085 paired with them) do NOT fit this engine.'
 },
@@ -840,7 +840,7 @@ rows: [
 { brand: "NGK", part: "94956 (ILNFR9B7G)", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94956+ILNFR9B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-106-IP+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820126560958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12688094", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12688094+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -854,7 +854,7 @@ rows: [
 { brand: "NGK", part: "94956 (ILNFR9B7G)", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94956+ILNFR9B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-106-IP+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820126560958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12688094", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12688094+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

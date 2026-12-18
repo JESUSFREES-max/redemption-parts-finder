@@ -52,11 +52,10 @@ rows: [
 { brand: 'EPAuto', part: 'CP134', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B014TZAUU6?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '80292-SDA-407', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+80292-SDA-407+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF10134', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10134+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800772756472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10134', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: '24815', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24815+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154728923894?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — the current Honda service number is <b>80292-SDA-407</b> (superseding the factory 80292-SDA-A01), verified FOR THE MDX by name in maker application data listing every year 2014–2020 (FRAM CF10134 family). EPAuto Amazon row first. <b>Note:</b> the 2019+ RDX uses a different cabin family (CF11182) — never cross the two Acuras.'
 },
@@ -67,8 +66,7 @@ oemBrand: 'Honda / Acura (OEM)', oemPart: '80292-SDA-407',
 rows: [
 { brand: 'EPAuto', part: 'CP134 (80292-SDA-407)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B014TZAUU6?tag=redemptionm06-20' },
-{ brand: 'FRAM', part: 'CF10134', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10134+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'FRAM', part: 'CF10134', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. Acura <b>80292-SDA-407</b> (family incl. 80292-TZ5-A41), named for the ILX 2.4L in WIX distributor data; the EPAuto row lists the ILX by name and leads as the cheaper, faster verified option, with FRAM CF10134 as the maker cross. <b>Trap:</b> the 2016+ Civic cabin family (80292-TBA-A11 / CF11182) does NOT fit this car. Engine air filter for this car is held — its OEM number is not yet primary-verified (see the not-covered panel there).'
 },
@@ -79,8 +77,7 @@ oemBrand: 'Honda / Acura (OEM)', oemPart: '80292-SDA-407',
 rows: [
 { brand: 'EPAuto', part: 'CP134 (80292-SDA-407)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B014TZAUU6?tag=redemptionm06-20' },
-{ brand: 'FRAM', part: 'CF10134', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10134+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'FRAM', part: 'CF10134', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. Acura <b>80292-SDA-407</b> family (current service number 80292-TZ5-A41 in the same family); the EPAuto listing names the TLX 2015–2020 and leads as the cheaper, faster verified option, with FRAM CF10134 as the maker cross. <b>Trap:</b> the 2021+ TLX moved to the CF11182 family — do not extend this entry past 2020.'
 },

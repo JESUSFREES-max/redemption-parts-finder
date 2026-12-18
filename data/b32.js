@@ -17,7 +17,7 @@ title: 'Spark Plugs — 2017–2023 Subaru Impreza (2.0L)',
 oemBrand: 'Subaru (OEM)', oemPart: '22401AA880',
 rows: [
 { brand: 'NGK', part: '92217 (DILKAR7B8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+92217+DILKAR7B8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/187111907707?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Subaru (OEM)', part: '22401AA880', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+22401AA880+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -31,9 +31,9 @@ title: 'Spark Plugs — 2017–2018 Jeep Compass (2.4L Tigershark, MP)',
 oemBrand: 'Mopar (OEM)', oemPart: 'Mopar number not yet verified',
 rows: [
 { brand: 'NGK', part: '92145', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+92145+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406486619757?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Champion', part: '9775', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9775+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300932316?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.044 in. NGK\'s catalog data names the <b>NGK LZFR5CI-11 (stock 92145)</b> Laser Iridium for the Compass Tigershark by name, and Champion\'s fitment table covers the <b>Champion 9775 (REC10WMPB4)</b> for 2017–2018 in every trim. No Mopar plug number is printed — none was confirmed in a Mopar source, and the Cherokee candidate SP148183AB was NOT carried over. <b>2019–2022 plugs are held</b> until a year-specific maker-catalog read confirms them (the engine is unchanged, but we publish only what a catalog states). <b>2017 warning:</b> two different Compasses were sold as 2017s — these numbers fit the NEW-body MP Compass only (VIN starts <b>3C4NJ</b>, Tigershark SOHC engine). If your 2017 VIN starts 1C4NJ, you have the older Compass and these parts do not fit.'
 },
@@ -43,7 +43,7 @@ title: 'Spark Plugs — 2015–2018 Jeep Renegade (2.4L Tigershark)',
 oemBrand: 'Mopar (OEM)', oemPart: 'Mopar number not yet verified',
 rows: [
 { brand: 'Champion', part: '9775', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9775+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300932316?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium. Champion\'s own fitment table lists the <b>Champion 9775 (REC10WMPB4)</b> for the Renegade 2015–2018 in every trim. Renegade service references spec the gap at <b>0.047 in</b> — check the gap before installing. No Mopar plug number is printed — none was confirmed in a Mopar source. <b>2019–2021 plugs are held</b> until a year-specific maker-catalog read confirms them, and the NGK 92145 verified for the Compass is held for the Renegade until NGK\'s own catalog names this car.'
 }
@@ -55,7 +55,7 @@ title: 'Engine Air Filter — 2023–2025 Honda Pilot (3.5L V6)',
 oemBrand: 'Honda (OEM)', oemPart: '17220-61A-A00',
 rows: [
 { brand: 'Honda (OEM)', part: '17220-61A-A00', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-61A-A00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/276668970485?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. This generation takes a NEW element, Honda <b>17220-61A-A00</b> (the same element as the 2022+ Acura MDX 3.5L). <b>Warning:</b> the 2016–2022 Pilot filter <b>17220-5J6-A10 does NOT fit</b> this car — do not order it. No aftermarket cross has been verified from a maker\'s own catalog for this generation yet, so the OEM row stands alone for now.'
 },
@@ -68,8 +68,7 @@ rows: [
 url: 'https://www.amazon.com/dp/B0DT2WJ4J9?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '17220-61A-A00', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-61A-A00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'JS Filters', part: 'A2840', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=JS+Filters+A2840+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'JS Filters', part: 'A2840', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Panel filter — Acura <b>17220-61A-A00</b>, a NEW number for this generation: filter maker JS Filters assigns its A2840 to the MDX 3.5L by name and cross-references exactly this one OEM number, and a Honda dealer page confirms 61A-A00 as the genuine element for the platform sibling sharing that element. EPAuto Amazon row first. <b>Warnings:</b> the 2014–2020 elements 17220-5J6-A00/-A10 do NOT fit, and the Type S 3.0L Turbo takes a different element.'
 },

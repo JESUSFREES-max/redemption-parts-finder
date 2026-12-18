@@ -20,9 +20,9 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-0E040+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/840093472122?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10322', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10322+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300945878?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Toyota\'s cabin-filter chart lists TWO factory elements for the Corolla Cross: charcoal <b>87139-0E040</b> (the 2022 gas row) and pollen <b>87139-0R030</b> (2023– rows) — same housing, either fits; the FRAM CF12157 row crosses the family. Premium service replacements are 87139-YZZ93 (charcoal) / 87139-YZZ83. Gas and hybrid share this filter. <b>87139-58010 does NOT belong to this car</b> — it is the Japan-built Corolla sedan element.'
 },
@@ -34,9 +34,9 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-0E040+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/840093472122?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10322', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10322+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300945878?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — shared with the gas car: Toyota\'s cabin chart lists charcoal <b>87139-0E040</b> and pollen <b>87139-0R030</b> for the hybrid\'s 2023– rows too (same housing, either fits; FRAM CF12157 crosses the family). Premium service replacements: 87139-YZZ93 / 87139-YZZ83.'
 },
@@ -48,7 +48,7 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-0E040+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/840093472122?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -62,11 +62,11 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Lexus (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+87139-0E040+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407354076563?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10320+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/353792719597?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — the <b>CF12157</b> family: FRAM\'s own application data and WIX both name the RX 350 2016–2022 for this element (WIX <b>WP10320</b> particulate; WP10322 is the carbon version of the same housing). FRAM Amazon row first. The Lexus-box number 87139-0E040 rests on maker cross data for this family, not a Lexus catalog page — the aftermarket rows above are the verified picks. <b>Warning:</b> FRAM CF10285 / 87139-07020 is the OLD 2010–2015 RX size and does NOT fit.'
 },
@@ -78,11 +78,11 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Lexus (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+87139-0E040+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407354076563?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10320+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/353792719597?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — the <b>CF12157</b> family: FRAM\'s own application data and WIX both name the RX 450h 2016–2022 for this element (WIX <b>WP10320</b> particulate; WP10322 is the carbon version of the same housing). FRAM Amazon row first. The Lexus-box number 87139-0E040 rests on maker cross data for this family, not a Lexus catalog page — the aftermarket rows above are the verified picks. <b>Warning:</b> FRAM CF10285 / 87139-07020 is the OLD 2010–2015 RX size and does NOT fit. Note: this car\'s ENGINE air filter is NOT the RX 350\'s — it is being verified separately and is not published yet.'
 },
@@ -94,7 +94,7 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Lexus (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+87139-0E040+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407354076563?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. This car\'s production element is Lexus <b>87139-58010</b>; the headline 87139-0E040 is the paired Toyota service number the maker crosses (FRAM CF12157 / WIX WP10320 family) verify for it — the same caveat this catalog prints on the RX 350 cabin entry. FRAM\'s own fit list names the ES 350 2019–2025 for CF12157, and its Amazon row leads. <b>Trap:</b> 87139-07020 / CF10285 is the previous generation.'
 },
@@ -270,7 +270,7 @@ rows: [
 { brand: 'NGK', part: '9723', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00JH5GLTS?tag=redemptionm06-20' },
 { brand: 'Mopar', part: 'SP149125AE', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP149125AE+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/133438797236?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. The Mopar dealer catalog for the 2018 Cherokee lists <b>SP149125AE</b> (current suffix AF) for the 3.2L — the plug inside is the Champion 9407 (RER8ZWYCB4), and the <b>NGK 9723 (SILZKR7B11)</b> is the NGK equivalent. Note the Cherokee 3.2L did <b>not</b> follow the Grand Cherokee 3.6L\'s switch to the SP225755 plug. Factory gap for the 3.2L: 0.043 in. <b>Other Cherokee years are held</b> — no Mopar source confirmed their plug number yet.'
 },
@@ -280,11 +280,11 @@ title: 'Spark Plugs — 2015–2023 Dodge Charger (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: 'SP149125AE',
 rows: [
 { brand: 'Champion', part: '9407 (RER8ZWYCB4)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9407+RER8ZWYCB4+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168462314?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: 'SP149125AE', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP149125AE+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/133438797236?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '9723 (SILZKR7B11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+9723+SILZKR7B11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/361397787206?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.044 in, 100,000-mile interval. The factory plug for this car is Mopar <b>SP149125AE</b> = Champion <b>RER8ZWYCB4</b> (stock 9407), named for the Charger 3.6L in factory spec data — Champion is the OE supplier here, so its row leads. NGK\'s Laser Iridium SILZKR7B11 (9723) is the verified equivalent. <b>Traps:</b> SP225755AB is the later PUG-truck/SUV plug — no primary source names it for this car, so it is NOT listed here; NGK 92145 is the 5.7L HEMI plug.'
 },
@@ -294,11 +294,11 @@ title: 'Spark Plugs — 2015–2023 Dodge Challenger (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: 'SP149125AE',
 rows: [
 { brand: 'Champion', part: '9407 (RER8ZWYCB4)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9407+RER8ZWYCB4+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168462314?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: 'SP149125AE', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP149125AE+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/133438797236?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '9723 (SILZKR7B11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+9723+SILZKR7B11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/361397787206?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.044 in, 100,000-mile interval. The factory plug for this car is Mopar <b>SP149125AE</b> = Champion <b>RER8ZWYCB4</b> (stock 9407), named for the Challenger 3.6L in factory spec data — Champion is the OE supplier here, so its row leads. NGK\'s Laser Iridium SILZKR7B11 (9723) is the verified equivalent. <b>Traps:</b> SP225755AB is the later PUG-truck/SUV plug — no primary source names it for this car, so it is NOT listed here; NGK 92145 is the 5.7L HEMI plug.'
 },
@@ -310,9 +310,9 @@ rows: [
 { brand: 'NGK', part: '9723 (SILZKR7B11)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00JH5GLTS?tag=redemptionm06-20' },
 { brand: 'Champion', part: '9407 (RER8ZWYCB4)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9407+RER8ZWYCB4+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168462314?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: 'SP149125AE', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP149125AE+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/133438797236?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.043 in. (1.1 mm), 100,000-mile interval. The Grand Caravan owner\'s manual specifies the plug by its Champion type <b>RER8ZWYCB4</b> — that is the plug inside Mopar <b>SP149125AE</b> — and Champion/NGK application data covers the van for all of 2011–2020. <b>Trap:</b> SP225755AB / NGK 7751 is the 2016+ truck/SUV (PUG engine) plug — this van kept the earlier engine and plug for its whole run; do NOT use it here.'
 },
@@ -324,9 +324,9 @@ rows: [
 { brand: 'NGK', part: '9723 (SILZKR7B11)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00JH5GLTS?tag=redemptionm06-20' },
 { brand: 'Champion', part: '9407 (RER8ZWYCB4)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9407+RER8ZWYCB4+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168462314?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: 'SP149125AE', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP149125AE+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/133438797236?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.043 in, 100,000-mile interval. The Journey owner\'s manuals specify Champion <b>RER8ZWYCB4</b> for the 3.6L — that is the plug inside Mopar SP149125AE — and Champion\'s own application table names the Journey 2011–2019 3.6L. <b>Traps:</b> SP225755AB (the 2016+ Grand Cherokee/Durango PUG plug) does NOT fit — the Journey kept the earlier engine; ZFR5F-11 is the 2.4L Journey\'s plug.'
 }

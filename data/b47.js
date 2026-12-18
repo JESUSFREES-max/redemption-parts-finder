@@ -5,7 +5,7 @@ title: 'Spark Plugs — 2023–2024 Mazda CX-30 (2.5L Non-Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110-A',
 rows: [
 { brand: 'NGK', part: '94124 (ILKAR7L11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PE5R-18-110-A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -30,7 +30,7 @@ title: 'Spark Plugs — 2024–2025 Mazda CX-90 (2.5L PHEV)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110-A',
 rows: [
 { brand: "NGK", part: "94124 (ILKAR7L11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Mazda (OEM)", part: "PE5R-18-110-A", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -42,7 +42,7 @@ title: 'Spark Plugs — 2025 Mazda CX-70 (2.5L PHEV)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110-A',
 rows: [
 { brand: "NGK", part: "94124 (ILKAR7L11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Mazda (OEM)", part: "PE5R-18-110-A", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -58,9 +58,9 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68079744AD', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00B0ZZ3Q0?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57526', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57526+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300928603?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH10955', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10955+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407254930296?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Top-mount cartridge element. FCA TSB 09-003-13 names the Grand Caravan (RT) in its models list and charts <b>68079744AC</b> (current suffix <b>68079744AD</b>, MO-744) for 2011–2013, with WIX 57526 and FRAM CH10955 as the maker crosses. <b>Warning:</b> the 2014+ cartridge (68191349AC) is a DIFFERENT design — FCA says the two are not interchangeable and the wrong one can cause permanent engine damage. Oil: 5W-30 for 2011–2012.'
 },
@@ -72,9 +72,9 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68079744AD', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00B0ZZ3Q0?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57526', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57526+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300928603?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH10955', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10955+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407254930296?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Top-mount cartridge — Mopar <b>68079744AD</b> (MO-744; the TSB chart prints the earlier 68079744AC suffix). FCA TSB 09-003-13 names the (JC) Journey in its models list for this filter. <b>Warning:</b> the 2014+ Pentastar cartridge (68191349AC) is NOT interchangeable with this one — FCA says the wrong filter can cause permanent engine damage. The Journey never took a spin-on filter on the 3.6L.'
 }

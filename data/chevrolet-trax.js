@@ -7,9 +7,9 @@ rows: [
 { brand: 'ACDelco (OEM)', part: 'PF2257G', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002E51W06?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57674', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57674+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/125645067700?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH10246', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10246+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137775545068?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'What does your oil filter cap look like?',
@@ -21,9 +21,9 @@ rows: [
 { brand: 'ACDelco (OEM)', part: 'PF2263G', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01FRF81G2?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10283', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10283+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198762817222?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12246', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH12246+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137775910013?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'The UFI-housing element — ribbed element with O-ring seal and the bypass valve in the filter itself.' }
 ]
@@ -36,11 +36,11 @@ title: 'Oil Filter — 2019–2022 Chevrolet Trax (1.4L Turbo LE2)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF64',
 rows: [
 { brand: 'ACDelco (OEM)', part: 'PF64', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> from the genuine Trax manuals for the direct-injected LE2 engine (VIN 8th digit M); the GM number supersedes across the years (12683286, then 12696048, then 12706595) while the ACDelco number stays PF64. WIX WL10290 is WIX\'s own Trax application. <b>Traps:</b> FRAM PH10060 looks identical but bypasses at a much lower pressure — the LE2 takes PH12060; and the LUV engine\'s cartridge filters do not fit this engine at all. (The 2020 manual omits the LE2 row — this entry is keyed to the engine, so check your VIN digit.)'
 },
@@ -50,7 +50,7 @@ title: 'Engine Air Filter — 2013–2022 Chevrolet Trax',
 oemBrand: 'GM (OEM)', oemPart: '95021102 / ACDelco A3184C',
 rows: [
 { brand: 'GM (OEM)', part: '95021102', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+95021102+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/327336123759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — GM <b>95021102</b> / ACDelco <b>A3184C</b>, identical in every genuine Trax manual read (2016–2022), both engines. OEM row only: the FRAM and MANN numbers circulating for this filter rest on secondary sources, and no WIX number was verified for the Trax, so no aftermarket row is published yet.'
 },
@@ -60,7 +60,7 @@ title: 'Cabin Air Filter — 2013–2022 Chevrolet Trax',
 oemBrand: 'GM (OEM)', oemPart: '13271190 / ACDelco CF181',
 rows: [
 { brand: 'GM (OEM)', part: '13271190', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13271190+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/327155241201?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP9356', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP9356+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -72,9 +72,9 @@ title: 'Spark Plugs — 2013–2022 Chevrolet Trax (1.4L Turbo LUV)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-121',
 rows: [
 { brand: 'NGK', part: '91039 (IFR7X7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91039+IFR7X7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298665171372?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco (OEM)', part: '41-121', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-121+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928077?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-121</b> from the Trax manuals (GM 55585517 in the early manuals, superseded to GM 55576026 — same ACDelco plug). NGK\'s own catalog names the Trax 1.4 for IFR7X7G / 91039. <b>Traps:</b> NGK BKR7EIX is a performance alternative, not the OE-equivalent plug, and the LE2 engine takes entirely different plugs.'
 },
@@ -83,8 +83,7 @@ partId: 'spark-plugs', make: 'Chevrolet', model: 'Trax', engine: '1.4L Turbo (LE
 title: 'Spark Plugs — 2019 Chevrolet Trax (1.4L Turbo LE2)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-153 (GM 12673527)',
 rows: [
-{ brand: 'ACDelco (OEM)', part: '41-153', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-153+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'ACDelco (OEM)', part: '41-153', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-153</b> (GM 12673527) from the genuine 2019 Trax manual for the LE2 engine. OEM row only — no NGK or DENSO number was verified for the Trax LE2 (the Cruze LE2 cross must not be copied without a Trax source). <b>Note:</b> the 2020 LE2 plug is not published yet — the 2020 manual omits the LE2 row, and the number changes to 41-156 by the 2021 manual.'
 },
@@ -94,7 +93,7 @@ title: 'Spark Plugs — 2021–2022 Chevrolet Trax (1.4L Turbo LE2)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: 'ACDelco (OEM)', part: '41-156', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-156</b> (GM 12683541) from the genuine 2021 and 2022 Trax manuals for the LE2 engine. OEM row only. <b>Traps:</b> 41-153 is the 2019 LE2 plug, and 41-121 belongs to the LUV engine — the two 1.4L engines never share plugs.'
 },
@@ -106,11 +105,11 @@ rows: [
 { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> (GM 12706595) from the genuine 2024 Trax manual (GMNA 17041293); WIX lists this car through 2027 and the engine is unchanged for 2025–2026 (oil grade changes to 0W-20 for 2025+ — the filter does not). This is the NEW-generation Trax — a different car from the 2013–2022 Trax. <b>Warning:</b> PF66 is the 1.3L sibling filter with a different thread — web guides naming PF66 for this car are wrong. FRAM PH10060 bypasses at a much lower pressure — never substitute.'
 },
@@ -122,7 +121,7 @@ rows: [
 { brand: "ECOGARD", part: "XA11899", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08RGF1H7D?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3251C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3251C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722220077?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3251C</b> (GM 42712666) from the genuine 2024 Trax manual; the ECOGARD XA11899 listing names the 2024–2026 Trax and this exact GM number. <b>Traps:</b> the old-generation Trax filter (A3184C / GM 95021102) and the Blazer/Acadia A3212C do NOT fit this car.'
 },
@@ -136,7 +135,7 @@ url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. ACDelco <b>CF185</b> (GM 13508023) from the genuine 2024 Trax manual; WIX lists 24211 for this car through 2027 and FRAM CF11966 is the maker cross for this GM number. <b>Traps:</b> the old-generation Trax cabin filter (CF181 family) and CF184 do NOT fit this car.'
 },
@@ -146,9 +145,9 @@ title: 'Spark Plugs — 2024–2026 Chevrolet Trax (1.2L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: "NGK", part: "91970 (ILNAR8B7G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-156", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 3 (three-cylinder engine), gap 0.024–0.028 in (0.6–0.7 mm), preset — do not re-gap; 60,000-mile interval. ACDelco <b>41-156</b> (GM 12683541) from the genuine 2024 Trax manual; NGK 91970 / ILNAR8B7G is the verified cross for this exact GM plug number (verified on the Encore GX 1.2L entry, which uses the identical plug). <b>Trap:</b> the 1.3L sibling plug (41-106-IP) does not interchange.'
 },

@@ -5,7 +5,7 @@ title: 'Spark Plugs — 2017–2023 GMC Acadia (3.6L V6)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-130',
 rows: [
 { brand: 'ACDelco', part: '41-130 (GM 12646780)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722322849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.031–0.035 in. GM’s Acadia manuals list <b>12646780 / ACDelco 41-130</b> for the 3.6L LGX. <b>Do NOT use 41-109</b> — that is the Traverse 3.6L plug; the platform-mate takes a different plug here. No NGK/DENSO equivalent is published yet: none was verified in the plug makers’ own catalogs for 41-130 this pass.'
 },
@@ -15,7 +15,7 @@ title: 'Spark Plugs — 2017–2022 Chevrolet Colorado (3.6L V6 LGZ)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-130',
 rows: [
 { brand: 'ACDelco', part: '41-130 (GM 12646780)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722322849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.031–0.035 in. GM’s Colorado manuals list <b>12646780 / ACDelco 41-130</b> for the 3.6L LGZ — the same plug this catalog verifies for the GMC Acadia 3.6L. <b>Do NOT use 41-109</b> — that is the 2015–2016 LFX plug (and the Traverse plug). No NGK/DENSO equivalent published yet: none was verified in the plug makers’ own catalogs for 41-130 this pass.'
 },
@@ -25,7 +25,7 @@ title: 'Spark Plugs — 2017–2022 GMC Canyon (3.6L V6 LGZ)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-130',
 rows: [
 { brand: 'ACDelco', part: '41-130 (GM 12646780)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722322849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.031–0.035 in. GM’s 2017 Canyon manual lists <b>12646780 / ACDelco 41-130</b> for the 3.6L LGZ, confirmed across the LGZ years in GM’s Colorado manuals. <b>Do NOT use 41-109</b> — that is the 2015–2016 LFX plug.'
 }

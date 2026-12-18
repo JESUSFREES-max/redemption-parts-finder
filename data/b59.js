@@ -75,11 +75,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on canister filter — this generation went BACK to a spin-on can (Toyota <b>90915-YZZN1</b>, superseding 90915-YZZF2; the factory-fill number 90915-10009 is the same filter). Oil is SAE 0W-16, 4.8 qt with filter. <b>Warnings:</b> the 2013–2018 RAV4 cartridge <b>04152-YZZA1 does NOT fit</b> this car — do not carry it forward; and <b>WIX 51394 is the wrong WIX</b> for this car (it is the older YZZF2-era cross and WIX\'s own list excludes the 2019+ RAV4) — the correct WIX is <b>WL10332</b>.'
 },
@@ -91,11 +91,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on canister — the 2.4L turbo (T24A-FTS) takes <b>90915-YZZN1</b> (superseding 90915-YZZF2), a DIFFERENT filter from the V6\'s cartridge. <b>Warning:</b> 04152-YZZA1 does NOT fit this engine, and WIX 51394 is the wrong WIX — the correct WIX is <b>WL10332</b>.'
 },
@@ -107,11 +107,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Toyota <b>90915-YZZN1</b> (superseding 90915-YZZF2), named for the Corolla Cross in Toyota\'s own Parts &amp; Service oil-filter chart for the M20A-FKS gas engine. The correct WIX is <b>WL10332</b> — <b>WIX 51394 is the older YZZF2 cross and WIX does not list it for this car</b>. Gas and hybrid take the same oil filter.'
 },
@@ -123,11 +123,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Toyota <b>90915-YZZN1</b>, shared with the gas car and verified for the hybrid (M20A-FXS) in Toyota\'s oil-filter chart 2023– rows and WIX\'s hybrid application listing. The correct WIX is <b>WL10332</b>; WIX 51394 (the old YZZF2 cross) is not listed for this car. There was no 2022 US Corolla Cross Hybrid — the hybrid launched for 2023.'
 },
@@ -139,11 +139,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b> (previous version 90915-YZZF2), verified on autoparts.toyota.com and in maker catalogs naming the Venza 2021–2024 (WIX WL10332, FRAM PH4967). Oil: SAE 0W-16, 4.5 qt with filter for this car. <b>Warnings:</b> WIX 51394 is the WRONG WIX for this filter, the 04152-YZZA1 cartridge does NOT fit, and 2009–2015 first-generation Venza parts do not carry over.'
 },
@@ -155,11 +155,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, verified for the Grand Highlander 2.4L gas by name in WIX/Baldwin maker data. Oil: SAE 0W-20, 5.6 qt with filter. OEM Amazon row first. <b>Warnings:</b> the 04152-YZZA1 cartridge does NOT fit (no V6 in this car), and WIX 51394 is the WRONG WIX — WL10332 is correct.'
 },
@@ -171,11 +171,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, the SAME filter as the gas car, verified for the 2.5L Hybrid by name in WIX/Baldwin maker data. The OIL differs: SAE <b>0W-8 (JASO GLV-1)</b>, 4.5 qt with filter, per the Hybrid manual. OEM Amazon row first. <b>Warnings:</b> do NOT use the gas car\'s 0W-20 spec or the RAV4/Venza hybrids\' 0W-16 on this car, and the 04152-YZZA1 cartridge does NOT fit.'
 },
@@ -187,11 +187,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, verified for the Crown by name (NAPA fitment names Crown 2023–2026; FRAM\'s own pages list the Crown for PH4967). Oil: SAE <b>0W-8 (JASO GLV-1)</b>, 4.5 qt with filter. OEM Amazon row first. <b>Warnings:</b> the 04152-YZZA1 cartridge does NOT fit, and WIX 51394 is the WRONG WIX — WL10332 is correct.'
 },
@@ -203,11 +203,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, the SAME filter as the 2.5L Hybrid, verified for the Crown by name. The OIL differs: SAE <b>0W-20</b>. OEM Amazon row first. <b>Warnings:</b> the 04152-YZZA1 cartridge does NOT fit, and WIX 51394 is the WRONG WIX — WL10332 is correct.'
 },
@@ -219,7 +219,7 @@ rows: [
 { brand: "Toyota (OEM)", part: "90915-YZZN1", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DVV74BZR?tag=redemptionm06-20" },
 { brand: "WIX", part: "WL10332", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH4967", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0007D5DZC?tag=redemptionm06-20" }
 ],
@@ -233,7 +233,7 @@ rows: [
 { brand: "Toyota (OEM)", part: "90915-YZZN1", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DVV74BZR?tag=redemptionm06-20" },
 { brand: "WIX", part: "WL10332", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH4967", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0007D5DZC?tag=redemptionm06-20" }
 ],
@@ -247,7 +247,7 @@ rows: [
 { brand: "Toyota (OEM)", part: "90915-YZZN1", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DVV74BZR?tag=redemptionm06-20" },
 { brand: "WIX", part: "WL10332", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH4967", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0007D5DZC?tag=redemptionm06-20" }
 ],
@@ -261,7 +261,7 @@ rows: [
 { brand: "Toyota (OEM)", part: "90915-YZZN1", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DVV74BZR?tag=redemptionm06-20" },
 { brand: "WIX", part: "WL10332", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH4967", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0007D5DZC?tag=redemptionm06-20" }
 ],

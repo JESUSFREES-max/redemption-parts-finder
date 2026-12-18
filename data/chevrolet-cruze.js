@@ -5,13 +5,12 @@ title: 'Oil Filter — 2016–2017 Chevrolet Cruze (1.4L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'UPF64R',
 rows: [
 { brand: 'ACDelco', part: 'UPF64R', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+UPF64R+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'GM', part: '12674698', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12674698+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157892897745?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'GM', part: '12674698', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The GM Cruze manuals list GM <b>12674698</b> / ACDelco <b>UPF64R</b> (the high-efficiency Ultraguard filter) for the 1.4L LE2 in 2016–2017. The 2018+ cars take PF64 instead — see that entry. GM specified the UPF64R for these two years, so do not substitute a plain PF64 here. <b>Trap:</b> PF48-class filters (FRAM PH10060 type) have roughly half this filter\'s bypass pressure. <b>2016 warning:</b> the 2016 Cruze Limited (old body, 1.4L LUV / 1.8L) is a DIFFERENT car — it takes the PF2257G cartridge, A3144C air filter and 41-122 plugs; do not use these rows on a Limited.'
 },
@@ -23,11 +22,11 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The GM Cruze manuals list GM <b>12640445</b> / ACDelco <b>PF64</b> for the 1.4L LE2 from 2018. First pick is the genuine ACDelco filter on Amazon. The 2016–2017 cars take UPF64R — see that entry. <b>Traps:</b> PF48-class filters have too low a bypass pressure for this engine, and PF66 has a different thread and does not fit.'
 },
@@ -37,13 +36,13 @@ title: 'Engine Air Filter — 2017–2019 Chevrolet Cruze (1.4L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3202C',
 rows: [
 { brand: 'ACDelco', part: 'A3202C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3202C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/133879436177?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '13367308', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13367308+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12112', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12112+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10646', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10646+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407333906299?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Conical element — GM <b>13367308</b> / ACDelco <b>A3202C</b> from the GM Cruze manuals for the 1.4L LE2, with FRAM CA12112 and WIX WA10646 as the maker crosses for this exact number. <b>Traps:</b> A3220C is the 1.6L diesel\'s filter, and A3144C fits the older Cruze Limited only. The 2016 new-gen air filter is not published yet — its manual number conflicts with every US application source, so it stays held rather than guessed.'
 },
@@ -53,9 +52,9 @@ title: 'Cabin Air Filter — 2016 Chevrolet Cruze (1.4L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF184',
 rows: [
 { brand: 'ACDelco', part: 'CF184', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF184+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267375778053?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '13356914', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13356914+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/197695994483?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11966+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -69,11 +68,11 @@ rows: [
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF185+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/960312251945?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11966+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. ACDelco <b>CF185</b> for 2017–2019 (GM 13356916 in 2017, GM 13508023 in 2018–2019 — the ACDelco number stays CF185), from the GM Cruze manuals read by year. First pick is the genuine ACDelco filter on Amazon. FRAM CF11966 is verified for the Cruze by name.'
 },
@@ -82,12 +81,11 @@ partId: 'spark-plugs', make: 'Chevrolet', model: 'Cruze', y0: 2016, y1: 2018,
 title: 'Spark Plugs — 2016–2018 Chevrolet Cruze (1.4L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-153',
 rows: [
-{ brand: 'ACDelco', part: '41-153', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-153+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: '41-153', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM', part: '12673527', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12673527+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '91970 (ILNAR8B7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.024–0.028 in (preset — do not re-gap). GM <b>12673527</b> / ACDelco <b>41-153</b> from the GM Cruze manuals for the 1.4L LE2; NGK\'s application data names the Cruze LE2 (including the 2016 new model) for the 91970 plug. <b>Note:</b> some 2018 cars were factory-fitted with 41-156 — the manual number 41-153 governs here. <b>Trap:</b> 41-122 fits the older Cruze Limited only. <b>2016 warning:</b> the 2016 Cruze Limited (old body, 1.4L LUV / 1.8L) is a DIFFERENT car — it takes the PF2257G cartridge, A3144C air filter and 41-122 plugs; do not use these rows on a Limited.'
 },
@@ -96,12 +94,10 @@ partId: 'spark-plugs', make: 'Chevrolet', model: 'Cruze', y0: 2019, y1: 2019,
 title: 'Spark Plugs — 2019 Chevrolet Cruze (1.4L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-157',
 rows: [
-{ brand: 'ACDelco', part: '41-157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-157+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'GM', part: '12686362', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12686362+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: '41-157', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'GM', part: '12686362', price: '—', where: 'eBay', nolisting: true },
 { brand: 'NGK', part: '91970 (ILNAR8B7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.024–0.028 in (preset — do not re-gap). GM <b>12686362</b> / ACDelco <b>41-157</b> from the 2019 GM Cruze manual — the plug changed for 2019 only. The NGK 91970 row rests on NGK cross data listing GM 12686362 among the numbers it replaces; the ACDelco row is the manual-verified pick. <b>Trap:</b> do not pull the 2016–2018 41-153 forward into 2019, and 41-122 fits the older Cruze Limited only.'
 },

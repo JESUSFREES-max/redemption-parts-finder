@@ -35,7 +35,7 @@ title: 'Cabin Air Filter — 2019–2023 Ford Ranger (2.3L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-88',
 rows: [
 { brand: 'Motorcraft', part: 'FP-88', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-88+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820147140165?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s manual table lists Motorcraft <b>FP-88</b> for every 2019–2023 Ranger. No aftermarket cabin filter for this truck is verified from a maker catalog yet, so only the genuine row is shown rather than guessing at the look-alike numbers sold online.'
 },
@@ -45,7 +45,7 @@ title: 'Spark Plugs — 2019–2023 Ford Ranger (2.3L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-594',
 rows: [
 { brand: 'Motorcraft', part: 'SP-594', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-594+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406781982115?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594 (6-pack)', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'Set of 4, iridium, gap 0.028–0.031 in. Ford\'s current plug for this engine is <b>SP-594</b> (2022–2023 manuals; Ford\'s catalog lists it as replacing the SP-578 the 2019–2021 manuals named, and the earliest 2019 printing\'s SP-550). Buy SP-594 — it supersedes the older numbers. The Amazon row is a 6-pack (two spares for a 4-cylinder truck).'

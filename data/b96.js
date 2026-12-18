@@ -89,9 +89,9 @@ title: 'Spark Plugs — 2022–2024 Acura RDX (2.0L Turbo)',
 oemBrand: 'Acura (OEM)', oemPart: '12290-6A0-A01',
 rows: [
 { brand: 'Acura (OEM)', part: '12290-6A0-A01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+12290-6A0-A01+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800772772590?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '92411 (DILKAR8P8SY)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+92411+DILKAR8P8SY+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377170144861?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MEYNSSHA', part: '92411 DILKAR8P8SY (4-Pack)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0DT9TKFZ4?tag=redemptionm06-20' }
 ],
@@ -137,11 +137,10 @@ title: 'Engine Air Filter — 2022–2025 Hyundai Tucson (1.6L Turbo Hybrid)',
 oemBrand: 'Hyundai (OEM)', oemPart: '28113-L5100',
 rows: [
 { brand: "Hyundai (OEM)", part: "28113-L5100", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-L5100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: "FRAM", part: "CA12817", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12817+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267141635087?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CA12817", price: '—', where: 'eBay', nolisting: true },
 { brand: "WIX", part: "WA11259", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA11259+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/318916368107?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Hyundai <b>28113-L5100</b>, the Hybrid-only element (cross data also shows an alternate number 28113-P0400 for this same hybrid filter — it is NOT a fits-all-Tucsons number). <b>Trap:</b> the gas car\'s 28113-L1000 does NOT fit the Hybrid.'
 },
@@ -151,11 +150,10 @@ title: 'Engine Air Filter — 2024–2025 Hyundai Santa Fe (1.6L Turbo Hybrid)',
 oemBrand: 'Hyundai (OEM)', oemPart: '28113-L5100',
 rows: [
 { brand: "Hyundai/Kia (OEM)", part: "28113-L5100", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-L5100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: "FRAM", part: "CA12817", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12817+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267141635087?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CA12817", price: '—', where: 'eBay', nolisting: true },
 { brand: "WIX", part: "WA11259", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA11259+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/318916368107?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Hyundai <b>28113-L5100</b>, the Hybrid-only element (cross data also shows an alternate number 28113-P0400 for this same hybrid filter — it is NOT a fits-all-Santa-Fes number); application data names the Santa Fe Hybrid 1.6L through 2025. <b>Trap:</b> the gas car\'s 28113-L1000 does NOT fit the Hybrid.'
 },

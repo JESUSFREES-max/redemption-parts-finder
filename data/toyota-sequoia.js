@@ -5,13 +5,13 @@ title: 'Oil Filter (Cartridge) — 2014–2022 Toyota Sequoia (5.7L V8)',
 oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA4',
 rows: [
 { brand: "Toyota (OEM)", part: "04152-YZZA4", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA4+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257173221806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "04152-YZZA4 (5-pack)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B007OW6LSC?tag=redemptionm06-20" },
 { brand: "WIX", part: "57041", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57041+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147299749619?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CH10295", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10295+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/285759421314?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element (not a spin-on). Toyota\'s service filter for the Sequoia 5.7L is <b>04152-YZZA4</b> (production number 04152-38020), verified for the Sequoia by name; WIX 57041 and FRAM CH10295 are the maker crosses. <b>Do NOT use 04152-YZZA5</b> (V6 cartridge) or the spin-on 90915-YZZN1.'
 },
@@ -23,9 +23,9 @@ rows: [
 { brand: "FRAM", part: "CA11895", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B01KW1ZL2S?tag=redemptionm06-20" },
 { brand: "Toyota (OEM)", part: "17801-0P100", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0P100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267029770228?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10085", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10085+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/178440715076?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Toyota\'s Fast Moving Parts Catalog lists <b>17801-0P100</b> for the 2014–2022 Sequoia — FRAM CA11895 (Amazon row first) and WIX WA10085 are the maker crosses naming the Sequoia. <b>Trap:</b> 2013 and earlier Sequoias take 17801-0S010, a different filter.'
 },
@@ -37,7 +37,7 @@ rows: [
 { brand: "FRAM", part: "CF10285", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20" },
 { brand: "Toyota (OEM)", part: "87139-07010", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-07010+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/840087508836?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The Sequoia takes <b>87139-07010</b> per Toyota\'s cabin-filter chart — note this is NOT the Tundra\'s 87139-07020, even though both cross to FRAM CF10285 (the Amazon row). Order by the Sequoia number.'
 },
@@ -49,7 +49,7 @@ rows: [
 { brand: "DENSO", part: "3421 (SK20HR11)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20" },
 { brand: "NGK", part: "4904 (ILFR6T11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+4904+ILFR6T11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/128074034638?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-01191", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01191+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

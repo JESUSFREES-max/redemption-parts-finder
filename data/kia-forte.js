@@ -9,7 +9,7 @@ url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
 { brand: 'Kia (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51334', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51334+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — WIX catalog data for the Forte 2.0L notes OE 26300-35504, the direct predecessor of the current <b>26300-35505</b>. Scoped to the 2019+ BD-generation Forte; the 2014–2018 Forte is not covered by this entry.'
 },
@@ -19,9 +19,9 @@ title: 'Engine Air Filter — 2019–2024 Kia Forte (2.0L)',
 oemBrand: 'Kia (OEM)', oemPart: '28113-F2000',
 rows: [
 { brand: 'Kia (OEM)', part: '28113-F2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+28113-F2000+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/204669752596?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5050', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K&N+33-5050+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/334951902647?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox, Kia <b>28113-F2000</b> — the same element as the Elantra AD (WIX catalog data prints this OE number on both the 2019 and 2024 Forte pages; a Baldwin catalog entry confirms it independently). K&N\'s 33-5050 is the maker-verified washable option.'
 },
@@ -41,7 +41,7 @@ title: 'Spark Plugs — 2019–2024 Kia Forte (2.0L)',
 oemBrand: 'Kia (OEM)', oemPart: 'OEM number not yet verified',
 rows: [
 { brand: 'NGK', part: 'ILZKR8C8G', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+ILZKR8C8G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377601950595?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'SXU22HCR11S', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+SXU22HCR11S+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

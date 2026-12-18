@@ -67,7 +67,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-910S', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-910S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/185618622921?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Ford\'s Fusion owner\'s manuals (2017, 2018, 2019 and 2020 read directly) list Motorcraft <b>FL-910S</b> for the 1.5L EcoBoost in every year. <b>Do NOT use FL-500S</b> — web guides list it for this car, but no Fusion manual does. The Hybrid/Energi cars are not covered here.'
 },
@@ -79,7 +79,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-910S', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-910S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/185618622921?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Ford\'s Fusion manuals (2018, 2019 and 2020 read directly) list Motorcraft <b>FL-910S</b> for the 2.5L — the same filter as the EcoBoost cars. <b>Do NOT use FL-500S</b> — web guides list it for this car, but no Fusion manual does. The 2017 2.5L table is still being verified — text us at 360-772-8205 for that year. Hybrid cars are not covered here (the Hybrid\'s air filter is a different number).'
 },
@@ -91,7 +91,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-910S', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-910S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/185618622921?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FL-910S</b> for the 2.0L EcoBoost — the same filter as the 1.5L and 2.5L cars. <b>Do NOT use FL-500S</b> (a web-guide claim no Fusion manual supports). The 2017–2018 2.0L table is still being verified — text us at 360-772-8205 for those years. The 2.7L Sport takes a different filter (FL-2062).'
 },
@@ -103,7 +103,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-910-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/326377133603?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The Ford Mustang manuals list Motorcraft <b>FL-910-S</b> for the 2.3L EcoBoost in every manual checked (2015, 2017, 2019, 2020, 2022, 2023) — this number never changed. First pick is the genuine Motorcraft filter on Amazon. The V8 and the 2015–2017 V6 take FL-500-S.'
 },
@@ -115,9 +115,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Ford\'s owner\'s-manual Motorcraft tables list <b>FL-910-S</b> for the 1.5L in both the 2020 and 2024 manuals; WIX\'s interchange crosses it to their 51348 and the FRAM PH3614. This 1.5L is the newer 3-cylinder — not the 2013–19 1.5L 4-cylinder, whose numbers do not carry over. Ford\'s manuals list this same filter for the 2.5L Hybrid.'
 },
@@ -129,9 +129,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter, 3/4-16 thread. Ford\'s 2020 manual lists <b>FL-910-S</b> for the 2.0L, and WIX\'s own product bulletin groups the 2019–2022 2.0L with the FL-910-S equivalent. <b>2023 is a split year</b> — see the 2023 entry and check your thread before ordering.'
 },
@@ -143,9 +143,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Which thread does the oil filter you removed have?',
@@ -157,9 +157,9 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'FL-2127', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2127+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820427355096?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'Late-build 2023 2.0L cars take the <b>FL-2127</b> spin-on (Ford NU2Z-6731-F) with the M22×1.5 thread — the same filter the 2024–2025 entry uses. WIX\'s bulletin crosses it to their WL10290, and WIX data crosses the ACDelco PF64 to the same spec.' }
 ]
@@ -174,9 +174,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Motorcraft <b>FL-910-S</b> in every Bronco owner\'s manual 2021–2024 for the 2.3L. <b>Trap:</b> the 2.7L takes a cartridge (FL-2062-A) — the two Bronco engines do NOT share an oil filter, and FL-500-S fits neither.'
 },
@@ -188,9 +188,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Motorcraft <b>FL-910-S</b> for BOTH engines in every Bronco Sport manual 2021–2024, read by name. <b>Differs from the Escape:</b> the platform-mate Escape\'s 2.0L switched to the FL-2127 thread in 2023 — the Bronco Sport did NOT; there is no thread split on this car, and FL-2127 does not belong here.'
 },
@@ -202,9 +202,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Motorcraft <b>FL-910-S</b> in the Maverick\'s own manuals for the whole run. <b>Differs from the Escape:</b> the platform-mate Escape\'s 2.0L switched thread (FL-2127) during 2023 — on the Maverick that change does not arrive until 2025 (Ford\'s Oil Quick Reference), so there is NO thread split on a 2022–2024 Maverick. Do not let an Escape listing talk you into FL-2127.'
 },
@@ -216,9 +216,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Motorcraft <b>FL-910-S</b>, shared with the EcoBoost in the Maverick manuals. Rows mirror the 2.0L entry.'
 },
@@ -230,9 +230,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Motorcraft <b>FL-910-S</b> (Ford BE8Z-6731-AB), printed for the 2.0L in the 2012, 2017 and 2018 Focus owner\'s-manual Motorcraft tables; 5W-20, 4.5 qt with filter. WIX 51348 and FRAM PH3614 are the maker interchange crosses. The Focus ST and 1.0L EcoBoost share this filter, but their spark plugs differ — see those notes before ordering plugs.'
 },
@@ -244,9 +244,9 @@ rows: [
 { brand: 'Motorcraft (OEM)', part: 'FL-910S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Motorcraft <b>FL-910S</b> (BE8Z-6731-AB) from Ford\'s own Fiesta owner-manual Motorcraft tables, read for 2011, 2014, 2016 and 2019 — the same filter for every year and every Fiesta engine. WIX 51348 is WIX\'s own catalog cross for FL-910S. <b>Traps:</b> FL-820S and FL-500S are other Fords\' filters and do not fit this car.'
 },
@@ -436,13 +436,13 @@ title: 'Spark Plugs — 2019–2024 Ram 2500 (6.4L Hemi V8)',
 oemBrand: 'Mopar (OEM)', oemPart: 'SP138239AC',
 rows: [
 { brand: 'Mopar (OEM)', part: 'SP138239AC', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP138239AC+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/168882896163?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '4469 (LFR5AIX-11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+4469+LFR5AIX-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/297467430347?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'ILFR5T11', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+ILFR5T11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/125877379797?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Champion', part: '9055 (REC12WMPB5)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9055+REC12WMPB5+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/236489341886?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: '16 plugs — two per cylinder — gap 0.044 in, 100,000-mile interval. Mopar <b>SP138239AC</b> is verified by name for the 2500 6.4L through 2022, with Ram dealer schedule pages carrying the same number for the unchanged 2025–26 HD 6.4L. NGK 4469 and Champion 9055 are verified for this truck by name (check the Champion gap against the 0.044 spec). <b>Trap:</b> SP143877AB / NGK 92145 is the 5.7L Ram 1500 plug — bundle listings blur the two engines, but it is a different plug. Copper plugs cannot meet the 100k interval.'
 },
@@ -452,11 +452,11 @@ title: 'Spark Plugs — 2019–2022 Ram 3500 (6.4L Hemi V8)',
 oemBrand: 'Mopar (OEM)', oemPart: 'SP138239AC',
 rows: [
 { brand: 'Mopar (OEM)', part: 'SP138239AC', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP138239AC+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/168882896163?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '4469 (LFR5AIX-11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+4469+LFR5AIX-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/297467430347?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Champion', part: '9055 (REC12WMPB5)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9055+REC12WMPB5+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/236489341886?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: '16 plugs — two per cylinder — gap 0.044 in, 100,000-mile interval. Mopar <b>SP138239AC</b> is verified by name for the 3500 6.4L in Mopar dealer-catalog data through 2022; NGK 4469 and Champion 9055 are the maker crosses verified for the HD 6.4. 2023–2024 plugs are not published yet — the number is still being confirmed in the Mopar catalog. <b>Trap:</b> SP143877AB / NGK 92145 is the 5.7L plug — bundle listings blur the two Hemi engines, but it is a different plug.'
 }

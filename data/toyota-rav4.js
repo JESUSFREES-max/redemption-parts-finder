@@ -75,11 +75,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on canister filter — this generation went BACK to a spin-on can (Toyota <b>90915-YZZN1</b>, superseding 90915-YZZF2; the factory-fill number 90915-10009 is the same filter). Oil is SAE 0W-16, 4.8 qt with filter. <b>Warnings:</b> the 2013–2018 RAV4 cartridge <b>04152-YZZA1 does NOT fit</b> this car — do not carry it forward; and <b>WIX 51394 is the wrong WIX</b> for this car (it is the older YZZF2-era cross and WIX\'s own list excludes the 2019+ RAV4) — the correct WIX is <b>WL10332</b>.'
 },
@@ -89,11 +89,11 @@ title: 'Engine Air Filter — 2019–2024 Toyota RAV4 (2.5L, gas — Hybrid uses
 oemBrand: 'Toyota (OEM)', oemPart: '17801-F0050',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-F0050', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0050+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267837032020?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Capume', part: '17801-F0050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0C5ZQVHJV?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10859', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10859+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480624669?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox — GAS car only. Toyota <b>17801-F0050</b> is the service number; the production number <b>17801-25020</b> is the same element in factory dress. <b>Warning:</b> <b>17801-F0020 is the Hybrid\'s filter, not the gas car\'s</b> — WIX\'s own data splits them exactly this way, so do not order the F0020 for a gasoline RAV4. The 2013–2018 filter 17801-0V020 is also a different element.'
 },
@@ -103,11 +103,11 @@ title: 'Spark Plugs — 2019–2025 Toyota RAV4 (2.5L)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
 rows: [
 { brand: 'DENSO', part: 'FC16HR-Q8', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FC16HR-Q8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377575675905?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '96210 (DILKAR6T8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126600650019?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407409115908?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium. The factory plug is the <b>DENSO FC16HR-Q8</b> (DENSO stock 3524; Toyota 90919-01289 is the same plug in a Toyota box) — the owner\'s manual names it, so the DENSO maker row is first pick. Factory gap: <b>0.031 in. (0.8 mm)</b> — Toyota says use only iridium-tipped plugs and do not adjust the gap. The verified NGK equivalent is <b>DILKAR6T8</b> (stock 96210). <b>Warnings:</b> the 2013–2018 SK16HR11 family (90919-01233, gap 0.043 in.) is a different plug — do not use it; and 90919-01276 is not this car\'s Toyota number.'
 },

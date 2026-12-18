@@ -86,7 +86,7 @@ url: 'https://www.amazon.com/dp/B000RDLBFS?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B000IY60VQ?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/163335810320?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element in a reusable housing (production number 04152-31090, service number <b>04152-YZZA1</b>) — the 3.5L V6 kept the cartridge even in the new generation. <b>Warning:</b> the spin-on <b>90915-YZZN1 does NOT fit the V6</b> — on 2020–2022 cars it is the Hybrid\'s filter, and on 2023+ it belongs to the 2.4L turbo. Rows mirror the verified set for this exact cartridge.'
 },
@@ -96,11 +96,11 @@ title: 'Engine Air Filter — 2020–2024 Toyota Highlander (gas — Hybrid uses
 oemBrand: 'Toyota (OEM)', oemPart: '17801-F0050',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-F0050', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0050+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267837032020?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Capume', part: '17801-F0050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0C5ZQVHJV?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10859', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10859+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480624669?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — CHANGED from the old car\'s 17801-0P051. Toyota <b>17801-F0050</b> (production 17801-25020, same element) serves BOTH gas engines, the 3.5L V6 and the 2.4L turbo, verified for each. <b>Warning: 17801-F0020 is the Hybrid\'s filter</b> — listings that put it on gas cars are wrong.'
 },
@@ -122,7 +122,7 @@ title: 'Spark Plugs — 2020–2022 Toyota Highlander (3.5L V6)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01263',
 rows: [
 { brand: 'DENSO', part: 'FK20HBR8', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FK20HBR8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267832203707?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01263+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -136,11 +136,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on canister — the 2.4L turbo (T24A-FTS) takes <b>90915-YZZN1</b> (superseding 90915-YZZF2), a DIFFERENT filter from the V6\'s cartridge. <b>Warning:</b> 04152-YZZA1 does NOT fit this engine, and WIX 51394 is the wrong WIX — the correct WIX is <b>WL10332</b>.'
 },

@@ -5,7 +5,7 @@ title: 'Engine Air Filter — 2013–2022 Chevrolet Trax',
 oemBrand: 'GM (OEM)', oemPart: '95021102 / ACDelco A3184C',
 rows: [
 { brand: 'GM (OEM)', part: '95021102', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+95021102+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/327336123759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — GM <b>95021102</b> / ACDelco <b>A3184C</b>, identical in every genuine Trax manual read (2016–2022), both engines. OEM row only: the FRAM and MANN numbers circulating for this filter rest on secondary sources, and no WIX number was verified for the Trax, so no aftermarket row is published yet.'
 },
@@ -15,9 +15,9 @@ title: 'Engine Air Filter — 2013–2022 Buick Encore',
 oemBrand: 'GM (OEM)', oemPart: '95021102 / ACDelco A3184C',
 rows: [
 { brand: 'GM (OEM)', part: '95021102', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+95021102+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/327336123759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10255', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10255+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/364192524458?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — GM <b>95021102</b> / ACDelco <b>A3184C</b> from the genuine Encore manuals (2013, 2018 and 2020 read), with WIX WA10255 from a catalog listing naming the 2013–2022 Encore against this GM number. <b>Trap:</b> the Sonic — a platform sibling — uses a different air filter; do not import Sonic air numbers onto this car.'
 }
@@ -29,7 +29,7 @@ title: 'Spark Plugs — 2021–2023 Buick Envision (2.0L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-103-IP (GM 55504354)',
 rows: [
 { brand: "ACDelco (OEM)", part: "41-103-IP", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-103-IP+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116209382?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.026–0.030 in, preset — do not re-gap. ACDelco <b>41-103-IP</b> (GM 55504354) from the genuine second-generation Envision manuals for the 2.0L Turbo LSY. OEM row only — no NGK or DENSO number was verified for this car by name. <b>Trap:</b> neither first-generation plug (41-125 / 41-115) carries over to this engine.'
 },
@@ -39,7 +39,7 @@ title: 'Spark Plugs — 2020–2024 Chevrolet Blazer (2.0L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-103-IP (GM 55504354)',
 rows: [
 { brand: "ACDelco (OEM)", part: "41-103-IP", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-103-IP+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116209382?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.026–0.030 in, preset — do not re-gap. ACDelco <b>41-103-IP</b> (GM 55504354) from the genuine Blazer manuals for the 2.0L Turbo LSY. OEM row only — no NGK or DENSO number was verified for this car by name. <b>Trap:</b> there is no 2.0L in the 2019 Blazer.'
 },
@@ -102,8 +102,7 @@ oemBrand: 'ACDelco (OEM)', oemPart: 'A3212C (GM 23321606)',
 rows: [
 { brand: "ACDelco (OEM)", part: "A3212C", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20" },
-{ brand: "FRAM", part: "CA12166", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12166+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CA12166", price: '—', where: 'eBay', nolisting: true },
 { brand: "ACDelco (OEM)", part: "A3212C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

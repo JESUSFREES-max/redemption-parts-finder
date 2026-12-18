@@ -11,7 +11,7 @@ url: 'https://www.ebay.com/itm/128007656041?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: 'WL10033', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/363788039663?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Kia (OEM)', part: '26320-3CKB0', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26320-3CKB0+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147685460066?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge service kit — <b>26320-3CKB0</b>, verified for the Telluride by name in maker application data. <b>Warnings:</b> the spin-on 26300-35505 does NOT fit, and a forum tip to use the older 26320-3CAA0 kit conflicts with all application data — do not follow it.'
 },

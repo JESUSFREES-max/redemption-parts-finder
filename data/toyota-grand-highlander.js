@@ -7,11 +7,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, verified for the Grand Highlander 2.4L gas by name in WIX/Baldwin maker data. Oil: SAE 0W-20, 5.6 qt with filter. OEM Amazon row first. <b>Warnings:</b> the 04152-YZZA1 cartridge does NOT fit (no V6 in this car), and WIX 51394 is the WRONG WIX — WL10332 is correct.'
 },
@@ -21,11 +21,11 @@ title: 'Engine Air Filter — 2024–2025 Toyota Grand Highlander (2.4L Turbo)',
 oemBrand: 'Toyota (OEM)', oemPart: '17801-F0050',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-F0050', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0050+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267837032020?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Capume', part: '17801-F0050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0C5ZQVHJV?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10859', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10859+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480624669?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-F0050</b> (production 17801-25020), listed for the Grand Highlander 2.4L Turbo by engine code in Toyota\'s own Fast Moving Parts chart. <b>Warnings:</b> 17801-F0020 is the 2.5L HYBRID\'s filter and does NOT fit the gas car; 17801-F0080 is the Hybrid MAX filter; 17801-0P051 is the prior-generation Highlander element.'
 },
@@ -37,7 +37,7 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-58010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-58010+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/840109821526?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -51,7 +51,7 @@ rows: [
 { brand: 'NGK', part: 'DILZKAR8E7H', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-A1008', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-A1008+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.03 in. (0.7 mm) — do NOT adjust; about a 40,000-mile interval on this turbo engine. The Grand Highlander manuals specify <b>NGK DILZKAR8E7H</b> for the 2.4L Turbo, and Toyota\'s Fast Moving Parts chart pairs it with Toyota-box <b>90919-A1008</b> for this exact car. <b>Warnings:</b> DENSO makes no OE plug for this engine, and the Hybrid\'s DENSO FC16HR-Q8 does NOT fit the gas car.'
 },

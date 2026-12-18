@@ -5,9 +5,9 @@ title: 'Oil Filter (Cartridge) — 2018 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/322267766691?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+HU+6013+z+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/363011858731?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge filter. Volkswagen of America\'s own fluid/capacity chart names <b>06K-115-562</b> for the 2018 Tiguan 2.0L Turbo (DGUA); MANN\'s catalog verifies its HU 6013 z cartridge for the Tiguan 2.0 TSI. Scoped to 2018 only — the 2019–2024 filter number is held until the VW catalog confirms the supersession.'
 },
@@ -43,7 +43,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/322267766691?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -61,7 +61,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter&mkcid=1&mkr
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11784+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287406594890?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>06K-115-562</b> on every Passat chart (the 2016 chart\'s \'06K115408\' line is the housing-cap number block; the 2017 chart prints 562 for the identical engines). MANN HU 6013 z Amazon first, as on every 06K-115-562 entry. Oil: VW 502 00, 5W-40/5W-30, 5.5 L (5.7 qt). <b>Trap:</b> there is NO build-date split on this car — 06L-115-562-B is the Tiguan/DKFA number and does NOT belong here.'
 },
@@ -77,7 +77,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter&mkcid=1&mkr
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11784+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287406594890?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>06K-115-562</b>; the filter never changed on this car, only the oil spec did (2018: VW 502 00 5W-40/5W-30; 2019–2021: VW 508 00 0W-20). Capacity 5.7 L (6.0 qt). MANN HU 6013 z Amazon first. <b>Trap:</b> 06L-115-562-B — the post-split Tiguan number that aggregator sites claim for the Passat — appears on NO Passat chart; do not use it.'
 },
@@ -93,7 +93,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter&mkcid=1&mkr
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11784+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287406594890?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>06K-115-562</b> from the 1.8L sections of VW\'s own Golf charts (engines CXBA/CXBB) — verified for the base Golf itself, not borrowed from the GTI, even though the number coincides. MANN HU 6013 z Amazon first. Oil: VW 502 00 synthetic.'
 }
@@ -109,9 +109,9 @@ url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10050', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01KHL0LU0?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-2062-A (FT4Z-6731-A)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2062-A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358793422361?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11955', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11955+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137775413737?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element on top of the engine (not a spin-on). Ford’s owner’s-manual Motorcraft tables list <b>FL-2062</b> for the 2.7L EcoBoost in 2015, 2018 and 2020; Ford now sells it as <b>FL-2062-A</b> (Ford FT4Z-6731-A). <b>Do NOT use FL-500-S</b> — that spin-on fits the 3.5L/5.0L/3.3L trucks, not the 2.7L.'
 },
@@ -125,9 +125,9 @@ url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01KHL0LU0?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-2062-A (FT4Z-6731-A)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2062-A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358793422361?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11955', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11955+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137775413737?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element on top of the engine — Motorcraft <b>FL-2062-A</b> (Ford FT4Z-6731-A) in every Bronco manual 2021–2024 for the 2.7L; the manuals print the -A suffix from 2021 on. Rows mirror this catalog\'s F-150 2.7L entry for the same filter. <b>Trap:</b> FL-910-S (the 2.3L\'s spin-on) and FL-500-S do NOT fit this engine.'
 },
@@ -254,9 +254,9 @@ title: 'Engine Air Filter — 2023–2025 Ford F-250/F-350 Super Duty (6.7L Powe
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-2031',
 rows: [
 { brand: "Motorcraft", part: "FA-2031", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2031+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/304343006891?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Motorcraft", part: "FA-1952 (foam pre-filter)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1952+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/157616430550?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The diesel airbox takes Motorcraft <b>FA-2031</b> PLUS the <b>FA-1952</b> foam pre-filter, per all three manuals\' (2023, 2024, 2025) 6.7L tables — replace both together. The gas trucks\' FA-1950 does not fit the diesel airbox.'
 },
@@ -266,9 +266,9 @@ title: 'Engine Air Filter — 2023–2025 Ford F-350 Super Duty (6.7L Power Stro
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-2031',
 rows: [
 { brand: "Motorcraft", part: "FA-2031", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2031+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/304343006891?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Motorcraft", part: "FA-1952 (foam pre-filter)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1952+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/157616430550?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The diesel airbox takes Motorcraft <b>FA-2031</b> PLUS the <b>FA-1952</b> foam pre-filter, per all three manuals\' (2023, 2024, 2025) 6.7L tables — replace both together. The gas trucks\' FA-1950 does not fit the diesel airbox.'
 },
@@ -278,9 +278,9 @@ title: 'Engine Air Filter — 2023–2025 Ford F-450 Super Duty (6.7L Power Stro
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-2031',
 rows: [
 { brand: "Motorcraft", part: "FA-2031", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2031+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/304343006891?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Motorcraft", part: "FA-1952 (foam pre-filter)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1952+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/157616430550?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The diesel airbox takes Motorcraft <b>FA-2031</b> PLUS the <b>FA-1952</b> foam pre-filter, per all three manuals\' (2023, 2024, 2025) 6.7L tables — replace both together. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-450 in its own pages and its Motorcraft tables are keyed by engine with no F-450 exception, so these are the F-450\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. The gas trucks\' FA-1950 does not fit the diesel airbox.'
 },
@@ -290,9 +290,9 @@ title: 'Engine Air Filter — 2023–2025 Ford F-550 Super Duty (6.7L Power Stro
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-2031',
 rows: [
 { brand: "Motorcraft", part: "FA-2031", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2031+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/304343006891?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Motorcraft", part: "FA-1952 (foam pre-filter)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1952+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/157616430550?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The diesel airbox takes Motorcraft <b>FA-2031</b> PLUS the <b>FA-1952</b> foam pre-filter, per all three manuals\' (2023, 2024, 2025) 6.7L tables — replace both together. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-550 in its own pages and its Motorcraft tables are keyed by engine with no F-550 exception, so these are the F-550\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. The gas trucks\' FA-1950 does not fit the diesel airbox.'
 }

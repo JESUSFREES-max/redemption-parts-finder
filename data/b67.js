@@ -21,9 +21,9 @@ rows: [
 { brand: 'FRAM', part: 'CA11895', price: "See today's price", where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01KW1ZL2S?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '17801-0P100', price: "See today's price", where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0P100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267029770228?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10085', price: "See today's price", where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10085+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/178440715076?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'FLEXIBLE panel filter in the engine airbox. The 2014–2021 Tundra 5.7L takes <b>17801-0P100</b> (also coded 17801-0S020) — WIX lists its WA10085 for the Tundra 5.7L 2014–21 against this number, FRAM crosses it to CA11895, and Toyota\'s own FMPC lists 0P100 for the same-platform Sequoia. <b>CORRECTED 2026-12-01:</b> this entry previously headlined 17801-0S010 — that rigid-panel filter is the 2007–2013 truck (production split September 2013) and does NOT fit 2014+. Match your old filter: flexible panel = this entry.'
 },
@@ -35,9 +35,9 @@ rows: [
 { brand: "FRAM", part: "CA11895", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B01KW1ZL2S?tag=redemptionm06-20" },
 { brand: "Toyota (OEM)", part: "17801-0P100", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0P100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267029770228?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10085", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10085+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/178440715076?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Toyota\'s Fast Moving Parts Catalog lists <b>17801-0P100</b> for the 2014–2022 Sequoia — FRAM CA11895 (Amazon row first) and WIX WA10085 are the maker crosses naming the Sequoia. <b>Trap:</b> 2013 and earlier Sequoias take 17801-0S010, a different filter.'
 }
@@ -55,7 +55,7 @@ url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH7317', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '15208-9E01A', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-9E01A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154653615067?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The Titan 5.6L takes <b>15208-9E01A</b> (replacing 15208-9E000). FRAM’s own catalog lists its 7317 family for the 2017–2024 Titan; WIX’s application data gives 57356/57356XP for this truck (its generic PH7317 interchange points to a different-height filter — the application number is the one to order). <b>Do NOT use 15208-65F0E</b> — that smaller filter fits Nissan’s 4-cylinder/V6 cars, not this V8.'
 },
@@ -71,7 +71,7 @@ url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '15208-9E01A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-9E01A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154653615067?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Nissan <b>15208-9E01A</b> (supersedes 15208-9E000). ECOGARD\'s own catalog names the 2017–2024 Armada 5.6L for this filter and interchanges FRAM PH7317 / WIX 57356 against it; FRAM\'s own page lists the Armada 2017–24. OEM Amazon row first. <b>Warnings:</b> 15208-65F0E and the 65F1A/65F1B family are Nissan\'s smaller car filters with a different bypass spec (Nissan bulletin NPSB/24-808) — they do NOT fit this V8, and the short-can PH6607/WIX 51358 family is a wrong cross.'
 },
@@ -87,7 +87,7 @@ url: "https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20" },
 { brand: "FRAM", part: "PH7317", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Nissan (OEM)", part: "15208-9E01A", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-9E01A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154653615067?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The 3.8L VQ38DD takes Nissan <b>15208-9E01A</b> (superseding 15208-9E000): WIX application data names its 57356 for this exact truck and engine, and maker fit lists name the Frontier 3.8L for this filter. <b>Traps:</b> the smaller car filter 15208-65F0E does NOT fit this truck despite generic listings lumping the Frontier in, and 15208-65F1A/65F1B are not substitutes (Nissan bulletin NPSB/24-808). The Frontier engine air filter is not published yet — its candidate number could not be verified in a Nissan or maker catalog, so it is held rather than guessed.'
 },

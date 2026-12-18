@@ -84,7 +84,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+filter&mkci
 { brand: 'MANN-FILTER', part: 'CU 23 024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+23+024+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'XC11893', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-L1000</b>; the FRAM-group (Purflux) catalog sheet for CF12820 lists the Santa Fe IV (TM) application and crosses this number directly. <b>Trap:</b> the 2019–2020 car\'s 97133-J5000 does NOT fit this generation. Spark plugs for this generation are not listed yet — Hyundai\'s manuals print no plug number and no primary NGK source settles one, so they are held rather than guessed.'
 },
@@ -100,7 +100,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+filter&mkci
 { brand: 'MANN-FILTER', part: 'CU 23 024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+23+024+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'XC11893', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Kia <b>97133-L1000</b>; the FRAM-group catalog bulletin ties CF12820 to this number and the Sorento IV, and FRAM fitment lists the Sorento 2021–2026 by name. <b>Traps:</b> the old Sorento\'s 97133-C5000 does NOT fit, and 97133-L1100 is not this car\'s headline number. Spark plugs are not listed yet — no Kia or NGK primary source names an MQ4 plug, so they are held rather than guessed.'
 },
@@ -111,8 +111,7 @@ oemBrand: 'Hyundai (OEM)', oemPart: '97133-L1000',
 rows: [
 { brand: 'Capume', part: '97133-L1000', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BLGQHF22?tag=redemptionm06-20' },
-{ brand: 'Hyundai (OEM)', part: '97133-L1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Hyundai (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CF12820', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -125,8 +124,7 @@ oemBrand: 'Kia (OEM)', oemPart: '97133-L1000',
 rows: [
 { brand: 'Capume', part: '97133-L1000', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BLGQHF22?tag=redemptionm06-20' },
-{ brand: 'Kia (OEM)', part: '97133-L1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-L1000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Kia (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CF12820', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -138,11 +136,10 @@ title: 'Cabin Air Filter — 2025–2026 Kia K4',
 oemBrand: 'Kia (OEM)', oemPart: '97133-L1000',
 rows: [
 { brand: "ECOGARD", part: "XC11893", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12820", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: "Kia (OEM)", part: "97133-L1000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-L1000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "Kia (OEM)", part: "97133-L1000", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — Kia <b>97133-L1000</b> (also cataloged as 97133-L0000 — one filter, two numbers, not a split), verified FOR THE K4 BY NAME in ECOGARD\'s XC11893 application table (2025–2026, both engines). <b>Trap:</b> the Forte\'s cabin filter 97133-F2000 does NOT fit the K4. Engine air filter and spark plugs for this car are not listed yet — no primary source names them for the K4, so they are held rather than guessed.'
 },
@@ -152,11 +149,10 @@ title: 'Cabin Air Filter — 2022–2025 Hyundai Tucson',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-L1000',
 rows: [
 { brand: "ECOGARD", part: "XC11893", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12820", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: "Hyundai (OEM)", part: "97133-L1000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: "Hyundai (OEM)", part: "97133-L1000", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-L1000</b> (also cataloged as 97133-L0000 — one filter, two numbers), verified FOR THE TUCSON in ECOGARD\'s and FRAM\'s application data naming Tucson 2022–2025, both engines. <b>Trap:</b> the old Tucson\'s 97133-D1000 does NOT fit this generation. Spark plugs for this generation are not listed yet — the manuals print no plug number and the candidates conflict, so they are held rather than guessed.'
 },
@@ -172,7 +168,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+filter&mkci
 { brand: "MANN-FILTER", part: "CU 23 024", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+23+024+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ECOGARD", part: "XC11893", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-L1000</b> (also cataloged as 97133-L0000 — one filter, two numbers), verified FOR THE MX5 SANTA FE in ECOGARD\'s maker fitment list, which names the 2024 and 2025 Santa Fe in both engines for its XC11893. <b>Trap:</b> the 2019–2020 car\'s 97133-J5000 does NOT fit. Spark plugs for this generation are not listed yet — the manuals print no plug number and the candidates conflict, so they are held rather than guessed.'
 },
@@ -365,10 +361,10 @@ partId: 'spark-plugs', make: 'GMC', model: 'Terrain', engine: '2.0L Turbo', y0: 
 title: 'Spark Plugs — 2018–2020 GMC Terrain (2.0L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-125 (GM 12647827)',
 rows: [
-{ brand: 'ACDelco (OEM)', part: '41-125', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-125+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco (OEM)', part: '41-125 (4-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/275809848540?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'ITV16', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/162160213183?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'ILTR6M9G (94489)', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.030–0.035 in, preset — do not re-gap (wider than the 1.5L gap). ACDelco <b>41-125</b> (GM 12647827) from the genuine Terrain manuals for the 2.0L Turbo, which was dropped after 2020. DENSO\'s own cross-reference gives ITV16 for this exact OEM number, and NGK\'s own cross-reference chart gives <b>ILTR6M9G (stock 94489)</b> for 41-125 (cross verified 2026-12-07; its row is grey until a specific listing verifies). <b>Trap:</b> the 1.5L plugs (41-153/41-156) are different plugs with a different gap.'
@@ -378,12 +374,12 @@ partId: 'spark-plugs', make: 'Buick', model: 'Envision', engine: '2.0L Turbo', y
 title: 'Spark Plugs — 2016–2020 Buick Envision (2.0L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-125 (GM 12647827)',
 rows: [
-{ brand: "ACDelco (OEM)", part: "41-125", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-125+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "ACDelco (OEM)", part: "41-125 (4-pack)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/275809848540?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "DENSO", part: "ITV16", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/162160213183?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "NGK", part: "94489 (ILTR6M9G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94489+ILTR6M9G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300936949?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.030–0.035 in, preset — do not re-gap. ACDelco <b>41-125</b> (GM 12647827) from the genuine Envision manuals for the 2.0L Turbo. DENSO gives ITV16 for this exact OEM number in its own cross-reference, and the NGK cross document lists 94489 / ILTR6M9G for 41-125. <b>Trap:</b> the 2.5L engine takes 41-115 with a wider gap — the two plugs do not interchange.'
 }
@@ -397,7 +393,7 @@ rows: [
 { brand: "K&N", part: "33-5143", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0CX1ZRMT7?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3258C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3258C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145827739913?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84848112", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84848112+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -411,7 +407,7 @@ rows: [
 { brand: "K&N", part: "33-5143", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0CX1ZRMT7?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3258C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3258C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145827739913?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84848112", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84848112+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

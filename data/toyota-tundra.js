@@ -27,11 +27,11 @@ title: 'Oil Filter (Cartridge) — 2014–2021 Toyota Tundra (5.7L V8)',
 oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA4',
 rows: [
 { brand: 'Toyota (OEM)', part: '04152-YZZA4', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA4+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257173221806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57041', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57041+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147299749619?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH10295', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10295+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/285759421314?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element (not a spin-on). Toyota’s service filter for the 5.7L is <b>04152-YZZA4</b>, replacing the production number 04152-38020; maker cross catalogs (Bosch/WIX/FRAM) tie WIX 57041 and FRAM CH10295 to it. <b>Do NOT use 04152-YZZA5</b> — that cartridge is for the 4.0L V6 truck.'
 },
@@ -43,9 +43,9 @@ rows: [
 { brand: 'FRAM', part: 'CA11895', price: "See today's price", where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01KW1ZL2S?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '17801-0P100', price: "See today's price", where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0P100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267029770228?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10085', price: "See today's price", where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10085+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/178440715076?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'FLEXIBLE panel filter in the engine airbox. The 2014–2021 Tundra 5.7L takes <b>17801-0P100</b> (also coded 17801-0S020) — WIX lists its WA10085 for the Tundra 5.7L 2014–21 against this number, FRAM crosses it to CA11895, and Toyota\'s own FMPC lists 0P100 for the same-platform Sequoia. <b>CORRECTED 2026-12-01:</b> this entry previously headlined 17801-0S010 — that rigid-panel filter is the 2007–2013 truck (production split September 2013) and does NOT fit 2014+. Match your old filter: flexible panel = this entry.'
 },
@@ -57,7 +57,7 @@ rows: [
 { brand: 'FRAM', part: 'CF10285', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-07020', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-07020+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/174137138296?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2014–2021 Tundra takes <b>87139-07020</b> (service number 87139-YZZ20) — the same element this catalog verifies for the RAV4 and Highlander; FRAM’s own application list includes the 2007–2021 Tundra 5.7L for CF10285. <b>Do NOT order 87139-0C010</b> — that is the 2022+ Tundra filter.'
 },
@@ -69,7 +69,7 @@ rows: [
 { brand: 'DENSO', part: '3421 (SK20HR11)', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20' },
 { brand: 'NGK', part: '4904 (ILFR6T11)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+4904+ILFR6T11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/128074034638?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01191', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01191+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

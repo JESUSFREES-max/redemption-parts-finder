@@ -9,7 +9,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+04892339AA+oil+filter&mkcid=1&m
 { brand: 'WIX', part: '57060', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH10060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920196973245?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter, Mopar MO-339 family — WIX\'s own application list names the <b>Jeep Renegade 2015–2021 2.4L</b> for their 57060, which crosses Mopar <b>04892339AA</b> (current supersession 4892339BE). Same filter as the Compass MP in this catalog, verified for the Renegade by name. <b>Warnings:</b> guides naming FRAM PH10575 / WIX 57502 have the wrong family — the verified FRAM cross is PH10060; and 68157291AA is not an oil filter at all (it is a Ram Cummins fuel filter). The 2.4L was dropped for 2022 — 2022 Renegades are 1.3L Turbo only and take different parts.'
 },
@@ -19,15 +19,15 @@ title: 'Engine Air Filter — 2015–2021 Jeep Renegade (2.4L Tigershark)',
 oemBrand: 'Mopar (OEM)', oemPart: '68247339AA',
 rows: [
 { brand: 'Mopar', part: '68247339AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68247339AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147673230548?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12066', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12066+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'A-Premium', part: '68247339AA', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BLYNVGYT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10337', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10337+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300940509?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'C 21 002', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+21+002+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298179416612?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Flexible panel filter, Mopar <b>68247339AA</b> — Bosch\'s maker catalog cross (for their F 026 400 502) lists this OE number with Renegade fitment and the FRAM, MANN and WIX equivalents shown, and K&N\'s own cross for their 33-5034 names the same number for the Renegade. Same element as the Compass MP. One aggregated list showed a WIX WA9804 cross — Bosch\'s own catalog says WA10337, so WA9804 is not used.'
 },
@@ -39,9 +39,9 @@ rows: [
 { brand: 'ECOGARD', part: 'XC10336', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0115MT8A4?tag=redemptionm06-20' },
 { brand: 'Mopar', part: '68212070AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68212070AA+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198141923957?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10106', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10106+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/364068176026?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The Renegade\'s own Mopar number is <b>68212070AA</b> — ECOGARD\'s catalog data for their XC10336 names the 2015–2021 Renegade 2.4L and lists 68212070AA alongside 68350346AA (the Compass number for the same physical element) in its replaces family, with WIX WP10106. The filter sits behind the glove box.'
 },
@@ -51,7 +51,7 @@ title: 'Spark Plugs — 2015–2018 Jeep Renegade (2.4L Tigershark)',
 oemBrand: 'Mopar (OEM)', oemPart: 'Mopar number not yet verified',
 rows: [
 { brand: 'Champion', part: '9775', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9775+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300932316?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium. Champion\'s own fitment table lists the <b>Champion 9775 (REC10WMPB4)</b> for the Renegade 2015–2018 in every trim. Renegade service references spec the gap at <b>0.047 in</b> — check the gap before installing. No Mopar plug number is printed — none was confirmed in a Mopar source. <b>2019–2021 plugs are held</b> until a year-specific maker-catalog read confirms them, and the NGK 92145 verified for the Compass is held for the Renegade until NGK\'s own catalog names this car.'
 },

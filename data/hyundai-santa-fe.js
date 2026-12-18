@@ -19,7 +19,7 @@ title: 'Engine Air Filter — 2019–2020 Hyundai Santa Fe (2.4L and 2.0L Turbo)
 oemBrand: 'Hyundai (OEM)', oemPart: '28113-A9100',
 rows: [
 { brand: 'Hyundai (OEM)', part: '28113-A9100', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-A9100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/187332924633?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11943', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: 'WA10271', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/155437793821?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
@@ -49,7 +49,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MAHLE', part: 'OX 1349', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MAHLE+OX+1349+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406969098646?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Hyundai <b>26350-2S000</b> (current kit 26350-2S001) for BOTH 2.5L engines; ECOGARD\'s own maker article names its S11914 as the direct replacement for this number on the 2021–2022 Santa Fe 2.5L. <b>Complete change:</b> the 2019–2020 car\'s spin-on 26300-35505 does NOT fit this generation. Oil differs by engine: 2.5L NA 0W-20, 2.5L Turbo 0W-30.'
 },
@@ -80,7 +80,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+filter&mkci
 { brand: 'MANN-FILTER', part: 'CU 23 024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+23+024+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'XC11893', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-L1000</b>; the FRAM-group (Purflux) catalog sheet for CF12820 lists the Santa Fe IV (TM) application and crosses this number directly. <b>Trap:</b> the 2019–2020 car\'s 97133-J5000 does NOT fit this generation. Spark plugs for this generation are not listed yet — Hyundai\'s manuals print no plug number and no primary NGK source settles one, so they are held rather than guessed.'
 },
@@ -94,7 +94,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: "MAHLE", part: "OX 1349", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=MAHLE+OX+1349+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406969098646?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Hyundai <b>26350-2S000</b> (current kit 26350-2S001) for BOTH 2.5L engines on the redesigned MX5 Santa Fe; WIX / Premium Guard application data for this filter family names the Santa Fe 2.5L through 2026, including the 2024 car. <b>Traps:</b> the Hybrid takes a different cartridge — see its own entry — and no Santa Fe spin-on fits this generation. Oil differs by engine: 2.5L NA 0W-20, 2.5L Turbo 0W-30.'
 },
@@ -106,9 +106,9 @@ rows: [
 { brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
 { brand: "Hyundai/Kia (OEM)", part: "26350-2M000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800907510409?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10473", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Hyundai <b>26350-2M000</b>; WIX\'s WL10473 application data names the Santa Fe Hybrid year by year for 2024 and 2025 (Hybrid SEL / Limited / Calligraphy). ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine.'
 },
@@ -133,11 +133,10 @@ title: 'Engine Air Filter — 2024–2025 Hyundai Santa Fe (1.6L Turbo Hybrid)',
 oemBrand: 'Hyundai (OEM)', oemPart: '28113-L5100',
 rows: [
 { brand: "Hyundai/Kia (OEM)", part: "28113-L5100", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-L5100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: "FRAM", part: "CA12817", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12817+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267141635087?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CA12817", price: '—', where: 'eBay', nolisting: true },
 { brand: "WIX", part: "WA11259", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA11259+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/318916368107?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Hyundai <b>28113-L5100</b>, the Hybrid-only element (cross data also shows an alternate number 28113-P0400 for this same hybrid filter — it is NOT a fits-all-Santa-Fes number); application data names the Santa Fe Hybrid 1.6L through 2025. <b>Trap:</b> the gas car\'s 28113-L1000 does NOT fit the Hybrid.'
 },
@@ -153,7 +152,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+filter&mkci
 { brand: "MANN-FILTER", part: "CU 23 024", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+23+024+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ECOGARD", part: "XC11893", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-L1000</b> (also cataloged as 97133-L0000 — one filter, two numbers), verified FOR THE MX5 SANTA FE in ECOGARD\'s maker fitment list, which names the 2024 and 2025 Santa Fe in both engines for its XC11893. <b>Trap:</b> the 2019–2020 car\'s 97133-J5000 does NOT fit. Spark plugs for this generation are not listed yet — the manuals print no plug number and the candidates conflict, so they are held rather than guessed.'
 },

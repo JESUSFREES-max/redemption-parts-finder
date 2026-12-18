@@ -17,7 +17,7 @@ title: 'Engine Air Filter — 2015–2020 Acura TLX (2.4L)',
 oemBrand: 'Honda / Acura (OEM)', oemPart: '17220-5A2-A00',
 rows: [
 { brand: 'Honda / Acura (OEM)', part: '17220-5A2-A00', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-5A2-A00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/181567650073?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11476', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11476+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -35,7 +35,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-60030+cabin+air+filter&m
 { brand: "Toyota (OEM) charcoal", part: "87139-30110", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-30110+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "K&N", part: "VF2080", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=K&N+VF2080+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/335282372153?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Toyota <b>87139-60030</b> is the standard pollen element in Toyota\'s Fast Moving Parts Catalog for the Land Cruiser (2024–); <b>87139-30110</b> is the premium charcoal version of the SAME housing, not a different fitment. The K&N VF2080 is a washable lifetime filter. <b>Trap:</b> 87139-0C010 is the Tacoma/Tundra number — cross-sellers lump the two, but it is NOT this truck\'s filter.'
 },

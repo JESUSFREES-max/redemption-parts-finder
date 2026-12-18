@@ -49,7 +49,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ACDelco', part: '41-114 (ONE plug — buy 8)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 { brand: 'GM (OEM)', part: '12622441', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198350728619?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, iridium, gap 0.037–0.043 in preset (do not re-gap), 97,500-mile interval. All four 2021–2024 Tahoe/Suburban manuals list GM <b>12622441</b> / ACDelco <b>41-114</b> — the same plug as the 2015–2020 truck, verified in each new-generation manual. GM lists the same plug and gap for the 6.2L V8.'
 },
@@ -63,7 +63,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ACDelco', part: '41-114 (ONE plug — buy 8)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 { brand: 'GM (OEM)', part: '12622441', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198350728619?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, iridium, gap 0.037–0.043 in preset (do not re-gap), 97,500-mile interval. GM publishes one combined Tahoe/Suburban manual — that book is the Suburban factory manual, and its Maintenance Replacement Parts table lists GM <b>12622441</b> / ACDelco <b>41-114</b> in every year 2021–2024 — the same plug as the 2015–2020 truck, verified year by year. GM lists the same plug and gap for the 6.2L V8.'
 },
@@ -77,7 +77,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ACDelco', part: '41-114 (ONE plug — buy 8)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 { brand: 'GM (OEM)', part: '12622441', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198350728619?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, iridium, gap 0.037–0.043 in preset (do not re-gap), 97,500-mile interval. The GMC Yukon owner manual (read directly for each year 2021–2024) lists GM <b>12622441</b> / ACDelco <b>41-114</b> in every year 2021–2024 — the same plug as the 2015–2020 truck, verified year by year. GM lists the same plug and gap for the 6.2L V8.'
 },
@@ -91,7 +91,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ACDelco', part: '41-114 (ONE plug — buy 8)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 { brand: 'GM (OEM)', part: '12622441', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198350728619?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, iridium, gap 0.037–0.043 in preset (do not re-gap), 97,500-mile interval. The GMC Yukon/Yukon XL owner manual (read directly for each year 2021–2024) lists GM <b>12622441</b> / ACDelco <b>41-114</b> in every year 2021–2024 — the same plug as the 2015–2020 truck, verified year by year. GM lists the same plug and gap for the 6.2L V8.'
 },

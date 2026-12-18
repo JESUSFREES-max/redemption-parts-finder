@@ -8,7 +8,7 @@ rows: [
 url: 'https://www.amazon.com/dp/B0DH32KFYG?tag=redemptionm06-20' },
 { brand: 'ECOGARD', part: 'S11914', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: 'WL10514', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10514+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364068189156?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'CARTRIDGE service kit (element + cap drain plug + O-ring + washer) — Kia <b>26350-2S000</b>, superseded by <b>26350-2S001</b>, verified FOR THE K5 by name in ECOGARD\'s maker article. <b>Note:</b> in the US the 2021–2024 K5 2.5 is ONLY the 2.5T GT — there is no 2.5L NA K5 in these years. <b>Warnings:</b> the old Kia spin-on 26300-35505 does NOT fit, and the 1.6L Turbo takes a different cartridge (26350-2M000).'
@@ -19,11 +19,11 @@ title: 'Oil Filter — 2021–2024 Kia K5 (1.6L Turbo)',
 oemBrand: 'Kia (OEM)', oemPart: '26350-2M000',
 rows: [
 { brand: 'Kia (OEM)', part: '26350-2M000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/285276021502?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'S11830', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+S11830+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/158335182342?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10473', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Kia <b>26350-2M000</b>, verified FOR THE K5 by name in WIX\'s WL10473 cross naming K5 2021–24 1.6L (ECOGARD S11830 is the maker equivalent). Drain the cap plug first (twist-lock + cotter pin design). <b>Warning:</b> the 2.5T cartridge 26350-2S000 is a different element — never substitute.'
 },
@@ -35,9 +35,9 @@ rows: [
 { brand: 'WIX', part: 'WA11090', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B09T4QG64B?tag=redemptionm06-20' },
 { brand: 'Kia (OEM)', part: '28113-L1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+28113-L1000+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/256882057352?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5108', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K&N+33-5108+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145953900521?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Kia <b>28113-L1000</b> serves BOTH K5 engines, verified FOR THE K5 by name (WIX\'s own WA11090 listing names the K5; K&N 33-5108 crosses this OEM number for the K5). WIX Amazon row first.'
 },
@@ -48,8 +48,7 @@ oemBrand: 'Kia (OEM)', oemPart: '97133-L1000',
 rows: [
 { brand: 'Capume', part: '97133-L1000', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BLGQHF22?tag=redemptionm06-20' },
-{ brand: 'Kia (OEM)', part: '97133-L1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-L1000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Kia (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CF12820', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -65,7 +64,7 @@ url: 'https://www.amazon.com/dp/B08LH4ZL1Z?tag=redemptionm06-20' },
 { brand: 'NGK', part: '95077 (SILZKR8J8GS)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95077+SILZKR8J8GS+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Kia (OEM)', part: '18875-08085', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+18875-08085+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256680287715?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, Laser Iridium, gap 0.7–0.8 mm. Kia <b>18875-08085</b> = <b>NGK SILZKR8J8GS (stock 95077)</b> for the Smartstream 1.6 T-GDi, per NGK engine-family data (the K5 1.6T is that engine family). <b>Warnings:</b> the old Gamma 1.6T plug NGK 94595 does NOT fit despite retailer listings, and the 2.5T GT plug is a different, still-unverified number — no 2.5T plug is published yet rather than guessed.'
 },

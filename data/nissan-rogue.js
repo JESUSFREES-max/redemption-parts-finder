@@ -62,7 +62,7 @@ title: 'Oil Filter — 2021–2025 Nissan Rogue (T33)',
 oemBrand: 'Nissan (OEM)', oemPart: '15208-65F1E',
 rows: [
 { brand: 'Nissan (OEM)', part: '15208-65F1E', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/358710767646?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Nissan\'s own parts store lists <b>15208-65F1E</b> for the 2018–2025 Rogue, superseding 15208-65F1A / 65F1B — it covers both the 2021 2.5L and the 2022+ 1.5L VC-Turbo. <b>Big warning:</b> the older Rogue\'s 15208-65F0E is widely listed for this car, but Nissan bulletin NPSB/24-808 says it is <b>not a valid replacement</b> here — its bypass valve opens at 98 kPa against this filter\'s 250 kPa spec, which may cause premature engine wear. The common WIX 51358 / FRAM PH7317 crosses run to the old spec, so no aftermarket row is shown until the makers\' own catalogs confirm a cross for this number.'
 },
@@ -75,12 +75,9 @@ rows: [
 url: 'https://www.amazon.com/dp/B09Y2LQWQK?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '16546-6RA0A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6RA0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CA12967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12967+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'WIX', part: 'WA9994', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9994+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'MANN-FILTER', part: 'C 20 906', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+20+906+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'FRAM', part: 'CA12967', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WA9994', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'C 20 906', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '2021 only — the 2.5L year of this generation. Nissan\'s parts store lists <b>16546-6RA0A</b> for the 2021 Rogue. Maker catalogs (MANN, Hengst, FRAM, WIX) cross this number and the 1.5L car\'s 16546-6RC1A to one identical element, so the aftermarket rows are shared with the 2022+ entry. The 2014–2020 Rogue\'s 16546-4BA1A does NOT fit this generation.'
 },
@@ -93,12 +90,9 @@ rows: [
 url: 'https://www.amazon.com/dp/B09Y2LQWQK?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '16546-6RC1A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6RC1A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CA12967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12967+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'WIX', part: 'WA9994', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9994+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'MANN-FILTER', part: 'C 20 906', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+20+906+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'FRAM', part: 'CA12967', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WA9994', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'C 20 906', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '2022–2025 — the 1.5L VC-Turbo cars. Nissan\'s dealer catalog assigns <b>16546-6RC1A</b> to the 1.5L; maker catalogs (Hengst, Febi, MANN) cross it and the 2021 car\'s 16546-6RA0A to the same physical element, so the aftermarket rows match the 2021 entry. The 2014–2020 Rogue\'s 16546-4BA1A does NOT fit this generation.'
 },
@@ -108,11 +102,11 @@ title: 'Cabin Air Filter — 2021–2025 Nissan Rogue (T33)',
 oemBrand: 'Nissan (OEM)', oemPart: 'B7277-6RC0J',
 rows: [
 { brand: 'Nissan (OEM)', part: 'B7277-6RC0J', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+B7277-6RC0J+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358837251614?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12552', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12552+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: 'VF2076', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K%26N+VF2076+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/334965622007?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Nissan\'s current catalog number is the kit <b>B7277-6RC0J</b>, which supersedes the bare element numbers 27277-6RC0A / 27277-6RC0B / 27277-6RR0A — a listing under any of those four numbers can be the right part. FRAM\'s own page verifies their CF12552 for this car. <b>Warning:</b> the 2014–2020 Rogue\'s 27277-4BU0A and the Sentra\'s 27277-5NA1A (seen in combo kits) are different filters.'
 },
@@ -132,7 +126,7 @@ title: 'Spark Plugs — 2022–2025 Nissan Rogue (1.5L VC-Turbo, T33)',
 oemBrand: 'Nissan (OEM)', oemPart: '22401-6RC1E',
 rows: [
 { brand: 'Nissan (OEM)', part: '22401-6RC1E', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+22401-6RC1E+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/357873260629?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'ILMAR8G8GS', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+ILMAR8G8GS+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

@@ -18,11 +18,11 @@ title: 'Engine Air Filter — 2015–2020 Chevrolet Suburban (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3181C',
 rows: [
 { brand: "ACDelco", part: "A3181C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3181C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/326484815766?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco", part: "A3181C", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B00PM374FO?tag=redemptionm06-20" },
 { brand: "GM (OEM)", part: "22845992", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22845992+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/305257517277?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'ACDelco A3181C is GM part number <b>22845992</b> — the same filter two ways, per GM\'s Tahoe/Suburban manuals (identical in the 2019 and 2020 tables, not engine-split). The 2021 and newer Suburban takes a different filter.'
 },
@@ -32,7 +32,7 @@ title: 'Cabin Air Filter — 2015–2020 Chevrolet Suburban (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF188',
 rows: [
 { brand: "ACDelco", part: "CF188", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF188+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157680005220?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "23281440", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+23281440+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -48,7 +48,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "ACDelco", part: "41-114 (ONE plug — buy 8)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20" },
 { brand: "GM (OEM)", part: "12622441", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198350728619?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Iridium plug — ACDelco 41-114 is GM part number <b>12622441</b>, per GM\'s Tahoe/Suburban manuals. Set of 8. Factory gap: 0.037–0.043 in, preset by the manufacturer — GM says do not re-gap. GM lists this same plug for the 6.2L V8 as well.'
 },
@@ -89,7 +89,7 @@ url: 'https://www.amazon.com/dp/B07J5LR4XV?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'A3244C (GM 84121219)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/860135047928?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10942', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10942+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377170259360?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Does your Suburban have the high-capacity air cleaner?',
@@ -117,7 +117,7 @@ url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco', part: 'CF185 (GM 13508023)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/157929799649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -128,14 +128,13 @@ partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Suburban', y0: 2022, y1: 
 title: 'Cabin Air Filter — 2022–2024 Chevrolet Suburban (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF206C (GM 13540923)',
 rows: [
-{ brand: 'ACDelco', part: 'CF206C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF206C+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: 'CF206C', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM (OEM)', part: '13540923', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13540923+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198609512759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. GM publishes one combined Tahoe/Suburban manual — that book is the Suburban factory manual, and its Maintenance Replacement Parts table lists GM <b>13540923</b> / ACDelco <b>CF206C</b> for 2022–2024 — a real change from the 2021 CF185 headline, though the FRAM CF11966 / WIX 24211 panel family serves both. <b>Trap:</b> do not confuse CF206C with the plain CF206 listed for the Buick Envision — this truck takes the C-suffix filter.'
 },
@@ -149,7 +148,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ACDelco', part: '41-114 (ONE plug — buy 8)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 { brand: 'GM (OEM)', part: '12622441', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198350728619?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, iridium, gap 0.037–0.043 in preset (do not re-gap), 97,500-mile interval. GM publishes one combined Tahoe/Suburban manual — that book is the Suburban factory manual, and its Maintenance Replacement Parts table lists GM <b>12622441</b> / ACDelco <b>41-114</b> in every year 2021–2024 — the same plug as the 2015–2020 truck, verified year by year. GM lists the same plug and gap for the 6.2L V8.'
 },

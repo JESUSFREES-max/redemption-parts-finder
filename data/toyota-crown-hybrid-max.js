@@ -7,11 +7,11 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/156971478536?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298714161510?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, the SAME filter as the 2.5L Hybrid, verified for the Crown by name. The OIL differs: SAE <b>0W-20</b>. OEM Amazon row first. <b>Warnings:</b> the 04152-YZZA1 cartridge does NOT fit, and WIX 51394 is the WRONG WIX — WL10332 is correct.'
 },
@@ -37,7 +37,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-76020+cabin+air+filter&m
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10322', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10322+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300945878?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Toyota\'s own Fast Moving Parts chart for the CROWN names charcoal <b>87139-76020</b> for BOTH engines (FMPC service replacement 87139-YZZ93); FRAM <b>CF12157</b> names the Crown 2023–2025 in FRAM fitment data. FRAM Amazon row first. <b>Warnings:</b> 87139-0E040 (Camry/Highlander) and 87139-58010 (Grand Highlander) are the same aftermarket size family but are NOT the Crown\'s Toyota number — combo listings blur them.'
 },
@@ -49,7 +49,7 @@ rows: [
 { brand: 'NGK', part: 'DILZKAR8E7H', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-A1008', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-A1008+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.03 in. (0.7 mm) — do NOT adjust; about a 40,000-mile interval on this turbo engine. Toyota\'s Fast Moving Parts chart pairs <b>90919-A1008</b> with <b>NGK DILZKAR8E7H</b> for the Crown Hybrid MAX, and the Crown manual specifies the same plug. NGK maker row first. <b>Warnings:</b> DENSO makes no OE plug for this engine, the 2.5L Hybrid\'s DENSO FC16HR-Q8 does NOT fit, and secondary guides pushing 90919-01303 for this car conflict with Toyota\'s own chart — 01303 is not published here.'
 },

@@ -18,11 +18,11 @@ title: 'Engine Air Filter — 2019–2024 Toyota RAV4 (2.5L, gas — Hybrid uses
 oemBrand: 'Toyota (OEM)', oemPart: '17801-F0050',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-F0050', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0050+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267837032020?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Capume', part: '17801-F0050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0C5ZQVHJV?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10859', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10859+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480624669?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox — GAS car only. Toyota <b>17801-F0050</b> is the service number; the production number <b>17801-25020</b> is the same element in factory dress. <b>Warning:</b> <b>17801-F0020 is the Hybrid\'s filter, not the gas car\'s</b> — WIX\'s own data splits them exactly this way, so do not order the F0020 for a gasoline RAV4. The 2013–2018 filter 17801-0V020 is also a different element.'
 },
@@ -32,11 +32,11 @@ title: 'Engine Air Filter — 2020–2024 Toyota Highlander (gas — Hybrid uses
 oemBrand: 'Toyota (OEM)', oemPart: '17801-F0050',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-F0050', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0050+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267837032020?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Capume', part: '17801-F0050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0C5ZQVHJV?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10859', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10859+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480624669?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — CHANGED from the old car\'s 17801-0P051. Toyota <b>17801-F0050</b> (production 17801-25020, same element) serves BOTH gas engines, the 3.5L V6 and the 2.4L turbo, verified for each. <b>Warning: 17801-F0020 is the Hybrid\'s filter</b> — listings that put it on gas cars are wrong.'
 },
@@ -46,11 +46,11 @@ title: 'Engine Air Filter — 2024–2025 Toyota Grand Highlander (2.4L Turbo)',
 oemBrand: 'Toyota (OEM)', oemPart: '17801-F0050',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-F0050', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0050+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267837032020?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Capume', part: '17801-F0050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0C5ZQVHJV?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10859', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10859+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480624669?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-F0050</b> (production 17801-25020), listed for the Grand Highlander 2.4L Turbo by engine code in Toyota\'s own Fast Moving Parts chart. <b>Warnings:</b> 17801-F0020 is the 2.5L HYBRID\'s filter and does NOT fit the gas car; 17801-F0080 is the Hybrid MAX filter; 17801-0P051 is the prior-generation Highlander element.'
 },
@@ -66,7 +66,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+17801-F0050+air+filter&mkcid=1&
 { brand: 'FRAM', part: 'CA12377', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12377+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10859', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10859+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480624669?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Lexus service number <b>17801-F0050</b> (production 17801-25020), named for the ES 350 in ECOGARD\'s own listing, which leads here as the cheaper, faster verified option. <b>Traps:</b> 17801-0P051 / FRAM CA10755 is the RX 350 and older-ES element — it does NOT fit this car — and 17801-F0020 is the ES 300h hybrid element.'
 },

@@ -7,11 +7,11 @@ rows: [
 { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/236389891882?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF64</b> (GM 12706595) from the genuine 2024 Envista manual Maintenance Replacement Parts table; GM bulletin PIP6116A groups the Envista 2024–2026 together and the 1.2L engine is unchanged (the genuine 2025/2026 manuals carry no parts table). FRAM names the Envista for PH12060. <b>Warning:</b> PF66 is the 1.3L sibling filter with a different thread — it does NOT fit this car. FRAM PH10060 bypasses at a much lower pressure — never substitute.'
 },
@@ -23,7 +23,7 @@ rows: [
 { brand: "ECOGARD", part: "XA11899", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08RGF1H7D?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3251C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3251C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722220077?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3251C</b> (GM 42712666) from the genuine 2024 Envista manual; the ECOGARD XA11899 listing names the Envista and this exact GM number. <b>Trap:</b> mirrored copies of a Tahoe/Suburban manual circulate mislabeled as an Envista manual — its A3244C filter does NOT fit this car.'
 },
@@ -37,7 +37,7 @@ url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. ACDelco <b>CF185</b> (GM 13508023) from the genuine 2024 Envista manual; maker applications name the Envista 2024–2027 for the CF11966 / 24211 family. <b>Trap:</b> the mislabeled Tahoe-manual CF206C does NOT fit this car.'
 },
@@ -47,9 +47,9 @@ title: 'Spark Plugs — 2024–2026 Buick Envista (1.2L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-156 (GM 12683541)',
 rows: [
 { brand: "NGK", part: "91970 (ILNAR8B7G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-156", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 3 (three-cylinder engine), gap 0.024–0.028 in (0.6–0.7 mm), preset — do not re-gap; 60,000-mile interval. ACDelco <b>41-156</b> (GM 12683541) from the genuine 2024 Envista manual; NGK 91970 / ILNAR8B7G is the verified cross for this exact GM plug number (verified on the Encore GX 1.2L entry, which uses the identical plug). <b>Trap:</b> 41-106-IP is the 1.3L sibling plug and does not interchange.'
 },

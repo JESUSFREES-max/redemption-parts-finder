@@ -42,7 +42,7 @@ title: 'Engine Air Filter — 2018 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-129-620-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-129-620-B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-129-620-B+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407109219332?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Volkswagen of America\'s own fluid/capacity chart names <b>5Q0-129-620-B</b> for the 2018 Tiguan 2.0L Turbo (DGUA). Scoped to 2018 only — later years are held until the VW catalog settles the 5Q0 vs 5QM number split.'
 },
@@ -52,7 +52,7 @@ title: 'Engine Air Filter — 2019 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-129-620-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-129-620-B', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-129-620-B+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407109219332?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Volkswagen of America\'s own fluid/capacity chart names <b>5Q0-129-620-B</b> for the 2019 Tiguan 2.0L Turbo. Scoped to 2019 only — the neighbouring years are held until their own VW charts are verified (the same number is verified separately for 2018, 2019 and 2021). <b>Do not substitute</b> the -C, -D or 5QM variants listed for other VW models.'
 },
@@ -62,7 +62,7 @@ title: 'Engine Air Filter — 2021 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-129-620-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-129-620-B', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-129-620-B+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407109219332?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Volkswagen of America\'s own fluid/capacity chart names <b>5Q0-129-620-B</b> for the 2021 Tiguan 2.0L Turbo. Scoped to 2021 only — the neighbouring years are held until their own VW charts are verified (the same number is verified separately for 2018, 2019 and 2021). <b>Do not substitute</b> the -C, -D or 5QM variants listed for other VW models.'
 },
@@ -132,7 +132,7 @@ title: 'Spark Plugs — 2024–2025 Mazda CX-90 (3.3L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'H302-18-110',
 rows: [
 { brand: "Mazda (OEM)", part: "H302-18-110", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+H302-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/800444540062?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium — replace at 40,000 miles on this engine. Mazda\'s CX-90 owner\'s manual specifies the Mazda Genuine plug <b>H302-18-110</b> for the 3.3L e-SKYACTIV G (the 2024 manual also lists H301-18-110 — the two are the manual\'s named pair for this engine). Genuine-only for now: no NGK or DENSO maker cross for this plug is verified yet, so no aftermarket row is shown rather than guessed. <b>Trap:</b> PE5R-18-110-A is the PHEV four-cylinder\'s plug — see its own entry.'
 },
@@ -142,7 +142,7 @@ title: 'Spark Plugs — 2025 Mazda CX-70 (3.3L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'H302-18-110',
 rows: [
 { brand: "Mazda (OEM)", part: "H302-18-110", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+H302-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/800444540062?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium — replace at 40,000 miles on this engine. Mazda\'s CX-70 owner\'s manual specifies the Mazda Genuine plug pair <b>H301-18-110 or H302-18-110</b> for the 3.3L e-SKYACTIV G; H302-18-110 is the headline number. Genuine-only for now: no NGK or DENSO maker cross is verified yet. <b>Trap:</b> PE5R-18-110-A is the PHEV four-cylinder\'s plug — see its own entry.'
 },

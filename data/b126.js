@@ -9,7 +9,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+MO-339+04892339AA+oil+filter&mk
 { brand: 'WIX', part: '57060', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH10060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920196973245?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Mopar <b>MO-339</b> (04892339AA, current suffix 4892339BE), verified for the 2500 6.4L by name in maker lookup data (WIX 57060 is its cross; the FRAM row is interchange-grade). Oil: 0W-40 full synthetic MS-A0921, 7.0 qt. <b>Traps:</b> MO-899 is the SRT car 6.4L filter, the Pentastar cartridge does not fit this truck, and 5083285AA is the Cummins diesel filter.'
 },
@@ -23,7 +23,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+MO-339+04892339AA+oil+filter&mk
 { brand: 'WIX', part: '57060', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH10060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920196973245?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Mopar <b>MO-339</b> (04892339AA), verified for the 3500 6.4L by name in WIX application data (WIX 57060 is its cross). Ram publishes one HD program for the 2500/3500, and every source names both trucks with this number. Oil: 0W-40 full synthetic, 7.0 qt. <b>Traps:</b> MO-899 is the SRT-car / older-truck 6.4 filter with the wrong thread, the Pentastar cartridge does not fit, and 5083285AA is the Cummins diesel filter (see that entry).'
 }

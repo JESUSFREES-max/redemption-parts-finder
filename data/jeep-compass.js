@@ -9,7 +9,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+04892339AA+oil+filter&mkcid=1&m
 { brand: 'WIX', part: '57060', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH10060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920196973245?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter, Mopar MO-339 family — WIX\'s own interchange catalog crosses both <b>04892339AA</b> and its current supersession 4892339BE to the WIX 57060. Note the Compass takes the FRAM PH10060 cross, NOT the Cherokee 2.4L\'s PH10125 — same engine family, different filter spec per the maker catalogs. <b>2017 warning:</b> two different Compasses were sold as 2017s — these numbers fit the NEW-body MP Compass only (VIN starts <b>3C4NJ</b>, Tigershark SOHC engine). If your 2017 VIN starts 1C4NJ, you have the older Compass and these parts do not fit.'
 },
@@ -19,15 +19,15 @@ title: 'Engine Air Filter — 2017–2022 Jeep Compass (2.4L, MP)',
 oemBrand: 'Mopar (OEM)', oemPart: '68247339AA',
 rows: [
 { brand: 'Mopar', part: '68247339AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68247339AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147673230548?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12066', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12066+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'A-Premium', part: '68247339AA', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BLYNVGYT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10337', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10337+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300940509?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'C 21 002', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+21+002+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/298179416612?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Flexible panel filter, Mopar <b>68247339AA</b> — Bosch\'s maker catalog cross (for their F 026 400 502) lists this OE number with the FRAM, MANN and WIX equivalents shown. All trims including Trailhawk take the same element (the Compass shares it with the Renegade). One aggregated list showed a WIX WA9804 cross — Bosch\'s own catalog says WA10337, so WA9804 is not used. <b>2017 warning:</b> two different Compasses were sold as 2017s — these numbers fit the NEW-body MP Compass only (VIN starts <b>3C4NJ</b>, Tigershark SOHC engine). If your 2017 VIN starts 1C4NJ, you have the older Compass and these parts do not fit.'
 },
@@ -41,7 +41,7 @@ url: 'https://www.amazon.com/dp/B0115MT8A4?tag=redemptionm06-20' },
 { brand: 'Mopar', part: '68350346AA', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68350346AA+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10106', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10106+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/364068176026?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Mopar <b>68350346AA</b> (68350351AA is the activated-carbon version of the same element). WIX catalog data names this OE number for the Compass 2.4L, and ECOGARD\'s own cross lists their XC10336 against it. The filter sits behind the glove box. <b>2017 warning:</b> two different Compasses were sold as 2017s — these numbers fit the NEW-body MP Compass only (VIN starts <b>3C4NJ</b>, Tigershark SOHC engine). If your 2017 VIN starts 1C4NJ, you have the older Compass and these parts do not fit.'
 },
@@ -51,9 +51,9 @@ title: 'Spark Plugs — 2017–2018 Jeep Compass (2.4L Tigershark, MP)',
 oemBrand: 'Mopar (OEM)', oemPart: 'Mopar number not yet verified',
 rows: [
 { brand: 'NGK', part: '92145', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+92145+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406486619757?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Champion', part: '9775', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9775+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300932316?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.044 in. NGK\'s catalog data names the <b>NGK LZFR5CI-11 (stock 92145)</b> Laser Iridium for the Compass Tigershark by name, and Champion\'s fitment table covers the <b>Champion 9775 (REC10WMPB4)</b> for 2017–2018 in every trim. No Mopar plug number is printed — none was confirmed in a Mopar source, and the Cherokee candidate SP148183AB was NOT carried over. <b>2019–2022 plugs are held</b> until a year-specific maker-catalog read confirms them (the engine is unchanged, but we publish only what a catalog states). <b>2017 warning:</b> two different Compasses were sold as 2017s — these numbers fit the NEW-body MP Compass only (VIN starts <b>3C4NJ</b>, Tigershark SOHC engine). If your 2017 VIN starts 1C4NJ, you have the older Compass and these parts do not fit.'
 },

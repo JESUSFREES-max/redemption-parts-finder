@@ -21,9 +21,9 @@ title: 'Oil Filter — 2021–2024 Toyota GR Supra 2.0L (B48)',
 oemBrand: 'Toyota (OEM)', oemPart: '04152-WAA01',
 rows: [
 { brand: 'MANN-FILTER', part: 'HU 6014/1 z', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+HU+6014+1+z+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067786493?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '04152-WAA01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-WAA01+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407409119400?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MAHLE', part: 'OX 813/1D', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CH11913', price: '—', where: 'eBay', nolisting: true }
 ],
@@ -58,11 +58,10 @@ rows: [
 { brand: 'MANN-FILTER', part: 'CU 30 007', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+30+007+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 30 007', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CUK+30+007+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067802927?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '87139-WAA01', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-WAA01+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'MAHLE', part: 'LA 1398', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MAHLE+LA+1398+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'MAHLE', part: 'LA 1398', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Microfilter — Toyota <b>87139-WAA01</b> (87139-WAA02 variant; BMW 64119382885 set underneath). CU 30 007 is the plain element, CUK 30 007 the carbon version. <b>Note:</b> listings quoting BMW 64119382886 are quoting the second element of the BMW set — confirm the listing is the full set. <b>Trap:</b> generic Toyota cabin numbers (87139-0D010 family) do NOT fit this BMW-built car.'
 },

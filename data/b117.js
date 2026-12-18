@@ -17,12 +17,11 @@ partId: 'cabin-air-filter', make: 'Hyundai', model: 'Kona', engine: '2.0L', y0: 
 title: 'Cabin Air Filter — 2018–2023 Hyundai Kona',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-D1000',
 rows: [
-{ brand: 'FRAM', part: 'CF12160', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12160+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12160', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Hyundai (OEM)', part: '97133-D1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-D1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/168300100748?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10265', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10265+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480627632?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-D1000</b>, verified FOR THE KONA by name in the CF12160 fit lists (97133-1R000 is an equivalent reference for the same element). <b>Trap:</b> 97133-L1000 belongs to other Hyundai/Kia cars, not this Kona. No ECOGARD row: its two candidate numbers conflict in cross lists, so that row is held.'
 },
@@ -33,10 +32,9 @@ oemBrand: 'Hyundai (OEM)', oemPart: '97133-D1000',
 rows: [
 { brand: 'ECOGARD', part: 'XC10490', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01N7K57CS?tag=redemptionm06-20' },
-{ brand: 'FRAM', part: 'CF12160', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12160+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12160', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Hyundai (OEM)', part: '97133-D1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-D1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/168300100748?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-D1000</b>, the Venue\'s own number for this element. ECOGARD\'s own listing names the Venue 2020–2025 for XC10490 and states it replaces this OE number — that row leads. <b>Traps:</b> 97133-L1000 is a different, later filter (Sonata/K5) — listings that bundle the two numbers together are mixing filters. No WIX row: three different WIX numbers circulate for this element and no WIX catalog source settles one for the Venue, so that row is held. Spark plugs for this car are not published yet — no primary source names the Venue\'s plug, and retailer claims conflict, so plugs are held rather than guessed.'
 },
@@ -101,7 +99,7 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68071668AA', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68071668AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24048', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24048+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/154728916894?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11668', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11668+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -115,7 +113,7 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68071668AA', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68071668AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24048', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24048+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/154728916894?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11668', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11668+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

@@ -100,7 +100,7 @@ rows: [
 { brand: 'Mopar', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element (Mopar MO-349) — a genuine carryover from the WK2, but verified FOR THE WL by name in dealer application tables for the 2021–2025 Grand Cherokee L / WL 3.6L (not assumed). Note the WL takes <b>5.0 qt</b> of oil — the old WK2 took 6.0 qt — even though the filter is the same.'
 },
@@ -122,11 +122,11 @@ title: 'Spark Plugs — 2021–2025 Jeep Grand Cherokee WL (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: 'SP225755AB',
 rows: [
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+7751+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300924022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002QCT4AC?tag=redemptionm06-20' },
 { brand: 'Mopar', part: 'SP225755AB', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP225755AB+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/255320795469?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. Mopar <b>SP225755AB</b> verified for the WL 3.6L on the Mopar dealer catalog page for the 2022 Grand Cherokee WL plus dealer tables; the NGK 7751 (ILZKR7B11) is its verified equivalent. <b>Traps:</b> SP149125AE (2014–15 WK2) is NOT the WL plug, and SP143877AB is the 5.7L Hemi plug. (2021 WL = Grand Cherokee L only; the 2021 two-row car is the old WK2.)'
 },

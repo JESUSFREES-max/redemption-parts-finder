@@ -25,7 +25,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-5J6-A10+air+filter&mkcid=
 { brand: 'FRAM', part: 'CA12061', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12061+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10339', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10339+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377170222177?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Rigid panel filter — unclip the airbox lid and swap it, no tools. Honda\'s Ridgeline documentation names <b>17220-5J6-A10</b>, the same element this site lists for the Pilot and Odyssey.'
 },
@@ -35,9 +35,9 @@ title: 'Spark Plugs — 2017–2023 Honda Ridgeline (3.5L V6)',
 oemBrand: 'Honda (OEM)', oemPart: '12290-R9P-A01',
 rows: [
 { brand: 'NGK', part: '95350', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95350+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Honda (OEM)', part: '12290-R9P-A01', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+12290-R9P-A01+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. The Ridgeline owner\'s manuals specify the <b>NGK DILZKR7B11G</b> Laser Iridium (NGK 95350) — Honda <b>12290-R9P-A01</b> is the same plug in a Honda box, confirmed in DENSO\'s official cross-reference. Factory gap: 0.044 in. <b>Trap:</b> 12290-R70-A01 / NGK ILZKR7B11 (7751) is the 2006–2014 first-generation Ridgeline plug — it does not fit these trucks.'
 },

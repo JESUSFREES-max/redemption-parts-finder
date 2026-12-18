@@ -23,7 +23,7 @@ title: 'Engine Air Filter — 2019–2024 Acura RDX (2.0L Turbo)',
 oemBrand: 'Acura (OEM)', oemPart: '17220-5MS-H00',
 rows: [
 { brand: 'Acura (OEM)', part: '17220-5MS-H00', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-5MS-H00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800772772572?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-3096', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=K&N+33-3096+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -39,11 +39,11 @@ url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '80292-TBA-A11', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+80292-TBA-A11+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11182+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/237082286841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
 { brand: 'WIX', part: '49101', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49101+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Acura <b>80292-TBA-A11</b> (superseded in Honda\'s chain by 80291-TF3-E01, the same element), verified for the RDX by name in maker catalogs (WIX 49101 and FRAM CF11182 applications name the 2019+ RDX). ECOGARD Amazon row first. <b>Trap:</b> 80292-TZ5-A41 / FRAM CF10134 is the PREVIOUS-generation RDX (and MDX) cabin family — it does NOT fit this car.'
 },
@@ -53,9 +53,9 @@ title: 'Spark Plugs — 2022–2024 Acura RDX (2.0L Turbo)',
 oemBrand: 'Acura (OEM)', oemPart: '12290-6A0-A01',
 rows: [
 { brand: 'Acura (OEM)', part: '12290-6A0-A01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+12290-6A0-A01+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800772772590?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '92411 (DILKAR8P8SY)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+92411+DILKAR8P8SY+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377170144861?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MEYNSSHA', part: '92411 DILKAR8P8SY (4-Pack)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0DT9TKFZ4?tag=redemptionm06-20' }
 ],

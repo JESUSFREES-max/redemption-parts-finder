@@ -37,7 +37,7 @@ title: 'Cabin Air Filter — 2020–2024 Subaru Legacy',
 oemBrand: 'Subaru (OEM)', oemPart: '72880FL00A',
 rows: [
 { brand: 'Subaru (OEM)', part: '72880FL00A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880FL00A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147582362319?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12436', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: '—', where: 'eBay', nolisting: true }
@@ -61,7 +61,7 @@ title: 'Spark Plugs — 2020–2024 Subaru Legacy (2.4L Turbo XT only)',
 oemBrand: 'Subaru (OEM)', oemPart: 'Subaru number not yet verified',
 rows: [
 { brand: 'NGK', part: '96698 (SILKFR8A6)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96698+SILKFR8A6+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377170281259?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, Laser Iridium. The Legacy owner\'s manual specifies NGK <b>SILKFR8A6</b> (stock 96698) for the 2.4L Turbo — that type is the specification. Subaru\'s own box number is not printed yet: it waits for a dealer catalog session rather than a guess, so confirm by VIN at a Subaru dealer if you want the Subaru-boxed plug. <b>Warnings:</b> NGK ILKAR8H6 is a colder performance plug marketed for tuned XT cars — NOT the factory specification; the 2.5L plug (DILKAR7Q8) does not interchange.'
 },

@@ -7,7 +7,7 @@ rows: [
 { brand: 'Honda / Acura (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51356', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51356+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/402787283120?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -19,7 +19,7 @@ title: 'Engine Air Filter — 2015–2020 Acura TLX (2.4L)',
 oemBrand: 'Honda / Acura (OEM)', oemPart: '17220-5A2-A00',
 rows: [
 { brand: 'Honda / Acura (OEM)', part: '17220-5A2-A00', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-5A2-A00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/181567650073?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11476', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11476+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -32,8 +32,7 @@ oemBrand: 'Honda / Acura (OEM)', oemPart: '80292-SDA-407',
 rows: [
 { brand: 'EPAuto', part: 'CP134 (80292-SDA-407)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B014TZAUU6?tag=redemptionm06-20' },
-{ brand: 'FRAM', part: 'CF10134', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10134+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'FRAM', part: 'CF10134', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. Acura <b>80292-SDA-407</b> family (current service number 80292-TZ5-A41 in the same family); the EPAuto listing names the TLX 2015–2020 and leads as the cheaper, faster verified option, with FRAM CF10134 as the maker cross. <b>Trap:</b> the 2021+ TLX moved to the CF11182 family — do not extend this entry past 2020.'
 },
@@ -45,7 +44,7 @@ rows: [
 { brand: 'NGK', part: '91578 (DILKAR7G11GS)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91578+DILKAR7G11GS+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3492 (DXE22HQR-D11S)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+3492+DXE22HQR-D11S+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198741121227?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Honda / Acura (OEM)', part: '12290-5A2-A01', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+12290-5A2-A01+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3492 (DXE22HQR-D11S) (each — spark plug sold individually; buy 4 for the job)', price: 'See today\'s price', where: 'CarParts.com',

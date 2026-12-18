@@ -277,7 +277,7 @@ rows: [
 { brand: 'Honda / Acura (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51356', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51356+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/402787283120?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -291,7 +291,7 @@ rows: [
 { brand: 'Honda / Acura (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51356', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51356+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/402787283120?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

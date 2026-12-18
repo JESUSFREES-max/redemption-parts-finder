@@ -7,7 +7,7 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Top-mount cartridge — Mopar <b>68191349AC</b>, verified FOR THE GLADIATOR by name in dealer maintenance tables (not copied from the Wrangler). 5.0 qt of 0W-20 (MS-6395).'
 },
@@ -46,9 +46,9 @@ rows: [
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002QCT4AC?tag=redemptionm06-20' },
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+7751+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300924022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: 'SP225755AB', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP225755AB+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/255320795469?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. Mopar <b>SP225755AB</b> = NGK 7751 — FCA TSB 09-013-20 Rev. A names the (JT) Gladiator for this plug family, and dealer Gladiator tables list SP225755AB by name. 100,000-mile interval. Check the gap against the under-hood emissions label.'
 },

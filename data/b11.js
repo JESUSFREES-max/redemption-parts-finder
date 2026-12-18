@@ -41,7 +41,7 @@ title: 'Brake Fluid — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
 rows: [
 { brand: 'Toyota', part: '00475-1BF03', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+00475-1BF03+brake+fluid&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257313151368?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' }
 ],
@@ -450,7 +450,7 @@ rows: [
 { brand: 'WIX', part: 'WP10545', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D14WV533?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'BDGF-61-J6X', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+BDGF-61-J6X+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/286877662495?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Mazda <b>BDGF-61-J6X</b> (value-line BDGF61J6XMV is the same element); WIX\'s WP10545 listing names the CX-30 2.5L and this OEM number, and is the cheaper, faster first pick here. <b>Trap:</b> KD45-61-J6X is the CX-5 cabin filter — it does NOT fit this car.'
 },
@@ -462,7 +462,7 @@ rows: [
 { brand: 'WIX', part: 'WP10545', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D14WV533?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'BDGF-61-J6X', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+BDGF-61-J6X+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/286877662495?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Mazda <b>BDGF-61-J6X</b>; the WIX WP10545 listing names the CX-50 and this OEM number by name, and is the cheaper, faster first pick here. <b>Trap:</b> KD45-61-J6X is the CX-5 cabin filter — it does NOT fit this car.'
 },

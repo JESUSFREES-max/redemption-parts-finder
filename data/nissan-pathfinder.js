@@ -7,9 +7,9 @@ rows: [
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51358', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51358+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/363466196313?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F0E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/154653624293?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Spin-on filter. The Pathfinder 3.5L takes the same <b>15208-65F0E</b> this catalog verifies for the Altima, Rogue and Sentra (ECOGARD’s maker catalog lists the Pathfinder 3.5L 2004–2020 against this number family). <b>Do NOT substitute 15208-65F1A/65F1B</b> — Nissan’s own bulletin says those are NOT interchangeable with 65F0E (different bypass relief). Pathfinder air/cabin/plugs are still being verified — not published yet.'
 },
@@ -21,9 +21,9 @@ rows: [
 { brand: "Nissan (OEM)", part: "15208-65F0E", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20" },
 { brand: "WIX", part: "51358", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51358+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/363466196313?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Nissan (OEM)", part: "15208-65F0E", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F0E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154653624293?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The R53 Pathfinder 3.5L VQ35DD takes the same <b>15208-65F0E</b> as the previous generation — WIX application data names its 51358 for this exact vehicle and engine. <b>Do NOT substitute 15208-65F1A/65F1B</b> — Nissan bulletin NPSB/24-808 says those are NOT interchangeable with 65F0E (different bypass relief).'
 },
@@ -33,9 +33,9 @@ title: 'Engine Air Filter — 2022–2025 Nissan Pathfinder (3.5L V6)',
 oemBrand: 'Nissan (OEM)', oemPart: '16546-6TA0A',
 rows: [
 { brand: "Nissan (OEM)", part: "16546-6TA0A", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6TA0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/357751149093?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA11687", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA11687+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/318916368122?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA12931", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12931+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -48,10 +48,9 @@ oemBrand: 'FRAM / WIX family', oemPart: 'CF12552 family (Nissan OE number pendin
 rows: [
 { brand: "EPAuto", part: "CP552 (CF12552)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DFSQ7SBV?tag=redemptionm06-20" },
-{ brand: "FRAM", part: "CF12552", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12552+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12552", price: '—', where: 'eBay', nolisting: true },
 { brand: "WIX", part: "WP10447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10447+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300959711?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The verified maker family for this Pathfinder is <b>FRAM CF12552 / WIX WP10447</b> — EPAuto\'s own listing names the Pathfinder for its CP552, and maker fitment names the 2022–2025 Pathfinder for CF12552. <b>Honest note:</b> Nissan\'s OE number for this filter sits among three related numbers and supersessions that a dealer catalog must sort out, so no Nissan OE row is printed until that is verified. Combo-kit lists claiming CF12312 for this car conflict with the maker data and are not used.'
 },
@@ -61,7 +60,7 @@ title: 'Spark Plugs — 2022–2025 Nissan Pathfinder (3.5L V6)',
 oemBrand: 'Nissan (OEM spec)', oemPart: 'FXE22HR-11',
 rows: [
 { brand: "DENSO", part: "FXE22HR-11", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298639302410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "DENSO", part: "IXEH22TT", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "NGK", part: "DF7H-11B (1317)", price: "See today's price", where: "eBay",

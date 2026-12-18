@@ -9,9 +9,9 @@ url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51365XP', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00C5TCEMG?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH6607', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH6607+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/373463596630?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F0E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154653624293?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Nissan <b>15208-65F0E</b>, verified for the Murano in maker catalog crosses (FRAM PH6607 and WIX 51365 name this car). OEM Amazon row first. <b>Warnings:</b> FRAM PH7317 / WIX 57356 does NOT fit this car, and <b>15208-65F1A/B is NOT a substitute</b> — Nissan bulletin NPSB/24-808 gives it a different relief-valve spec. The 2025+ Murano is a different (2.0L turbo) car — not covered here.'
 },
@@ -35,9 +35,9 @@ title: 'Spark Plugs — 2015–2024 Nissan Murano (3.5L V6)',
 oemBrand: 'Nissan (OEM)', oemPart: 'FXE22HR-11 (DENSO type — Nissan box number held)',
 rows: [
 { brand: 'DENSO', part: '3442 (FXE22HR11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+3442+FXE22HR11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298639302410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'FXE22HR-11', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/298639302410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3442 (FXE22HR11) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3442' }
 ],
@@ -51,7 +51,7 @@ rows: [
 { brand: 'FRAM', part: 'CA4309', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0009H51MG?tag=redemptionm06-20' },
 { brand: 'WIX', part: '46116', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+46116+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873003977?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA4309', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA4309+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

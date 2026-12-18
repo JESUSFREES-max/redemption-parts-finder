@@ -7,7 +7,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 8009 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B012730PP2?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '03H-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+03H+115+562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/324192817648?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>03H 115 562</b>. Volkswagen\'s own ServiceXpress charts are titled \'Atlas / Atlas Cross Sport\' for 2020 and 2021 and list this number for the 3.6L — verified FOR THE CROSS SPORT BY NAME, not assumed from the Atlas. MANN HU 8009 z first pick (same verified row as the Atlas entry).'
 },
@@ -19,7 +19,7 @@ rows: [
 { brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+3QF+129+620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/227597110841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — VW <b>3QF 129 620</b>, listed for both engines in the combined \'Atlas / Atlas Cross Sport\' ServiceXpress charts (2020 + 2021). OEM row mirrors the Atlas entry.'
 },
@@ -29,11 +29,10 @@ title: 'Cabin Air Filter — 2020–2021 Volkswagen Atlas Cross Sport (3.6L VR6)
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-644-A',
 rows: [
 { brand: 'MANN-FILTER', part: 'CU 26 009', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+009+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407417533916?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10159', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10159+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-644-A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487066802?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — VW <b>5Q0 819 644 A</b> from the combined \'Atlas / Atlas Cross Sport\' charts (the 2021 chart reads the number cleanly). Rows mirror the Atlas entry.'
 },
@@ -57,7 +56,7 @@ rows: [
 { brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+3QF+129+620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/227597110841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — VW <b>3QF 129 620</b>, shared with the 3.6L in the combined \'Atlas / Atlas Cross Sport\' charts. OEM row mirrors the Atlas entry.'
 },
@@ -67,11 +66,10 @@ title: 'Cabin Air Filter — 2020–2021 Volkswagen Atlas Cross Sport (2.0L Turb
 oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-644-A',
 rows: [
 { brand: 'MANN-FILTER', part: 'CU 26 009', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+009+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407417533916?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10159', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10159+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-644-A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487066802?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — VW <b>5Q0 819 644 A</b>, a single vehicle-level part in the combined \'Atlas / Atlas Cross Sport\' charts, same for both engines. Rows mirror the Atlas entry.'
 },

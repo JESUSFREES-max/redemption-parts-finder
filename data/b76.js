@@ -5,7 +5,7 @@ title: 'Engine Air Filter — 2022–2024 Ford Maverick (2.5L Hybrid)',
 oemBrand: 'Motorcraft', oemPart: 'FA-1948',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1948', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1948+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406789287209?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — the Hybrid takes its OWN element, Motorcraft <b>FA-1948</b> (LX6Z-9601-A), in the Maverick manuals. <b>Warning:</b> the EcoBoost\'s FA-1939 and its WIX WA10981 cross do NOT fit the Hybrid. OEM row only: the aftermarket crosses seen (FRAM CA12813, WIX WA11407) rest on retailer-tier or internally inconsistent sources and are held.'
 },

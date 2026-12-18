@@ -81,7 +81,7 @@ url: 'https://www.amazon.com/dp/B000RDLBFS?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B000IY60VQ?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/163335810320?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element in a reusable housing (production number 04152-31090, service number <b>04152-YZZA1</b>) — the 3.5L V6 kept the cartridge even in the new generation. <b>Warning:</b> the spin-on <b>90915-YZZN1 does NOT fit the V6</b> — on 2020–2022 cars it is the Hybrid\'s filter, and on 2023+ it belongs to the 2.4L turbo. Rows mirror the verified set for this exact cartridge.'
 },
@@ -125,7 +125,7 @@ rows: [
 { brand: 'Lexus (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00A1X8J6S?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57047', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57047+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -139,7 +139,7 @@ rows: [
 { brand: 'Toyota (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00A1X8J6S?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57047', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57047+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -153,9 +153,9 @@ rows: [
 { brand: "Toyota (OEM)", part: "04152-YZZA1", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B07Y5MZKTT?tag=redemptionm06-20" },
 { brand: "Toyota (OEM)", part: "04152-YZZA1", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/163335810320?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57047", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57047+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CH9972", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -169,7 +169,7 @@ rows: [
 { brand: "Toyota (OEM)", part: "04152-YZZA5", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA5+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57173", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57173+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070795?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'AWD cars take the LONG cartridge — Toyota <b>04152-YZZA5</b> (WIX 57173). Do NOT substitute the short RWD element 04152-YZZA1 / WIX 57047 / FRAM CH9972: in the long housing it can leave oil unfiltered. AWD oil capacity is also higher (6.8 qt with filter vs 6.0 qt RWD).' }
 ]
@@ -184,7 +184,7 @@ rows: [
 { brand: "Toyota/Lexus (OEM)", part: "04152-YZZA1", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B07Y5MZKTT?tag=redemptionm06-20" },
 { brand: "WIX", part: "57047", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57047+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CH9972", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -254,14 +254,13 @@ partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Tahoe', y0: 2022, y1: 202
 title: 'Cabin Air Filter — 2022–2024 Chevrolet Tahoe (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF206C (GM 13540923)',
 rows: [
-{ brand: 'ACDelco', part: 'CF206C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF206C+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: 'CF206C', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM (OEM)', part: '13540923', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13540923+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198609512759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2022, 2023 and 2024 Tahoe/Suburban manuals all list GM <b>13540923</b> / ACDelco <b>CF206C</b> — a real change from the CF185 headline of the 2021 truck, though the FRAM CF11966 / WIX 24211 panel family serves both. <b>Trap:</b> do not confuse CF206C with the plain CF206 listed for the Buick Envision — this Tahoe takes the C-suffix filter.'
 },
@@ -270,14 +269,13 @@ partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Suburban', y0: 2022, y1: 
 title: 'Cabin Air Filter — 2022–2024 Chevrolet Suburban (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF206C (GM 13540923)',
 rows: [
-{ brand: 'ACDelco', part: 'CF206C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF206C+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: 'CF206C', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM (OEM)', part: '13540923', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13540923+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198609512759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. GM publishes one combined Tahoe/Suburban manual — that book is the Suburban factory manual, and its Maintenance Replacement Parts table lists GM <b>13540923</b> / ACDelco <b>CF206C</b> for 2022–2024 — a real change from the 2021 CF185 headline, though the FRAM CF11966 / WIX 24211 panel family serves both. <b>Trap:</b> do not confuse CF206C with the plain CF206 listed for the Buick Envision — this truck takes the C-suffix filter.'
 },
@@ -286,14 +284,13 @@ partId: 'cabin-air-filter', make: 'GMC', model: 'Yukon', y0: 2022, y1: 2024,
 title: 'Cabin Air Filter — 2022–2024 GMC Yukon (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF206C (GM 13540923)',
 rows: [
-{ brand: 'ACDelco', part: 'CF206C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF206C+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: 'CF206C', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM (OEM)', part: '13540923', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13540923+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198609512759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The GMC Yukon owner manual (read directly for each year 2021–2024) lists GM <b>13540923</b> / ACDelco <b>CF206C</b> for 2022–2024 — a real change from the 2021 CF185 headline, though the FRAM CF11966 / WIX 24211 panel family serves both. <b>Trap:</b> do not confuse CF206C with the plain CF206 listed for the Buick Envision — this truck takes the C-suffix filter.'
 },
@@ -302,14 +299,13 @@ partId: 'cabin-air-filter', make: 'GMC', model: 'Yukon XL', y0: 2022, y1: 2024,
 title: 'Cabin Air Filter — 2022–2024 GMC Yukon XL (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF206C (GM 13540923)',
 rows: [
-{ brand: 'ACDelco', part: 'CF206C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF206C+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: 'CF206C', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM (OEM)', part: '13540923', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+13540923+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198609512759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The GMC Yukon/Yukon XL owner manual (read directly for each year 2021–2024) lists GM <b>13540923</b> / ACDelco <b>CF206C</b> for 2022–2024 — a real change from the 2021 CF185 headline, though the FRAM CF11966 / WIX 24211 panel family serves both. <b>Trap:</b> do not confuse CF206C with the plain CF206 listed for the Buick Envision — this truck takes the C-suffix filter.'
 },

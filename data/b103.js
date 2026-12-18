@@ -5,7 +5,7 @@ title: 'Spark Plugs — 2024–2025 Ford Escape (1.5L & 2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-597-X',
 rows: [
 { brand: 'Motorcraft', part: 'SP-597-X', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-597-X+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406687996417?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Ford\'s 2024 manual lists <b>SP-597-X</b> for BOTH EcoBoost engines, gap 0.026–0.030 in (the 1.5L takes 3 plugs, the 2.0L takes 4). <b>Warning:</b> some AI-generated pages claim an "SP-538" for these years — that number is not in Ford\'s manual; do not use it. The 2023 plug is held until that year\'s manual table is verified.'
 },
@@ -89,7 +89,7 @@ rows: [
 { brand: 'Nissan (OEM)', part: '15208-65F1B', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan Value Advantage', part: 'A5208-65F1PNW', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+A5208-65F1PNW+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198815768734?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on — Nissan <b>15208-65F1B</b> (paired number 15208-65F1A), verified in Nissan\'s own bulletin NPSB/24-808 for the Z VR30DDTT with a 250 kPa relief valve. <b>Major trap:</b> 15208-65F0E — the standard Nissan filter and its whole WIX 51358 / FRAM PH7317 cross family — is explicitly NOT a valid replacement on this car (98 kPa bypass; Nissan warns it may cause premature engine wear), so no conventional aftermarket row is listed. Oil: SAE 0W-20, 5.6 qt with filter. Air filters (twin elements), cabin filter and spark plugs for this car are not listed yet — no primary Nissan source names their numbers, so they are held rather than guessed.'
 },
@@ -101,7 +101,7 @@ rows: [
 { brand: "Nissan (OEM)", part: "15208-65F1B", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Nissan Value Advantage", part: "A5208-65F1PNW", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+A5208-65F1PNW+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198815768734?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Nissan <b>15208-65F1B</b> per Nissan bulletin NPSB/24-808, which names the L34 VC-Turbo directly. Its relief valve is 250 kPa vs 98 kPa on the 2.5L car\'s 65F0E — the bulletin says <b>65F0E is NOT a valid replacement</b> for this engine and may cause premature wear, which is why this entry carries no generic cross rows: most cross catalogs wrongly lump the two filters together.'
 },
@@ -133,9 +133,9 @@ title: 'Engine Air Filter — 2022–2025 Nissan Pathfinder (3.5L V6)',
 oemBrand: 'Nissan (OEM)', oemPart: '16546-6TA0A',
 rows: [
 { brand: "Nissan (OEM)", part: "16546-6TA0A", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6TA0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/357751149093?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA11687", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA11687+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/318916368122?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA12931", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12931+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -169,7 +169,7 @@ title: 'Oil Filter — 2023–2025 Ford F-250/F-350 Super Duty (6.7L Power Strok
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-2124-S',
 rows: [
 { brand: "Motorcraft", part: "FL-2124-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2124-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406732494999?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The 2023, 2024 and 2025 Super Duty diesel tables list <b>FL-2124-S</b> — it supersedes the FL-2051-S of the 2011–2022 trucks, which must not be carried forward. Diesel oil capacity is 15.0 qt, spec WSS-M2C171-F1. The gas V8s take FL-820-S — see that entry.'
 },
@@ -179,7 +179,7 @@ title: 'Oil Filter — 2023–2025 Ford F-350 Super Duty (6.7L Power Stroke Dies
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-2124-S',
 rows: [
 { brand: "Motorcraft", part: "FL-2124-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2124-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406732494999?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The 2023, 2024 and 2025 Super Duty diesel tables list <b>FL-2124-S</b> — it supersedes the FL-2051-S of the 2011–2022 trucks, which must not be carried forward. Diesel oil capacity is 15.0 qt, spec WSS-M2C171-F1. The gas V8s take FL-820-S — see that entry.'
 },
@@ -189,7 +189,7 @@ title: 'Oil Filter — 2023–2025 Ford F-450 Super Duty (6.7L Power Stroke Dies
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-2124-S',
 rows: [
 { brand: "Motorcraft", part: "FL-2124-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2124-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406732494999?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'All three manuals\' (2023, 2024, 2025) diesel tables list <b>FL-2124-S</b> — it supersedes the FL-2051-S of the 2011–2022 trucks, which must not be carried forward. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-450 in its own pages and its Motorcraft tables are keyed by engine with no F-450 exception, so these are the F-450\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. This is the F-450 pickup\'s only factory engine, and the chassis cab\'s diesel. The gas chassis cab takes FL-820-S.'
 },
@@ -199,7 +199,7 @@ title: 'Oil Filter — 2023–2025 Ford F-550 Super Duty (6.7L Power Stroke Dies
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-2124-S',
 rows: [
 { brand: "Motorcraft", part: "FL-2124-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2124-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406732494999?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'All three manuals\' (2023, 2024, 2025) diesel tables list <b>FL-2124-S</b> — it supersedes the FL-2051-S of the 2011–2022 trucks, which must not be carried forward. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-550 in its own pages and its Motorcraft tables are keyed by engine with no F-550 exception, so these are the F-550\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. This is the F-550 chassis cab\'s diesel option, in its standard-output chassis-cab rating. The gas chassis cab takes FL-820-S.'
 },

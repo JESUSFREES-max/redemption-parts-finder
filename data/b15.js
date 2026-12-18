@@ -42,9 +42,9 @@ rows: [
 { brand: 'DENSO', part: '3426 (FK20HR11)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002FOF1QW?tag=redemptionm06-20' },
 { brand: 'DENSO', part: 'FK20HR11', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FK20HR11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/128031481302?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01247', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01247+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/171999613368?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3426 (FK20HR11) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3426' }
 ],
@@ -58,9 +58,9 @@ rows: [
 { brand: 'DENSO', part: '3426 (FK20HR11)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002FOF1QW?tag=redemptionm06-20' },
 { brand: 'NGK', part: '6176 (DILFR6D11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+6176+DILFR6D11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/134527815180?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01247', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01247+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/171999613368?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3426 (FK20HR11) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3426' }
 ],
@@ -280,9 +280,9 @@ title: 'Cabin Air Filter — 2022–2025 Nissan Frontier (3.8L V6)',
 oemBrand: 'WIX', oemPart: '24479',
 rows: [
 { brand: 'WIX', part: '24479', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24479+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/154728918806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10743', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10743+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/236625979578?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Single panel behind the glove box (glove box comes out). WIX\'s catalog lists <b>24479</b> for the 2022–2026 Frontier; FRAM CF10743 appears in WIX\'s own cross list. The 2005–2021 Frontier used a different two-piece filter — it does not fit this truck. Nissan\'s catalog number for this filter is not published here until it is verified in the Nissan catalog.'
 },
@@ -292,9 +292,9 @@ title: 'Cabin Air Filter — 2017–2024 Nissan Armada',
 oemBrand: 'WIX', oemPart: '24479',
 rows: [
 { brand: 'WIX', part: '24479', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24479+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/154728918806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10743', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10743+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/236625979578?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Single panel behind the glove box. Maker JS Filters names the Armada Y62 for this filter family, and FRAM fitment data lists the Armada 2017–2024 for <b>CF10743</b>; WIX <b>24479</b> is the same verified pair this catalog publishes for the Frontier. Nissan\'s catalog number for this filter is not published here until it is verified in the Nissan catalog. <b>Warning:</b> WIX 24854 is a conflicting claim in secondary guides — it is NOT verified for this truck.'
 },
@@ -337,7 +337,7 @@ title: 'Spark Plugs — 2019–2025 Subaru Ascent (2.4L Turbo only)',
 oemBrand: 'Subaru (OEM)', oemPart: 'Subaru number not yet verified',
 rows: [
 { brand: 'NGK', part: '96698 (SILKFR8A6)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96698+SILKFR8A6+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377170281259?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, Laser Iridium. Subaru\'s Ascent manuals specify NGK <b>SILKFR8A6</b> (stock 96698) for the 2.4L turbo (FA24) — that type is the specification, and the Ascent was sold with no other engine. Subaru\'s own box number for this plug is not printed yet: it waits for a dealer catalog session rather than a guess, so confirm it by VIN at a Subaru dealer if you want the Subaru-boxed plug. <b>No DENSO row exists:</b> DENSO\'s own Subaru cross list has no equivalent for this plug. <b>Warnings:</b> NGK ILKAR8H6 (96024) is a colder WRX/performance plug — it is NOT this car\'s factory specification; and 22401AA781 / SILZKAR7B11 is the old Outback 2.5L (FB25) plug mislisted for the Ascent — the Ascent has never had a 2.5L engine, so any listing pairing it with FB25/2.5L plug data is a copy-over error.'
 },
@@ -347,7 +347,7 @@ title: 'Spark Plugs — 2020–2024 Subaru Legacy (2.4L Turbo XT only)',
 oemBrand: 'Subaru (OEM)', oemPart: 'Subaru number not yet verified',
 rows: [
 { brand: 'NGK', part: '96698 (SILKFR8A6)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96698+SILKFR8A6+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377170281259?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, Laser Iridium. The Legacy owner\'s manual specifies NGK <b>SILKFR8A6</b> (stock 96698) for the 2.4L Turbo — that type is the specification. Subaru\'s own box number is not printed yet: it waits for a dealer catalog session rather than a guess, so confirm by VIN at a Subaru dealer if you want the Subaru-boxed plug. <b>Warnings:</b> NGK ILKAR8H6 is a colder performance plug marketed for tuned XT cars — NOT the factory specification; the 2.5L plug (DILKAR7Q8) does not interchange.'
 }

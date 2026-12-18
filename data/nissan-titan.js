@@ -11,7 +11,7 @@ url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH7317', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '15208-9E01A', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-9E01A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154653615067?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The Titan 5.6L takes <b>15208-9E01A</b> (replacing 15208-9E000). FRAM’s own catalog lists its 7317 family for the 2017–2024 Titan; WIX’s application data gives 57356/57356XP for this truck (its generic PH7317 interchange points to a different-height filter — the application number is the one to order). <b>Do NOT use 15208-65F0E</b> — that smaller filter fits Nissan’s 4-cylinder/V6 cars, not this V8.'
 },
@@ -24,8 +24,7 @@ rows: [
 url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-EZ31A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12168', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12168+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Champion', part: 'WAF5273', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+WAF5273+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'Champion', part: 'WAF5273', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Champion Laboratories’ application guide lists <b>16546-EZ31A</b> for the 2017 Titan 5.6L. <b>One letter matters:</b> Titan XD gas takes 16546-EZ31<b>B</b> and the XD diesel takes 16546-EZ40A — neither fits this truck. 16546-7S000 is the old 2004–2015 Titan filter. The 2024 model year is not published yet — its air filter was not confirmed in a primary Nissan source this pass.'
 },
@@ -35,9 +34,9 @@ title: 'Spark Plugs — 2017–2024 Nissan Titan (5.6L V8)',
 oemBrand: 'Nissan (OEM)', oemPart: '22401-1LA1C',
 rows: [
 { brand: 'NGK', part: 'DILKAR7B11', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILKAR7B11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364066642178?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '22401-1LA1C', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+22401-1LA1C+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820422712666?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.043 in (1.1 mm). Nissan’s Titan manuals specify the NGK <b>DILKAR7B11</b> for the 5.6L VK56VD — the plug Nissan sells as <b>22401-1LA1C</b> (cross-verified on the same engine in the QX80). The Titan XD diesel has no spark plugs.'
 },

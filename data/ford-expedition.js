@@ -7,9 +7,9 @@ rows: [
 { brand: "Motorcraft", part: "FL-500-S", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "FL-500-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355123?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57502", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57502+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077229?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/407351619008?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -23,11 +23,11 @@ rows: [
 { brand: "Motorcraft", part: "FA-1883", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "FA-1883", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1883+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA10262", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "49883", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49883+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873004534?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Motorcraft <b>FA-1883</b> (Ford 7C3Z-9601-A) appears in every Expedition manual table read for 2015–2021; FRAM CA10262 and WIX 49883 are the maker crosses.'
 },
@@ -37,11 +37,11 @@ title: 'Cabin Air Filter — 2018–2021 Ford Expedition (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
 rows: [
 { brand: "Motorcraft", part: "FP-79", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/264066728444?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Motorcraft <b>FP-79</b> (Ford FL3Z-19N619-A; Ford now services it as FP-92) is listed in the 2018–2021 Expedition manuals. <b>Important:</b> the 2015–2017 Expedition has NO factory cabin air filter — listings selling one for those years are misapplied F-150 stock.'
 },
@@ -63,7 +63,7 @@ title: 'Spark Plugs — 2018–2019 Ford Expedition (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-550',
 rows: [
 { brand: "Motorcraft", part: "SP-550", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-550+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/137808367744?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.028–0.031 in. The 2018–2019 Expedition manuals list <b>SP-550</b> — a plug the F-150 3.5L never took, so engine-only lookups will offer you the wrong plug. <b>Do NOT use SP-534/SP-580</b> (2015–2017) <b>or SP-578/SP-594</b> (2020+) here. No Amazon listing was verified to this catalog\'s standard for this plug, so this row is eBay only.'
 },
@@ -73,7 +73,7 @@ title: 'Spark Plugs — 2020–2021 Ford Expedition (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-578',
 rows: [
 { brand: "NGK", part: "95927 (ILTR6S8)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+ILTR6S8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Motorcraft", part: "SP-578", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "SP-578", price: "See today's price", where: "eBay",
@@ -91,9 +91,9 @@ rows: [
 { brand: "Motorcraft", part: "FL-500-S", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "FL-500-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355123?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57502", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57502+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077229?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/407351619008?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -107,11 +107,11 @@ rows: [
 { brand: "Motorcraft", part: "FA-1883", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "FA-1883", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1883+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA10262", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "49883", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49883+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873004534?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. Motorcraft <b>FA-1883</b> (Ford 7C3Z-9601-A) in all three manuals (2022–2024) — unchanged from the earlier trucks; FRAM CA10262 and WIX 49883 are the maker crosses.'
 },
@@ -121,11 +121,11 @@ title: 'Cabin Air Filter — 2022–2024 Ford Expedition (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
 rows: [
 { brand: "Motorcraft", part: "FP-92 (KL3Z-19N619-AA)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355112?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2022–2024 Expedition manuals list Motorcraft <b>FP-92</b> — a CHANGE from the 2018–2021 trucks\' FP-79 (Ford services the FP-79 filter as FP-92, KL3Z-19N619-AA). <b>Trap:</b> a dealer page listing FP-130 for this generation contradicts the manuals read directly — do not use it.'
 },
@@ -135,7 +135,7 @@ title: 'Spark Plugs — 2022–2024 Ford Expedition (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-596',
 rows: [
 { brand: "Motorcraft", part: "SP-596", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-596+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406807389422?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.028–0.031 in. All three manuals (2022, 2023, 2024) list <b>SP-596</b> — a NEW number for this generation: <b>SP-578/SP-594 do NOT continue</b> past 2021 on the Expedition, whatever F-150 tables suggest. No NGK equivalent was verified from NGK\'s own catalog for SP-596 yet, so only the genuine row is shown.'
 },

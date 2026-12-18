@@ -7,7 +7,7 @@ rows: [
 { brand: 'Mopar', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element in the housing on top of the engine. WIX\'s own bulletin introduced the WL10010 as the direct replacement for this cartridge with the 2014 Durango 3.6L as a principal application. The current Mopar number is <b>68191349AC</b> (supersedes 68191349AA / AB). <b>2011–2013 Durangos use a different cartridge</b> — do not mix them.'
 },
@@ -17,9 +17,9 @@ title: 'Engine Air Filter — 2014–2020 Dodge Durango (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: '04861756AA',
 rows: [
 { brand: 'Mopar', part: '04861756AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+04861756AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/226087533703?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49756', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49756+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/117078664139?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49756', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B006G4HU1Q?tag=redemptionm06-20' }
 ],
@@ -31,11 +31,11 @@ title: 'Cabin Air Filter — 2014–2020 Dodge Durango (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: '68079487AB',
 rows: [
 { brand: 'Mopar', part: '68079487AB', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68079487AB+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/133695937081?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'A-Premium', part: '68079487AB', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BQVVBPS3?tag=redemptionm06-20' },
 { brand: 'WIX', part: '24017', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24017+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487080489?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 27 008', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+27+008+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -47,11 +47,11 @@ title: 'Spark Plugs — 2020–2021 Dodge Durango (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: 'SP225755AA',
 rows: [
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+7751+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300924022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002QCT4AC?tag=redemptionm06-20' },
 { brand: 'Mopar', part: 'SP225755AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP225755AA+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/133441587427?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium. FCA service bulletin 09-013-20 lists Mopar <b>SP225755AA</b> for the 2020–2021 Durango 3.6L (the AB suffix is the later revision of the same plug); the <b>NGK 7751 (ILZKR7B11)</b> is the NGK equivalent, as on the Grand Cherokee and Wrangler 3.6L entries. Check the gap against the under-hood emissions label. <b>2014–2019 Durango plugs are not published yet</b> — the early-year Mopar number is not confirmed for the Durango, and we never copy another model\'s split.'
 },

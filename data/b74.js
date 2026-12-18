@@ -5,9 +5,9 @@ title: 'Spark Plugs — 2017–2020 Buick Envision (2.5L)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-115 (GM 12627160)',
 rows: [
 { brand: "NGK", part: "96329 (ILTR5L11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96329+ILTR5L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/307174465000?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-115", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-115+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928010?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.037–0.043 in, preset — do not re-gap. ACDelco <b>41-115</b> (GM 12627160) from the genuine Envision manuals for the 2.5L, which exists only from 2017 — there is no 2016 2.5L. The NGK cross document lists 96329 / ILTR5L11 for 41-115. <b>Trap:</b> the 2.0L Turbo plug (41-125) has a different gap and heat range — do not cross them.'
 },
@@ -17,9 +17,9 @@ title: 'Spark Plugs — 2019–2021 Chevrolet Blazer (2.5L)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-115 (GM 12627160)',
 rows: [
 { brand: "NGK", part: "96329 (ILTR5L11)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96329+ILTR5L11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/307174465000?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-115", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-115+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928010?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.037–0.043 in, preset — do not re-gap. ACDelco <b>41-115</b> (GM 12627160) from the genuine Blazer manuals for the 2.5L, which exists only 2019–2021. The NGK cross document lists 96329 / ILTR5L11 for 41-115. <b>Trap:</b> the 2.0L and 3.6L plugs do not interchange with this one.'
 }
@@ -33,9 +33,9 @@ rows: [
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10192", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10192+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300936982?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box; 22,500-mile interval. The cabin filter did NOT change with the generation — a distributor catalog record names the 2024–2027 Acadia 2.5L for the <b>CF11966 / 24211</b> cross family, and FRAM fitment runs the Acadia through 2026. <b>Honest note:</b> which ACDelco number (CF185 vs the CF184 family) headlines this car is not yet confirmed from a GM catalog, so the verified maker rows carry this entry until that check lands.'
 },
@@ -47,9 +47,9 @@ rows: [
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10192", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10192+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300936982?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box; 22,500-mile interval. The cabin filter did NOT change with the generation — a distributor catalog record names this car by year and engine for the <b>CF11966 / 24211</b> cross family, and FRAM fitment runs through 2026. <b>Honest note:</b> which ACDelco number (CF185 vs the CF184 family) headlines this car is not yet confirmed from a GM catalog, so the verified maker rows carry this entry until that check lands.'
 },
@@ -61,9 +61,9 @@ rows: [
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10192", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10192+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300936982?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box; 22,500-mile interval. The cabin filter did NOT change with the generation — WIX\'s own application list names the 2025–2027 Enclave 2.5L Turbo for <b>24211</b>, in the <b>CF11966</b> cross family. <b>Honest note:</b> which ACDelco number (CF185 vs the CF184 family) headlines this car is not yet confirmed from a GM catalog, so the verified maker rows carry this entry until that check lands.'
 }

@@ -11,7 +11,7 @@ url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH3593A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3593A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'X4459', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4459+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198820310772?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on — Hyundai <b>26300-35505</b> (supersedes -35504); WIX\'s own application data names the Kona 2.0L for its 51334 cross, and the WIX row leads on price and shipping. <b>Trap:</b> the 1.6L Turbo car\'s parts do not carry to this 2.0L MPI engine. Spark plugs are not listed yet — the candidate NGK number rests on retailer lists only, so plugs are held rather than guessed.'
 },
@@ -23,11 +23,11 @@ rows: [
 { brand: 'ECOGARD', part: 'XA10578', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B072FRWWLH?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '28113-F2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-F2000+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/183853502807?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10420', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10420+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/146799489121?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12057', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12057+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/267526826676?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01MU394WL?tag=redemptionm06-20' }
 ],
@@ -38,12 +38,11 @@ partId: 'cabin-air-filter', make: 'Hyundai', model: 'Kona', engine: '2.0L', y0: 
 title: 'Cabin Air Filter — 2018–2023 Hyundai Kona',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-D1000',
 rows: [
-{ brand: 'FRAM', part: 'CF12160', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12160+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12160', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Hyundai (OEM)', part: '97133-D1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-D1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/168300100748?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10265', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10265+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480627632?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-D1000</b>, verified FOR THE KONA by name in the CF12160 fit lists (97133-1R000 is an equivalent reference for the same element). <b>Trap:</b> 97133-L1000 belongs to other Hyundai/Kia cars, not this Kona. No ECOGARD row: its two candidate numbers conflict in cross lists, so that row is held.'
 },

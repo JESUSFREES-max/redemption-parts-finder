@@ -39,9 +39,8 @@ title: 'Spark Plugs — 2016–2021 Volkswagen Passat (1.8T / 2.0T)',
 oemBrand: 'NGK (plug maker)', oemPart: 'SILFER8C7ES (94712)',
 rows: [
 { brand: 'NGK', part: '94712 (SILFER8C7ES)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94712+SILFER8C7ES+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Volkswagen (OEM)', part: '06K-905-601-G', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-905-601-G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/327426669854?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '06K-905-601-G', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 4, 40,000-mile / 4-year interval (VW\'s US schedules put the Passat in the 40k plug group — NOT the GTI\'s 80k). NGK\'s US fitment data names the Passat by year AND engine code (2016–17 CPKA/CPRA, 2018–19 DDSA, 2020 DDSB, 2021 DTDA) for <b>SILFER8C7ES</b> (stock 94712, formerly 91006), and NGK\'s OE data pairs it with VW 06K-905-601-G/M — confirm the boxed number by VIN. <b>Conflict on record:</b> the PLFER7A8EG family is documented for European-code GTIs and is claimed for this car by generic resellers, but no source names a US Passat engine code for it, so it is NOT published here. No gap is printed — no VW source for this car states one.'
 },
@@ -51,9 +50,8 @@ title: 'Spark Plugs — 2015–2018 Volkswagen Golf (1.8T)',
 oemBrand: 'NGK (plug maker)', oemPart: 'SILFER8C7ES (94712)',
 rows: [
 { brand: 'NGK', part: '94712 (SILFER8C7ES)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94712+SILFER8C7ES+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Volkswagen (OEM)', part: '06K-905-601-G', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-905-601-G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/327426669854?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '06K-905-601-G', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 4. NGK\'s US fitment data names the base Golf 1.8L by engine code (CXBA/CXBB) for <b>SILFER8C7ES</b> (stock 94712), and NGK\'s OE data pairs it with VW 06K-905-601-G/M — confirm the boxed number by VIN. <b>Conflict on record:</b> the GTI\'s PLFER7A8EG plug is claimed for this engine only via a European engine code and conflicts with NGK\'s US assignment, so it is NOT published here.'
 }

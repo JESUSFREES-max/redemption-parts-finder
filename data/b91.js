@@ -7,9 +7,9 @@ rows: [
 { brand: 'FRAM', part: 'CA11942', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01HU1MUNG?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '28113-C1100', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-C1100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/256017746997?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'C 28 036', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+28+036+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/353053024903?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox, Hyundai <b>28113-C1100</b> — MAHLE\'s catalog cross (LX 4432) and FRAM\'s CA11942 application both name this Sonata generation. <b>Not</b> the 2020+ Sonata filter (28113-L1000) — different car.'
 },
@@ -21,9 +21,9 @@ rows: [
 { brand: 'FRAM', part: 'CA11942', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01HU1MUNG?tag=redemptionm06-20' },
 { brand: 'Kia (OEM)', part: '28113-C1100', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+28113-C1100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/256017746997?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'C 28 036', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+28+036+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/353053024903?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox, Kia <b>28113-C1100</b> (Kia catalog suffix variant -C1100AS, same element) — FRAM\'s CA11942 application explicitly scopes it to the 2016–2020 Optima 2.4L. <b>Not</b> the 2021+ K5 filter.'
 }
@@ -39,7 +39,7 @@ url: 'https://www.amazon.com/dp/B08LH4ZL1Z?tag=redemptionm06-20' },
 { brand: 'NGK', part: '95077 (SILZKR8J8GS)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95077+SILZKR8J8GS+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Hyundai (OEM)', part: '18875-08085', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+18875-08085+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256680287715?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, Laser Iridium, gap 0.7–0.8 mm. Hyundai <b>18875-08085</b> = <b>NGK SILZKR8J8GS (stock 95077)</b> for the Smartstream 1.6 T-GDi, per NGK engine-family data and the Hyundai factory plug specification for this car. <b>Warnings:</b> the old Gamma 1.6T plug NGK 94595 does NOT fit this engine despite retailer listings, and the 2.5L plug is a different, still-unverified number — no 2.5L plug is published yet rather than guessed.'
 },
@@ -53,7 +53,7 @@ url: 'https://www.amazon.com/dp/B08LH4ZL1Z?tag=redemptionm06-20' },
 { brand: 'NGK', part: '95077 (SILZKR8J8GS)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95077+SILZKR8J8GS+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Kia (OEM)', part: '18875-08085', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+18875-08085+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256680287715?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, Laser Iridium, gap 0.7–0.8 mm. Kia <b>18875-08085</b> = <b>NGK SILZKR8J8GS (stock 95077)</b> for the Smartstream 1.6 T-GDi, per NGK engine-family data (the K5 1.6T is that engine family). <b>Warnings:</b> the old Gamma 1.6T plug NGK 94595 does NOT fit despite retailer listings, and the 2.5T GT plug is a different, still-unverified number — no 2.5T plug is published yet rather than guessed.'
 },
@@ -120,11 +120,11 @@ title: 'Oil Filter — 2021–2023 Buick Envision (2.0L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b> from the genuine second-generation Envision manuals (GM 55501357 in 2021, then 55495105 for 2022–2023). WIX WL10351 is the WIX PF66 interchange and FRAM names the 2021 and newer Envision for PH12447. <b>Warning:</b> the first-generation PF64 does NOT fit this car — the cans look the same but the threads differ (PF64 is M22, PF66 is 1-16). Listings that show PF64 for a 2021 and newer Envision are carrying old data forward.'
 },
@@ -134,11 +134,11 @@ title: 'Oil Filter — 2020–2024 Chevrolet Blazer (2.0L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b> from the genuine Blazer manuals for the 2.0L Turbo LSY (GM 55495105, progressing to 12727115 for 2024 — the ACDelco number stays PF66). There is no 2.0L in the 2019 Blazer. <b>Warning:</b> PF64 does NOT fit — the cans look the same but PF64 is M22 thread and PF66 is 1-16 thread.'
 },
@@ -148,11 +148,11 @@ title: 'Oil Filter — 2023–2024 Chevrolet Trailblazer (1.3L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b> from the genuine Trailblazer manuals for the 1.3L Turbo L3T (GM 55495105, progressing to 12727115 for 2024). <b>Warning:</b> the 1.2L engine takes PF64 — same-size can, different thread (PF66 is 1-16, PF64 is M22), so the wrong one will not thread on.'
 },
@@ -162,11 +162,11 @@ title: 'Oil Filter — 2020–2024 Buick Encore GX (1.3L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b> from the genuine Encore GX manuals for the 1.3L Turbo L3T (GM 55495105, progressing to 12727115 for 2024). <b>Warning:</b> the 1.2L engine takes PF64 — same-size can, different thread (PF66 is 1-16, PF64 is M22).'
 },
@@ -176,11 +176,11 @@ title: 'Oil Filter — 2024–2026 GMC Acadia (2.5L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b>, verified for the 2.5L LK0 Acadia by name in FRAM and WIX maker application lists (Acadia 2024 on). The genuine 2024/2025 manuals carry NO parts table — never cite one. No single GM number is printed: PF66 has carried several, pending a GM EPC confirmation. <b>Traps:</b> PF64 looks the same but threads M22x1.5 vs PF66 1-16 — it does NOT fit; PF63E/UPF63R were the old 3.6L car\'s filters.'
 },
@@ -190,11 +190,11 @@ title: 'Oil Filter — 2024–2026 Chevrolet Traverse (2.5L Turbo, New Generatio
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b>, verified for the 2.5L LK0 Traverse by name in FRAM and WIX maker application lists (Traverse 2024 on). The genuine 2024/2025/2026 manuals carry NO parts table — never cite one. No single GM number is printed: PF66 has carried several, pending a GM EPC confirmation. <b>Traps:</b> PF64 looks the same but threads M22x1.5 vs PF66 1-16 — it does NOT fit; PF63E/UPF63R were the old 3.6L car\'s filters. <b>2024 Traverse Limited is the OLD 3.6L car</b> — use the 2019–2023 Traverse entries for it, not this one.'
 },
@@ -204,11 +204,11 @@ title: 'Oil Filter — 2025–2026 Buick Enclave (2.5L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b>, verified for the 2.5L LK0 Enclave by name in FRAM and WIX maker application lists (Enclave 2025 on). The genuine 2025 manual carries NO parts table — never cite one. No single GM number is printed: PF66 has carried several, pending a GM EPC confirmation. <b>Traps:</b> PF64 looks the same but threads M22x1.5 vs PF66 1-16 — it does NOT fit; PF63 was the old 3.6L Enclave\'s filter.'
 },

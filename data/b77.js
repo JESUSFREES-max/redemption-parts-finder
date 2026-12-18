@@ -9,7 +9,7 @@ url: 'https://www.amazon.com/dp/B00S0A6FRE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA11959', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11959+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10256', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10256+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487065610?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. GM\'s manual table lists <b>94775933 / ACDelco A3195C</b> for the Colorado (all engines); the FRAM/WIX catalog table pairs FRAM CA11959 and WIX WA10256 with it for the 2015–2019 trucks.'
 },
@@ -23,7 +23,7 @@ url: 'https://www.amazon.com/dp/B00S0A6FRE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA11959', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11959+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10256', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10256+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487065610?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Panel filter in the engine airbox. GM’s Canyon manual table lists <b>94775933 / ACDelco A3195C</b> (all engines); the maker catalog table pairs FRAM CA11959 and WIX WA10256 with it for the 2015–2019 trucks — the same filter verified for the Colorado.'
 },
@@ -37,7 +37,7 @@ url: 'https://www.amazon.com/dp/B00S0A6FRE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA11959', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11959+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10256', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10256+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487065610?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. GM’s Colorado manuals list <b>94775933 / ACDelco A3195C</b> for all engines — the air filter did not change when the LGZ replaced the LFX, and the FRAM/WIX maker tables pair CA11959 and WA10256 with it.'
 },
@@ -51,7 +51,7 @@ url: 'https://www.amazon.com/dp/B00S0A6FRE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA11959', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11959+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10256', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10256+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487065610?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. GM’s Canyon manual table lists <b>94775933 / ACDelco A3195C</b> (all engines) — the same filter verified for the Colorado; the maker catalog table pairs FRAM CA11959 and WIX WA10256 with it.'
 }

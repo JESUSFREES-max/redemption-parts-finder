@@ -79,7 +79,7 @@ rows: [
 { brand: "Nissan (OEM)", part: "15208-65F0E", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20" },
 { brand: "WIX", part: "51358", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51358+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/363466196313?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Nissan <b>15208-65F0E</b>; Nissan bulletin NPSB/24-808\'s higher-pressure table does not include this 2.5L engine. <b>Traps:</b> WIX 57356 and FRAM PH7317 do NOT fit this car (standing catalog trap); the VC-Turbo Altima takes a different filter — see its own entry.'
 },
@@ -101,7 +101,7 @@ rows: [
 { brand: "Nissan (OEM)", part: "15208-65F1B", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Nissan Value Advantage", part: "A5208-65F1PNW", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+A5208-65F1PNW+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198815768734?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Nissan <b>15208-65F1B</b> per Nissan bulletin NPSB/24-808, which names the L34 VC-Turbo directly. Its relief valve is 250 kPa vs 98 kPa on the 2.5L car\'s 65F0E — the bulletin says <b>65F0E is NOT a valid replacement</b> for this engine and may cause premature wear, which is why this entry carries no generic cross rows: most cross catalogs wrongly lump the two filters together.'
 },
@@ -111,7 +111,7 @@ title: 'Spark Plugs — 2019–2024 Nissan Altima (2.0L VC-Turbo)',
 oemBrand: 'NGK (OE type)', oemPart: 'DILKAR7N9HG (Nissan OE number pending dealer confirmation)',
 rows: [
 { brand: "NGK", part: "94158 (DILKAR7N9HG)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94158+DILKAR7N9HG+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/187828743457?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.035 in (0.9 mm). The plug TYPE is <b>NGK DILKAR7N9HG</b> (NGK stock 94158), read directly in the Nissan owner\'s-manual specification tables for the VC-Turbo. <b>Honest note:</b> Nissan\'s boxed part number is not yet confirmed from a Nissan catalog, so the verified NGK row carries this entry. The VC-Turbo was dropped for 2025 — this entry stops at 2024.'
 },
@@ -122,10 +122,9 @@ oemBrand: 'FRAM / WIX family', oemPart: 'CF12552 family (Nissan OE number pendin
 rows: [
 { brand: "EPAuto", part: "CP552 (CF12552)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DFSQ7SBV?tag=redemptionm06-20" },
-{ brand: "FRAM", part: "CF12552", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12552+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12552", price: '—', where: 'eBay', nolisting: true },
 { brand: "WIX", part: "WP10447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10447+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300959711?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box; one filter family covers both engines and the whole L34 run — FRAM and WIX fitment names the Altima 2019–2025 for the <b>CF12552 / WP10447</b> family. <b>Honest note:</b> Nissan\'s OE number sits among three related numbers and supersessions that a dealer catalog must sort out, so the verified maker rows carry this entry. <b>Trap:</b> the old car\'s 27277-3JC1A is a 2013–2018 number — it does not fit this generation.'
 },

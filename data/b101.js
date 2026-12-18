@@ -33,11 +33,11 @@ title: 'Spark Plugs — 2021–2025 Jeep Grand Cherokee WL (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: 'SP225755AB',
 rows: [
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+7751+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300924022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002QCT4AC?tag=redemptionm06-20' },
 { brand: 'Mopar', part: 'SP225755AB', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP225755AB+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/255320795469?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. Mopar <b>SP225755AB</b> verified for the WL 3.6L on the Mopar dealer catalog page for the 2022 Grand Cherokee WL plus dealer tables; the NGK 7751 (ILZKR7B11) is its verified equivalent. <b>Traps:</b> SP149125AE (2014–15 WK2) is NOT the WL plug, and SP143877AB is the 5.7L Hemi plug. (2021 WL = Grand Cherokee L only; the 2021 two-row car is the old WK2.)'
 },
@@ -49,9 +49,9 @@ rows: [
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002QCT4AC?tag=redemptionm06-20' },
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+7751+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300924022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: 'SP225755AB', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP225755AB+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/255320795469?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. Mopar <b>SP225755AB</b> = NGK 7751 — FCA TSB 09-013-20 Rev. A names the (JT) Gladiator for this plug family, and dealer Gladiator tables list SP225755AB by name. 100,000-mile interval. Check the gap against the under-hood emissions label.'
 },
@@ -61,11 +61,11 @@ title: 'Spark Plugs — 2022–2024 Ram ProMaster (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: 'SP225755AB',
 rows: [
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+7751+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300924022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B002QCT4AC?tag=redemptionm06-20' },
 { brand: 'Mopar', part: 'SP225755AB', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP225755AB+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/255320795469?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. ProMaster owner-manual maintenance tables name Mopar <b>SP225755AB</b> for the 2022+ vans (the next-generation Pentastar with the 9-speed); the NGK equivalent is <b>7751 (ILZKR7B11)</b>, the same plug FCA TSB 09-013-20 assigns the upgraded Pentastar. 100,000-mile interval. <b>2019–2021 ProMaster plugs are not published yet</b> — the earlier engine takes a different plug and no primary source naming it for this van has been verified, so it is held rather than guessed.'
 },
@@ -201,7 +201,7 @@ title: 'Oil Filter (Cartridge) — 2019 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '06L-115-562-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '06L-115-562-B', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06L-115-562-B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198728432649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Genuine Volkswagen Audi', part: '06L-115-562-B', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/4a4q6Z' }
 ],
@@ -213,9 +213,9 @@ options: [
 { label: 'Built through April 28, 2018', oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/322267766691?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+HU+6013+z+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/363011858731?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'Early-build 2019 Tiguans take the <b>06K-115-562</b> cartridge — the same filter this site lists for the 2018 Tiguan. Most US 2019s were built after the split, so check the door-jamb date before ordering.' }
 ]
@@ -228,7 +228,7 @@ title: 'Oil Filter (Cartridge) — 2021 Volkswagen Tiguan (2.0L TSI)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '06L-115-562-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '06L-115-562-B', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06L-115-562-B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198728432649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Genuine Volkswagen Audi', part: '06L-115-562-B', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/4a4q6Z' }
 ],
@@ -242,7 +242,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06L-115-562-B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06L-115-562-B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198728432649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Genuine Volkswagen Audi', part: '06L-115-562-B', price: 'See today\'s price', where: 'ECS Tuning',

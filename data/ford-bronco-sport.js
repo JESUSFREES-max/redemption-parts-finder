@@ -7,9 +7,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Motorcraft <b>FL-910-S</b> for BOTH engines in every Bronco Sport manual 2021–2024, read by name. <b>Differs from the Escape:</b> the platform-mate Escape\'s 2.0L switched to the FL-2127 thread in 2023 — the Bronco Sport did NOT; there is no thread split on this car, and FL-2127 does not belong here.'
 },
@@ -21,7 +21,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FA-1939', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1939+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10981', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10981+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147299104628?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Motorcraft <b>FA-1939</b> (Ford JX6Z-9601-A) for both engines, UNCHANGED through the 2024 manual. <b>Differs from the Escape:</b> the Escape\'s 2024 change to FA-2065/FA-2064 does NOT apply to the Bronco Sport. WIX ties its WA10981 to JX6Z-9601-A in its own application data.'
 },
@@ -30,10 +30,8 @@ partId: 'cabin-air-filter', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2
 title: 'Cabin Air Filter — 2021–2022 Ford Bronco Sport',
 oemBrand: 'Motorcraft', oemPart: 'FP-89',
 rows: [
-{ brand: 'Motorcraft', part: 'FP-89', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-89+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF12772', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12772+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'Motorcraft', part: 'FP-89', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12772', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Motorcraft <b>FP-89</b> in the 2021–2022 Bronco Sport manuals. FRAM\'s own fitment names the Bronco Sport 2021–2026 for CF12772, covering both cabin eras of this car.'
 },
@@ -43,9 +41,8 @@ title: 'Cabin Air Filter — 2023–2024 Ford Bronco Sport',
 oemBrand: 'Motorcraft', oemPart: 'FP-100-A',
 rows: [
 { brand: 'Motorcraft', part: 'FP-100-A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-100-A+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF12772', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12772+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375925122836?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12772', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Motorcraft <b>FP-100-A</b> — the current service number (2023 Third-Printing manual + 2024 manual). Note: the 2023 First-Printing manual listed FP-99 for the same housing; Ford superseded it to FP-100-A within the model year, so FP-99 is not sold as a separate entry. FRAM CF12772 covers both eras per FRAM\'s own Bronco Sport fitment.'
 },
@@ -55,7 +52,7 @@ title: 'Spark Plugs — 2021–2024 Ford Bronco Sport (1.5L EcoBoost)',
 oemBrand: 'Motorcraft', oemPart: 'SP-550-X',
 rows: [
 { brand: 'Motorcraft', part: 'SP-550-X', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-550-X+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406486987845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 3 (this is a 3-cylinder), gap 0.031 in. The manuals print <b>SP-550 for 2021–2022</b> and <b>SP-550-X for 2023–2024</b> — the -X is Ford\'s current-packaging form of the same plug (ford.com lists SKU SP550X), so order SP-550-X for every year. <b>Differs from the Escape:</b> this car never takes SP-597-X in these years. No NGK row — the 1.5L NGK equivalent rests on conflicting retailer feeds and is held.'
 },
@@ -64,8 +61,8 @@ partId: 'spark-plugs', make: 'Ford', model: 'Bronco Sport', engine: '2.0L EcoBoo
 title: 'Spark Plugs — 2021 Ford Bronco Sport (2.0L EcoBoost)',
 oemBrand: 'Motorcraft', oemPart: 'SP-578',
 rows: [
-{ brand: 'NGK', part: '95927', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '95927 (4-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-578', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -76,10 +73,10 @@ partId: 'spark-plugs', make: 'Ford', model: 'Bronco Sport', engine: '2.0L EcoBoo
 title: 'Spark Plugs — 2022–2024 Ford Bronco Sport (2.0L EcoBoost)',
 oemBrand: 'Motorcraft', oemPart: 'SP-594',
 rows: [
-{ brand: 'NGK', part: '95927', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '95927 (4-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-594+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406781982115?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-594 (6-pack)', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.028–0.031 in. The Bronco Sport 2.0L plug changed EARLIER than the Escape\'s: <b>SP-594 from 2022</b> in this car\'s own manuals, and it never takes the Escape\'s SP-597-X in these years. The NGK 95927 row rests on the plug-level NGK verification for SP-578 plus Ford\'s SP-578 to SP-594 supersession — the same pairing this catalog carries on the 2024 Edge.'

@@ -43,9 +43,8 @@ title: 'Cabin Air Filter — 2020–2025 Ford Escape',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-100-A',
 rows: [
 { brand: 'Motorcraft', part: 'FP-100-A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-100-A+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF12772', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12772+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375925122836?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12772', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Motorcraft <b>FP-100-A</b> is Ford\'s current service number for this filter across 2020–2025, all engines including the Hybrid (Motorcraft fitment data; the 2020 manual prints the earlier number FP-89 for the same housing — a listing under FP-89 can be the same part). FRAM\'s fitment verifies their CF12772 for the 2020–2026 Escape. <b>Warning:</b> the 2013–19 FP-70 does NOT fit this generation.'
 },
@@ -55,9 +54,8 @@ title: 'Cabin Air Filter — 2023–2024 Ford Bronco Sport',
 oemBrand: 'Motorcraft', oemPart: 'FP-100-A',
 rows: [
 { brand: 'Motorcraft', part: 'FP-100-A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-100-A+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CF12772', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12772+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375925122836?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12772', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Motorcraft <b>FP-100-A</b> — the current service number (2023 Third-Printing manual + 2024 manual). Note: the 2023 First-Printing manual listed FP-99 for the same housing; Ford superseded it to FP-100-A within the model year, so FP-99 is not sold as a separate entry. FRAM CF12772 covers both eras per FRAM\'s own Bronco Sport fitment.'
 },

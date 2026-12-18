@@ -248,8 +248,7 @@ partId: 'spark-plugs', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo',
 title: 'Spark Plugs — 2017–2018 Chevrolet Malibu (1.5L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-153',
 rows: [
-{ brand: 'ACDelco', part: '41-153', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-153+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: '41-153', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM', part: '12673527', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12673527+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -260,12 +259,11 @@ partId: 'spark-plugs', make: 'Chevrolet', model: 'Cruze', y0: 2016, y1: 2018,
 title: 'Spark Plugs — 2016–2018 Chevrolet Cruze (1.4L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-153',
 rows: [
-{ brand: 'ACDelco', part: '41-153', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-153+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: '41-153', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM', part: '12673527', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12673527+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '91970 (ILNAR8B7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.024–0.028 in (preset — do not re-gap). GM <b>12673527</b> / ACDelco <b>41-153</b> from the GM Cruze manuals for the 1.4L LE2; NGK\'s application data names the Cruze LE2 (including the 2016 new model) for the 91970 plug. <b>Note:</b> some 2018 cars were factory-fitted with 41-156 — the manual number 41-153 governs here. <b>Trap:</b> 41-122 fits the older Cruze Limited only. <b>2016 warning:</b> the 2016 Cruze Limited (old body, 1.4L LUV / 1.8L) is a DIFFERENT car — it takes the PF2257G cartridge, A3144C air filter and 41-122 plugs; do not use these rows on a Limited.'
 }
@@ -277,7 +275,7 @@ title: 'Oil Filter — 2022–2025 Kia Carnival (3.5L V6)',
 oemBrand: 'Kia (OEM)', oemPart: '26320-3N000',
 rows: [
 { brand: "Premium Guard", part: "PG99676EX", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Premium+Guard+PG99676EX+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/128059823533?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Kia (OEM)", part: "26320-3N000", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26320-3N000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

@@ -93,7 +93,7 @@ rows: [
 { brand: "Toyota (OEM)", part: "90915-YZZN1", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0DVV74BZR?tag=redemptionm06-20" },
 { brand: "WIX", part: "WL10332", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773310?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH4967", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0007D5DZC?tag=redemptionm06-20" }
 ],
@@ -109,9 +109,9 @@ url: "https://www.amazon.com/dp/B01GIK5924?tag=redemptionm06-20" },
 { brand: "FRAM", part: "CA10755", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10755+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "49430", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49430+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/363641470700?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "17801-0P051", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0P051+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407349199137?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-0P051</b> (service MVP number 17801-YZZ11), paired in Toyota\'s Fast Moving Parts Catalog and listed for the 2025–2026 4Runner by FRAM, WIX and Mahle. <b>Exception:</b> TRD Pro and Trailhunter trims use a different high-flow filter that is not yet verified — standard trims only. <b>Trap:</b> the old truck\'s 17801-38051 does not carry over.'
 },
@@ -123,7 +123,7 @@ rows: [
 { brand: "NGK", part: "DILZKAR8E7H", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-A1008", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-A1008+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.027 in (0.7 mm) preset — do not adjust; 40,000-mile interval. Toyota <b>90919-A1008</b> = NGK DILZKAR8E7H, named in the 4Runner owner\'s manual and Toyota\'s Fast Moving Parts Catalog for the T24A engine (both powertrains). There is no DENSO plug for this engine. <b>Red-flag trap:</b> pages listing 90919-01276 at a 0.043 in gap for this truck are quoting the old 2.0L turbo plug and the old V6 gap — wrong on both counts.'
 },

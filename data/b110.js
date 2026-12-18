@@ -51,7 +51,7 @@ url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51334', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51334+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. WIX\'s catalog data for the Sonata 2.4L application lists the OE number 26300-35503 — the direct predecessor of the current <b>26300-35505</b> (the chain runs -35503 / -35504 / -35505). Same filter as the Tucson / Santa Fe in this catalog.'
 },
@@ -65,7 +65,7 @@ url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
 { brand: 'Kia (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51334', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51334+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The Optima\'s 2.4L is the same Theta II G4KJ engine as the Sonata\'s, and WIX catalog data ties this application to the 26300-35503 → <b>26300-35505</b> chain. Same filter as the Sportage in this catalog.'
 },
@@ -79,7 +79,7 @@ url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51334', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51334+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — WIX catalog data ties this application to OE 26300-35504, the direct predecessor of the current <b>26300-35505</b>. The same filter serves most Hyundai/Kia cars in this catalog (Tucson, Sonata, Sportage, Optima).'
 },
@@ -93,7 +93,7 @@ url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
 { brand: 'Kia (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51334', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51334+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — WIX catalog data for the Forte 2.0L notes OE 26300-35504, the direct predecessor of the current <b>26300-35505</b>. Scoped to the 2019+ BD-generation Forte; the 2014–2018 Forte is not covered by this entry.'
 },
@@ -107,7 +107,7 @@ url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51334', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51334+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/406487077225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. WIX\'s catalog data for the Ioniq 1.6L lists the OE number 26300-35503 — the chain runs -35503 / -35504 / current <b>26300-35505</b>. Same filter family as the Tucson / Sonata in this catalog. <b>Warning:</b> the shorter 26300-0250x can (WIX 51358) threads on but is a different, smaller filter — not this car\'s spec. The all-electric Ioniq has no engine oil filter.'
 },
@@ -123,7 +123,7 @@ url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH3593A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3593A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'X4459', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4459+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198820310772?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on — Hyundai <b>26300-35505</b> (supersedes -35504); WIX\'s own application data names the Kona 2.0L for its 51334 cross, and the WIX row leads on price and shipping. <b>Trap:</b> the 1.6L Turbo car\'s parts do not carry to this 2.0L MPI engine. Spark plugs are not listed yet — the candidate NGK number rests on retailer lists only, so plugs are held rather than guessed.'
 },
@@ -139,7 +139,7 @@ url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH3593A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3593A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'X4459', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4459+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/198820310772?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on — Kia <b>26300-35505</b>, verified FOR THE SELTOS by name (not copied from the Kona). WIX row leads on price and shipping. <b>Trap:</b> FRAM lists two numbers against this filter family — PH3593A is the one published here; the 1.6L Turbo car\'s parts do not carry to this 2.0L. Spark plugs held — retailer-tier candidate only.'
 },
@@ -153,7 +153,7 @@ url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
 { brand: 'Hyundai/Kia (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51334XP', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51334XP+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154528172490?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on — Kia <b>26300-35505</b> (supersedes -35504), verified FOR THE SOUL by name: maker catalog data prints this OE number against the 2021 Soul 2.0L and its -35504 predecessor against the 1.6L Turbo, and WIX application data names the 2025 Soul for the same cross. One filter serves BOTH engines. FRAM <b>PH9688</b> leads — a single-filter listing, cheaper and faster for most buyers than the genuine 10-pack. Oil: 2.0L 0W-20, 4.2 qt. <b>Traps:</b> the shorter 26300-02501 / WIX 51358 can is a different, smaller filter, and the Soul never used a cartridge filter — any 26350- number is wrong here.'
 },
@@ -262,7 +262,7 @@ rows: [
 { brand: "ECOGARD", part: "XA11899", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08RGF1H7D?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3251C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3251C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722220077?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3251C</b> (GM 42712666) from the genuine Trailblazer manuals, both engines. The ECOGARD XA11899 listing names this exact GM number and the Trailblazer. <b>Trap:</b> the Blazer and Acadia A3212C does NOT fit this car.'
 },
@@ -274,7 +274,7 @@ rows: [
 { brand: "ECOGARD", part: "XA11899", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08RGF1H7D?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3251C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3251C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722220077?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3251C</b> (GM 42712666) from the genuine Encore GX manuals, both engines, all years. The ECOGARD listing names the Encore GX and this exact GM number. <b>Trap:</b> the original Encore air filter (A3184C) does NOT fit the GX.'
 },
@@ -286,7 +286,7 @@ rows: [
 { brand: "ECOGARD", part: "XA11899", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08RGF1H7D?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3251C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3251C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722220077?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3251C</b> (GM 42712666) from the genuine 2024 Trax manual; the ECOGARD XA11899 listing names the 2024–2026 Trax and this exact GM number. <b>Traps:</b> the old-generation Trax filter (A3184C / GM 95021102) and the Blazer/Acadia A3212C do NOT fit this car.'
 },
@@ -298,7 +298,7 @@ rows: [
 { brand: "ECOGARD", part: "XA11899", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08RGF1H7D?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3251C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3251C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722220077?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3251C</b> (GM 42712666) from the genuine 2024 Envista manual; the ECOGARD XA11899 listing names the Envista and this exact GM number. <b>Trap:</b> mirrored copies of a Tahoe/Suburban manual circulate mislabeled as an Envista manual — its A3244C filter does NOT fit this car.'
 }
@@ -346,7 +346,7 @@ title: 'Spark Plugs — 2019–2020 Chevrolet Express (6.0L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-110',
 rows: [
 { brand: "ACDelco", part: "41-110", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/201250880024?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Iridium plug, ACDelco <b>41-110</b> per the 2020 Chevrolet Express owner\'s manual (GMNA 13882570), read directly — its Maintenance Replacement Parts table. Set of 8. Factory gap 0.037–0.043 in, preset — do not re-gap. <b>Note:</b> the GM box number for this plug differs between the two manuals read (12680072 in the 2019 Savana manual, 12621258 in the 2020 Express manual) — the ACDelco 41-110 number is the same in both, so order by 41-110 and confirm the GM number by VIN if buying the GM box.'
 },
@@ -356,7 +356,7 @@ title: 'Spark Plugs — 2019–2020 GMC Savana (6.0L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-110',
 rows: [
 { brand: "ACDelco", part: "41-110", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/201250880024?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Iridium plug, ACDelco <b>41-110</b> per the 2019 GMC Savana owner\'s manual (GMNA 12146167), read directly — its Maintenance Replacement Parts table. Set of 8. Factory gap 0.037–0.043 in, preset — do not re-gap. <b>Note:</b> the GM box number for this plug differs between the two manuals read (12680072 in the 2019 Savana manual, 12621258 in the 2020 Express manual) — the ACDelco 41-110 number is the same in both, so order by 41-110 and confirm the GM number by VIN if buying the GM box.'
 }

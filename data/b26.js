@@ -17,7 +17,7 @@ title: 'Coolant / Antifreeze — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
 rows: [
 { brand: 'Toyota', part: '00272-SLLC2', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+00272-SLLC2+coolant&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/158112321512?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Zerex', part: '910234', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Zerex+910234+Asian+Vehicle+Red&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Zerex', part: 'Asian Vehicle Red', price: '—', where: 'Amazon', nolisting: true }

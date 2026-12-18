@@ -16,7 +16,7 @@ title: 'Oil Filter — 2020–2023 GMC Acadia (3.6L V6)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'UPF63R',
 rows: [
 { brand: 'ACDelco', part: 'UPF63R (GM 12693541)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+UPF63R+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820376338080?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'GM’s 2020–2023 Acadia manuals list <b>12693541 / ACDelco UPF63R</b> for the 3.6L — a spec change from the PF63E the 2017–2019 trucks use. <b>Do NOT use PF64</b> (the 2.5L filter). No Amazon ASIN verified for UPF63R this pass.'
 },
@@ -27,8 +27,7 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3212C',
 rows: [
 { brand: 'ACDelco', part: 'A3212C', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20' },
-{ brand: 'FRAM', part: 'CA12166', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12166+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA12166', price: '—', where: 'eBay', nolisting: true },
 { brand: 'ACDelco', part: 'A3212C (GM 23321606)', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -44,7 +43,7 @@ url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Every Acadia manual checked lists <b>13508023 / ACDelco CF185</b> — the same cabin filter as the Traverse. CF179C is the old-body Acadia Limited filter — not this one.'
 },
@@ -54,7 +53,7 @@ title: 'Spark Plugs — 2017–2023 GMC Acadia (3.6L V6)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-130',
 rows: [
 { brand: 'ACDelco', part: '41-130 (GM 12646780)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377722322849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.031–0.035 in. GM’s Acadia manuals list <b>12646780 / ACDelco 41-130</b> for the 3.6L LGX. <b>Do NOT use 41-109</b> — that is the Traverse 3.6L plug; the platform-mate takes a different plug here. No NGK/DENSO equivalent is published yet: none was verified in the plug makers’ own catalogs for 41-130 this pass.'
 },
@@ -64,11 +63,11 @@ title: 'Oil Filter — 2024–2026 GMC Acadia (2.5L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
 rows: [
 { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/335152161470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168773306?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/277313222472?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — ACDelco <b>PF66</b>, verified for the 2.5L LK0 Acadia by name in FRAM and WIX maker application lists (Acadia 2024 on). The genuine 2024/2025 manuals carry NO parts table — never cite one. No single GM number is printed: PF66 has carried several, pending a GM EPC confirmation. <b>Traps:</b> PF64 looks the same but threads M22x1.5 vs PF66 1-16 — it does NOT fit; PF63E/UPF63R were the old 3.6L car\'s filters.'
 },
@@ -80,9 +79,9 @@ rows: [
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10192", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10192+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300936982?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box; 22,500-mile interval. The cabin filter did NOT change with the generation — a distributor catalog record names the 2024–2027 Acadia 2.5L for the <b>CF11966 / 24211</b> cross family, and FRAM fitment runs the Acadia through 2026. <b>Honest note:</b> which ACDelco number (CF185 vs the CF184 family) headlines this car is not yet confirmed from a GM catalog, so the verified maker rows carry this entry until that check lands.'
 },

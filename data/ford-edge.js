@@ -31,7 +31,7 @@ title: 'Engine Air Filter — 2019–2024 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912A',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/376248616278?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s manual tables (2019, 2020 and 2024 read directly) list Motorcraft <b>FA-1912A</b> for the 2.0L. No aftermarket number is verified from a maker catalog yet, so only the genuine row is shown. (The 2017–2018 table is still being verified — text us at 360-772-8205 for those years.)'
 },
@@ -51,7 +51,7 @@ title: 'Cabin Air Filter — 2019–2024 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71A',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/358436302170?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s manual tables list Motorcraft <b>FP-71A</b> (Ford DG9Z-19N619-AA) for the 2019+ Edge; 2020+ cars also list the FP-80 odor-control version of the same filter. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -61,9 +61,9 @@ title: 'Spark Plugs — 2015–2016 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-537',
 rows: [
 { brand: 'Motorcraft', part: 'SP-537', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-537+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820214304747?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '95927 (ILTR6S8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+ILTR6S8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.027–0.031 in. Ford\'s 2015–2016 manuals list Motorcraft <b>SP-537</b> for the 2.0L; NGK\'s catalog lists its Laser Iridium ILTR6S8 (stock 95927) for this application. Later Edges take SP-550 / SP-594 — see those entries.'
 },
@@ -73,9 +73,9 @@ title: 'Spark Plugs — 2019–2022 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-550',
 rows: [
 { brand: 'Motorcraft', part: 'SP-550', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-550+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/137808367744?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '95927 (ILTR6S8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+ILTR6S8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium. Ford\'s 2019–2022 manuals list Motorcraft <b>SP-550</b> for the 2.0L (the SP-594 in the 2022 manual belongs to the 2.7L — do not cross them). NGK\'s catalog lists its ILTR6S8 (stock 95927) across the Edge 2.0L years. The 2023–2024 plug changed again — the 2024 entry is separate, and 2023 is still being verified.'
 },
@@ -85,9 +85,9 @@ title: 'Spark Plugs — 2024 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-594',
 rows: [
 { brand: 'Motorcraft', part: 'SP-594', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-594+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406781982115?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '95927 (ILTR6S8)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+ILTR6S8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium. Ford\'s 2024 manual (2.0L table) lists Motorcraft <b>SP-594</b> — the plug changed from the SP-550 of 2019–2022. NGK\'s catalog lists its ILTR6S8 (stock 95927) for the Edge 2.0L including 2024.'
 },

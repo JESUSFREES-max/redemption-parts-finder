@@ -7,9 +7,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364067874529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/256251963759?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Motorcraft <b>FL-910-S</b> (Ford BE8Z-6731-AB), printed for the 2.0L in the 2012, 2017 and 2018 Focus owner\'s-manual Motorcraft tables; 5W-20, 4.5 qt with filter. WIX 51348 and FRAM PH3614 are the maker interchange crosses. The Focus ST and 1.0L EcoBoost share this filter, but their spark plugs differ — see those notes before ordering plugs.'
 },
@@ -19,11 +19,11 @@ title: 'Engine Air Filter — 2012–2018 Ford Focus (2.0L)',
 oemBrand: 'Motorcraft', oemPart: 'FA-1908',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1908', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1908+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/185618622924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11114', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11114+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49017', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49017+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257812032719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cylindrical element (Ford CV6Z-9601-A) — NOT a flat panel; listings showing a flat panel for this car are a different application. Motorcraft <b>FA-1908</b> is printed for the 2.0L in the Focus owner\'s-manual tables, with FRAM CA11114 and WIX 49017 as the verified maker crosses. OEM kept first — no verified option clearly separates on price/shipping.'
 },
@@ -33,11 +33,11 @@ title: 'Cabin Air Filter — 2012–2018 Ford Focus (2.0L)',
 oemBrand: 'Motorcraft', oemPart: 'FP-70',
 rows: [
 { brand: 'Motorcraft', part: 'FP-70', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-70+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/304200827622?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11920', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11920+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24419', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24419+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/353792698615?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Passenger-footwell filter — Motorcraft <b>FP-70</b> (Ford CV6Z-19N619-A) from the Focus owner\'s-manual tables, with FRAM CF11920 and WIX 24419 as the US maker crosses. <b>Trap:</b> FRAM CF11661 / WIX WP2096 are European-market numbers for this housing — do not order them as US listings.'
 },

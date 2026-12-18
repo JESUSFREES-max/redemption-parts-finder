@@ -17,7 +17,7 @@ title: 'Cabin Air Filter — 2018–2020 Ford F-150 (3.3L V6)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
 rows: [
 { brand: 'Motorcraft', part: 'FP-79', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/264066728444?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Ford’s manuals list <b>FP-79</b> as the cabin filter for these F-150 years across engines — the same filter verified for the 5.0L trucks. (2021+ trucks take FP-92 — see the 2.7L EcoBoost entry’s note.)'
 },
@@ -27,7 +27,7 @@ title: 'Cabin Air Filter — 2018–2021 Ford F-150 (3.0L Power Stroke Diesel)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
 rows: [
 { brand: 'Motorcraft', part: 'FP-79', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/264066728444?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'COCOAUTO (Engine + Cabin Filter Kit)', part: 'FP-79', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0D8JLT2YP?tag=redemptionm06-20' }
 ],
@@ -39,11 +39,11 @@ title: 'Cabin Air Filter — 2018–2021 Ford Expedition (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
 rows: [
 { brand: "Motorcraft", part: "FP-79", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/264066728444?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Motorcraft <b>FP-79</b> (Ford FL3Z-19N619-A; Ford now services it as FP-92) is listed in the 2018–2021 Expedition manuals. <b>Important:</b> the 2015–2017 Expedition has NO factory cabin air filter — listings selling one for those years are misapplied F-150 stock.'
 },
@@ -53,11 +53,11 @@ title: 'Cabin Air Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.3
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
 rows: [
 { brand: "Motorcraft", part: "FP-79", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/264066728444?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2020–2022 Super Duty manuals list Motorcraft <b>FP-79</b> for both gas engines. <b>Trap:</b> dealer pages selling FP-92 for this truck are describing the 2023+ Super Duty — the 2020–22 manual says FP-79.'
 },
@@ -67,11 +67,11 @@ title: 'Cabin Air Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.3
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
 rows: [
 { brand: "Motorcraft", part: "FP-79", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/264066728444?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480627735?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/136967774879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2020–2022 Super Duty manuals list Motorcraft <b>FP-79</b> for both gas engines. <b>Trap:</b> dealer pages selling FP-92 for this truck are describing the 2023+ Super Duty — the 2020–22 manual says FP-79.'
 },
@@ -120,7 +120,7 @@ title: 'Engine Air Filter — 2019–2020 Hyundai Santa Fe (2.4L and 2.0L Turbo)
 oemBrand: 'Hyundai (OEM)', oemPart: '28113-A9100',
 rows: [
 { brand: 'Hyundai (OEM)', part: '28113-A9100', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-A9100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/187332924633?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11943', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: 'WA10271', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/155437793821?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
@@ -135,7 +135,7 @@ rows: [
 { brand: 'EPAuto', part: 'GP943 (28113-A9100)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07MLHNLZ5?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '28113-A9100', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-A9100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/187332924633?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11943', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: 'WA10271', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/155437793821?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }

@@ -7,9 +7,9 @@ rows: [
 { brand: 'FRAM', part: 'CA11259', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00J5ZL42O?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE07-13-3A0A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE07-13-3A0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/190841967501?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49247', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49247+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/354427189074?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. One element serves the whole 2017–2022 non-turbo 2.5L run (FRAM\'s catalog scopes CA11259 to the CX-5 2.5L through 2022). The 2.5L Turbo takes a different element.'
 },
@@ -21,9 +21,9 @@ rows: [
 { brand: 'FRAM', part: 'CA11259', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00J5ZL42O?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE07-13-3A0A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE07-13-3A0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/190841967501?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49247', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49247+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/354427189074?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Mazda <b>PE07-13-3A0A</b>; FRAM\'s own application data lists the CA11259 for the Mazda3 2.0L (2012–2018) and 2.5L (2014–2018) — the same filter this catalog verifies for the CX-5.'
 },
@@ -35,7 +35,7 @@ rows: [
 { brand: 'FRAM', part: 'CA11259', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00J5ZL42O?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE07-13-3A0A', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE07-13-3A0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/190841967501?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MAHLE', part: 'LX 4143', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=MAHLE+LX+4143+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
@@ -62,7 +62,7 @@ title: 'Engine Air Filter — 2019–2020 Chevrolet Express (4.3L V6)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
 rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -74,7 +74,7 @@ title: 'Engine Air Filter — 2019–2020 GMC Savana (4.3L V6)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
 rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -86,11 +86,11 @@ title: 'Engine Air Filter — 2021–2022 Chevrolet Express (4.3L V6)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
 rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The 2022 Express owner’s manual, read directly, lists GM <b>84065602</b> / ACDelco <b>A3228C</b> for the 4.3L V6 (2021 corroborated — the 2021 manuals’ separate eight-screw 4.3L airbox procedure matches this split). <b>Trap:</b> the 6.6L V8 takes A3221C in these years — a different element in a different housing.'
 },
@@ -100,11 +100,11 @@ title: 'Engine Air Filter — 2023–2024 Chevrolet Express (4.3L V6 / 6.6L V8)'
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
 rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84612001", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84612001+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'One element for BOTH engines — the 2023 and 2024 Express owner’s manuals, read directly, print a single air-filter row: GM <b>84612001</b> / ACDelco <b>A3228C</b>, and the 2023 manual’s single six-screw procedure for both engines confirms the housings unified. <b>Trap:</b> do not back-apply this row to 2021–2022, when the 6.6L took A3221C.'
 },
@@ -114,11 +114,11 @@ title: 'Engine Air Filter — 2021–2022 GMC Savana (4.3L V6)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
 rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The 2022 Savana owner’s manual, read directly, lists GM <b>84065602</b> / ACDelco <b>A3228C</b> for the 4.3L V6 (2021 corroborated — the 2021 manuals’ separate eight-screw 4.3L airbox procedure matches this split). <b>Trap:</b> the 6.6L V8 takes A3221C in these years — a different element in a different housing.'
 },
@@ -128,11 +128,11 @@ title: 'Engine Air Filter — 2023–2024 GMC Savana (4.3L V6 / 6.6L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
 rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84612001", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84612001+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'One element for BOTH engines — the 2023 and 2024 Savana owner’s manuals, read directly, print a single air-filter row: GM <b>84612001</b> / ACDelco <b>A3228C</b>, and the 2023 manual’s single six-screw procedure for both engines confirms the housings unified. <b>Trap:</b> do not back-apply this row to 2021–2022, when the 6.6L took A3221C.'
 }

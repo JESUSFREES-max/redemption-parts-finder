@@ -17,7 +17,7 @@ title: 'Spark Plugs — 2018–2020 Ford Fusion (2.5L)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-530',
 rows: [
 { brand: 'Motorcraft', part: 'SP-530', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-530+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/407351963189?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-530', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B009TKP5AW?tag=redemptionm06-20' }
 ],
@@ -31,7 +31,7 @@ rows: [
 { brand: 'Motorcraft', part: 'SP-530', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B009TKP5AW?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'SP-530', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-530+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407351963189?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.049–0.053 in. — the Hybrid plug gap is much wider than the EcoBoost\'s; do not cross them. The Maverick manuals print <b>SP-530</b> for the Hybrid (SP-530-X is ford.com\'s current-packaging form of the same plug). No NGK row: the NGK equivalent rests on a same-engine Escape Hybrid feed, not a Maverick-by-name read, and is held at this catalog\'s standard.'
 }
@@ -45,9 +45,9 @@ rows: [
 { brand: 'ECOGARD', part: 'S11830', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '26350-2M000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800907510409?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10473', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Hyundai <b>26350-2M000</b>, verified for the Sonata 1.6T in Hyundai dealer data and maker catalogs (ECOGARD S11830 article names the Sonata; WIX WL10473 names Sonata 2020–23 1.6L). ECOGARD Amazon row first. Drain the cap plug first (it locks into the element with a twist, plus a cotter pin). <b>Warning:</b> the 2.5L cartridge 26350-2S000 is a different element — never substitute.'
 },
@@ -57,11 +57,11 @@ title: 'Oil Filter — 2021–2024 Kia K5 (1.6L Turbo)',
 oemBrand: 'Kia (OEM)', oemPart: '26350-2M000',
 rows: [
 { brand: 'Kia (OEM)', part: '26350-2M000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/285276021502?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'S11830', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+S11830+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/158335182342?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10473', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Kia <b>26350-2M000</b>, verified FOR THE K5 by name in WIX\'s WL10473 cross naming K5 2021–24 1.6L (ECOGARD S11830 is the maker equivalent). Drain the cap plug first (twist-lock + cotter pin design). <b>Warning:</b> the 2.5T cartridge 26350-2S000 is a different element — never substitute.'
 },
@@ -73,11 +73,11 @@ rows: [
 { brand: 'ECOGARD', part: 'S11830', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '26350-2M000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800907510409?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10473', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12782', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH12782+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920083614097?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit (element + O-ring + drain plug) — Hyundai <b>26350-2M000</b>. ECOGARD\'s own article names the Venue for its S11830 cross of this number, and WIX application data names the Venue 1.6L for WL10473 in every year 2020–2025. ECOGARD leads on price and shipping — the same first pick as this cartridge\'s Sonata/K5 entries. Install note: drain the housing cap first (the cap plug twists 90° to lock and is cotter-pinned). Oil: 0W-20, 4.02 qt. <b>Major trap:</b> the spin-on 26300-35505 does NOT fit — the Venue has no spin-on filter at all; 26350-2S000 (2.5L cars) is a different element.'
 },
@@ -89,11 +89,11 @@ rows: [
 { brand: 'ECOGARD', part: 'S11830', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '26350-2M000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800907510409?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10473', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12782', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH12782+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920083614097?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit (element + O-ring + drain plug) — Hyundai <b>26350-2M000</b>. ECOGARD\'s own article and coverage data name the Accent 1.6L (2020–2022) for its S11830 cross of this number, and WIX application data names the Accent for WL10473 in all three years. ECOGARD leads on price and shipping — the same first pick as this cartridge\'s Venue/Sonata/K5 entries. Install note: drain the housing cap first (the cap plug twists 90° to lock and is cotter-pinned). Oil: 0W-20. <b>Traps:</b> the spin-on 26300-35505 does NOT fit the Smartstream Accent (it fits the older Gamma cars) despite pages claiming it; the pre-2020 Accent is a different engine. Air filter, cabin filter and spark plugs for this car are not published yet — the air candidate is not maker-confirmed, the cabin has two conflicting filter families in circulation, and no primary source names its plug, so all three are held rather than guessed.'
 },
@@ -105,9 +105,9 @@ rows: [
 { brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
 { brand: "Kia (OEM)", part: "26350-2M000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/285276021502?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10473", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Kia <b>26350-2M000</b>; WIX\'s WL10473 fitment table names the 2025 and 2026 K4 GT-Line Turbo 1.6L directly. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. Oil: 0W-20, 5.1 qt. <b>Trap:</b> the 2.0L\'s 26350-2J001 cartridge does NOT fit this engine, and vice versa.'
 },
@@ -119,9 +119,9 @@ rows: [
 { brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
 { brand: "Hyundai (OEM)", part: "26350-2M000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800907510409?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10473", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Hyundai <b>26350-2M000</b>; WIX\'s WL10473 application data names the Tucson Hybrid/PHEV year by year, 2022–2025. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine.'
 },
@@ -133,9 +133,9 @@ rows: [
 { brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
 { brand: "Hyundai/Kia (OEM)", part: "26350-2M000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800907510409?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10473", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Hyundai <b>26350-2M000</b>; WIX\'s WL10473 application data names the Santa Fe Hybrid year by year for 2024 and 2025 (Hybrid SEL / Limited / Calligraphy). ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine.'
 },
@@ -147,9 +147,9 @@ rows: [
 { brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
 { brand: "Hyundai/Kia (OEM)", part: "26350-2M000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/800907510409?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10473", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145873070879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE service kit — Kia <b>26350-2M000</b> for the facelift Sorento Hybrid and Plug-In Hybrid; WIX\'s WL10473 application data names the Sorento 1.6L Hybrid/PHEV year by year for 2024 and 2025. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine.'
 },

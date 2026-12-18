@@ -122,7 +122,7 @@ title: 'Rear Brake Pads — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '04466-47101',
 rows: [
 { brand: 'Akebono', part: 'ACT1354', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Akebono+ACT1354+brake+pads&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/355909365466?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: '04466-47101', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04466-47101+brake+pads&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Akebono', part: 'ACT1354', price: 'See today\'s price', where: 'Amazon',
@@ -156,7 +156,7 @@ title: 'Hybrid Battery Cooling Fan — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: 'G9230-76010',
 rows: [
 { brand: 'Toyota', part: 'G9230-76010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+G9230-76010+battery+fan&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/285860437295?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: 'G9230-76010', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'The fan that cools the hybrid battery, mounted behind the rear seat. Toyota\'s current number is <b>G9230-76010</b> (supersedes G9230-47020 and G9230-47070) for the non-Plug-In cars. A failing fan logs code <b>P0A82</b> and lets the battery overheat. <b>Do not confuse it with the cabin HVAC blower motor</b> — a different part that some listings dress up as this fan. No verified Amazon listing for the genuine fan exists, so that slot shows No Listing Yet. <b>Amazon re-check 2026-12-14:</b> hunted again via the proven route (web-search ASIN discovery, CamelCamelCamel, mirror catalogs) — still no genuine listing; this grey slot is verified, not unsearched.'
@@ -167,7 +167,7 @@ title: 'Hybrid Battery Fan Filter — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: 'G92DH-47010',
 rows: [
 { brand: 'Toyota', part: 'G92DH-47010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+G92DH-47010+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/255189624645?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: 'G92DH-47010', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: '<b>Two designs — check which one your car has before ordering; they are different parts, not interchangeable.</b> Prius cars built <b>without</b> a factory intake filter (2004–2013 per Toyota T-SB-0062-20 — most 2010–2012 cars included) take the clip-on intake screen <b>G92DH-47010</b> (Filter, HV Battery Intake, No. 1): Toyota bulletin T-SB-0013-14 Rev2 installs it on 2013–2015 P0A80 cars built <b>before</b> that bulletin’s production-change VIN break. Cars built <b>with</b> a factory internal filter (2014–2015, and T-SB-0013-14 cars on or after the VIN break) service that filter with <b>G92DH-47060</b> (T-SB-0062-20, Table 2). Look first: no filter fitted at the intake vent beside the rear seat → G92DH-47010; a fitted internal filter → G92DH-47060. Clean with a <b>vacuum only — never water</b>; inspect every 5,000 miles and clean every 20,000 (T-SB-0062-20). A clogged or missing filter starves the battery of cooling air and is the cheap first check on a P0A80/P0A82 car. <b>Amazon re-check 2026-12-14:</b> hunted again via the proven route (web-search ASIN discovery, CamelCamelCamel, mirror catalogs) — still no genuine listing; this grey slot is verified, not unsearched.'
@@ -178,7 +178,7 @@ title: 'Coolant / Antifreeze — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
 rows: [
 { brand: 'Toyota', part: '00272-SLLC2', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+00272-SLLC2+coolant&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/158112321512?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Zerex', part: '910234', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Zerex+910234+Asian+Vehicle+Red&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Zerex', part: 'Asian Vehicle Red', price: '—', where: 'Amazon', nolisting: true }
@@ -191,9 +191,9 @@ title: 'Transmission Fluid (ATF WS) — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
 rows: [
 { brand: 'AISIN', part: 'ATF-0WS', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=AISIN+ATF-0WS&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/376409414404?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: '00289-ATFWS', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+00289-ATFWS+ATF+WS&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/278235879736?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'AISIN', part: 'ATF-0WS', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'The P410 hybrid transaxle takes <b>Toyota ATF WS only</b> (00289-ATFWS) — about 3.6–4.0 qt on a drain-and-fill. First pick is <b>AISIN ATF-0WS</b>, AISIN\'s own WS fluid (AISIN builds the transaxle). The fluid electrically insulates the motor windings inside the case — conventional ATF must never be substituted.'
@@ -204,7 +204,7 @@ title: 'Brake Fluid — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
 rows: [
 { brand: 'Toyota', part: '00475-1BF03', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+00475-1BF03+brake+fluid&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/257313151368?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' }
 ],
@@ -230,7 +230,7 @@ rows: [
 { brand: 'Sylvania', part: 'H11', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Sylvania+H11+headlight+bulb&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Sylvania', part: '9005', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Sylvania+9005+headlight+bulb&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/327490571616?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Sylvania', part: 'H11', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'From the owner\'s manual bulb table: halogen <b>low beam H11</b> (55W), <b>high beam 9005 / HB3</b> (60W). Cars with the optional <b>LED low beams</b> have no replaceable low-beam bulb — it is an integrated LED assembly — but their high beam is still a 9005. Check which headlights your car has before ordering.'

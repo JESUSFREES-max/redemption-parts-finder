@@ -38,9 +38,9 @@ rows: [
 { brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
 { brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355123?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57502', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57502+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077229?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH10575', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/407351619008?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -54,7 +54,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-500-S', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FL-500-S', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820427355123?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The Ford Mustang manuals list Motorcraft <b>FL-500-S</b> for the 5.0L V8 in every manual checked (2015, 2017, 2018, 2019, 2020, 2022, 2023) — this number never changed. The 2015–2017 3.7L V6 takes this same FL-500-S. First pick is the genuine Motorcraft filter on Amazon. The 2.3L EcoBoost takes FL-910-S.'
 },
@@ -66,9 +66,9 @@ rows: [
 { brand: "Motorcraft", part: "FL-500-S", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "FL-500-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355123?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57502", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57502+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077229?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/407351619008?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -82,9 +82,9 @@ rows: [
 { brand: "Motorcraft", part: "FL-500-S", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "FL-500-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355123?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57502", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57502+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077229?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/407351619008?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -98,9 +98,9 @@ rows: [
 { brand: 'Motorcraft', part: 'FL-500S', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
 { brand: "Motorcraft", part: "FL-500S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820427355123?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57502", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57502+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077229?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/407351619008?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -295,7 +295,7 @@ title: 'Cabin Air Filter — 2015–2020 GMC Yukon (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF188',
 rows: [
 { brand: 'ACDelco', part: 'CF188', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF188+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157680005220?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM (OEM)', part: '22808781', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22808781+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM (OEM)', part: '23281440', price: 'See today\'s price', where: 'eBay',
@@ -309,7 +309,7 @@ title: 'Cabin Air Filter — 2015–2020 Chevrolet Suburban (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF188',
 rows: [
 { brand: "ACDelco", part: "CF188", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF188+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157680005220?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "23281440", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+23281440+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -321,7 +321,7 @@ title: 'Cabin Air Filter — 2015–2020 GMC Yukon XL (5.3L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF188',
 rows: [
 { brand: 'ACDelco', part: 'CF188', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF188+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/157680005220?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM (OEM)', part: '22808781', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22808781+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM (OEM)', part: '23281440', price: 'See today\'s price', where: 'eBay',

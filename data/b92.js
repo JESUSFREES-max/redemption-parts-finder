@@ -7,7 +7,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 8009 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B012730PP2?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '03H-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+03H+115+562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/324192817648?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>03H 115 562</b>, listed for the 3.6L in Volkswagen of America\'s Atlas charts for 2018, 2019, 2020 and 2021. MANN HU 8009 z is the maker-verified equivalent and first pick. <b>Warnings:</b> \'03H 115 562 B\' does not exist in any VW source; the 2.0T Atlas takes a different filter (06K 115 562 family). Scoped 2018–2021 — the 2022–2023 charts were not verified, so those years are not claimed here.'
 },
@@ -19,7 +19,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 8009 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B012730PP2?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '03H-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+03H+115+562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/324192817648?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>03H 115 562</b>. Volkswagen\'s own ServiceXpress charts are titled \'Atlas / Atlas Cross Sport\' for 2020 and 2021 and list this number for the 3.6L — verified FOR THE CROSS SPORT BY NAME, not assumed from the Atlas. MANN HU 8009 z first pick (same verified row as the Atlas entry).'
 }
@@ -30,8 +30,7 @@ partId: 'spark-plugs', make: 'Chevrolet', model: 'Trax', engine: '1.4L Turbo (LE
 title: 'Spark Plugs — 2019 Chevrolet Trax (1.4L Turbo LE2)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-153 (GM 12673527)',
 rows: [
-{ brand: 'ACDelco (OEM)', part: '41-153', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-153+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'ACDelco (OEM)', part: '41-153', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-153</b> (GM 12673527) from the genuine 2019 Trax manual for the LE2 engine. OEM row only — no NGK or DENSO number was verified for the Trax LE2 (the Cruze LE2 cross must not be copied without a Trax source). <b>Note:</b> the 2020 LE2 plug is not published yet — the 2020 manual omits the LE2 row, and the number changes to 41-156 by the 2021 manual.'
 },
@@ -41,9 +40,8 @@ title: 'Spark Plugs — 2017–2018 Buick Encore (1.4L Turbo LE2)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-153 (GM 12673527)',
 rows: [
 { brand: 'NGK', part: '91970 (ILNAR8B7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'ACDelco (OEM)', part: '41-153', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-153+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco (OEM)', part: '41-153', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-153</b> (GM 12673527) from the genuine 2017 and 2018 Encore manuals for the LE2 engine. NGK\'s ILNAR8B7G / 91970 is the maker cross. <b>Traps:</b> 2016 LE2 cars take 41-123 and 2019 takes 41-157 — the LE2 plug number changes by year; the LUV engine\'s 41-121 is a different 14 mm plug.'
 },
@@ -52,8 +50,7 @@ partId: 'spark-plugs', make: 'GMC', model: 'Terrain', engine: '1.5L Turbo', y0: 
 title: 'Spark Plugs — 2018–2019 GMC Terrain (1.5L Turbo)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-153 (GM 12673527)',
 rows: [
-{ brand: 'ACDelco (OEM)', part: '41-153', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-153+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'ACDelco (OEM)', part: '41-153', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-153</b> (GM 12673527) from the genuine Terrain manuals for the 1.5L. OEM row only — no maker cross was verified for this plug by name. <b>Traps:</b> 2020–2024 1.5L cars take 41-156, and the 2.0L takes 41-125 with a wider gap.'
 }

@@ -5,7 +5,7 @@ title: 'Spark Plugs — 2015–2022 Chevrolet Colorado (2.5L L4)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-115',
 rows: [
 { brand: 'ACDelco', part: '41-115 (GM 12627160)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-115+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928010?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.037–0.043 in. GM’s Colorado manuals list <b>12627160 / ACDelco 41-115</b> for the 2.5L in every year checked (2015, 2019, 2022). <b>Do NOT use 41-109 or 41-130</b> — those are the 3.6L plugs.'
 },
@@ -15,7 +15,7 @@ title: 'Spark Plugs — 2015–2022 GMC Canyon (2.5L L4)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-115',
 rows: [
 { brand: 'ACDelco', part: '41-115 (GM 12627160)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-115+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/145827928010?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.037–0.043 in. GM’s 2017 Canyon manual lists <b>12627160 / ACDelco 41-115</b> for the 2.5L, and GM’s Colorado manuals confirm the same number across the generation. <b>Do NOT use 41-109 or 41-130</b> — those are the 3.6L plugs.'
 },

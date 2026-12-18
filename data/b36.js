@@ -43,7 +43,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-5J6-A10+air+filter&mkcid=
 { brand: 'FRAM', part: 'CA12061', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12061+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10339', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10339+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377170222177?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Rigid panel filter — unclip the airbox lid and swap it, no tools. Honda\'s Ridgeline documentation names <b>17220-5J6-A10</b>, the same element this site lists for the Pilot and Odyssey.'
 },
@@ -59,7 +59,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-5J6-A10+air+filter&mkcid=
 { brand: 'FRAM', part: 'CA12061', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12061+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10339', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10339+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377170222177?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Rigid panel filter — Honda <b>17220-5J6-A10</b>, verified for the Passport by name in Honda manual data and ECOGARD\'s own application list. ECOGARD Amazon row is first pick (verified filter, faster shipping). <b>Warning:</b> FRAM CA11876 shows up in cross lists for this car but was rejected in this catalog\'s Ridgeline research — no row for it. The 2026 Passport takes the different 17220-61A-A00.'
 },
@@ -71,11 +71,11 @@ rows: [
 { brand: 'ECOGARD', part: 'XA10486', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01LWM3AMJ?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '17220-5J6-A10', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-5J6-A10+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/292897310828?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12061', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12061+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10339', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10339+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/377170222177?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Acura <b>17220-5J6-A10</b>, verified FOR THE MDX by name in ECOGARD\'s maker listing (2016–2020 MDX 3.5L, replaces this Honda number). ECOGARD Amazon row first. <b>Split:</b> 2014–2015 MDX takes the earlier 17220-5J6-A00 element — see that entry; check the number on the old element on 2016 cars.'
 },

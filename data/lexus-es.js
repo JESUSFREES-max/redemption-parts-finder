@@ -7,7 +7,7 @@ rows: [
 { brand: 'Lexus (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00A1X8J6S?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57047', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57047+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -25,7 +25,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+17801-F0050+air+filter&mkcid=1&
 { brand: 'FRAM', part: 'CA12377', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12377+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10859', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10859+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/375480624669?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Lexus service number <b>17801-F0050</b> (production 17801-25020), named for the ES 350 in ECOGARD\'s own listing, which leads here as the cheaper, faster verified option. <b>Traps:</b> 17801-0P051 / FRAM CA10755 is the RX 350 and older-ES element — it does NOT fit this car — and 17801-F0020 is the ES 300h hybrid element.'
 },
@@ -37,7 +37,7 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Lexus (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+87139-0E040+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407354076563?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. This car\'s production element is Lexus <b>87139-58010</b>; the headline 87139-0E040 is the paired Toyota service number the maker crosses (FRAM CF12157 / WIX WP10320 family) verify for it — the same caveat this catalog prints on the RX 350 cabin entry. FRAM\'s own fit list names the ES 350 2019–2025 for CF12157, and its Amazon row leads. <b>Trap:</b> 87139-07020 / CF10285 is the previous generation.'
 },
@@ -48,8 +48,8 @@ oemBrand: 'Lexus (OEM)', oemPart: '90919-01263',
 rows: [
 { brand: 'DENSO', part: '3491 (FK20HBR8)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00NPZS6RQ?tag=redemptionm06-20' },
-{ brand: 'Lexus (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01263+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Lexus (OEM)', part: '90919-01263 (set of 6)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/324490969512?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3491 (FK20HBR8) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3491' }
 ],

@@ -7,9 +7,9 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68079744AD', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00B0ZZ3Q0?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57526', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57526+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300928603?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH10955', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10955+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407254930296?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Top-mount cartridge element. FCA TSB 09-003-13 names the Grand Caravan (RT) in its models list and charts <b>68079744AC</b> (current suffix <b>68079744AD</b>, MO-744) for 2011–2013, with WIX 57526 and FRAM CH10955 as the maker crosses. <b>Warning:</b> the 2014+ cartridge (68191349AC) is a DIFFERENT design — FCA says the two are not interchangeable and the wrong one can cause permanent engine damage. Oil: 5W-30 for 2011–2012.'
 },
@@ -21,9 +21,9 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11665', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11665+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920083614148?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Top-mount cartridge element. FCA TSB 09-003-13 charts <b>68191349AA</b> (current suffix <b>68191349AC</b>, MO-349) for 2014 and later Grand Caravans, and WIX\'s own WL10010 bulletin names the 2014 Grand Caravan 3.6L by name; FRAM CH11665 is the verified cross. <b>Warning:</b> the 2011–2013 cartridge (68079744AD) is a DIFFERENT design — not interchangeable, and FCA warns the wrong filter can cause permanent engine damage. Oil: 5W-20 MS-6395, 6 qt with filter.'
 },
@@ -35,9 +35,9 @@ rows: [
 { brand: 'Mopar (OEM)', part: '04861737AA', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+04861737AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49737', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49737+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198520163335?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11050', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11050+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/198708771924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11050', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00BNX89QA?tag=redemptionm06-20' }
 ],
@@ -53,7 +53,7 @@ url: 'https://www.amazon.com/dp/B00A0GIJHA?tag=redemptionm06-20' },
 { brand: 'Mopar (OEM)', part: '68127809AA', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68127809AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24479', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24479+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/154728918806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The current Mopar number is <b>68127809AA</b> (superseding 68042866AA/AB), verified for the Grand Caravan by name; FRAM CF10743 leads as the cheaper, faster verified option and WIX 24479 crosses the same element. <b>Check first:</b> some Grand Caravans were built WITHOUT a cabin filter — look behind the glove box before you buy. <b>Trap:</b> 05058693AA is the Journey/Compass cabin filter, NOT this van\'s.'
 },
@@ -65,9 +65,9 @@ rows: [
 { brand: 'NGK', part: '9723 (SILZKR7B11)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00JH5GLTS?tag=redemptionm06-20' },
 { brand: 'Champion', part: '9407 (RER8ZWYCB4)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9407+RER8ZWYCB4+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168462314?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: 'SP149125AE', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP149125AE+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/133438797236?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.043 in. (1.1 mm), 100,000-mile interval. The Grand Caravan owner\'s manual specifies the plug by its Champion type <b>RER8ZWYCB4</b> — that is the plug inside Mopar <b>SP149125AE</b> — and Champion/NGK application data covers the van for all of 2011–2020. <b>Trap:</b> SP225755AB / NGK 7751 is the 2016+ truck/SUV (PUG engine) plug — this van kept the earlier engine and plug for its whole run; do NOT use it here.'
 },

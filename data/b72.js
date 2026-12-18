@@ -17,11 +17,11 @@ title: 'Cabin Air Filter — 2012–2018 Ford Focus (2.0L)',
 oemBrand: 'Motorcraft', oemPart: 'FP-70',
 rows: [
 { brand: 'Motorcraft', part: 'FP-70', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-70+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/304200827622?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11920', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11920+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24419', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24419+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/353792698615?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Passenger-footwell filter — Motorcraft <b>FP-70</b> (Ford CV6Z-19N619-A) from the Focus owner\'s-manual tables, with FRAM CF11920 and WIX 24419 as the US maker crosses. <b>Trap:</b> FRAM CF11661 / WIX WP2096 are European-market numbers for this housing — do not order them as US listings.'
 }
@@ -71,11 +71,11 @@ title: 'Oil Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.3L V8 G
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-820-S',
 rows: [
 { brand: "Motorcraft", part: "FL-820-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-820-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358793422350?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "51372", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51372+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077256?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH2", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH2+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287655071991?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Every Super Duty owner\'s manual Motorcraft table read (2020, 2021, 2022) lists <b>FL-820-S</b> for BOTH gas V8s (6.2L and 7.3L); WIX 51372 and FRAM PH2 are the maker crosses from WIX\'s interchange catalog. <b>Traps:</b> the F-150\'s FL-500-S does NOT fit, and the 6.7L diesel\'s FL-2051-S is a different filter.'
 },
@@ -85,11 +85,11 @@ title: 'Oil Filter — 2023–2025 Ford F-250/F-350 Super Duty (6.8L & 7.3L V8 G
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-820-S',
 rows: [
 { brand: "Motorcraft", part: "FL-820-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-820-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358793422350?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "51372", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51372+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077256?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH2", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH2+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287655071991?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The 2023, 2024 and 2025 Super Duty manuals list <b>FL-820-S</b> for BOTH gas V8s (the new 6.8L and the 7.3L) — unchanged from 2020–2022; WIX 51372 and FRAM PH2 are the maker crosses. <b>Traps:</b> the F-150\'s FL-500-S does NOT fit, and the 6.7L diesel takes FL-2124-S — see the diesel entry.'
 },
@@ -99,11 +99,11 @@ title: 'Oil Filter — 2023–2025 Ford F-350 Super Duty (6.8L & 7.3L V8 Gas)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-820-S',
 rows: [
 { brand: "Motorcraft", part: "FL-820-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-820-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358793422350?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "51372", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51372+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077256?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH2", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH2+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287655071991?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The 2023, 2024 and 2025 Super Duty manuals list <b>FL-820-S</b> for BOTH gas V8s (the new 6.8L and the 7.3L) — unchanged from 2020–2022; WIX 51372 and FRAM PH2 are the maker crosses. <b>Traps:</b> the F-150\'s FL-500-S does NOT fit, and the 6.7L diesel takes FL-2124-S — see the diesel entry.'
 },
@@ -113,11 +113,11 @@ title: 'Oil Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.3L V8 G
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-820-S',
 rows: [
 { brand: "Motorcraft", part: "FL-820-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-820-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358793422350?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "51372", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51372+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077256?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH2", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH2+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287655071991?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Every Super Duty owner\'s manual Motorcraft table read (2020, 2021, 2022) lists <b>FL-820-S</b> for BOTH gas V8s (6.2L and 7.3L); WIX 51372 and FRAM PH2 are the maker crosses from WIX\'s interchange catalog. <b>Traps:</b> the F-150\'s FL-500-S does NOT fit, and the 6.7L diesel\'s FL-2051-S is a different filter.'
 },
@@ -127,11 +127,11 @@ title: 'Oil Filter — 2023–2025 Ford F-450 Super Duty (7.3L V8 Gas, Chassis C
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-820-S',
 rows: [
 { brand: "Motorcraft", part: "FL-820-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-820-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358793422350?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "51372", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51372+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077256?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH2", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH2+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287655071991?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-450 in its own pages and its Motorcraft tables are keyed by engine with no F-450 exception, so these are the F-450\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. <b>CHASSIS CAB ONLY:</b> the F-450 PICKUP is diesel-only from the factory (Ford\'s Super Duty Pickup Order Guide) — a gas F-450 is a chassis cab with the 7.3L. The 6.8L was never offered on any F-450. <b>Trap:</b> the 6.7L diesel takes FL-2124-S — see the diesel entry.'
 },
@@ -141,11 +141,11 @@ title: 'Oil Filter — 2023–2025 Ford F-550 Super Duty (7.3L V8 Gas, Chassis C
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-820-S',
 rows: [
 { brand: "Motorcraft", part: "FL-820-S", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-820-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/358793422350?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "51372", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51372+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/406487077256?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "PH2", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH2+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/287655071991?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-550 in its own pages and its Motorcraft tables are keyed by engine with no F-550 exception, so these are the F-550\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. <b>CHASSIS CAB ONLY:</b> the F-550 is sold ONLY as a chassis cab — no pickup version exists — with the 7.3L gas V8 standard or the 6.7L diesel (chassis-cab rating, not the pickup High Output). The 6.8L was never offered on any F-550. <b>Trap:</b> the 6.7L diesel takes FL-2124-S — see the diesel entry.'
 },

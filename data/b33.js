@@ -5,9 +5,9 @@ title: 'Transmission Fluid (ATF WS) — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
 rows: [
 { brand: 'AISIN', part: 'ATF-0WS', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=AISIN+ATF-0WS&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/376409414404?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: '00289-ATFWS', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+00289-ATFWS+ATF+WS&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/278235879736?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'AISIN', part: 'ATF-0WS', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'The P410 hybrid transaxle takes <b>Toyota ATF WS only</b> (00289-ATFWS) — about 3.6–4.0 qt on a drain-and-fill. First pick is <b>AISIN ATF-0WS</b>, AISIN\'s own WS fluid (AISIN builds the transaxle). The fluid electrically insulates the motor windings inside the case — conventional ATF must never be substituted.'

@@ -63,9 +63,9 @@ title: 'Spark Plugs — 2017–2024 Nissan Titan (5.6L V8)',
 oemBrand: 'Nissan (OEM)', oemPart: '22401-1LA1C',
 rows: [
 { brand: 'NGK', part: 'DILKAR7B11', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILKAR7B11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364066642178?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '22401-1LA1C', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+22401-1LA1C+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/820422712666?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.043 in (1.1 mm). Nissan’s Titan manuals specify the NGK <b>DILKAR7B11</b> for the 5.6L VK56VD — the plug Nissan sells as <b>22401-1LA1C</b> (cross-verified on the same engine in the QX80). The Titan XD diesel has no spark plugs.'
 },
@@ -75,11 +75,11 @@ title: 'Spark Plugs — 2017–2024 Nissan Armada (5.6L V8)',
 oemBrand: 'Nissan (OEM)', oemPart: '22401-1LA1C',
 rows: [
 { brand: 'NGK', part: '1406 (DILKAR7B11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILKAR7B11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/364066642178?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan (OEM)', part: '22401-1LA1C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+22401-1LA1C+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/820422712666?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3442 (FXE22HR11)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/307210841811?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3442 (FXE22HR11) (each — spark plug sold individually; buy 8 for the V8 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3442' }
 ],
@@ -103,9 +103,8 @@ title: 'Engine Air Filter — 2020–2024 Mazda CX-30 (2.5L Non-Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PAH9-13-3A0A',
 rows: [
 { brand: 'Mazda (OEM)', part: 'PAH9-13-3A0A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PAH9-13-3A0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'FRAM', part: 'CA12668', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12668+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/204207731879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA12668', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Panel filter — Mazda <b>PAH9-13-3A0A</b> (also listed as <b>PAJ8-13-3A0A</b> for this car). FRAM Group\'s own catalog bulletin names the CX-30 for its CA12668 cross of this number. <b>Trap:</b> PE07-13-3A0A / FRAM CA11259 is the older Mazda3/CX-5 element and does NOT fit. No WIX row: WIX numbers conflict (WA9950 vs WA11107) and are held until a WIX lookup settles it.'
 },
@@ -115,7 +114,7 @@ title: 'Engine Air Filter — 2023–2024 Mazda CX-50 (2.5L Non-Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PAH9-13-3A0A',
 rows: [
 { brand: 'Mazda (OEM)', part: 'PAH9-13-3A0A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PAH9-13-3A0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/204207731879?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Mazda <b>PAH9-13-3A0A</b> (also listed as <b>PAJ8-13-3A0A</b> for this car), named for the CX-50 in CX-50-specific listings. OEM kept first and shown alone: the FRAM CA12668 bulletin names the CX-30, not the CX-50, and the WIX numbers conflict (WA9950 vs WA11107) — both are held rather than guessed. <b>Trap:</b> PE07-13-3A0A / FRAM CA11259 is the older Mazda3/CX-5 element and does NOT fit.'
 }

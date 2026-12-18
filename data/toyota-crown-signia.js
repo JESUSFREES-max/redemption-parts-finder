@@ -5,9 +5,9 @@ title: 'Spark Plugs — 2025 Toyota Crown Signia (2.5L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
 rows: [
 { brand: 'DENSO', part: 'FC16HR-Q8', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FC16HR-Q8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377575675905?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407409115908?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.031 in. (0.8 mm) — do NOT adjust the gap. The Crown Signia\'s own owner\'s manual specifies the <b>DENSO FC16HR-Q8</b> for this car, and DENSO\'s genuine-parts cross pairs it with Toyota <b>90919-01289</b> — the same plug in a Toyota box. DENSO maker row first. <b>Warnings:</b> the Crown sedan shares this powertrain, but every number here was verified for the SIGNIA by name — do not assume other Crown sedan parts carry over (its cabin filter number does NOT, see the cabin entry). No NGK row: the NGK equivalent rests on conflicting retailer sources, so it is held. Oil and air filters for this car are not published yet — their candidate numbers are retailer-verified only, so they are held rather than guessed.'
 },
@@ -17,7 +17,7 @@ title: 'Cabin Air Filter — 2025 Toyota Crown Signia',
 oemBrand: 'WIX', oemPart: 'WP10320',
 rows: [
 { brand: 'WIX', part: 'WP10320', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10320+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/353792719597?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — <b>WIX WP10320</b>, verified FOR THE CROWN SIGNIA by name on WIX\'s own application page (which lists this model for 2025 and later years). This entry headlines the WIX number because no Toyota-box number for the Signia could be verified from a Toyota source this pass. <b>Major trap:</b> 87139-76020 is the Crown SEDAN\'s cabin filter — Toyota\'s chart confirms it for the sedan and lists no Signia row, so it is NOT published here; the FRAM CF12157 family is likewise unconfirmed for the Signia and carries no row until a maker source names this car.'
 },

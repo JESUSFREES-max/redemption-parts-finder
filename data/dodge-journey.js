@@ -7,9 +7,9 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68079744AD', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00B0ZZ3Q0?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57526', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57526+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/147300928603?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH10955', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10955+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407254930296?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Top-mount cartridge — Mopar <b>68079744AD</b> (MO-744; the TSB chart prints the earlier 68079744AC suffix). FCA TSB 09-003-13 names the (JC) Journey in its models list for this filter. <b>Warning:</b> the 2014+ Pentastar cartridge (68191349AC) is NOT interchangeable with this one — FCA says the wrong filter can cause permanent engine damage. The Journey never took a spin-on filter on the 3.6L.'
 },
@@ -21,9 +21,9 @@ rows: [
 { brand: 'Mopar (OEM)', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/145873070841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11665', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11665+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/920083614148?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Top-mount cartridge — Mopar <b>68191349AC</b> (MO-349). WIX\'s own WL10010 bulletin names the 2014 Dodge Journey 3.6L for this filter. <b>Warning:</b> the 2011–2013 cartridge (68079744AD) is NOT interchangeable — FCA says the wrong filter can cause permanent engine damage. There is no 2020 3.6L Journey — the V6 was dropped for 2020.'
 },
@@ -33,9 +33,9 @@ title: 'Engine Air Filter — 2011–2019 Dodge Journey (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: '68081249AC',
 rows: [
 { brand: 'Mopar (OEM)', part: '68081249AC', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68081249AC+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366498025252?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Premium Guard', part: 'PA6151', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Premium+Guard+PA6151+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/257811524089?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Mopar <b>68081249AC</b>, verified for the Journey by name in Stellantis\' bproauto buyers guide and Premium Guard\'s own application data (PA6151). <b>Traps:</b> every other Pentastar car takes a different air filter (Grand Cherokee/Durango 04861756AA, Charger/Challenger 04861746AB, Grand Caravan 04861737AA) — same engine, different airbox. FRAM CA10516 / Mopar 04891916AA is the 2.4L Journey\'s filter, not this one.'
 },
@@ -45,11 +45,11 @@ title: 'Cabin Air Filter — 2011–2019 Dodge Journey',
 oemBrand: 'Mopar (OEM)', oemPart: '05058693AA',
 rows: [
 { brand: 'Mopar (OEM)', part: '05058693AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+05058693AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/155323990669?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10729', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10729+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24313', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24313+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/125740561727?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — install with the airflow arrow pointing toward the floor (Journey owner\'s manual). Mopar <b>05058693AA</b> with WIX 24313 / FRAM CF10729 crosses from WIX interchange data naming this OE number. <b>Trap:</b> FRAM CF10743 / Mopar 68127809AA is the Grand Caravan filter — one digit apart, different filter, does NOT fit.'
 },
@@ -61,9 +61,9 @@ rows: [
 { brand: 'NGK', part: '9723 (SILZKR7B11)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00JH5GLTS?tag=redemptionm06-20' },
 { brand: 'Champion', part: '9407 (RER8ZWYCB4)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Champion+9407+RER8ZWYCB4+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/377168462314?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: 'SP149125AE', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+SP149125AE+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/133438797236?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.043 in, 100,000-mile interval. The Journey owner\'s manuals specify Champion <b>RER8ZWYCB4</b> for the 3.6L — that is the plug inside Mopar SP149125AE — and Champion\'s own application table names the Journey 2011–2019 3.6L. <b>Traps:</b> SP225755AB (the 2016+ Grand Cherokee/Durango PUG plug) does NOT fit — the Journey kept the earlier engine; ZFR5F-11 is the 2.4L Journey\'s plug.'
 },
