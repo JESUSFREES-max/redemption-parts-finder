@@ -278,7 +278,7 @@ rows: [
 companion: '<b>CR2450 is carried</b> from this catalog\'s live Tundra entries — verified there from the 2022-2024 manuals and printed again in the live 2025 entry from the 2025 book (CR2450, plus terminal up); the 2026 key-battery page was not paged first-hand this run, so the cell is labelled carried, confirm against the cell coming out of YOUR key. <b>Trap:</b> not the CR2032 most Toyota fob listings assume — the cells do not interchange. Grey rows.'
 }
 ], [6472,17289,17337,17464,17595]);
-RPF_REGISTER("g|1188", [
+RPF_REGISTER("g|1189", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Malibu', y0: 2025, y1: 2025,
 title: 'Power Steering Fluid — 2025 Chevrolet Malibu (NONE: Electric EPS)',
@@ -520,7 +520,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.418: <b>electric power steering</b>, and the capacities table carries no steering fluid at all — a change from the 2015-2024 Murano, whose books specified Genuine NISSAN E-PSF. <b>Do not sell E-PSF for this car.</b> Heavy steering is an electrical diagnosis. Rack/column type and numbers HELD. Grey rows are placeholders only.'
 }
 ], [12725,12755,12795,12822,12887,12920,12979,13037,13136,13175,13195,13241,13309,13335,13474,17296,17339,17356,17466,17510,17549,17905,19420,21867]);
-RPF_REGISTER("g|1499", [
+RPF_REGISTER("g|1500", [
 {
 partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'E-Class', engine: '3.0L I6 (M256)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Mercedes-Benz E 450 4MATIC (Set of 6 — Plug Number HELD, Order by VIN)',
@@ -592,7 +592,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 number, so none is printed or gap for the 2026 B58 cars, so neither is printed — the same hold as the 2025 layer, which refused to carry the pre-LCI B58 plug across generations or models. Job quantity <b>set of 6</b>; this entry serves both B58 cars. Order by VIN and match a plug removed. Grey rows.'
 }
 ], [15852,15853,16532,21970,22969,22970,23009]);
-RPF_REGISTER("g|1721", [
+RPF_REGISTER("g|1722", [
 {
 partId: 'drain-plug-gasket', make: 'Nissan', model: 'Kicks', engine: '2.0L', y0: 2026, y1: 2026,
 title: 'Oil Drain Plug Gasket — 2026 Nissan Kicks 2.0L — HELD (No Washer Number Verified for This Car)',
@@ -665,7 +665,7 @@ rows: [
 companion: '<b>Held honestly:</b> the drain plug gasket IS a service item on this car, replaced at every oil change; its number was not verified in this build (see also the Engine drain-plug-gasket entry in batch 1405 - the same physical gasket under the tree\'s second listing). Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [20685,26017,26119,26259,26440,26613,26641]);
-RPF_REGISTER("g|1732", [
+RPF_REGISTER("g|1733", [
 {
 partId: 'valve-cover-gasket', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Valve Cover Gaskets — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -687,7 +687,7 @@ rows: [
 companion: '<b>Held honestly:</b> no valve cover gasket number for either bank of the 2026 Expedition\'s V6 was verified this run. The job quantity is a <b>pair — one gasket per bank</b> — plus plug-tube seals where fitted, all by VIN; a seal audit is owed with the job. Grey rows are placeholders only.'
 }
 ], [20875,20914]);
-RPF_REGISTER("g|1733", [
+RPF_REGISTER("g|1734", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Turbochargers — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -709,7 +709,7 @@ rows: [
 companion: '<b>Held honestly:</b> the <b>twin-turbo 3.5L EcoBoost application is verified for 2026</b> (live engine-specs entry: standard <b>400 hp / 480 lb-ft</b>, High-Output <b>440 hp / 510 lb-ft</b>), but no turbocharger number for either side was verified this run. Left and right are separate numbers — confirm by side and VIN, and plan feed/return seals and gaskets with the job. Grey rows are placeholders only.'
 }
 ], [20877,20916]);
-RPF_REGISTER("g|2007", [
+RPF_REGISTER("g|2009", [
 {
 partId: 'oil-pan-sealant', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Pan Sealant — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

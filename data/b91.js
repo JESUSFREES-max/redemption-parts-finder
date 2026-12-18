@@ -408,7 +408,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2025 XT4 owner manual (GMNA 18204288): the Recommended Fluids table (p.309) calls for <b>engine oil meeting the dexos1 specification, ACDelco dexos1 full synthetic recommended</b>, and the Capacities table (p.312) prints <b>engine oil with filter 5.0 L (5.3 qt)</b> — the same figures this catalog carries for 2019-2024, now confirmed for 2025 itself, not merely carried. GM TechLink 2025 engine oil capacity chart likewise lists XT4 2.0L LSY at dexos1 0W-20, 5.3 qt, PF66 filter. Follow the Oil Life System and change at least once a year. <b>Trap carried from the live entries:</b> owner books print dexos1 without a generation claim in the title — do not upgrade the wording to a generation the 2025 fluids table does not print. A generic 0W-20 without dexos1 approval is not the spec. Grey rows.'
 }
 ], [9561,9563,9975,10109,10195,16182]);
-RPF_REGISTER("g|997", [
+RPF_REGISTER("g|998", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2024, y1: 2024,
 title: 'Hybrid Battery Intake Filter — 2024 Grand Highlander Hybrid (Under Second Seats, Clean, No Air Gun)',
@@ -460,7 +460,7 @@ rows: [
 companion: 'Manual p.81: air intake vents <b>on each side of the rear seatback</b>; never block with seat/plastic covers or luggage, no water/foreign material. Pp.579-581: inspect periodically, clean <b>immediately</b> on Maintenance Required for Traction Battery Cooling Parts message or malfunction/output restriction may follow; power off first, <b>no water, no air blow gun, no hard/metal brush, do not press vacuum hard, do not break fold, never run without the exclusive filter</b>; damaged filter replaced by dealer. Number HELD. Grey rows.'
 }
 ], [11406,11437,11562,11584,11779]);
-RPF_REGISTER("g|1077", [
+RPF_REGISTER("g|1078", [
 {
 partId: 'fuses-relays', make: 'Honda', model: 'Ridgeline', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Honda Ridgeline (Interior Type A and Type B; Ratings HELD)',
@@ -482,7 +482,7 @@ rows: [
 companion: 'Verified three locations: <b>under hood fuse box p.483, battery fuse box p.488, interior fuse box p.488</b>, identifying fuse types p.492. Charts/amperages not obtained; match the box label and fuse type, never uprate. HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
 }
 ], [12012,12038]);
-RPF_REGISTER("g|1090", [
+RPF_REGISTER("g|1091", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Chevrolet Silverado 1500 (5.3L V8, SAE 0W-20 dexos1, 8.0 qt)',
@@ -564,7 +564,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> p.349 prints <b>SAE 0W-20 for the 5.3L and 6.2L V8 engines</b> in one line, and its Capacities table (pp.436-437) prints <b>8.0 qt (7.6 L) with filter</b> for the 6.2L. <b>Disclosed difference from the neighbouring layer:</b> this catalog\'s 2023 layer headlines \'read the fill cap\' because the REVISED 2023 book prints no single 6.2L grade — the 2024 book as read here DOES print 0W-20 plainly, so 0W-20 is the 2024 headline; if YOUR truck\'s fill cap says otherwise, the cap on the truck governs that truck. Same grade/capacity as the 5.3L does not prove filter or plug interchange — see those entries. Grey rows are placeholders only.'
 }
 ], [12049,12050,12195,12196,18197,18198,24977,24978]);
-RPF_REGISTER("g|1126", [
+RPF_REGISTER("g|1127", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Chevrolet Trailblazer (1.3L L3 L3T, VIN L, CVT FWD or 9-Speed AWD)',
@@ -586,7 +586,7 @@ rows: [
 companion: 'Manual p.302: <b>1.3L L3 Gas Engine (L3T), VIN code L, automatic</b>, gap 0.65-0.75 mm; p.300 eighth VIN character. Same RPO code as earlier years does <b>not</b> prove 2025 part interchange — <b>NEEDS CONFIRMATION</b> by VIN in GM catalog data. Book lists both a CVT (MRG) and 9-speed automatic (M3F) in schedule p.295 but engine/drivetrain mapping was not read, so none claimed. Output HELD. Grey rows.'
 }
 ], [12252,12398]);
-RPF_REGISTER("g|1144", [
+RPF_REGISTER("g|1145", [
 {
 partId: 'wiper-blades-rear', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Rear Wiper Blade — 2025 Buick Envision (Each, Click-In Assembly)',
@@ -688,7 +688,7 @@ rows: [
 companion: 'Disclosure: the attachment detail here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual p.241: push the blade away from the arm, the <b>blade pin disengages</b>, slide off — a different attachment from the front release-button blades), and no 2026 page read this run prints a rear length or a change — carried, not re-verified for 2026. Length and number HELD. Grey rows.'
 }
 ], [12363,12394,12424,12667,12754,12794,12886,13040,20507,20644]);
-RPF_REGISTER("g|1512", [
+RPF_REGISTER("g|1513", [
 {
 partId: 'tpms-sensor', make: 'Cadillac', model: 'XT4', y0: 2025, y1: 2025,
 title: 'TPMS — 2025 Cadillac XT4 — HELD (Sensor Number Not Verified)',
@@ -720,7 +720,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Toyota source read this run pins a TPMS sensor number to the 2026 GR86, and no number is borrowed from another Toyota or a universal-sensor listing — confirm by VIN. A Tire Pressure Monitor System is standard on all 2026 grades (Toyota pressroom). Cold pressure is 35 psi front and rear for both tire sizes (2026 manual, pp.388-389). A replacement sensor may need a relearn before the warning clears. Grey rows are placeholders only.'
 }
 ], [16205,16371,16762]);
-RPF_REGISTER("g|1589", [
+RPF_REGISTER("g|1590", [
 {
 partId: 'brake-fluid', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 GMC Yukon (DOT 4, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -792,7 +792,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual specifies <b>GM approved DOT 4 Hydraulic Brake Fluid</b>, replacement <b>every five years</b> on its schedule, from a clean sealed container only. <b>Trap:</b> DOT 3 is not a substitute spec for this truck, and a falling level is a leak check first, not a top-up. Grey rows are placeholders only.'
 }
 ], [19098,19238,19275,19614,19782,20294,21246]);
-RPF_REGISTER("g|1621", [
+RPF_REGISTER("g|1622", [
 {
 partId: 'headlight-bulb', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Headlight Bulbs — 2026 Ram 2500 (None — All Headlamps Are LED Assemblies for 2026, Verified in the 2026 Owner\'s Manual)',
@@ -814,7 +814,7 @@ rows: [
 companion: 'Spec entry — <b>verified NONE for 2026</b>: the genuine 2026 manual\'s bulb chart (p.320) lists <b>Low & High Beam: LED</b> with the note to see an authorized dealer for LED replacement, and its exterior-bulb section (p.321) states \'This vehicle is equipped with LED lamps.\' There is <b>no H11LL or 9005LL fitment at 2026 scope</b> — those halogen numbers belong to this catalog\'s 2019-2025 Ram layers only. Assembly numbers HELD by VIN and trim. Grey rows are placeholders only.'
 }
 ], [19534,19577]);
-RPF_REGISTER("g|1677", [
+RPF_REGISTER("g|1678", [
 {
 partId: 'spare-tire', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Spare Tire — 2026 Ford F-250 Super Duty Single Rear Wheel (Valve Stem Outward Front and Rear — Carried From the Verified 2024 Layer; Size HELD)',
@@ -836,7 +836,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the spare-handling rule is carried from this catalog\'s verified 2024 F-350 layer — the 2024 book\'s Changing a Road Wheel section (esp. its F-350 pages) places the spare valve stem <b>facing outward in both the front and rear single-rear-wheel positions; on dual-rear-wheel trucks the stem faces OUTWARD when replacing the inner dual and INWARD when replacing the outboard dual</b>, winch stowed with a minimum of three clicks and the tire flat against the frame. That DRW flip is an F-350 (and F-450) rule — the F-250 layer\'s SRW-only wording does not cover a dually. The 2026 book keeps its Changing a Road Wheel chapter, but that section was not read page-by-page this run, so the fact stays labelled carried for 2026. Tire and wheel size, load rating and TPMS fitment HELD to the door label and VIN — Ford Media\'s 2026 tire table (see the tires entry) gives the road fitments, never assume the spare matches them. Grey rows.'
 }
 ], [19712,19754]);
-RPF_REGISTER("g|1679", [
+RPF_REGISTER("g|1680", [
 {
 partId: 'ac-refrigerant', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Ford F-250 Super Duty (R-134a Carried From the Verified 2024 Layer; Charge HELD — the 2026 Book Prints No Charge)',
@@ -868,7 +868,7 @@ rows: [
 companion: '<b>Carried, charge held:</b> the refrigerant TYPE is carried from this catalog\'s verified 2024 Super Duty layer — the 2024 book printed R-134a (YN-19) for this truck line, and no 2026 primary source read this run prints a refrigerant change: the genuine 2026 owner\'s manual\'s climate chapter states only that an under-hood label identifies the refrigerant fitted and that only qualified personnel should service the system. <b>Charge quantity HELD:</b> no 2026 source read this run prints a charge weight (the 2024 figure is NOT carried across generations of the book) — charge by the under-hood label on the individual truck. Never assume the F-150\'s refrigerant or charge applies to a Super Duty. Grey rows.'
 }
 ], [19716,19758,19924]);
-RPF_REGISTER("g|1996", [
+RPF_REGISTER("g|1998", [
 {
 partId: 'engine-valve-springs', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Engine Valve Springs — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -910,3 +910,25 @@ rows: [
 companion: '<b>Held honestly:</b> valve springs ARE fitted - 24 valves, DOHC with VVT-i - but spring specifications (free length, rate) and any part number for the 2GR-FXE in this car were not verified in a primary source read in this build, so no spec and no number is printed rather than borrowed from another GR-engine application. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25946,26045,26341,26552]);
+RPF_REGISTER("g|2040", [
+{
+partId: 'spare-tire-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Spare Tire & Jack Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Spare Tire & Jack Kit — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Spare Tire & Jack Kit — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Spare Tire & Jack Kit — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no spare carrier, jack, or tool-kit number was verified in a primary Ford source read in this build, so none is printed. The Owner Guide roadside section (p.165, read in batches 1328-1331) covers the spare-changing procedure, but no kit number was read from it. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Spare Tire & Jack Kit - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a compact spare tire IS fitted to this car (see the spare tire entry), carried with its jack and tools; the kit\'s component numbers for this car were not verified in this build, so no kit number is printed - a missing jack or tool is identified from the car\'s own foam carrier before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26036,26668]);

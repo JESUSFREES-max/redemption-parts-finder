@@ -341,7 +341,7 @@ rows: [
 companion: 'Spec entry — the 2024 Crosstrek owner\'s manual Tires table (p.507): <b>wheel nut tightening torque 89 lbf·ft (120 N·m, 12 kgf·m)</b>, and have it checked with a torque wrench as soon as possible after hand-tightening. <b>GENERATION NOTE, secondary-source disclosed:</b> wheel-fitment data reports the GU switched bolt pattern to <b>5×114.3</b> (GK was 5×100) while keeping M12×1.25 nuts — GK wheels do not bolt onto a GU car; verify against your car before ordering wheels or nuts. No verified specific listing yet — grey rows.'
 }
 ], [5979,6924]);
-RPF_REGISTER("g|944", [
+RPF_REGISTER("g|945", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Bolt EV', motor: 'Electric', y0: 2023, y1: 2023,
 title: 'A/C Desiccant — 2023 Chevrolet Bolt EV (Replace Every Seven Years; Number Held)',
@@ -373,7 +373,7 @@ rows: [
 companion: '2025 manual p.320, Owner Checks: <b>replace the air conditioning desiccant every seven years</b>; it helps longevity and efficient operation and <b>can be complex — see your dealer</b>. <b>Trap:</b> this is a calendar item hiding on an EV with almost no schedule; it is not the cabin filter (22,500 mi/24 mo) and not optional because the A/C still blows cold. Desiccant/receiver number and refrigerant data HELD (label-only, p.325). Grey rows.'
 }
 ], [10644,10754,10771]);
-RPF_REGISTER("g|1048", [
+RPF_REGISTER("g|1049", [
 {
 partId: 'key-fob-battery', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Key Battery — 2024 Ford F-350 (Flip Key CR2032, Push-Button CR2450)',
@@ -395,7 +395,7 @@ rows: [
 companion: 'Manual pp.71-72: flip key <b>one CR2032</b>; push-button start remote <b>one CR2450</b>, plus up. Same year, key type decides. Battery change does not erase programming. Fob numbers HELD. Grey rows.'
 }
 ], [11712,11760]);
-RPF_REGISTER("g|1055", [
+RPF_REGISTER("g|1056", [
 {
 partId: 'engine-air-filter', make: 'Genesis', model: 'G80', y0: 2025, y1: 2025,
 title: 'Engine Air Cleaner Filter — 2025 G80 (2.5T Clip Cover in Book, 3.5T Retailer; 24,000 Miles)',
@@ -417,7 +417,7 @@ rows: [
 companion: 'Manual pp.359-360: pleated material facing down, seal top, <b>six fasteners</b>; plans pp.347/351 replace lines, dusty/off-road inspect sooner, RHO wording says filters plural in places. Nothing proves 3.6/SO/HO elements identical or count — interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [11804,12122]);
-RPF_REGISTER("g|1134", [
+RPF_REGISTER("g|1135", [
 {
 partId: 'tpms-sensor', make: 'Jeep', model: 'Gladiator', y0: 2025, y1: 2025,
 title: 'TPMS Sensor — 2025 Jeep Gladiator (Tire Fill Alert; Frequency and Number HELD)',
@@ -439,7 +439,7 @@ rows: [
 companion: 'Held entry: the 2026 manual\'s Tire Pressure Monitoring System chapter (viewing pressures, resetting, troubleshooting) is confirmed in the book\'s contents, but no sensor part number or frequency was verified for 2026, so none is printed. Match by VIN and the sensor coming out. Grey rows are placeholders only.'
 }
 ], [12308,21517]);
-RPF_REGISTER("g|1183", [
+RPF_REGISTER("g|1184", [
 {
 partId: 'wiper-blades-rear', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
 title: 'Rear Wiper Blade — 2025 Chevrolet Suburban (Each, Hook and Release Lever)',
@@ -571,7 +571,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no 2026 rear blade length or number was primary-verified this run, so neither is printed — the same hold as the 2025 layer. Scope note carried from the 2025 layer: this is the GLC SUV book — the GLC Coupe is a separate book and its rear wiper fitment is <b>NEEDS CONFIRMATION</b>, not covered here. Match the blade coming off the car or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [12636,13385,14322,14361,14496,14620,14668,14707,14772,14830,19300,22116,23074]);
-RPF_REGISTER("g|1294", [
+RPF_REGISTER("g|1295", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
 title: 'Headlamp Assemblies — 2025 Ford Bronco (Adjusting/Bulb Chart In Book)',
@@ -603,7 +603,7 @@ rows: [
 companion: 'Assembly entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, Light bulbs pages, read first-hand this run: the front lamp positions — <b>headlamp low and high beam, position/daytime running lamp, front turn signal, side marker and front fog lamp — are LED Type</b>, and the book\'s LED replacement rule is verbatim: <b>the LED lamp cannot be replaced as a single component because it is an integrated unit; the LED lamp has to be replaced with the unit</b>, with headlamp aiming adjusted by an authorized Kia dealer after an accident or after the assembly is reinstalled. There is therefore no replaceable headlight bulb on this car — a bulb sold for a 2024 Sportage headlamp is a wrong part (the bulb-serviceable lamps are in batch 1303\'s exterior-light-bulbs entry). <b>Held honestly:</b> assembly design, trim splits and part numbers by side are not printed in the owner book — HELD by side and VIN. Grey rows.'
 }
 ], [13682,14213,25599]);
-RPF_REGISTER("g|1420", [
+RPF_REGISTER("g|1421", [
 {
 partId: 'transmission-filter', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Lexus GX 550 — HELD (No Lexus Filter Number Verified)',
@@ -625,7 +625,7 @@ rows: [
 companion: 'Held entry: the 2026 owner\'s manual Motorcraft Parts table (p.452, read first-hand this run) lists <b>no transmission filter at all</b> — unlike the old-body books that named FT-202 (2018-2019) and FT-215 (2020-2021) in this catalog\'s record. Neither old number is carried into 2026. Confirm filter/pan configuration by VIN before any fluid service; the fluid itself is MERCON ULV (see transmission-fluid entry). Grey rows are placeholders only.'
 }
 ], [15092,21514]);
-RPF_REGISTER("g|1664", [
+RPF_REGISTER("g|1665", [
 {
 partId: 'transfer-case-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Transfer Case Fluid — 2026 Ford F-250 Super Duty 4WD (MERCON LV XT-10-QLVC, 1.9 qt — Not ULV, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -657,7 +657,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Transfer Case Fluid Capacity and Specification section: <b>variant All 1.9 qt (1.8 L) of Motorcraft MERCON LV, XT-10-QLVC, WSS-M2C938-A</b>. Trap carried from the earlier layers and still true: the automatic transmission takes MERCON ULV, the transfer case takes MERCON LV — different fluids. 4WD only; a 4x2 F-450 has no transfer case. Case model and plug numbers HELD. Grey rows.'
 }
 ], [19688,19730,19898]);
-RPF_REGISTER("g|1831", [
+RPF_REGISTER("g|1832", [
 {
 partId: 'front-brake-pads', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Front Brake Pads — 2026 Chevrolet Blazer (Axle Set; 2026 Number HELD)',
@@ -709,7 +709,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared pad entry, narrowed to the only 2026 2.0L trim: no Subaru primary source read this run pins a pad number to the <b>2026 Sport</b>, so none is printed, and the GK car’s pad family is not carried over. Note the 2026 Sport’s standard wheel/brake package differs from the 2024–2025 Sport’s (18-inch fitment line-wide for 2026, subaru.com 2026 Impreza model page (Features / Specs & Trims), read first-hand this run) — match the old pads by shape, note the rotor diameter, and confirm the kit by VIN. Axle set with wear hardware. Grey rows are placeholders only.'
 }
 ], [22818,22860,22895,22937,22957]);
-RPF_REGISTER("g|1833", [
+RPF_REGISTER("g|1834", [
 {
 partId: 'wiper-blades-front', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Chevrolet Blazer (2026 Sizes and Numbers HELD)',

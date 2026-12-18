@@ -274,7 +274,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Canyon manual\'s Recommended Fuel section (p.228, read first-hand this run) states <b>regular unleaded gasoline meeting ASTM specification D4814 with a posted octane rating (R+M)/2 of 87 or greater is recommended</b>, and GM highly recommends <b>TOP TIER Approved Gasoline</b>; where TOP TIER is unavailable the 2026 book directs <b>ACDelco Fuel System Cleaner at every oil change or 12,000 km (7,500 mi)</b>. <b>Traps:</b> this turbo engine runs on REGULAR — premium is not required — but <b>never use fuel labeled E85 or FlexFuel and never gasoline over 15 percent ethanol</b>; methanol, methylal, ferrocene, aniline and MMT fuels are prohibited. The fuel system is CAPLESS (two internal flapper doors — see the fuel-filler-cap entry). Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [6536,19013,20272]);
-RPF_REGISTER("g|1010", [
+RPF_REGISTER("g|1011", [
 {
 partId: 'wiper-blades-front', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Front Wiper Blades — 2025 Honda Civic Si (Lock-Tab Blades; Lengths HELD)',
@@ -296,7 +296,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front blade length or part number was verified for the ADX in any year, so none is printed — lengths from the Integra were not borrowed. <b>Carried procedure (2025 manual):</b> within 10 seconds of switching the vehicle OFF, hold the wiper switch in MIST over two seconds to set the maintenance position before lifting the arms, and never open the hood with the arms raised. The MY26 Fact Sheet adds a Smart Windshield Wiper System as standard (rain-sensing on A-Spec with Advance). Match the blades coming off YOUR car. Grey rows are placeholders only.'
 }
 ], [11487,21348]);
-RPF_REGISTER("g|1297", [
+RPF_REGISTER("g|1298", [
 {
 partId: 'radiator', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Radiator — 2025 Hyundai Tucson Gas (Active Air Flap Ahead Of It)',
@@ -328,7 +328,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — the 2025 Owner Manual ch.8 explanation: check the <b>radiator, coolant reservoir, hoses and connections for leakage and damage</b>; reservoir p.2-8, coolant pp.8-16-8-17 — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book radiator page was read first-hand this run</b>. The coolant behind it IS verified for 2024 in the 2024 manual table read this run: <b>phosphate-based ethylene glycol, 9.62 US qt (9.1 L)</b> — not the 9.72 qt figure in the live wide-range coolant entry. <b>Held honestly:</b> core size, fan/condenser stack, FWD/AWD and equipment splits and the radiator part number stay HELD by VIN. 2023/2025 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13693,13727,25549]);
-RPF_REGISTER("g|1322", [
+RPF_REGISTER("g|1323", [
 {
 partId: 'alternator', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Alternator — 2025 Subaru Crosstrek 2.5L (Output Conflict HELD)',
@@ -390,7 +390,7 @@ rows: [
 companion: '<b>Held honestly:</b> A dealer inventory feed line claiming 130 amps was seen in earlier research and rejected as generic feed data, not an Acura specification. No output or part number is printed here. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13898,13932,13967,14032,20799,20800]);
-RPF_REGISTER("g|1378", [
+RPF_REGISTER("g|1379", [
 {
 partId: 'key-fob', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
 title: 'Intelligent Key — 2025 Nissan Versa (1.6L, By VIN) — HELD',
@@ -412,7 +412,7 @@ rows: [
 companion: '2025 Armada Owner Manual p.548 prints the Intelligent Key battery replacement procedure (the cell itself is the separate live key-fob-battery entry, CR2032 at 2025 scope) with the warning to replace only with the same or equivalent type. The book prints no key part number, button-count split or programming procedure — all HELD by VIN and dealer. A replacement key is a programming job, not a parts swap. Grey rows.'
 }
 ], [14530,14787]);
-RPF_REGISTER("g|1479", [
+RPF_REGISTER("g|1480", [
 {
 partId: 'ac-refrigerant', make: 'Volvo', model: 'XC60', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Volvo XC60 (Type and Charge on the Hood Label — No Table Figure in the 2025 Books)',
@@ -444,7 +444,7 @@ rows: [
 companion: '2025 RC book, printed p.229, read first-hand this run: <b>a label regarding the refrigerant of the air conditioning system is attached to the hood</b>, and the book decodes its symbols — including <b>air conditioning system lubricant type, “requires registered technician to service air conditioning system,” and flammable refrigerant</b>. The books tabulate no refrigerant name, gram charge or compressor-oil spec, so none is headlined rather than guessed: the hood label on the actual car is the authority for type, charge and oil. Flammable-refrigerant system — trained and certified technicians only. Grey rows.'
 }
 ], [15558,15888,16005]);
-RPF_REGISTER("g|1574", [
+RPF_REGISTER("g|1575", [
 {
 partId: 'cv-axle', make: 'Mazda', model: 'CX-5', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Front CV Axle Shafts — 2026 Mazda CX-5 2.5L (Number HELD)',
@@ -466,7 +466,7 @@ rows: [
 companion: '<b>Held honestly:</b> no axle length, spline count or part number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed. The drive split is the trap, verified for 2026: <b>FWD cars are front-drive only (CVT); AWD cars (8-speed automatic) add a transfer case and rear drive</b> — a rear CV axle sold for a FWD car is a wrong part, and transfer case capacity (0.53 qt) is an AWD-only figure verified in the 2026 manual. Boots, clamps, axle seals and one-time-use hardware are audited with the job. Confirm by side, drivetrain and VIN. Grey rows are placeholders only.'
 }
 ], [17895,17940]);
-RPF_REGISTER("g|1590", [
+RPF_REGISTER("g|1591", [
 {
 partId: 'lug-nuts', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Lug Nuts / Wheel Nut Torque — 2026 GMC Yukon (140 lb-ft / 190 Nm, Verified for 2026 in the 2026 Owner\'s Manual — Nut Number HELD)',
@@ -518,7 +518,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual\'s capacities table prints <b>wheel nut torque 190 Nm (140 lb-ft)</b> — read in the XL\'s own combined book, not assumed from the short truck. Tighten firmly in a crisscross sequence. The manual does not print the nut thread size and no nut number was verified, so none is printed — match the nuts on the truck. Grey rows are placeholders only.'
 }
 ], [19099,19239,19297,20494,21248]);
-RPF_REGISTER("g|1652", [
+RPF_REGISTER("g|1653", [
 {
 partId: 'catalytic-converter', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Diesel Aftertreatment (DPF / SCR) — 2026 GMC Sierra 2500HD Duramax (Diesel Particulate Filter Plus DEF Selective Catalytic Reduction — Numbers HELD)',
@@ -540,7 +540,7 @@ rows: [
 companion: '<b>System verified for 2026, numbers held:</b> the genuine 2026 Duramax supplement covers the <b>Diesel Particulate Filter</b> (p.12 — self-cleaning regeneration, keep-driving and parked-regeneration messages) and the <b>SCR system fed by Diesel Exhaust Fluid</b> (pp.15-18, with the speed-limitation ladder when DEF runs out or goes bad). There is no gasoline-style catalytic converter on this truck — this entry exists so a Duramax owner is not sold one. DPF, SCR catalyst, injector and sensor numbers are not printed in the books read and are HELD by VIN. Grey rows.'
 }
 ], [19654,19827]);
-RPF_REGISTER("g|1798", [
+RPF_REGISTER("g|1799", [
 {
 partId: 'ac-condenser', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'A/C Condenser — 2026 Genesis GV70 (Number HELD)',
@@ -572,7 +572,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a condenser number or dimension for the 2026 N car, whose front fascia and cooling package are redesigned. Numbers HELD by VIN; a standard-car condenser is <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
 ], [22384,22431,22471]);
-RPF_REGISTER("g|1805", [
+RPF_REGISTER("g|1806", [
 {
 partId: 'headlight-assembly', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Headlight Assemblies — 2026 Hyundai Ioniq 6 N (Number HELD)',

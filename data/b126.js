@@ -374,7 +374,7 @@ rows: [
 companion: '<b>Held honestly for 2026</b> — the headline itself is held, exactly as the live prior-year layer holds it. No primary source read this run — not the BMW press release, not BMW USA\'s pages, not EPA — publishes a DOT grade or a bottle part number for the 2026 iX, and no 2026 owner\'s manual was read, so none is printed; generic \'all BMWs take DOT 4 LV\' service-guide claims are NOT printed here as this SUV\'s spec. Carried context, labelled: the live 2022–2025 iX entry records from the iX Owner\'s Manual that brake fluid is a <b>time-dependent maintenance procedure</b> under BMW\'s Condition Based Service system — after stationary periods with the vehicle battery disconnected, BMW directs owners to have a service center update the time-dependent procedures, such as checking brake fluid. Read the grade on your reservoir cap or confirm with a BMW service center before buying fluid. Grey rows are placeholders only.'
 }
 ], [3336,3345,3354,23944]);
-RPF_REGISTER("g|1014", [
+RPF_REGISTER("g|1015", [
 {
 partId: 'engine-oil', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Engine Oil \u2014 2025 Lexus NX 350h (0W-16 ILSAC GF-6B, 4.5 qt With Filter)',
@@ -396,7 +396,7 @@ rows: [
 companion: 'Manual p.567 RX350h: <b>4.5 qt. (4.3 L) with filter, 4.2 qt. (4.0 L) without</b>, reference. P.568: <b>ILSAC GF-6B, SAE 0W-16</b>; 0W-20 may be used if 0W-16 unavailable but <b>must be replaced with 0W-16 at next change</b>. P.472: low to refill-upper <b>1.6 qt. (1.5 L)</b>, reset oil maintenance in center display. TRAP: RX500h same pages is 5.6 qt 0W-20. Grey rows.'
 }
 ], [11553,11578]);
-RPF_REGISTER("g|1139", [
+RPF_REGISTER("g|1140", [
 {
 partId: 'fuel-tank', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Fuel Tank — 2025 Buick Envision (FWD 15.9 gal vs AWD 16.1 gal)',
@@ -478,7 +478,7 @@ rows: [
 companion: 'Capacity <b>verified for 2026</b> in the genuine 2026 Mazda3 Owner Manual (8NR3-EA-25G) Capacities p.10-65: U.S.A./Canada/Israel <b>FWD 50.0 L (13.2 US gal), AWD 48.0 L (12.7 US gal)</b> (the Mexico FWD 51.0 L line is a different market). For 2026 every turbo and the Carbon Edition are AWD, the rest FWD (Mazda Newsroom). The tank part number itself is <b>HELD</b> — no number is printed in the book — and pump, sender and seal numbers are held with it; sedan/hatch and FWD/AWD interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12345,12377,12499,12652,12737,12874,12961,18122]);
-RPF_REGISTER("g|1334", [
+RPF_REGISTER("g|1335", [
 {
 partId: 'fuel-pump', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Fuel Pump — 2025 Toyota Camry Hybrid (Number Held)',
@@ -500,7 +500,7 @@ rows: [
 companion: 'Manual p.428 documents the <b>fuel pump shut off system</b>: when the engine stalls or an airbag inflates in a collision, the system <b>stops the supply of fuel to the engine</b>; restart by turning the switch to ACC or OFF and restarting — and if fuel has leaked on the ground the fuel system is damaged and must be repaired, do not restart. Pump module, sender and seal numbers HELD by VIN; tank is the live fuel-tank entry. Grey rows.'
 }
 ], [14068,14383]);
-RPF_REGISTER("g|1400", [
+RPF_REGISTER("g|1401", [
 {
 partId: 'coolant-reservoir', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Coolant Reservoirs — 2025 Lexus UX 300h (Two Reservoirs: Engine MAX/MIN, PCU F/L) — HELD',
@@ -522,7 +522,7 @@ rows: [
 companion: '<b>Held honestly:</b> No reservoir number was verified for 2026 this run. This hybrid has more than one coolant circuit (engine and power control unit, live coolant entry) — identify which reservoir is on the car before ordering, and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14754,20741]);
-RPF_REGISTER("g|1495", [
+RPF_REGISTER("g|1496", [
 {
 partId: 'ac-refrigerant', make: 'Audi', model: 'Q3', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Audi Q3 (Type and Charge on the Engine-Compartment Sticker — HELD)',
@@ -544,7 +544,7 @@ rows: [
 companion: '<b>Held honestly:</b> as in the 2025 layer, the manual line for this car does NOT print a refrigerant type or charge — the <b>sticker in the engine compartment provides the type and amount</b>, and the refrigerant is flammable, so the system is serviced by qualified technicians only. No 2026 source read this run changes that. <b>Trap:</b> the live catalog\'s 2017 Q7 entry is an <b>R134a</b> car with gram charges — <b>none of that carries to 2026</b>. Read the sticker before any A/C work; this is a recover-and-charge-by-weight job, not a top-off can. Grey rows are placeholders only.'
 }
 ], [15796,20380]);
-RPF_REGISTER("g|1535", [
+RPF_REGISTER("g|1536", [
 {
 partId: 'thermostat', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Thermostat — 2026 Hyundai Santa Fe 2.5L Turbo (Number HELD)',
@@ -606,7 +606,7 @@ rows: [
 companion: '<b>Held honestly:</b> no thermostat number, opening temperature, housing design or integrated-module form for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed, and no conventional thermostat or housing is sold on habit for this generation. The cooling context IS verified for 2026 (own coolant entry): DEX-COOL 50/50 only, system 6.4 qt (6.1 L). Seal and gasket audit with any cooling work. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17105,17176,17224,17410,17840,17925]);
-RPF_REGISTER("g|1830", [
+RPF_REGISTER("g|1831", [
 {
 partId: 'turbocharger', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Turbocharger — 2026 Chevrolet Blazer 2.0L Turbo (LSY Only; Number HELD)',
@@ -628,7 +628,7 @@ rows: [
 companion: 'audiusa.com 2026 Audi Q3 inventory vehicle pages (Audi USA, read first-hand this run): the one 2026 engine is <b>Turbocharged</b> (I-4 DOHC / 16V / Direct Injection / Turbocharged) — the turbo exists on every 2026 US car. <b>HELD on the number:</b> no Audi primary source read this run pins a turbocharger unit number to the 2026 car, so none is printed and no prior-generation unit is carried forward. Confirm by VIN, and plan the oil/coolant feed seals the job disturbs once the number is confirmed. Grey rows are placeholders only.'
 }
 ], [22813,22877]);
-RPF_REGISTER("g|1940", [
+RPF_REGISTER("g|1941", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -660,7 +660,7 @@ rows: [
 companion: '<b>Held honestly:</b> front brake rotors ARE fitted - ventilated discs, 11.7 in (2WD) / 11.8 in (AWD) per the Honda Newsroom specifications (batch 1371 front-pads entry). That size split is exactly why no rotor number is printed from aftermarket cross-references alone: confirm drivetrain and measure the rotor on the car before ordering. Pads are 45022-T0A-A01 (batch 1371); rotors are priced per axle pair for the job. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25847,26112,26321]);
-RPF_REGISTER("g|2036", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'wheel-rim', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wheel / Rim — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -690,5 +690,15 @@ rows: [
 { brand: 'Honda', part: 'Wheel Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheel rims ARE fitted, but there is no one wheel-rim number for a 2016 CR-V - the wheels split by TRIM and SIZE on the face of Honda Newsroom 2016 CR-V Specifications & Features: 16 in Styled Steel on LX (215/70 R16 tires), 17 in Alloy on SE, EX and EX-L (225/65 R17 tires), and 18 in Alloy on Touring (P225/60 R18 tires), with the compact spare on a separate 17 in spare wheel (Compact Spare Tire T155/90 D17 101M on every trim). Steel vs alloy, diameter and design all change with trim, and no Honda dealer catalog page tying one rim number to the US 2016 CR-V 2.4L was read in this build - the AutoNation Parts wheel pages surfaced were for other Honda models/years and accessory wheels, and rim numbers in marketplace listings are secondary sources and are not printed. Confirm trim, diameter and steel vs alloy by VIN before ordering. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - the primary source read splits the part by trim and size, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Wheel / Rim - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels ARE fitted in the sizes behind the verified tire sizes (18-inch standard, 19-inch optional, per the Lexus 2011 RX specifications); the wheel part numbers, offsets and finish variants for this car were not verified in this build, so no wheel number is printed - a bent or cracked wheel is matched by its size, offset and the number stamped on the wheel itself, then ordered by VIN. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26034,26252,26473]);
+], [26034,26252,26473,26665]);

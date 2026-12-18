@@ -218,7 +218,7 @@ rows: [
 companion: 'Spec entry — there is no transmission and no ATF on this car; each drive unit is an eAxle, and the RZ Owner\'s Manual covers both directly: <b>front eAxle fluid capacity 4.1 qt. (3.9 L)</b>, <b>rear eAxle (AWD models) 3.3 qt. (3.1 L)</b>, and the fluid type for both is \' <b>Toyota Genuine e-Transaxle fluid TE</b>\'. The manual\'s notice is part of the spec: using a transaxle fluid other than this type may cause abnormal noise or vibration, or ultimately damage the eAxle. The RZ 300e (2WD) has only the front eAxle — the rear figure applies to the AWD RZ 450e. Capacities are reference quantities and Lexus directs replacement to a dealer; no change interval was published in the sections retrieved this pass, so none is printed. No verified specific listing yet — grey rows.'
 }
 ], [2245,2254,3329]);
-RPF_REGISTER("g|1043", [
+RPF_REGISTER("g|1044", [
 {
 partId: 'front-axle-fluid', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Front Axle Fluid — 2024 Ford F-350 4WD (80W-90; 9.25 vs 10.08 Axle)',
@@ -240,7 +240,7 @@ rows: [
 companion: 'Manual Front Axle tables in the shared Super Duty book: <b>80W-90 WSP-M2C197-A XY-80W90-QL</b> both; 9.25 <b>2.20 qt</b> (limited slip: 4.4 fl oz XL-3 included in total), 10.08 <b>2.75 qt</b>. HONEST SCOPE: pages read do not map either axle to a given F-250 trim — identify axle/VIN first, mapping HELD, do not assume the larger axle is yours. Grey rows.'
 }
 ], [11705,11753]);
-RPF_REGISTER("g|1197", [
+RPF_REGISTER("g|1198", [
 {
 partId: 'brake-fluid', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Brake Fluid — 2025 Volkswagen Tiguan (3 Years, Then Every 2 Years)',
@@ -272,7 +272,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.31 Additional Maintenance: <b>brake fluid changed 3 years after registration, then every 2 years, regardless of mileage</b>, all vehicles. <b>Fluid standard HELD</b> for the US car — VW 501 14 is verified here only through 2024, <b>NEEDS CONFIRMATION</b> before printing; never DOT 5 silicone. Grey rows.'
 }
 ], [12929,14270,21893]);
-RPF_REGISTER("g|1200", [
+RPF_REGISTER("g|1201", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Cabin (Dust and Pollen) Filter — 2025 Volkswagen Tiguan (40,000 Miles or 2 Years)',
@@ -304,7 +304,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.31: <b>dust and pollen filter every 40,000 miles or 2 years</b> — the 2-year clock usually wins. No number printed: <b>HELD</b> by VIN; previous-generation cabin filters <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12935,14267,21899]);
-RPF_REGISTER("g|1243", [
+RPF_REGISTER("g|1244", [
 {
 partId: 'catalytic-converter', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Catalytic Converter — 2025 Ford Explorer (By Engine And VIN)',
@@ -326,7 +326,7 @@ rows: [
 companion: 'Catalytic Converter p.170; fuel rules pp.164-165 ban leaded fuel and MMT that damage emissions hardware. Converter count, close-coupled/underfloor positions, 2.3L/2.7L/3.0L and emissions certification not printed in pages read — all HELD by VIN, both positions confirmed before selling one. Cross-engine interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13349,13664]);
-RPF_REGISTER("g|1307", [
+RPF_REGISTER("g|1308", [
 {
 partId: 'spare-tire', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spare Tire / Tire Mobility Kit — 2025 Hyundai Tucson Gas (If Equipped)',
@@ -358,7 +358,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, Tires and wheels table, read first-hand this run: <b>compact spare tire (steel wheel, if equipped) T135/90D17 on 4B x 17, LI 104, speed M, 60 psi</b>; the <b>compact spare (alloy wheel) size is based on the full-size tire equipped on the vehicle</b>. The same 2024 book carries both flat-tire procedures — with spare tire and with Tire Mobility Kit — so equipment varies by car: what YOUR car carries is read off the cargo floor, never guessed by trim. Spare wheel/tire and TMK part numbers are not printed in the owner book — HELD by VIN. Grey rows.'
 }
 ], [13718,13752,25576]);
-RPF_REGISTER("g|1888", [
+RPF_REGISTER("g|1889", [
 {
 partId: 'wiper-blades', make: 'MINI', model: 'Countryman SE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 MINI Countryman SE ALL4 (Sizes HELD For 2026)',
@@ -380,7 +380,7 @@ rows: [
 companion: 'HELD honestly for 2026 — blade lengths and part numbers are held, exactly as the live prior-year layer holds them. Carried context, labelled: the live 2022–2025 BMW i4 entry records the replacement procedure the i4 Owner\'s Manual verifies: bring the wipers into the <b>fold-out position</b>, fold out and hold the arm firmly, <b>squeeze the retaining spring and fold up the wiper blade</b>, remove it forward from the detent, and insert the new blade in reverse order until it locks in place — never fold in or switch on a wiper with no blade installed, and make sure folded-out wipers are back on the windshield before opening the hood. No BMW source behind the live layer publishes the blade lengths, and no 2026 primary source read this run does either, so wiper-size aggregator figures are NOT printed here as fact — measure the blades coming off the car before ordering. Grey rows are placeholders only.'
 }
 ], [23633,23968]);
-RPF_REGISTER("g|1945", [
+RPF_REGISTER("g|1946", [
 {
 partId: 'engine-mount', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Engine Mount — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -422,7 +422,7 @@ rows: [
 companion: '<b>Held honestly:</b> engine mounts ARE fitted, but there is no one engine-mount number for a 2011 RX 450h - the powertrain sits on multiple mounts that split by POSITION (front, rear and side engine mounts plus the transaxle-side mounting), and the hybrid powertrain mounting differs from the gasoline RX 350 even in the same model year, so RX 350 mount numbers must not be carried over to this hybrid. No Lexus dealer catalog page tying a mount number for any position to the US 2011 RX 450h 2GR-FXE was read in this build, so no number is printed rather than guessed. Confirm the exact mount position and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25859,26043,26304,26486]);
-RPF_REGISTER("g|2037", [
+RPF_REGISTER("g|2041", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

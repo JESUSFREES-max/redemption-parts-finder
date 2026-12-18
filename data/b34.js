@@ -950,7 +950,7 @@ rows: [
 companion: '2021 US manual p.8-16: translucent reservoir, <b>plain water may be used if washer fluid is not available, but use washer solvent with antifreeze characteristics in cold climates</b>; never radiator coolant/antifreeze in the washer reservoir. <b>Held:</b> no reservoir capacity in the p.9-6 capacities table (reduction gear, coolant, brake only), so no litre figure is borrowed from the hybrid. Grey rows.'
 }
 ], [10481,10681,10825]);
-RPF_REGISTER("g|994", [
+RPF_REGISTER("g|995", [
 {
 partId: 'fuel', make: 'Ram', model: '3500', motor: 'Gas', engine: '6.4L', y0: 2024, y1: 2024,
 title: 'Fuel — 2024 Ram 3500 6.4L (87 Octane, E15 Max, No E-85)',
@@ -972,7 +972,7 @@ rows: [
 companion: 'OM p.363: 87 octane, <b>higher octane premium will not provide any benefit</b>; p.364 no E-85/methanol/over 15% ethanol; p.365 tanks 17.5 gal 2-door / 21.5 gal 4-door. 392 fuel HELD (not in main OM). Grey rows.'
 }
 ], [11336,13056]);
-RPF_REGISTER("g|1067", [
+RPF_REGISTER("g|1068", [
 {
 partId: 'transmission-fluid', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Ram 2500 6.4L HEMI (8HP75, Mopar ZF 8 and 9 Speed ATF)',
@@ -1004,7 +1004,7 @@ rows: [
 companion: 'Manual chassis table p.299: <b>automatic if equipped — use only Mopar ZF 8 &amp; 9 Speed ATF or equivalent</b>; 8-speed operation p.115, fluid/filter p.262. Gearbox code, capacity, pan/filter HELD — not ATF+4, which book assigns to manual box and transfer case. Grey rows.'
 }
 ], [11934,12117,12290]);
-RPF_REGISTER("g|1193", [
+RPF_REGISTER("g|1194", [
 {
 partId: 'fuel-filler-cap', make: 'Chevrolet', model: 'Corvette', y0: 2025, y1: 2025,
 title: 'Fuel Filler — 2025 Chevrolet Corvette (Capless — No Fuel Cap)',
@@ -1056,7 +1056,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual states <b>the capless refueling system does not have a fuel cap</b>; the capless funnel adapter must be inserted and latched for portable containers. Overfilling past the clicks can stall or damage the system. There is no cap to buy for this truck — the funnel adapter number is HELD. Grey rows.'
 }
 ], [12901,12960,13293,14301,19401]);
-RPF_REGISTER("g|1383", [
+RPF_REGISTER("g|1384", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Electric Parking Brake — 2025 Volkswagen ID.4 (Set Before Any Underhood Work) — HELD',
@@ -1108,7 +1108,7 @@ rows: [
 companion: '<b>Verified for 2026, number held:</b> the 2026 Owner\'s Manual (p.690, read first-hand this run) documents the electric parking brake by its indicator logic: <b>pulling the parking brake switch for 1 to 4 seconds turns the indicator on (brake set); pushing it for 1 to 4 seconds turns it off</b>, and the brake system warning light (yellow) must not be illuminated. There is no cable to adjust on this car. The book prints no actuator, caliper or switch number and no rear-pad service mode procedure — all HELD by VIN. Grey rows.'
 }
 ], [14614,14762,14867,14967,18981]);
-RPF_REGISTER("g|1612", [
+RPF_REGISTER("g|1613", [
 {
 partId: 'fuel-filter', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filters — 2026 Ram 2500 6.7L Cummins (Front 3-Micron + Rear 5-Micron, Mopar/Cummins Approved Elements Only — Numbers HELD, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -1130,7 +1130,7 @@ rows: [
 companion: '<b>Verified for 2026 on spec, held on numbers:</b> the genuine 2026 manual\'s diesel fluids table (p.350) states <b>Fuel Filters: Mopar Fuel Filters — must meet 3 micron rating (front mounted filter), must meet 5 micron rating (rear engine mounted filter)</b>, and the biodiesel section (p.348) requires <b>Mopar/Cummins approved fuel filter elements in both engine-mounted assemblies</b> for water separation. The diesel Maintenance Plan carries the rear-filter replacement line. <b>No filter part number is printed in the 2026 book</b>, so none is headlined — confirm both elements by VIN. Grey rows are placeholders only.'
 }
 ], [19519,19561]);
-RPF_REGISTER("g|1625", [
+RPF_REGISTER("g|1626", [
 {
 partId: 'engine-air-filter', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Ram 2500 (Service Verified for 2026 in Both Maintenance Plans — Number HELD, No Number Printed in the 2026 Manual)',
@@ -1172,7 +1172,7 @@ rows: [
 companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 Duramax supplement carries the <b>Engine Air Filter Life System</b> (pp.48-49): replace at the next oil change on REPLACE AT NEXT OIL CHANGE, at the earliest convenience on REPLACE ENGINE AIR FILTER SOON, and reset the display after replacement. <b>No air-filter part number is printed in either 2026 book</b>, so none is headlined and the gasoline truck\'s carried A3244C is NOT cross-applied to the diesel here — match the element coming out and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19538,19581,19644,19822]);
-RPF_REGISTER("g|1644", [
+RPF_REGISTER("g|1645", [
 {
 partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Headlight Bulbs — 2026 Chevrolet Silverado 2500HD (Base Bulbs Replaceable, Higher Trims Dealer-Serviced — Verified for 2026 in the 2026 Owner\'s Manual, Numbers HELD)',
@@ -1194,7 +1194,7 @@ rows: [
 companion: 'Spec entry — <b>verified structure for 2026, numbers held</b>: the genuine 2026 manual (pp.300-302) gives the <b>base level headlight assembly an owner bulb-replacement procedure</b> (cover, socket counterclockwise, connector clip) and directs <b>midlevel headlight replacement and uplevel service to the dealer</b>, with LED lighting assemblies dealer-replaced. Headlight aim is preset. <b>No headlight bulb number is printed in the 2026 book</b>, so none is headlined — do not carry a halogen number from an earlier HD layer into 2026 scope without a GM catalog line naming 2026. Grey rows are placeholders only.'
 }
 ], [19623,19791]);
-RPF_REGISTER("g|1716", [
+RPF_REGISTER("g|1717", [
 {
 partId: 'steering-rack', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Steering Rack — 2026 Chevrolet Trax (Column-Mounted Electric Rack-and-Pinion Verified for 2026 — Number HELD)',
@@ -1216,7 +1216,7 @@ rows: [
 companion: 'Type <b>verified for 2026, number held</b>: GMC Pressroom\'s 2026 Yukon specifications (read first-hand this run) list the steering type as <b>electric power-assisted rack-and-pinion</b> — there is no hydraulic pump, reservoir or fluid (live power-steering-fluid entry). Rack, motor, tie-rod and boot numbers are HELD — confirm by VIN, and expect a steering learn/calibration procedure after replacement per GM service information (procedure HELD). Grey rows are placeholders only.'
 }
 ], [20568,20816]);
-RPF_REGISTER("g|1877", [
+RPF_REGISTER("g|1878", [
 {
 partId: 'oil-filter', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Mazda MX-5 Miata 2.0L (Number HELD For 2026, Order By VIN)',
@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Genesis/Hyundai primary source read this run prints a 2026 2.5T filter number, so none is headlined. This is not a new gap — the live layer\'s Batch 213 research already held the 2.5T filter for 2024, the only earlier 2.5T year, so there is no verified 2.5T number at ANY year in this catalog to carry. <b>Warnings:</b> do NOT order the 2.0T car\'s spin-on can (Hyundai 26300-35505, live 2019-2023) for this engine — the 2.0L is a different, discontinued engine — and do NOT order the 3.3T cartridge (own entry) either; the two 2026 engines do not share a filter. Match the filter removed or confirm by VIN at a Genesis parts counter. Grey rows are placeholders only.'
 }
 ], [23408,23418,23448,23458,23518,24323]);
-RPF_REGISTER("g|1994", [
+RPF_REGISTER("g|1996", [
 {
 partId: 'timing-chain-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Chain Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1320,7 +1320,7 @@ rows: [
 companion: '<b>Held honestly:</b> the timing components themselves ARE fitted (chains, tensioners, guides and sprockets - see the timing-chain and timing-chain-tensioner entries), but Lexus/Toyota catalogue those components INDIVIDUALLY, and no Lexus dealer catalog page offering a single Lexus timing-chain-kit part number for the US 2011 RX 450h was read in this build. Complete kits sold for this engine are aftermarket assemblies whose contents differ from kit to kit (some include VVT sprockets, some do not; some include the oil-pump drive chain, some do not), and aftermarket kit guides disagree with each other about what the correct kit contains - so no kit number from a secondary source is printed. Build the parts list component by component from the Lexus catalog by VIN, or compare any aftermarket kit\'s contents line by line against that list before ordering. Held honestly: no kit number for this car was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25944,26041,26302,26484]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2019", [
 {
 partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Water Pump Mounting Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1342,7 +1342,7 @@ rows: [
 companion: '<b>Held honestly:</b> the water pump mounting joint is sealed; whether this application uses a cut gasket, an O-ring or FIPG sealant was not verified in a primary source read in this build, so no part form and no number is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26002,26575]);
-RPF_REGISTER("g|2041", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'canister-close-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Canister Close Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

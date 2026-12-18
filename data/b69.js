@@ -72,7 +72,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 companion: 'DRiV/MOOG lists <b>CK622225 left and CK622224 right for Challenger 3.6L (2011–2016, then 2017–2023 RWD)</b>, qty 1 each, forged steel, ball joint and bushings included, non-adjustable, scoped 2015–2023. <b>Big trap, different from Charger:</b> the Challenger 5.7L line on these numbers <b>ends in 2014</b> and there are no 6.4/6.2L lines — V8 cars take different arms (a 6.2/6.4L RK620258 line was seen), and AWD is not covered. Forward lower arm only, not the rearward tension or upper arm. DRiV left/right length and grease-fitting specs are asymmetric as printed, so match listing photos. Alignment after. No verified specific listing yet — grey rows.'
 }
 ], [9314,9474]);
-RPF_REGISTER("g|1108", [
+RPF_REGISTER("g|1109", [
 {
 partId: 'fuel-filler-cap', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'Fuel Filler — 2025 Chevrolet Silverado 1500 (Pickup Capless vs Chassis Cab Locking Cap)',
@@ -104,7 +104,7 @@ rows: [
 companion: 'Official GM 2026 GMC Sierra/Sierra Denali 1500 Owner Manual 86595943 C (GMNA-Localizing-U.S./Canada/Mexico-19411199), read first-hand this run on GM contentdelivery, Fuel Filling section: <b>pickup trucks are capless — there is no fuel cap to buy</b>, and a funnel adapter is required for portable-container fueling; <b>chassis cab trucks use a key-locked cap</b>. Verify the body before ordering anything; filler and cap numbers HELD. Grey rows.'
 }
 ], [12072,12218,18215]);
-RPF_REGISTER("g|1203", [
+RPF_REGISTER("g|1204", [
 {
 partId: 'rear-axle-fluid', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Rear Axle Fluid (AWD) — 2025 Buick Enclave (Dealer Fluid, 150,000 / 75,000 mi)',
@@ -136,7 +136,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 as a deferral</b>: same p.395 line as the front axle — <b>See your dealer</b>. Additive need for the locking rear axle (if equipped), ratio, spec and capacity are not printed and are HELD by VIN/RPO. Open/locking and L87/LT4 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12965,13299,19408]);
-RPF_REGISTER("g|1309", [
+RPF_REGISTER("g|1310", [
 {
 partId: 'ignition-coils', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Kia Sportage 2.5L Gas (Set Of 4)',
@@ -248,7 +248,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — the spark-plug explanation names the <b>ignition coil boot</b> (wipe the boot bottom and plug insulator), plugs replace every <b>96,000 mi</b> normal (more frequently severe), and the engine is four cylinders, so the quantity is <b>4 — price the set, label each vs set</b> — across to the 2024 car and labelled carried; EPA read this run confirms the 2024 engine is <b>2.5 L, 4 cyl</b>. <b>Wide-range note:</b> a wide-range 2023-2024 ignition-coils entry already exists in this catalog (number held; swap a suspect coil to another cylinder and see whether the misfire follows, and inspect that cylinder\'s plug first). <b>Held honestly:</b> coil design and part number stay HELD; hybrid 1.6T coils are never assumed. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13734,14459,17106,17141,17152,17408,20989,21877,21912,22360,25558]);
-RPF_REGISTER("g|1345", [
+RPF_REGISTER("g|1346", [
 {
 partId: 'brake-hose', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Brake Hoses — 2025 Chevrolet Equinox 1.5L Turbo LSD (By Corner)',
@@ -330,7 +330,7 @@ rows: [
 companion: '<b>Verified for 2024:</b> Kia\'s own 2024 Sportage book, read first-hand this run, carries a <b>Brake hoses and lines</b> Explanation item — visually check for proper installation, chafing, cracks, deterioration and any leakage; replace any deteriorated or damaged parts immediately — and its schedule lists <b>Brake lines, hoses and connections</b> for inspection. The fluid behind them is also verified for 2024 in that book\'s Recommended Lubricants table: <b>SAE J1704 DOT-4 LV / FMVSS 116 DOT-4 / ISO4925 CLASS-6</b>, inspected every 8,000 mi / 12 months and replaced every 48,000 mi / 48 months. Hose lengths, fittings and numbers are <b>not printed</b> — HELD by corner and VIN. Grey rows.'
 }
 ], [14172,14205,17938,20887,20926,21055,21223,25590]);
-RPF_REGISTER("g|1407", [
+RPF_REGISTER("g|1408", [
 {
 partId: 'spark-plugs', make: 'Lexus', model: 'ES', engine: 'ES 300h Hybrid', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Lexus ES 300h (DENSO FC16HR-Q8 Iridium, 0.8 mm, Do Not Gap)',
@@ -362,7 +362,7 @@ rows: [
 companion: '2026 ES 350h Owner Manual, Specifications, read first-hand: the A25A-FXS is designed for <b>DENSO FC16HR-Q8 iridium spark plugs gapped at 0.8 mm (0.03 in.)</b> — leave the gap as-is; iridium tips are damaged by adjustment. This is verified in the 2026 book itself, not carried: it happens to be the same plug the 2019-2025 hybrid used, while the sixth-generation system around it is new. Four-cylinder job — price a set of 4. <b>Traps:</b> the old V6 plug FK20HBR8 and the older hybrid FK16HR-A8 are different plugs, and there is no V6 in the 2026 lineup. Toyota-box number HELD. Counterfeit floor applies on any hunt. Grey rows.'
 }
 ], [14856,14958,21735]);
-RPF_REGISTER("g|1598", [
+RPF_REGISTER("g|1599", [
 {
 partId: 'complete-transmission', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Transmission (10-Speed Automatic) — 2026 GMC Yukon (Type and Axle Ratio Verified for 2026 in GMC Pressroom — Assembly Number HELD)',
@@ -384,7 +384,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b> on type: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists a <b>10-speed automatic, axle ratio 3.23</b> behind every engine in the line. No GM transmission assembly number was verified for 2026, so none is printed — a transmission is ordered by VIN and RPO, never by this page. Grey rows are placeholders only.'
 }
 ], [19116,21256]);
-RPF_REGISTER("g|1654", [
+RPF_REGISTER("g|1655", [
 {
 partId: 'serpentine-belt', make: 'GMC', model: 'Sierra 2500HD', motor: 'Gas', engine: '6.6L V8 (L8T)', y0: 2026, y1: 2026,
 title: 'Drive Belt — 2026 GMC Sierra 2500HD (6.6L L8T — Routing Single AND Dual Generator Verified for 2026 in the 2026 Manual, Belt Number HELD)',
@@ -406,7 +406,7 @@ rows: [
 companion: '<b>Routing verified for 2026, number held:</b> the genuine 2026 manual\'s Engine Drive Belt Routing pages (pp.378-379) print <b>6.6L Engine (Single Generator) and 6.6L Engine (Dual Generator)</b> routings — check which fitment YOUR truck has before ordering, because the belts differ. No belt part number is printed in the 2026 book, so none is headlined. The Duramax runs a different two-belt arrangement (own entry). Grey rows.'
 }
 ], [19661,19816]);
-RPF_REGISTER("g|1834", [
+RPF_REGISTER("g|1835", [
 {
 partId: 'wiper-blades-rear', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Chevrolet Blazer (2026 Size and Number HELD)',
@@ -438,7 +438,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no 2026 rear blade size or number was primary-verified this run. <b>Body-style trap:</b> the E-Class sedan has no rear wiper — a rear blade belongs to the wagon cars (the E 450 4MATIC All-Terrain and, new for 2026 in EPA listings, the AMG E 53 wagon) only; a sedan listing for a rear blade is wrong. Match the blade coming off the car or confirm by VIN. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [22829,22875,22997]);
-RPF_REGISTER("g|1992", [
+RPF_REGISTER("g|1993", [
 {
 partId: 'tail-light-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tail Light Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -468,5 +468,15 @@ rows: [
 { brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tail light assemblies ARE fitted, left and right, in a two-piece design for the 2015-2016 cars (an upper section on the body and the main lower assembly on the rear quarter), so this part type splits by SIDE and by SECTION before any number can be named. Tail light numbers circulating in secondary sources for the 2015-2016 lower assemblies were not read on a Honda dealer catalog page tying them to the 2016 CR-V in this build - the AutoNation Parts pages surfaced for tail light assemblies in this build were for other Honda models/generations, not this car - so no number is printed. Confirm side and section (upper vs lower) by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Tail Light Assembly - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Tail Light Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tail light assemblies ARE fitted (body-side and liftgate-side sections, left and right); their numbers were not verified in this build - a section is matched by its position on the car and ordered by VIN, never as a generic set. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25933,26221,26460]);
+], [25933,26221,26460,26680]);

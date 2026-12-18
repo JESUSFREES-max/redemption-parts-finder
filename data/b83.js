@@ -424,7 +424,7 @@ rows: [
 companion: '2025 Toyota Grand Highlander Hybrid Owner\'s Manual (hybrid book OM0E112U, covering the 2.5L Hybrid and the 2.4L Hybrid MAX), Specifications, printed p.570, read first-hand: <b>fuel type unleaded gasoline only, octane rating 87 AKI (Research Octane Number 91) or higher, fuel tank capacity 17.2 gal (65 L)</b> — the hybrid cars\' tank figure, also carried in this catalog\'s live Hybrid MAX fuel entry. <b>Trap:</b> the gas car\'s tank is 17.8 gal. Grey rows.'
 }
 ], [6512,15273]);
-RPF_REGISTER("g|1257", [
+RPF_REGISTER("g|1258", [
 {
 partId: 'headlight-assembly', make: 'Subaru', model: 'Outback', y0: 2025, y1: 2025,
 title: 'Headlight Assembly — 2025 Subaru Outback (By VIN/Trim)',
@@ -496,7 +496,7 @@ rows: [
 companion: '<b>Held honestly:</b> assembly part numbers, grade variants and left/right splits are not printed in any 2026 source read this run — HELD by VIN and side, and no interchange between variants is assumed. The 2026 car is a carryover body, which is a lead for a parts counter to check, not verification that a 2021-2025 assembly fits a 2026 car. Grey rows are placeholders only.'
 }
 ], [13471,14497,14878,14942,14983,15017,19003]);
-RPF_REGISTER("g|1358", [
+RPF_REGISTER("g|1359", [
 {
 partId: 'chassis-lubrication', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
 title: 'Chassis Lubrication — 2025 GMC Yukon (NLGI #2 LB / GC-LB)',
@@ -548,7 +548,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fluids table (p.373) specifies <b>chassis lubricant meeting requirements of NLGI #2, Category LB or GC-LB</b>. Hinges, lock cylinders and linkage take the separate Multi-Purpose Lubricant (Superlube) line in the same table — a different product. Fitting count and locations HELD to service information. Grey rows.'
 }
 ], [14323,18211,19620,19788,19835]);
-RPF_REGISTER("g|1379", [
+RPF_REGISTER("g|1380", [
 {
 partId: 'ignition-coils', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Chevrolet Blazer 3.6L V6 (Set Of 6) — HELD',
@@ -590,7 +590,7 @@ rows: [
 companion: '<b>Held honestly:</b> the genuine 2026 manual covers the ignition system only as far as the plug spec (ILKAR8AB8G at 0.8 mm — own entry); it prints <b>no coil number</b>, so none is printed here. A V6 takes a <b>set of 6</b>. Diagnose a misfire by swapping coils between cylinders before ordering — on a direct-injection turbo engine, injector and carbon faults imitate coil failures. Grey rows.'
 }
 ], [14538,14804,17272,19509]);
-RPF_REGISTER("g|1483", [
+RPF_REGISTER("g|1484", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'Q7', y0: 2025, y1: 2025,
 title: 'Coolant / Antifreeze — 2025 Audi Q7 / SQ7 (G12evo, TL 774 L — Premix Jug G12E0501GRTU)',
@@ -614,7 +614,7 @@ url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
 companion: 'First-hand 2025 confirmation: the <b>2025 Owner\'s Manual Cooling system section (read this run)</b> names the coolant additive for this car — <b>G12evo (TL 774 L)</b>, mixed with distilled water only; the printed mixture table gives <b>min 40 / max 45 percent in warm regions and min 50 / max 55 percent in cold regions</b>, and if G12evo is unavailable in an emergency the book says use distilled water only and add NO other additive. This jug is the genuine G12evo coolant, <b>50/50 premixed</b> (the jug number stands on this catalog\'s live 2019-2024 Q3 verification): pour it in straight, no water to add. Level must sit between the expansion-tank markings with the engine cold; never add coolant to an empty tank. <b>Never</b> orange Dex-Cool and never green universal coolant. Grey rows.'
 }
 ], [15628,15774]);
-RPF_REGISTER("g|1700", [
+RPF_REGISTER("g|1701", [
 {
 partId: 'drive-belt', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Engine Drive Belt — 2026 GMC Sierra 3500HD (Belt Routing Verified for Single and Dual Generator in the 2026 Manuals; Belt Number HELD)',
@@ -636,7 +636,7 @@ rows: [
 companion: 'Routing <b>verified for 2026, belt number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Drive Belt Routing, pp.373-374) prints separate routings for the gas 6.6L with a <b>single generator and with dual generators</b>; the 6.6L Duramax supplement (86595977 C, read first-hand this run) (p.65) prints the <b>L5P single-generator and dual-generator routings plus a separate fan drive belt routing</b>. <b>A gas single-generator belt, a gas dual-generator belt and a diesel belt are different applications.</b> No belt number or length is printed — held by VIN, engine and generator fitment. Grey rows.'
 }
 ], [20218,20237]);
-RPF_REGISTER("g|1783", [
+RPF_REGISTER("g|1784", [
 {
 partId: 'heater-core', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Heater Core — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -658,7 +658,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a heater-core number, and cabin heat on this EV involves separate coolant circuits including 3rd-row heating (live coolant entry context) — <b>do not sell a gas-car heater core for this car</b>. What the car carries is service data by VIN, HELD here. Grey rows.'
 }
 ], [22070,22342]);
-RPF_REGISTER("g|1930", [
+RPF_REGISTER("g|1931", [
 {
 partId: 'cooling-fan', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Engine Cooling Fan — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Fan and Clutch Follow Engine)',
@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cooling fan or fan clutch part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed; hold by VIN and engine (gas vs Duramax fitments are not assumed to share a fan or clutch). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records, from both 2026 books, that the truck has a <b>clutched engine cooling fan</b> whose clutch engages under heavy loading, towing or high outside temperatures — carried as corroboration of fan type only, never as a 2025 source or number, and not a basis for an electric-fan conversion. Grey rows are placeholders only.'
 }
 ], [25753,25772]);
-RPF_REGISTER("g|1942", [
+RPF_REGISTER("g|1943", [
 {
 partId: 'serpentine-belt', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Serpentine Belt — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -702,7 +702,7 @@ rows: [
 companion: '<b>Held honestly:</b> one multi-rib serpentine (drive) belt IS fitted, running the alternator, A/C compressor and water pump on the 1.8L Nu — there is no power-steering pump on the belt run (electric MDPS steering, batch 1364). The Owner’s Manual’s maintenance schedule carries the drive-belt inspection item, but the sources read in this build print no belt part number or rib/length figure, so none is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25854,26212]);
-RPF_REGISTER("g|1949", [
+RPF_REGISTER("g|1950", [
 {
 partId: 'coolant-temperature-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Temperature Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -744,7 +744,7 @@ rows: [
 companion: '<b>Held honestly:</b> an engine coolant temperature sensor IS fitted - it is the 89422-family water temperature sender the ECM uses for fueling and thermal management of the gasoline engine (separate from the hybrid inverter coolant circuit, which has its own temperature monitoring - do not confuse the two systems when diagnosing). Aftermarket listings for this car\'s coolant sensor replace SEVERAL different Lexus numbers at once, which means the secondary sources do not agree on one number for the 2011 RX 450h, and no Lexus dealer catalog page tying one coolant-temperature-sensor number to this car was read in this build, so no number is printed rather than guessed. Match the number and connector off the sensor being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25863,26048,26342,26490]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2066", [
 {
 partId: 'exhaust-manifold', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Exhaust Manifold — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -631,7 +631,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> water pump <b>19200-RDV-J01</b> (comes with its gasket), carried from this catalog\'s live 2018-2025 Odyssey entry (verified there from the Honda Dream Shop-derived 2019 Odyssey parts list and the genuine-parts timing kit listing with explicit Odyssey 2018-2023 fitment; the same pump is headlined for the SOHC Pilot / Ridgeline) and labelled carried for 2026, confirm by VIN. The pump is <b>timing-belt driven</b> and sits behind the belt — the 2026 manual\'s Maintenance Minder sub item 4 pairs the belt with \'inspect water pump\' (verified for 2026 this run), and the standard job replaces it with the belt, tensioner and idler rather than paying the labor twice. Coolant is Honda Type 2 (see that entry; 2026 change capacity 1.70 US gal including the reserve tank). No verified specific listing yet — grey rows.'
 }
 ], [6199,6603,15159,15191,18470]);
-RPF_REGISTER("g|1150", [
+RPF_REGISTER("g|1151", [
 {
 partId: 'differential-fluid', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
 title: 'Rear Axle Fluid — 2025 Chevrolet Blazer AWD (See Dealer; 150,000 Normal / 75,000 Severe)',
@@ -673,7 +673,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) Recommended Fluids table (p.324) lists the rear axle (all-wheel drive) only as <b>see your dealer</b> — no grade or capacity is printed, so none is printed here. Verified schedule context (p.320): change rear axle fluid if equipped with AWD every <b>150,000 mi normal service / 75,000 mi severe service</b>, with the power-wash warning for the axle output seals quoted on the transfer case entry. FWD cars have no rear axle to service. Grey rows are placeholders only.'
 }
 ], [12383,12414,12657,22816]);
-RPF_REGISTER("g|1214", [
+RPF_REGISTER("g|1215", [
 {
 partId: 'oil-drain-plug-gasket', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Oil Drain Plug Washer \u2014 2025 Frontier (New Washer Every Change)',
@@ -725,7 +725,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no R53 owner-book page read this run states the drain-plug washer or its torque, so neither a washer number nor a torque is printed — unlike the Murano, whose 2026 book prints both (Batch 985); that car\'s washer practice is <b>not borrowed</b> across models. Treat the washer as a replace-at-service audit item and confirm its number by VIN. Grey rows are placeholders only.'
 }
 ], [13087,13253,14781,21841,21954]);
-RPF_REGISTER("g|1586", [
+RPF_REGISTER("g|1587", [
 {
 partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Chevrolet Colorado (13.3 in / 337 mm, Verified for 2026 in Chevrolet Pressroom — Rotor Number HELD)',
@@ -747,7 +747,7 @@ rows: [
 companion: 'Spec entry — <b>dimensions read for 2026, number held</b>: 2026 Canyon specification data read first-hand this run prints <b>rear brake rotor diameter 13.3 in</b> on the same 4-wheel disc / DuraLife system verified in GM order data. The rear rotor part number was not verified in a GMC catalog line this run, so it stays HELD — measure the disc coming off and confirm by VIN. The rear calipers work with the <b>electric parking brake</b> (the 2026 manual\'s Electric Parking Brake section) — use the service procedure, never force a piston back. Axle pairs. Grey rows.'
 }
 ], [19025,20284]);
-RPF_REGISTER("g|1593", [
+RPF_REGISTER("g|1594", [
 {
 partId: 'tire', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Tires by Size — 2026 GMC Yukon (275/60R20, 275/50R22, 285/40R24 — Verified for 2026 in GMC Pressroom Specifications)',
@@ -769,7 +769,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>275/60R20, 275/50R22 and 285/40R24</b> for the combined Yukon/Yukon XL line. <b>XL note:</b> the sheet does not split tire sizes by wheelbase, but the XL\'s longer wheelbase DOES change the turning circle (13.2 m on 20/22-in, 13.6 m on 24-in, against 12.0/12.4 m short) — a wheelbase effect, disclosed rather than hidden. The Tire and Loading Information placard on YOUR driver\'s door jamb governs size and cold pressure. Grey rows are placeholders only.'
 }
 ], [19109,21252]);
-RPF_REGISTER("g|1801", [
+RPF_REGISTER("g|1802", [
 {
 partId: 'coolant-reservoir', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Genesis GV70 (Number HELD)',
@@ -791,7 +791,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a reservoir part number for the 2026 N car. Reservoir numbers HELD by VIN; cap pressure and tank shape are read from the part on the car, never from the standard car book. Grey rows are placeholders only.'
 }
 ], [22389,22473]);
-RPF_REGISTER("g|1893", [
+RPF_REGISTER("g|1894", [
 {
 partId: 'key-fob-battery', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Mercedes-Benz EQS SUV (CR2032 3 V — CARRIED From The Live 2023–2025 Layer)',
@@ -813,7 +813,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this cell is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s \'Replacing the key battery\' section states its Requirements plainly: \' <b>You require a CR 2032 3 V cell battery</b>\' — remove the emergency key, use it to open the cover, tap the old cell out, and fit the new cell with the <b>positive pole facing upwards</b>, handled with a lint-free cloth. Mercedes-Benz recommends replacement at a qualified specialist workshop, and the manual\'s danger warning is not decoration: a swallowed button cell can cause severe internal burns within two hours — keep cells away from children and get medical help immediately if one is swallowed. <b>Asymmetry trap, stated plainly:</b> this SUV\'s book names CR2032, so this entry carries it; the EQE SEDAN\'s book retrieved in its own layer never names a cell, so the sedan\'s key entry stays HELD — do not harmonise the two entries in either direction, and do not treat a family claim (\'all EQ keys take CR2032\') as a source for either car. Grey rows.'
 }
 ], [24103,24143]);
-RPF_REGISTER("g|1916", [
+RPF_REGISTER("g|1917", [
 {
 partId: 'washer-fluid', make: 'BMW', model: 'X7', y0: 2024, y1: 2024,
 title: 'Windshield Washer Fluid — 2024 BMW X7 (BMW Windshield Washer Concentrate Or Equivalent, One Tank — Minimum Fill 0.4 US gal / 2 Liters, Book pp.376-377 — Verified For 2024)',

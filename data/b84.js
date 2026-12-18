@@ -730,7 +730,7 @@ rows: [
 companion: 'Book figures carried from the first-hand-verified CX-50 book tables (Batch 789, 2025 book) with the carry disclosed — the AWD hardware is unchanged for 2026: <b>Lubricant Quality: transfer case oil — Mazda Long Life Hypoid Gear Oil SG1</b>, footnoted <b>replacement is necessary when the component is submerged in water</b>; <b>Capacity 0.40 L (0.42 US qt)</b> — one fill for both gas engines on the CX-50; the CX-5 book\'s per-engine transfer split is a different car and is never copied here. US 2026 CX-50 is an all-wheel-drive line-up, so the transfer case is real hardware, but no printed interval exists to sell fluid against. The Hybrid has no transfer case — its eAWD is a different scope. Grey rows.'
 }
 ], [7514,14121,14240,14258,16692]);
-RPF_REGISTER("g|973", [
+RPF_REGISTER("g|974", [
 {
 partId: 'ac-refrigerant', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 GMC Hummer EV Pickup (Underhood Label Type and Amount Only)',
@@ -762,7 +762,7 @@ rows: [
 companion: 'Capacities p.299: <b>for air conditioning refrigerant charge type and amount, see the refrigerant label under the hood</b>; dealer for more information. Cooling p.240 adds why it matters: the A/C compressor also cools HV battery coolant when pack temperature rises. Book names no refrigerant, grams or oil, so none assumed. Read your car label before recovery/charging. Grey rows.'
 }
 ], [11027,11148,11197]);
-RPF_REGISTER("g|980", [
+RPF_REGISTER("g|981", [
 {
 partId: 'windshield', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
 title: 'Windshield — 2024–2025 Tesla Cybertruck (Camera Area; Lightbar Bonds to Glass)',
@@ -802,9 +802,19 @@ rows: [
 { brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a laminated windshield IS fitted, but there is no one windshield number for a 2016 CR-V - the glass splits by TRIM and equipment: the Touring carries the Honda Sensing suite (Collision Mitigation Braking System, Forward Collision Warning and Lane Departure Warning are Touring-only in Honda Newsroom 2016 CR-V Specifications & Features), whose forward camera looks through the windshield, so Sensing glass differs from the glass on LX/SE/EX/EX-L cars. Windshield numbers circulating in glass-shop and secondary guides for this split were not read on a Honda dealer catalog page tying them to the US 2016 CR-V in this build, so no number is printed. Confirm trim/Sensing equipment by VIN before ordering, and plan on camera calibration after glass replacement on a Sensing car. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Windshield - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the windshield IS a fitted, bonded glass part on this car, in more than one equipment form (rain sensor / lane-keeping and heated-wiper-park variants exist on this generation), so the glass form matters; no glass part number is printed - windshield glass is ordered by VIN and the car\'s equipment by a glass installer, never from a generic listing. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11091,26029,26232,26466]);
-RPF_REGISTER("g|1029", [
+], [11091,26029,26232,26466,26691]);
+RPF_REGISTER("g|1030", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Full-Size Spare — 2025 Silverado 3500HD (If Equipped; No TPMS Sensor)',
@@ -836,7 +846,7 @@ rows: [
 companion: '<b>Held on size:</b> no spare size or pressure was read as a verified 2026 record for this truck this run, so none is headlined. The spare and its hoist live under the rear of the truck; a dually\'s spare position and wheel finish differ from a single-rear-wheel truck\'s — confirm what YOUR truck carries, and its pressure, against the door-jamb placard before a trip. Grey rows are placeholders only.'
 }
 ], [11670,11742,19844]);
-RPF_REGISTER("g|1482", [
+RPF_REGISTER("g|1483", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q7', engine: '2.0L Turbo', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Audi Q7 45 TFSI (Set of 4 — Plug Number HELD, Order by VIN)',
@@ -868,7 +878,7 @@ rows: [
 companion: 'Spec entry — <b>held honestly:</b> the 45 TFSI is a different tune of the same engine, and a plug verified for an early car or for the 40 tune is not asserted for this tune in 2025. This catalog held the 2022-2024 US Q3 plugs for lack of a Q3-by-name primary source, nothing read this run supplies one for 2025, and the 2025 Owner\'s Manual prints no plug number — so <b>no plug number is headlined</b>. Set of 4. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [15625,15772,15773]);
-RPF_REGISTER("g|1585", [
+RPF_REGISTER("g|1586", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Chevrolet Colorado (NONE — Electric Power-Assisted Rack-and-Pinion Steering, Verified for 2026)',
@@ -900,7 +910,7 @@ rows: [
 companion: 'There is <b>no power steering fluid to buy or top up</b> on this truck, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the steering type as <b>electric power-assisted rack-and-pinion</b>. There is no steering reservoir under the hood; heavy steering or a steering warning is an electrical/EPS diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19021,19106,21251]);
-RPF_REGISTER("g|1693", [
+RPF_REGISTER("g|1694", [
 {
 partId: 'radiator', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Radiator — 2026 GMC Sierra 3500HD (DEX-COOL System Verified in the 2026 Owner\'s Manual; Radiator Number HELD)',
@@ -922,7 +932,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
 ], [20195,20230]);
-RPF_REGISTER("g|1952", [
+RPF_REGISTER("g|1953", [
 {
 partId: 'coolant-reservoir', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Reservoir — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -964,7 +974,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant reservoirs ARE fitted - but there is no one reservoir on this car, there are TWO, one per cooling loop, and they are different parts: the Lexus RX 450h Owners Manual engine-compartment list names the Engine coolant reservoir and the Power control unit coolant reservoir as separate items, each with its own reservoir cap and its own FULL/LOW lines, and the manual checks and fills the two reservoirs separately. The engine reservoir serves the engine loop; the power control unit (inverter) reservoir serves the independent inverter loop. Reservoir numbers circulating in secondary sources, including dual-chamber tank claims for other Lexus hybrids, were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed for either tank. Confirm which loop the tank is for, and confirm by VIN, before ordering - the two tanks do not interchange. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - the primary sources read split this part into two loop-specific tanks, so no single number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25868,26066,26313,26497]);
-RPF_REGISTER("g|2069", [
+RPF_REGISTER("g|2073", [
 {
 partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Crankshaft Front Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',

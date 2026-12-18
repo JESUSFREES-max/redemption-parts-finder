@@ -187,7 +187,7 @@ rows: [
 companion: '2026 Nissan Murano Owner\'s Manual OM26EA 0Z53U0 (©2025 Nissan North America; official book read via disclosed mirror — Nissan USA manuals selector is dynamic) p.558 specifies the car\'s multi-purpose grease directly: <b>NLGI No. 2, lithium soap base</b>. No brand or cartridge number is printed in the book — none invented here. Grey rows.'
 }
 ], [8870,9184,13101,18328,18825,21864]);
-RPF_REGISTER("g|1342", [
+RPF_REGISTER("g|1343", [
 {
 partId: 'spare-tire', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Temporary Spare Tire — 2025 Mazda CX-5 2.5L Turbo (T155/90D17, 60 Psi)',
@@ -229,7 +229,7 @@ rows: [
 companion: 'Temporary spare (U.S.A. and Canada): <b>T155/90D17 101M at 420 kPa (60 psi)</b> — verified first-hand in the 2025 gas book (which prints no engine split for the spare, unlike the CX-5 book) and <b>confirmed for 2026 in the genuine 2026 Hybrid book, which lists the same T155/90D17 101M compact spare</b>: one spare size for the whole 2026 range. The Mexico spare in the gas book (185/80R17 at 320 kPa, 46 psi) is fenced — an OCR pass that reads 46 psi into the US row is reading the wrong market\'s line. Lug torque 108-147 N-m (80-108 ft-lbf). Grey rows.'
 }
 ], [14119,14238,14256,16719]);
-RPF_REGISTER("g|1510", [
+RPF_REGISTER("g|1511", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Express', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Chevrolet Express (4.3L V6 / 6.6L V8 — A3228C, GM 84612001, Carried; One Element Both Engines)',
@@ -251,7 +251,7 @@ rows: [
 companion: 'One element for BOTH engines. Disclosure: <b>A3228C / GM 84612001</b> is carried from this catalog live 2023-2024 Savana air-filter entry — the 2023 and 2024 GMC manuals read there print a single air-filter row for both engines, and the 2023 book single six-screw housing procedure confirms the housings unified for 2023 on. The 2025 schedule, read first-hand this run, still calls for engine air filter replacement every 45,000 miles or 48 months. <b>Trap: do not carry the 2021-2022 6.6L element A3221C forward — from 2023 the 6.6L converged on A3228C.</b> Confirm by VIN and match the element coming out if there is any doubt. Grey rows.'
 }
 ], [16107,16265]);
-RPF_REGISTER("g|1728", [
+RPF_REGISTER("g|1729", [
 // Batch 960: GMC Yukon 2026 second layer — built 2026-12-13.
 {
 partId: 'transmission-filter', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
@@ -274,7 +274,7 @@ rows: [
 companion: 'Service entry, <b>verified for 2026</b> on the service: the 2026 combined Yukon/Yukon XL manual\'s severe-service schedule calls for an <b>automatic transmission fluid AND filter change at 45,000 mi</b>. No GM filter number was verified for 2026, so none is printed — confirm by VIN. The fluid is DEXRON ULV (see the transmission-fluid entry). Grey rows are placeholders only.'
 }
 ], [20815,21258]);
-RPF_REGISTER("g|1908", [
+RPF_REGISTER("g|1909", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2024, y1: 2024,
 title: 'Engine Air Filter — 2024 Mercedes-Benz E-Class (Each, By Engine/VIN) — HELD',

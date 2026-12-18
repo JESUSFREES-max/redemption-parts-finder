@@ -389,7 +389,7 @@ rows: [
 companion: '2020 manual p.292: <b>base 130 ft-lb (176 N·m), SRT 111 ft-lb (150 N·m)</b>, both M14 x 1.50, 22 mm socket. <b>SRT torque is LOWER</b> — do not use one all-Challenger number. Clean dirt/oil off fasteners, star pattern, each nut twice, calibrated wrench, recheck after 25 miles. Scoped to 2020; seat style must match your wheels. No verified specific listing yet — grey rows.'
 }
 ], [9333,9492]);
-RPF_REGISTER("g|1450", [
+RPF_REGISTER("g|1451", [
 {
 partId: 'headlight-bulb', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Headlights — 2025 Porsche Macan (LED — No Replaceable Bulb, Assembly by VIN)',
@@ -411,7 +411,7 @@ rows: [
 companion: 'The 2025 Cayenne\'s headlights are <b>LED units</b> (full-LED headlights appear in the 2025 trim data read this run) — there is <b>no replaceable bulb</b> to order: a failed unit is a complete assembly, ordered by VIN, and aim/leveling is set with Porsche test equipment. Do not order a halogen or HID capsule for this car on the strength of a generic bulb guide — none fits. Grey rows.'
 }
 ], [15456,15532]);
-RPF_REGISTER("g|1476", [
+RPF_REGISTER("g|1477", [
 {
 partId: 'fuses-relays', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Fuses — 2025 BMW X7 (No Table in the Book — Layout at fusecard.bmw.com, Book p.394)',
@@ -453,7 +453,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X7 Owner\'s Manual (part no. 01405A7B198 - II/23), Fuses, p.383</b> — <b>the fuses are located at different positions in the vehicle, and information on fuse assignment, as well as the positions of the fuse boxes, is available on the Internet: fusecard.bmw.com</b> — the book prints NO fuse table, so no fuse assignment or rating is published here. The book\'s warning governs every replacement: <b>incorrect or repaired fuses can overload electrical cables and components — there is a risk of fire; do not repair blown fuses or replace them with fuses with a different colour or amp rating</b>, and the manufacturer recommends having fuses changed by an authorized or qualified service partner or a specialist workshop. Pull the layout for your VIN before pulling a fuse. Grey rows are placeholders only.'
 }
 ], [15500,15721,16599,25117]);
-RPF_REGISTER("g|1671", [
+RPF_REGISTER("g|1672", [
 {
 partId: 'key-fob-battery', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Ford F-250 Super Duty (Flip Key One CR2032 / Push-Button Start One CR2450, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -485,7 +485,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Keys and Remote Controls chapter (Changing the Remote Control Battery, printed pp.76-77): the <b>flip key uses one coin-type 3-volt lithium battery CR2032</b> and the <b>push-button-start remote uses one CR2450</b>, fitted with the + side up. Same year, key type decides — open YOUR fob before buying. Changing the cell does not erase the programmed key. Grey rows.'
 }
 ], [19700,19742,19910]);
-RPF_REGISTER("g|1705", [
+RPF_REGISTER("g|1706", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Chevrolet Trailblazer (1.2L Turbo, DEX-COOL 50/50, 6.7 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -507,7 +507,7 @@ rows: [
 companion: 'Spec <b>verified for 2026</b>: the 2026 manual\'s Recommended Fluids (p.293) specify a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, and Capacities (p.296) print the <b>1.2L cooling system at 6.7 qt (6.3 L)</b>; the schedule drains and fills at <b>150,000 mi or six years</b> (p.289). The GMW3420 standard named in this catalog\'s live 2020-2025 Encore GX coolant verification is <b>CARRIED</b> on that basis — the 2026 fluids table read this run names DEX-COOL without re-printing the standard number. Never mix green conventional coolant into DEX-COOL. Check level cold, on a level surface. Grey rows.'
 }
 ], [20529,20613]);
-RPF_REGISTER("g|1727", [
+RPF_REGISTER("g|1728", [
 {
 partId: 'ignition-coils', make: 'Acura', model: 'MDX', engine: '3.5L V6', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Acura MDX 3.5L — HELD (No Number Verified for 2026)',
@@ -539,7 +539,7 @@ rows: [
 companion: '<b>Held honestly:</b> no coil number was verified for 2026 in a primary source this run. Verified context only: the manual (p.698) specifies <b>DENSO EC22HPR-D7 iridium-tipped plugs, gap 0.027 in. (0.7 mm), do not adjust the gap</b> (live spark-plugs entry) — the V6 job quantity is a <b>set of 6</b> where coils are replaced as a set. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20801,20802,20868]);
-RPF_REGISTER("g|1864", [
+RPF_REGISTER("g|1865", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLE', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Mercedes-Benz GLE (Number HELD For 2026, See Companion)',
@@ -571,7 +571,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 filter number, so none is headlined and none is carried as a headline. This catalog\'s live 2025 S-Class layer HELD this same scope for both engines: no Mercedes source read there prints a W223 oil filter number. The W222 numbers in this catalog (A2761800009 for the M276 V6 car; A1761800800 for the W222 V8 car) appear here ONLY as a do-not-carry warning — both were verified for W222 installations only and are not carried across the generation change or forward a year on habit. Whether the \'3.0L I6 (M256)\' and \'4.0L V8 (M176)\' share one cartridge on this car is NEEDS CONFIRMATION by VIN. The filter is replaced with the oil at every Service A and B. Match the number on the cartridge removed. Grey rows are placeholders only.'
 }
 ], [23238,23288,23338]);
-RPF_REGISTER("g|1870", [
+RPF_REGISTER("g|1871", [
 {
 partId: 'engine-air-filter', make: 'Cadillac', model: 'CT5', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Cadillac CT5 (Numbers HELD For 2026 — Life System And Housing Split Carried In Companion)',
@@ -603,7 +603,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number for either engine, so none is headlined. CARRIED CONTEXT (labelled, not 2026 headlines): this catalog\'s live 2025 X6 layer carries the LCI B58 element as BMW <b>13715A24FB2</b> (single panel filter) and the S68 car as a PAIR of two different elements, <b>13718091495 (cyl 1-4) + 13718091496 (cyl 5-8)</b> — both standing there on earlier X6-by-name ETK verification; neither is asserted for 2026 here. <b>Traps:</b> the pre-LCI element 13718577171 does NOT fit the LCI airbox; the B58 car\'s single element does not fit the V8, the N63 pair 13718613250/251 does not carry over, and a V8 job needs BOTH bank elements, never one. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [23314,23324,23354]);
-RPF_REGISTER("g|1946", [
+RPF_REGISTER("g|1947", [
 {
 partId: 'valve-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Valve Cover Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -645,7 +645,7 @@ rows: [
 companion: '<b>Held honestly:</b> valve cover gaskets ARE fitted - one per cylinder-head cover - but the V6 has TWO banks and the bank 1 and bank 2 cover gaskets are different parts, and the job also involves the spark-plug tube seals, which Lexus catalogue separately. The only application list read in this build that names the 2010-2015 RX 450h for a valve cover gasket set is an aftermarket maker\'s (Fel-Pro) list for its own set - that verifies an aftermarket set exists, not a Lexus part number - and no Lexus dealer catalog page tying a Lexus gasket number for either bank to the US 2011 RX 450h was read, so no number is printed rather than guessed. Confirm bank (front vs rear cover) and whether tube seals are included, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25860,26044,26305,26487]);
-RPF_REGISTER("g|2051", [
+RPF_REGISTER("g|2055", [
 {
 partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Steering Rack — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

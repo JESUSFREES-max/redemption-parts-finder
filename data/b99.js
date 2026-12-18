@@ -508,7 +508,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 companion: 'DRiV/Monroe lists <b>172665 Challenger front qty 2, 3.6L 2012–2016 then 2017–2023 RWD</b>, scoped 2015–2023: spring, mount, insulators, bump stop and hardware included, passive, <b>25.5 in extended / 20.36 in compressed / 5.14 in travel</b>. <b>No V8 or AWD lines</b>, and the indexed table showed no standard-vs-sport suspension footnote — confirm your suspension code and ride height before ordering. Replace in pairs, alignment after. No verified specific listing yet — grey rows.'
 }
 ], [9318,9478]);
-RPF_REGISTER("g|1056", [
+RPF_REGISTER("g|1057", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Lexus LC 500 (Number HELD; 9.1 qt With Filter)',
@@ -571,7 +571,7 @@ rows: [
 companion: 'Manual engine compartment p.495 locates <b>engine oil filter p.497</b>. No Subaru filter number in pages read, and the catalog 2019-2024 entry is <b>not carried into the redesign</b> — bypass/thread claims HELD until Subaru catalog by VIN. Drain gasket is a job item, held with it. Grey rows.'
 }
 ], [11840,11864,11892,11950,12002,12076]);
-RPF_REGISTER("g|1209", [
+RPF_REGISTER("g|1210", [
 {
 partId: 'liftgate-support-strut', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Gas Struts — 2025 Buick Enclave (100,000 mi Or 10 Years)',
@@ -613,7 +613,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 schedule (p.391) prints <b>replace hood and/or body lift support gas struts every 100,000 mi or 10 years</b>, and the Vehicle Care section covers the hood/liftgate gas struts that lift and hold those panels open. Inspect for wear/cracks; a failing strut is a serious-injury warning. Positions and numbers HELD. Grey rows.'
 }
 ], [12986,13317,14321,19428]);
-RPF_REGISTER("g|1565", [
+RPF_REGISTER("g|1566", [
 {
 partId: 'ac-compressor-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'A/C Compressor Oil — 2026 Honda Accord Hybrid (ND-OIL 11 POE, 7.32–8.24 cu-in — Verified in the 2026 Owner Manual)',
@@ -635,7 +635,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): the hybrid\'s A/C compressor lubricant is <b>ND-OIL 11 (POE)</b>, total quantity <b>7.32–8.24 cu-in (120–135 cm3)</b>. The quantity is the TOTAL system charge, not a top-up amount; how much goes back in depends on which component was replaced. The gas car\'s oil is ND-OIL 14 — a different oil for its compressor. Grey rows.'
 }
 ], [17783,17951]);
-RPF_REGISTER("g|1587", [
+RPF_REGISTER("g|1588", [
 {
 partId: 'engine-oil', make: 'Ram', model: '1500', engine: '5.7L Hemi V8', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Ram 1500 5.7L HEMI V8 (SAE 0W-20 MS-6395 Full Synthetic, 7 qt With Filter, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -657,7 +657,7 @@ rows: [
 companion: '2026 Dodge Durango Owner\'s Manual 26_WD_OM_EN_USC (First Edition, © FCA US LLC; official book read via disclosed mirror at manua.ls — Mopar\'s own manual access is a sign-in selector) p.279: <b>5.7L engine oil with filter 7 qt (6.6 L)</b>; oil selection grouped with the 3.6L at p.234 → p.276 (0W-20 MS-6395, API Starburst — see the 3.6L entry for the mirror-page disclosure). <b>Trap:</b> older 5.7L habit was 5W-20 — the current Durango books print 0W-20. Cap 10,000 mi / 12 months / 350 hours. Grey rows.'
 }
 ], [19059,21963]);
-RPF_REGISTER("g|1606", [
+RPF_REGISTER("g|1607", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'Mustang', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Ford Mustang (Rotor Dimensions Verified for 2026 in Ford Media Specifications; Number HELD)',
@@ -739,7 +739,7 @@ rows: [
 companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications\' F-450 column prints the rear brakes as <b>400 x 20 mm vented rotors, sliding dual-piston calipers, 64 mm pistons</b> — the largest rear brake in the Super Duty pickup line. <b>The F-250/F-350 column\'s 363 x 20 mm rear rotor is NOT claimed here.</b> <b>Held honestly:</b> no primary source read this run pinned a rear rotor part number to the 2026 F-450, so none is printed — measure and confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [19438,19439,19693,19694,19735,19736,19903,19904]);
-RPF_REGISTER("g|1776", [
+RPF_REGISTER("g|1777", [
 {
 partId: 'tire-mobility-kit', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Tire Mobility Kit — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -761,7 +761,7 @@ rows: [
 companion: 'Live spare-tire entry verifies plainly: <b>no spare, no tire-changing equipment, no place to store a tire; self-sealing tires are the factory answer</b>, and TPMS context requires <b>GM approved sealant only</b>. Whether a given car carries a separate inflator/sealant kit, and any kit number, is HELD by VIN — do not sell a generic kit as the factory kit. Grey rows.'
 }
 ], [22042,22350]);
-RPF_REGISTER("g|1790", [
+RPF_REGISTER("g|1791", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Toyota bZ4X (Number HELD)',
@@ -783,7 +783,7 @@ rows: [
 companion: 'Live wiper-blades entry verifies a <b>rear intermittent wiper</b> on this car; the manual prints no rear blade length and defers to the dealer, so the size is HELD — measure the blade coming off. Never borrow a Lyriq rear blade length on Cadillac-EV logic. Grey rows.'
 }
 ], [22227,22345]);
-RPF_REGISTER("g|1791", [
+RPF_REGISTER("g|1792", [
 {
 partId: 'washer-reservoir', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Washer Reservoir — 2026 Toyota bZ4X (Number HELD)',
@@ -825,7 +825,7 @@ rows: [
 companion: '<b>Held honestly:</b> no washer reservoir part number or capacity naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so neither is printed. <b>Context:</b> reservoir, cap and any level-sensor splits are by VIN — match the reservoir removed. <b>Carried, labelled:</b> the live 2026 bZ4X washer-reservoir entry holds this same part on this same basis, and the live 2024 washer-fluid entry carries the fluid rule for the system this reservoir serves (washer fluid only); carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22230,22310,22349,25731]);
-RPF_REGISTER("g|1822", [
+RPF_REGISTER("g|1823", [
 {
 partId: 'wiper-blades-front', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Volkswagen Golf GTI (Rain-Sensing Wipers Verified; Sizes HELD)',

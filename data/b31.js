@@ -537,7 +537,7 @@ rows: [
 companion: '2022 manual p.65, Replacing the battery: remove the integrated key, use it to raise both covers, push the cell out, then <b>insert a type CR 2032 3V battery with the positive side facing up</b>. Same voltage, size and specification only — improper cells can damage the key. A dead fob still starts the car by holding it to the steering-column mark and starting within 10 seconds (p.66). Grey rows.'
 }
 ], [10322,10589]);
-RPF_REGISTER("g|961", [
+RPF_REGISTER("g|962", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'TPMS Sensors — 2025 Honda Prologue (Auto Learn: Sit 20 Min, Drive 12+ mph)',
@@ -559,7 +559,7 @@ rows: [
 companion: '2025 manual pp.296-299: each sensor has a unique ID matched after rotation/replacement; <b>the vehicle must be stationary for about 20 minutes before the system recalculates, then the relearn takes up to 10 minutes driving at a minimum 20 km/h (12 mph)</b>, dash or pressure in the DIC. Tire Fill Alert if equipped (p.298): horn once at recommended pressure; interference fix is move about 1 m (3 ft) and retry. <b>Traps:</b> non-approved tire sealant could damage the TPMS sensors and that damage is not warranty-covered; pressures live on the Tire and Loading label, not one psi figure here. Sensor number/frequency HELD; no platform-mate sensor assumed. Grey rows.'
 }
 ], [10880,10918]);
-RPF_REGISTER("g|1083", [
+RPF_REGISTER("g|1084", [
 {
 partId: 'transfer-case-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
 title: 'Transfer Case Fluid — 2025 Ford F-150 (Excluding Raptor p.275 / Raptor p.276)',
@@ -591,7 +591,7 @@ rows: [
 companion: 'Only the optional AWD vans carry this unit. Ford sheets read this run name no transfer case model, fluid or interval for 2026, and earlier catalog intervals were already spec-held at their scope. HELD entirely. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [12027,12322,22692]);
-RPF_REGISTER("g|1390", [
+RPF_REGISTER("g|1391", [
 // Batch 802: Mercedes-Benz GLC 2025 — built 2026-12-11.
 {
 partId: 'engine-oil', make: 'Mercedes-Benz', model: 'GLC', engine: '2.0L (M254)', y0: 2025, y1: 2025,
@@ -624,7 +624,7 @@ rows: [
 companion: '2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run), operating fluids: table headed Not for plug-in hybrid — <b>All models MB-Freigabe or MB-Approval 229.71, 229.72</b> (229.72 starred as recommended for lowest fuel consumption), <b>use only engine oils of viscosity class SAE 0W-20</b>, filling quantity <b>6.3 US qt (6.0 liters)</b> for an oil change including the oil filter. Read first-hand in the 2026 book this run — this is 2026 verification, not a carry from the 2025 layer (the figures match the 2025 book, but they were re-read in the June 2026 edition). Do NOT carry the 2016-2022 GLC oil entries forward — the X253 books approved 229.5-family oils this car does not take. Bottle part number is not printed — HELD. Grey rows.'
 }
 ], [14674,15844,23040]);
-RPF_REGISTER("g|1405", [
+RPF_REGISTER("g|1406", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Nissan', model: 'Armada', y0: 2025, y1: 2025,
 title: 'Electric Parking Brake — 2025 Nissan Armada (With Auto Hold) — HELD',
@@ -646,7 +646,7 @@ rows: [
 companion: 'The 2024 Venza parks with an electric parking brake with an automatic mode (the towing procedure, p.440, has the driver release the parking brake and turn automatic mode off before a tow). The book prints <b>no actuator number and no rear-pad service-mode procedure</b> in the pages read — HELD by VIN and side. Put the EPB in service mode before rear pad work; forcing the pistons back damages the actuators. Grey rows.'
 }
 ], [14808,14837]);
-RPF_REGISTER("g|1775", [
+RPF_REGISTER("g|1776", [
 {
 partId: 'lug-nuts', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Lug Nuts — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -688,7 +688,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Ford primary source read this run prints a lug-nut part number, thread size or torque for the 2026 car, so none is printed — the 2021 figures in the existing catalog entry (M14 x 1.5, 150 lb-ft) are scoped to 2021 and are NOT carried onto a 2026 car without the 2026 owner book. Read torque from the book for the actual car. Grey rows are placeholders only.'
 }
 ], [22040,22200,22440,22480]);
-RPF_REGISTER("g|1815", [
+RPF_REGISTER("g|1816", [
 {
 partId: 'cabin-air-filter', make: 'Genesis', model: 'Electrified GV70', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Genesis Electrified GV70 (2026 number HELD)',
@@ -710,7 +710,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 cabin filter number. The existing catalog verifies <b>1EA819669</b> for <b>2021-2024</b> cars (with a separate 2025 entry) — neither scope is stretched to 2026 here, and the standing traps from those entries still apply: Chinese-market ID.4 X / Crozz filter numbers are not the US-car filter, and two-filter kits pair the element with a pre-filter. There is NO engine air filter on this car. Grey rows.'
 }
 ], [22530,22570]);
-RPF_REGISTER("g|1939", [
+RPF_REGISTER("g|1940", [
 {
 partId: 'starter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Starter Motor — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -732,7 +732,7 @@ rows: [
 companion: '<b>Held honestly:</b> no starter motor part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer records that its manual lists only the starter switch among inspection checks, and that the Duramax supplement adds a <b>wait-to-start / glow-plug system the gas L8T does not have, so cranking parts are not interchangeable between L8T and L5P</b>; the live 2025 layer\'s engine-specs entry identifies the gas engine as the <b>6.6L V8 (L8T), VIN code 7</b>, and holds the diesel details to the Duramax supplement. Both carried as context only, never as a 2025 starter source. Confirm by VIN and engine before ordering; test the battery, cables and grounds before condemning the starter. Grey rows are placeholders only.'
 }
 ], [25796,25812]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'radiator-core-support', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Core Support — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -774,7 +774,7 @@ rows: [
 companion: '<b>Held honestly:</b> the radiator core support IS fitted and carries the engine radiator and the inverter radiator; it is a body-structure part specific to this generation RX and no number was verified in this build - a collision-damaged support is ordered by VIN, never by a sibling-model number. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25995,26107,26376,26568]);
-RPF_REGISTER("g|2061", [
+RPF_REGISTER("g|2065", [
 {
 partId: 'oxygen-sensor-downstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Downstream — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

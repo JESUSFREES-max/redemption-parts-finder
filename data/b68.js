@@ -448,7 +448,7 @@ rows: [
 companion: '<b>Held honestly, deferral verified:</b> the genuine 2026 Owner\'s Manual\'s Capacities table (p.320) states, for the air conditioning system: <b>for refrigerant type and charge amount, see the refrigerant label under the hood</b> — the book itself refuses to print them, so this entry does too. No refrigerant type or charge is asserted for 2026 from any earlier year or from the GMC Canyon (twin-truck trap). Read YOUR truck\'s underhood label before any A/C service; refrigerant and oil must match the label exactly. The desiccant service is its own entry. Grey rows are placeholders only.'
 }
 ], [6311,17353,19039]);
-RPF_REGISTER("g|1011", [
+RPF_REGISTER("g|1012", [
 {
 partId: 'windshield', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Windshield — 2025 Honda Civic Si (Camera Behind Mirror, Recalibrate After Replacement)',
@@ -470,7 +470,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Toyota-tier glass number was verified first-hand this run, so none is printed. Windshield replacement on this car is <b>professional-install work</b>: the glass is bonded, carries the rain-sensor / antenna equipment where fitted, and a poor bond is a structural and leak problem. Order by VIN and equipment, never by model name alone. Grey rows.'
 }
 ], [11497,25438]);
-RPF_REGISTER("g|1190", [
+RPF_REGISTER("g|1191", [
 {
 partId: 'cabin-air-filter', make: 'Nissan', model: 'Murano', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Nissan Murano (In-Cabin Microfilter, 11,250-mi Steps)',
@@ -502,7 +502,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.488: in-cabin microfilter within the instrument panel, dealer service recommended, replace early if airflow drops or windows fog; the schedule replaces it at <b>11,250-mi steps</b>. Number HELD rather than carried from the V6 car\'s 27277-3JC1A; <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12807,20963,21849]);
-RPF_REGISTER("g|1277", [
+RPF_REGISTER("g|1278", [
 {
 partId: 'coolant-reservoir', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'Engine Coolant Reservoir and Pressurized Cap — 2025 Toyota RAV4 Gas',
@@ -534,7 +534,7 @@ rows: [
 companion: '<b>Held honestly:</b> no reservoir or cap number for the 2026 truck was verified this run — the same hold as the live 2025 entry. Never remove the cap with the engine hot. The coolant level is checked between the FULL and LOW lines on the reservoir. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13557,13590,17848]);
-RPF_REGISTER("g|1599", [
+RPF_REGISTER("g|1600", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 GMC Yukon (5.3L V8 L84 — 355 hp / 383 lb-ft, Verified for 2026 in GMC Pressroom Specifications)',
@@ -557,7 +557,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet (read first-hand this run) lists the <b>5.3L V8 standard on Elevation and AT4</b> at <b>355 hp / 383 lb-ft, bore x stroke 3.78 x 3.62 in (96 x 92 mm), cast aluminum block and head, direct injection with Dynamic Fuel Management</b> — the sheet covers the XL by name, so this is XL verification, not a short-Yukon figure borrowed across. The 2026 owner\'s manual (combined Yukon/Yukon XL book) names this engine <b>L84, VIN code D</b>. XL wheelbase is <b>134.1 in (3,407 mm)</b> against the short truck\'s 120.9 in — the engine is shared, the body is not. Grey rows are placeholders only.'
 }
 ], [19122,21235]);
-RPF_REGISTER("g|1696", [
+RPF_REGISTER("g|1697", [
 {
 partId: 'cooling-fan', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Engine Cooling Fan — 2026 GMC Sierra 3500HD (Clutched Fan Verified in Both 2026 Manuals; Number HELD)',
@@ -579,7 +579,7 @@ rows: [
 companion: 'Type <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Fan) states <b>the vehicle has a clutched engine cooling fan</b> — read first-hand this run at the Engine Fan section (the book\'s line: \'The vehicle has a clutched engine cooling fan\'). The 6.6L Duramax supplement (86595977 C, read first-hand this run) carries its own Engine Fan section for the diesel. Fan and clutch numbers are not printed — held by VIN and engine (L8T vs L5P). Grey rows.'
 }
 ], [20200,20233]);
-RPF_REGISTER("g|1698", [
+RPF_REGISTER("g|1699", [
 {
 partId: 'u-joint', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Universal Joint — 2026 GMC Sierra 3500HD (Driveshaft U-Joints Verified as an Inspection Item in the 2026 Owner\'s Manual; Number HELD)',
@@ -601,7 +601,7 @@ rows: [
 companion: 'Item <b>verified as fitted for 2026, size held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Multi-Point Vehicle Inspection, p.367) lists <b>axle boots or driveshaft and u-joints</b> among the systems a trained technician inspects — confirming this HD truck\'s driveshaft u-joints are a service item, while printing <b>no u-joint size, series or part number</b>. Size differs by shaft position, drive and wheelbase — held by VIN and position, measured on the shaft in hand. Grey rows.'
 }
 ], [20216,20235]);
-RPF_REGISTER("g|1796", [
+RPF_REGISTER("g|1797", [
 {
 partId: 'brake-master-cylinder', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Brake Master Cylinder — 2026 Genesis GV70 (Number HELD)',
@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
 ], [22371,22413]);
-RPF_REGISTER("g|1958", [
+RPF_REGISTER("g|1959", [
 {
 partId: 'ball-joint', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Ball Joint — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -665,7 +665,7 @@ rows: [
 companion: '<b>Held honestly:</b> ball joints ARE fitted at the front lower control arms; whether the joint is serviced separately or only with the arm on this application was not verified in this build, so no part form and no number is printed - do not assume a press-in joint from another Lexus fits. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25878,26130,26390,26584]);
-RPF_REGISTER("g|1985", [
+RPF_REGISTER("g|1986", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Ignition Switch — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

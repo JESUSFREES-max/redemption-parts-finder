@@ -184,7 +184,7 @@ rows: [
 companion: 'Spec entry — the 2019 CX-5 owner manual\'s Lubricant Quality table verifies <b>Brake fluid/Clutch fluid — SAE J1703 or FMVSS116 DOT-3</b> for this car, turbo included. That is the whole spec: Mazda does <b>not</b> call for DOT 4 on this generation, so do not \'upgrade\' to DOT 4 or use silicone DOT 5 on the strength of a generic chart. No system capacity is printed in the owner manual, so none is stated — fill to the reservoir MAX line. No verified specific listing — grey rows.'
 }
 ], [5060,7353,7513,8089,8314]);
-RPF_REGISTER("g|985", [
+RPF_REGISTER("g|986", [
 {
 partId: 'power-steering-fluid', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Cadillac Vistiq (NONE; Electric Power Steering)',
@@ -206,7 +206,7 @@ rows: [
 companion: 'Manual p.659: <b>Electric Power Steering (EPS) system</b> — if the indicator comes on, stop in a safe place and restart; if it stays on, have the car inspected. Repeated accelerator blips at idle can also light it and make steering harder. There is no hydraulic pump, reservoir or power steering fluid to buy for this car; heavy steering is an EPS, voltage or alignment diagnosis. Rack numbers HELD. Grey rows.'
 }
 ], [11184,11379]);
-RPF_REGISTER("g|1041", [
+RPF_REGISTER("g|1042", [
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Transmission Filter — 2024 Ford F-350 (6.8L FT-202; 7.3L/Diesel 10R140 FT-221)',
@@ -228,7 +228,7 @@ rows: [
 companion: 'Manual Motorcraft Parts tables pp.523-525, engine-stated: <b>6.8L transmission fluid filter FT-202</b>; <b>7.3L and 6.7L diesel ten-speed 10R140 filter FT-221</b>. Engine decides — never order FT-221 for every F-250. Pan gasket, bolts, fluid quantity HELD; fluid MERCON ULV. Grey rows.'
 }
 ], [11703,11751]);
-RPF_REGISTER("g|1324", [
+RPF_REGISTER("g|1325", [
 {
 partId: 'fuses-relays', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Fuses — 2025 Subaru Crosstrek 2.5L',
@@ -260,7 +260,7 @@ rows: [
 companion: 'Fuse ratings are read from the exact-year panels and covers on the car, never guessed or uprated, and never copied from the Hybrid book (separate 540-page book) or the Elantra N book. Panel locations follow the 2025 CN7_PE book for this car only. Grey rows.'
 }
 ], [13919,13953,14009]);
-RPF_REGISTER("g|1603", [
+RPF_REGISTER("g|1604", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Yukon', engine: '6.2L V8', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Yukon (6.2L V8 L87 — DEX-COOL 50/50, 15.1 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -282,7 +282,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual prints <b>6.2L V8 cooling system 15.1 US qt (14.3 L)</b> of <b>DEX-COOL 50/50</b> — the 6.2L holds about half a quart LESS than the 5.3L, a split that is easy to get backwards, so check which engine your XL carries before filling. Grey rows are placeholders only.'
 }
 ], [19129,21241]);
-RPF_REGISTER("g|1802", [
+RPF_REGISTER("g|1803", [
 {
 partId: 'steering-rack', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Steering Rack — 2026 Genesis GV70 (Number HELD)',
@@ -304,7 +304,7 @@ rows: [
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
 ], [22390,22456]);
-RPF_REGISTER("g|1986", [
+RPF_REGISTER("g|1987", [
 {
 partId: 'door-lock-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Door Lock Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -346,7 +346,7 @@ rows: [
 companion: '<b>Held honestly:</b> power door lock actuators ARE fitted in every door and the liftgate; each door\'s actuator is a different part and none of their numbers was verified in this build - confirm which door and order that door\'s actuator by VIN, never a set bought on a guess. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25924,26147,26400,26622]);
-RPF_REGISTER("g|1991", [
+RPF_REGISTER("g|1992", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Headlight Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -376,9 +376,19 @@ rows: [
 { brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted, left and right, but there is no one headlight number for a 2016 CR-V - the assemblies split by SIDE, by TRIM and by BUILD PLANT. Honda Newsroom 2016 CR-V Specifications & Features proves the trim split on its face: Multi-Reflector Halogen Headlights on LX/SE/EX/EX-L, Projector-Beam Halogen Headlights on Touring only. Honda dealer catalog pages via AutoNation Parts read in this build confirm the split in the catalog itself - the 2015-16 EX/EX-L US/Mexico-built assembly and the 2015-16 Touring US-built assembly are different catalog items, before the left/right and Japan-built variants are even counted. Because this generic entry cannot settle on one of those variant numbers without knowing the cars trim, side and build plant, no number is printed here - confirm all three by VIN before ordering. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - the catalog pages read split the part by trim, side and build plant, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Headlight Assembly - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (left and right are different parts, and this model year was offered with different lamp equipment, so the assembly form matters); no assembly number for either side was verified in this build - a damaged assembly is matched by side and by the car\'s lamp equipment, then ordered by VIN. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25932,26220,26459]);
-RPF_REGISTER("g|2018", [
+], [25932,26220,26459,26679]);
+RPF_REGISTER("g|2020", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Hose O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

@@ -297,7 +297,7 @@ rows: [
 companion: 'Plug entry — <b>number carried, service verified for 2026</b>: <b>ACDelco 41-114 / GM 12622441</b>, carried from this catalog\'s live GMC Sierra 3500HD spark-plug entry verified at 2020-2024 scope; basis stated plainly — it is labelled carried, NOT 2026-verified, because <b>the genuine 2026 manual prints no Maintenance Replacement Parts table and no plug number</b>. What IS verified for 2026 in that book: the <b>gap 0.95-1.10 mm (0.037-0.043 in), preset, re-gapping not recommended</b> (Engine Specifications, p.378), and the schedule line at <b>every 156 000 km (97,500 mi)</b>. Price any hunt as a <b>set of 8</b>; counterfeit risk on iridium plugs is judged on seller evidence, never price alone. The Duramax has no spark plugs. Grey rows.'
 }
 ], [5486,5886,16268,19231,19232,19397,19631,19799,19810]);
-RPF_REGISTER("g|1033", [
+RPF_REGISTER("g|1034", [
 {
 partId: 'rear-differential-fluid', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
 title: 'Rear Differential Oil — 2026 Genesis G90 (GL-5 75W/85, 1.2 L; e-LSD Not Stated)',
@@ -319,7 +319,7 @@ rows: [
 companion: 'Manual p.2-16: rear differential <b>1.27 ± 0.05 US qt (1.2 ± 0.05 L)</b>, same <b>GL-5 75W/85 SK HK SYN 75W-85 FM plus or equivalent</b> as the front — nearly double the front volume, so price the job quantity. <b>Trap:</b> the electronic limited-slip differential has its own 410 mL SHELL TF0870 C line (separate entry); this gear oil is not a substitute for it. P.9-14 severe every <b>72,000 miles</b>; submerged means replace (p.2-17). Which cars carry e-LSD and hardware HELD. Grey rows.'
 }
 ], [11681,11799]);
-RPF_REGISTER("g|1226", [
+RPF_REGISTER("g|1227", [
 {
 partId: 'fuses-relays', make: 'Ford', model: 'Bronco Sport', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Ford Bronco Sport (Under-Hood + BCM Boxes)',
@@ -371,7 +371,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> the two-box structure — <b>under-hood fuse box and body control module fuse box</b>, with printed charts — is carried from this catalog\'s live 2025 Bronco Sport entry (2025 manual pp.293-300) and labelled carried for 2026; the 2026 chart pages were not read first-hand this run. Always replace a fuse with one of the <b>specified amperage rating</b> for its position, read from the book chart and box label — never sold as a generic assortment — and disconnect the battery before servicing high-current fuses. Auxiliary-switch ratings, if equipped, are by the book chart for YOUR car. Grey rows.'
 }
 ], [13177,13343,17300,17355,18435]);
-RPF_REGISTER("g|1610", [
+RPF_REGISTER("g|1611", [
 {
 partId: 'fuel', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
 title: 'Fuel — 2026 Ram 2500 6.4L HEMI (87 Octane Regular, Premium No Benefit, E15 Max, No E-85, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -393,7 +393,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Fuel Requirements (pp.345-346 and the 6.4L line on p.349) state this engine is designed for <b>high-quality unleaded regular gasoline, 87 octane (R+M)/2</b>, that <b>premium provides no benefit</b> in this engine, and <b>do NOT use E-85, methanol blends, or over 15% ethanol</b>. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19517,19559]);
-RPF_REGISTER("g|1631", [
+RPF_REGISTER("g|1632", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Chevrolet Silverado 2500HD Duramax (15W-40 API CK-4/CJ-4, 10.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -415,7 +415,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 Duramax supplement\'s own pages</b> (pp.46-48): <b>API CJ-4 or CK-4 oils are required, SAE 15W-40</b>; below -18 degrees C (0 degrees F) use <b>SAE 5W-40</b> for cold starting. The wrong oil can damage the DPF. Capacities (p.64): <b>9.5 L / 10.0 qt with filter</b>. Oil Life System rules match the gas book (within 600 miles, at least once a year; PTO/extended idle counts one hour as 33 miles — PTO matters on this chassis-cab truck). <b>Never dexos1</b> — that is the gas engine\'s oil. Grey rows.'
 }
 ], [19600,19768]);
-RPF_REGISTER("g|1800", [
+RPF_REGISTER("g|1801", [
 {
 partId: 'radiator', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Radiator — 2026 Genesis GV70 (Number HELD)',
@@ -437,7 +437,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run pins a radiator part number to the 2026 GTI. No number is printed rather than guessed; confirm by VIN, and note the charge-air and auxiliary cooling hardware on this turbo car are separate parts again from the main radiator. Grey rows are placeholders only.'
 }
 ], [22387,22668]);
-RPF_REGISTER("g|1843", [
+RPF_REGISTER("g|1844", [
 {
 partId: 'spare-tire', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Spare Tire — 2026 Audi Q3 (2026 Fitment and Size HELD)',
@@ -459,7 +459,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run states whether the 2026 US car carries a spare, a mobility kit, or neither, and no size is printed, so none is asserted. CARRIED CONTEXT (labelled, not 2026 verification): the live 2020 A3 layer records a compact spare on some 8V cars and a mobility kit on others — check what the actual 2026 car carries under the floor before ordering anything. Grey rows are placeholders only.'
 }
 ], [22856,23193]);
-RPF_REGISTER("g|1934", [
+RPF_REGISTER("g|1935", [
 {
 partId: 'lower-radiator-hose', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Lower Radiator Hose — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -481,7 +481,7 @@ rows: [
 companion: '<b>Held honestly:</b> no lower radiator hose part number, diameter or routing naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer lists <b>hoses under Systems, Fluids and Visible Leak Inspection</b> at Multi-Point Inspection and specifies the coolant they carry as <b>50/50 DEX-COOL meeting GMW3420</b>, with the diesel also running a separate low-temperature circuit, and the live 2025 layer\'s coolant entry records <b>DEX-COOL only, 50/50, gas cooling system 15.4 qt</b> for 2025 — both carried as context only, never as a 2025 hose source. The lower hose differs gas L8T vs Duramax L5P; confirm by engine and VIN, and match the hose removed. Grey rows are placeholders only.'
 }
 ], [25784,25802]);
-RPF_REGISTER("g|1936", [
+RPF_REGISTER("g|1937", [
 {
 partId: 'radiator-cap', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Coolant Surge Tank Pressure Cap — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -503,7 +503,7 @@ rows: [
 companion: '<b>Held honestly:</b> no surge tank pressure cap part number or pressure rating naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed — a rating is never guessed from a generic cap chart. <b>Carried, labelled:</b> the live 2026 layer records, from the 2026 owner\'s manual, that this truck uses a <b>coolant surge tank pressure cap, not an old-style radiator-neck cap</b> — never turn it hot, turn slowly about one full turn, wait out a hiss, and refit it tightly or coolant loss and engine damage may occur — and that the book prints no cap rating or number; the live 2025 layer\'s coolant entry records the system the cap seals as <b>DEX-COOL 50/50 only, gas cooling system 15.4 qt</b>, with diesel cooling held to the Duramax supplement there. Both carried as context only, never as a 2025 cap source. Confirm by VIN; a Duramax truck also has a separate low-temperature circuit to identify before ordering. Grey rows are placeholders only.'
 }
 ], [25789,25807]);
-RPF_REGISTER("g|1989", [
+RPF_REGISTER("g|1990", [
 {
 partId: 'fuel-level-sending-unit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fuel Level Sending Unit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

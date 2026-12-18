@@ -491,7 +491,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> drain and refill <b>6.13 US qt (5.8 L)</b> of <b>full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b> is carried from this catalog’s live 2023–2025 Sportage entry, sourced there from the NQ5 owner’s manual Recommended Lubricants table — the 2026 US gas book’s lubricants page was not paged directly this run, so the figure is labelled carried, not 2026-book-verified; the same 5.8 L / 0W-20 figure appears in Kia’s NQ5 webhelp lubricants table read this run. Schedule pattern (verified for the 2026 hybrid book and carried for gas): oil and filter every <b>8,000 miles or 12 months</b> normal, <b>5,000 miles or 6 months</b> severe. Never add oil additives. No verified specific listing yet — grey rows.'
 }
 ], [9001,16931,16972,17014]);
-RPF_REGISTER("g|1073", [
+RPF_REGISTER("g|1074", [
 {
 partId: 'serpentine-belt', make: 'Subaru', model: 'WRX', y0: 2025, y1: 2025,
 title: 'Drive Belt — 2025 Subaru WRX (Automatic Tension Adjuster; Number HELD)',
@@ -531,9 +531,19 @@ rows: [
 { brand: 'Hyundai', part: 'Drive Belt — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the same belt as the serpentine-belt part type in this batch, stated plainly so nobody orders two: on this engine \"drive belt\" and \"serpentine belt\" are one single multi-rib belt (alternator, A/C compressor, water pump), not two belts. The duplicate part types exist in the catalog taxonomy; the car takes ONE belt. No part number was verified in a primary Hyundai source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Drive Belt - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a drive belt entry under this second tree listing: the engine\'s accessory drive belt is covered by the serpentine belt entry already in this catalog for this car; no separate drive-belt number is printed here - order from the serpentine belt entry so the belt is not double-bought under two names. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11973,12005,21515,26213]);
-RPF_REGISTER("g|1143", [
+], [11973,12005,21515,26213,26672]);
+RPF_REGISTER("g|1144", [
 {
 partId: 'wiper-blades-front', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Front Wiper Blades — 2025 Buick Envision (Pair, J-Hook Latch; Lengths HELD)',
@@ -645,7 +655,7 @@ rows: [
 companion: 'Disclosure: the connector detail here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual p.241: type and length from the dealer; <b>release button on top</b>, pull the blade out of the arm end, slide the connector in until the button clicks — not an assumed J-hook), the arms and cowl carry over, and no 2026 page read this run prints a wiper length or a change — carried, not re-verified for 2026. No lengths are carried from the 2020-2024 GM wiper entry (42709497 / 42709499 / 42709516). Job quantity is the front <b>pair</b>. Grey rows.'
 }
 ], [12362,12393,12423,12666,12692,12724,12753,12793,12885,20506,20643]);
-RPF_REGISTER("g|1267", [
+RPF_REGISTER("g|1268", [
 {
 partId: 'brake-caliper', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'Brake Calipers — 2025 Nissan Rogue (By Corner, EPB Rear)',
@@ -847,7 +857,7 @@ rows: [
 companion: '<b>Held honestly:</b> no caliper part number for any corner of the 2025 Yukon was verified in a primary source read first-hand this run, and no rotor diameter or thickness is printed here — the live 2025 front/rear brake-rotor entries record that the 2025 book prints no rotor size, and the rotor sizes in the live 2026 layer come from GMC Pressroom 2026 specifications, so they are NOT carried into this 2025 entry. <b>VERIFIED for 2025:</b> the live 2025 brake-fluid entry, from this same book, settles the bleed fluid — <b>GM approved DOT 4 brake fluid only</b> — and the genuine 2025 Owner Manual (GMNA-17942154, p.411), read first-hand this run, gives <b>wheel nut torque 140 lb ft</b>; the live 2025 rear-rotor entry records the rear calipers working with the <b>electric parking brake</b> (book pp.215, 336). Confirm by corner and VIN. <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same caliper numbers on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [13504,13711,13748,13810,13879,13914,13948,13981,14005,14050,14136,14171,17937,18801,20596,20840,20884,20923,25572,25626]);
-RPF_REGISTER("g|1298", [
+RPF_REGISTER("g|1299", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Alternator — 2025 Hyundai Tucson 2.5L Gas (ISG Charging)',
@@ -959,7 +969,7 @@ rows: [
 companion: '<b>Held honestly:</b> no alternator part number or output rating naming the 2025 Expedition was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual prints no alternator output or number, so neither is printed; output can split by option content, so never order by engine size alone. <b>VERIFIED for 2025 context:</b> the 2025 book\'s Motorcraft Parts table (p.416), read first-hand this run, prints the battery line only as <b>\'See your dealer for the most current part number\'</b> with a footnote requiring the battery management system to be configured to match a replacement battery (the live 2025 car-battery-12v entry carries that hold) — so rule out the 12-volt battery and its BMS configuration first, then confirm alternator rating and number by VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same alternator on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [13696,13730,13797,14166,20825,20971,21313,22017,25554,25615,25650]);
-RPF_REGISTER("g|1490", [
+RPF_REGISTER("g|1491", [
 {
 partId: 'transfer-case-fluid', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Transfer Case Fluid — 2025 Land Rover Defender (Twin-Speed Transfer Box — Specification HELD)',
@@ -980,7 +990,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar is AWD with a single-speed transfer box, but no Land Rover primary source read this run prints its fluid specification or capacity, so none is headlined. Secondary compilations print workshop fluid codes for earlier Velars, but those are not primary evidence and are not carried here. Confirm the specification by VIN at a Land Rover retailer before any service. Grey rows are placeholders only.'
 }
 ], [15684,16496]);
-RPF_REGISTER("g|2033", [
+RPF_REGISTER("g|2036", [
 {
 partId: 'ac-desiccant', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'A/C Desiccant / Receiver-Drier — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

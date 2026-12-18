@@ -255,7 +255,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual (OM26EA p.504, read first-hand this run) prints <b>air conditioning system oil: Genuine NISSAN A/C System Oil Type ND-OIL12 (PAG) or equivalent</b>, paired with R-1234yf refrigerant (own entry). Amount by component is service-manual data and HELD. Grey rows.'
 }
 ], [9188,18823]);
-RPF_REGISTER("g|1194", [
+RPF_REGISTER("g|1195", [
 {
 partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Corvette', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Chevrolet Corvette (Underhood Label)',
@@ -297,7 +297,7 @@ rows: [
 companion: 'Held entry — <b>no type or charge printed</b>: the 2026 manual Capacities table (p.398) defers outright — <b>for the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood; see your dealer</b>. No refrigerant name or weight is claimed from Tahoe/Yukon or earlier Escalades. Oil and seals HELD. Grey rows.'
 }
 ], [12917,12974,13306,19417]);
-RPF_REGISTER("g|1321", [
+RPF_REGISTER("g|1322", [
 {
 partId: 'cabin-air-filter', make: 'Jeep', model: 'Compass', engine: '2.0L Turbo', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Jeep Compass (Every 12,000 Miles)',
@@ -359,7 +359,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 cabin (interior) filter number, and the live 2025 entry holds its number as well. The G01 cabin number in the live catalog is scoped <b>2018-2024</b> and is not carried onto the G45. Confirm the filter set (BMW cabin filtration is frequently more than one element) from the car / by VIN. Grey rows.'
 }
 ], [13863,17458,21100,21373,21997,22607]);
-RPF_REGISTER("g|1545", [
+RPF_REGISTER("g|1546", [
 {
 partId: 'ignition-coils', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Honda Pilot 3.5L V6 J35Y8 (Set of 6 — Number HELD)',
@@ -381,7 +381,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints an ignition-coil part number for the 2026 V6. Genesis verifies the engine context only — <b>3.5L twin-turbo V6 (3,470 cc, GDI + MPI), six coils, one per cylinder</b>. Numbers HELD by VIN; the 2.5T four-cylinder coil is a different part and engine-sharing with the GV80 is not verification. Job label <b>set of 6</b> where the full set is replaced. Grey rows are placeholders only.'
 }
 ], [17225,22361]);
-RPF_REGISTER("g|1686", [
+RPF_REGISTER("g|1687", [
 {
 partId: 'engine-oil', make: 'Ram', model: 'ProMaster', engine: '3.6L', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Ram ProMaster (SAE 0W-20 Full Synthetic MS-6395, 6 qt With Filter, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -403,7 +403,7 @@ rows: [
 companion: '2026 Dodge Durango Owner\'s Manual 26_WD_OM_EN_USC (First Edition, © FCA US LLC; official book read via disclosed mirror at manua.ls — Mopar\'s own manual access is a sign-in selector) p.279 capacities: <b>3.6L engine oil with filter 6 qt (5.6 L)</b>; p.234 groups 3.6L/5.7L oil selection together and refers to p.276, whose line reads Mopar SAE 0W-20 full synthetic meeting MS-6395, API Starburst (the p.276 page itself rendered blank in the mirror this run — grade/spec corroborated by the book\'s own cross-reference and Mopar\'s published 2026 Durango oil guidance; treat the MS-6395 line as verified-by-corroboration, capacities as direct-read). Oil-change cap for 3.6L/5.7L: never over <b>10,000 mi / 12 months / 350 hours</b>. Grey rows.'
 }
 ], [19934,21962]);
-RPF_REGISTER("g|1789", [
+RPF_REGISTER("g|1790", [
 {
 partId: 'tail-light-assembly', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2026, y1: 2026,
 title: 'Tail Light Assemblies — 2026 Chrysler Pacifica 3.6L V6 Gas (Numbers HELD — No 2026 Lamp Table Read)',
@@ -425,7 +425,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 tail light assembly number. Assembly numbers by side HELD by VIN; never sell incandescent bulbs for this car by habit from older Volkswagens without checking the lamp on the car. Grey rows are placeholders only.'
 }
 ], [22185,22591]);
-RPF_REGISTER("g|1816", [
+RPF_REGISTER("g|1817", [
 {
 partId: 'key-fob', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob — 2026 Volkswagen ID.4 (Numbers HELD)',
@@ -457,7 +457,7 @@ rows: [
 companion: 'Ford 2026 Transit Order Guide (Ford media site, fromtheroad.ford.com, 04/01/26 and 04/30/26 updates, read first-hand this run) Major Product Changes: <b>Keyless push button Start standard on all models</b> for 2026, and the standard-equipment pages list Push-Button Start on every series (Intelligent Access with push-button start on Passenger Van XLT). No 2026 fob or transmitter number was read first-hand this run, so none is printed. A replacement fob is a programming job, not just a part sale — budget the provisioning procedure and confirm by VIN. (The fob BATTERY is its own entry in this batch.) Grey rows, hunts owed.'
 }
 ], [22568,22655,22701]);
-RPF_REGISTER("g|1962", [
+RPF_REGISTER("g|1963", [
 {
 partId: 'wheel-hub-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wheel Hub Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -489,7 +489,7 @@ rows: [
 companion: '<b>Held honestly:</b> wheel hubs ARE fitted at all four corners, but Honda does not sell this car\'s front end as one hub assembly: at the front the BEARING ASSY., FR. HUB is a press-in bearing serviced separately from the HUB ASSY., FR., while the rear is a bolt-on hub/bearing unit - and the rear unit differs FWD vs AWD. The one Honda dealer catalog page read in this build (AutoNation Parts) was for a CR-V front wheel bearing listed for 4WD, which does not settle a hub-assembly number for the US 2016 car, front or rear, so no number is printed - state front vs rear and FWD vs AWD before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25882,26135,26394]);
-RPF_REGISTER("g|2057", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'fuel-tank', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Tank — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

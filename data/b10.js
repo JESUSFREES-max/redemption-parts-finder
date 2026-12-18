@@ -428,7 +428,7 @@ rows: [
 companion: 'Genuine manuals by GMNA (2017 9659146, 2018 11349110, 2019 12146119): <b>SAE 5W-30 dexos1, 5.7 L/6.0 qt with filter</b>; 0W-30 may be used below -29C/-20F. <b>Disclosed:</b> 2017 recommended ACDelco dexos1 Synthetic Blend, 2019 says full synthetic — dexos1 spec governs. 3.6L was the only U.S. engine these years; no 2.0L Turbo before 2020. No verified specific listing yet — grey rows.'
 }
 ], [9540,9560]);
-RPF_REGISTER("g|947", [
+RPF_REGISTER("g|948", [
 {
 partId: 'transmission-fluid', make: 'Cadillac', model: 'CT4', y0: 2020, y1: 2020,
 title: 'Transmission Fluid — 2020 Cadillac CT4 10-Speed Automatic (DEXRON ULV, NOT HP)',
@@ -500,7 +500,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Recommended Fluids table (p.61) specifies <b>DEXRON ULV Automatic Transmission Fluid</b> for the diesel truck\'s Allison 10-speed automatic. <b>Trap:</b> DEXRON ULV is NOT interchangeable with DEXRON-VI — and this truck\'s transfer case takes DEXRON-VI (own entry), so the two cases on the same truck take two different fluids. Capacity and filter numbers HELD. Grey rows.'
 }
 ], [10701,10927,19611,19647,19779,19814,19825]);
-RPF_REGISTER("g|1180", [
+RPF_REGISTER("g|1181", [
 {
 partId: 'fuel-tank', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
 title: 'Fuel Tank — 2025 Chevrolet Suburban (Book: Long Wheelbase 28.0 gal vs Short 24.0 gal)',
@@ -552,7 +552,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual Capacities table (p.398) prints <b>short wheelbase 90.8 L / 24.0 gal, long wheelbase 106.0 L / 28.0 gal</b> — this one book covers Escalade and Escalade ESV, and wheelbase decides capacity, so tank, pump, sender and seals are by VIN and HELD. <b>Disclosed:</b> Cadillac Pressroom Arabia prints the ESV tank as 28.3 gal — the Escalade own manual 28.0 gal governs here and the pressroom figure is not scoped. Short/long and L87/LT4 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12622,13294,13659,14302,19402]);
-RPF_REGISTER("g|1960", [
+RPF_REGISTER("g|1961", [
 {
 partId: 'sway-bar-link', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Sway Bar Link — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -594,7 +594,7 @@ rows: [
 companion: '<b>Held honestly:</b> sway bar (stabilizer bar) links ARE fitted front and rear - the 2011 Lexus RX brochure specifications list a stabilizer bar in both the front MacPherson strut suspension and the rear double-wishbone suspension, and each bar connects to the suspension through link rods. Front and rear links are different lengths and different parts, so there is no one link number for this car. Link numbers in aftermarket cross-reference charts for this generation point at shared Toyota/Lexus applications and were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm front vs rear and confirm by VIN before ordering; links are normally replaced as an axle pair. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25880,26133,26392,26512]);
-RPF_REGISTER("g|1968", [
+RPF_REGISTER("g|1969", [
 {
 partId: 'ac-compressor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'A/C Compressor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

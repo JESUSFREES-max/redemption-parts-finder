@@ -498,7 +498,7 @@ rows: [
 companion: 'DRiV/Wagner lists <b>Z777 Challenger 2008–2023 rear parking brake shoe, qty 1 set</b>, no engine/drive exclusion shown, scoped 2015–2023: <b>FMSI 2195-S777, 1.180 in width, 7.240 in drum, 0.130 in primary lining</b>. Drum-in-hat parking shoes only, <b>not</b> rear disc pads — pads/rotors split by brake package/Brembo codes and stay held. Hardware inclusion not stated; inspect hardware and hat surface. No verified specific listing yet — grey rows.'
 }
 ], [9319,9479]);
-RPF_REGISTER("g|1104", [
+RPF_REGISTER("g|1105", [
 {
 partId: 'front-brake-pads', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'Front Brake Pads — 2025 Chevrolet Silverado 1500 (Axle Set, Wear Sensors, Pad-Life System)',
@@ -540,7 +540,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026, number held</b>: the genuine 2026 manual (pp.227-228) fits disc linings with <b>built-in wear indicators</b> plus a <b>Brake Pad Life System</b> estimating front and rear life separately — it must be reset at every pad change, and <b>brake pad life sensors are replaced at the same time as the pads</b>; the system can be turned off, which may be necessary if aftermarket pads <b>without wear sensors</b> are installed — exactly the cheap-pad trap. Pads always as <b>complete axle sets</b>; properly torqued wheel nuts help prevent pulsation (100 lb ft, p.289). The front disc is 300 x 26 mm (Pressroom 2026 — rotor entry). Pad number and brake option by VIN HELD; 2018-2024 fitment NEEDS CONFIRMATION. Grey rows.'
 }
 ], [12067,12213,12234,20452]);
-RPF_REGISTER("g|1119", [
+RPF_REGISTER("g|1120", [
 {
 partId: 'rear-axle-fluid', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
 title: 'Rear Axle Fluid — 2025 GMC Terrain AWD (See Your Dealer — Grade HELD)',
@@ -562,7 +562,7 @@ rows: [
 companion: 'Manual p.286 rear axle AWD: <b>See your dealer</b>, no viscosity/spec/capacity — no gear oil claimed from habit. Intervals are printed: p.282 <b>150,000 mi normal</b>, p.283 <b>75,000 mi severe</b>; do not power wash output seals. Additive/locker needs by VIN <b>NEEDS CONFIRMATION</b> before draining. Grey rows.'
 }
 ], [12232,12269]);
-RPF_REGISTER("g|1230", [
+RPF_REGISTER("g|1231", [
 {
 partId: 'key-fob', make: 'Hyundai', model: 'Sonata', engine: '2.5L / 2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Smart Key — 2025 Hyundai Sonata (Digital Key Equipped Cars)',
@@ -584,7 +584,7 @@ rows: [
 companion: 'Smart key starting pp.6-10-6-11 (weak key: press start button with the key itself), remote start if equipped p.6-12 (lock, then hold remote start over 2 seconds within 4 seconds, 32 ft range, 10-minute shutoff). CR2032 battery is the live entry — not the 2026 CR2450. Button count, frequency and programming HELD. Grey rows.'
 }
 ], [13250,13419]);
-RPF_REGISTER("g|1270", [
+RPF_REGISTER("g|1271", [
 {
 partId: 'tail-light-assembly', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'Tail / Rear Lamp Assemblies — 2025 Nissan Rogue',
@@ -636,7 +636,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear lamp assembly number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry (owner\'s manual):</b> the book lists the rear lighting separately — high-mounted stop lamp, cargo lamp, license plate lamp, back-up/tail, rear turn signal/stop/tail and rear side marker — so one vague \'tail light\' listing cannot cover body-side and liftgate pieces; positions, sides and LED/bulb integration are held per piece. The serviceable bulbs themselves (rear turn W21W, back-up W16W, marker/plate W5W) are verified in Batch 870\'s exterior-light-bulbs entry. Grey rows are placeholders only.'
 }
 ], [13512,13584,13618,13646,17769]);
-RPF_REGISTER("g|1354", [
+RPF_REGISTER("g|1355", [
 {
 partId: 'oxygen-sensor-downstream', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Oxygen Sensor (Downstream) — 2025 Kia Sportage 2.5L Gas (By VIN)',
@@ -668,7 +668,7 @@ rows: [
 companion: '<b>Held honestly:</b> no primary source read this run prints a downstream oxygen sensor part number for the 2024 Sportage 2.5L, and no Kia or sensor-maker catalog line pinning one to the 2024 car was verified this run — the number stays HELD, exactly as the live 2025 entry holds it. <b>Carried context, labelled:</b> the live 2025 Sportage entry records for this same NQ5 platform that the downstream sensor monitors the catalyst (emission control coverage in the owner book) and that it is a different part from the upstream sensor even where the connectors look alike — carried across to the 2024 car and labelled as such. Count, thread, harness length and number are not printed in the owner book — HELD by position and VIN from Kia service information. Grey rows are placeholders only.'
 }
 ], [14197,20751,25582]);
-RPF_REGISTER("g|1471", [
+RPF_REGISTER("g|1472", [
 {
 partId: 'tpms-sensor', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'TPMS — 2025 BMW X7 (Tire Pressure Monitor With Wheel Sensors — Sensor Number HELD)',
@@ -700,7 +700,7 @@ rows: [
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): the car\'s <b>Tire Pressure Monitor</b> uses sensors in the tire valves measuring pressure and temperature, shows the current and target pressures for each mounted tire on the control display (pp.332-333, 347ff), and a TPM reset is required for tires that cannot be found in the display\'s pressure values — a direct, sensor-based system, not an ABS-inferred one. <b>Held:</b> the wheel sensor\'s BMW part number — the book prints none and no primary source read this run names one for the 2025 car, so no universal-sensor number is published on resemblance. Order by VIN; a sensor swap is finished with the TPM reset procedure in the book. Grey rows.'
 }
 ], [15493,15714,16592]);
-RPF_REGISTER("g|1478", [
+RPF_REGISTER("g|1479", [
 {
 partId: 'fuel', make: 'Volvo', model: 'XC60', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Volvo XC60 (Premium 91 AKI or Higher Required, 93 Recommended — No Methanol)',
@@ -722,7 +722,7 @@ rows: [
 companion: '2025 Volvo XC40 Mild Hybrid User Manual (24w46), section 7.2, read first-hand this run: <b>Volvo requires premium fuel, with an octane rating of 91 or higher according to AKI, for all B4, B5, B6 and T8 engines, and recommends AKI 93</b> for ideal performance and fuel economy. <b>Change vs the live 2019-2022 XC40 fuel entry:</b> the T4\'s 87 AKI minimum does not apply to this car — the US 2025 car is B5 only and B engines require premium. Unleaded only, TOP TIER detergent gasoline recommended where available. Tank volume is its own entry (fuel filler / tank). Grey rows.'
 }
 ], [15545,15891]);
-RPF_REGISTER("g|1484", [
+RPF_REGISTER("g|1485", [
 {
 partId: 'serpentine-belt', make: 'Audi', model: 'Q7', y0: 2025, y1: 2025,
 title: 'Drive Belts / Timing — 2025 Audi Q7 / SQ7 (Timing Chains, No Scheduled Interval — Belt Numbers HELD)',
@@ -754,7 +754,7 @@ rows: [
 companion: 'Both 2026 engines (2.0T four, 3.0T turbo V6) are <b>timing-chain</b> engines — there is no timing belt on this car and Audi\'s maintenance pattern publishes <b>no scheduled chain replacement interval</b> (chain work is diagnosis-led, ordered by VIN and engine code). <b>Held:</b> every accessory belt number — nothing read this run names a 2026 belt. Do not carry any supercharged-car belt figure onto a turbo engine. Grey rows are placeholders only.'
 }
 ], [15649,15800,20384]);
-RPF_REGISTER("g|1529", [
+RPF_REGISTER("g|1530", [
 {
 partId: 'brake-fluid', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Kia Sorento, All Powertrains (DOT 4 — Verified in Both 2026 Manuals; Replace at 48,000 Miles / 48 Months)',
@@ -776,7 +776,7 @@ rows: [
 companion: '<b>Verified for 2027 in BOTH books:</b> the gas owner\'s manual lubricants table and the official Hybrid (LQ2AH) table both print <b>brake fluid DOT 4, as required</b> (both read first-hand this run); the gas book adds: only DOT 4 fluid, never mix different types. <b>Change for this generation, disclosed:</b> the prior car split DOT 3 / DOT 4 and later DOT 4 LV in this catalog — the 2027 books print plain DOT 4, and no LV claim is carried into 2027. Replace every 48,000 mi or 48 months per the 2027 schedule reporting. Fill from a fresh sealed bottle. Grey rows.'
 }
 ], [16958,17457]);
-RPF_REGISTER("g|1544", [
+RPF_REGISTER("g|1545", [
 {
 partId: 'water-pump', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2026, y1: 2026,
 title: 'Water Pump — 2026 Honda Pilot 3.5L V6 J35Y8 (Number HELD — Inspected at Minder Sub Item 4)',
@@ -818,7 +818,7 @@ rows: [
 companion: '<b>Held honestly:</b> no water pump number, drive method, mounting or electric/auxiliary split for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed. The verified 2026 cooling context is DEX-COOL 50/50, system 6.4 qt (6.1 L) (own coolant entry). Pump work is ordered by VIN from GM service information, with gaskets, seals and one-time-use hardware audited with the job. Grey rows are placeholders only.'
 }
 ], [17223,17411,17839,17926]);
-RPF_REGISTER("g|1626", [
+RPF_REGISTER("g|1627", [
 {
 partId: 'fuel-filler-cap', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
 title: 'Fuel Filler Cap — 2026 Ram 2500 6.4L HEMI (Conventional Tethered Screw Cap — Carried From the Verified 2025 Layer, Number HELD)',
@@ -840,7 +840,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the screw-cap filler is carried from this catalog\'s verified 2025 Ram 3500 layer, where the genuine 2025 book establishes the conventional tethered cap for the gas truck. The 2026 book\'s filler-cap section was not read first-hand this run, so the fact is labelled carried, never re-badged 2026-verified. <b>Trap:</b> the Ram 1500\'s capless filler does not transfer to this HD truck. Cap and tether numbers HELD by VIN. Grey rows.'
 }
 ], [19540,19584]);
-RPF_REGISTER("g|1635", [
+RPF_REGISTER("g|1636", [
 {
 partId: 'catalytic-converter', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Diesel Exhaust Aftertreatment / DEF — 2026 Chevrolet Silverado 2500HD Duramax (ISO 22241, 7.0 gal Tank, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -862,7 +862,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 Duramax supplement</b>: its fluids table (p.61) requires <b>Diesel Exhaust Fluid that meets ISO 22241 or displays the API Diesel Exhaust Fluid Certification Mark</b>, and its Capacities table (p.64) prints the <b>DEF tank at 26.5 L / 7.0 gal — do not overfill</b>. DEF pages (pp.15-19): the blue DEF cap is behind the fuel/DEF door; never remove the fuel and DEF caps at the same time, and never put DEF in the fuel tank. DEF freezes below -11 degrees C (12 F); an empty or very low tank needs at least 2 gal added to release the speed limitation. Filed under the aftertreatment partId because this catalog has no DEF-specific partId. DPF/SCR hardware numbers HELD. Grey rows.'
 }
 ], [19607,19775]);
-RPF_REGISTER("g|1670", [
+RPF_REGISTER("g|1671", [
 {
 partId: 'turn-signal-bulb', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Turn Signal Bulbs — 2026 Ford F-250 Super Duty Pickup (Front 4257NA Low Series; Rear 3175K Low/Mid, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -894,7 +894,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>front turn signal and parking lamp 4257NA 30/7 W low series (LED mid/high); pickup rear turn signal 3175K 27/7 W low/mid series (LED high)</b>. One-digit trap carried from the earlier layers: the rear brake/tail bulb is 3157K, the rear turn bulb is 3175K — they are not interchangeable numbers. Position and series decide. Grey rows.'
 }
 ], [19699,19741,19909]);
-RPF_REGISTER("g|1690", [
+RPF_REGISTER("g|1691", [
 {
 partId: 'brake-master-cylinder', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Brake Master Cylinder — 2026 GMC Sierra 3500HD (Brake Fluid Reservoir Verified in the 2026 Owner\'s Manual; Number HELD)',
@@ -917,7 +917,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) locates the <b>brake fluid reservoir in the engine compartment overview</b>, specifies <b>GM-approved DOT 4 brake fluid from a clean, sealed container</b> (Brake Fluid; Recommended Fluids, p.368: DOT 4 Hydraulic Brake Fluid) and requires brake fluid replacement <b>every five years</b>. No master cylinder number is printed — held by VIN and brake package. <b>Do not borrow a GMC Sierra 3500HD figure as Chevrolet verification.</b> Grey rows.'
 }
 ], [20189,20227]);
-RPF_REGISTER("g|1869", [
+RPF_REGISTER("g|1870", [
 {
 partId: 'cabin-air-filter', make: 'Cadillac', model: 'CT5', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Cadillac CT5 (Number HELD For 2026 — 22,500 mi / 24 Months Carried In Companion)',
@@ -959,7 +959,7 @@ rows: [
 companion: 'HELD honestly for 2026: no 2026 Ford primary source read this run prints a cabin filter number, so none is headlined. This is the part where carrying forward has already burned this catalog once: the live entries run <b>FP-89 for 2020-2022</b> and <b>FP-103 for 2023-2024</b>, and the 2025 book CHANGED the number again to <b>FP-90</b> — FP-90 is named here only as labelled 2025-only context, never as a 2026 headline, because a number that has changed twice in six years is not carried a third time unexamined. A Ford service-content HTML page titled as a PHEV Motorcraft Parts table also prints FP-90, but its year could not be attributed and no 2026 Aviator PHEV exists, so it is not 2026 evidence. No aftermarket cross is published for 2026. Order by VIN and match the filter removed. Grey rows are placeholders only.'
 }
 ], [23313,23323,23383,23393]);
-RPF_REGISTER("g|1872", [
+RPF_REGISTER("g|1873", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Mercedes-Benz S-Class (Number HELD For 2026, By Engine/VIN — See Companion)',
@@ -981,7 +981,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, and this merged scope includes the OCTA, whose element was expressly NOT asserted in this catalog\'s live 2025 layer, so no number is headlined here. CARRIED CONTEXT (labelled, not a 2026 headline): the live 2025 layer carries <b>LR129322</b> for the Ingenium cars and the 5.0L V8 (OCTA excluded) — named here only so the carried context is auditable; it is not asserted for 2026 and never for the OCTA. <b>Trap:</b> the OCTA\'s uprated intake/cooling hardware means a standard Defender element must never be assumed for it. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [23344,23374]);
-RPF_REGISTER("g|2063", [
+RPF_REGISTER("g|2067", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Exhaust Pipe / Resonator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

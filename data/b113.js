@@ -1113,7 +1113,7 @@ rows: [
 companion: 'Whole-range V167 entry: brake fluid to <b>MB-Approval 331.0 (DOT 4 Plus)</b>, OE bottle <b>A0009890807</b> — the same fluid verified across this catalog\'s Mercedes entries, including the GLE 53/63. Ordinary DOT 3/DOT 4 off the parts-store shelf is not the approval this car calls for. No verified specific listing yet — grey rows.'
 }
 ], [5367,5428]);
-RPF_REGISTER("g|990", [
+RPF_REGISTER("g|991", [
 {
 partId: 'key-fob-battery', make: 'Dodge', model: 'Hornet', y0: 2025, y1: 2025,
 title: 'Key Fob Battery — 2025 Dodge Hornet (One CR2032)',
@@ -1135,7 +1135,7 @@ rows: [
 companion: 'Manual Keys section: <b>the replacement battery model is one CR2032 battery</b>. One cell per fob. Fob and emergency key numbers HELD by VIN. Grey rows, hunts owed.'
 }
 ], [11293,11351]);
-RPF_REGISTER("g|1004", [
+RPF_REGISTER("g|1005", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Lexus', model: 'TX 500h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Parking Brake \u2014 2025 Lexus TX 500h (Switch-Operated, Pad Wear Limit 1 mm; Flatbed Towing)',
@@ -1167,7 +1167,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b> on operation: OM46161U Specifications describe the 2026 RZ parking brake as a <b>switch-operated electric parking brake</b> — pushing the parking brake switch for 1 to 4 seconds turns it off and pulling it for 1 to 4 seconds turns it on, confirmed by the parking brake indicator, with the book directing the driver to confirm the yellow brake warning light does not illuminate. Rear pad service interacts with this system, which is why the book frames rear brake work as a dealer procedure. <b>Held:</b> no EPB actuator, switch or caliper-motor part number is published in the 2026 owner\'s literature read this run, so none is printed. Grey rows are placeholders only.'
 }
 ], [11449,11492,21655]);
-RPF_REGISTER("g|1251", [
+RPF_REGISTER("g|1252", [
 {
 partId: 'muffler', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Muffler — 2025 Hyundai Palisade',
@@ -1209,7 +1209,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage owner\'s manual (ownersmanual.kia.com, 24MY en_US), read first-hand this run, names the <b>muffler</b> in the Exhaust system maintenance item — visually inspect the exhaust pipes, <b>muffler</b> and hangers for cracks, deterioration or damage, and listen for exhaust gas leakage. <b>Carried, labelled:</b> the live 2025 Sportage entry records that the 2025 book prints no section drawing, tip/trim split or muffler number, and that 2023-2024 interchange is <b>NEEDS CONFIRMATION</b> — carried across and labelled. <b>Held honestly:</b> the muffler part number stays HELD for the 2024 car on the same basis. Hangers and gasket with the job. Grey rows are placeholders only.'
 }
 ], [13402,13706,13742,25566]);
-RPF_REGISTER("g|1384", [
+RPF_REGISTER("g|1385", [
 {
 partId: 'battery-charger', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: '12V Battery Charging — 2025 Volkswagen ID.4 (Voltage-Limited Charging; Charged With The HV Battery)',
@@ -1251,7 +1251,7 @@ rows: [
 companion: '2024 Venza Owner Manual p.486, read first-hand: 12-volt battery open voltage is <b>12.0 V or higher at 68 F (20 C)</b> (power switch OFF, high beams on for 30 seconds first); if lower, charge the battery. Charging rates: <b>quick charge 15 A max, slow charge 5 A max</b> — never exceed them. The live car-battery-12v entry carries the battery group at 2021-2024 scope. No charger part number is printed or sold here. Grey rows.'
 }
 ], [14617,14764,14812,14846]);
-RPF_REGISTER("g|1416", [
+RPF_REGISTER("g|1417", [
 {
 partId: 'thermostat', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Thermostat — 2025 Lexus GX 550 — HELD (No Lexus Number Or Opening Temperature Read This Run)',
@@ -1273,7 +1273,7 @@ rows: [
 companion: 'Held entry: no thermostat part number or opening-temperature rating was verified in a 2026 primary source this run, so none is printed. The coolant it works in is verified (Motorcraft Yellow VC-13DL-G, WSS-M97B57-A2 — see coolant entry). Match by VIN. Grey rows are placeholders only.'
 }
 ], [15083,21522]);
-RPF_REGISTER("g|1498", [
+RPF_REGISTER("g|1499", [
 {
 partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Mercedes-Benz E-Class (Replaced At Service B — Number HELD, Order by VIN)',
@@ -1305,7 +1305,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 cabin filter number, so none is printed — the same hold as the 2025 layer, which also recorded the filter as replaced at Service B (carried W214 service context, not a 2026 print read this run). Confirm the element count and number by VIN before ordering; the W213 two-location system (interior filter plus engine-compartment prefilter) is the old car\'s layout and is not assumed here. Grey rows are placeholders only.'
 }
 ], [15850,16531,22967]);
-RPF_REGISTER("g|1604", [
+RPF_REGISTER("g|1605", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '3.0L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 GMC Yukon (3.0L Duramax Turbo-Diesel — 305 hp / 495 lb-ft, Verified for 2026 in GMC Pressroom Specifications; Late Availability)',
@@ -1327,7 +1327,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the <b>3.0L Duramax Turbo-Diesel, late availability, available on all trims</b>, at <b>305 hp / 495 lb-ft, bore x stroke 3.30 x 3.54 in (84 x 90 mm), cast aluminum block and head, DOHC, common-rail direct injection</b>. <b>Diesel deferral, disclosed:</b> the base 2026 owner\'s manual defers all diesel capacities and fluids to the separate Duramax supplement, which was not read this run — no diesel fluid or capacity figure is claimed as 2026-manual-verified anywhere in this batch. Grey rows are placeholders only.'
 }
 ], [19132,21237]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2031", [
 {
 partId: 'vacuum-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Vacuum Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1357,5 +1357,15 @@ rows: [
 { brand: 'Honda', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> vacuum hoses exist on this car in the generic sense (brake booster and evaporative-emissions vacuum runs), but Honda does not catalogue one generic vacuum hose for the 2016 CR-V - each run is its own molded/position-specific part, and this engine is drive-by-wire with electronic throttle control (Honda Newsroom 2015 CR-V Powertrain, Drive-by-Wire Throttle Control section), so there is no throttle-cable-era vacuum hose set to name. No Honda source read in this build names a vacuum hose number for this car and no Honda dealer catalog page tying one to the 2016 CR-V was read, so no number is printed rather than assigning a bulk-hose or another systems number to this entry. Order the specific run (booster, EVAP/purge) by position and VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Vacuum Hose - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum hoses ARE fitted in the intake/EVAP plumbing (the EVAP valves and PCV hose have their own entries already in this catalog); no vacuum hose number is printed - vacuum hose is sized by its inside diameter off the old hose and replaced section by section, and a cracked section is found by inspection and smoke test, not by ordering a kit on a guess. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26024,26219,26458]);
+], [26024,26219,26458,26678]);
