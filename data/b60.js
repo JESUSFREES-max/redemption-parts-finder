@@ -871,7 +871,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong; the underhood sticker on the individual car is the final word on the standard. The 2026 car keeps the same 4.0L twin-turbo V8 at the Performance tune (verified for 2026 in the engine-specs entry), but the oil standard and capacity are still carried, not 2026-verified. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
 }
 ], [24123,24133,24163]);
-RPF_REGISTER("g|1964", [
+RPF_REGISTER("g|1965", [
 {
 partId: 'brake-master-cylinder', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Brake Master Cylinder — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

@@ -609,7 +609,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake booster part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025:</b> GMC Pressroom\'s 2025 Sierra HD specifications (read first-hand this run) list the brake type as <b>hydraulic power-assisted Hydroboost brake booster, four-wheel disc brakes with ABS</b> — the booster type is Hydroboost, not vacuum. Booster fitment may still split by engine (gas vs Duramax); confirm by VIN. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds the booster number on this same held basis, and notes the Duramax exhaust brake is engine braking, not the service-brake booster — carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [25745,25765]);
-RPF_REGISTER("g|1952", [
+RPF_REGISTER("g|1953", [
 {
 partId: 'upper-radiator-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Upper Radiator Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -651,7 +651,7 @@ rows: [
 companion: '<b>Held honestly:</b> an upper radiator hose IS fitted in the ENGINE cooling loop - in Toyota/Lexus catalogue language this is Radiator Hose No. 1, the moulded hose carrying hot coolant from the engine water outlet to the top of the engine radiator, within the Toyota EPC Radiator & Water Outlet group (1603) for this car; the Lexus RX 450h Owners Manual coolant-check text directs visually checking the radiators and hoses. It is an engine-loop hose only - the inverter loop uses its own separate, smaller cooling hoses, which are different parts and are not this hose. Upper-hose numbers circulating in secondary/aftermarket sources, including hose numbers for other Lexus V6 models that share the hose-number family, were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed. Confirm by VIN before ordering, and replace the hose clamps if they are deformed or corroded. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25869,26062,26314,26499]);
-RPF_REGISTER("g|1973", [
+RPF_REGISTER("g|1974", [
 {
 partId: 'shift-cable', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Shift Cable — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -681,9 +681,19 @@ rows: [
 { brand: 'Honda', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a shift cable IS fitted - Honda Newsroom 2016 CR-V Specifications & Features lists an instrument panel-mounted shifter on every 2016 trim, and that shifter works the CVT through a selector cable. No Honda dealer catalog page confirming the cable number for the 2016 CR-V was read in this build, and the cable for this CVT car is not assumed to carry over from the 2012-2014 5-speed-automatic cars, so no number is printed - confirm by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Shift Cable - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the shift control on this car is the hybrid transaxle\'s electronic shift lever arrangement, not a conventional automatic\'s mechanical linkage of the older kind; the exact cable/actuator arrangement and any number for it were not verified in a primary source read in this build, so no number and no mechanism claim beyond this caution is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25906,26196,26436]);
-RPF_REGISTER("g|2044", [
+], [25906,26196,26436,26531]);
+RPF_REGISTER("g|2045", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

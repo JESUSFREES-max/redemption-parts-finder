@@ -392,7 +392,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a front pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its front pad number the same way and records the 2025 book’s brake limits — <b>pad wear limit 0.04 in (1 mm)</b>, pedal free play 1-6 mm — which are vehicle-level figures for the 2025 car. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records front pad kit 04465-02530 on Toyota’s FMPC joint AXUH/GSU row (hybrid and gas shared front brakes in that layer, with shim kit 04945-02311 and fit kit 04947-0E010); whether that number carries to 2025 is <b>NEEDS CONFIRMATION by VIN</b> — it is not printed here as the 2025 number. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [25204,25242]);
-RPF_REGISTER("g|1997", [
+RPF_REGISTER("g|1998", [
 {
 partId: 'key-fob', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Key Fob / Smart Key — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -414,7 +414,7 @@ rows: [
 companion: '<b>Held honestly:</b> two key systems exist on this car and they are different parts, stated plainly: the standard <b>remote keyless entry transmitter</b> (fob with a flip/fixed key) and the optional <b>Smart Key</b> (proximity fob for push-button-start cars) — both sections are in the Owner’s Manual §4, and both take a CR2032 (previous entry). The sources read in this build print no part number for either fob, and a replacement fob needs programming to the car — confirm which system the car has (key start vs push-button start) by VIN before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25961,26235]);
-RPF_REGISTER("g|2007", [
+RPF_REGISTER("g|2008", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Flange O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

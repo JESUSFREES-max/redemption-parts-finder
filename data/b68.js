@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
 ], [22371,22413]);
-RPF_REGISTER("g|1957", [
+RPF_REGISTER("g|1958", [
 {
 partId: 'ball-joint', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Ball Joint — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -655,7 +655,7 @@ rows: [
 companion: '<b>Held honestly:</b> front lower ball joints ARE fitted - in Honda terminology JOINT COMP., FR. LOWER BALL, one at each front knuckle/lower arm on the MacPherson strut front suspension listed in Honda Newsroom 2016 CR-V Specifications & Features. Secondary and aftermarket interchange sources conflict on the Honda number for this car (different 51220- numbers are claimed for the same application, including numbers carried over from earlier CR-V generations and non-US-market catalogues), and no Honda dealer catalog page confirming one number for the US 2016 car was read in this build, so no number is printed - confirm by VIN, and note Honda may supply the joint separately or with the knuckle/lower arm depending on application, before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25878,26130,26390]);
-RPF_REGISTER("g|1984", [
+RPF_REGISTER("g|1985", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Ignition Switch — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

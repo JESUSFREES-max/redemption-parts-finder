@@ -1134,7 +1134,7 @@ rows: [
 companion: '<b>Held honestly:</b> no coolant reservoir part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the genuine 2025 Owner Manual (p.405-406, read first-hand in the batch 1311 run) gives the system this reservoir serves — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b>, Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14368,14454,14487,14520,14575,14647,14815,17620,22189,25668]);
-RPF_REGISTER("g|1994", [
+RPF_REGISTER("g|1995", [
 {
 partId: 'timing-chain-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Chain Tensioner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1176,7 +1176,7 @@ rows: [
 companion: '<b>Held honestly:</b> timing chain tensioners ARE fitted, plural - the 2GR-FXE uses a No. 1 tensioner for the primary chain and separate tensioners for the secondary (per-bank) chains, and they are not interchangeable. Toyota\'s own catalog pages for No. 1 and No. 3 chain tensioner assemblies were read in full in this build, but the page text read ties none of those tensioner numbers to the US 2011 RX 450h, and no Lexus dealer catalog page tying a tensioner number to this car was read, so no number is printed rather than guessed. Confirm which tensioner (primary vs bank secondary) is being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25945,26042,26303,26485]);
-RPF_REGISTER("g|2014", [
+RPF_REGISTER("g|2015", [
 {
 partId: 'transmission-output-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Output Shaft Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1196,5 +1196,15 @@ rows: [
 { brand: 'Hyundai', part: 'Transmission Output Shaft Seal — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an output-side sealing arrangement IS fitted where drive leaves the transaxle to the CV axles — on this transverse front-wheel-drive transaxle the output seals are the axle seals covered as their own part type in this batch, not a single rear output-shaft seal of the longitudinal RWD type. The sources read in this build print no separate part number under this part type, so none is printed; confirm by VIN, treating the axle-seal record as the service route. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Transmission Output Shaft Seal - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> output-side sealing on this hybrid transaxle differs from a conventional automatic (the outputs are the differential/axle outputs of the power-split unit - see the axle-seal entry); no output-seal number was verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26015,26198]);
+], [26015,26198,26538]);

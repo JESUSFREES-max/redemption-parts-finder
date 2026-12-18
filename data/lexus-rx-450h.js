@@ -646,5 +646,405 @@ rows: [
 { brand: 'Lexus', part: 'Starter - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Not equipped:</b> there is no conventional starter motor on this car. Lexus USA Newsroom\'s 2011 RX 450h release, read in full in this build, states the starting arrangement in one sentence: "MG1, the engine-driven generator, is a starter" - the MG1 motor-generator inside the hybrid transaxle cranks the 2GR-FXE engine through the planetary gear set when the hybrid system calls for the engine to start, which is also why this car starts its engine silently, with no starter-motor crank sound, and why the same release notes the two-step flywheel damper absorbing "the minor vibration produced when the gasoline engine starts and stops." There is no starter motor, no starter solenoid and no ring-gear starter drive to replace - a no-start / no-crank complaint on this car is diagnosed in the hybrid system (12-volt battery and READY state, hybrid control, MG1/inverter), not by ordering a starter. Do not carry the non-hybrid RX 350\'s starter motor onto this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'cv-axle', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'CV Axle - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front CV drive shafts ARE fitted - the hybrid transaxle drives the front wheels through left and right CV shafts, and the AWD car\'s rear motor-generator (MGR) drives the rear wheels through its own rear shafts. Front and rear shafts are different parts, and left and right differ - confirm position and side before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Half Shaft / Drive Axle - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the drive-axle / half-shaft function on this car is split by axle: front half shafts run from the hybrid transaxle to the front hubs, and on AWD cars a separate rear electric drive unit turns the rear half shafts - there is no single half-shaft part and no front-to-rear driveshaft (see the U-joint entry). Confirm which axle and side before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Clutch Kit - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (NOT EQUIPPED)',
+oemBrand: 'Lexus', oemPart: 'Clutch Kit - NOT EQUIPPED on the 2011 RX 450h hybrid',
+rows: [
+{ brand: 'Lexus', part: 'Clutch Kit - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Clutch Kit - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no friction clutch kit on this car. Lexus USA Newsroom\'s 2011 RX 450h release, read in this build, describes the power-split transaxle in these words: power from the gas engine and MG2 is distributed via a planetary gear-type continuously variable transmission, and \'MG1 controls the output speed of the transaxle through the planetary gear set, without clutches or a viscous coupling.\' There is no clutch disc, pressure plate or release bearing to replace - do not carry a manual-transmission or conventional-automatic clutch part onto this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Transmission Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hybrid transaxle IS a sealed planetary power-split unit (not a stepped automatic with a serviceable pan filter of the conventional kind); whether the internal strainer/filter element on this exact unit is separately serviced, and under what number, was not verified in a primary source read in this build, so no number and no service claim is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Torque Converter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (NOT EQUIPPED)',
+oemBrand: 'Lexus', oemPart: 'Torque Converter - NOT EQUIPPED on the 2011 RX 450h hybrid',
+rows: [
+{ brand: 'Lexus', part: 'Torque Converter - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Torque Converter - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no torque converter on this car. The hybrid power-split transaxle couples the engine through the planetary gear set, and Lexus USA Newsroom\'s 2011 RX 450h release states the smoothing function is done by \'a two-step flywheel damper\' that \'absorbs small torque fluctuations and also the minor vibration produced when the gasoline engine starts and stops\' - a damper, not a fluid torque converter. There is no converter to flush, stall-test or replace; do not carry the non-hybrid RX 350\'s converter onto this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'complete-transmission', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Complete Transmission - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the complete unit on this car is the Lexus Hybrid Drive power-split transaxle (planetary gear set with MG1 and MG2 motor-generators integrated; AWD adds the separate rear MGR unit) - it is not interchangeable with the non-hybrid RX 350\'s conventional automatic. FWD and AWD front transaxles must also be distinguished. No assembly number was verified, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Universal Joint (U-Joint) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (NOT EQUIPPED)',
+oemBrand: 'Lexus', oemPart: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2011 RX 450h hybrid',
+rows: [
+{ brand: 'Lexus', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no propeller shaft and therefore no universal joint on this car. Lexus USA Newsroom\'s 2011 RX 450h release states the AWD car \'adds a third, rear-mounted motor-generator (MGR) to drive the rear wheels, eliminating the need for power-transfer gearing or a driveshaft from the front\' - rear drive is electric, and the FWD car has no rear drive at all. A driveline clunk on this car is diagnosed at the CV shafts, mounts and rear drive unit, not at a U-joint. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Transmission Mount - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> mounts ARE fitted - the engine/transaxle powertrain is carried on insulated mounts, and the hybrid transaxle mount is specific to the hybrid powertrain\'s weight and torque reaction; do not carry a non-hybrid RX 350 mount onto this car without VIN confirmation, which this build did not obtain. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Shift Cable - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the shift control on this car is the hybrid transaxle\'s electronic shift lever arrangement, not a conventional automatic\'s mechanical linkage of the older kind; the exact cable/actuator arrangement and any number for it were not verified in a primary source read in this build, so no number and no mechanism claim beyond this caution is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Transmission Axle Seal (Front Diff) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> axle seals ARE fitted where the front CV shafts enter the hybrid transaxle, and they are hybrid-transaxle-specific; left and right may differ. No seal number was verified, so none is printed - a transaxle fluid leak at the axle is diagnosed to the seal by VIN, not by a generic Toyota seal number. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front differential on this car is integral with the hybrid transaxle and shares its fluid (see the transmission-fluid entry already in this catalog for the verified fluid line); there is no separate front differential fill of a different spec verified in this build, and the rear AWD drive unit is a separate unit again - no separate differential-fluid number or spec is printed here rather than guessed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Front Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> same caution as the differential-fluid entry: the front differential is inside the hybrid transaxle case on this car, so its fluid service is the transaxle fluid service - do not book a separate front-differential fluid or a gear-oil spec from a conventional AWD Lexus onto this car; no separate number was verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on AWD cars the rear unit is the MGR rear electric drive unit, not a conventional hypoid rear differential of the RX 350 AWD kind - its fluid type, capacity and change interval were not verified in a primary source read in this build, so no gear-oil spec (and no 75W-90-style number borrowed from a mechanical-AWD Lexus) is printed. FWD cars have no rear drive unit at all. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Transfer Case Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (NOT EQUIPPED)',
+oemBrand: 'Lexus', oemPart: 'Transfer Case Fluid - NOT EQUIPPED on the 2011 RX 450h hybrid',
+rows: [
+{ brand: 'Lexus', part: 'Transfer Case Fluid - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Transfer Case Fluid - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no transfer case on this car, so there is no transfer-case fluid to buy or change. Lexus USA Newsroom\'s 2011 RX 450h release states the AWD system works by \'eliminating the need for power-transfer gearing or a driveshaft from the front\' - the rear wheels are driven by the rear motor-generator (MGR) alone. Do not carry a transfer-case service from the mechanical-AWD RX 350 onto this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear Transaxle / e-Motor Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Rear Transaxle / e-Motor Fluid - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> AWD cars carry a rear e-motor drive unit (MGR) with its own fluid; FWD cars do not have the unit at all. Its fluid spec and capacity were not verified in a primary source read in this build, so none is printed - confirm AWD vs FWD and the unit by VIN before any fluid is ordered. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Transmission Output Shaft Seal - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> output-side sealing on this hybrid transaxle differs from a conventional automatic (the outputs are the differential/axle outputs of the power-split unit - see the axle-seal entry); no output-seal number was verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Transmission Front Pump Seal - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this hybrid transaxle carries a separately serviced front pump seal of the conventional-automatic kind, and under what number, was not verified in a primary source read in this build - the unit\'s internal oil pump arrangement is part of the hybrid transaxle, and no conventional pump-seal number is carried onto it. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-belt-kit', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Timing Belt Kit - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (NOT EQUIPPED)',
+oemBrand: 'Lexus', oemPart: 'Timing Belt Kit - NOT EQUIPPED on the 2011 RX 450h hybrid',
+rows: [
+{ brand: 'Lexus', part: 'Timing Belt Kit - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Timing Belt Kit - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no timing belt on this car. The 2GR-FXE is chain-driven - its intake camshafts are driven by a primary timing chain and each bank\'s exhaust camshaft by a secondary chain (see the timing-chain entries already in this catalog) - so there is no belt, no belt tensioner service interval and no timing-belt kit to buy. Do not carry timing-belt parts over from the earlier RX 400h hybrid, whose 3MZ-FE used a belt - a different engine and a different car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Timing Cover Gasket - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the timing (chain) cover on the 2GR-FXE is a sealed cover joint; Toyota/Lexus practice on this engine family is formed-in-place gasket (FIPG) sealant for this joint rather than a cut gasket, but the exact sealant/gasket call for the US 2011 RX 450h was not verified in a primary source read in this build, so no number and no settled FIPG claim is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Oil Pan Gasket - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan joint on this engine family is likewise normally an FIPG-sealed joint rather than a cut gasket, but that call was not verified for the US 2011 RX 450h in a primary source read in this build, so no gasket or sealant number is printed - confirm the joint type by VIN / factory manual before ordering a gasket that may not exist for this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Head Gasket Set - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> head gaskets ARE fitted - one per bank on the V6, and the 2GR-FXE\'s head gasket is a steel-laminate type with a shim around the cylinder bore in published 2GR-FXE descriptions; the RX 450h version of the engine is the multi-port-injection, 12.5:1-compression variant, NOT the GS 450h D-4S variant, so a head-gasket set must be confirmed for the RX application and by VIN. No set number was verified in this build, so none is printed, and no one-box set is presented as a go-to. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Intake Manifold Gasket - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> intake manifold gaskets ARE fitted (upper plenum and lower manifold joints on the V6); the hybrid\'s manifold and its cooled-EGR plumbing differ from the non-hybrid RX 350\'s, so no RX 350 gasket number is carried onto this car. No number was verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Turbocharger - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (NOT EQUIPPED)',
+oemBrand: 'Lexus', oemPart: 'Turbocharger - NOT EQUIPPED on the 2011 RX 450h hybrid',
+rows: [
+{ brand: 'Lexus', part: 'Turbocharger - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Turbocharger - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbocharger on this car. Every Lexus specification for the 2011 RX 450h describes a naturally aspirated 3.5-liter V6 Atkinson-cycle engine (245 hp from the gas engine alone, 295 total system horsepower with the hybrid motors) with no forced induction of any kind. A power complaint on this car is never a turbo fault - do not order turbo parts for it. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Diverter Valve (Turbo Bypass) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (NOT EQUIPPED)',
+oemBrand: 'Lexus', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2011 RX 450h hybrid',
+rows: [
+{ brand: 'Lexus', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbo bypass / diverter valve on this car, for the same reason there is no turbocharger: the 2GR-FXE in the 2011 RX 450h is naturally aspirated in every Lexus specification. Nothing to buy for this part type on this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'purge-control-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Purge Control Valve - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP purge control (vacuum switching) valve IS fitted - the car carries a full evaporative-emissions system - but its exact valve and number for the US 2011 RX 450h were not verified in a primary source read in this build, so none is printed; an EVAP code is diagnosed to the valve/canister by the factory procedure, not by ordering a generic Toyota purge valve. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'EVAP Canister - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a charcoal EVAP canister IS fitted on this car; its shape, location and number are application-specific and were not verified in this build, so none is printed. Do not carry a canister number over from the RX 350 or a Toyota-platform sibling without VIN confirmation. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Canister Close Valve - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close / vent valve function IS fitted as part of this car\'s EVAP leak-detection system; whether it is serviced separately from the canister on the US 2011 RX 450h, and under what number, was not verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'PCV Hose - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> PCV hoses ARE fitted (the PCV valve itself is covered in its own entry already in this catalog); the molded hose routing is 2GR-FXE-hybrid-specific, and no hose number was verified in this build, so none is printed - a cracked-hose vacuum leak is confirmed by inspection, then ordered by VIN. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Throttle Body Gasket - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle-body joint seal IS fitted (the electronic throttle with motor body assembly is named in the factory service material already read for this car in batch 1395); whether the joint uses a cut gasket, an O-ring or a metal gasket on this application, and its number, were not verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Engine Valve Springs - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve springs ARE fitted - 24 valves, DOHC with VVT-i - but spring specifications (free length, rate) and any part number for the 2GR-FXE in this car were not verified in a primary source read in this build, so no spec and no number is printed rather than borrowed from another GR-engine application. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C Compressor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted, and on this car it is ELECTRICALLY driven, not belt-driven: Lexus USA Newsroom\'s 2011 RX 450h release states the \'air-conditioning compressor [is] driven electrically rather than by the engine\' (so the A/C runs with the engine off in EV operation, and the compressor is a high-voltage hybrid component). Its number was not verified in this build, so none is printed - never fit a belt-driven RX 350 compressor to this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C Condenser - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the refrigerant A/C condenser IS fitted at the front of the car. Trap, stated plainly: Lexus\'s release also uses the word \'condenser\' for a component inside the hybrid power control unit (the boost-converter/inverter enclosure) - that electrical condenser is NOT the A/C condenser and the two must never be confused when ordering. No A/C condenser number was verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C Desiccant / Receiver-Drier - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a receiver-drier / desiccant function IS fitted in this car\'s A/C system; whether the desiccant is serviced as a separate element, a cartridge or only with the condenser on the US 2011 RX 450h was not verified in this build, so no part form and no number is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Blower Motor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a blower motor IS fitted (dual-zone automatic climate control); its number and whether the blower control module is integral were not verified in this build, so none is printed - a blower-speed complaint is diagnosed between motor, resistor/control module and power supply before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Heater Core - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater core IS fitted - cabin heat comes from engine coolant, supplemented by the hybrid system\'s exhaust heat-recovery arrangement described in Lexus material already read for this car. The core\'s number was not verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Blend Door Actuator - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> air-mix / blend door actuators (servos) ARE fitted - dual-zone climate control uses separate driver and passenger air-mix control; the servos differ by position and are not interchangeable by guess. No servo number for any position was verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C Refrigerant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the A/C system is charged with refrigerant of the type and weight printed on the car\'s own underhood A/C label; that label was not read in this build and no primary Lexus source read in this build states the type or charge weight for the US 2011 RX 450h, so neither is printed here rather than assumed from other Lexus models - read the underhood label on the actual car before charging. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C Compressor Oil - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> because this car\'s compressor is electrically driven and part of the high-voltage hybrid system, its compressor oil is the hybrid-electric-compressor type (electrically insulating oil) - using ordinary PAG oil intended for belt-driven compressors in an electric hybrid compressor is a known cross-contamination fault on Toyota/Lexus hybrids. The exact oil part number was not verified in this build, so none is printed; the oil TYPE caution above is the verified takeaway - confirm the number by VIN. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C O-Ring (by Size) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'A/C O-Ring (by Size) - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C line O-rings ARE fitted at every refrigerant joint and are sized per joint; no size table for this car was verified in a primary source read in this build, so no size and no kit number is printed - O-rings are matched by the joint being opened and replaced new at every opening, never reused. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-battery-12v', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: '12V Car Battery - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: '12V Car Battery - number HELD',
+rows: [
+{ brand: 'Lexus', part: '12V Car Battery - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: '12V Car Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a conventional 12-volt auxiliary battery IS fitted - it powers the electronics and lets the hybrid system reach READY, even though it does not crank the engine (MG1 does - see the starter entry). Its group size, capacity rating and Lexus number were not verified in a primary source read in this build, so none is printed; do not confuse this 12V battery with the 288V Ni-MH hybrid battery pack, which is a different part in its own entry. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [632,633,634,1286,1287,1288,1289,1290,1291,1292,1293,1294,1295,1296,1297,1298,26483,26484,26485,26486,26487,26488,26489,26490,26491,26492,26493,26494,26495,26496,26497,26498,26499,26500,26501,26502,26503,26504,26505,26506,26507,26508,26509,26510,26511,26512,26513,26514,26515,26516,26517,26518,26519,26520,26521,26522]);
+], [632,633,634,1286,1287,1288,1289,1290,1291,1292,1293,1294,1295,1296,1297,1298,26483,26484,26485,26486,26487,26488,26489,26490,26491,26492,26493,26494,26495,26496,26497,26498,26499,26500,26501,26502,26503,26504,26505,26506,26507,26508,26509,26510,26511,26512,26513,26514,26515,26516,26517,26518,26519,26520,26521,26522,26523,26524,26525,26526,26527,26528,26529,26530,26531,26532,26533,26534,26535,26536,26537,26538,26539,26540,26541,26542,26543,26544,26545,26546,26547,26548,26549,26550,26551,26552,26553,26554,26555,26556,26557,26558,26559,26560,26561,26562]);

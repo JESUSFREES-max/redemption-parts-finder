@@ -980,7 +980,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar is AWD with a single-speed transfer box, but no Land Rover primary source read this run prints its fluid specification or capacity, so none is headlined. Secondary compilations print workshop fluid codes for earlier Velars, but those are not primary evidence and are not carried here. Confirm the specification by VIN at a Land Rover retailer before any service. Grey rows are placeholders only.'
 }
 ], [15684,16496]);
-RPF_REGISTER("g|2023", [
+RPF_REGISTER("g|2024", [
 {
 partId: 'ac-desiccant', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'A/C Desiccant / Receiver-Drier — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1010,5 +1010,15 @@ rows: [
 { brand: 'Honda', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a receiver/dryer desiccant IS fitted - inside the A/C condenser on this car, per Honda service information: it is renewed by removing the cap from the bottom of the condenser, the O-ring and the desiccant (Receiver/Dryer Desiccant Replacement). Honda service information also gives the SP-10 add amounts: condenser including dryer desiccant 50 mL; desiccant alone 10 mL. No separate desiccant part number was read in a primary source in this build, so none is printed - and there is no separate receiver-drier canister to order. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C Desiccant / Receiver-Drier - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a receiver-drier / desiccant function IS fitted in this car\'s A/C system; whether the desiccant is serviced as a separate element, a cartridge or only with the condenser on the US 2011 RX 450h was not verified in this build, so no part form and no number is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26031,26244,26340]);
+], [26031,26244,26340,26555]);

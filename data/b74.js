@@ -689,7 +689,7 @@ rows: [
 companion: '<b>Verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1 bulb chart and DIY pages, OM0C085U, read first-hand): the one owner-serviceable exterior bulb is <b>front turn signal / parking 7444NA, 28/8 W, wedge base amber (bulb type only)</b>. Everything else — headlights, DRL, LED-type front turn, fog, side marker and turn, tail, stop, back-up, rear turn, high-mount stop / cargo, bed and trailering lamps — is on the book\'s <b>dealer-replacement LED list</b>. <b>Trap:</b> bulb-type vs LED-type front turn is a real split — confirm which your truck has before buying a 7444NA. Grey rows.'
 }
 ], [17338,17596]);
-RPF_REGISTER("g|1966", [
+RPF_REGISTER("g|1967", [
 {
 partId: 'muffler', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Muffler — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

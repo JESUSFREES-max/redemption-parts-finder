@@ -646,7 +646,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> the 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) tank tables print All models (not plug-in hybrid) at 16.4 gal, the GLC 350 e at 12.9 gal, and an AMG table naming only the <b>Mercedes-AMG GLC 53 4MATIC+ at 16.4 gal, reserve 1.8 gal</b> — <b>no GLC 63 S E PERFORMANCE tank figure is printed in the 2026 book</b>, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live 2025 layer reports the 2025 book\'s AMG E PERFORMANCE table at <b>17.2 gal (65.0 liters), reserve 2.6 gal (10.0 liters)</b> — labelled carried; do not plan range or order tank hardware off it without confirming by VIN. Part numbers HELD. Grey rows.'
 }
 ], [22979,23056]);
-RPF_REGISTER("g|2051", [
+RPF_REGISTER("g|2052", [
 {
 partId: 'cv-axle', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'CV Axle — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -666,5 +666,15 @@ rows: [
 { brand: 'Honda', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> CV axles ARE fitted - front drive axles, left and right different, and FWD vs AWD applications must be separated before ordering. Candidate numbers in this build came only from aftermarket cross-references, so none is printed; count splines / measure off the axle on the car and confirm by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'CV Axle - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front CV drive shafts ARE fitted - the hybrid transaxle drives the front wheels through left and right CV shafts, and the AWD car\'s rear motor-generator (MGR) drives the rear wheels through its own rear shafts. Front and rear shafts are different parts, and left and right differ - confirm position and side before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26179,26333]);
+], [26179,26333,26523]);

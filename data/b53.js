@@ -304,7 +304,7 @@ rows: [
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
 ], [22390,22456]);
-RPF_REGISTER("g|1985", [
+RPF_REGISTER("g|1986", [
 {
 partId: 'door-lock-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Door Lock Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -336,7 +336,7 @@ rows: [
 companion: '<b>Held honestly:</b> power door lock actuators ARE fitted - but on this car Honda does not sell a standalone actuator motor: the actuator is built into the door latch, catalogued as the LATCH ASSY., DOOR POWER, a different part for each door (front right, front left, rear right, rear left, plus the tailgate latch). Honda parts catalog diagrams read in this build show those power latch assemblies for CR-V, but only on non-US model types, and the latch numbers in retailer guides are for the Accord application, so no number is printed - order by the specific door, confirmed by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25924,26147,26400]);
-RPF_REGISTER("g|1990", [
+RPF_REGISTER("g|1991", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Headlight Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Genesis/Hyundai primary source read this run prints a 2026 2.5T filter number, so none is headlined. This is not a new gap — the live layer\'s Batch 213 research already held the 2.5T filter for 2024, the only earlier 2.5T year, so there is no verified 2.5T number at ANY year in this catalog to carry. <b>Warnings:</b> do NOT order the 2.0T car\'s spin-on can (Hyundai 26300-35505, live 2019-2023) for this engine — the 2.0L is a different, discontinued engine — and do NOT order the 3.3T cartridge (own entry) either; the two 2026 engines do not share a filter. Match the filter removed or confirm by VIN at a Genesis parts counter. Grey rows are placeholders only.'
 }
 ], [23408,23418,23448,23458,23518,24323]);
-RPF_REGISTER("g|1993", [
+RPF_REGISTER("g|1994", [
 {
 partId: 'timing-chain-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Chain Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1320,7 +1320,7 @@ rows: [
 companion: '<b>Held honestly:</b> the timing components themselves ARE fitted (chains, tensioners, guides and sprockets - see the timing-chain and timing-chain-tensioner entries), but Lexus/Toyota catalogue those components INDIVIDUALLY, and no Lexus dealer catalog page offering a single Lexus timing-chain-kit part number for the US 2011 RX 450h was read in this build. Complete kits sold for this engine are aftermarket assemblies whose contents differ from kit to kit (some include VVT sprockets, some do not; some include the oil-pump drive chain, some do not), and aftermarket kit guides disagree with each other about what the correct kit contains - so no kit number from a secondary source is printed. Build the parts list component by component from the Lexus catalog by VIN, or compare any aftermarket kit\'s contents line by line against that list before ordering. Held honestly: no kit number for this car was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25944,26041,26302,26484]);
-RPF_REGISTER("g|2031", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'canister-close-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Canister Close Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1340,5 +1340,15 @@ rows: [
 { brand: 'Honda', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the EVAP canister vent shut (close) valve IS fitted, on the canister under the vehicle - Honda DTC P2422 (EVAP Canister Vent Shut Valve Stuck Closed) is documented for this CR-V generation/engine. No primary part number was read in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Canister Close Valve - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close / vent valve function IS fitted as part of this car\'s EVAP leak-detection system; whether it is serviced separately from the canister on the US 2011 RX 450h, and under what number, was not verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26080,26349]);
+], [26080,26349,26549]);

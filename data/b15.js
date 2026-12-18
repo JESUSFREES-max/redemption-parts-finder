@@ -907,7 +907,29 @@ rows: [
 companion: '<b>Held honestly:</b> no engine mount part number, durometer or torque naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Mounts carry very different loads by engine — the <b>gas 6.6L and the Duramax 6.6L mounts are not assumed interchangeable</b> — hold by VIN, engine and position. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 manuals contain no mount specification — carried as corroboration only, never as a 2025 source. Grey rows are placeholders only.'
 }
 ], [25756,25775]);
-RPF_REGISTER("g|2037", [
+RPF_REGISTER("g|1950", [
+{
+partId: 'oil-pan-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Oil Pan Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Oil Pan Gasket — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Oil Pan Gasket — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Oil Pan Gasket — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no oil pan gasket or sealant number was verified in a primary Ford source read this run. Caution before assuming the part exists in OE form: secondary build literature describes the 7.3L oil pan as RTV-sealed rather than gasketed, with aftermarket gaskets sold as an alternative — that claim itself was not read in a Ford primary source this run, so it is flagged, not printed as verified. Check the Ford catalog for the OE sealing method and number before ordering a gasket for this engine. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Oil Pan Gasket - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan joint on this engine family is likewise normally an FIPG-sealed joint rather than a cut gasket, but that call was not verified for the US 2011 RX 450h in a primary source read in this build, so no gasket or sealant number is printed - confirm the joint type by VIN / factory manual before ordering a gasket that may not exist for this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [25865,26542]);
+RPF_REGISTER("g|2038", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

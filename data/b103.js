@@ -808,7 +808,7 @@ rows: [
 companion: 'CARRIED honestly for 2026: no 2026 BMW primary source read this run prints a coolant spec or canister number. CARRIED CONTEXT (labelled): this catalog\'s live 2025 X6 layer records from the 2025 Owner\'s Manual (p.369) — <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification; do not mix coolant additives of different colors; use a 50:50 mixing ratio of water to coolant additive</b>, level just below the max mark in the reservoir filler neck, checked cold — with the green HT-12 canister <b>83192468442</b> standing on earlier X6-by-name verification in that layer. <b>Rule, unchanged:</b> blue G48 (82141467704) must NOT be added to an HT-12-filled car. Total system capacity was printed in neither layer and stays HELD. Confirm the colour in your reservoir before any fill. Grey rows.'
 }
 ], [23272,23349]);
-RPF_REGISTER("g|1974", [
+RPF_REGISTER("g|1975", [
 {
 partId: 'knock-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Knock Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -850,7 +850,7 @@ rows: [
 companion: '<b>Held honestly:</b> knock (knock control) sensors ARE fitted - one per bank on the V6, mounted on the cylinder block under the intake manifold, so bank 1 vs bank 2 access and the sub-harness matter to the job even where the sensors themselves match. Knock-sensor numbers circulating for Lexus V6s in aftermarket cross-references and marketplace listings span several different 89615-family numbers for different engines and generations, they do not agree on one number for the 2011 RX 450h, and no Lexus dealer catalog page tying a knock sensor number to this car was read in this build, so no number is printed rather than guessed. Confirm bank, check the sensor sub-harness before condemning a sensor, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25907,26049,26310,26491]);
-RPF_REGISTER("g|1975", [
+RPF_REGISTER("g|1976", [
 {
 partId: 'timing-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Cover Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -870,5 +870,15 @@ rows: [
 { brand: 'Honda', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the timing chain case IS fitted and sealed at the factory. No Honda physical timing-cover gasket number was found in any primary source in this build - K-series chain cases are normally liquid-gasket sealed, but no CR-V-specific primary statement was read, so this stays held rather than called not equipped. An aftermarket gasket set existing for this car is not a Honda number. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Timing Cover Gasket - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the timing (chain) cover on the 2GR-FXE is a sealed cover joint; Toyota/Lexus practice on this engine family is formed-in-place gasket (FIPG) sealant for this joint rather than a cut gasket, but the exact sealant/gasket call for the US 2011 RX 450h was not verified in a primary source read in this build, so no number and no settled FIPG claim is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25910,26344]);
+], [25910,26344,26541]);

@@ -207,7 +207,7 @@ rows: [
 companion: 'Held honestly — a genuine first-coverage gap proved by this run’s audit (no Golf R brake-hose entry exists at any year, and the partId is valid in PARTS): <b>no VW primary source read this run pins a brake hose or line number to the 2025 car</b>, so none is printed rather than borrowed. Inspect hoses for cracking, chafing, swelling and leaks at every brake service, and replace by position: front and rear hoses are different parts, left and right may differ, and a hose is ordered for its exact corner with its banjo and bracket fittings matched to the hose removed. Confirm by VIN. Grey rows are placeholders only.',
 }
 ], [25207,25234]);
-RPF_REGISTER("g|1950", [
+RPF_REGISTER("g|1951", [
 {
 partId: 'head-gasket-set', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Head Gasket Set — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -227,5 +227,15 @@ rows: [
 { brand: 'Hyundai', part: 'Head Gasket Set — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> Hyundai sells this engine\'s top-end sealing as a 20910- overhaul gasket kit rather than a standalone head gasket set, and secondary sources read in this build list two different kit numbers for the MD Elantra with no engine split shown — no primary source pinned the 1.8L kit. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Head Gasket Set - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> head gaskets ARE fitted - one per bank on the V6, and the 2GR-FXE\'s head gasket is a steel-laminate type with a shim around the cylinder bore in published 2GR-FXE descriptions; the RX 450h version of the engine is the multi-port-injection, 12.5:1-compression variant, NOT the GS 450h D-4S variant, so a head-gasket set must be confirmed for the RX application and by VIN. No set number was verified in this build, so none is printed, and no one-box set is presented as a go-to. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25866,26053]);
+], [25866,26053,26543]);

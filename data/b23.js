@@ -641,7 +641,7 @@ rows: [
 companion: '<b>Held honestly:</b> washer pump(s) ARE fitted - this car washes both the windshield and the rear window (Honda Newsroom 2016 CR-V Specifications & Features lists a Reverse-Linked Intermittent Rear Window Wiper/Washer on every trim, and the 2016 CR-V Owners Manual covers refilling window washer fluid and the washer controls). Trap, stated so it is not misread: the one Honda dealer catalog washer pump page read in full in this build via AutoNation Parts catalogues its pump generically as CR-V/Civic with no model-year tie at all - that pump belongs to earlier cars and does NOT verify a 2016 CR-V number, so it is not printed here. No Honda dealer catalog page tying a washer pump number to the US 2016 CR-V was read. Confirm front vs rear feed and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25437,26465]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2029", [
 {
 partId: 'purge-control-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Purge Control Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -661,5 +661,15 @@ rows: [
 { brand: 'Honda', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the EVAP canister purge valve/solenoid IS fitted - the Owners Manual lists the evaporative emissions valves for this car. Two conflicting numbers circulate in non-primary sources for this valve on this generation and neither was read on a Honda dealer catalog page for the 2016 CR-V, so none is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Purge Control Valve - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP purge control (vacuum switching) valve IS fitted - the car carries a full evaporative-emissions system - but its exact valve and number for the US 2011 RX 450h were not verified in a primary source read in this build, so none is printed; an EVAP code is diagnosed to the valve/canister by the factory procedure, not by ordering a generic Toyota purge valve. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26058,26348]);
+], [26058,26348,26547]);

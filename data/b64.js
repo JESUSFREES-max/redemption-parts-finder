@@ -736,7 +736,7 @@ rows: [
 companion: '<b>Held honestly:</b> no refrigerant type or charge weight naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed, and no R-1234yf/R-134a name or gram figure is borrowed from secondary guides or another model year. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records that the 2026 manual\'s Capacities table defers refrigerant type and charge to <b>the refrigerant label under the hood</b> — carried as corroboration of the label-governs rule only, never as a 2025 source. Read the label on YOUR truck before any A/C service; do not top up from a generic chart. Grey rows are placeholders only.'
 }
 ], [25700,25740,25760]);
-RPF_REGISTER("g|1971", [
+RPF_REGISTER("g|1972", [
 {
 partId: 'complete-transmission', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Complete Transmission — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -766,5 +766,15 @@ rows: [
 { brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission IS fitted - exactly one type on every 2016 trim: a Continuously Variable Transmission (CVT) with Sport Mode (Honda Newsroom 2016 CR-V Specifications & Features; gear ratios 2.645~0.405, final drive 5.048), running Honda HCF-2 fluid per the Owners Manual. Honda services this CVT as an assembly, but no Honda dealer catalog page tying a complete transmission assembly number to the 2016 CR-V 2.4L was read in this build, and FWD and AWD CVT assemblies are not assumed to be the same part - so no assembly number is printed. Confirm FWD vs AWD and VIN before ordering anything; a used/reman unit must be matched to this exact CVT, never to the 2012-2014 5-speed automatic. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Complete Transmission - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the complete unit on this car is the Lexus Hybrid Drive power-split transaxle (planetary gear set with MG1 and MG2 motor-generators integrated; AWD adds the separate rear MGR unit) - it is not interchangeable with the non-hybrid RX 350\'s conventional automatic. FWD and AWD front transaxles must also be distinguished. No assembly number was verified, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25899,26184,26425]);
+], [25899,26184,26425,26528]);

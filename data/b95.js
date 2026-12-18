@@ -797,5 +797,15 @@ rows: [
 { brand: 'Honda', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a heater core IS fitted inside the dashboard HVAC housing - hot coolant through the core is the cabin heat source for every 2016 CR-V trim (Honda Newsroom 2016 CR-V Specifications & Features: heating / Rear-Seat Heater Ducts on every trim). Trap, stated so it is not misread: American Honda TSB 14-063 proves a heater core is fitted on the earlier cars and gives a Failed Part Number 79115-T0G-A01, but that bulletin covers ONLY the 2012 and 2013-14 CR-V - it does not cover 2016, so its number is NOT carried over to this car and is not printed as this cars number. Heater core numbers in secondary sources mixing Accord and 2012-2016 CR-V applications were not read on a Honda dealer catalog page tying them to the US 2016 CR-V in this build, so no number is printed. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Heater Core - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater core IS fitted - cabin heat comes from engine coolant, supplemented by the hybrid system\'s exhaust heat-recovery arrangement described in Lexus material already read for this car. The core\'s number was not verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25449,25895,26246,26480]);
+], [25449,25895,26246,26480,26557]);

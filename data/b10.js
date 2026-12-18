@@ -552,7 +552,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual Capacities table (p.398) prints <b>short wheelbase 90.8 L / 24.0 gal, long wheelbase 106.0 L / 28.0 gal</b> — this one book covers Escalade and Escalade ESV, and wheelbase decides capacity, so tank, pump, sender and seals are by VIN and HELD. <b>Disclosed:</b> Cadillac Pressroom Arabia prints the ESV tank as 28.3 gal — the Escalade own manual 28.0 gal governs here and the pressroom figure is not scoped. Short/long and L87/LT4 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12622,13294,13659,14302,19402]);
-RPF_REGISTER("g|1959", [
+RPF_REGISTER("g|1960", [
 {
 partId: 'sway-bar-link', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Sway Bar Link — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -594,7 +594,7 @@ rows: [
 companion: '<b>Held honestly:</b> sway bar (stabilizer bar) links ARE fitted front and rear - the 2011 Lexus RX brochure specifications list a stabilizer bar in both the front MacPherson strut suspension and the rear double-wishbone suspension, and each bar connects to the suspension through link rods. Front and rear links are different lengths and different parts, so there is no one link number for this car. Link numbers in aftermarket cross-reference charts for this generation point at shared Toyota/Lexus applications and were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm front vs rear and confirm by VIN before ordering; links are normally replaced as an axle pair. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25880,26133,26392,26512]);
-RPF_REGISTER("g|1967", [
+RPF_REGISTER("g|1968", [
 {
 partId: 'ac-compressor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'A/C Compressor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -624,5 +624,15 @@ rows: [
 { brand: 'Honda', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C compressor IS fitted - every 2016 CR-V trim has air conditioning (Honda Newsroom 2016 CR-V Specifications & Features: Air Conditioning with Air-Filtration System on LX/SE/EX, Dual-Zone Automatic Climate Control System on EX-L/Touring), and the compressor is the belt-driven refrigerant pump for that system. Compressor numbers circulating in secondary sources for the 2015-16 2.4L cars were not read on a Honda dealer catalog page tying them to the US 2016 CR-V 2.4L in this build, and the American Honda compressor shaft-seal warranty extensions read in this build (23-039 Civic, 23-040 2017-22 CR-V 1.5T) do not cover this car - so no number is printed. Confirm by VIN before ordering; the 2017+ 1.5T compressor is a different part and does not interchange. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C Compressor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted, and on this car it is ELECTRICALLY driven, not belt-driven: Lexus USA Newsroom\'s 2011 RX 450h release states the \'air-conditioning compressor [is] driven electrically rather than by the engine\' (so the A/C runs with the engine off in EV operation, and the compressor is a high-voltage hybrid component). Its number was not verified in this build, so none is printed - never fit a belt-driven RX 350 compressor to this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25892,26242,26477]);
+], [25892,26242,26477,26553]);

@@ -422,7 +422,7 @@ rows: [
 companion: '<b>Held honestly:</b> engine mounts ARE fitted, but there is no one engine-mount number for a 2011 RX 450h - the powertrain sits on multiple mounts that split by POSITION (front, rear and side engine mounts plus the transaxle-side mounting), and the hybrid powertrain mounting differs from the gasoline RX 350 even in the same model year, so RX 350 mount numbers must not be carried over to this hybrid. No Lexus dealer catalog page tying a mount number for any position to the US 2011 RX 450h 2GR-FXE was read in this build, so no number is printed rather than guessed. Confirm the exact mount position and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25859,26043,26304,26486]);
-RPF_REGISTER("g|2027", [
+RPF_REGISTER("g|2028", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

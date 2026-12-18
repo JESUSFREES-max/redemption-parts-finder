@@ -917,3 +917,25 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971129620</b> (revisions A / B) is the one long panel element verified in this catalog for every 971 engine at 2017-2023, with MAHLE LX 6118 / LX 6232 recorded there as the maker crosses for the same element class. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s element (97011022001) is a different, smaller filter and will not fit the 971 airbox; do not assume it fits the 972 either. Porsche\'s schedule in the live layer replaces the element at 80,000 miles / 4 years — carried as schedule context only. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23414,23444,23454,23464,23524,23564,23604,23614,24265,24295,24305,24315]);
+RPF_REGISTER("g|2055", [
+{
+partId: 'ac-compressor-oil', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'A/C Compressor Oil — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'A/C Compressor Oil — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'A/C Compressor Oil — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'A/C Compressor Oil — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> compressor lubricant IS specified for this car’s A/C system — but honestly: the classification is printed on the car’s under-hood refrigerant label (see the refrigerant entry in this batch), and the 2013 sources read in this build do NOT print the oil type/viscosity in the manual text itself. PAG oils named in later-model Hyundai manuals and secondary charts were NOT verified against a 2013 primary source in this build, so no oil type is printed rather than guessed. Read the under-hood label on the actual car. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C Compressor Oil - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> because this car\'s compressor is electrically driven and part of the high-voltage hybrid system, its compressor oil is the hybrid-electric-compressor type (electrically insulating oil) - using ordinary PAG oil intended for belt-driven compressors in an electric hybrid compressor is a known cross-contamination fault on Toyota/Lexus hybrids. The exact oil part number was not verified in this build, so none is printed; the oil TYPE caution above is the verified takeaway - confirm the number by VIN. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26249,26560]);

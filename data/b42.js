@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22867,23187]);
-RPF_REGISTER("g|2030", [
+RPF_REGISTER("g|2031", [
 // Batches 1352-1355: 2013 Hyundai Elantra sedan 1.8L Nu MPI whole-car layer x40 — built 2026-12-17.
 {
 partId: 'evap-canister', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -816,5 +816,15 @@ rows: [
 { brand: 'Honda', part: 'EVAP Canister — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Equipped, number held:</b> the 2016 CR-V Owners Manual Emissions Parts List explicitly lists an Evaporative Emissions Canister under the Evaporative and Refueling Emissions Control System, so the part IS fitted. No Honda catalog page read in this build gives its part number. Held honestly: no number for this part was verified in a primary Honda source read in this build, so none is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'EVAP Canister - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a charcoal EVAP canister IS fitted on this car; its shape, location and number are application-specific and were not verified in this build, so none is printed. Do not carry a canister number over from the RX 350 or a Toyota-platform sibling without VIN confirmation. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26079,26300]);
+], [26079,26300,26548]);

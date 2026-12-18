@@ -660,7 +660,7 @@ rows: [
 companion: '<b>Held honestly:</b> front brake rotors ARE fitted - ventilated discs, 11.7 in (2WD) / 11.8 in (AWD) per the Honda Newsroom specifications (batch 1371 front-pads entry). That size split is exactly why no rotor number is printed from aftermarket cross-references alone: confirm drivetrain and measure the rotor on the car before ordering. Pads are 45022-T0A-A01 (batch 1371); rotors are priced per axle pair for the job. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25847,26112,26321]);
-RPF_REGISTER("g|2026", [
+RPF_REGISTER("g|2027", [
 {
 partId: 'wheel-rim', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wheel / Rim — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

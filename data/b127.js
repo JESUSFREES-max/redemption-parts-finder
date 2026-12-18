@@ -972,7 +972,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: CARTRIDGE element <b>MANN HU 7049 z</b> (Audi <b>06M115561H</b> family, kit <b>06M198405F</b>), verified FOR THE RS Q8 BY NAME there — MAHLE application data for the <b>OX 1184D</b> names the Q8 (4MN) RS Mild Hybrid quattro, 3996, and gives OE refs 06M115561E / 06M115561H with the HU 7049 z as its cross. <b>Conflicts already disclosed in the live entries and kept:</b> MAHLE North America\'s OX1348 listing and the FRAM cross conflict with the TecDoc-verified OX 1184D, so neither is printed. <b>Traps:</b> 079-prefix numbers are the old 4.2 V8, 06E is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24134,24164]);
-RPF_REGISTER("g|1969", [
+RPF_REGISTER("g|1970", [
 // Batches 1336-1339: 2000 Ford F-250 Super Duty 7.3L Power Stroke whole-car layer x40 (third whole-car run) — built 2026-12-17.
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1003,9 +1003,19 @@ rows: [
 { brand: 'Honda', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> stated honestly: this CVT has NO user-serviceable external transmission filter. Filtration is an internal strainer inside the transaxle, serviced only when the unit is opened. The filter number commonly listed for Honda CVTs (25420-5LJ-003) belongs to the later 1.5T CVT generation in the sources read - it was NOT verified for this 2015-2016 2.4L CVT in a primary Honda source, so it is not printed as this cars filter. The service item is the fluid: HCF-2, 08200-HCF2 (batch 1369). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Transmission Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hybrid transaxle IS a sealed planetary power-split unit (not a stepped automatic with a serviceable pan filter of the conventional kind); whether the internal strainer/filter element on this exact unit is separately serviced, and under what number, was not verified in a primary source read in this build, so no number and no service claim is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25897,26182,26334]);
-RPF_REGISTER("g|1987", [
+], [25897,26182,26334,26526]);
+RPF_REGISTER("g|1988", [
 {
 partId: 'fuel-pressure-regulator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fuel Pressure Regulator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1028,7 +1038,7 @@ rows: [
 companion: '<b>Held honestly:</b> a fuel pressure regulator IS fitted and the MD service manual\'s Fuel System specifications pin the regulated pressure it holds — 324 ~ 363 kPa (3.3 ~ 3.7 kgf/cm², 46.9 ~ 52.6 psi) — for the electrical in-tank fuel pump (batch 1359). On this MPI car the regulator belongs to the in-tank pump module arrangement, not a rail-mounted return-line regulator of the older style, and the sources read in this build print no separate part number for it and do not settle whether it is serviced separately from the pump module — so no candidate number is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25927,26159]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2054", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

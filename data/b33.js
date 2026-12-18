@@ -832,7 +832,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> <b>Motorcraft PAG refrigerant oil YN-12-D, WSH-M1C231-B</b> is carried from this catalog\'s verified 2024 Super Duty layer, where the 2024 book printed it paired with this truck line\'s R-134a system. No 2026 primary source read this run prints a compressor-oil change — and none prints a 2026 system quantity either, so the 2024 layer\'s system figure is NOT headlined at 2026 scope: oil quantity follows the service procedure for the component being replaced, and the under-hood label governs the refrigerant side. Grey rows.'
 }
 ], [19717,19759,19925]);
-RPF_REGISTER("g|2001", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'vacuum-pump-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Vacuum Pump Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -854,7 +854,7 @@ rows: [
 companion: '<b>Held honestly:</b> no vacuum pump was found in the primary sources read in this build — the MD service manual\'s Brake System specifications list only a vacuum-type brake booster (10 in single, boosting ratio 8.0 : 1), and the 2013 Owner\'s Manual maintenance schedule lists only \'Inspect vacuum hose\' — but no service-manual statement read in this build expressly says this engine has no separate vacuum pump or names the booster\'s vacuum source, so this is held rather than declared a verified negative. If a vacuum pump is not fitted, there is no vacuum-pump gasket to buy; confirm by VIN in the Hyundai catalog before ordering any such gasket. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25985,26090]);
-RPF_REGISTER("g|2029", [
+RPF_REGISTER("g|2030", [
 {
 partId: 'radiator-cap', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Cap — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
