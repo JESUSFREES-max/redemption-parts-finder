@@ -822,8 +822,18 @@ rows: [
 { brand: 'Subaru', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield IS fitted; whether the car carries EyeSight driver-assist (which requires the correct glass and camera calibration after replacement) was not verified in this build - glass is sourced by VIN and EyeSight fitment, and calibration follows any replacement on an EyeSight car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Windshield - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield IS fitted; whether the car carries EyeSight driver-assist (which requires the correct glass and camera calibration after replacement) was not verified in this build - glass is sourced by VIN and EyeSight fitment, and calibration follows any replacement on an EyeSight car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11091,26029,26232,26466,26691,26883]);
+], [11091,26029,26232,26466,26691,26883,27100]);
 RPF_REGISTER("g|1030", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
