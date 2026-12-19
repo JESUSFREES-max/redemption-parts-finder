@@ -1041,8 +1041,18 @@ rows: [
 { brand: 'Kia', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake pads ARE fitted (rear disc brakes); their number was not verified in this build - pads are condemned on measured remaining thickness, replaced as an axle set. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Brake Pads - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake pads ARE fitted; their number was not verified in this build - the parking-brake form on the car is confirmed before ordering, and pads are priced as an axle set. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26068,26761,27046,27263,27472,27695]);
+], [26068,26761,27046,27263,27472,27695,27906]);
 RPF_REGISTER("g|2078", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1103,5 +1113,15 @@ rows: [
 { brand: 'Kia', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust pipes and a resonator ARE fitted; their numbers by section were not verified in this build - a pipe section is ordered by position and matched off the removed section. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Exhaust Pipe / Resonator - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust pipes and a resonator ARE fitted; their numbers by section were not verified in this build - the failed section is identified on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26175,26633,26819,27074,27279,27710]);
+], [26175,26633,26819,27074,27279,27710,27922]);

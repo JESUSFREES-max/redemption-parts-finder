@@ -792,5 +792,15 @@ rows: [
 { brand: 'Kia', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> direct (GDI) fuel injectors ARE fitted, one per cylinder in the cylinder head; their numbers were not verified in this build - an injector fault is proven by balance/leak testing and by ruling out plug, coil and compression causes first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Fuel Injector - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted (direct injection on this 3.3L); their number was not verified in this build - an injector fault is proven by balance and electrical testing first, and seals are renewed whenever an injector is removed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26158,26404,26515,26802,27034,27251,27460,27683]);
+], [26158,26404,26515,26802,27034,27251,27460,27683,27894]);

@@ -1086,5 +1086,15 @@ rows: [
 { brand: 'Kia', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front brake pads ARE fitted; their number was not verified in this build - pads are condemned on measured remaining thickness and are replaced as an axle set with the rotors inspected at the same time. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Front Brake Pads - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted; their number was not verified in this build - pad shape is confirmed against the caliper on the car before ordering, and pads are priced as an axle set. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26760,27045,27262,27471,27694]);
+], [26760,27045,27262,27471,27694,27905]);

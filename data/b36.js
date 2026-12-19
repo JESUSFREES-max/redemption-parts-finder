@@ -987,8 +987,18 @@ rows: [
 { brand: 'Kia', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C compressor oil specification entry: the oil type and quantity are set by Kia service data for this compressor, neither read for a printed spec in this build - no oil type is printed here; using the wrong compressor oil damages the system, so match the Kia spec for the compressor on the car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'A/C Compressor Oil - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'Kia', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor oil specification applies to this car; the exact oil type and amount were not verified in this build, so none is printed - the oil specified for this exact compressor governs. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26249,26560,26900,27117,27290,27555,27721]);
+], [26249,26560,26900,27117,27290,27555,27721,27933]);
 RPF_REGISTER("g|2102", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1049,5 +1059,15 @@ rows: [
 { brand: 'Kia', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this car has rear disc service brakes, so there are no rear service brake shoes in the drum-brake sense; whether separate parking-brake shoes inside the rear rotor hat are fitted in the form this part type assumes was not verified in this build - confirm the parking brake form on the car before ordering shoes. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Brake Shoes - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Brake Shoes - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether separate rear parking-brake shoes are fitted inside the rear rotors on this car in the form this part type assumes was not verified in this build - the rear service brakes are discs; confirm the parking-brake form on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26616,26762,27047,27264,27473,27696]);
+], [26616,26762,27047,27264,27473,27696,27907]);

@@ -1299,8 +1299,18 @@ rows: [
 { brand: 'Kia', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the fuel filter form on this car (in-tank service form versus a separate external filter) was not verified in this build - confirm the service form on the car before ordering; do not assume an external inline filter exists. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Fuel Filter - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filter IS fitted; whether it is serviced separately or only with the pump module on this car was not verified in this build - confirm the service form before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [18317,26157,26801,27033,27250,27459,27682]);
+], [18317,26157,26801,27033,27250,27459,27682,27893]);
 RPF_REGISTER("g|1987", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1381,5 +1391,15 @@ rows: [
 { brand: 'Kia', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted; their numbers by corner were not verified in this build - a sensor fault is proven by live wheel-speed data and wiring inspection before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'ABS Wheel Speed Sensor - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted; their numbers by corner were not verified in this build - a sensor fault is proven by scan and signal testing and the corner identified first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25921,26118,26508,26769,27054,27271,27480,27702]);
+], [25921,26118,26508,26769,27054,27271,27480,27702,27914]);

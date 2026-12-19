@@ -1130,5 +1130,15 @@ rows: [
 { brand: 'Kia', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C desiccant / receiver-drier element IS fitted (its service form - condenser-integrated bag versus separate drier - was not verified in this build); confirm the form on the car before ordering, and renew it whenever the system is opened. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'A/C Desiccant / Receiver-Drier - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Kia', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C desiccant element IS fitted; its form and number were not verified in this build - the desiccant is renewed whenever the system is opened for a major repair. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26031,26244,26340,26555,26895,27112,27285,27550,27716]);
+], [26031,26244,26340,26555,26895,27112,27285,27550,27716,27928]);

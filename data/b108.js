@@ -466,8 +466,18 @@ rows: [
 { brand: 'Kia', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator; its number was not verified in this build - a condenser is condemned on proven leak/restriction evidence, and its receiver-drier element is renewed with it where the design requires. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'A/C Condenser - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Kia', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is replaced on proven leakage or blockage, and seals are renewed with the job. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25893,26243,26478,26554,26894,27111,27284,27493,27715]);
+], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927]);
 RPF_REGISTER("g|2062", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

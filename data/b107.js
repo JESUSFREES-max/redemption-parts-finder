@@ -577,8 +577,18 @@ rows: [
 { brand: 'Kia', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this engine meters air with a MAF sensor or by speed-density (MAP) calculation was deliberately not asserted in this build - confirm the sensor form on the car before ordering; the engine-category mass air flow entry carries the same caution. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Mass Air Flow (MAF) Sensor - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this Fuel-view part type is counted separately in the coverage tree; the air-flow sensing form on this car was not verified in this build - see also the mass-air-flow-sensor entry for this car, and never buy both views for the same sensor. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26006,26595,26805,27037,27254,27463,27686]);
+], [26006,26595,26805,27037,27254,27463,27686,27897]);
 RPF_REGISTER("g|2066", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

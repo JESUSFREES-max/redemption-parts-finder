@@ -484,8 +484,18 @@ rows: [
 { brand: 'Kia', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> catalytic converter(s) ARE fitted; their numbers by position were not verified in this build - a converter is condemned only on proven efficiency/backpressure evidence after sensor, misfire and exhaust-leak causes are ruled out; a converter code alone never condemns the converter. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Catalytic Converter - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted; their numbers by bank and position were not verified in this build - a converter is replaced only on proven failure, never on a sensor code alone. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26169,26415,26520,26813,27068,27273,27482,27704]);
+], [26169,26415,26520,26813,27068,27273,27482,27704,27916]);
 RPF_REGISTER("g|2103", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -618,5 +628,15 @@ rows: [
 { brand: 'Kia', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the engine-room and interior junction boxes; their ratings and positions are set by the junction box cover diagrams for this car, not reproduced in this build - replace a fuse only with the same rating and find the cause of any repeated fuse failure before refitting. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Fuses & Relays - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted; their ratings by circuit were not verified in this build - a blown fuse is a symptom, and its cause is proven before the fuse is replaced. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26623,26792,27061,27297,27507,27728]);
+], [26623,26792,27061,27297,27507,27728,27940]);

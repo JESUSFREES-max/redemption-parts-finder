@@ -1357,8 +1357,18 @@ rows: [
 { brand: 'Kia', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an exhaust manifold gasket IS fitted and renewed whenever the manifold is removed; its number was not verified in this build - never refit a disturbed manifold on its old gasket. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Exhaust Manifold Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust manifold gaskets ARE fitted; their numbers by bank were not verified in this build - gaskets are renewed whenever a manifold is removed, priced as the full set for the bank disturbed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25931,26177,26635,26821,27076,27281,27490,27712]);
+], [25931,26177,26635,26821,27076,27281,27490,27712,27924]);
 RPF_REGISTER("g|2108", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

@@ -664,8 +664,18 @@ rows: [
 { brand: 'Kia', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C refrigerant specification entry: the refrigerant type and charge weight are set by the underhood A/C label for this car, not read for a printed spec in this build - no type or weight is printed here; match the label on this car exactly and never mix refrigerant types. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'A/C Refrigerant - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Kia', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C refrigerant specification and charge amount apply to this car; the exact refrigerant type and charge were not verified in this build, so none is printed - the type on the underhood label for this car governs, and types are never mixed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26559,26899,27116,27289,27554,27720]);
+], [26559,26899,27116,27289,27554,27720,27932]);
 RPF_REGISTER("g|2100", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -716,5 +726,15 @@ rows: [
 { brand: 'Kia', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel specification entry: the required fuel grade for this 2.4L GDI is set by the owner manual and the fuel door label for this car, neither read for a printed grade in this build - no octane grade is printed here; match the label on this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Fuel (Spec) - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Fuel (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel grade specification applies to this car; the exact grade and any ethanol limit were not verified in this build, so no specification is printed - the grade in the owners manual and on the fuel door for this car governs. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26593,26799,27031,27248,27680]);
+], [26593,26799,27031,27248,27680,27891]);

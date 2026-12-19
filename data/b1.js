@@ -520,5 +520,15 @@ rows: [
 { brand: 'Kia', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> two fuel pumps serve this GDI car - a low-pressure in-tank pump and the engine-mounted high-pressure pump covered separately below; the in-tank pump number was not verified in this build - a pump fault is proven by measured fuel pressure/volume testing before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Fuel Pump - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pump IS fitted in the tank; its number was not verified in this build - a pump fault is proven by pressure and volume testing before the tank is dropped, and the filter and seal are counted with the job. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26156,26800,27032,27249,27458,27681]);
+], [26156,26800,27032,27249,27458,27681,27892]);
