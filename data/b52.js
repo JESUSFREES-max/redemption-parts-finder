@@ -1327,8 +1327,18 @@ rows: [
 { brand: 'Subaru', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust manifold gasket(s) ARE fitted; their number was not verified in this build - the gasket is renewed whenever the manifold is removed, and a leak is proven by soot/ticking evidence at the flange first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Exhaust Manifold Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold gasket IS fitted and is renewed whenever the manifold is removed; its number was not verified in this build - never reuse a disturbed manifold gasket. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25931,26177,26635,26821,27076]);
+], [25931,26177,26635,26821,27076,27281]);
 RPF_REGISTER("g|2102", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

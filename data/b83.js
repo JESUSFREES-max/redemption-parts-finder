@@ -720,8 +720,18 @@ rows: [
 { brand: 'Subaru', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a serpentine accessory drive belt IS fitted; its number/length was not verified in this build - a belt is condemned on crack/glaze/noise evidence and the tensioner is checked at the same time. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Serpentine Belt - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a serpentine (multi-rib accessory drive) belt IS fitted; its number/length was not verified in this build - a belt is condemned on cracking, glazing, noise or proven slip evidence and matched by routing on this exact engine. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25854,26212,26861,27078]);
+], [25854,26212,26861,27078,27300]);
 RPF_REGISTER("g|1950", [
 {
 partId: 'coolant-temperature-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -834,5 +844,15 @@ rows: [
 { brand: 'Subaru', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an exhaust manifold IS fitted (with the catalyst integrated in the manifold assembly form as catalogued for this platform - see the catalytic converter entry in batch 1449); its number was not verified in this build - a manifold fault is proven by leak/crack inspection with the heat shields removed. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Exhaust Manifold - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold IS fitted; its number was not verified in this build - a manifold is condemned on cracking or proven leak evidence at the flange, never on surface appearance alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26174,26632,26818,27073]);
+], [26174,26632,26818,27073,27278]);

@@ -736,5 +736,15 @@ rows: [
 { brand: 'Subaru', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> side mirrors ARE fitted; their numbers by side and trim (signal/heated forms differ) were not verified in this build - a mirror is ordered by side, trim and VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Side Mirror - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Side Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> side mirrors ARE fitted; their numbers by side were not verified in this build - a mirror is ordered by side and by the features fitted (heat, signal, finish) confirmed on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26030,26233,26467,26692,26884,27101]);
+], [26030,26233,26467,26692,26884,27101,27323]);

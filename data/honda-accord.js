@@ -2979,5 +2979,675 @@ rows: [
 { brand: 'Honda', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a downstream oxygen sensor IS fitted behind the catalyst for catalyst monitoring; its number was not verified in this build - a fault is proven by live-data comparison against the upstream sensor and catalyst behaviour first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Muffler - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler IS fitted; its number/form was not verified in this build - a muffler is replaced on corrosion, damage or proven restriction evidence and matched by body style (sedan vs coupe) and exhaust layout first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Exhaust Manifold - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold IS fitted; its number was not verified in this build - a manifold is condemned on cracking or proven leak evidence at the flange, never on surface appearance alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Exhaust Pipe / Resonator - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust pipe / resonator sections ARE fitted; their numbers by section were not verified in this build - a section is replaced on corrosion-through or damage evidence and matched by position in the system. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'EGR Valve - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Honda', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether an EGR valve in the form this part type assumes services separately on this engine, versus EGR function handled through other emissions hardware, was not verified in a primary Honda source read in this build, so no valve is printed - confirm the EGR hardware fitted to this exact engine before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Exhaust Manifold Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold gasket IS fitted and is renewed whenever the manifold is removed; its number was not verified in this build - never reuse a disturbed manifold gasket. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Turbo-to-Catalyst Gasket - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbo-to-catalyst joint on this car - the 2.4L K24W1 is naturally aspirated with no turbocharger, so there is no turbo outlet gasket to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-compressor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'A/C Compressor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted; its number was not verified in this build - a compressor is condemned only after electrical, clutch/coil and pressure evidence rules out charge, control and condenser faults first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'A/C Condenser - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is condemned on leak or proven airflow/restriction evidence, found by leak testing, not by age. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'A/C Desiccant / Receiver-Drier - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C desiccant / receiver-drier element IS fitted in the form catalogued for this system; its number and exact form were not verified in this build - the desiccant is renewed whenever the system is opened for a major repair. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Blower Motor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a motor fault is proven by power/ground and speed-signal testing and by ruling out the resistor/control module first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Heater Core - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater core IS fitted; its number was not verified in this build - a core is condemned on proven leak or restriction evidence after hose, valve and air-lock causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Blend Door Actuator - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> blend door actuator(s) ARE fitted; their numbers by door/position were not verified in this build - an actuator fault is proven by scan-tool position feedback and output testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'A/C Refrigerant - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C refrigerant specification entry: the refrigerant type and charge weight are set by the underhood label for this car, neither read in this build - no refrigerant type or weight is printed here; match the underhood label exactly. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'A/C Compressor Oil - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor oil specification entry: the oil type and quantity are set by the compressor/system service data and the underhood label, neither read in this build - no oil type is printed here; match the oil to the compressor being fitted. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'A/C O-Ring (by Size) - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C O-Ring (by Size) - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C O-rings ARE fitted at the system joints and are renewed whenever a joint is opened; their sizes by joint were not verified in this build - O-rings are matched by measured size off the removed ring, never guessed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Alternator - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator IS fitted; its number and output rating were not verified in this build, so no amp rating is printed - an alternator is condemned only on proven charging-output failure after battery, cable and belt causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Starter Motor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starter is condemned only on proven cranking failure after battery, cable, relay and immobilizer causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Battery Cables - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables ARE fitted; their numbers by cable were not verified in this build - a cable is condemned on measured voltage-drop evidence under load, not on surface corrosion alone; clean and retest first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Ignition Switch - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an ignition switch / start switch IS fitted (form by trim - key vs push-button - was not verified in this build); its number was not verified - a switch fault is proven by power-output testing across positions before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Door Lock Actuator - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door lock actuators ARE fitted; their numbers by door were not verified in this build - an actuator fault is proven by power/ground testing at the door and by ruling out latch and wiring causes first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Fuses & Relays - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the underhood and cabin panels; their ratings by circuit were not verified in this build, so no rating table is printed here - replace a fuse only with the rating marked for that slot on the panel cover, and find why it blew before refitting. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Electrical Connector / Housing - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connectors/housings in the generic form this part type assumes are matched off the removed connector by cavity count, keying and terminal type; no generic number applies - no number is printed here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Ground Strap - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ground straps ARE fitted; their numbers by location were not verified in this build - a strap is condemned on measured voltage-drop or visible breakage evidence; clean the mating surfaces on refit. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Serpentine Belt - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a serpentine (multi-rib accessory drive) belt IS fitted; its number/length was not verified in this build - a belt is condemned on cracking, glazing, noise or proven slip evidence and matched by routing on this exact engine. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Drive Belt - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the same belt as the serpentine-belt part type in this batch, stated plainly so nobody orders two: on this engine drive belt and serpentine belt are one single multi-rib belt, not two belts. No separate number is printed here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Water Pump Drive Belt - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Water Pump Drive Belt - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the water pump on this engine is driven by the accessory drive belt system covered in this batch; whether a separate dedicated water-pump belt exists in the form this part type assumes was not verified in this build - no separate belt is printed, so a belt is not double-bought. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'belt-tensioner', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Belt Tensioner - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a belt tensioner IS fitted; its number was not verified in this build - a tensioner is condemned on proven weak spring force, bearing noise or pulley wobble evidence, tested with the belt off. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Drive Belt Tensioner - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the same tensioning question as the belt-tensioner part type in this batch, stated plainly: the two part types are duplicates in the catalog taxonomy, not two different tensioners on the car. See the belt-tensioner entry - no separate number is printed here either. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Idler Pulley - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Idler Pulley - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the accessory drive; their numbers by position were not verified in this build - a pulley is condemned on bearing noise/roughness proven with the belt off, and ordered by position. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Heater Hose - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Heater Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted; their numbers by run were not verified in this build - a hose is condemned on swelling, cracking, softness or leak evidence and matched by shape and diameter off the removed hose. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Vacuum Hose - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum hoses in the form this part type assumes are matched by measured inner diameter and length off the removed hose; no car-specific number is printed here - replace one hose at a time so routing is never lost. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Headlight Bulb - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight bulbs ARE fitted; their bulb type was not verified in a primary Honda source read in this build, so no bulb type is printed here - match the type marked on the removed bulb or the lamp housing before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Headlight Assembly - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side were not verified in this build - an assembly is replaced on damage, lens or internal reflector evidence and ordered by side; confirm trim/lamp form first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Tail Light Assembly - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tail light assemblies ARE fitted; their numbers by side/section were not verified in this build - an assembly is replaced on damage or proven internal failure after bulb and wiring causes are ruled out, ordered by side. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turn-signal-bulb', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Turn Signal Bulb - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Turn Signal Bulb - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted; their bulb type was not verified in this build, so no type is printed - match the type marked on the removed bulb. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Brake Light Bulb - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Light Bulb - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake light bulbs ARE fitted; their bulb type was not verified in this build, so no type is printed - match the type marked on the removed bulb, and prove bulb vs switch/wiring cause before ordering parts. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Fog Light - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fog lights in the form this part type assumes are trim/option dependent on this car; whether this exact car is fitted, and the number, were not verified in this build - confirm fitment on the car (bumper apertures and switch) before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'License Plate Bulb - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'License Plate Bulb - number HELD',
+rows: [
+{ brand: 'Honda', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; their bulb type was not verified in this build, so no type is printed - match the type marked on the removed bulb. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Exterior Light Bulbs - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the collective listing overlapping the individual exterior bulb entries in this batch, stated plainly so no bulb is double-bought under two names; match each bulb by the type marked on the removed bulb - no separate number is printed here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Wiper Blades - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Wiper Blades - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wiper blades ARE fitted (front pair); their lengths were not verified in this build, so no length is printed - match off the removed blades by length and fitting type; see the front wiper blades entry below. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Front Wiper Blades - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Wiper Blades - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front wiper blades ARE fitted; their lengths by side were not verified in this build, so no lengths are printed - driver and passenger sides can differ, so match each side off its removed blade. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Rear Wiper Blade - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Wiper Blade - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Wiper Blade - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Wiper Blade - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no rear wiper on this car - the 2013 Accord is a sedan/coupe with a fixed rear window and no rear wiper arm or blade, so there is no rear blade to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-motor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Wiper Motor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wiper Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front wiper motor IS fitted; its number was not verified in this build - a motor fault is proven by power/ground and switch-signal testing and by ruling out linkage seizure first (a seized linkage burns motors). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Wiper Linkage - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wiper Linkage - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a wiper linkage IS fitted; its number was not verified in this build - linkage wear is proven by lost-motion/play at the pivots with the motor disconnected before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Windshield Washer Pump - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Windshield Washer Pump - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer pump IS fitted; its number was not verified in this build - a pump fault is proven by power/ground testing at the pump and by ruling out a blocked jet or empty reservoir first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Windshield - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield IS fitted; its number/form (sensor/camera and tint variants by trim) was not verified in this build - glass is matched by VIN and by the features fitted at the glass before ordering; professional fitting is the norm for bonded glass. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Side Mirror - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Side Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> side mirrors ARE fitted; their numbers by side were not verified in this build - a mirror is ordered by side and by the features fitted (heat, signal, finish) confirmed on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Key Fob Battery - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Key Fob Battery - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Key Fob Battery - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a key fob battery IS fitted; its cell type was not verified in this build, so no cell type is printed - match the type marked on the removed cell. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Key Fob / Smart Key - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a key fob / smart key in the form fitted to this car (form by trim) IS used with this car; its number and programming route were not verified in this build - a replacement fob must be matched by FCC/part data off the original and programmed to the car; it is never plug-and-play. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'iccu', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'ICCU (Integrated Charging Control Unit) - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no ICCU on this car - that unit belongs to electric vehicles; this gasoline Accord charges its 12V battery from a conventional alternator, so there is no ICCU to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Battery Terminal Ends - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their numbers/form were not verified in this build - a terminal end is condemned on cracking, stretching or proven voltage-drop evidence; when assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Hybrid Battery Pack - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Hybrid Battery Pack - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Hybrid Battery Pack - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no hybrid battery pack on this car - it is a gasoline-only 2.4L; its only battery is the conventional 12V battery covered elsewhere in the tree. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Hybrid Battery Cooling Fan - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no hybrid battery cooling fan on this car, because there is no hybrid battery - see the hybrid battery pack entry in this batch. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Hybrid Battery Fan Filter - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no hybrid battery fan filter on this car, because there is no hybrid battery fan - see the hybrid battery pack entry in this batch. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-charger', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Battery Charger / Maintainer - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a battery charger/maintainer is a shop accessory rather than a fitted car part; no car-specific number applies - no number is printed here; any quality 12V charger/maintainer sized for automotive batteries serves. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Tire - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tires ARE fitted; their size by trim/wheel was not verified in a primary Honda source read in this build, so no tire size is printed here - match the size on the driver-door placard for this exact car, never a size from another trim. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Wheel / Rim - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels/rims ARE fitted; their size, offset and number by trim were not verified in this build - a wheel is matched by the stamping on the removed wheel and by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Lug Nuts - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Lug Nuts - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Lug Nuts - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> lug nuts ARE fitted; their thread size, seat type and torque were not verified in a primary Honda source read in this build, so none are printed here - match thread and seat off a removed nut and torque to the figure in the owner manual for this car. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'TPMS Sensor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> TPMS sensing IS fitted on this car (form - direct wheel sensors vs indirect ABS-based - was not verified in a primary Honda source read in this build); if the car uses indirect sensing there is no wheel sensor to buy - confirm the system form on the car before ordering a sensor. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Spare Tire & Jack Kit - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire and jack kit in some form IS carried on this car; its exact contents/form by trim were not verified in this build - inventory what is actually in the trunk well before buying any piece of the kit twice. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Spare Tire - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire in the form fitted to this car (temporary spare by trim) IS carried; its size was not verified in this build, so no size is printed - match the size marked on the spare in the trunk well. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Tire Repair Kit - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a tire repair kit is supplied with this car in place of, or alongside, the spare was not verified in this build - check the trunk well inventory on the car first so a kit is not bought for a car that carries a spare. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Tire Mobility Kit - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a tire mobility kit (compressor/sealant) in the form this part type assumes is supplied only on cars without a spare; whether this car carries one was not verified in this build - check the trunk well first; sealant has an expiry date, so check the date on any kit found. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Ignition Coils - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ignition coils ARE fitted (coil-on-plug, one per cylinder); their number was not verified in this build - a coil fault is proven by swap-testing the misfire to another cylinder and by ruling out plug and injector causes first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Spark Plug Wire Set - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Spark Plug Wire Set - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Spark Plug Wire Set - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no plug wire set on this car - the K24W1 uses coil-on-plug ignition, each coil sitting directly on its plug, so there are no high-tension leads to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Distributor Cap & Rotor - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no distributor on this car - ignition is electronic coil-on-plug controlled by the engine computer, so there is no cap or rotor to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Ignition Control Module - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Ignition Control Module - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ignition Control Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ignition Control Module - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ignition control on this car is a function of the engine control module rather than a separate service module in the form this part type assumes; whether any separate igniter/module services on this car, and its number, were not verified in this build - ignition faults are diagnosed to the ECM/coil circuits first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11,12,25,26,78,79,80,81,138,139,484,485,486,487,492,493,4278,4279,4280,4281,4282,4283,4284,4285,4286,4287,4288,4289,4290,7332,7333,7334,7335,7336,7337,7338,7339,7340,7341,7342,7343,7344,7345,7346,7347,7348,7349,7350,7670,7671,7672,7673,7674,7675,7676,7677,7678,7679,7680,7681,7682,7683,7684,7685,7686,7687,7688,7689,8248,8249,8250,8251,8252,8253,8254,8255,8256,8257,8258,13620,13621,13622,13623,13624,13625,13626,13627,13628,13629,13630,13631,13632,13633,13634,13635,13636,17773,17774,17775,17776,17777,17778,17779,17780,17781,17782,17783,17784,17785,17786,17787,17788,17789,17790,17791,17792,17793,17794,17795,17796,17797,17798,17799,17800,17801,17802,17803,17804,17805,17806,17807,17808,17809,17810,17811,17812,17813,17814,27127,27128,27129,27130,27131,27132,27133,27134,27135,27136,27137,27138,27139,27140,27141,27142,27143,27144,27145,27146,27147,27148,27149,27150,27151,27152,27153,27154,27155,27156,27157,27158,27159,27160,27161,27162,27163,27164,27165,27166,27167,27168,27169,27170,27171,27172,27173,27174,27175,27176,27177,27178,27179,27180,27181,27182,27183,27184,27185,27186,27187,27188,27189,27190,27191,27192,27193,27194,27195,27196,27197,27198,27199,27200,27201,27202,27203,27204,27205,27206,27207,27208,27209,27210,27211,27212,27213,27214,27215,27216,27217,27218,27219,27220,27221,27222,27223,27224,27225,27226,27227,27228,27229,27230,27231,27232,27233,27234,27235,27236,27237,27238,27239,27240,27241,27242,27243,27244,27245,27246,27247,27248,27249,27250,27251,27252,27253,27254,27255,27256,27257,27258,27259,27260,27261,27262,27263,27264,27265,27266,27267,27268,27269,27270,27271,27272,27273,27274,27275,27276]);
+], [11,12,25,26,78,79,80,81,138,139,484,485,486,487,492,493,4278,4279,4280,4281,4282,4283,4284,4285,4286,4287,4288,4289,4290,7332,7333,7334,7335,7336,7337,7338,7339,7340,7341,7342,7343,7344,7345,7346,7347,7348,7349,7350,7670,7671,7672,7673,7674,7675,7676,7677,7678,7679,7680,7681,7682,7683,7684,7685,7686,7687,7688,7689,8248,8249,8250,8251,8252,8253,8254,8255,8256,8257,8258,13620,13621,13622,13623,13624,13625,13626,13627,13628,13629,13630,13631,13632,13633,13634,13635,13636,17773,17774,17775,17776,17777,17778,17779,17780,17781,17782,17783,17784,17785,17786,17787,17788,17789,17790,17791,17792,17793,17794,17795,17796,17797,17798,17799,17800,17801,17802,17803,17804,17805,17806,17807,17808,17809,17810,17811,17812,17813,17814,27127,27128,27129,27130,27131,27132,27133,27134,27135,27136,27137,27138,27139,27140,27141,27142,27143,27144,27145,27146,27147,27148,27149,27150,27151,27152,27153,27154,27155,27156,27157,27158,27159,27160,27161,27162,27163,27164,27165,27166,27167,27168,27169,27170,27171,27172,27173,27174,27175,27176,27177,27178,27179,27180,27181,27182,27183,27184,27185,27186,27187,27188,27189,27190,27191,27192,27193,27194,27195,27196,27197,27198,27199,27200,27201,27202,27203,27204,27205,27206,27207,27208,27209,27210,27211,27212,27213,27214,27215,27216,27217,27218,27219,27220,27221,27222,27223,27224,27225,27226,27227,27228,27229,27230,27231,27232,27233,27234,27235,27236,27237,27238,27239,27240,27241,27242,27243,27244,27245,27246,27247,27248,27249,27250,27251,27252,27253,27254,27255,27256,27257,27258,27259,27260,27261,27262,27263,27264,27265,27266,27267,27268,27269,27270,27271,27272,27273,27274,27275,27276,27277,27278,27279,27280,27281,27282,27283,27284,27285,27286,27287,27288,27289,27290,27291,27292,27293,27294,27295,27296,27297,27298,27299,27300,27301,27302,27303,27304,27305,27306,27307,27308,27309,27310,27311,27312,27313,27314,27315,27316,27317,27318,27319,27320,27321,27322,27323,27324,27325,27326,27327,27328,27329,27330,27331,27332,27333,27334,27335,27336,27337,27338,27339,27340,27341,27342,27343]);

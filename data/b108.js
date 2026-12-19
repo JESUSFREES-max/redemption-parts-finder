@@ -436,8 +436,18 @@ rows: [
 { brand: 'Subaru', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator; its number was not verified in this build - a condenser is replaced on leak/restriction evidence proven by pressure and temperature testing, not on a warm-A/C complaint alone. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'A/C Condenser - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is condemned on leak or proven airflow/restriction evidence, found by leak testing, not by age. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25893,26243,26478,26554,26894,27111]);
+], [25893,26243,26478,26554,26894,27111,27284]);
 RPF_REGISTER("g|2059", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -490,5 +500,15 @@ rows: [
 { brand: 'Subaru', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a battery charger/maintainer is a generic shop accessory rather than a car part - no Subaru part number applies; any quality 12V maintainer suitable for the battery type in the car serves. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-charger', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Battery Charger / Maintainer - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a battery charger/maintainer is a shop accessory rather than a fitted car part; no car-specific number applies - no number is printed here; any quality 12V charger/maintainer sized for automotive batteries serves. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26663,26892,27109]);
+], [26663,26892,27109,27331]);

@@ -826,5 +826,15 @@ rows: [
 { brand: 'Subaru', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> A/C O-rings service by size and material at each joint opened - they are matched off the removed O-rings by size, never ordered as one catalog number; every opened joint gets new O-rings. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'A/C O-Ring (by Size) - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C O-Ring (by Size) - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C O-rings ARE fitted at the system joints and are renewed whenever a joint is opened; their sizes by joint were not verified in this build - O-rings are matched by measured size off the removed ring, never guessed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26033,26250,26561,26901,27118]);
+], [26033,26250,26561,26901,27118,27291]);

@@ -364,8 +364,18 @@ rows: [
 { brand: 'Subaru', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> door lock actuators ARE fitted (integrated in the latch assemblies as catalogued for this platform); their numbers by door were not verified in this build - an actuator fault is proven by power/ground testing at the latch connector before ordering, matched by door. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Door Lock Actuator - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door lock actuators ARE fitted; their numbers by door were not verified in this build - an actuator fault is proven by power/ground testing at the door and by ruling out latch and wiring causes first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25924,26147,26400,26622,26791,27060]);
+], [25924,26147,26400,26622,26791,27060,27296]);
 RPF_REGISTER("g|1992", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -426,8 +436,18 @@ rows: [
 { brand: 'Subaru', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted by side; their numbers by side/trim were not verified in this build - an assembly is replaced on damage, lens or adjuster failure evidence, matched by side and trim (bulb type differs by form). Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Headlight Assembly - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side were not verified in this build - an assembly is replaced on damage, lens or internal reflector evidence and ordered by side; confirm trim/lamp form first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25932,26220,26459,26679,26870,27087]);
+], [25932,26220,26459,26679,26870,27087,27309]);
 RPF_REGISTER("g|2020", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

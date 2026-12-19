@@ -624,8 +624,18 @@ rows: [
 { brand: 'Subaru', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starter fault is proven by voltage-drop testing under crank load and by ruling out battery, cables, relay and inhibitor/immobilizer causes first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Starter Motor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starter is condemned only on proven cranking failure after battery, cable, relay and immobilizer causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12154,20683,25535,25843,26295,26788,27057]);
+], [12154,20683,25535,25843,26295,26788,27057,27293]);
 RPF_REGISTER("g|1260", [
 {
 partId: 'valve-cover-gasket', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,

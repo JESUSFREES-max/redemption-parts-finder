@@ -634,8 +634,18 @@ rows: [
 { brand: 'Subaru', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a refrigerant specification entry: the refrigerant type and charge weight for this car are printed on the underhood A/C label, which was not read in this build - no type or weight is printed here; charge by the label on the car, by weight, after leak repair. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'A/C Refrigerant - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C refrigerant specification entry: the refrigerant type and charge weight are set by the underhood label for this car, neither read in this build - no refrigerant type or weight is printed here; match the underhood label exactly. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26559,26899,27116]);
+], [26559,26899,27116,27289]);
 RPF_REGISTER("g|2094", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

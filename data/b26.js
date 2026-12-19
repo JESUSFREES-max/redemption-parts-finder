@@ -1049,8 +1049,18 @@ rows: [
 { brand: 'Subaru', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether a separate tire repair (sealant/inflator) kit is supplied on this car in the form this part type assumes was not verified in this build - this car carries a spare tire (see the spare entries above), so confirm the hardware on the car before ordering a repair kit. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Tire Repair Kit - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a tire repair kit is supplied with this car in place of, or alongside, the spare was not verified in this build - check the trunk well inventory on the car first so a kit is not bought for a car that carries a spare. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [16439,26037,26670,26908,27125]);
+], [16439,26037,26670,26908,27125,27338]);
 RPF_REGISTER("g|1534", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
@@ -1199,8 +1209,18 @@ rows: [
 { brand: 'Subaru', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V cables; their form was not verified in this build - terminals are replaced on corrosion/stretch evidence, matched off the removed terminals (never lead-terminal substitutions on a car whose terminals are not lead - match the material on the car); when assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Battery Terminal Ends - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their numbers/form were not verified in this build - a terminal end is condemned on cracking, stretching or proven voltage-drop evidence; when assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25962,26237,26470,26659,26888,27105]);
+], [25962,26237,26470,26659,26888,27105,27327]);
 RPF_REGISTER("g|2032", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

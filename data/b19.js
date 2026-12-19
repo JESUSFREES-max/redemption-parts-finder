@@ -442,8 +442,18 @@ rows: [
 { brand: 'Subaru', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> key fobs/smart keys ARE used (form varies: keyless access trims vs keyed trims); the fob part number by trim was not verified in this build - a fob is sourced and programmed by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Key Fob / Smart Key - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a key fob / smart key in the form fitted to this car (form by trim) IS used with this car; its number and programming route were not verified in this build - a replacement fob must be matched by FCC/part data off the original and programmed to the car; it is never plug-and-play. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25961,26235,26657,26886,27103]);
+], [25961,26235,26657,26886,27103,27325]);
 RPF_REGISTER("g|2014", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

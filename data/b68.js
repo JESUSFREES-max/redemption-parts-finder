@@ -755,8 +755,18 @@ rows: [
 { brand: 'Subaru', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an ignition switch / start switch IS fitted (form by trim - key vs push-button - was not verified in this build); its number was not verified - a switch fault is proven by power-output testing across positions before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Ignition Switch - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an ignition switch / start switch IS fitted (form by trim - key vs push-button - was not verified in this build); its number was not verified - a switch fault is proven by power-output testing across positions before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25923,26146,26399,26621,26790,27059]);
+], [25923,26146,26399,26621,26790,27059,27295]);
 RPF_REGISTER("g|2072", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

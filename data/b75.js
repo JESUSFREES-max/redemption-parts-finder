@@ -1318,5 +1318,15 @@ rows: [
 { brand: 'Subaru', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tires ARE fitted; the tire size for this car is printed on the driver-door-jamb tire placard and the owner\'s manual tire table, neither read in this build - no size is printed here; match size, load index and speed rating off the placard on the car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Tire - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tires ARE fitted; their size by trim/wheel was not verified in a primary Honda source read in this build, so no tire size is printed here - match the size on the driver-door placard for this exact car, never a size from another trim. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26664,26902,27119]);
+], [26664,26902,27119,27332]);

@@ -749,5 +749,15 @@ rows: [
 { brand: 'Subaru', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a muffler IS fitted; its number was not verified in this build - a muffler is replaced on proven internal failure (rattle/baffle collapse), perforation or leak evidence, matched by inlet/outlet form on the car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Muffler - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler IS fitted; its number/form was not verified in this build - a muffler is replaced on corrosion, damage or proven restriction evidence and matched by body style (sedan vs coupe) and exhaust layout first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25888,26173,26419,26631,26817,27072]);
+], [25888,26173,26419,26631,26817,27072,27277]);

@@ -923,5 +923,15 @@ rows: [
 { brand: 'Subaru', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the tree\'s second listing of the belt tensioner covered by the entry above; no separate number is printed here, so the same tensioner is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Drive Belt Tensioner - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the same tensioning question as the belt-tensioner part type in this batch, stated plainly: the two part types are duplicates in the catalog taxonomy, not two different tensioners on the car. See the belt-tensioner entry - no separate number is printed here either. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26023,26216,26455,26675,26865,27082]);
+], [26023,26216,26455,26675,26865,27082,27304]);

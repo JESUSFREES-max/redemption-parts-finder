@@ -832,8 +832,18 @@ rows: [
 { brand: 'Subaru', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield IS fitted; whether the car carries EyeSight driver-assist (which requires the correct glass and camera calibration after replacement) was not verified in this build - glass is sourced by VIN and EyeSight fitment, and calibration follows any replacement on an EyeSight car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Windshield - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield IS fitted; its number/form (sensor/camera and tint variants by trim) was not verified in this build - glass is matched by VIN and by the features fitted at the glass before ordering; professional fitting is the norm for bonded glass. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11091,26029,26232,26466,26691,26883,27100]);
+], [11091,26029,26232,26466,26691,26883,27100,27322]);
 RPF_REGISTER("g|1030", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,

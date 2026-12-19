@@ -684,5 +684,15 @@ rows: [
 { brand: 'Subaru', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C compressor IS fitted; its number was not verified in this build - a compressor is condemned only after electrical, clutch/coil and pressure evidence rules out charge, control and condenser faults first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'A/C Compressor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted; its number was not verified in this build - a compressor is condemned only after electrical, clutch/coil and pressure evidence rules out charge, control and condenser faults first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25892,26242,26477,26553,26893,27110]);
+], [25892,26242,26477,26553,26893,27110,27283]);

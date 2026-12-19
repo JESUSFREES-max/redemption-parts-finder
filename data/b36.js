@@ -957,8 +957,18 @@ rows: [
 { brand: 'Subaru', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C compressor oil specification entry: the oil type and quantity are set by the compressor/system service data and the underhood label, neither read in this build - no oil type is printed here; match the oil to the compressor being fitted. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'A/C Compressor Oil - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor oil specification entry: the oil type and quantity are set by the compressor/system service data and the underhood label, neither read in this build - no oil type is printed here; match the oil to the compressor being fitted. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26249,26560,26900,27117]);
+], [26249,26560,26900,27117,27290]);
 RPF_REGISTER("g|2096", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

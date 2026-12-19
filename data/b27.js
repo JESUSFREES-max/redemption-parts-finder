@@ -581,5 +581,15 @@ rows: [
 { brand: 'Subaru', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> electrical connectors/housings service by terminal and housing form off the removed connector - a connector fault is proven by pin-drag / terminal-tension and voltage-drop testing; when assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Electrical Connector / Housing - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connectors/housings in the generic form this part type assumes are matched off the removed connector by cavity count, keying and terminal type; no generic number applies - no number is printed here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25973,26624,26793,27062]);
+], [25973,26624,26793,27062,27298]);

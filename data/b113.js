@@ -1387,5 +1387,15 @@ rows: [
 { brand: 'Subaru', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> vacuum hoses ARE fitted; they service by size/length off the removed hose - a vacuum leak is proven by smoke testing / fuel-trim evidence before hoses are renewed on suspicion. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Vacuum Hose - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum hoses in the form this part type assumes are matched by measured inner diameter and length off the removed hose; no car-specific number is printed here - replace one hose at a time so routing is never lost. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26024,26219,26458,26678,26868,27085]);
+], [26024,26219,26458,26678,26868,27085,27307]);

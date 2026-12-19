@@ -877,5 +877,15 @@ rows: [
 { brand: 'Subaru', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this engine carries a separate external EGR valve in the form this part type assumes, versus internal overlap/AVCS exhaust-gas management, was not verified in a primary source read in this build, so no valve is printed - confirm the hardware on the car first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'EGR Valve - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Honda', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether an EGR valve in the form this part type assumes services separately on this engine, versus EGR function handled through other emissions hardware, was not verified in a primary Honda source read in this build, so no valve is printed - confirm the EGR hardware fitted to this exact engine before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26634,26820,27075]);
+], [26634,26820,27075,27280]);

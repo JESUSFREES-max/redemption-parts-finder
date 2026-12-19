@@ -772,5 +772,15 @@ rows: [
 { brand: 'Subaru', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a front wiper linkage/transmission IS fitted; its number was not verified in this build - a linkage fault is proven by inspection for seized pivots / stripped splines with the motor disconnected first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Wiper Linkage - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wiper Linkage - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a wiper linkage IS fitted; its number was not verified in this build - linkage wear is proven by lost-motion/play at the pivots with the motor disconnected before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26027,26230,26464,26689,26881,27098]);
+], [26027,26230,26464,26689,26881,27098,27320]);

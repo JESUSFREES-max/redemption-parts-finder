@@ -865,8 +865,18 @@ rows: [
 { brand: 'Subaru', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a key fob battery IS used (coin cell); its cell type was not verified in this build - read the cell marking on the removed battery before ordering rather than guessing the size. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Key Fob Battery - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Key Fob Battery - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Key Fob Battery - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a key fob battery IS fitted; its cell type was not verified in this build, so no cell type is printed - match the type marked on the removed cell. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26656,26885,27102]);
+], [26656,26885,27102,27324]);
 RPF_REGISTER("g|2118", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

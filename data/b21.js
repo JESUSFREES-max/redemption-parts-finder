@@ -877,5 +877,15 @@ rows: [
 { brand: 'Subaru', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the tree\'s summary listing of the exterior bulbs covered individually in batches 1451-1452; no separate number is printed here, so the same bulbs are not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Exterior Light Bulbs - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the collective listing overlapping the individual exterior bulb entries in this batch, stated plainly so no bulb is double-bought under two names; match each bulb by the type marked on the removed bulb - no separate number is printed here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26461,26685,26876,27093]);
+], [26461,26685,26876,27093,27315]);

@@ -896,5 +896,47 @@ rows: [
 { brand: 'Subaru', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a temporary spare tire IS fitted under the cargo floor; its size was not verified in this build - match the size off the spare on the car, and check its pressure and age before relying on it. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Spare Tire - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire in the form fitted to this car (temporary spare by trim) IS carried; its size was not verified in this build, so no size is printed - match the size marked on the spare in the trunk well. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26669,26907,27124]);
+], [26669,26907,27124,27337]);
+RPF_REGISTER("g|2121", [
+{
+partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Headlight Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight bulbs ARE fitted (halogen on most 2.5i trims; LED on some higher trims); the bulb type by trim was not verified in this build - confirm the trim/bulb form on the car before ordering, because halogen and LED cars do not interchange bulbs. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Headlight Bulb - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight bulbs ARE fitted; their type was not verified in this build - no bulb type is printed here; match the bulb off the removed one / the lamp marking on the car, and do not touch a halogen bulb\'s glass with bare fingers. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Headlight Bulb - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight bulbs ARE fitted; their bulb type was not verified in a primary Honda source read in this build, so no bulb type is printed here - match the type marked on the removed bulb or the lamp housing before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26869,27086,27308]);

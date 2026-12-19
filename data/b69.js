@@ -498,5 +498,15 @@ rows: [
 { brand: 'Subaru', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tail light assemblies ARE fitted by side; their numbers by side were not verified in this build - an assembly is replaced on damage/lens/socket failure evidence, matched by side. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Tail Light Assembly - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tail light assemblies ARE fitted; their numbers by side/section were not verified in this build - an assembly is replaced on damage or proven internal failure after bulb and wiring causes are ruled out, ordered by side. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25933,26221,26460,26680,26871,27088]);
+], [25933,26221,26460,26680,26871,27088,27310]);

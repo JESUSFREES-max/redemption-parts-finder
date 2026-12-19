@@ -750,5 +750,15 @@ rows: [
 { brand: 'Subaru', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheels ARE fitted; their size/style by trim was not verified in this build - a wheel is ordered by the size and style on the car, by trim and VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Wheel / Rim - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels/rims ARE fitted; their size, offset and number by trim were not verified in this build - a wheel is matched by the stamping on the removed wheel and by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26034,26252,26473,26665,26903,27120]);
+], [26034,26252,26473,26665,26903,27120,27333]);
