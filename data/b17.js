@@ -879,8 +879,18 @@ rows: [
 { brand: 'Honda', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> blend door actuator(s) ARE fitted; their numbers by door/position were not verified in this build - an actuator fault is proven by scan-tool position feedback and output testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Blend Door Actuator - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> blend door actuator(s) ARE fitted; their numbers by door/position were not verified in this build - an actuator fault is proven by scan-tool position feedback and output testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26032,26247,26481,26558,26898,27115,27288]);
+], [26032,26247,26481,26558,26898,27115,27288,27553]);
 RPF_REGISTER("g|2062", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -931,8 +941,18 @@ rows: [
 { brand: 'Honda', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an alternator IS fitted; its number and output rating were not verified in this build, so no amp rating is printed - an alternator is condemned only on proven charging-output failure after battery, cable and belt causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Alternator - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator IS fitted; its number and output rating were not verified in this build, so no amp rating is printed - an alternator is condemned only on proven charging-output failure after battery, cable and belt causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26143,26294,26787,27056,27292]);
+], [26143,26294,26787,27056,27292,27502]);
 RPF_REGISTER("g|2117", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -973,5 +993,15 @@ rows: [
 { brand: 'Honda', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted; their bulb type was not verified in this build, so no type is printed - match the type marked on the removed bulb. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turn-signal-bulb', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Turn Signal Bulb - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Turn Signal Bulb - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted; their bulb type was not verified in this build, so no type is printed - match the type marked on the removed bulb. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26681,26872,27089,27311]);
+], [26681,26872,27089,27311,27521]);

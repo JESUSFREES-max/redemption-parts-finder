@@ -887,5 +887,15 @@ rows: [
 { brand: 'Honda', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the collective listing overlapping the individual exterior bulb entries in this batch, stated plainly so no bulb is double-bought under two names; match each bulb by the type marked on the removed bulb - no separate number is printed here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Exterior Light Bulbs - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the collective listing overlapping the individual exterior bulb entries in this run, stated plainly so no bulb is double-bought under two names; match each bulb by the type marked on the removed bulb - no separate number is printed here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26461,26685,26876,27093,27315]);
+], [26461,26685,26876,27093,27315,27525]);

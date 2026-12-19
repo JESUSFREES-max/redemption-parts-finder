@@ -508,5 +508,15 @@ rows: [
 { brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tail light assemblies ARE fitted; their numbers by side/section were not verified in this build - an assembly is replaced on damage or proven internal failure after bulb and wiring causes are ruled out, ordered by side. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Tail Light Assembly - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tail light assemblies ARE fitted; their numbers by side/section were not verified in this build - an assembly is replaced on damage or proven internal failure after bulb and wiring causes are ruled out, ordered by side. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25933,26221,26460,26680,26871,27088,27310]);
+], [25933,26221,26460,26680,26871,27088,27310,27520]);

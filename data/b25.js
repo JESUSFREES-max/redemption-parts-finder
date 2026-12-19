@@ -401,5 +401,15 @@ rows: [
 { brand: 'Honda', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the water pump on this engine is driven by the accessory drive belt system covered in this batch; whether a separate dedicated water-pump belt exists in the form this part type assumes was not verified in this build - no separate belt is printed, so a belt is not double-bought. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Water Pump Drive Belt - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Water Pump Drive Belt - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the water pump on this engine is driven by the accessory drive belt system covered in this batch; whether a separate dedicated water-pump belt exists in the form this part type assumes was not verified in this build - no separate belt is printed, so a belt is not double-bought. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26673,26863,27080,27302]);
+], [26673,26863,27080,27302,27512]);

@@ -837,5 +837,15 @@ rows: [
 { brand: 'Honda', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a heater core IS fitted; its number was not verified in this build - a core is condemned on proven leak or restriction evidence after hose, valve and air-lock causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Heater Core - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater core IS fitted; its number was not verified in this build - a core is condemned on proven leak or restriction evidence after hose, valve and air-lock causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25449,25895,26246,26480,26557,26897,27114,27287]);
+], [25449,25895,26246,26480,26557,26897,27114,27287,27552]);

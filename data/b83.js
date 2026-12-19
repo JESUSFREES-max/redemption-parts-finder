@@ -730,8 +730,18 @@ rows: [
 { brand: 'Honda', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a serpentine (multi-rib accessory drive) belt IS fitted; its number/length was not verified in this build - a belt is condemned on cracking, glazing, noise or proven slip evidence and matched by routing on this exact engine. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Serpentine Belt - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a serpentine (multi-rib accessory drive) belt IS fitted; its number/length was not verified in this build - a belt is condemned on cracking, glazing, noise or proven slip evidence and matched by routing on this exact engine. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25854,26212,26861,27078,27300]);
+], [25854,26212,26861,27078,27300,27510]);
 RPF_REGISTER("g|1950", [
 {
 partId: 'coolant-temperature-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

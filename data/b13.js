@@ -568,5 +568,15 @@ rows: [
 { brand: 'Honda', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the underhood and cabin panels; their ratings by circuit were not verified in this build, so no rating table is printed here - replace a fuse only with the rating marked for that slot on the panel cover, and find why it blew before refitting. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuses & Relays - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the underhood and cabin panels; their ratings by circuit were not verified in this build, so no rating table is printed here - replace a fuse only with the rating marked for that slot on the panel cover, and find why it blew before refitting. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26623,26792,27061,27297]);
+], [26623,26792,27061,27297,27507]);

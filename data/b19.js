@@ -452,8 +452,18 @@ rows: [
 { brand: 'Honda', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a key fob / smart key in the form fitted to this car (form by trim) IS used with this car; its number and programming route were not verified in this build - a replacement fob must be matched by FCC/part data off the original and programmed to the car; it is never plug-and-play. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Key Fob / Smart Key - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a key fob / smart key in the form fitted to this car (form by trim) IS used with this car; its number and programming route were not verified in this build - a replacement fob must be matched by FCC/part data off the original and programmed to the car; it is never plug-and-play. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25961,26235,26657,26886,27103,27325]);
+], [25961,26235,26657,26886,27103,27325,27535]);
 RPF_REGISTER("g|2014", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -524,5 +534,15 @@ rows: [
 { brand: 'Honda', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant flange/outlet seals and O-rings ARE fitted; their sizes/numbers were not verified in this build - match seals off the removed parts by size and renew them whenever a housing is disturbed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Coolant Flange O-Ring - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Flange O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant flange/outlet seals and O-rings ARE fitted; their sizes/numbers were not verified in this build - match seals off the removed parts by size and renew them whenever a housing is disturbed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25997,26109,26378,26570,26740,26969,27186]);
+], [25997,26109,26378,26570,26740,26969,27186,27494]);

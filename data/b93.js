@@ -1338,5 +1338,15 @@ rows: [
 { brand: 'Honda', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> lug nuts ARE fitted; their thread size, seat type and torque were not verified in a primary Honda source read in this build, so none are printed here - match thread and seat off a removed nut and torque to the figure in the owner manual for this car. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Lug Nuts - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Lug Nuts - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Lug Nuts - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> lug nuts ARE fitted; their thread size, seat type and torque were not verified in a primary Honda source read in this build, so none are printed here - match thread and seat off a removed nut and torque to the figure in the owner manual for this car. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26666,26904,27121,27334]);
+], [26666,26904,27121,27334,27544]);

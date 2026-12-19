@@ -584,5 +584,15 @@ rows: [
 { brand: 'Honda', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ground straps ARE fitted; their numbers by location were not verified in this build - a strap is condemned on measured voltage-drop or visible breakage evidence; clean the mating surfaces on refit. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Ground Strap - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ground straps ARE fitted; their numbers by location were not verified in this build - a strap is condemned on measured voltage-drop or visible breakage evidence; clean the mating surfaces on refit. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25925,26150,26402,26625,26794,27063,27299]);
+], [25925,26150,26402,26625,26794,27063,27299,27509]);

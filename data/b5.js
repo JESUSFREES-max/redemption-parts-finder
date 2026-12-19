@@ -994,8 +994,18 @@ rows: [
 { brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant pipes/passages ARE fitted on this engine; their numbers were not verified in this build - a pipe is condemned on corrosion/leak evidence at its O-ring joints. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Coolant Pipe - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant pipes/passages ARE fitted on this engine; their numbers were not verified in this build - a pipe is condemned on corrosion/leak evidence at its O-ring joints. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25998,26110,26379,26571,26741,26970,27187]);
+], [25998,26110,26379,26571,26741,26970,27187,27495]);
 RPF_REGISTER("g|2120", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

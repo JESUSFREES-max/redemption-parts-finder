@@ -644,8 +644,18 @@ rows: [
 { brand: 'Honda', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C refrigerant specification entry: the refrigerant type and charge weight are set by the underhood label for this car, neither read in this build - no refrigerant type or weight is printed here; match the underhood label exactly. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'A/C Refrigerant - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C refrigerant specification entry: the refrigerant type and charge weight are set by the underhood label for this car, neither read in this build - no refrigerant type or weight is printed here; match the underhood label exactly. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26559,26899,27116,27289]);
+], [26559,26899,27116,27289,27554]);
 RPF_REGISTER("g|2097", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

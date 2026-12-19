@@ -724,8 +724,18 @@ rows: [
 { brand: 'Honda', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a tire mobility kit (compressor/sealant) in the form this part type assumes is supplied only on cars without a spare; whether this car carries one was not verified in this build - check the trunk well first; sealant has an expiry date, so check the date on any kit found. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Tire Mobility Kit - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a tire mobility kit (compressor/sealant) in the form this part type assumes is supplied only on cars without a spare; whether this car carries one was not verified in this build - check the trunk well first; sealant has an expiry date, so check the date on any kit found. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26038,26909,27126,27339]);
+], [26038,26909,27126,27339,27549]);
 RPF_REGISTER("g|2101", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -766,5 +776,15 @@ rows: [
 { brand: 'Honda', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery cables ARE fitted; their numbers by cable were not verified in this build - a cable is condemned on measured voltage-drop evidence under load, not on surface corrosion alone; clean and retest first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Battery Cables - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables ARE fitted; their numbers by cable were not verified in this build - a cable is condemned on measured voltage-drop evidence under load, not on surface corrosion alone; clean and retest first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26620,26789,27058,27294]);
+], [26620,26789,27058,27294,27504]);

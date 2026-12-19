@@ -792,8 +792,18 @@ rows: [
 { brand: 'Honda', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a wiper linkage IS fitted; its number was not verified in this build - linkage wear is proven by lost-motion/play at the pivots with the motor disconnected before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Wiper Linkage - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wiper Linkage - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a wiper linkage IS fitted; its number was not verified in this build - linkage wear is proven by lost-motion/play at the pivots with the motor disconnected before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26027,26230,26464,26689,26881,27098,27320]);
+], [26027,26230,26464,26689,26881,27098,27320,27530]);
 RPF_REGISTER("g|2084", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

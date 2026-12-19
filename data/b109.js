@@ -946,8 +946,18 @@ rows: [
 { brand: 'Honda', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a front wiper motor IS fitted; its number was not verified in this build - a motor fault is proven by power/ground and switch-signal testing and by ruling out linkage seizure first (a seized linkage burns motors). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-motor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Wiper Motor - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wiper Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front wiper motor IS fitted; its number was not verified in this build - a motor fault is proven by power/ground and switch-signal testing and by ruling out linkage seizure first (a seized linkage burns motors). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25435,26026,26229,26463,26688,26880,27097,27319]);
+], [25435,26026,26229,26463,26688,26880,27097,27319,27529]);
 RPF_REGISTER("g|1944", [
 {
 partId: 'belt-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1018,8 +1028,18 @@ rows: [
 { brand: 'Honda', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a belt tensioner IS fitted; its number was not verified in this build - a tensioner is condemned on proven weak spring force, bearing noise or pulley wobble evidence, tested with the belt off. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'belt-tensioner', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Belt Tensioner - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a belt tensioner IS fitted; its number was not verified in this build - a tensioner is condemned on proven weak spring force, bearing noise or pulley wobble evidence, tested with the belt off. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25855,26215,26454,26674,26864,27081,27303]);
+], [25855,26215,26454,26674,26864,27081,27303,27513]);
 RPF_REGISTER("g|2060", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

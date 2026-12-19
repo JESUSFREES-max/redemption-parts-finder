@@ -738,8 +738,18 @@ rows: [
 { brand: 'Honda', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> TPMS sensing IS fitted on this car (form - direct wheel sensors vs indirect ABS-based - was not verified in a primary Honda source read in this build); if the car uses indirect sensing there is no wheel sensor to buy - confirm the system form on the car before ordering a sensor. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'TPMS Sensor - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> TPMS sensing IS fitted on this car (form - direct wheel sensors vs indirect ABS-based - was not verified in a primary Honda source read in this build); if the car uses indirect sensing there is no wheel sensor to buy - confirm the system form on the car before ordering a sensor. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [15079,26254,26667,26905,27122,27335]);
+], [15079,26254,26667,26905,27122,27335,27545]);
 RPF_REGISTER("g|1494", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,
@@ -1218,8 +1228,18 @@ rows: [
 { brand: 'Honda', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wiper blades ARE fitted (front pair); their lengths were not verified in this build, so no length is printed - match off the removed blades by length and fitting type; see the front wiper blades entry below. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Wiper Blades - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Wiper Blades - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wiper blades ARE fitted (front pair); their lengths were not verified in this build, so no length is printed - match off the removed blades by length and fitting type; see the front wiper blades entry below. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26227,26462,26877,27094,27316]);
+], [26227,26462,26877,27094,27316,27526]);
 RPF_REGISTER("g|2123", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

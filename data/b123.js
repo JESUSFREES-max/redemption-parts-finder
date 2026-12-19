@@ -1002,5 +1002,15 @@ rows: [
 { brand: 'Honda', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fog lights in the form this part type assumes are trim/option dependent on this car; whether this exact car is fitted, and the number, were not verified in this build - confirm fitment on the car (bumper apertures and switch) before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fog Light - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fog lights in the form this part type assumes are trim/option dependent on this car; whether this exact car is fitted, and the number, were not verified in this build - confirm fitment on the car (bumper apertures and switch) before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25935,26683,26874,27091,27313]);
+], [25935,26683,26874,27091,27313,27523]);
