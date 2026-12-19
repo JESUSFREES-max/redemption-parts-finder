@@ -1480,5 +1480,15 @@ rows: [
 { brand: 'Toyota', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission output shaft seal form was not verified; its number was not verified in this build - confirm the seal position on the transaxle fitted to this car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Transmission Output Shaft Seal - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transaxle output seal form was not verified in this build - the seal is matched by size and position to the seal removed, and a leak is proven by cleaning and inspection before a seal is condemned. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26015,26198,26538,26842,26996,27213,27422,27646,27859,28073]);
+], [26015,26198,26538,26842,26996,27213,27422,27646,27859,28073,28264]);

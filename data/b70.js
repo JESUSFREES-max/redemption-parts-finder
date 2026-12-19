@@ -746,5 +746,15 @@ rows: [
 { brand: 'Toyota', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> CV axles ARE fitted (front, left and right); their numbers by side were not verified in this build - an axle fault is proven by boot, play and noise testing first, and the side is confirmed on the car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'CV Axle - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> CV axles ARE fitted; their numbers by side were not verified in this build - an axle is replaced on proven joint wear, clicking or a torn boot, and the side, shaft length and ABS ring form are matched to the axle removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054]);
+], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054,28245]);

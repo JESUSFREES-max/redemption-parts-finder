@@ -351,5 +351,15 @@ rows: [
 { brand: 'Toyota', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> radiator hoses ARE fitted as a set view; their numbers were not verified in this build - see also the separate upper and lower radiator hose entries for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Radiator Hoses - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hoses ARE fitted; their numbers by position were not verified in this build - see also the upper and lower radiator hose entries for this car; hose is matched by shape and inside diameter to the piece removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826,28038]);
+], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826,28038,28230]);

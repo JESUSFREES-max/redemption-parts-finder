@@ -1489,8 +1489,18 @@ rows: [
 { brand: 'Toyota', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a water pump IS fitted; its number was not verified in this build - a pump fault is proven by bearing, leak and flow testing first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Water Pump - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump IS fitted; its number was not verified in this build - a pump is replaced on proven bearing play, seal leakage or impeller failure; the mounting gasket is counted with the job (see the water pump mounting gasket entry). Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20681,21358,25851,26060,26563,26725,26954,27171,27388,27605,27819,28031]);
+], [20681,21358,25851,26060,26563,26725,26954,27171,27388,27605,27819,28031,28223]);
 RPF_REGISTER("g|1740", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,

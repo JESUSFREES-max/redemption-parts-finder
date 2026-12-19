@@ -650,5 +650,505 @@ rows: [
 { brand: 'Chevrolet', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> PCV hoses ARE fitted; their numbers by run were not verified in this build - hose is matched by shape and inside diameter to the piece removed, and a collapsed or cracked hose is replaced, not cleaned and reused. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Monte Carlo open). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Radiator - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted; its number was not verified in this build - a radiator is replaced on proven leakage or blockage, proven by a cooling-system pressure test first, never on age alone. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Hybrid Inverter Radiator - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has no hybrid system and no inverter - there is no inverter radiator. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Water Pump - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump IS fitted; its number was not verified in this build - a pump is replaced on proven bearing play, seal leakage or impeller failure; the mounting gasket is counted with the job (see the water pump mounting gasket entry). Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Auxiliary Water Pump - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Auxiliary Water Pump - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has only its engine-driven mechanical water pump - no auxiliary electric water pump is fitted. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Intercooler Water Pump - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Intercooler Water Pump - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Intercooler Water Pump - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Intercooler Water Pump - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this naturally aspirated engine has no intercooler and no intercooler water pump. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Intercooler Coolant - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Intercooler Coolant - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Intercooler Coolant - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Intercooler Coolant - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this naturally aspirated engine has no intercooler circuit and takes no intercooler coolant; engine coolant is covered by the coolant entries for this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Inverter Water Pump - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Inverter Water Pump - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Inverter Water Pump - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Inverter Water Pump - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has no hybrid inverter and no inverter water pump. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Thermostat - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted; its number was not verified in this build - a thermostat fault is proven by warm-up and temperature testing before the thermostat is condemned, and its seal is counted with the job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Upper Radiator Hose - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - hose is matched by shape and inside diameter to the hose removed, and a soft, swollen or cracked hose is replaced, not reused. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Radiator Hoses - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hoses ARE fitted; their numbers by position were not verified in this build - see also the upper and lower radiator hose entries for this car; hose is matched by shape and inside diameter to the piece removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Lower Radiator Hose - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted; its number was not verified in this build - hose is matched by shape and inside diameter to the hose removed, including any spring or sleeve form fitted. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Cooling Fan - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric cooling fan assembly IS fitted; its number was not verified in this build - a fan fault is proven by power, ground and relay testing, and by ruling out the temperature sensor circuit, before the fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Inverter Coolant Hoses - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has no hybrid inverter and no inverter coolant hoses. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-core-support', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Radiator Core Support - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted; its number was not verified in this build - a support is replaced on proven collision or corrosion damage, matched to the panel removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Radiator Cap - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator / pressure cap IS fitted; its number was not verified in this build - the cap pressure rating is matched to the cap removed and the cooling-system specification for this car before ordering; a cap is tested or renewed when pressure loss is proven. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Coolant Reservoir - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir IS fitted; its number was not verified in this build - a reservoir is replaced on proven cracking or leakage, and its cap and hose connections are counted with the job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Coolant Flange - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant flange / outlet form was not verified in this build - the outlet form fitted to this engine is confirmed on the engine before ordering, because this 3.1L uses metal outlet and fitting forms rather than the plastic flanges common on other engines. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Coolant Flange O-Ring - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Coolant Flange O-Ring - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant flange seal form was not verified in this build - the seal is matched by size and shape to the seal removed at the joint being opened, and every opened joint gets a new seal. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Coolant Pipe - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant pipes ARE fitted; their numbers by run were not verified in this build - a pipe is matched by shape and diameter to the pipe removed, and a corroded pipe is replaced, not patched. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Coolant Temp Sensor Seal & Clip - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant temperature sensor seal and clip form was not verified in this build - the seal and clip are matched to the sensor and housing removed; see also the coolant temperature sensor entry for this car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Thermostat O-Ring - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat seal form was not verified in this build - the seal is matched to the thermostat housing removed and is renewed whenever the housing is opened; see also the thermostat entry for this car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Water Pump Union O-Ring - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump union O-ring form was not verified in this build - whether this pump joint uses an O-ring or a flat gasket is confirmed on the pump removed before ordering; see also the water pump mounting gasket entry. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Water Pump Mounting Gasket - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump mounting gasket IS fitted; its number was not verified in this build - the gasket is renewed whenever the pump is removed; see also the water pump entry for this car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Radiator Hose O-Ring - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator hose O-ring form was not verified in this build - this car uses clamped hose connections in most positions, so any O-ring form is matched by size to the seal removed at the joint being opened. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'CV Axle - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> CV axles ARE fitted; their numbers by side were not verified in this build - an axle is replaced on proven joint wear, clicking or a torn boot, and the side, shaft length and ABS ring form are matched to the axle removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Half Shaft / Drive Axle - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> half shafts ARE fitted; their numbers by side were not verified in this build - see also the CV axle entry for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Clutch Kit - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Clutch Kit - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Clutch Kit - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Clutch Kit - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car was built with an automatic transaxle only - there is no clutch and no clutch kit. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Transmission Filter - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transaxle filter IS fitted; its number was not verified in this build - the filter is renewed with a fluid service, and the pan gasket form is counted with the job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Torque Converter - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted; its number was not verified in this build - a converter fault is proven by stall, lockup and contamination testing before the converter is condemned, never on a code alone. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Complete Transmission - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a complete transaxle assembly number was not verified in this build - an assembly is sourced by the transaxle code and VIN on this car, and a used or remanufactured unit is never ordered from a generic listing alone. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Universal Joint (U-Joint) - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive car has CV shafts and no propshaft - there are no universal joints to buy; see the CV axle entries for this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'differential-fluid', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Differential Fluid - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no separate differential fluid number was verified in this build - on this front-wheel-drive transaxle the final drive is lubricated by the transaxle fluid itself; see the transmission fluid entries for this car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Front Differential Fluid - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no separate front differential fluid number was verified in this build - the front final drive shares the transaxle fluid on this car; see the transmission fluid entries. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Rear Differential Fluid - LSD - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive car has no rear differential and no limited-slip rear drive - there is no rear differential LSD fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Rear Transaxle / e-Motor Fluid - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has no rear transaxle and no e-motor - there is no rear transaxle fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-axle-fluid', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Front Axle Fluid - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no separate front axle fluid number was verified in this build - the front drive is inside the transaxle and shares its fluid on this car; see the transmission fluid entries. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Rear Axle Fluid - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Rear Axle Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Rear Axle Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Rear Axle Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive car has no driven rear axle - there is no rear axle fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Rear Differential Fluid - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Rear Differential Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Rear Differential Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Rear Differential Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive car has no rear differential - there is no rear differential fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Transfer Case Fluid - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'Transfer Case Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'Transfer Case Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Transfer Case Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive car has no transfer case - there is no transfer case fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'e-LSD Fluid - 1998 Chevrolet Monte Carlo 3.1L (NOT EQUIPPED)',
+oemBrand: 'Chevrolet', oemPart: 'e-LSD Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L',
+rows: [
+{ brand: 'Chevrolet', part: 'e-LSD Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'e-LSD Fluid - NOT EQUIPPED on the 1998 Chevrolet Monte Carlo 3.1L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has no electronic limited-slip differential - there is no e-LSD fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Transmission Mount - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted; its number was not verified in this build - a mount is replaced on proven collapse, separation or excess movement, and its position is matched to the mount removed; see also the engine mount entry for this car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Shift Cable - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift cable IS fitted; its number was not verified in this build - a cable fault is proven by adjustment and movement testing before the cable is condemned, and the cable is adjusted to the service procedure after fitting. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Transmission Axle Seal (Front Diff) - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transaxle axle seals ARE fitted; their numbers by side were not verified in this build - a seal is renewed whenever its axle is removed, and the side is matched to the seal removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Transmission Output Shaft Seal - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transaxle output seal form was not verified in this build - the seal is matched by size and position to the seal removed, and a leak is proven by cleaning and inspection before a seal is condemned. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Crankshaft Position Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor view was not separated in this build - see also the crankshaft position sensor entry for this car, and never buy both views for the same job; the sensor form and location are matched to the one removed, and a fault is proven by signal and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Camshaft Position Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a camshaft position sensor view was not separated in this build - see also the camshaft position sensor entry for this car, and never buy both views for the same job; a fault is proven by signal and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Throttle Body Gasket - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket IS fitted; its number was not verified in this build - the gasket is renewed whenever the throttle body is removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Oil Filter Bracket Gasket - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil filter bracket / adapter gasket form was not verified in this build - the gasket form is confirmed on the adapter removed before ordering, and a leak is proven by cleaning and inspection first. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Oil Cooler Gasket - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil cooler gasket form was not verified in this build - whether this car carries an engine oil cooler in its fitted equipment is confirmed on the car before ordering, and no gasket is bought for a cooler that is not fitted. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Crankshaft Front Seal - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted; its number was not verified in this build - the seal is renewed whenever the front cover or balancer is removed for a seal job, and a leak is proven by cleaning and inspection first. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [1202,1203,1204,1205,1206,1207,1208,1209,1210,1211,1212,1213,1214,1215,1216,1217,1218,1542,1543,1544,1545,28201,28202,28203,28204,28205,28206,28207,28208,28209,28210,28211,28212,28213,28214,28215,28216,28217,28218,28219,28220]);
+], [1202,1203,1204,1205,1206,1207,1208,1209,1210,1211,1212,1213,1214,1215,1216,1217,1218,1542,1543,1544,1545,28201,28202,28203,28204,28205,28206,28207,28208,28209,28210,28211,28212,28213,28214,28215,28216,28217,28218,28219,28220,28221,28222,28223,28224,28225,28226,28227,28228,28229,28230,28231,28232,28233,28234,28235,28236,28237,28238,28239,28240,28241,28242,28243,28244,28245,28246,28247,28248,28249,28250,28251,28252,28253,28254,28255,28256,28257,28258,28259,28260,28261,28262,28263,28264,28265,28266,28267,28268,28269,28270]);
