@@ -1087,8 +1087,18 @@ rows: [
 { brand: 'Toyota', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> shock absorbers ARE fitted (rear on this car); their numbers by position were not verified in this build - a shock is replaced on proven leakage or loss of damping, in axle pairs. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Shock Absorber - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shock absorbers ARE fitted at the rear on this car; their numbers were not verified in this build - a shock is replaced on proven damping loss, leakage or damage, in axle pairs. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25877,26127,26388,26583,26771,27015,27232,27441,27648,27861,28089]);
+], [25877,26127,26388,26583,26771,27015,27232,27441,27648,27861,28089,28291]);
 RPF_REGISTER("g|2055", [
 {
 partId: 'pcv-hose', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1281,5 +1291,15 @@ rows: [
 { brand: 'Toyota', part: 'Ignition Control Module - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an ignition control module form was not verified in this build - confirm the module arrangement on the car before ordering, and a module fault is proven by signal testing before the module is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-control-module', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Ignition Control Module - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Ignition Control Module - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Ignition Control Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Ignition Control Module - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an ignition control module IS fitted; its number was not verified in this build - a module fault is proven by signal and circuit testing, ruling out coils, sensors and grounds, before the module is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26629,26798,27067,27343,27560,27774,27953,28116]);
+], [26629,26798,27067,27343,27560,27774,27953,28116,28316]);

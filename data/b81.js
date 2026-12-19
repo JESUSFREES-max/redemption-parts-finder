@@ -1319,8 +1319,18 @@ rows: [
 { brand: 'Toyota', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel filter IS fitted; its number was not verified in this build - a filter is replaced on service interval or proven restriction, never on a guess. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Fuel Filter - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filter IS fitted; its number was not verified in this build - the filter is renewed on service interval or on proven restriction proven by pressure testing, and its location and fitting form are confirmed on the car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [18317,26157,26801,27033,27250,27459,27682,27893,28118]);
+], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319]);
 RPF_REGISTER("g|1987", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1421,5 +1431,15 @@ rows: [
 { brand: 'Toyota', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this specific car is fitted with ABS was not verified in this build, so the wheel speed sensor number is held - confirm ABS on the car first, and a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'ABS Wheel Speed Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted; their numbers by position were not verified in this build - a sensor fault is proven by signal and circuit testing first, and on this car the sensor may be integral with the hub assembly (see the wheel hub entry). When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25921,26118,26508,26769,27054,27271,27480,27702,27914,28084]);
+], [25921,26118,26508,26769,27054,27271,27480,27702,27914,28084,28289]);

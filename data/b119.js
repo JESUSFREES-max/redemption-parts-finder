@@ -813,8 +813,18 @@ rows: [
 { brand: 'Toyota', part: 'Power Steering Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a power steering pump IS fitted; its number was not verified in this build - a pump fault is proven by pressure and noise testing before the pump is condemned, and fluid condition is checked first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Power Steering Pump - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Power Steering Pump - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Power Steering Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Power Steering Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a power steering pump IS fitted; its number was not verified in this build - a pump fault is proven by pressure and flow testing, ruling out fluid level, belt and hose faults, before the pump is condemned. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25917,27662,27875,28103]);
+], [25917,27662,27875,28103,28305]);
 RPF_REGISTER("g|2090", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

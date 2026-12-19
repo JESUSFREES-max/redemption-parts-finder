@@ -781,5 +781,15 @@ rows: [
 { brand: 'Toyota', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake calipers ARE fitted (front); their numbers by side were not verified in this build - a caliper fault is proven by piston, slide and leak testing first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Brake Caliper - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted; their numbers by position were not verified in this build - a caliper is replaced on proven seizure, leakage or uneven wear, and the position and core form are matched to the caliper removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25883,26114,26323,26504,26765,27050,27267,27476,27698,27910,28080]);
+], [25883,26114,26323,26504,26765,27050,27267,27476,27698,27910,28080,28285]);
