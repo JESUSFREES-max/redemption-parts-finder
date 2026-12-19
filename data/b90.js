@@ -277,5 +277,15 @@ rows: [
 { brand: 'Honda', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a head gasket set IS fitted; its number/contents were not verified in this build - a head set is scoped only after a head job is proven necessary. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Head Gasket Set - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket set IS fitted; its number/contents were not verified in this build - a head set is scoped only after a head job is proven necessary. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25866,26053,26543,26707,26924,27141,27358]);
+], [25866,26053,26543,26707,26924,27141,27358,27575]);

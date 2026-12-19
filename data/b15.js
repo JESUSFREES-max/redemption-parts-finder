@@ -967,8 +967,18 @@ rows: [
 { brand: 'Honda', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil pan on this engine seals with liquid gasket rather than a cut pan gasket in the form this part type assumes; that was not verified to a Honda number in this build - see the oil pan sealant entry, and confirm the form on the car. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Oil Pan Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan sealing form on this engine (cut gasket versus liquid gasket) was not verified to a Kia number in this build - confirm the form on the car before ordering; see also the oil pan sealant entry. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25865,26542,26706,26923,27140,27357]);
+], [25865,26542,26706,26923,27140,27357,27574]);
 RPF_REGISTER("g|2057", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

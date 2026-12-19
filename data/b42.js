@@ -866,5 +866,15 @@ rows: [
 { brand: 'Honda', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an EVAP canister IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'EVAP Canister - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Kia', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP canister IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26079,26300,26548,26713,26930,27147,27364]);
+], [26079,26300,26548,26713,26930,27147,27364,27581]);

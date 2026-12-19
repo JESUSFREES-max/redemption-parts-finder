@@ -683,8 +683,18 @@ rows: [
 { brand: 'Honda', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a valve cover gasket IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Valve Cover Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a valve cover gasket IS fitted; its number was not verified in this build - an oil leak at the cover is proven by cleaning and re-inspection before ordering (this car came in for oil-leak diagnosis, INV-000346). Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25860,26044,26305,26487,26698,26915,27132,27349]);
+], [25860,26044,26305,26487,26698,26915,27132,27349,27566]);
 RPF_REGISTER("g|2061", [
 {
 partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

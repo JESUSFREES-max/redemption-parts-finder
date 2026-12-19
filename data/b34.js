@@ -1358,8 +1358,18 @@ rows: [
 { brand: 'Honda', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain kit (chain, guides, tensioner, VTC actuator as needed) IS the service form for this engine; the kit contents/number were not verified in this build - scope the job from the diagnosis before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Timing Chain Kit - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain kit (chain, guides, tensioner, sprockets/CVVT units as needed) IS the service form for this engine; the kit contents/number were not verified in this build - scope the job from the diagnosis before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25944,26041,26302,26484,26695,26912,27129,27346]);
+], [25944,26041,26302,26484,26695,26912,27129,27346,27563]);
 RPF_REGISTER("g|2019", [
 {
 partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1492,5 +1502,15 @@ rows: [
 { brand: 'Honda', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a canister close/vent valve IS fitted; its number was not verified in this build - vent faults are proven by smoke/command testing before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Canister Close Valve - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close/vent valve IS fitted; its number was not verified in this build - vent faults are proven by smoke/command testing before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26080,26349,26549,26714,26931,27148,27365]);
+], [26080,26349,26549,26714,26931,27148,27365,27582]);

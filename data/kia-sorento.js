@@ -1328,5 +1328,505 @@ rows: [
 { brand: 'Kia', part: 'Rear brake pads (axle set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no rear pad part number was verified from a Kia primary source for the 2026 car this run. The 2026 Sorento uses an <b>electronic parking brake with auto-hold</b> (Kia specifications) — rear caliper pistons must be wound back in service mode, never forced. Hybrid rear discs are 12.8 in solid (Kia\'s 2026 Hybrid specifications); gas-car rear hardware was not verified this run. Confirm the pad set by VIN and match what comes off. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-belt-kit', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Timing Belt Kit - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Timing Belt Kit - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Timing Belt Kit - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Timing Belt Kit - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this 2.4L GDI engine drives its camshafts with a timing chain, not a belt - there is no timing belt or belt kit to replace on this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Timing Chain - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain IS fitted (chain drive); its number was not verified in this build - chain work is condemned on stretch/guide/tensioner evidence and rattle diagnosis, not on mileage alone. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Timing Chain Kit - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain kit (chain, guides, tensioner, sprockets/CVVT units as needed) IS the service form for this engine; the kit contents/number were not verified in this build - scope the job from the diagnosis before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Timing Chain Tensioner - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a chain tensioner IS fitted; its number was not verified in this build - tensioner condition is judged during chain diagnosis. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Engine Mount - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted (positions differ); their numbers by position were not verified in this build - a mount is ordered by position and VIN, condemned on collapse/leak/vibration evidence. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Valve Cover Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a valve cover gasket IS fitted; its number was not verified in this build - an oil leak at the cover is proven by cleaning and re-inspection before ordering (this car came in for oil-leak diagnosis, INV-000346). Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Engine Valve Springs - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve springs ARE fitted; their number was not verified in this build - springs are normally replaced only during head work, matched by position. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Camshaft Position Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a camshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/signal testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Crankshaft Position Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/signal testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Coolant Temperature Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant temperature sensor IS fitted; its number was not verified in this build - sensor readings are verified against actual temperature before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Knock Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a knock sensor IS fitted; its number was not verified in this build. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Mass Air Flow Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the exact airflow-sensing form on this engine (a MAF sensor in the form this part type assumes, versus manifold-pressure sensing) was NOT verified in this build, so no sensor form or number is asserted here - confirm the hardware in the intake tract on the car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Timing Cover Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the timing cover on this engine seals with liquid gasket plus discrete seals/O-rings rather than one cut gasket in the form this part type assumes; the exact seal set was not verified in this build - confirm the form on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Oil Pan Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan sealing form on this engine (cut gasket versus liquid gasket) was not verified to a Kia number in this build - confirm the form on the car before ordering; see also the oil pan sealant entry. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Head Gasket Set - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket set IS fitted; its number/contents were not verified in this build - a head set is scoped only after a head job is proven necessary. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Intake Manifold Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an intake manifold gasket IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Turbocharger - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Turbocharger - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Turbocharger - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Turbocharger - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this 2.4L GDI is naturally aspirated - there is no turbocharger fitted, so there is no turbo to buy for this car. The turbocharged Sorento is the separate 2.0L T-GDI. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Diverter Valve (Turbo Bypass) - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no diverter/bypass valve on this car, because there is no turbocharger - see the turbocharger entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-valve', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'PCV Valve - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Kia', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted; its Kia number was not verified in this build, so it is HELD here rather than printed from a secondary source. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Purge Control Valve - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP purge control valve IS fitted; its number was not verified in this build - a purge fault is proven by command/flow testing before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'EVAP Canister - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Kia', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP canister IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Canister Close Valve - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close/vent valve IS fitted; its number was not verified in this build - vent faults are proven by smoke/command testing before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'PCV Hose - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Kia', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV hose IS fitted; its number was not verified in this build - a cracked/collapsed hose is matched off the removed hose. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Crankshaft Position Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the tree second listing for the same crankshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the crankshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Camshaft Position Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the tree second listing for the same camshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the camshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Throttle Body Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket/seal IS fitted; its number was not verified in this build - the seal is renewed whenever the throttle body is removed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Oil Filter Bracket Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil filter bracket/housing gasket or O-ring IS fitted at the filter bracket; its number/form was not verified in this build - an oil leak there is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Oil Cooler Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this exact engine carries an engine oil cooler and gasket in the form this part type assumes was not verified in this build - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Crankshaft Front Seal - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted behind the crank pulley; its number was not verified in this build - a front-seal leak is proven by cleaning and dye/re-inspection before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Rear Main Seal - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - replacement is a transmission-out job, proven by leak evidence first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Cam Adjuster Magnet Seal - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the CVVT (cam adjuster) system on this engine uses seals/O-rings whose exact form/number was not verified in this build - confirm the seal on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Vacuum Pump Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a separate vacuum pump and gasket are fitted in the form this part type assumes was not verified in this build - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Dipstick Tube O-Ring - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted; its size/number was not verified in this build - match it off the removed O-ring by size. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Oil Drain Plug & Washer - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug and washer ARE fitted; their thread/number were not verified in this build - match the plug off the removed plug and always fit a new washer. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Oil Drain Plug Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the drain plug sealing washer covered with the drain plug entry above - do not buy it twice under two names; a new washer goes on at every oil change. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Oil Pan Sealant - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> if the oil pan on this engine seals by liquid gasket/sealant (see the oil pan gasket entry), the specified sealant product was not verified to a Kia number in this build. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Turbo Oil Feed O-Ring - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbo oil feed line on this car, because there is no turbocharger - see the turbocharger entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Turbo Banjo Washer (12 mm) - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there are no turbo banjo washers on this car, because there is no turbocharger - see the turbocharger entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Turbo Coolant Banjo Washer (14 mm) - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there are no turbo coolant banjo washers on this car, because there is no turbocharger - see the turbocharger entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Turbo Oil Return Gasket - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbo oil return line on this car, because there is no turbocharger - see the turbocharger entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Turbo Outlet Pipe O-Ring - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbo outlet pipe on this car, because there is no turbocharger - see the turbocharger entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Breather Tube Flange Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankcase breather arrangement IS fitted; the flange gasket form/number was not verified in this build - confirm the form on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Radiator - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted; its number was not verified in this build - a radiator is condemned on leak/flow evidence, not on age alone. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Hybrid Inverter Radiator - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no hybrid inverter radiator on this gasoline car - it has no hybrid inverter cooling loop. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Water Pump - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump IS fitted (engine-driven); its number was not verified in this build - pump condition is judged by bearing/leak/impeller evidence during cooling diagnosis. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Auxiliary Water Pump - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Auxiliary Water Pump - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no auxiliary electric water pump in the form this part type assumes was verified as fitted to this car - its engine-driven pump is covered above; there is no aux pump to buy separately. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Intercooler Water Pump - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Intercooler Water Pump - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no intercooler water pump on this car, because it is naturally aspirated with no intercooler - see the turbocharger entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Intercooler Coolant - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Intercooler Coolant - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Intercooler Coolant - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Intercooler Coolant - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no intercooler coolant loop on this car, because there is no intercooler - engine coolant is covered in Filters & Fluids. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Inverter Water Pump - 2018 Kia Sorento 2.4L GDI (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Inverter Water Pump - NOT EQUIPPED on the 2018 Sorento 2.4L GDI',
+rows: [
+{ brand: 'Kia', part: 'Inverter Water Pump - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Inverter Water Pump - NOT EQUIPPED on the 2018 Sorento 2.4L GDI', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no inverter water pump on this gasoline car - it has no hybrid inverter. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Thermostat - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted; its number was not verified in this build - thermostat condition is proven by warm-up/scan temperature behaviour before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [16,17,157,158,159,160,161,162,163,164,543,544,545,874,1875,1876,1877,4599,4600,4601,4602,4603,4604,4605,4606,4607,4608,4609,8598,8599,8600,8601,8602,8603,8604,8605,8606,8607,8608,8609,8610,8611,8612,8613,8614,8615,8616,8617,14989,14990,14991,14992,14993,14994,14995,14996,14997,14998,14999,15000,15001,15002,15003,15004,15005,15006,15007,15008,15009,15010,15011,15012,15013,15014,15015,15016,15017,15018,15019,15020,15021,15022,15023,15024,15025,16929,16930,16931,16932,16933,16934,16935,16936,16937,16938,16939,16940,16941,16942,16943,16944,16945,16946,16947,16948,16949,16950,16951,16952,16953,16954,16955,16956,16957,16958,16959,16960,16961,16962,16963,16964,16965,16966,16967,16968,16969,16970]);
+], [16,17,157,158,159,160,161,162,163,164,543,544,545,874,1875,1876,1877,4599,4600,4601,4602,4603,4604,4605,4606,4607,4608,4609,8598,8599,8600,8601,8602,8603,8604,8605,8606,8607,8608,8609,8610,8611,8612,8613,8614,8615,8616,8617,14989,14990,14991,14992,14993,14994,14995,14996,14997,14998,14999,15000,15001,15002,15003,15004,15005,15006,15007,15008,15009,15010,15011,15012,15013,15014,15015,15016,15017,15018,15019,15020,15021,15022,15023,15024,15025,16929,16930,16931,16932,16933,16934,16935,16936,16937,16938,16939,16940,16941,16942,16943,16944,16945,16946,16947,16948,16949,16950,16951,16952,16953,16954,16955,16956,16957,16958,16959,16960,16961,16962,16963,16964,16965,16966,16967,16968,16969,16970,27561,27562,27563,27564,27565,27566,27567,27568,27569,27570,27571,27572,27573,27574,27575,27576,27577,27578,27579,27580,27581,27582,27583,27584,27585,27586,27587,27588,27589,27590,27591,27592,27593,27594,27595,27596,27597,27598,27599,27600,27601,27602,27603,27604,27605,27606,27607,27608,27609,27610]);
