@@ -800,8 +800,18 @@ rows: [
 { brand: 'Honda', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the accessory drive; their numbers by position were not verified in this build - a pulley is condemned on bearing noise/roughness proven with the belt off, and ordered by position. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Idler Pulley - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Idler Pulley - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the belt drive; their numbers by position were not verified in this build - a pulley is condemned on proven bearing noise/roughness evidence with the belt off. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25856,26217,26676,26866,27083,27305,27515]);
+], [25856,26217,26676,26866,27083,27305,27515,27736]);
 RPF_REGISTER("g|2058", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

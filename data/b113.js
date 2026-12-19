@@ -1407,5 +1407,15 @@ rows: [
 { brand: 'Honda', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> vacuum hoses in the form this part type assumes are matched by measured inner diameter and length off the removed hose; no car-specific number is printed here - replace one hose at a time so routing is never lost. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Vacuum Hose - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum hoses are fitted on this engine; they are serviced by size and routing off the removed hose - no single catalog number applies, and a vacuum leak is proven by smoke or scan-data testing before hoses are renewed wholesale. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26024,26219,26458,26678,26868,27085,27307,27517]);
+], [26024,26219,26458,26678,26868,27085,27307,27517,27738]);

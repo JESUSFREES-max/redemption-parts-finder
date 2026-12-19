@@ -885,8 +885,18 @@ rows: [
 { brand: 'Honda', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a key fob battery IS fitted; its cell type was not verified in this build, so no cell type is printed - match the type marked on the removed cell. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-battery', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Key Fob Battery - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Key Fob Battery - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Key Fob Battery - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a key fob battery IS fitted in the fob; its cell type was not verified in this build - the type is marked on the removed cell inside the fob; match it exactly. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26656,26885,27102,27324,27534]);
+], [26656,26885,27102,27324,27534,27747]);
 RPF_REGISTER("g|2123", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

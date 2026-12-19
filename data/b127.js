@@ -748,8 +748,18 @@ rows: [
 { brand: 'Honda', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> TPMS sensing IS fitted on this car (form - direct wheel sensors vs indirect ABS-based - was not verified in a primary Honda source read in this build); if the car uses indirect sensing there is no wheel sensor to buy - confirm the system form on the car before ordering a sensor. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'TPMS Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in each road wheel; their numbers were not verified in this build - a sensor fault is proven by scan-tool activation testing before ordering, and sensors are relearned after fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [15079,26254,26667,26905,27122,27335,27545]);
+], [15079,26254,26667,26905,27122,27335,27545,27758]);
 RPF_REGISTER("g|1494", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,

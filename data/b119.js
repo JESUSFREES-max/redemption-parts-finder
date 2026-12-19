@@ -887,5 +887,15 @@ rows: [
 { brand: 'Honda', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake light bulbs ARE fitted; their bulb type was not verified in this build, so no type is printed - match the type marked on the removed bulb, and prove bulb vs switch/wiring cause before ordering parts. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Brake Light Bulb - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Brake Light Bulb - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake light bulbs ARE fitted; their bulb type was not verified in this build - match the removed bulb exactly, and rule out the brake switch and wiring before blaming a bulb for a total outage. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26682,26873,27090,27312,27522]);
+], [26682,26873,27090,27312,27522,27743]);

@@ -1338,5 +1338,15 @@ rows: [
 { brand: 'Honda', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tires ARE fitted; their size by trim/wheel was not verified in a primary Honda source read in this build, so no tire size is printed here - match the size on the driver-door placard for this exact car, never a size from another trim. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Tire - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tires ARE fitted; their size and load/speed rating are set by the tire placard on the driver\'s door jamb for this car, not read for a printed size in this build - no size is printed here; match the placard on this car and replace in axle pairs at minimum. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26664,26902,27119,27332,27542]);
+], [26664,26902,27119,27332,27542,27755]);

@@ -581,8 +581,18 @@ rows: [
 { brand: 'Honda', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the same belt as the serpentine-belt part type in this batch, stated plainly so nobody orders two: on this engine drive belt and serpentine belt are one single multi-rib belt, not two belts. No separate number is printed here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Drive Belt - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the general drive belt view for this car - the serpentine belt covered above is the drive belt on this engine; do not buy the same belt twice under two names. Its number was not verified in this build. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11973,12005,21515,26213,26672,26862,27079,27301,27511]);
+], [11973,12005,21515,26213,26672,26862,27079,27301,27511,27732]);
 RPF_REGISTER("g|1144", [
 {
 partId: 'wiper-blades-front', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
@@ -1110,5 +1120,15 @@ rows: [
 { brand: 'Honda', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C desiccant / receiver-drier element IS fitted in the form catalogued for this system; its number and exact form were not verified in this build - the desiccant is renewed whenever the system is opened for a major repair. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'A/C Desiccant / Receiver-Drier - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Kia', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C desiccant / receiver-drier element IS fitted (its service form - condenser-integrated bag versus separate drier - was not verified in this build); confirm the form on the car before ordering, and renew it whenever the system is opened. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26031,26244,26340,26555,26895,27112,27285,27550]);
+], [26031,26244,26340,26555,26895,27112,27285,27550,27716]);

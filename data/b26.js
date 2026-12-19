@@ -1239,8 +1239,18 @@ rows: [
 { brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their numbers/form were not verified in this build - a terminal end is condemned on cracking, stretching or proven voltage-drop evidence; when assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Battery Terminal Ends - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V battery cables; their numbers/form were not verified in this build - a terminal is condemned on proven cracking, stretching or voltage-drop evidence; when assembling any electrical connection, add dielectric grease to prevent corrosion. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25962,26237,26470,26659,26888,27105,27327,27537]);
+], [25962,26237,26470,26659,26888,27105,27327,27537,27750]);
 RPF_REGISTER("g|2034", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

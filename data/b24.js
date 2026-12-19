@@ -958,5 +958,15 @@ rows: [
 { brand: 'Honda', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight bulbs ARE fitted; their bulb type was not verified in a primary Honda source read in this build, so no bulb type is printed here - match the type marked on the removed bulb or the lamp housing before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Headlight Bulb - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight bulbs ARE fitted; their bulb type was not verified in this build - the type is marked on the removed bulb and in the owner manual bulb chart for this car, neither read for a printed type here; match the removed bulb exactly. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26869,27086,27308,27518]);
+], [26869,27086,27308,27518,27739]);

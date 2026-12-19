@@ -598,5 +598,15 @@ rows: [
 { brand: 'Honda', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the underhood and cabin panels; their ratings by circuit were not verified in this build, so no rating table is printed here - replace a fuse only with the rating marked for that slot on the panel cover, and find why it blew before refitting. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Fuses & Relays - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the engine-room and interior junction boxes; their ratings and positions are set by the junction box cover diagrams for this car, not reproduced in this build - replace a fuse only with the same rating and find the cause of any repeated fuse failure before refitting. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26623,26792,27061,27297,27507]);
+], [26623,26792,27061,27297,27507,27728]);

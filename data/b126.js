@@ -780,5 +780,15 @@ rows: [
 { brand: 'Honda', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheels/rims ARE fitted; their size, offset and number by trim were not verified in this build - a wheel is matched by the stamping on the removed wheel and by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Wheel / Rim - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels ARE fitted; their size, offset and number by trim were not verified in this build - a wheel is ordered by the size and markings stamped on the removed wheel, and a bent or cracked wheel is never straightened for road use. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26034,26252,26473,26665,26903,27120,27333,27543]);
+], [26034,26252,26473,26665,26903,27120,27333,27543,27756]);

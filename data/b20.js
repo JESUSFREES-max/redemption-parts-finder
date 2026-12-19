@@ -654,8 +654,18 @@ rows: [
 { brand: 'Honda', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C refrigerant specification entry: the refrigerant type and charge weight are set by the underhood label for this car, neither read in this build - no refrigerant type or weight is printed here; match the underhood label exactly. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'A/C Refrigerant - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Kia', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C refrigerant specification entry: the refrigerant type and charge weight are set by the underhood A/C label for this car, not read for a printed spec in this build - no type or weight is printed here; match the label on this car exactly and never mix refrigerant types. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26559,26899,27116,27289,27554]);
+], [26559,26899,27116,27289,27554,27720]);
 RPF_REGISTER("g|2099", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

@@ -601,5 +601,15 @@ rows: [
 { brand: 'Honda', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> electrical connectors/housings in the generic form this part type assumes are matched off the removed connector by cavity count, keying and terminal type; no generic number applies - no number is printed here. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Electrical Connector / Housing - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connectors and housings are fitted throughout this car; a connector is ordered by the circuit and terminal form on the car, not by a single catalog number - a connector fault is proven by pin-fit and continuity testing, and every reassembled connection gets dielectric grease to prevent corrosion. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25973,26624,26793,27062,27298,27508]);
+], [25973,26624,26793,27062,27298,27508,27729]);

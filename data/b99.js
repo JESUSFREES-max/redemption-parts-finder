@@ -897,5 +897,15 @@ rows: [
 { brand: 'Honda', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether a separate EGR valve in the form this part type assumes is fitted on this engine, versus EGR control through valve timing, was not verified in this build - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'EGR Valve - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Kia', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether an external EGR valve in the form this part type assumes is fitted on this engine was not verified in this build - many engines of this family control EGR effect through valve timing rather than a separate valve; confirm the form on the car before ordering, and prove any EGR fault by flow testing first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26634,26820,27075,27280,27489]);
+], [26634,26820,27075,27280,27489,27711]);
