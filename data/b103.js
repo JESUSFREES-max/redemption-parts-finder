@@ -878,8 +878,18 @@ rows: [
 { brand: 'Honda', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a knock sensor IS fitted; its number was not verified in this build. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Knock Sensor - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a knock sensor IS fitted; its number was not verified in this build. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25907,26049,26310,26491,26703,26920,27137]);
+], [25907,26049,26310,26491,26703,26920,27137,27354]);
 RPF_REGISTER("g|1977", [
 {
 partId: 'timing-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -940,5 +950,15 @@ rows: [
 { brand: 'Honda', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the timing cover on this engine seals with liquid gasket plus discrete seals/O-rings rather than one cut gasket in the form this part type assumes; the exact seal set was not verified in this build - confirm the form on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Timing Cover Gasket - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the timing cover on this engine seals with liquid gasket plus discrete seals/O-rings rather than one cut gasket in the form this part type assumes; the exact seal set was not verified in this build - confirm the form on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25910,26344,26541,26705,26922,27139]);
+], [25910,26344,26541,26705,26922,27139,27356]);
