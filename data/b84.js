@@ -1072,8 +1072,18 @@ rows: [
 { brand: 'Kia', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a coolant reservoir (surge tank) IS fitted; its number was not verified in this build - a reservoir is condemned on cracking/leak evidence. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Coolant Reservoir - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir IS fitted; its number was not verified in this build - a reservoir is replaced on proven cracking or a failed cap seal, and level loss is leak-proven first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25868,26066,26313,26497,26738,26967,27184,27401,27618]);
+], [25868,26066,26313,26497,26738,26967,27184,27401,27618,27832]);
 RPF_REGISTER("g|2085", [
 {
 partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1144,5 +1154,15 @@ rows: [
 { brand: 'Kia', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted behind the crank pulley; its number was not verified in this build - a front-seal leak is proven by cleaning and dye/re-inspection before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Crankshaft Front Seal - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted; its number was not verified in this build - a front seal is replaced with the timing cover work counted, and the leak is proven to be the seal and not the cover or pan first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26355,26607,26721,26938,27155,27372,27589]);
+], [26355,26607,26721,26938,27155,27372,27589,27803]);

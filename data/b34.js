@@ -1450,8 +1450,18 @@ rows: [
 { brand: 'Kia', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the water pump mounting seal form on this engine (cut gasket versus O-ring/liquid seal) was not verified to a Kia number in this build - confirm the form on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Water Pump Mounting Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> water pump mounting sealing IS fitted; whether it is a formed gasket, O-ring, or sealant, and any number, were not verified in this build - confirm the sealing form before ordering, and count it with any water pump replacement. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26002,26575,26757,26974,27191,27499,27625]);
+], [26002,26575,26757,26974,27191,27499,27625,27839]);
 RPF_REGISTER("g|2054", [
 {
 partId: 'canister-close-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1532,5 +1542,15 @@ rows: [
 { brand: 'Kia', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a canister close/vent valve IS fitted; its number was not verified in this build - vent faults are proven by smoke/command testing before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Canister Close Valve - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close valve IS fitted; its number was not verified in this build - its function is proven by actuation and leak testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26080,26349,26549,26714,26931,27148,27365,27582]);
+], [26080,26349,26549,26714,26931,27148,27365,27582,27796]);

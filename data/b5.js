@@ -1024,8 +1024,18 @@ rows: [
 { brand: 'Kia', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant pipes/tubes ARE fitted on this engine; their numbers by position were not verified in this build - a pipe is ordered by position and matched off the removed pipe. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Coolant Pipe - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant pipes ARE fitted on this engine; their numbers and routing were not verified in this build - a pipe leak is pressure-proven and the pipe identified by position before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25998,26110,26379,26571,26741,26970,27187,27495,27621]);
+], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835]);
 RPF_REGISTER("g|2123", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

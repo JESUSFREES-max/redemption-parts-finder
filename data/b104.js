@@ -819,5 +819,15 @@ rows: [
 { brand: 'Kia', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the coolant outlet/flange form on this engine was not verified to a Kia number in this build - confirm the exact housing form on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Coolant Flange - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant outlet/flange parts ARE fitted on this engine; their numbers and material were not verified in this build - a metal upgrade is preferred over plastic where a verified metal version exists, and the leak is proven to be the flange and not its seal or hose first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25996,26108,26377,26569,26739,26968,27185,27402,27619]);
+], [25996,26108,26377,26569,26739,26968,27185,27402,27619,27833]);

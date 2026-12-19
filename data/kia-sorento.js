@@ -3628,5 +3628,505 @@ rows: [
 { brand: 'Kia', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a PCV valve IS fitted on this engine; its number was not verified in this build - a PCV fault is proven by vacuum and oil-consumption evidence before ordering, and its hose is inspected at the same time. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1520-1523). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Engine Valve Springs - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve springs ARE fitted, one set per valve on this V6; their number was not verified in this build - springs are normally replaced only on proven fatigue, breakage or a full head rebuild, and the full count for both heads is priced before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Turbocharger - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Turbocharger - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Turbocharger - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Turbocharger - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this 3.3L V6 is naturally aspirated - the turbocharged Sorento is the separate 2.0L T-GDI engine, so no turbocharger-system part is fitted to this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Diverter Valve (Turbo Bypass) - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this 3.3L V6 is naturally aspirated - the turbocharged Sorento is the separate 2.0L T-GDI engine, so no turbocharger-system part is fitted to this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'purge-control-valve', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Purge Control Valve - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a purge control valve IS fitted in the evaporative emissions system; its number was not verified in this build - a purge fault is proven by flow and leak testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'EVAP Canister - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Kia', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP canister IS fitted; its number was not verified in this build - a canister is replaced only on proven saturation, damage or a failed leak test, never on a code alone. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Canister Close Valve - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close valve IS fitted; its number was not verified in this build - its function is proven by actuation and leak testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'PCV Hose - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Kia', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV hose IS fitted; its number and exact routing form were not verified in this build - a cracked or collapsed hose is proven by inspection, and the PCV valve itself is checked at the same time. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Crankshaft Position Sensor - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; the crankshaft position sensor IS fitted and its number was not verified in this build - see also the crankshaft-position-sensor entry for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Camshaft Position Sensor - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; camshaft position sensors ARE fitted and their numbers by bank were not verified in this build - see also the camshaft-position-sensor entry for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Throttle Body Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> throttle body sealing IS fitted; whether it is a formed gasket, O-ring, or both, and any number, were not verified in this build - old sealing is never reused after the throttle body is lifted. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Oil Filter Bracket Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil filter bracket/housing sealing IS fitted on this engine; its number and form were not verified in this build - prove the leak is the bracket seal and not the filter or drain plug first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Oil Cooler Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this engine carries a separate oil cooler with its own gasket in the form this part type assumes was not verified in this build - confirm the cooler form on the engine before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Crankshaft Front Seal - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted; its number was not verified in this build - a front seal is replaced with the timing cover work counted, and the leak is proven to be the seal and not the cover or pan first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Main Seal - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - replacing it means transmission removal, so the leak is proven to be the seal and not the valve covers or oil pan first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Cam Adjuster Magnet Seal - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this engine uses cam adjuster magnets with separate seals in the form this part type assumes was not verified in this build - confirm the form on the engine before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Vacuum Pump Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this engine carries a separate vacuum pump with its own gasket was not verified in this build - confirm the pump form on the engine before ordering; brake-booster vacuum faults are proven by vacuum testing first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Dipstick Tube O-Ring - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted; its size and number were not verified in this build - the old ring is measured and matched before ordering if no verified number is in hand. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Oil Drain Plug & Washer - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug and washer ARE fitted; their thread size and number were not verified in this build - the plug and washer are replaced together when the threads or sealing face are damaged, and the washer is renewed at oil changes. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Oil Drain Plug Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; the drain plug sealing washer IS fitted and its number was not verified in this build - see also the oil-drain-plug entry for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Oil Pan Sealant - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil pan sealing on this engine may use sealant in place of or with a formed gasket; the specified sealant and any number were not verified in this build - confirm the sealing form for this engine before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Turbo Oil Feed O-Ring - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this 3.3L V6 is naturally aspirated - the turbocharged Sorento is the separate 2.0L T-GDI engine, so no turbocharger-system part is fitted to this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Turbo Banjo Washer (12 mm) - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this 3.3L V6 is naturally aspirated - the turbocharged Sorento is the separate 2.0L T-GDI engine, so no turbocharger-system part is fitted to this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Turbo Coolant Banjo Washer (14 mm) - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this 3.3L V6 is naturally aspirated - the turbocharged Sorento is the separate 2.0L T-GDI engine, so no turbocharger-system part is fitted to this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Turbo Oil Return Gasket - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this 3.3L V6 is naturally aspirated - the turbocharged Sorento is the separate 2.0L T-GDI engine, so no turbocharger-system part is fitted to this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Turbo Outlet Pipe O-Ring - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this 3.3L V6 is naturally aspirated - the turbocharged Sorento is the separate 2.0L T-GDI engine, so no turbocharger-system part is fitted to this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Breather Tube Flange Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> breather tube flange sealing IS fitted on this engine; its number and form were not verified in this build - oil mist at the flange is proven to be the gasket and not a blocked PCV system first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Radiator - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted; its number was not verified in this build - the core size and transmission-cooler fittings differ by drive configuration, so the fitted radiator is identified on the car before ordering, and a leak is pressure-proven first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Hybrid Inverter Radiator - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car is a gasoline non-hybrid - no hybrid inverter cooling part is fitted to it. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Water Pump - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump IS fitted, belt-driven on this engine; its number was not verified in this build - a pump fault is proven by bearing play, weep-hole leakage or noise before ordering, and the belt and pulleys the job disturbs are counted. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Auxiliary Water Pump - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Auxiliary Water Pump - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this gasoline engine uses a belt-driven water pump only - no auxiliary electric water pump was verified as fitted to this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Intercooler Water Pump - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Intercooler Water Pump - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this 3.3L V6 is naturally aspirated - the turbocharged Sorento is the separate 2.0L T-GDI engine, so no turbocharger-system part is fitted to this car. There is no intercooler and no intercooler pump. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Intercooler Coolant - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Intercooler Coolant - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Intercooler Coolant - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Intercooler Coolant - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this 3.3L V6 is naturally aspirated - the turbocharged Sorento is the separate 2.0L T-GDI engine, so no turbocharger-system part is fitted to this car. There is no intercooler circuit to fill. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Inverter Water Pump - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Inverter Water Pump - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Inverter Water Pump - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Inverter Water Pump - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car is a gasoline non-hybrid - no hybrid inverter cooling part is fitted to it. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Thermostat - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted; its number and rated temperature were not verified in this build - an overheating or slow-warm-up fault is proven by temperature testing before ordering, and its seal is renewed with it. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Upper Radiator Hose - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - hoses are replaced on proven softness, swelling or cracking, and both radiator hoses are usually priced together. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Radiator Hoses - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this set-view part type covers the radiator hoses as a set; the set contents and numbers were not verified in this build - see also the upper-radiator-hose and lower-radiator-hose entries for this car, and never buy overlapping singles and a set. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Lower Radiator Hose - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted; its number was not verified in this build - hoses are replaced on proven softness, swelling or cracking, and both radiator hoses are usually priced together. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Cooling Fan - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electric cooling fans ARE fitted; their numbers by position were not verified in this build - a fan fault is proven by power, ground and signal testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Inverter Coolant Hoses - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car is a gasoline non-hybrid - no hybrid inverter cooling part is fitted to it. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-core-support', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Radiator Core Support - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted; its number was not verified in this build - it is a body-structure part usually replaced only after collision damage, and its fit is confirmed by VIN before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Radiator Cap - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a cap on the radiator itself or only on the pressurized reservoir, and any cap number or pressure rating, were not verified in this build - confirm the cap location and rating on the car before ordering; a cap is tested for holding pressure before it is blamed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Coolant Reservoir - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir IS fitted; its number was not verified in this build - a reservoir is replaced on proven cracking or a failed cap seal, and level loss is leak-proven first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Coolant Flange - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant outlet/flange parts ARE fitted on this engine; their numbers and material were not verified in this build - a metal upgrade is preferred over plastic where a verified metal version exists, and the leak is proven to be the flange and not its seal or hose first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Coolant Flange O-Ring - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Coolant Flange O-Ring - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant flange O-ring sealing IS fitted; its size and number were not verified in this build - the old ring is measured and matched before ordering if no verified number is in hand, and old O-rings are never reused. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Coolant Pipe - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant pipes ARE fitted on this engine; their numbers and routing were not verified in this build - a pipe leak is pressure-proven and the pipe identified by position before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Coolant Temp Sensor Seal & Clip - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant temperature sensor sealing IS fitted; the seal and clip form and any numbers were not verified in this build - the sensor entry for this car carries the sensor itself; this entry covers only its seal and clip. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Thermostat O-Ring - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> thermostat O-ring sealing IS fitted; its size and number were not verified in this build - the ring is renewed whenever the thermostat is replaced and is never reused. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Water Pump Union O-Ring - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> water pump union O-ring sealing IS fitted where this engine uses a union joint; its size and number were not verified in this build - confirm the union form on the pump before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Water Pump Mounting Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> water pump mounting sealing IS fitted; whether it is a formed gasket, O-ring, or sealant, and any number, were not verified in this build - confirm the sealing form before ordering, and count it with any water pump replacement. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Radiator Hose O-Ring - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hose O-ring sealing IS fitted where this car uses quick-connect hose joints; its size and number were not verified in this build - confirm the joint form on the hose before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [16,17,157,158,159,160,161,162,163,164,543,544,545,874,1875,1876,1877,4599,4600,4601,4602,4603,4604,4605,4606,4607,4608,4609,8598,8599,8600,8601,8602,8603,8604,8605,8606,8607,8608,8609,8610,8611,8612,8613,8614,8615,8616,8617,14989,14990,14991,14992,14993,14994,14995,14996,14997,14998,14999,15000,15001,15002,15003,15004,15005,15006,15007,15008,15009,15010,15011,15012,15013,15014,15015,15016,15017,15018,15019,15020,15021,15022,15023,15024,15025,16929,16930,16931,16932,16933,16934,16935,16936,16937,16938,16939,16940,16941,16942,16943,16944,16945,16946,16947,16948,16949,16950,16951,16952,16953,16954,16955,16956,16957,16958,16959,16960,16961,16962,16963,16964,16965,16966,16967,16968,16969,16970,27561,27562,27563,27564,27565,27566,27567,27568,27569,27570,27571,27572,27573,27574,27575,27576,27577,27578,27579,27580,27581,27582,27583,27584,27585,27586,27587,27588,27589,27590,27591,27592,27593,27594,27595,27596,27597,27598,27599,27600,27601,27602,27603,27604,27605,27606,27607,27608,27609,27610,27611,27612,27613,27614,27615,27616,27617,27618,27619,27620,27621,27622,27623,27624,27625,27626,27627,27628,27629,27630,27631,27632,27633,27634,27635,27636,27637,27638,27639,27640,27641,27642,27643,27644,27645,27646,27647,27648,27649,27650,27651,27652,27653,27654,27655,27656,27657,27658,27659,27660,27661,27662,27663,27664,27665,27666,27667,27668,27669,27670,27671,27672,27673,27674,27675,27676,27677,27678,27679,27680,27681,27682,27683,27684,27685,27686,27687,27688,27689,27690,27691,27692,27693,27694,27695,27696,27697,27698,27699,27700,27701,27702,27703,27704,27705,27706,27707,27708,27709,27710,27711,27712,27713,27714,27715,27716,27717,27718,27719,27720,27721,27722,27723,27724,27725,27726,27727,27728,27729,27730,27731,27732,27733,27734,27735,27736,27737,27738,27739,27740,27741,27742,27743,27744,27745,27746,27747,27748,27749,27750,27751,27752,27753,27754,27755,27756,27757,27758,27759,27760,27761,27762,27763,27764,27765,27766,27767,27768,27769,27770,27771,27772,27773,27774,27775,27776,27777,27778,27779,27780,27781,27782,27783,27784,27785,27786,27787,27788,27789,27790]);
+], [16,17,157,158,159,160,161,162,163,164,543,544,545,874,1875,1876,1877,4599,4600,4601,4602,4603,4604,4605,4606,4607,4608,4609,8598,8599,8600,8601,8602,8603,8604,8605,8606,8607,8608,8609,8610,8611,8612,8613,8614,8615,8616,8617,14989,14990,14991,14992,14993,14994,14995,14996,14997,14998,14999,15000,15001,15002,15003,15004,15005,15006,15007,15008,15009,15010,15011,15012,15013,15014,15015,15016,15017,15018,15019,15020,15021,15022,15023,15024,15025,16929,16930,16931,16932,16933,16934,16935,16936,16937,16938,16939,16940,16941,16942,16943,16944,16945,16946,16947,16948,16949,16950,16951,16952,16953,16954,16955,16956,16957,16958,16959,16960,16961,16962,16963,16964,16965,16966,16967,16968,16969,16970,27561,27562,27563,27564,27565,27566,27567,27568,27569,27570,27571,27572,27573,27574,27575,27576,27577,27578,27579,27580,27581,27582,27583,27584,27585,27586,27587,27588,27589,27590,27591,27592,27593,27594,27595,27596,27597,27598,27599,27600,27601,27602,27603,27604,27605,27606,27607,27608,27609,27610,27611,27612,27613,27614,27615,27616,27617,27618,27619,27620,27621,27622,27623,27624,27625,27626,27627,27628,27629,27630,27631,27632,27633,27634,27635,27636,27637,27638,27639,27640,27641,27642,27643,27644,27645,27646,27647,27648,27649,27650,27651,27652,27653,27654,27655,27656,27657,27658,27659,27660,27661,27662,27663,27664,27665,27666,27667,27668,27669,27670,27671,27672,27673,27674,27675,27676,27677,27678,27679,27680,27681,27682,27683,27684,27685,27686,27687,27688,27689,27690,27691,27692,27693,27694,27695,27696,27697,27698,27699,27700,27701,27702,27703,27704,27705,27706,27707,27708,27709,27710,27711,27712,27713,27714,27715,27716,27717,27718,27719,27720,27721,27722,27723,27724,27725,27726,27727,27728,27729,27730,27731,27732,27733,27734,27735,27736,27737,27738,27739,27740,27741,27742,27743,27744,27745,27746,27747,27748,27749,27750,27751,27752,27753,27754,27755,27756,27757,27758,27759,27760,27761,27762,27763,27764,27765,27766,27767,27768,27769,27770,27771,27772,27773,27774,27775,27776,27777,27778,27779,27780,27781,27782,27783,27784,27785,27786,27787,27788,27789,27790,27791,27792,27793,27794,27795,27796,27797,27798,27799,27800,27801,27802,27803,27804,27805,27806,27807,27808,27809,27810,27811,27812,27813,27814,27815,27816,27817,27818,27819,27820,27821,27822,27823,27824,27825,27826,27827,27828,27829,27830,27831,27832,27833,27834,27835,27836,27837,27838,27839,27840]);

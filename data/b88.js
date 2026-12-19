@@ -1469,8 +1469,18 @@ rows: [
 { brand: 'Kia', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a water pump IS fitted (engine-driven); its number was not verified in this build - pump condition is judged by bearing/leak/impeller evidence during cooling diagnosis. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Water Pump - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump IS fitted, belt-driven on this engine; its number was not verified in this build - a pump fault is proven by bearing play, weep-hole leakage or noise before ordering, and the belt and pulleys the job disturbs are counted. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20681,21358,25851,26060,26563,26725,26954,27171,27388,27605]);
+], [20681,21358,25851,26060,26563,26725,26954,27171,27388,27605,27819]);
 RPF_REGISTER("g|1740", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,

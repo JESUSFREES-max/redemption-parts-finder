@@ -331,5 +331,15 @@ rows: [
 { brand: 'Kia', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the radiator hose set view of the upper and lower hoses covered separately in this category - do not buy the same hoses twice under two names; price the pair the job actually needs. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Radiator Hoses - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this set-view part type covers the radiator hoses as a set; the set contents and numbers were not verified in this build - see also the upper-radiator-hose and lower-radiator-hose entries for this car, and never buy overlapping singles and a set. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25994,26105,26316,26566,26732,26961,27178,27395,27612]);
+], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826]);
