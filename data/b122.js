@@ -741,5 +741,15 @@ rows: [
 { brand: 'Honda', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake calipers ARE fitted front and rear; their numbers by position/side were not verified in this build - a caliper is condemned on leak, seized piston/slide or uneven-pad-wear evidence and ordered by position and side. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Brake Caliper - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted; their numbers by corner were not verified in this build - a caliper is condemned on leak, seizure or uneven-wear evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25883,26114,26323,26504,26765,27050,27267]);
+], [25883,26114,26323,26504,26765,27050,27267,27476]);

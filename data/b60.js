@@ -941,5 +941,15 @@ rows: [
 { brand: 'Honda', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a brake master cylinder IS fitted; its number was not verified in this build - a master cylinder is condemned only on proven internal bypass (sinking pedal with no external leak) after booster and ABS causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Brake Master Cylinder - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted; its number was not verified in this build - condemned only after hydraulic testing proves internal bypass, never on pedal feel alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25885,26116,26324,26506,26767,27052,27269]);
+], [25885,26116,26324,26506,26767,27052,27269,27478]);

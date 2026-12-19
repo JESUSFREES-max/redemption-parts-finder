@@ -772,5 +772,15 @@ rows: [
 { brand: 'Honda', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> direct fuel injectors ARE fitted (one per cylinder, gasoline direct injection); their number was not verified in this build - an injector is condemned on proven flow/electrical fault evidence for that cylinder, and seals are renewed whenever an injector is removed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Injector - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted (direct injection on the K24W1); their numbers were not verified in this build - an injector is condemned on balance/flow/leak testing, and seals are renewed on removal. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26158,26404,26515,26802,27034,27251]);
+], [26158,26404,26515,26802,27034,27251,27460]);

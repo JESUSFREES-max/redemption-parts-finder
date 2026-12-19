@@ -940,9 +940,19 @@ rows: [
 { brand: 'Honda', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sway bar bushings ARE fitted; their numbers/sizes by position were not verified in this build - bushings are matched by bar diameter measured on the car, never guessed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Sway Bar Bushing - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar bushings ARE fitted; their numbers/sizes were not verified in this build - matched by bar diameter and position, never guessed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25881,26134,26393,26587,26778,27022,27239]);
-RPF_REGISTER("g|2085", [
+], [25881,26134,26393,26587,26778,27022,27239,27448]);
+RPF_REGISTER("g|2088", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Fluid - 2016 Honda CR-V 2.4L K24W9 (HELD)',

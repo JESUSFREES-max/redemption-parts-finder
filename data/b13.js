@@ -464,9 +464,19 @@ rows: [
 { brand: 'Honda', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> catalytic converter(s) ARE fitted; their number/form was not verified in this build - a converter is condemned only on proven restriction/efficiency failure after sensor, misfire and exhaust-leak causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Catalytic Converter - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a catalytic converter IS fitted; its number was not verified in this build - a converter is condemned only after efficiency testing rules out sensor, misfire and exhaust-leak causes first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26169,26415,26520,26813,27068,27273]);
-RPF_REGISTER("g|2097", [
+], [26169,26415,26520,26813,27068,27273,27482]);
+RPF_REGISTER("g|2100", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rack & Pinion Steering Gear - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -506,9 +516,19 @@ rows: [
 { brand: 'Honda', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electric rack & pinion steering gear IS fitted; its number was not verified in this build - a rack is condemned only on proven play or assist-fault evidence after tie rods and alignment causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rack & Pinion Steering Gear - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rack and pinion steering gear IS fitted (electric assist); its number was not verified in this build - a rack is condemned only after tie-rod, alignment and assist-system diagnosis proves it. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26618,26786,27030,27247]);
-RPF_REGISTER("g|2099", [
+], [26618,26786,27030,27247,27456]);
+RPF_REGISTER("g|2102", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuses & Relays - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

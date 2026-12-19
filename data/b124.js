@@ -726,7 +726,7 @@ rows: [
 companion: '<b>Held honestly:</b> a tire mobility kit (compressor/sealant) in the form this part type assumes is supplied only on cars without a spare; whether this car carries one was not verified in this build - check the trunk well first; sealant has an expiry date, so check the date on any kit found. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26038,26909,27126,27339]);
-RPF_REGISTER("g|2098", [
+RPF_REGISTER("g|2101", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Cables - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

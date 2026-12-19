@@ -549,5 +549,15 @@ rows: [
 { brand: 'Honda', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel tank IS fitted; its number/capacity was not verified in this build - no capacity is printed here; a tank is replaced on damage/leak evidence only and matched by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Tank - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted; its number was not verified in this build - a tank is a collision/corrosion-repair part, ordered by VIN after inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26163,26409,26597,26807,27039,27256]);
+], [26163,26409,26597,26807,27039,27256,27465]);

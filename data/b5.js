@@ -996,7 +996,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant pipes/passages ARE fitted on this engine; their numbers were not verified in this build - a pipe is condemned on corrosion/leak evidence at its O-ring joints. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25998,26110,26379,26571,26741,26970,27187]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2120", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1026,5 +1026,15 @@ rows: [
 { brand: 'Honda', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front brake pads ARE fitted; their number/shape was not verified in this build - pads are condemned on measured remaining thickness and ordered by exact shape; measure before ordering, never by year alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Front Brake Pads - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted; their number/shape was not verified in this build - pads are matched by VIN and the caliper fitted, condemned on measured thickness, never on mileage alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26760,27045,27262]);
+], [26760,27045,27262,27471]);

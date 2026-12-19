@@ -933,7 +933,7 @@ rows: [
 companion: '<b>Held honestly:</b> an alternator IS fitted; its number and output rating were not verified in this build, so no amp rating is printed - an alternator is condemned only on proven charging-output failure after battery, cable and belt causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26143,26294,26787,27056,27292]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2117", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

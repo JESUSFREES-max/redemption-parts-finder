@@ -966,5 +966,38 @@ rows: [
 { brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the rear-position listing overlapping the shock absorber entry in batch 1466; no separate number is printed here, so the same unit is not double-bought under two names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Shock Absorber - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the rear-specific listing for the shock absorbers covered by the shock absorber entry in the previous batch - do not buy the same unit twice under two names; see that entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25919,26139,26328,26592,26783,27027,27244]);
+], [25919,26139,26328,26592,26783,27027,27244,27453]);
+RPF_REGISTER("g|2086", [
+// Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
+{
+partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Exhaust Pipe - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Exhaust Pipe - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust pipe system IS fitted - in Honda terminology the exhaust runs from the close-coupled catalytic converter mounted directly to the front of the cylinder head (Honda Newsroom 2015 CR-V Powertrain), through the underfloor second converter, resonator and rear muffler/silencer (the muffler itself is covered under muffler, batch 1384). Pipe sections split by position and by FWD vs AWD routing, aftermarket interchange lists mix the 2012-2014 port-injection cars with the 2015-2016 DI cars, and no Honda dealer catalog page confirming one pipe number for the 2016 car was read in this build - confirm section, drivetrain and VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Exhaust Pipe - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Exhaust Pipe - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust pipes ARE fitted; their numbers by section were not verified in this build - matched by section and VIN after inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26421,27488]);

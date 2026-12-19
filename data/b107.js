@@ -557,8 +557,18 @@ rows: [
 { brand: 'Honda', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted; its number was not verified in this build - a MAF fault is proven by live-data comparison before ordering; see also the engine-section MAF listing - do not buy the same sensor twice under two names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Mass Air Flow (MAF) Sensor - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car meters air with a MAF sensor in the form this part type assumes, versus a speed-density arrangement, was not verified in this build - confirm the sensor fitted on the car before ordering, and never condemn a sensor without signal testing. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26006,26595,26805,27037,27254]);
+], [26006,26595,26805,27037,27254,27463]);
 RPF_REGISTER("g|2063", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

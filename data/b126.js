@@ -688,8 +688,18 @@ rows: [
 { brand: 'Honda', part: 'Front Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front brake rotors ARE fitted; their number/dimensions were not verified in this build - a rotor is condemned on measured thickness/runout or damage evidence, never on appearance alone; rotors service by axle pair. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-rotors', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Front Brake Rotors - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Brake Rotors - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake rotors ARE fitted; their numbers/dimensions were not verified in this build - matched by VIN, condemned on measured thickness/runout, never resurfaced below minimum. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25847,26112,26321,26763,27048,27265]);
+], [25847,26112,26321,26763,27048,27265,27474]);
 RPF_REGISTER("g|2043", [
 {
 partId: 'wheel-rim', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

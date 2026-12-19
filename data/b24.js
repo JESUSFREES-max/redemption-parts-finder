@@ -866,7 +866,7 @@ rows: [
 companion: '<b>Held honestly:</b> an inner tie rod (rack end) IS fitted, left and right — this car steers through a rack-and-pinion steering gear box, which the MD service manual\'s front tightening-torque list covers directly ("Steering gear box to sub frame" 58.8 ~ 78.8 Nm, 43.4 ~ 57.9 lb-ft, alongside the "Tie rod end castle nut"), and the inner tie rod is the rod that runs from that rack, under the steering bellows, out to the outer tie rod end; a secondary repair video read in this build shows that inner rod, its jam nut and its bellows on a 2013 Elantra specifically. But the manual pages read in this build do not name the inner tie rod as its own line item and print no part number for it. A secondary aftermarket catalog offered a rack-end number for the MD, but secondary numbers alone do not settle an OE number and it is not printed here. This entry is the INNER tie rod; the outer end at the knuckle is covered separately under tie-rod-end in this same batch — two different parts, not duplicates. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and front/rear tightening torques, read in full in this build) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25918,26132]);
-RPF_REGISTER("g|2112", [
+RPF_REGISTER("g|2115", [
 {
 partId: 'spare-tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Spare Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -908,7 +908,7 @@ rows: [
 companion: '<b>Held honestly:</b> a spare tire in the form fitted to this car (temporary spare by trim) IS carried; its size was not verified in this build, so no size is printed - match the size marked on the spare in the trunk well. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26669,26907,27124,27337]);
-RPF_REGISTER("g|2121", [
+RPF_REGISTER("g|2124", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Headlight Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',

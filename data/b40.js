@@ -906,8 +906,18 @@ rows: [
 { brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted; its number was not verified in this build - a booster fault is proven by pedal/hiss/vacuum-hold tests and by ruling out the check valve and vacuum supply first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Brake Booster - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - condemned only after vacuum/hold testing proves it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25886,26117,26387,26507,26768,27053,27270]);
+], [25886,26117,26387,26507,26768,27053,27270,27479]);
 RPF_REGISTER("g|2023", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -938,8 +948,18 @@ rows: [
 { brand: 'Honda', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted on this direct-injected engine (cam-driven, feeding the direct injectors); its number was not verified in this build - a pump fault is proven by rail-pressure testing (commanded vs actual) before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'High-Pressure Fuel Pump - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Honda', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted - the K24W1 is direct-injected; its number was not verified in this build - condemned only after low-pressure supply, control and pressure testing prove it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26007,26410,27257]);
+], [26007,26410,27257,27466]);
 RPF_REGISTER("g|2069", [
 {
 partId: 'injector-seal-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1000,5 +1020,15 @@ rows: [
 { brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel injector seals ARE fitted and are renewed whenever an injector is removed; their number/kit form was not verified in this build - never reuse a disturbed direct-injector seal. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Injector Seal Kit - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> injector seals ARE required whenever a direct injector is removed; the seal kit number was not verified in this build - never reuse direct-injector seals. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26166,26412,26600,26810,27042,27259]);
+], [26166,26412,26600,26810,27042,27259,27468]);

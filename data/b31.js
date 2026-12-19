@@ -864,5 +864,15 @@ rows: [
 { brand: 'Honda', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a downstream oxygen sensor IS fitted behind the catalyst for catalyst monitoring; its number was not verified in this build - a fault is proven by live-data comparison against the upstream sensor and catalyst behaviour first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Oxygen Sensor - Downstream - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oxygen Sensor - Downstream - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a downstream (post-cat) oxygen sensor IS fitted; its number was not verified in this build - it differs from the upstream sensor; proven by signal/heater testing before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26172,26418,26816,27071,27276]);
+], [26172,26418,26816,27071,27276,27485]);

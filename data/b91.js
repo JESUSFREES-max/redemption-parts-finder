@@ -970,8 +970,18 @@ rows: [
 { brand: 'Honda', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a high-pressure fuel pump mounting seal IS fitted; its number was not verified in this build - the seal is renewed whenever the pump is removed; match it off the removed seal. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'HPFP Mounting Seal - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mounting seal for the high-pressure fuel pump IS fitted; its number was not verified in this build - renewed whenever the pump is removed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26009,27260]);
+], [26009,27260,27469]);
 RPF_REGISTER("g|2044", [
 {
 partId: 'spare-tire-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

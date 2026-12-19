@@ -4649,5 +4649,505 @@ rows: [
 { brand: 'Honda', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> control arms ARE fitted (front lower, and rear links); their numbers by position were not verified in this build - an arm is ordered by position/side and VIN, condemned on bushing/ball-joint evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Ball Joint - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ball joints ARE fitted; their numbers by position were not verified in this build - a joint is condemned on play measurement, ordered by position/side and VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Tie Rod End - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted (left and right differ); their numbers by side were not verified in this build - condemned on play evidence, alignment required after replacement. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Inner Tie Rod - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Inner Tie Rod - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inner tie rods ARE fitted; their numbers by side were not verified in this build - condemned on play evidence under the boot, alignment required after replacement. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Sway Bar Link - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar links ARE fitted front and rear; their numbers by end were not verified in this build - condemned on play/clunk evidence over bumps. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Sway Bar Bushing - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar bushings ARE fitted; their numbers/sizes were not verified in this build - matched by bar diameter and position, never guessed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Wheel Bearing & Hub Assembly - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel bearing/hub assemblies ARE fitted; their numbers by corner were not verified in this build - condemned on noise/play evidence proven by road test and lift check. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Strut / Shock Mount - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Strut / Shock Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> strut/shock mounts ARE fitted; their numbers by position were not verified in this build - condemned on noise, cracking or bearing roughness evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Front Control Arm - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the front-specific listing for the control arms covered by the control arm entry in the previous batch - do not buy the same arm twice under two names; see that entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Front Suspension Strut - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the front-specific listing for the strut assemblies covered by the strut assembly entry in the previous batch - do not buy the same strut twice under two names; see that entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Shock Absorber - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the rear-specific listing for the shock absorbers covered by the shock absorber entry in the previous batch - do not buy the same unit twice under two names; see that entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Shock Mount - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - condemned on noise/deterioration evidence, renewed with the rear shocks where the design requires. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Power Steering Pump - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Power Steering Pump - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Power Steering Pump - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Power Steering Pump - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car uses electric power steering - there is no hydraulic power steering pump to buy; see the power steering fluid entry, also NOT EQUIPPED. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'steering-rack', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rack & Pinion Steering Gear - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rack and pinion steering gear IS fitted (electric assist); its number was not verified in this build - a rack is condemned only after tie-rod, alignment and assist-system diagnosis proves it. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the fuel-system collective entry - the specific fuel parts for this car are covered by their own entries in this category below; do not buy a collective listing in place of the proven specific part. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Pump - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pump IS fitted (in-tank); its number was not verified in this build - a pump is condemned only after pressure/volume testing and power/ground checks prove it, never on a code alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Filter - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filter arrangement IS fitted; its form/number was not verified in this build - confirm whether the filter is a service item or part of the pump module on this car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Injector - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted (direct injection on the K24W1); their numbers were not verified in this build - an injector is condemned on balance/flow/leak testing, and seals are renewed on removal. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Pressure Regulator - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pressure regulation arrangement IS fitted; whether it is a separate service part in the form this part type assumes, versus control through the pump/HPFP system, was not verified in this build - confirm the hardware form before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Throttle Body - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted; its number was not verified in this build - condemned only after cleaning, relearn and circuit testing prove it. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Mass Air Flow (MAF) Sensor - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car meters air with a MAF sensor in the form this part type assumes, versus a speed-density arrangement, was not verified in this build - confirm the sensor fitted on the car before ordering, and never condemn a sensor without signal testing. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Level Sending Unit - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted (with the in-tank module arrangement); its number/form was not verified in this build - a sender fault is proven by resistance/level testing before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Tank - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted; its number was not verified in this build - a tank is a collision/corrosion-repair part, ordered by VIN after inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'High-Pressure Fuel Pump - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Honda', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted - the K24W1 is direct-injected; its number was not verified in this build - condemned only after low-pressure supply, control and pressure testing prove it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'HPFP Cam Follower - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Honda', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam follower/tappet arrangement drives the high-pressure fuel pump on this direct-injected engine; its number/form was not verified in this build - inspect for wear whenever the HPFP is removed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Injector Seal Kit - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> injector seals ARE required whenever a direct injector is removed; the seal kit number was not verified in this build - never reuse direct-injector seals. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'HPFP Mounting Seal - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mounting seal for the high-pressure fuel pump IS fitted; its number was not verified in this build - renewed whenever the pump is removed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Pump Flange Seal - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pump module flange seal IS fitted; its number was not verified in this build - renewed whenever the module is removed, and the tank area is checked for leaks after. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Front Brake Pads - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted; their number/shape was not verified in this build - pads are matched by VIN and the caliper fitted, condemned on measured thickness, never on mileage alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Brake Pads - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake pads ARE fitted; their number/shape was not verified in this build - matched by VIN, condemned on measured thickness. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Brake Shoes - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Brake Shoes - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether rear brake shoes in the form this part type assumes are fitted, versus rear disc pads (covered above), was not verified in this build - confirm the rear brake form on the car before ordering; do not buy shoes for a rear-disc car. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-rotors', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Front Brake Rotors - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Brake Rotors - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake rotors ARE fitted; their numbers/dimensions were not verified in this build - matched by VIN, condemned on measured thickness/runout, never resurfaced below minimum. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Brake Rotors - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their numbers/dimensions were not verified in this build - matched by VIN, condemned on measured thickness/runout. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Brake Caliper - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted; their numbers by corner were not verified in this build - a caliper is condemned on leak, seizure or uneven-wear evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Brake Hose - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake hoses ARE fitted; their numbers by position were not verified in this build - a hose is condemned on cracking, swelling or restriction evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Brake Master Cylinder - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted; its number was not verified in this build - condemned only after hydraulic testing proves internal bypass, never on pedal feel alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Brake Booster - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - condemned only after vacuum/hold testing proves it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'ABS Wheel Speed Sensor - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted; their numbers by corner were not verified in this build - a sensor fault is proven by scan data and signal testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Electric Parking Brake Actuator - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether an electric parking brake actuator in the form this part type assumes is fitted on this model year, versus a conventional parking brake arrangement, was not verified in this build - confirm the parking brake form on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Catalytic Converter - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a catalytic converter IS fitted; its number was not verified in this build - a converter is condemned only after efficiency testing rules out sensor, misfire and exhaust-leak causes first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Oxygen Sensor - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oxygen Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oxygen Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oxygen Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; this is the collective listing - the upstream and downstream sensors are covered by their own entries below and differ, do not buy one sensor for both positions. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Oxygen Sensor - Upstream - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oxygen Sensor - Upstream - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oxygen Sensor - Upstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oxygen Sensor - Upstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upstream (pre-cat) oxygen/air-fuel sensor IS fitted; its number was not verified in this build - proven by signal/heater testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Oxygen Sensor - Downstream - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oxygen Sensor - Downstream - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a downstream (post-cat) oxygen sensor IS fitted; its number was not verified in this build - it differs from the upstream sensor; proven by signal/heater testing before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Muffler - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler IS fitted; its number was not verified in this build - condemned on rust-through/leak/noise evidence after inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Exhaust Manifold - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold IS fitted (integrated-head arrangement form to be confirmed on the car); its number/form was not verified in this build - condemned on crack/leak evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Exhaust Pipe - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Exhaust Pipe - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust pipes ARE fitted; their numbers by section were not verified in this build - matched by section and VIN after inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'EGR Valve - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Honda', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a separate EGR valve in the form this part type assumes is fitted on this engine, versus EGR control through valve timing, was not verified in this build - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Exhaust Manifold Gasket - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold gasket/sealing arrangement IS fitted; its number/form was not verified in this build - renewed whenever the manifold is removed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Turbo Outlet Gasket - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo Outlet Gasket - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo Outlet Gasket - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo Outlet Gasket - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbocharger on this naturally aspirated car - there is no turbo outlet gasket to buy; see the turbocharger entry, also NOT EQUIPPED. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-compressor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'A/C Compressor - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted; its number was not verified in this build - condemned only after pressure, clutch and circuit testing proves it. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'A/C Condenser - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - condemned on leak evidence proven by dye/electronic leak testing. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11,12,25,26,78,79,80,81,138,139,484,485,486,487,492,493,4278,4279,4280,4281,4282,4283,4284,4285,4286,4287,4288,4289,4290,7332,7333,7334,7335,7336,7337,7338,7339,7340,7341,7342,7343,7344,7345,7346,7347,7348,7349,7350,7670,7671,7672,7673,7674,7675,7676,7677,7678,7679,7680,7681,7682,7683,7684,7685,7686,7687,7688,7689,8248,8249,8250,8251,8252,8253,8254,8255,8256,8257,8258,13620,13621,13622,13623,13624,13625,13626,13627,13628,13629,13630,13631,13632,13633,13634,13635,13636,17773,17774,17775,17776,17777,17778,17779,17780,17781,17782,17783,17784,17785,17786,17787,17788,17789,17790,17791,17792,17793,17794,17795,17796,17797,17798,17799,17800,17801,17802,17803,17804,17805,17806,17807,17808,17809,17810,17811,17812,17813,17814,27127,27128,27129,27130,27131,27132,27133,27134,27135,27136,27137,27138,27139,27140,27141,27142,27143,27144,27145,27146,27147,27148,27149,27150,27151,27152,27153,27154,27155,27156,27157,27158,27159,27160,27161,27162,27163,27164,27165,27166,27167,27168,27169,27170,27171,27172,27173,27174,27175,27176,27177,27178,27179,27180,27181,27182,27183,27184,27185,27186,27187,27188,27189,27190,27191,27192,27193,27194,27195,27196,27197,27198,27199,27200,27201,27202,27203,27204,27205,27206,27207,27208,27209,27210,27211,27212,27213,27214,27215,27216,27217,27218,27219,27220,27221,27222,27223,27224,27225,27226,27227,27228,27229,27230,27231,27232,27233,27234,27235,27236,27237,27238,27239,27240,27241,27242,27243,27244,27245,27246,27247,27248,27249,27250,27251,27252,27253,27254,27255,27256,27257,27258,27259,27260,27261,27262,27263,27264,27265,27266,27267,27268,27269,27270,27271,27272,27273,27274,27275,27276,27277,27278,27279,27280,27281,27282,27283,27284,27285,27286,27287,27288,27289,27290,27291,27292,27293,27294,27295,27296,27297,27298,27299,27300,27301,27302,27303,27304,27305,27306,27307,27308,27309,27310,27311,27312,27313,27314,27315,27316,27317,27318,27319,27320,27321,27322,27323,27324,27325,27326,27327,27328,27329,27330,27331,27332,27333,27334,27335,27336,27337,27338,27339,27340,27341,27342,27343,27344,27345,27346,27347,27348,27349,27350,27351,27352,27353,27354,27355,27356,27357,27358,27359,27360,27361,27362,27363,27364,27365,27366,27367,27368,27369,27370,27371,27372,27373,27374,27375,27376,27377,27378,27379,27380,27381,27382,27383,27384,27385,27386,27387,27388,27389,27390,27391,27392,27393,27394,27395,27396,27397,27398,27399,27400,27401,27402,27403,27404,27405,27406,27407,27408,27409,27410,27411,27412,27413,27414,27415,27416,27417,27418,27419,27420,27421,27422,27423,27424,27425,27426,27427,27428,27429,27430,27431,27432,27433,27434,27435,27436,27437,27438,27439,27440,27441,27442,27443]);
+], [11,12,25,26,78,79,80,81,138,139,484,485,486,487,492,493,4278,4279,4280,4281,4282,4283,4284,4285,4286,4287,4288,4289,4290,7332,7333,7334,7335,7336,7337,7338,7339,7340,7341,7342,7343,7344,7345,7346,7347,7348,7349,7350,7670,7671,7672,7673,7674,7675,7676,7677,7678,7679,7680,7681,7682,7683,7684,7685,7686,7687,7688,7689,8248,8249,8250,8251,8252,8253,8254,8255,8256,8257,8258,13620,13621,13622,13623,13624,13625,13626,13627,13628,13629,13630,13631,13632,13633,13634,13635,13636,17773,17774,17775,17776,17777,17778,17779,17780,17781,17782,17783,17784,17785,17786,17787,17788,17789,17790,17791,17792,17793,17794,17795,17796,17797,17798,17799,17800,17801,17802,17803,17804,17805,17806,17807,17808,17809,17810,17811,17812,17813,17814,27127,27128,27129,27130,27131,27132,27133,27134,27135,27136,27137,27138,27139,27140,27141,27142,27143,27144,27145,27146,27147,27148,27149,27150,27151,27152,27153,27154,27155,27156,27157,27158,27159,27160,27161,27162,27163,27164,27165,27166,27167,27168,27169,27170,27171,27172,27173,27174,27175,27176,27177,27178,27179,27180,27181,27182,27183,27184,27185,27186,27187,27188,27189,27190,27191,27192,27193,27194,27195,27196,27197,27198,27199,27200,27201,27202,27203,27204,27205,27206,27207,27208,27209,27210,27211,27212,27213,27214,27215,27216,27217,27218,27219,27220,27221,27222,27223,27224,27225,27226,27227,27228,27229,27230,27231,27232,27233,27234,27235,27236,27237,27238,27239,27240,27241,27242,27243,27244,27245,27246,27247,27248,27249,27250,27251,27252,27253,27254,27255,27256,27257,27258,27259,27260,27261,27262,27263,27264,27265,27266,27267,27268,27269,27270,27271,27272,27273,27274,27275,27276,27277,27278,27279,27280,27281,27282,27283,27284,27285,27286,27287,27288,27289,27290,27291,27292,27293,27294,27295,27296,27297,27298,27299,27300,27301,27302,27303,27304,27305,27306,27307,27308,27309,27310,27311,27312,27313,27314,27315,27316,27317,27318,27319,27320,27321,27322,27323,27324,27325,27326,27327,27328,27329,27330,27331,27332,27333,27334,27335,27336,27337,27338,27339,27340,27341,27342,27343,27344,27345,27346,27347,27348,27349,27350,27351,27352,27353,27354,27355,27356,27357,27358,27359,27360,27361,27362,27363,27364,27365,27366,27367,27368,27369,27370,27371,27372,27373,27374,27375,27376,27377,27378,27379,27380,27381,27382,27383,27384,27385,27386,27387,27388,27389,27390,27391,27392,27393,27394,27395,27396,27397,27398,27399,27400,27401,27402,27403,27404,27405,27406,27407,27408,27409,27410,27411,27412,27413,27414,27415,27416,27417,27418,27419,27420,27421,27422,27423,27424,27425,27426,27427,27428,27429,27430,27431,27432,27433,27434,27435,27436,27437,27438,27439,27440,27441,27442,27443,27444,27445,27446,27447,27448,27449,27450,27451,27452,27453,27454,27455,27456,27457,27458,27459,27460,27461,27462,27463,27464,27465,27466,27467,27468,27469,27470,27471,27472,27473,27474,27475,27476,27477,27478,27479,27480,27481,27482,27483,27484,27485,27486,27487,27488,27489,27490,27491,27492,27493]);

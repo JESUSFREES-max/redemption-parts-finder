@@ -1131,7 +1131,7 @@ rows: [
 companion: '<b>Held honestly:</b> a PCV hose IS fitted between the valve and intake; its number was not verified in this build - a cracked/collapsed hose is matched off the removed hose. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26081,26350,26550,26715,26932,27149,27366]);
-RPF_REGISTER("g|2100", [
+RPF_REGISTER("g|2103", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

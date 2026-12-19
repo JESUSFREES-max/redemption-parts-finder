@@ -1080,5 +1080,15 @@ rows: [
 { brand: 'Honda', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the front-position listing overlapping the strut assembly entry in batch 1466; no separate number is printed here, so the same strut is not double-bought under two names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Front Suspension Strut - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the front-specific listing for the strut assemblies covered by the strut assembly entry in the previous batch - do not buy the same strut twice under two names; see that entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26138,26327,26591,26782,27026,27243]);
+], [26138,26327,26591,26782,27026,27243,27452]);

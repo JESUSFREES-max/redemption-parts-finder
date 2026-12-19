@@ -794,3 +794,25 @@ rows: [
 companion: '<b>Held honestly:</b> a wiper linkage IS fitted; its number was not verified in this build - linkage wear is proven by lost-motion/play at the pivots with the motor disconnected before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26027,26230,26464,26689,26881,27098,27320]);
+RPF_REGISTER("g|2084", [
+{
+partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oxygen Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Oxygen Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oxygen Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oxygen Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust gas sensors ARE fitted - in Honda terminology this car runs TWO different sensors, not one generic oxygen sensor: an upstream AIR/FUEL RATIO (A/F) sensor before the close-coupled converter and a downstream OXYGEN (O2) sensor after it; they are covered separately in the oxygen-sensor-upstream and oxygen-sensor-downstream entries in this batch. Honda Newsroom 2015 CR-V Powertrain confirms the engine management reads exhaust air-fuel ratio input. Sensor numbers circulating in secondary sources conflict on suffixes and were not read on a Honda dealer catalog page for the 2016 CR-V in this build, so this generic entry prints no number - order by position (upstream A/F vs downstream O2), never by this generic name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Oxygen Sensor - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oxygen Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oxygen Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oxygen Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; this is the collective listing - the upstream and downstream sensors are covered by their own entries below and differ, do not buy one sensor for both positions. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26416,27483]);

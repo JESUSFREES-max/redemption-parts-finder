@@ -693,8 +693,18 @@ rows: [
 { brand: 'Honda', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ball joints ARE fitted; whether they service separately vs with the control arm on this car was not verified in this build - confirm the service form before ordering so a joint is not bought for an arm-integral design. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Ball Joint - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ball joints ARE fitted; their numbers by position were not verified in this build - a joint is condemned on play measurement, ordered by position/side and VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25878,26130,26390,26584,26774,27018,27235]);
+], [25878,26130,26390,26584,26774,27018,27235,27444]);
 RPF_REGISTER("g|1986", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

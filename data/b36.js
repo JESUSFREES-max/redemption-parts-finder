@@ -969,7 +969,7 @@ rows: [
 companion: '<b>Held honestly:</b> an A/C compressor oil specification entry: the oil type and quantity are set by the compressor/system service data and the underhood label, neither read in this build - no oil type is printed here; match the oil to the compressor being fitted. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26249,26560,26900,27117,27290]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2099", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Brake Shoes - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1009,5 +1009,15 @@ rows: [
 { brand: 'Honda', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether separate parking-brake shoes are fitted inside the rear rotor hat on this car, versus a caliper-integrated parking brake, was not verified in a primary Honda source read in this build, so no shoe is printed - confirm the parking-brake hardware on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Brake Shoes - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Brake Shoes - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether rear brake shoes in the form this part type assumes are fitted, versus rear disc pads (covered above), was not verified in this build - confirm the rear brake form on the car before ordering; do not buy shoes for a rear-disc car. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26616,26762,27047,27264]);
+], [26616,26762,27047,27264,27473]);

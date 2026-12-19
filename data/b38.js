@@ -1025,5 +1025,15 @@ rows: [
 { brand: 'Honda', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> inner tie rods ARE fitted; their numbers by side were not verified in this build - an inner tie rod is condemned on play evidence proven with the outer end disconnected, and an alignment follows replacement. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Inner Tie Rod - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Inner Tie Rod - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inner tie rods ARE fitted; their numbers by side were not verified in this build - condemned on play evidence under the boot, alignment required after replacement. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26391,26586,26776,27020,27237]);
+], [26391,26586,26776,27020,27237,27446]);

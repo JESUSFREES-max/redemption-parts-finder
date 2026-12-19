@@ -1021,8 +1021,18 @@ rows: [
 { brand: 'Honda', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake pads ARE fitted (rear disc); their number/shape was not verified in this build - pads are condemned on measured remaining thickness and ordered by exact shape. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Brake Pads - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake pads ARE fitted; their number/shape was not verified in this build - matched by VIN, condemned on measured thickness. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26068,26761,27046,27263]);
+], [26068,26761,27046,27263,27472]);
 RPF_REGISTER("g|2075", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
