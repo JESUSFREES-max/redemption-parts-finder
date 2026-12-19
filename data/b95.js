@@ -627,7 +627,7 @@ rows: [
 companion: 'Torque entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Capacities table (p.378) prints a single line — <b>Wheel Nut Torque 190 Nm / 140 lb ft</b> — with <b>no separate dual-rear-wheel figure</b>; the same 140 lb ft governs SRW and DRW trucks. <b>DRW-specific service:</b> the manual\'s schedule directs, for <b>vehicles with dual wheels, check dual wheel nut torque at 100, 1,000 and 6,000 miles</b> of driving when the vehicle is new or a wheel is serviced, and its tire section covers dual-wheel tightening sequence and clean mounting surfaces. Thread, seat and nut part numbers HELD. Grey rows.'
 }
 ], [11327,11470,11741,19843]);
-RPF_REGISTER("g|1169", [
+RPF_REGISTER("g|1170", [
 {
 partId: 'coolant-antifreeze', make: 'Mazda', model: 'Mazda3', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 Mazda3 2.5L Turbo (FL-22, Engine 8.3 qt + Separate Charge-Air Cooler)',
@@ -659,7 +659,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 Mazda3 Owner Manual (8NR3-EA-25G) pp.10-64/10-65: coolant is <b>FL-22 type</b>; the 2.5T takes <b>7.9 L (8.3 US qt) for the engine</b>, plus a separately listed water-cooled charge-air cooler quantity (own entry) — do not quote 8.3 US qt as the whole job if both circuits are drained. Circuit and bleed procedure is HELD for Mazda service data. Interval p.9-7: first <b>120,000 mi/120 months, then 60,000 mi/60 months</b>. No bottle number is printed, so none is stated. Grey rows.'
 }
 ], [12495,12836,18114]);
-RPF_REGISTER("g|1620", [
+RPF_REGISTER("g|1621", [
 {
 partId: 'brake-fluid', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Ram 2500 (Mopar DOT 3 SAE J1703, Verified for 2026 in Both Chassis Tables of the 2026 Owner\'s Manual)',
@@ -681,7 +681,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: BOTH chassis tables of the genuine 2026 manual (6.4L p.352, 6.7L p.353) recommend <b>Mopar DOT 3 SAE J1703</b> for the brake master cylinder, so this entry is unscoped, following the live 2025 convention. Not DOT 4 and not DOT 5. Bottle number is this catalog\'s older HD line and is not headlined at 2026 scope. Grey rows.'
 }
 ], [19530,19572]);
-RPF_REGISTER("g|1798", [
+RPF_REGISTER("g|1799", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake Actuators — 2026 Genesis GV70 (Number HELD)',
@@ -703,7 +703,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints an EPB actuator number for the 2026 N car. Rear brake service on this car is done in the EPB service mode for the actual car — never force a piston back. Actuator numbers HELD by side and VIN; a standard-car actuator is <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
 ], [22373,22451]);
-RPF_REGISTER("g|1857", [
+RPF_REGISTER("g|1858", [
 {
 partId: 'brake-fluid', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 BMW 5 Series (2026 Grade HELD — See Companion)',
@@ -725,7 +725,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 brake-fluid grade or bottle number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer records <b>DOT 4 LV (low-viscosity DOT 4, ISO 4925 Class 6), bottle BMW 83132405977</b> at BMW-product level — carried only; confirm by VIN before buying. <b>Traps:</b> plain non-LV DOT 4 is not the carried spec for this DSC generation, and silicone DOT 5 is never acceptable. Only new fluid from a sealed container. Grey rows.'
 }
 ], [23011,23165]);
-RPF_REGISTER("g|1862", [
+RPF_REGISTER("g|1863", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'NX 350', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Lexus NX 350 (Spin-On — Number HELD For 2026, See Companion)',
@@ -757,7 +757,7 @@ rows: [
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints a PHEV oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 CX-70 layer headlines the smaller spin-on <b>1WPY-14-302</b> for the 2.5L PHEV, assigned by the Mazda-authorized CX-70 listing in explicit contrast to the six-cylinder\'s filter — confirm by VIN before buying for a 2026 car. <b>Traps:</b> SH01-14-302A is the six-cylinder\'s filter, not this car\'s; older Skyactiv 2.5L filter numbers (PE01-14-302 family) are not headlined — no CX-70 PHEV source names them for this car. Grey rows are placeholders only.'
 }
 ], [23120,23220,23221]);
-RPF_REGISTER("g|1927", [
+RPF_REGISTER("g|1928", [
 {
 partId: 'heater-core', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Heater Core — 2010–2015 Toyota Prius (Number HELD)',

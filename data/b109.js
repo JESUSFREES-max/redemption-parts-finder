@@ -654,7 +654,7 @@ rows: [
 companion: 'Manual Air Conditioning section, variant All: refrigerant oil <b>3.7 fl oz (110 ml), Motorcraft PAG WSH-M1C231-B, YN-12-D</b>, paired with R-134a 27 oz. System quantity, not automatically a top-off after every component change — oil balance HELD to service procedure. Grey rows.'
 }
 ], [11710,11758]);
-RPF_REGISTER("g|1098", [
+RPF_REGISTER("g|1099", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Chevrolet Silverado 1500 (5.3L V8, 87; E85 Only If Yellow Sticker)',
@@ -696,7 +696,7 @@ rows: [
 companion: 'Verified for 2024 from primary sources read first-hand this run. The <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> p.304 prints, for the <b>2.7L L4 and 5.3L V8: regular unleaded ASTM D4814, 87 or greater</b>, and (pp.304-306) <b>E85/FlexFuel only if the truck has the yellow sticker on the fuel door — E85-capable 5.3L engine only</b>, up to 85% ethanol meeting ASTM D5798, unsuitable below -18 C (0 F); no sticker means <b>15% ethanol max</b>. Equipment by VIN <b>NEEDS CONFIRMATION</b>. <b>EPA gate:</b> the EPA\'s 2024 2WD class page lists 2024 Sierra 2WD 5.3L 10-spd cars at <b>18 MPG combined (16/20)</b> on Regular (13 combined on E85) with further 5.3L configurations at 18 (16/21) and 16 (15/19) — splits exist, so no single MPG is headlined as universal. Tank (manual): <b>24.0 gal standard/short, 28.3 gal long box</b>. Nothing to order. Grey rows by design.'
 }
 ], [12058,12204,18203,24993]);
-RPF_REGISTER("g|1130", [
+RPF_REGISTER("g|1131", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Chevrolet Trailblazer (1.3L Turbo, SAE 0W-20 dexos1, 4.8 qt)',
@@ -738,7 +738,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: same 2026 book — <b>SAE 0W-20, full synthetic dexos1</b> (pp.216/293), and Capacities (p.296) print <b>4.8 qt (4.5 L) with filter</b> for the 1.3L — over half a quart more than the 1.2L, so a 1.2L oil order leaves this car short. Change on the Oil Life System, at least yearly, within 600 mi of the message. Same grade as the 1.2L does NOT prove the same oil filter — filter interchange is <b>NEEDS CONFIRMATION</b> and the filter entry is held. Grey rows.'
 }
 ], [12255,12400,20524,20608]);
-RPF_REGISTER("g|1314", [
+RPF_REGISTER("g|1315", [
 {
 partId: 'exhaust-manifold', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Exhaust Manifolds — 2025 Honda Pilot V6 (Bank 1 And Bank 2 Held)',
@@ -760,7 +760,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifolds part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> this is a twin-turbo engine (Ford 2025 tech specs, batch 1311 run): manifold and turbo mounting split by bank; confirm by bank and VIN and match the manifold removed. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13765,25672]);
-RPF_REGISTER("g|1352", [
+RPF_REGISTER("g|1353", [
 {
 partId: 'valve-cover-gasket', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Valve Cover Gasket — 2025 Chevrolet Equinox 1.5L Turbo LSD (Set, By VIN)',
@@ -802,7 +802,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — gasket material, bolt-hole count and any integrated ventilation/cover design are <b>not printed</b> in the 2025 owner book — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book valve-cover page was read first-hand this run</b> (the 2024 pages read this run print no gasket figure). If the cover carries integrated crankcase-ventilation functions on this engine (see the PCV entry — NEEDS CONFIRMATION), that is confirmed from Kia service information before a gasket-only sale. Spark plug tube seals and every disturbed seal join the audit; plugs are 96,000 mi schedule items in the 2024 book, so cover work and plug work are planned together. Number HELD by VIN. Grey rows.'
 }
 ], [14187,14218,20753,25592]);
-RPF_REGISTER("g|1360", [
+RPF_REGISTER("g|1361", [
 {
 partId: 'key-fob', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
 title: 'Remote Key — 2025 GMC Yukon (Key Pocket Backup Start; Programming By Dealer)',
@@ -834,7 +834,7 @@ rows: [
 companion: '<b>Held honestly:</b> key and remote part numbers and programming are not printed in the owner\'s book and no 2026 Ford line pinning a remote number was verified this run — HELD by VIN / dealer; a replacement remote is never sold as a self-program part on this book. The fob battery is the key-fob-battery entry (CR2450, carried). Grey rows.'
 }
 ], [14324,14567,18440]);
-RPF_REGISTER("g|1921", [
+RPF_REGISTER("g|1922", [
 {
 partId: 'rear-brake-rotors', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Toyota Camry Hybrid (Pair — Diameter, Thickness And Number HELD, Confirm By VIN)',
@@ -866,7 +866,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear rotor diameter, thickness or number to the 2025 Hybrid</b>, so none is printed. The live 2025 Gas layer holds its rear rotor the same way and flags the rear <b>electric parking brake</b> — its service mode stays held for Toyota service data before rear brake work, and front and rear rotors are never assumed shared. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records rear rotor 42431-0E070; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle. Grey rows are placeholders only.'
 }
 ], [25206,25232,25245]);
-RPF_REGISTER("g|1924", [
+RPF_REGISTER("g|1925", [
 {
 partId: 'wiper-motor', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Front Wiper Motor — 2010–2015 Toyota Prius (Number HELD)',
@@ -956,9 +956,19 @@ rows: [
 { brand: 'Honda', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a front wiper motor IS fitted; its number was not verified in this build - a motor fault is proven by power/ground and switch-signal testing and by ruling out linkage seizure first (a seized linkage burns motors). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-motor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Wiper Motor - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Wiper Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a wiper motor IS fitted; its number was not verified in this build - a motor fault is proven by power, ground and switch-signal testing before ordering, and a seized linkage is ruled out first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1516-1519). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25435,26026,26229,26463,26688,26880,27097,27319,27529]);
-RPF_REGISTER("g|1944", [
+], [25435,26026,26229,26463,26688,26880,27097,27319,27529,27765]);
+RPF_REGISTER("g|1945", [
 {
 partId: 'belt-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Belt Tensioner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1050,7 +1060,7 @@ rows: [
 companion: '<b>Held honestly:</b> a belt tensioner IS fitted; its number was not verified in this build - a tensioner is condemned on proven weak spring, bearing noise or belt-flutter evidence, and is renewed with the belt when either is at fault. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25855,26215,26454,26674,26864,27081,27303,27513,27734]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2063", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Front Suspension Strut — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -436,7 +436,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Tire Chains cautions (pp.353-354, read first-hand this run) name this truck\'s factory tire sizes — <b>265/65R18, 275/55R20, 275/60R20, 275/50R22 and 285/40R24</b> — and Chevrolet Pressroom\'s 2026 wheel ladder (18-in standard, 20-in, 22-in, 24-in available) matches those sizes rim for rim. The base fitment is <b>265/65R18</b>, carried as the headline from this catalog\'s live 2021-2025 entry. Bolt pattern 6x139.7 mm per the live record. <b>Cold pressure is not printed here</b> — it lives on the Tire and Loading Information label in YOUR truck\'s driver door opening, and it splits by size and load. <b>Suburban trap, disclosed:</b> these are Tahoe fitments as printed for this truck; nothing here is scoped to the Suburban model entry. Grey rows.'
 }
 ], [5498,5893,19248]);
-RPF_REGISTER("g|1141", [
+RPF_REGISTER("g|1142", [
 {
 partId: 'transmission-fluid', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Buick Envision (DEXRON-VI, Severe 45,000 mi With Filter)',
@@ -488,7 +488,7 @@ rows: [
 companion: '2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.324: automatic transmission fluid is <b>DEXRON-VI Automatic Transmission Fluid</b>; p.254: it is not necessary to check the fluid level — a leak is the only reason for loss, and level checks go to the dealer. P.320 (Severe Service): <b>change automatic transmission fluid every 45,000 mi</b>. No capacity is printed in the pages read, so capacity is HELD, and no normal-service interval is printed in the schedule pages read, so none is invented. <b>Trap:</b> the pressroom splits the gearbox by engine (9T60 on the 2.0L, 9T65 on the 3.6L) — fluid spec is DEXRON-VI for both, hardware is not interchangeable on that basis alone. Grey rows.'
 }
 ], [12349,12381,12655,20488,22814]);
-RPF_REGISTER("g|1242", [
+RPF_REGISTER("g|1243", [
 {
 partId: 'brake-caliper', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Brake Calipers — 2025 Ford Explorer (By Corner And VIN)',
@@ -540,7 +540,7 @@ rows: [
 companion: '2024 Venza Owner Manual p.487 prints the brake service limits around the calipers: <b>brake pad wear limit 0.04 in (1.0 mm)</b>, pedal clearance 5.1 in (129 mm) minimum, pedal free play 0.04-0.24 in (1.0-6.0 mm). Caliper numbers are not printed — HELD by VIN and corner. The live front/rear brake-pads entries carry the pad numbers at 2021-2024 scope (04465-33480 front, 04466-42080 rear). Rear calipers carry the parking brake actuators — see the EPB entry. Grey rows.'
 }
 ], [13332,13469,14378,14805,14835]);
-RPF_REGISTER("g|1422", [
+RPF_REGISTER("g|1423", [
 // Batch 815: Honda Passport 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
@@ -564,7 +564,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed pp.552-553, read first-hand this run via the manua.ls mirror: <b>displacement 211.8 cu-in (3,471 cm3)</b> and <b>spark plugs NGK DILZKR7B11G</b> are the engine figures this page prints for the J35Y6. The mirror text of this page does not expose a compression ratio, bore/stroke, firing order or any horsepower/torque figure, so <b>output and compression are HELD from this source</b> — the live 2017-2025 engine-specs entry stands on its own earlier sources and is not re-cited here. One powertrain only (3.5L V6, ZF 9-speed, AWD). Grey rows.'
 }
 ], [15133,15169]);
-RPF_REGISTER("g|1438", [
+RPF_REGISTER("g|1439", [
 {
 partId: 'engine-oil', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Volvo XC90 (VCC C6SP SAE 0W-20 — B5/B6 6.1 L / T8 5.6 L With Filter)',
@@ -586,7 +586,7 @@ rows: [
 companion: 'BOTH 2025 books read first-hand this run prescribe the NEW spec: mild hybrid book printed p.385 and plug-in hybrid book printed p.408 both read <b>fully synthetic engine oil, at least 0W-20 C6 (API SP), must be used — Volvo recommends VCC C6SP SAE 0W-20</b> (Castrol Edge Professional V 0W-20 is the named grade). <b>Volume splits by powertrain:</b> mild book <b>approx 6.1 litre incl filter</b>; plug-in book <b>approx 5.6 litre incl filter</b>. <b>Traps:</b> VCC C6SP replaced VCC RBS0-2AE for 2025 — the live 2018-2024 oil entry\'s spec does not carry forward; and a T8 filled to the B-car 6.1 L is overfilled by half a litre. No dipstick — the level is checked in the centre display (mild book section 13.5.2.1). No oil additives. Grey rows.'
 }
 ], [15355,15540]);
-RPF_REGISTER("g|1558", [
+RPF_REGISTER("g|1559", [
 {
 partId: 'blower-motor', make: 'Hyundai', model: 'Palisade', y0: 2026, y1: 2026,
 title: 'Blower Motor — 2026 Hyundai Palisade, Both Powertrains (Number HELD — Confirm By VIN)',
@@ -708,7 +708,7 @@ rows: [
 companion: '<b>Held honestly:</b> no blower motor part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Separate a control/resistor complaint from the motor itself before ordering, check the cabin air filter first on a weak-airflow complaint, and confirm by VIN and HVAC configuration (single-zone vs dual-zone). Grey rows are placeholders only.'
 }
 ], [17626,20767,21943,22021,22069,22113,22145,22222,22306,22341,25703,25744]);
-RPF_REGISTER("g|1785", [
+RPF_REGISTER("g|1786", [
 {
 partId: 'coolant-reservoir', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -730,7 +730,7 @@ rows: [
 companion: 'The manual\'s motor-compartment list (read this run via the manual mirror) names <b>two reservoirs — heater coolant reservoir and power control unit coolant reservoir</b> — checked between their MAX and MIN lines with the EV system cold. The two reservoirs serve different coolant classes and are not interchangeable by shape. Reservoir and cap numbers HELD by VIN and circuit.'
 }
 ], [22073,22110]);
-RPF_REGISTER("g|1945", [
+RPF_REGISTER("g|1946", [
 {
 partId: 'idler-pulley', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Idler Pulley — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -812,7 +812,7 @@ rows: [
 companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the belt drive; their numbers by position were not verified in this build - a pulley is condemned on proven bearing noise/roughness evidence with the belt off. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25856,26217,26676,26866,27083,27305,27515,27736]);
-RPF_REGISTER("g|2058", [
+RPF_REGISTER("g|2059", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',

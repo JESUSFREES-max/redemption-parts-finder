@@ -288,7 +288,7 @@ rows: [
 companion: '2025 manual pp.368-370: each new wheel same <b>load-carrying capacity, diameter, width, offset</b>, mounted same way; <b>new GM original equipment</b> wheels/bolts/nuts/TPMS, used wheel warned against; loose nuts = wheel+bolts+nuts. <b>Chain trap: LT275/50R24 — do not use tire chains, not enough clearance; textile traction devices only, proper size, rear axle only.</b> Bolt pattern/offset/numbers HELD. Grey rows.'
 }
 ], [11009,11036,11053]);
-RPF_REGISTER("g|1062", [
+RPF_REGISTER("g|1063", [
 {
 partId: 'cabin-air-filter', make: 'Lincoln', model: 'Navigator', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Lincoln Navigator (Number HELD; Redesign, FP-92 Not Carried Over)',
@@ -380,7 +380,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cabin filter number — and no cabin filter at all — was verified in a primary Ford source read this run: the 2000 Owner Guide\'s climate-control section and Motorcraft part-numbers table list no cabin filter for any engine, and the Diesel Supplement never mentions one. Secondary sources conflict (some aftermarket catalogs list a filter for 1999-2003 Super Duty trucks; others report no factory cabin filter in this generation, or a dealer-installed kit only), so neither a number nor a blanket no-filter claim is printed as verified. Inspect the truck and confirm by VIN in the Ford catalog before buying anything sold as a cabin filter for this truck. Grey rows are placeholders only.'
 }
 ], [11895,11943,11972,12078,12123,12162,12298,19084,25858]);
-RPF_REGISTER("g|1132", [
+RPF_REGISTER("g|1133", [
 {
 partId: 'timing-belt-kit', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
 title: 'Timing Belt — 2025 Chevrolet Trailblazer 1.2L LBP (150,000 mi / 15 Years, With Oil Pump Drive Belt)',
@@ -412,7 +412,7 @@ rows: [
 companion: 'Interval <b>verified for 2026</b>: the 2026 manual\'s schedule (p.289) states, for the <b>1.2L L3 LBP engine only</b>, <b>replace the oil pump drive belt and timing belt every 150,000 mi or 15 years</b> — this wet-belt engine HAS a timing belt, and no such line is printed for the 1.3L. Note the year limits differ by job: belts are 15 years, coolant is six. <b>Held:</b> belt, tensioner, seal and one-time-hardware numbers, and any LBP-vs-LIH kit commonality — a complete kit hunt is owed and no sibling kit is borrowed. Grey rows.'
 }
 ], [12263,20533,20617]);
-RPF_REGISTER("g|1185", [
+RPF_REGISTER("g|1186", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Chevrolet Malibu 1.5L Turbo (Number HELD)',
@@ -626,7 +626,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 oil-filter number for any GLC variant, so none is printed — the same hold as the 2025 layer. The 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) warns: do not use engine oils or oil filters other than those which meet the specifications necessary for the prescribed service intervals, and its printed filling quantities refer to an oil change with replacement of the oil filter. Do not carry the 2016-2022 GLC 300 cartridge number (A2701800109 family) forward to the X254 car — that number was verified for the X253 engines only. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [12703,12766,12799,12831,12832,12865,12866,13787,14017,14536,14678,17428,17445,17560,17576,18709,18710,20961,21371,21840,23044]);
-RPF_REGISTER("g|1213", [
+RPF_REGISTER("g|1214", [
 {
 partId: 'steering-rack', make: 'Volkswagen', model: 'Atlas', y0: 2025, y1: 2025,
 title: 'Steering Rack — 2025 Volkswagen Atlas (Electromechanical)',
@@ -658,7 +658,7 @@ rows: [
 companion: '<b>Held honestly:</b> no steering gear part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. The partId name is the catalog registry name: <b>carried, labelled</b> — the live 2026 layer records that its manual does not describe a rack-and-pinion unit for this HD truck and instead covers power steering as a fluid system, and the live 2025 layer\'s power-steering-fluid entry verifies for 2025 a <b>hydraulic system using GM Power Steering Fluid, 2.1 qt (2.0 L)</b>, checked only when a leak or unusual noise is suspected. Both carried as context only, never as a 2025 gear source. The actual gear type and number are held by VIN rather than asserted; an alignment follows any gear replacement. Grey rows are placeholders only.'
 }
 ], [13038,21064,25813]);
-RPF_REGISTER("g|1248", [
+RPF_REGISTER("g|1249", [
 {
 partId: 'fuses-relays', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Jeep Grand Cherokee (Gas and Hybrid Charts Differ)',
@@ -690,7 +690,7 @@ rows: [
 companion: '<b>Held honestly:</b> fuse and relay ratings live in the manual\'s Power Distribution Center charts, by cavity — the live 2025 entry\'s rule stands: <b>the PDC cover is the map</b>. No fuse-box or relay number was verified this run, so none is printed. Always replace a fuse with the chart\'s rating for that cavity, never a higher-rated fuse. Grey rows are placeholders only.'
 }
 ], [13374,18061,18108]);
-RPF_REGISTER("g|1395", [
+RPF_REGISTER("g|1396", [
 {
 partId: 'transmission-fluid', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Mercedes-Benz GLC (No Spec Printed In The Book) — HELD',
@@ -742,7 +742,7 @@ rows: [
 companion: 'Verified for 2026: every US 2026 GLC configuration listed by the EPA runs a <b>9-speed automatic</b> (EPA FuelEconomy.gov 2026 Mercedes-Benz GLC-Class listings (fueleconomy.gov, read first-hand this run): Automatic 9-spd on the GLC 300, GLC 300 4MATIC and AMG GLC 43 listings read this run). <b>Held honestly:</b> no source read this run prints the X254 fluid approval or capacity for 2026, so neither is printed — the same hold as the 2025 layer, whose book printed none either. Do not carry the 2016-2022 GLC transmission-fluid entry (X253 9G-Tronic practice, MB 236.17) forward to 2026 on a shared gearbox name. Fluid service is by VIN-specified fluid only. Grey rows are placeholders only.'
 }
 ], [14692,15856,16538,22973,23058]);
-RPF_REGISTER("g|1448", [
+RPF_REGISTER("g|1449", [
 {
 partId: 'spark-plugs', make: 'Porsche', model: 'Macan', engine: '2.9L V6', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Porsche Macan S / GTS (2.9L EA839 V6, Porsche 9A790560150 / NGK 93560)',
@@ -764,7 +764,7 @@ rows: [
 companion: 'Set of 6. Porsche <b>9A790560150</b> (VAG 06M905606F) — NGK <b>93560 / SILKGR9A7ES</b>. Disclosure: the number stands on this catalog\'s earlier CAYENNE-BY-NAME verification (live 2019-2024 spark-plug entry: NGK application data names the Cayenne (9YA) 3.0 against both numbers there); the 2025 sources read this run print no plug number. A 14 mm bi-hex thin-wall socket is required. Plugs are pre-gapped — no gap figure is printed because none was verified for this car. Grey rows.'
 }
 ], [15437,15509]);
-RPF_REGISTER("g|1488", [
+RPF_REGISTER("g|1489", [
 {
 partId: 'wiper-blades', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Wiper Blades — 2025 Land Rover Defender (Blade Sizes HELD, Order by VIN)',
@@ -795,7 +795,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar handbook sections read this run print no front or rear blade lengths and no Land Rover blade numbers, so none are headlined rather than guessed from a retailer fitment chart. Measure the blades on the car (driver, passenger and rear are three different lengths on most SUVs) and order by VIN. Grey rows are placeholders only.'
 }
 ], [15676,15801,16509]);
-RPF_REGISTER("g|1527", [
+RPF_REGISTER("g|1528", [
 {
 partId: 'oil-filter', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Kia Sorento Hybrid & Plug-In Hybrid (Cartridge 26350-2M000 — Carried from the Live Catalog\'s Maker-Verified MQ4 Entry)',
@@ -837,7 +837,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> the 2026 manual prints no filter number; <b>26350-2M000</b> is carried from this catalog\'s live 2024-2025 Santa Fe Hybrid entry, where WIX\'s WL10473 application data names the Santa Fe Hybrid year by year for 2024 and 2025 — labelled carried for 2026, confirm by VIN. Cartridge service kit — drain the housing cap first; the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine. Grey rows.'
 }
 ], [16944,16985,17028,17111]);
-RPF_REGISTER("g|1670", [
+RPF_REGISTER("g|1671", [
 {
 partId: 'headlight-bulb', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Headlight Bulbs — 2026 Ford F-250 Super Duty (Low Series H11L/9005LL; Mid/High Series LED, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -869,7 +869,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>low-series headlamp H11L/9005LL, 62/69 W; fog lamp H11 62 W or LED; mid/high-series headlamps are LED assemblies, not a bulb swap</b>. Headlamp bulbs must carry an authorized D.O.T. marking per the book. Confirm your truck\'s series first — most higher-trim 2026 trucks have no replaceable headlight bulb at all. Grey rows.'
 }
 ], [19698,19740,19908]);
-RPF_REGISTER("g|2000", [
+RPF_REGISTER("g|2001", [
 {
 partId: 'auxiliary-water-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Auxiliary Water Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

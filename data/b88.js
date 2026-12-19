@@ -1243,7 +1243,7 @@ rows: [
 companion: 'Manual Motorcraft Parts pp.523-525: diesel, 6.8L and 7.3L tables all list <b>WW-2248-A</b> windshield wiper blade(s). No separate rear blade printed in tables read. Length HELD rather than decoded from part number. Grey rows.'
 }
 ], [11713,11761]);
-RPF_REGISTER("g|1128", [
+RPF_REGISTER("g|1129", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Chevrolet Trailblazer (1.2L Turbo, SAE 0W-20 dexos1, 4.2 qt)',
@@ -1295,7 +1295,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual states <b>use SAE 0W-20 viscosity grade engine oil</b> and <b>full synthetic engine oils that meet the dexos1 specification</b> (Selecting the Right Engine Oil, p.216; ACDelco dexos1 full synthetic recommended, Recommended Fluids p.293), and Capacities (p.296) print <b>4.2 qt (4.0 L) with filter</b> for the 1.2L. Change oil AND filter on the Oil Life System, at least once a year and within 600 mi of the message (schedule p.289); no additives or flushes (p.216). <b>Trap:</b> the 2020-2024 GX 1.2L took 5W-30 — that grade died with the LIH engine. The oil FILTER number is its own held entry. Grey rows.'
 }
 ], [12253,12399,12702,20523,20607]);
-RPF_REGISTER("g|1341", [
+RPF_REGISTER("g|1342", [
 {
 partId: 'wiper-blades-rear', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Rear Wiper Blade — 2025 Mazda CX-5 2.5L (Length Not Printed, Held)',
@@ -1337,7 +1337,7 @@ rows: [
 companion: '<b>No rear blade length or number is printed</b> in the 2025 book pages read — the Specifications chapter prints no wiper sizes at all. Length is HELD, matched to the blade coming off the car; retailer size charts for this car conflict in the live catalog\'s earlier research and no chart length is republished here as 2025-verified. Grey rows.'
 }
 ], [14106,14123,14242,14260]);
-RPF_REGISTER("g|1462", [
+RPF_REGISTER("g|1463", [
 {
 partId: 'oil-filter', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 BMW X7 xDrive40i (LCI B58 Cartridge — Number HELD, Order by VIN)',
@@ -1369,7 +1369,7 @@ rows: [
 companion: 'HELD for 2024, exactly as the live catalog already holds this number for the LCI car in every other year. The 2024 xDrive40i is the <b>LCI (facelift) B58</b> car: the pre-LCI cartridge <b>11428583898</b> is verified in this catalog for the 2019-2022 X7 xDrive40i only, the 2024 book prints no filter number, and no primary source read this run names the LCI cartridge for this car — so <b>no number is headlined rather than borrowed across the facelift</b>. Order by VIN and match the element removed. <b>Fence:</b> the S68 V8 cartridge question (held in its own entry above, under the ecs23 flag) is a different filter on a different engine — nothing crosses. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [15470,15691,25018]);
-RPF_REGISTER("g|1721", [
+RPF_REGISTER("g|1722", [
 {
 partId: 'water-pump', make: 'Nissan', model: 'Kicks', engine: '2.0L', y0: 2026, y1: 2026,
 title: 'Water Pump — 2026 Nissan Kicks 2.0L — Number HELD (Belt-Driven, Carried From the 2025 Layer)',
@@ -1471,7 +1471,7 @@ rows: [
 companion: '<b>Held honestly:</b> a water pump IS fitted (engine-driven); its number was not verified in this build - pump condition is judged by bearing/leak/impeller evidence during cooling diagnosis. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [20681,21358,25851,26060,26563,26725,26954,27171,27388,27605]);
-RPF_REGISTER("g|1739", [
+RPF_REGISTER("g|1740", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Sway Bar Links — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -1513,7 +1513,7 @@ rows: [
 companion: '<b>Held honestly:</b> no stabilizer link number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Front and rear links differ; confirm by end and VIN. Aggregator stabilizer-bar diameters for this car are not verification and are not published. Grey rows are placeholders only.'
 }
 ], [20894,20933,21060,21231]);
-RPF_REGISTER("g|1788", [
+RPF_REGISTER("g|1789", [
 {
 partId: 'ac-compressor', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'A/C Compressor — 2026 Cadillac Optiq (Also Cools the High-Voltage Battery — Verified in the 2026 Owner Manual; Number HELD)',
@@ -1556,7 +1556,7 @@ rows: [
 companion: '<b>Held honestly:</b> no a/c compressor part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> EPA FuelEconomy.gov lists the 2025 car as all-electric (Auto A1, Electricity) — its compressor is an electric high-voltage unit, never a belt-driven compressor from a gas Toyota. <b>Carried, labelled:</b> the live 2026 bZ4X layer records, from the Toyota USA release, a heat pump system serving both heating and air-conditioning, and the live 2024 bZ4X entry likewise treats this as a heat-pump EV system — carried as corroboration only, never as a 2025 source; a Solterra compressor is a different car\'s part until Toyota service data proves otherwise. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22142,22220,22338,25697]);
-RPF_REGISTER("g|2087", [
+RPF_REGISTER("g|2088", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor (Upstream) - 2016 Honda CR-V 2.4L K24W9 (HELD)',

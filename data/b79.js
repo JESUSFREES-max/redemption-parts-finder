@@ -125,7 +125,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> <b>ACDelco TF922 / GM 24295812</b> with pan gasket <b>GM 24260071</b>, carried from this catalog\'s verified Colorado/Canyon 8-speed service record and labelled carried for the 2026 Canyon. The carry basis: GM bulletin <b>N252517790 expressly covers the 2025-2026 Colorado/Canyon family</b> and confirms this truck runs the 8L80 family the TF922 service data names, and the genuine <b>2026 Canyon manual\'s Severe Service schedule itself calls for automatic transmission fluid AND filter at 45,000 mi</b> (verified first-hand this run), filled with DEXRON-HP only. No 2026-dated Canyon catalog line printing the filter number was read, so the number stays labelled carried — <b>confirm your transmission RPO and match the old filter\'s shape before ordering</b>. There is no dipstick. Grey rows.'
 }
 ], [6539,19033,20292]);
-RPF_REGISTER("g|1070", [
+RPF_REGISTER("g|1071", [
 {
 partId: 'transfer-case-fluid', make: 'Ram', model: '2500', motor: 'Diesel', engine: '6.7L Diesel', y0: 2025, y1: 2025,
 title: 'Transfer Case Fluid — 2025 Ram 2500 6.7L Cummins (Mopar BW44-44 Fluid)',
@@ -157,7 +157,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s diesel chassis table</b> (p.353): <b>Mopar BW44-44 Transfer Case Fluid</b>. The diesel Maintenance Plan (pp.292-293) carries inspect and change lines, with change required for police, taxi, fleet or frequent trailer towing. Note the diesel book line names BW44-44 only — do not substitute the gas table\'s 44-44/44-45 lubricant wording across engines. Capacity HELD. Grey rows.'
 }
 ], [11937,19527,19569]);
-RPF_REGISTER("g|1461", [
+RPF_REGISTER("g|1462", [
 {
 partId: 'engine-oil', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 BMW X7 M60i (BMW Longlife-01 FE ONLY — Longlife-22 FE++ NOT Suitable for the 60i, Capacity HELD)',
@@ -189,7 +189,7 @@ rows: [
 companion: '2025 Owner\'s Manual, printed pp.368-369, read first-hand this run (mirror — see batch header): the book\'s top-up list is Longlife-01 FE and Longlife-22 FE++, and it states in the same section <b>the BMW Longlife-22 FE++ oil specification is not suitable for the 60i gasoline engine</b> — the 760i is that 60i car, so for this car the book-supported fill is <b>Longlife-01 FE</b>, full stop. If no suitable oil is available, up to 1 US quart of API SL / SM / SN may be added. As on the six-cylinder cars, the 2025 book prints no viscosity list (grade on the engine-compartment sign) and no capacity — fill by the electronic measurement. <b>Trap:</b> a 0W-12 LL-22 FE++ oil bought for a 740i must never go into the 760i on the strength of the shared book page. Grey rows.'
 }
 ], [15469,15690,16567]);
-RPF_REGISTER("g|1549", [
+RPF_REGISTER("g|1550", [
 {
 partId: 'complete-transmission', make: 'Ford', model: 'Explorer', y0: 2026, y1: 2026,
 title: 'Transmission — 2026 Ford Explorer (10-Speed Automatic, MERCON ULV — Assembly Number HELD)',
@@ -211,7 +211,7 @@ rows: [
 companion: '<b>Verified:</b> every 2026 Tundra teams its engine with a <b>10-speed Electronically Controlled Automatic Transmission with intelligence (ECT-i)</b>, sequential shift mode and TOW/HAUL modes (Toyota USA Newsroom, July 22, 2025). <b>Held honestly:</b> no assembly number or ratio set for the 2026 unit was read on a Toyota primary page this run, so none is printed. Assembly, converter and calibration are by VIN. Grey rows.'
 }
 ], [17285,17573]);
-RPF_REGISTER("g|1581", [
+RPF_REGISTER("g|1582", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'Odyssey', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Honda Odyssey (3.5L V6 — NGK DILZKR7B11G, Set of 6, Verified for 2026 in the Owner Manual)',
@@ -233,7 +233,7 @@ rows: [
 companion: 'Set of 6. The plug TYPE is <b>verified for 2026</b>: <b>NGK DILZKR7B11G</b> is printed for the 2026 Ridgeline in Honda dealer service material reproducing the 2026 Owner\'s Manual (read first-hand this run). The Honda-box number <b>12290-R9P-A01</b> and the factory gap <b>0.044 in</b> are <b>carried</b> from this catalog\'s live 2017-2025 Ridgeline entries (DENSO cross-reference / owner\'s manuals there) and labelled carried for 2026. Maintenance Minder sub item 4, with the timing belt. <b>Trap:</b> 12290-R70-A01 / NGK ILZKR7B11 (7751) is the 2006-2014 first-generation plug — it does not fit. Counterfeit caution on iridium plugs — buy traceable. Grey rows.'
 }
 ], [18449,18528]);
-RPF_REGISTER("g|1744", [
+RPF_REGISTER("g|1745", [
 {
 partId: 'rear-brake-rotors', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Infiniti QX80 — HELD (No Number Verified for 2026)',
@@ -355,7 +355,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or minimum-thickness figure naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> regenerative braking does much of the rear braking work on this EV, so rear rotors corrode as often as they wear — inspect before selling — and the rear axle carries the electric parking brake (the live 2023-2026 rear-brake-pads entry records the service-mode rule before the rear pistons are pushed back). <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source — a 2026 or Subaru Solterra rear rotor is <b>NEEDS CONFIRMATION</b> for this car, never assumed. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20968,22045,22096,22129,22171,22208,22408,22494,22534,22676,22716,25717]);
-RPF_REGISTER("g|1757", [
+RPF_REGISTER("g|1758", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'ES', engine: 'ES 350h Hybrid', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Lexus ES 350h — Number HELD',
@@ -377,7 +377,7 @@ rows: [
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no oil filter part number</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. The Toyota cartridge/spin-on numbers carried in this catalog for the sibling NX 350h and RX 350h hybrids are <b>not extended to the UX 300h</b> here, however likely they look — the M20A-FXS installation has not been verified against a primary catalog. Confirm by VIN before ordering. Grey rows.'
 }
 ], [21733,23738]);
-RPF_REGISTER("g|1926", [
+RPF_REGISTER("g|1927", [
 {
 partId: 'blower-motor', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Blower Motor — 2010–2015 Toyota Prius (Number HELD)',
@@ -479,7 +479,7 @@ rows: [
 companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a blower fault is proven by power, ground and resistor/control-module testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25448,25894,26245,26479,26556,26896,27113,27286,27551,27717]);
-RPF_REGISTER("g|2027", [
+RPF_REGISTER("g|2028", [
 {
 partId: 'fuel-pump-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fuel Pump Flange Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -571,7 +571,7 @@ rows: [
 companion: '<b>Held honestly:</b> a fuel pump module flange seal/O-ring IS fitted at the tank opening and renewed whenever the module is removed; its size/number was not verified in this build - match it off the removed seal. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26010,26168,26414,26602,26812,27044,27261,27470,27693]);
-RPF_REGISTER("g|2108", [
+RPF_REGISTER("g|2109", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

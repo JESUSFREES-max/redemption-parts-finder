@@ -131,7 +131,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in BOTH 2026 owner manuals\' Specifications (Honda TechInfo, read first-hand this run): the washer tank holds <b>1.6 US qt (1.5 L) on U.S. cars and 4.8 US qt (4.5 L) on Canadian cars</b> — gas and hybrid books print the same split, so this entry is shared and unscoped. <b>Trap:</b> the Canadian tank is three times the U.S. tank; quoting one size for every car is wrong. Any ready-to-use washer fluid is the practical fill; use a winter-rated fluid in freezing weather. Grey rows.'
 }
 ], [8257,8267,17787,17955]);
-RPF_REGISTER("g|1124", [
+RPF_REGISTER("g|1125", [
 {
 partId: 'fuses-relays', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 GMC Terrain (Engine Compartment Block, Same Amperage Only)',
@@ -163,7 +163,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual (pp.234-237) puts the <b>engine compartment fuse block on the driver side</b>, with the fuse puller in the block; replace a blown fuse only with one of the <b>identical size and rating</b> meeting GM specifications — oversized fuses can cause fire, and a borrowed same-amperage fuse from an unused feature is the book\'s roadside procedure. The 2026 chart read this run lists positions including <b>F01 STRTR MTR (starter motor)</b> and <b>F06 FTZM (fuel tank zone module)</b>, but equipment varies and amperage values are <b>HELD to the fuse block cover</b>, never guessed. Grey rows.'
 }
 ], [12247,13277,20467]);
-RPF_REGISTER("g|1615", [
+RPF_REGISTER("g|1616", [
 {
 partId: 'fuel-tank', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel and DEF Tanks — 2026 Ram 2500 6.7L Cummins (Diesel 28 / 31 / 32 / 50 gal by Cab and Bed, DEF 7.5 gal, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -185,7 +185,7 @@ rows: [
 companion: 'Capacities <b>verified for 2026 in the 2026 manual\'s diesel specifications</b> (p.354): fuel rows <b>28 gal (Standard Cab Longbed), 31 gal (Crew/Mega Cab Shortbed), 32 gal (Crew Cab Longbed), 50 gal (Crew Cab Longbed — If Equipped)</b> and <b>Diesel Exhaust Fluid Tank 7.5 gal (28.4 L)</b>. Configuration governs — read the truck\'s own build, never the trim badge. Tank and DEF pump/sender numbers HELD by VIN. Grey rows.'
 }
 ], [19521,19563]);
-RPF_REGISTER("g|1922", [
+RPF_REGISTER("g|1923", [
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Brake Lines and Hoses — 2025 Toyota Camry Hybrid (Numbers HELD, Confirm By Position And VIN)',
@@ -207,7 +207,7 @@ rows: [
 companion: 'Held honestly — a genuine first-coverage gap proved by this run’s audit (no Golf R brake-hose entry exists at any year, and the partId is valid in PARTS): <b>no VW primary source read this run pins a brake hose or line number to the 2025 car</b>, so none is printed rather than borrowed. Inspect hoses for cracking, chafing, swelling and leaks at every brake service, and replace by position: front and rear hoses are different parts, left and right may differ, and a hose is ordered for its exact corner with its banjo and bracket fittings matched to the hose removed. Confirm by VIN. Grey rows are placeholders only.',
 }
 ], [25207,25234]);
-RPF_REGISTER("g|1952", [
+RPF_REGISTER("g|1953", [
 {
 partId: 'head-gasket-set', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Head Gasket Set — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

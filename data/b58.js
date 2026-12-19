@@ -509,7 +509,7 @@ rows: [
 companion: 'Manual p.217 warning: cooling fan <b>may start at any time, including during charging</b>; when working near it disconnect fan motor lead and place start button OFF; temperature-controlled. Fuse <b>F07 100 Amp RAD FAN</b> (p.223). Keep radiator/condenser front clean, gently spray condenser vertically if dirty (pp.217/219). Active grille shutter shares F69 10 A among loads (p.227). Fan diameter, motor/module, shroud and part numbers HELD; 100 A fuse is circuit protection, not a motor rating to shop by. Grey rows.'
 }
 ], [10894,11234]);
-RPF_REGISTER("g|1148", [
+RPF_REGISTER("g|1149", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Chevrolet Blazer 3.6L V6 (LGX, VIN S, Automatic)',
@@ -541,7 +541,7 @@ rows: [
 companion: '2025 GM Cadillac XT6 Owner Manual 87847590 C (GMNA-Localizing-U.S./Canada-18213716, 2024 GM LLC, GM contentdelivery) p.366 lists <b>3.6L V6 (LGX), VIN code S, Automatic</b>, plug gap 0.80-0.90 mm. P.364: eighth VIN character is the engine code. Belt routing p.367. Towing p.276 is equipment-split: <b>without Trailer Package 1,000 lb, GCWR 6,001 lb, tongue 100 lb; with Trailer Package 4,000 lb (1,814 kg), GCWR 9,094 lb, tongue 400 lb</b> — verify the package by VIN/RPO, never by engine alone. Output, trims and gear count HELD; earlier-year interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12368,12640,12862]);
-RPF_REGISTER("g|1229", [
+RPF_REGISTER("g|1230", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Sonata', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Hyundai Sonata 2.5L (Set Of 4, Number Held)',
@@ -573,7 +573,7 @@ rows: [
 companion: 'Plan pp.323-326: <b>replace spark plugs — 2.0L, mileage-based only, yearly intervals do not apply</b> (footnote). Set of 4. No plug number, gap, heat range or torque in this book — HELD; never borrow the live 3.6L plug or a Wrangler 4xe plug, interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13219,13357,13360]);
-RPF_REGISTER("g|1296", [
+RPF_REGISTER("g|1297", [
 {
 partId: 'tail-light-assembly', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
 title: 'Rear Lamp Assemblies — 2025 Ford Bronco (By Side/Equipment)',
@@ -605,7 +605,7 @@ rows: [
 companion: 'P.392 rear turn 21 W amber, back-up 16 W, rear marker (bulb type) 5 W; stop/tail not in the bulb table and LED per pp.334-335. Trunk-lid sedan lamps — hatchback lamps <b>NEEDS CONFIRMATION</b> at best. Positions HELD by VIN. Grey rows.'
 }
 ], [13683,13770,13819]);
-RPF_REGISTER("g|1685", [
+RPF_REGISTER("g|1686", [
 {
 partId: 'fuses-relays', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
 title: 'Fuses — 2026 Toyota Sequoia (Engine-Compartment Type A and Type B Boxes Plus Passenger-Side Panel — Verified for 2026 in the 2026 Owner\'s Manual; Ratings Held to the Box Covers)',
@@ -627,7 +627,7 @@ rows: [
 companion: 'Boxes and rule <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM60U55U, read first-hand this run) (Checking and replacing fuses, printed p.506): replace a blown fuse with a <b>new fuse of an appropriate amperage rating — the rating is found on the fuse box lid</b> — and <b>always use a genuine Lexus fuse or equivalent</b>; only a type A fuse is removed with the pullout tool. The do-it-yourself list (p.478) repeats the rule: a fuse <b>with the same amperage rating as the original</b>. Individual circuit ratings are HELD to the box lids of the truck in front of you rather than printed from another source. Grey rows.'
 }
 ], [19880,20020]);
-RPF_REGISTER("g|1714", [
+RPF_REGISTER("g|1715", [
 {
 partId: 'tpms-sensor', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'TPMS Sensors — 2026 Chevrolet Trailblazer (System With Tire Fill Alert Verified for 2026 — Sensor Number HELD)',
@@ -659,7 +659,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: Buick Pressroom\'s 2026 sheet lists a <b>standard Tire Pressure Monitor System including tire fill alert (excludes the spare tire, if equipped)</b>. No primary source read this run printed a sensor part number for the 2026 car, so none is printed rather than borrowed from a sibling. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20550,20573,20635]);
-RPF_REGISTER("g|1720", [
+RPF_REGISTER("g|1721", [
 {
 partId: 'thermostat', make: 'Nissan', model: 'Kicks', engine: '2.0L', y0: 2026, y1: 2026,
 title: 'Thermostat — 2026 Nissan Kicks 2.0L — HELD (No 2026 Primary Number or Opening Temperature Verified)',

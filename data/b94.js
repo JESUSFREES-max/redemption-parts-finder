@@ -328,7 +328,7 @@ rows: [
 companion: 'Manual p.503: <b>engine compartment type A fuse box, engine compartment type B fuse box, and the passenger-side instrument panel</b> (footwell-light connector first where equipped). P.474: fuse with the same amperage rating as original. Which engine box your truck carries is read on the truck, not assumed. Amperages, fuse types and relay numbers HELD. Grey rows.'
 }
 ], [11566,11589,11613,11851,11878]);
-RPF_REGISTER("g|1129", [
+RPF_REGISTER("g|1130", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Chevrolet Trailblazer (1.2L Turbo — Number HELD, Do Not Borrow PF64/PF66)',
@@ -470,7 +470,7 @@ rows: [
 companion: '<b>Held honestly, as in 2025:</b> the 2026 manual prints no filter number and no parts table was read this run, so none is published. Do NOT borrow the 2020-2024 PF66 on resemblance — the thread trap in the older entries (PF66 is 1-16, PF64 is M22, same-size cans) is exactly why a guessed filter is worse than a held one. Confirm by VIN in GM catalog data and match the filter removed. Quantity each. Grey rows are placeholders only.'
 }
 ], [12254,12256,12339,12401,12402,12461,12643,12644,13221,20439,20525,20526,20609,20610]);
-RPF_REGISTER("g|1164", [
+RPF_REGISTER("g|1165", [
 {
 partId: 'front-brake-pads', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Front Brake Pads — 2025 Cadillac CT5 (Axle Set; Wear Indicators, Pad Life, Blackwing Sensors)',
@@ -492,7 +492,7 @@ rows: [
 companion: 'Manual p.311: linings <b>except J57 Blackwing carbon ceramic</b> have audible wear indicators; <b>Blackwing electronic pad wear sensors</b> (p.314: new pads+sensors, reset only by replacing both). P.313 pad life if equipped, per axle, reset each change, can disable for aftermarket pads without sensors — disclosure. <b>Complete axle sets</b>; high-performance anti-squeal paste reapplied whenever pads removed/replaced pp.311-312. Options/calipers/numbers HELD; base/performance/J57 <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12449,12599]);
-RPF_REGISTER("g|1428", [
+RPF_REGISTER("g|1429", [
 {
 partId: 'rear-differential-fluid', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Rear Differential Fluid — 2025 Honda Passport AWD (Honda DPSF-II, 1.92 US qt Change)',
@@ -514,7 +514,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>specified Honda DPSF-II, capacity change 1.92 US qt (1.82 L)</b>. Rear differential fluid is Maintenance Minder sub item 6; the book footnote: mountainous low-speed driving or trailer towing means a change at 7,500 miles, then every 15,000 miles. Every 2025 Ridgeline is AWD. Do not substitute a generic GL-5 gear oil for DPSF-II. Grey rows.'
 }
 ], [15142,15174]);
-RPF_REGISTER("g|1830", [
+RPF_REGISTER("g|1831", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Chevrolet Blazer 2.0L Turbo (2026 Number HELD)',
@@ -587,7 +587,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints a 2026 oil filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies cartridge <b>06L115562B</b> for the 8V car — the 2026 car is the later 8Y generation, so confirm by VIN and match the element removed before ordering. Grey rows are placeholders only.'
 }
 ], [22802,22803,22840,22884,22918,22940,23178]);
-RPF_REGISTER("g|1930", [
+RPF_REGISTER("g|1931", [
 {
 partId: 'brake-booster', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Brake Booster — 2025 Chevrolet Silverado 3500HD (HELD — Number and Type Not Verified for 2025; Gas vs Diesel Fitment May Differ)',
@@ -609,7 +609,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake booster part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025:</b> GMC Pressroom\'s 2025 Sierra HD specifications (read first-hand this run) list the brake type as <b>hydraulic power-assisted Hydroboost brake booster, four-wheel disc brakes with ABS</b> — the booster type is Hydroboost, not vacuum. Booster fitment may still split by engine (gas vs Duramax); confirm by VIN. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds the booster number on this same held basis, and notes the Duramax exhaust brake is engine braking, not the service-brake booster — carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [25745,25765]);
-RPF_REGISTER("g|1954", [
+RPF_REGISTER("g|1955", [
 {
 partId: 'upper-radiator-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Upper Radiator Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -701,7 +701,7 @@ rows: [
 companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - a hose is condemned on swelling, cracking or softness evidence, and matched by routing off the removed hose. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25869,26062,26314,26499,26731,26960,27177,27394,27611]);
-RPF_REGISTER("g|1975", [
+RPF_REGISTER("g|1976", [
 {
 partId: 'shift-cable', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Shift Cable — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -793,7 +793,7 @@ rows: [
 companion: '<b>Held honestly:</b> a shift cable/linkage IS fitted on this automatic car; its number was not verified in this build - a cable fault is proven by adjustment/travel inspection before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25906,26196,26436,26531,26840,26994,27211,27420,27644]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2067", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

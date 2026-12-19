@@ -1086,7 +1086,7 @@ rows: [
 companion: 'Manual p.240: tank opening <b>only accommodates the special nozzle on unleaded fuel pumps</b>; pressurized tank needs several seconds after opener switch, finish within <b>30 minutes</b> or internal valve closes and fuel may overflow, do not top off. Octane/ethanol tables pp.566/575 were not retrieved and are HELD — do not borrow RX 500h premium requirement or other years. Grey rows.'
 }
 ], [11524,11579]);
-RPF_REGISTER("g|1094", [
+RPF_REGISTER("g|1095", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 Chevrolet Silverado 1500 (2.7L Turbo, DEX-COOL, 12.4 qt)',
@@ -1108,7 +1108,7 @@ rows: [
 companion: 'Manual 87855280 B p.353 only <b>50/50 DEX-COOL meeting GMW3420</b> and clean drinkable water; p.431 repeats; p.435 entire system <b>12.4 qt (11.8 L)</b>. P.354 L3B <b>own automatic coolant service-fill/air-removal</b> (charger, service mode, accelerator+brake, about 15 min); p.356 2.7L shuts down automatically on ENGINE OVERHEATED STOP ENGINE. <b>Conflict disclosed:</b> p.353 designed to remain 5 years or 150,000 mi vs p.428 drain/fill every 150,000 mi <b>or six years</b> — follow schedule/dealer, do not silently pick one. Surge tank driver side p.353; numbers HELD. Grey rows.'
 }
 ], [12054,12200]);
-RPF_REGISTER("g|1162", [
+RPF_REGISTER("g|1163", [
 {
 partId: 'transmission-fluid-manual', make: 'Cadillac', model: 'CT5', engine: '6.2L V8 LT4 (V-Series Blackwing)', y0: 2025, y1: 2025,
 title: 'Manual Transmission Fluid — 2025 Cadillac CT5-V Blackwing 6-Speed (DEXRON III ATF)',
@@ -1130,7 +1130,7 @@ rows: [
 companion: 'Manual p.375: <b>manual transmission — DEXRON III Automatic Transmission Fluid</b>. 6-speed manual (plate code 6 p.377) takes neither gear oil nor HP/ULV. P.302 check not necessary absent leak; p.372 severe <b>45,000 mi</b> if equipped. Capacity/gearbox/clutch/seals HELD. Grey rows.'
 }
 ], [12444,12595]);
-RPF_REGISTER("g|1275", [
+RPF_REGISTER("g|1276", [
 {
 partId: 'head-gasket-set', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Head Gasket Set — 2025 Honda CR-V 1.5L Turbo',
@@ -1152,7 +1152,7 @@ rows: [
 companion: 'P.780 3,471 cm3 V6 displacement and plugs; p.691 sub item 4 timing belt and water pump inspection, with footnote <b>60,000 miles in very high/low temperatures or towing</b>. The book prints no gasket material, head-bolt reuse rule or set contents — a complete set vs base set plus missing seals is priced only after Honda contents are confirmed, never two overlapping sets. Grey rows.'
 }
 ], [13535,13781]);
-RPF_REGISTER("g|1910", [
+RPF_REGISTER("g|1911", [
 {
 partId: 'engine-air-filter', make: 'Buick', model: 'Envision', y0: 2024, y1: 2024,
 title: 'Engine Air Filter — 2024 Buick Envision (Number HELD For 2024, Order By VIN, See Companion)',
@@ -1174,7 +1174,7 @@ rows: [
 companion: 'HELD honestly for 2024 on the number and on the interval: no Audi primary source read first-hand this run prints an air element number or a 2024 interval for the 8Y car, so neither is headlined — the same hold the live 2026 A3 layer carries for this partId. <b>SECONDARY (labelled, not 2024 verification):</b> a dealer-compiled reproduction of the MY2024 Audi schedule prints the air filter at 60,000 miles for all models except the RS 6 / RS 7 — the same interval the live 2022 layer verified from the MY2022 schedule — recorded here as a lead only, not as a verified 2024 fact. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies panel element <b>5Q0129620B</b> for the 8V cars — a different airbox generation; do not assume it fits the 8Y car. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24515,24826]);
-RPF_REGISTER("g|1914", [
+RPF_REGISTER("g|1915", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2022, y1: 2022,
 title: 'Engine Air Filter — 2022 Mercedes-Benz S-Class (Number HELD For 2022, By Engine/VIN — See Companion)',

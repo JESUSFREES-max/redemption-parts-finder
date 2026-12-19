@@ -428,7 +428,7 @@ rows: [
 companion: '<b>Verified in the 2026 Crosstrek Owner\'s Manual A1630BE-B (North American model, edited 2025/8/28, 560 pp.; genuine book read first-hand this run via disclosed carmanuals2/manuals.ca mirrors, Subaru direct PDF not retrieved) Tires table, p.513: wheel nut tightening torque 89 lbf·ft (120 N·m, 12 kgf·m)</b>, with the book\\\'s note that this equals roughly 88-110 lbf applied at the end of the wheel wrench and that self-tightened nuts should be torque-checked at a service facility as soon as possible. Torque in a star pattern and recheck after the first miles — AWD Subarus are unforgiving of a loose wheel. No lug-nut part number is printed, so none is stated. Grey rows.'
 }
 ], [7161,16677]);
-RPF_REGISTER("g|1226", [
+RPF_REGISTER("g|1227", [
 {
 partId: 'washer-fluid', make: 'Ford', model: 'Bronco Sport', y0: 2025, y1: 2025,
 title: 'Windshield Washer Fluid — 2025 Ford Bronco Sport (ZC-32-B2)',
@@ -470,7 +470,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant ZC-32-B2, specification WSS-M14P19-A</b>, carried from this catalog\'s live 2025 Bronco Sport entry (2025 manual p.82) and labelled carried for 2026. Dilute per the concentrate label for local freeze protection; the book prints no reservoir capacity and none is claimed. Shared by both engines. Grey rows.'
 }
 ], [13168,13337,17297,18423]);
-RPF_REGISTER("g|1303", [
+RPF_REGISTER("g|1304", [
 {
 partId: 'evap-canister', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Evaporative / ORVR System — 2025 Hyundai Tucson Gas',
@@ -512,7 +512,7 @@ rows: [
 companion: '<b>Held honestly:</b> no primary source read this run prints a canister, purge/vent valve or vapor-line part number or a component layout for the 2024 Sportage, and there is <b>no wide-range 2023-2024 evap-canister entry</b> in this catalog — this partId was covered only by the 2025 dedicated layer before this batch. <b>The context is carried, labelled:</b> the live 2025 Sportage entry records the emission control system section and the schedule items — fuel tank air filter, tank/cap and fuel lines — carried across to the same-generation 2024 car; the component layout (canister, valves, filter position) was not diagrammed in the 2025 pages read and stays HELD for Kia service info — do not import a layout from the Tucson or hybrid books. Confirm by VIN before ordering any vapor component. Grey rows are placeholders only.'
 }
 ], [13703,13739,13766,25563]);
-RPF_REGISTER("g|1368", [
+RPF_REGISTER("g|1369", [
 {
 partId: 'wheel-rim', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Wheels — 2025 Honda HR-V (2.0L: 17 x 6-1/2J / 18 x 7J)',
@@ -614,7 +614,7 @@ rows: [
 companion: 'Both 2025 books print the same wheel sizes, read first-hand (gas pp.391-392, hybrid pp.403-404): <b>17 x 7 1/2J with the 215/55R17, 18 x 8J with the 235/45R18, 19 x 8J with the 235/40R19, and 17 x 4T for the compact spare</b>. Wheel part numbers, offsets, bolt pattern and center bore are NOT printed in either book — HELD by VIN. Match the wheel coming off the exact car; a size match alone is not interchange proof. Grey rows.'
 }
 ], [14357,14466,14492,14528,14565,14595,14629,14774,14840,14870]);
-RPF_REGISTER("g|1426", [
+RPF_REGISTER("g|1427", [
 {
 partId: 'coolant-antifreeze', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Coolant / Antifreeze — 2025 Honda Passport (3.5L V6, Honda Type 2, 1.96 US gal Change)',
@@ -636,7 +636,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>specified Honda Long Life Antifreeze/Coolant Type 2, ratio 50/50 with distilled water, capacity 1.96 US gal (7.40 L)</b> for a change including the 0.22 US gal (0.82 L) remaining in the reserve tank. The coolant pages: the coolant is premixed 50 percent antifreeze / 50 percent water — add no straight antifreeze or water; a non-silicate major-brand coolant is a temporary replacement only. Coolant is Maintenance Minder sub item 5. Grey rows.'
 }
 ], [15140,15172]);
-RPF_REGISTER("g|1668", [
+RPF_REGISTER("g|1669", [
 {
 partId: 'complete-transmission', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Transmissions — 2026 Ford F-250 Super Duty (TorqShift-G 10R100 Gas / Heavy-Duty TorqShift 10R140, Verified for 2026 in Ford Media Specifications)',
@@ -658,7 +658,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in Ford Media\'s 2026 Technical Specifications: <b>TorqShift-G 10-speed (10R100)</b> behind the 6.8L and 7.3L gas V8s (ratios 4.70 / 2.99 / 2.15 / 1.77 / 1.52 / 1.28 / 1.00 / 0.85 / 0.69 / 0.64, reverse 4.87, oil capacity 13.2 qt) and <b>Heavy-Duty TorqShift 10-speed (10R140)</b> behind the 7.3L gas and both 6.7L diesels (4.62 / 2.92 / 2.13 / 1.77 / 1.52 / 1.28 / 1.00 / 0.85 / 0.69 / 0.63, reverse 4.70, oil capacity 18.1 qt, SAE 10-bolt PTO opening). <b>The 7.3L is the swing engine — it pairs with EITHER gearbox, so identify the transmission before ordering any transmission part (see the transmission-filter entry).</b> Assembly numbers are held — a complete transmission is priced by VIN and gearbox code. Grey rows.'
 }
 ], [19696,19738]);
-RPF_REGISTER("g|1750", [
+RPF_REGISTER("g|1751", [
 {
 partId: 'shock-absorber', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Shock Absorbers / Struts — 2026 Kia EV9 — HELD (No Numbers Verified for 2026)',
@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> no shock or strut number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Dampers are trim- and drivetrain-sensitive on a heavy EV; confirm by VIN and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [21062,21233]);
-RPF_REGISTER("g|1861", [
+RPF_REGISTER("g|1862", [
 {
 partId: 'tire', make: 'Porsche', model: 'Macan', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Tires — 2026 Porsche Macan / Macan T (2.0L — 2026 Sizes HELD, See Companion)',
@@ -712,7 +712,7 @@ rows: [
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
 ], [23099,23100,23242]);
-RPF_REGISTER("g|2068", [
+RPF_REGISTER("g|2069", [
 {
 partId: 'fuel-injector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -228,7 +228,7 @@ rows: [
 companion: 'Manual Motorcraft Parts tables pp.523-525, engine-stated: <b>6.8L transmission fluid filter FT-202</b>; <b>7.3L and 6.7L diesel ten-speed 10R140 filter FT-221</b>. Engine decides — never order FT-221 for every F-250. Pan gasket, bolts, fluid quantity HELD; fluid MERCON ULV. Grey rows.'
 }
 ], [11703,11751]);
-RPF_REGISTER("g|1325", [
+RPF_REGISTER("g|1326", [
 {
 partId: 'fuses-relays', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Fuses — 2025 Subaru Crosstrek 2.5L',
@@ -260,7 +260,7 @@ rows: [
 companion: 'Fuse ratings are read from the exact-year panels and covers on the car, never guessed or uprated, and never copied from the Hybrid book (separate 540-page book) or the Elantra N book. Panel locations follow the 2025 CN7_PE book for this car only. Grey rows.'
 }
 ], [13919,13953,14009]);
-RPF_REGISTER("g|1604", [
+RPF_REGISTER("g|1605", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Yukon', engine: '6.2L V8', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Yukon (6.2L V8 L87 — DEX-COOL 50/50, 15.1 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -282,7 +282,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual prints <b>6.2L V8 cooling system 15.1 US qt (14.3 L)</b> of <b>DEX-COOL 50/50</b> — the 6.2L holds about half a quart LESS than the 5.3L, a split that is easy to get backwards, so check which engine your XL carries before filling. Grey rows are placeholders only.'
 }
 ], [19129,21241]);
-RPF_REGISTER("g|1803", [
+RPF_REGISTER("g|1804", [
 {
 partId: 'steering-rack', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Steering Rack — 2026 Genesis GV70 (Number HELD)',
@@ -304,7 +304,7 @@ rows: [
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
 ], [22390,22456]);
-RPF_REGISTER("g|1988", [
+RPF_REGISTER("g|1989", [
 {
 partId: 'door-lock-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Door Lock Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -396,7 +396,7 @@ rows: [
 companion: '<b>Held honestly:</b> door lock actuators ARE fitted, one per door; their numbers by door position were not verified in this build - an actuator fault is proven by power/ground testing at the door before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25924,26147,26400,26622,26791,27060,27296,27506,27727]);
-RPF_REGISTER("g|1993", [
+RPF_REGISTER("g|1994", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Headlight Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -488,7 +488,7 @@ rows: [
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted, left and right; their numbers by side were not verified in this build - an assembly is replaced on proven damage, lens or internal reflector evidence, and the aim is checked after fitting. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25932,26220,26459,26679,26870,27087,27309,27519,27740]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2022", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Hose O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -560,7 +560,7 @@ rows: [
 companion: '<b>Held honestly:</b> where a hose joint on this car seals with an O-ring, its size/number was not verified in this build - match it off the removed O-ring by size and renew it whenever the joint is opened. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26003,26576,26758,26975,27192,27500,27626]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2029", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Differential Fluid — LSD — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

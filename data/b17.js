@@ -342,7 +342,7 @@ rows: [
 companion: 'Held-spec entry — <b>no blade set is printed as settled for this car yet, on purpose:</b> no genuine A-number and no maker\'s-own-catalog size for the H247 was retrieved this pass, and the commonly quoted 26 in / 19 in front pair traces to non-primary sources whose OE cross (A2468201345) belongs to the previous-generation X156 car — it is not carried over. <b>Measure your front and rear blades before ordering</b>, or confirm the genuine blade numbers by VIN at a Mercedes dealer. No verified specific listing yet — grey rows.'
 }
 ], [4065,4090,4112]);
-RPF_REGISTER("g|1281", [
+RPF_REGISTER("g|1282", [
 {
 partId: 'ac-condenser', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'A/C Condenser — 2025 Toyota RAV4 Gas',
@@ -364,7 +364,7 @@ rows: [
 companion: 'Middle core of the radiator/condenser/intercooler stack pp.522/526. Manual and automatic A/C systems pp.442/447; refrigerant type/charge are a live held entry (underhood label only) — no charge figure invented here. Desiccant integration and seals HELD. Grey rows.'
 }
 ], [13578,13616]);
-RPF_REGISTER("g|1432", [
+RPF_REGISTER("g|1433", [
 // Batch 818: Toyota Grand Highlander 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Toyota', model: 'Grand Highlander', y0: 2025, y1: 2025,
@@ -397,7 +397,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>engine model T24A-FTS, 4-cylinder in line, 4-cycle gasoline with turbocharger, bore and stroke 3.44 x 3.92 in (87.5 x 99.5 mm), displacement 146.0 cu in (2393 cm3), valve clearance automatic adjustment, drive belt tension automatic adjustment</b> — carried from this catalog live 2025 Grand Highlander gas entry (2025 gas book OM0E111U, Specifications p.521); the 2026 gas book pages read this run did not include its engine table, so the table is labelled carried for 2026, confirm by VIN. No output figure is headlined — the owner books print none on this page. This is the Grand Highlander — do NOT use regular Highlander figures. Grey rows.'
 }
 ], [15243,15275,18283]);
-RPF_REGISTER("g|1468", [
+RPF_REGISTER("g|1469", [
 {
 partId: 'transmission-fluid', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 BMW X7 (8-Speed Steptronic — Fluid Spec and Capacity HELD)',
@@ -459,7 +459,7 @@ rows: [
 companion: 'Verified existence, held specification — the same posture as the Batch 1258 S68 entry and the live 2025/2026 engine-null layers. The gearbox itself is verified for the 2024 xDrive40i: <b>EPA FuelEconomy.gov certifies the 2024 xDrive40i with an Automatic (S8)</b> and BMW\'s technical data prints an <b>8-speed automatic</b> for the car. But <b>no 2024 primary source names an ATF specification, a fluid number or a capacity</b> — the 2024 Owner\'s Manual contains no transmission-fluid specification — so none is headlined and none is carried from 2025, 2026 or any other year. Service is by VIN through BMW channels; do not fill on a generic ATF claim. Grey rows are placeholders only.'
 }
 ], [15479,15700,16577,22892,25015,25031]);
-RPF_REGISTER("g|1592", [
+RPF_REGISTER("g|1593", [
 {
 partId: 'transfer-case-fluid', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Transfer Case Fluid — 2026 GMC Yukon 4WD (Capacity 1.6 qt / 1.5 L Verified for 2026 — Fluid Spec HELD, Manual Defers to Dealer)',
@@ -501,7 +501,7 @@ rows: [
 companion: '<b>4WD trucks only. Split verdict, stated plainly:</b> the 2026 combined Yukon/Yukon XL manual verifies the <b>capacity — 1.6 US qt (1.5 L)</b> — but its Recommended Fluids table lists the transfer case as <b>see your dealer</b>: GM names no fluid specification in this book, so <b>none is printed here</b>. Do not pour a generic ATF or gear oil on a forum\'s say-so; confirm the fluid by VIN at a GM parts counter. Grey rows are placeholders only.'
 }
 ], [19105,19241,19290,21247]);
-RPF_REGISTER("g|1716", [
+RPF_REGISTER("g|1717", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'A/C Desiccant — 2026 Chevrolet Trailblazer (Seven-Year Replacement Verified for 2026 in the 2026 Owner\'s Manual — Number HELD)',
@@ -533,7 +533,7 @@ rows: [
 companion: 'Service <b>verified for 2026, number held</b>: the 2026 manual\'s Owner Checks (p.290) order <b>Air Conditioning Desiccant replacement every seven years</b> — the system requires it for longevity and efficient operation, and the book calls the service complex (dealer). The headlamp-fogging desiccant mentioned elsewhere in the book is a DIFFERENT part — do not merge them. No desiccant number was printed in a 2026 source read this run. Grey rows are placeholders only.'
 }
 ], [20555,20572,20640]);
-RPF_REGISTER("g|1800", [
+RPF_REGISTER("g|1801", [
 {
 partId: 'blower-motor', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Blower Motor — 2026 Genesis GV70 (Number HELD)',
@@ -555,7 +555,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
 ], [22385,22432]);
-RPF_REGISTER("g|1948", [
+RPF_REGISTER("g|1949", [
 {
 partId: 'camshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Camshaft Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -707,7 +707,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is the tree second listing for the same camshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the camshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25861,26046,26306,26488,26604,26700,26717,26917,26934,27134,27151,27351,27368,27568,27585]);
-RPF_REGISTER("g|1949", [
+RPF_REGISTER("g|1950", [
 {
 partId: 'crankshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crankshaft Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -849,7 +849,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is the tree second listing for the same crankshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the crankshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25862,26047,26489,26603,26701,26716,26918,26933,27135,27150,27352,27367,27569,27584]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2044", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Blend Door Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -941,7 +941,7 @@ rows: [
 companion: '<b>Held honestly:</b> blend door actuator(s) ARE fitted; their numbers by door position were not verified in this build - an actuator fault is proven by scan-tool actuation and clicking/stuck-door evidence before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26032,26247,26481,26558,26898,27115,27288,27553,27719]);
-RPF_REGISTER("g|2064", [
+RPF_REGISTER("g|2065", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1013,7 +1013,7 @@ rows: [
 companion: '<b>Held honestly:</b> an alternator IS fitted; its number and output rating were not verified in this build - a charging fault is proven by output and voltage-drop testing and by ruling out the battery and cables first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26143,26294,26787,27056,27292,27502,27723]);
-RPF_REGISTER("g|2119", [
+RPF_REGISTER("g|2120", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

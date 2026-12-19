@@ -358,7 +358,7 @@ rows: [
 companion: 'Every US 2025 Q8-family car — V6 and both V8s — runs the <b>ZF 8-speed Tiptronic torque-converter automatic</b> (8HP family); there is no S tronic in this family. Disclosure: the fluid number is carried from this catalog\'s verification for that same ZF 8HP gearbox in the live SQ5 entry — <b>G 060 162, ZF Lifeguard 8</b> — and is stated here as the gearbox-family fluid, to be confirmed by VIN before a service is sold. <b>Disclosure kept from the live entry:</b> Audi\'s own schedule lists <b>no fluid change</b> for this gearbox, while ZF — the box\'s maker — recommends service on high-mileage / hard-use cars; both positions are stated rather than resolved. Never substitute dual-clutch (S tronic) fluid or generic ATF. Grey rows.'
 }
 ], [5410,15593,15744]);
-RPF_REGISTER("g|1312", [
+RPF_REGISTER("g|1313", [
 {
 partId: 'brake-booster', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Brake Booster / EBB — 2025 Honda Pilot (Design Needs Confirmation)',
@@ -380,7 +380,7 @@ rows: [
 companion: 'Braking pp.615-620: ABS/EBD p.620, brake hold p.617; fuse table p.750 lists <b>ABS/VSA MTR 40 A and ABS/VSA FSR 40 A</b>. The book never diagrams the booster, so booster type and master-cylinder integration are <b>NEEDS CONFIRMATION</b> from Honda service information before selling any booster. DOT 3 fluid p.763 (live brake-fluid entry). Grey rows. Grey rows.'
 }
 ], [13760,13983]);
-RPF_REGISTER("g|1358", [
+RPF_REGISTER("g|1359", [
 {
 partId: 'fog-light', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
 title: 'Fog Lamp Assembly — 2025 GMC Yukon (LED, If Equipped)',
@@ -402,7 +402,7 @@ rows: [
 companion: 'Manual p.414: <b>front fog lights (if equipped)</b> are on the list of lights to be replaced by a Toyota dealer — there is no owner fog bulb in the p.479 table and no wattage printed. Do not sell a fog bulb for this year. Lamp, bezel and switch splits by trim HELD by VIN. Grey rows.'
 }
 ], [14314,14390]);
-RPF_REGISTER("g|1516", [
+RPF_REGISTER("g|1517", [
 {
 partId: 'headlight-bulb', make: 'Toyota', model: 'GR86', y0: 2025, y1: 2025,
 title: 'Headlamps — 2025 Toyota GR86 (LED Assemblies, No Bulb Swap — Verified Bulb Table in the 2025 Book)',
@@ -444,7 +444,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2026 manual Light bulbs table (p.389): the only serviceable exterior bulb listed is the <b>back-up light, W16W 16W wedge base</b> — there is NO headlight bulb in the table because the headlamps are LED assemblies. Do not order an H11 or 9005-style bulb for this car — none exists. A failed headlamp is an assembly replacement ordered by VIN and trim (Premium and Yuzu cars add adaptive front lighting). Grey rows.'
 }
 ], [16360,16400,16476,16750]);
-RPF_REGISTER("g|1557", [
+RPF_REGISTER("g|1558", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake — 2026 Chevrolet Silverado 1500 (EPB Verified for 2026; Actuator Number HELD)',
@@ -496,7 +496,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 parking-brake actuator number; the existing catalog entry is scoped to <b>2025</b> only. Rear brake work on this car starts with the parking-brake service procedure for the actual car, never with force. Numbers HELD by VIN. Grey rows.'
 }
 ], [17511,22416,22496,22536,22576]);
-RPF_REGISTER("g|1572", [
+RPF_REGISTER("g|1573", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'TPMS — 2026 Honda Accord (System Type Carried as Indirect — Confirm on Your Car; No Sensor Number Printed)',
@@ -518,7 +518,7 @@ rows: [
 companion: '<b>Carried context, stated plainly:</b> this catalog\'s live Civic entries document this generation\'s TPMS as an <b>indirect</b> system (wheel-speed based — no in-wheel pressure sensors to buy), carried for 2026 and labelled carried; the 2026 manual material read this run confirms TPMS is standard equipment but does not re-state the sensing method, so <b>confirm on YOUR car</b>: if a tire shop finds no sensor in the wheel, there is none to replace, and the system is recalibrated after rotations and pressure changes per the manual. No sensor part number is printed. Grey rows are placeholders only.'
 }
 ], [17814,17970]);
-RPF_REGISTER("g|1828", [
+RPF_REGISTER("g|1829", [
 {
 partId: 'serpentine-belt', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
 title: 'Serpentine / Auxiliary Belt — 2026 Volvo XC40 B4 / B5 — HELD (No 2026 Belt Data Primary-Verified)',

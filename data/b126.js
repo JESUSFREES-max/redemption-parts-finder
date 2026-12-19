@@ -396,7 +396,7 @@ rows: [
 companion: 'Manual p.567 RX350h: <b>4.5 qt. (4.3 L) with filter, 4.2 qt. (4.0 L) without</b>, reference. P.568: <b>ILSAC GF-6B, SAE 0W-16</b>; 0W-20 may be used if 0W-16 unavailable but <b>must be replaced with 0W-16 at next change</b>. P.472: low to refill-upper <b>1.6 qt. (1.5 L)</b>, reset oil maintenance in center display. TRAP: RX500h same pages is 5.6 qt 0W-20. Grey rows.'
 }
 ], [11553,11578]);
-RPF_REGISTER("g|1140", [
+RPF_REGISTER("g|1141", [
 {
 partId: 'fuel-tank', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Fuel Tank — 2025 Buick Envision (FWD 15.9 gal vs AWD 16.1 gal)',
@@ -478,7 +478,7 @@ rows: [
 companion: 'Capacity <b>verified for 2026</b> in the genuine 2026 Mazda3 Owner Manual (8NR3-EA-25G) Capacities p.10-65: U.S.A./Canada/Israel <b>FWD 50.0 L (13.2 US gal), AWD 48.0 L (12.7 US gal)</b> (the Mexico FWD 51.0 L line is a different market). For 2026 every turbo and the Carbon Edition are AWD, the rest FWD (Mazda Newsroom). The tank part number itself is <b>HELD</b> — no number is printed in the book — and pump, sender and seal numbers are held with it; sedan/hatch and FWD/AWD interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12345,12377,12499,12652,12737,12874,12961,18122]);
-RPF_REGISTER("g|1335", [
+RPF_REGISTER("g|1336", [
 {
 partId: 'fuel-pump', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Fuel Pump — 2025 Toyota Camry Hybrid (Number Held)',
@@ -500,7 +500,7 @@ rows: [
 companion: 'Manual p.428 documents the <b>fuel pump shut off system</b>: when the engine stalls or an airbag inflates in a collision, the system <b>stops the supply of fuel to the engine</b>; restart by turning the switch to ACC or OFF and restarting — and if fuel has leaked on the ground the fuel system is damaged and must be repaired, do not restart. Pump module, sender and seal numbers HELD by VIN; tank is the live fuel-tank entry. Grey rows.'
 }
 ], [14068,14383]);
-RPF_REGISTER("g|1401", [
+RPF_REGISTER("g|1402", [
 {
 partId: 'coolant-reservoir', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Coolant Reservoirs — 2025 Lexus UX 300h (Two Reservoirs: Engine MAX/MIN, PCU F/L) — HELD',
@@ -522,7 +522,7 @@ rows: [
 companion: '<b>Held honestly:</b> No reservoir number was verified for 2026 this run. This hybrid has more than one coolant circuit (engine and power control unit, live coolant entry) — identify which reservoir is on the car before ordering, and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14754,20741]);
-RPF_REGISTER("g|1496", [
+RPF_REGISTER("g|1497", [
 {
 partId: 'ac-refrigerant', make: 'Audi', model: 'Q3', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Audi Q3 (Type and Charge on the Engine-Compartment Sticker — HELD)',
@@ -544,7 +544,7 @@ rows: [
 companion: '<b>Held honestly:</b> as in the 2025 layer, the manual line for this car does NOT print a refrigerant type or charge — the <b>sticker in the engine compartment provides the type and amount</b>, and the refrigerant is flammable, so the system is serviced by qualified technicians only. No 2026 source read this run changes that. <b>Trap:</b> the live catalog\'s 2017 Q7 entry is an <b>R134a</b> car with gram charges — <b>none of that carries to 2026</b>. Read the sticker before any A/C work; this is a recover-and-charge-by-weight job, not a top-off can. Grey rows are placeholders only.'
 }
 ], [15796,20380]);
-RPF_REGISTER("g|1536", [
+RPF_REGISTER("g|1537", [
 {
 partId: 'thermostat', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Thermostat — 2026 Hyundai Santa Fe 2.5L Turbo (Number HELD)',
@@ -606,7 +606,7 @@ rows: [
 companion: '<b>Held honestly:</b> no thermostat number, opening temperature, housing design or integrated-module form for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed, and no conventional thermostat or housing is sold on habit for this generation. The cooling context IS verified for 2026 (own coolant entry): DEX-COOL 50/50 only, system 6.4 qt (6.1 L). Seal and gasket audit with any cooling work. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17105,17176,17224,17410,17840,17925]);
-RPF_REGISTER("g|1831", [
+RPF_REGISTER("g|1832", [
 {
 partId: 'turbocharger', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Turbocharger — 2026 Chevrolet Blazer 2.0L Turbo (LSY Only; Number HELD)',
@@ -628,7 +628,7 @@ rows: [
 companion: 'audiusa.com 2026 Audi Q3 inventory vehicle pages (Audi USA, read first-hand this run): the one 2026 engine is <b>Turbocharged</b> (I-4 DOHC / 16V / Direct Injection / Turbocharged) — the turbo exists on every 2026 US car. <b>HELD on the number:</b> no Audi primary source read this run pins a turbocharger unit number to the 2026 car, so none is printed and no prior-generation unit is carried forward. Confirm by VIN, and plan the oil/coolant feed seals the job disturbs once the number is confirmed. Grey rows are placeholders only.'
 }
 ], [22813,22877]);
-RPF_REGISTER("g|1941", [
+RPF_REGISTER("g|1942", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -700,7 +700,7 @@ rows: [
 companion: '<b>Held honestly:</b> front brake rotors ARE fitted; their numbers/dimensions were not verified in this build - matched by VIN, condemned on measured thickness/runout, never resurfaced below minimum. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25847,26112,26321,26763,27048,27265,27474]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2046", [
 {
 partId: 'wheel-rim', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wheel / Rim — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

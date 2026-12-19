@@ -375,7 +375,7 @@ rows: [
 companion: 'Manual p.406 L8T VIN 7: spark plug gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, preset by manufacturer; <b>re-gapping is not recommended and can damage the plug</b>. Diesel has no spark plugs in this entry. Plug/coil/wire numbers were not in pages read and are HELD by VIN; price any hunt as a set of 8, counterfeit floor checked on seller evidence. Grey rows.'
 }
 ], [11455,11723]);
-RPF_REGISTER("g|1147", [
+RPF_REGISTER("g|1148", [
 {
 partId: 'key-fob-battery', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Key Fob Battery — 2025 Buick Envision (CR2450 Lithium — Not CR2032)',
@@ -507,7 +507,7 @@ rows: [
 companion: 'Cell <b>verified for 2026</b>: the 2026 manual Remote Key battery procedure states <b>insert the new battery with the positive side facing up; replace with a CR2450 Lithium or equivalent battery</b>. <b>Trap:</b> the 2019-2020 Envision fob in this catalog took CR2032 — this generation takes the larger CR2450. Confirm against the cell that comes out of YOUR fob. Grey rows.'
 }
 ], [12365,12453,12603,12638,12695,12758,12789,12972,13305,17904,19296,19416,20499]);
-RPF_REGISTER("g|1224", [
+RPF_REGISTER("g|1225", [
 {
 partId: 'thermostat', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Thermostat — 2025 Toyota 4Runner 2.4L Turbo (Integration Held)',
@@ -630,7 +630,7 @@ rows: [
 companion: '<b>Held honestly:</b> no thermostat part number, opening temperature, or housing arrangement for the L84/L87 was verified from a primary GM source naming the 2025 Yukon in this run, so none is printed — confirm whether the thermostat is serviced alone or as a housing assembly by VIN before ordering. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Capacities, p.411), read first-hand this run, splits the engine cooling system by engine — <b>5.3L V8 14.8 L (15.6 qt); 6.2L V8 14.3 L (15.1 qt)</b> — and the live 2025 coolant-antifreeze entries carry the DEX-COOL 50/50 (GMW3420) spec from the same book. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same thermostat number on this same basis; carried as corroboration only. Modern GM V8s may integrate the thermostat into a housing/module, so do not assume a standalone old-style thermostat or borrow an earlier truck\'s part. Grey rows are placeholders only.'
 }
 ], [13147,13691,13893,13927,13961,14027,20578,20827,20857,20980,20993,25613]);
-RPF_REGISTER("g|1471", [
+RPF_REGISTER("g|1472", [
 {
 partId: 'tire-mobility-kit', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Tire Repair Set — 2025 BMW X7 (Sealant Bottle + Compressor, Book p.358 — Kit Number HELD)',
@@ -672,7 +672,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the BMW kit number — no BMW primary source read this run prints one for 2026, so none is published, the same hold as the 2025 layer (whose book describes the set: sealant bottle with filler hose and a compressor, stored in the cargo area — carried G60 context). The set temporarily seals minor tire damage so driving can continue. Check the sealant bottle\'s expiry date whenever the set is checked and replace an expired or used bottle by VIN. Grey rows.'
 }
 ], [15490,15711,16589,23023]);
-RPF_REGISTER("g|1504", [
+RPF_REGISTER("g|1505", [
 {
 partId: 'rear-brake-rotors', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Mercedes-Benz E-Class (Disc Size/Number HELD — Measure, Order by VIN)',
@@ -714,7 +714,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a disc number or diameter to the 2026 U11, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines rear disc <b>34216799369</b> at 300 mm (cross-reference level there) — carried only. Measure the disc on the car and order by VIN. Rotors are replaced in <b>pairs</b>. Grey rows are placeholders only.'
 }
 ], [15872,22989,23017,23171]);
-RPF_REGISTER("g|1515", [
+RPF_REGISTER("g|1516", [
 {
 partId: 'spare-tire', make: 'Toyota', model: 'GR86', y0: 2025, y1: 2025,
 title: 'Spare Tire — 2025 Toyota GR86 — HELD (No Factory Spare Verified; Check the Trunk Well)',
@@ -746,7 +746,7 @@ rows: [
 companion: '<b>Held honestly:</b> no source read this run verifies a factory spare tire size for the US 2026 GR86, and the 2026 manual\'s flat-tire procedure works through the emergency tire puncture repair kit rather than a spare swap — so no size is headlined. Check what is actually in the trunk well of your car before ordering anything; if the car carries the repair kit, see the tire-repair-kit entry. Grey rows are placeholders only.'
 }
 ], [16357,16438,16747]);
-RPF_REGISTER("g|1522", [
+RPF_REGISTER("g|1523", [
 {
 partId: 'complete-transmission', make: 'Hyundai', model: 'Palisade', engine: '3.5L V6', y0: 2026, y1: 2026,
 title: 'Transmission — 2026 Hyundai Palisade 3.5L V6 (8-Speed Automatic, Shift-by-Wire — Assembly Number HELD)',
@@ -798,7 +798,7 @@ rows: [
 companion: '<b>Verified:</b> the 2027 gas car routes power through an <b>8-speed automatic</b> to the front wheels or available AWD (Kia America 2027 release, read first-hand; fluid and 7.5 qt capacity in the 2027 owner\'s manual). <b>Held honestly:</b> no assembly number for the new unit was read on a Kia primary page this run, so none is printed. Assembly, converter and calibration are by VIN. Grey rows.'
 }
 ], [16821,17102,17315,17360,17439]);
-RPF_REGISTER("g|1598", [
+RPF_REGISTER("g|1599", [
 {
 partId: 'rear-brake-rotors', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 GMC Yukon (13.6 x 1.0 in / 345 x 20.0 mm, Verified for 2026 in GMC Pressroom — Rotor Number HELD)',
@@ -820,7 +820,7 @@ rows: [
 companion: 'Fitment entry, <b>verified for 2026</b> on size: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the <b>rear disc at 13.6 x 1.0 in (345 x 20.0 mm), vented Duralife</b>. No GM rotor number was verified for 2026, so none is printed. The rear calipers carry the electric parking brake — put them in service mode before piston work. Grey rows are placeholders only.'
 }
 ], [19113,21255]);
-RPF_REGISTER("g|1811", [
+RPF_REGISTER("g|1812", [
 {
 partId: 'rear-shock-absorber', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Ford Mustang Mach-E (Integral link; numbers HELD)',
@@ -862,7 +862,7 @@ rows: [
 companion: 'BMW Group U.S. press release (June 18, 2024, read first-hand this run): the rear axle is a <b>five-link axle in lightweight aluminum/steel construction</b> on both models, with M-specific elastokinematics and electronically controlled Adaptive M dampers on the M50. Damper numbers HELD by model, suspension option and VIN — never sell an M50 electronic damper as a 30 part or the reverse. Job label <b>pair</b> where both sides are replaced. Grey rows.'
 }
 ], [22502,22542,22582,22625]);
-RPF_REGISTER("g|1874", [
+RPF_REGISTER("g|1875", [
 {
 partId: 'oil-filter', make: 'BMW', model: 'X6', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 BMW X6 (Cartridge, By Engine/VIN — Numbers HELD For 2026, Order By VIN)',
@@ -884,7 +884,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cartridge number for any engine in this merged scope, and the V8 / OCTA numbers were HELD in this catalog\'s live 2025 layer too, so no number is headlined here. CARRIED CONTEXT (labelled, not 2026 headlines): the live layer carries the Ingenium cartridges <b>LR073669</b> for the 2.0L P300 (90/110) and <b>LR133455</b> for the 3.0L I6 (P400 AND the six-cylinder 130 P300) — named here only so the carried context is auditable; neither is asserted for 2026, and neither fits a V8 car. The filter CAP LR133514 is a separate service part, not the filter. <b>Trap:</b> the two Ingenium elements do not interchange — a 130 P300 ordered as a 2.0L car gets the wrong cartridge. Order by VIN and match the number on the element removed. Grey rows are placeholders only.'
 }
 ], [23348,23368]);
-RPF_REGISTER("g|1978", [
+RPF_REGISTER("g|1979", [
 {
 partId: 'intake-manifold-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Intake Manifold Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -976,7 +976,7 @@ rows: [
 companion: '<b>Held honestly:</b> an intake manifold gasket IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25911,26054,26347,26544,26708,26925,27142,27359,27576]);
-RPF_REGISTER("g|2038", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'wiper-blades-front', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Wiper Blades — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1046,9 +1046,19 @@ rows: [
 { brand: 'Honda', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front wiper blades ARE fitted; their lengths by side were not verified in this build, so no lengths are printed - driver and passenger sides can differ, so match each side off its removed blade. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Front Wiper Blades - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Front Wiper Blades - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Front Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front wiper blades ARE fitted; their lengths were not verified in this build - no lengths are printed here; match each removed blade by length and connector form, driver and passenger sides may differ. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1516-1519). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26025,26078,26686,26878,27095,27317,27527]);
-RPF_REGISTER("g|2109", [
+], [26025,26078,26686,26878,27095,27317,27527,27763]);
+RPF_REGISTER("g|2110", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
