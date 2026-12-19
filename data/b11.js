@@ -1246,8 +1246,18 @@ rows: [
 { brand: 'Kia', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a chain tensioner IS fitted; its number was not verified in this build - tensioner condition is judged during chain diagnosis. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Timing Chain Tensioner - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing chain tensioners ARE fitted on this engine; their numbers by position were not verified in this build - a tensioner fault is proven by start-up rattle and inspection evidence before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1520-1523). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25945,26042,26303,26485,26696,26913,27130,27347,27564]);
+], [25945,26042,26303,26485,26696,26913,27130,27347,27564,27778]);
 RPF_REGISTER("g|2008", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

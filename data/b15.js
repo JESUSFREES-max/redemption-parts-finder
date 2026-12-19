@@ -977,8 +977,18 @@ rows: [
 { brand: 'Kia', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil pan sealing form on this engine (cut gasket versus liquid gasket) was not verified to a Kia number in this build - confirm the form on the car before ordering; see also the oil pan sealant entry. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Oil Pan Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil pan sealing IS fitted on this engine; whether it is a formed gasket, sealant, or both, and any number, were not verified in this build - confirm the sealing form before ordering, and prove the leak is the pan seal and not a drain plug, filter or sensor leak first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1520-1523). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25865,26542,26706,26923,27140,27357,27574]);
+], [25865,26542,26706,26923,27140,27357,27574,27787]);
 RPF_REGISTER("g|2060", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
