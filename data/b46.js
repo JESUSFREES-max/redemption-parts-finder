@@ -866,5 +866,15 @@ rows: [
 { brand: 'Kia', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> A/C O-rings ARE fitted throughout the system; their sizes by joint were not verified in this build - an O-ring is matched by measured size at the joint being opened, and disturbed joints always get new rings. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'A/C O-Ring (by Size) - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'A/C O-Ring (by Size) - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C O-ring number or size chart was not verified in this build - O-rings are sized from the old ring at the joint being opened, and every opened joint gets a new ring. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Corolla finish). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26033,26250,26561,26901,27118,27291,27556,27722,27934]);
+], [26033,26250,26561,26901,27118,27291,27556,27722,27934,28192]);

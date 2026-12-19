@@ -1358,5 +1358,15 @@ rows: [
 { brand: 'Kia', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tires ARE fitted; their size was not verified in this build, so no size is printed - the size on the tire placard and the tires fitted to this car govern, and tires are priced per corner with fitting counted. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Tire - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tires ARE fitted; their size was not verified in this build - the size, load index and speed rating are read from the tire sidewall and the driver-door placard on this car before ordering, and tires are replaced in axle pairs at minimum. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Corolla finish). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26664,26902,27119,27332,27542,27755,27981]);
+], [26664,26902,27119,27332,27542,27755,27981,28193]);

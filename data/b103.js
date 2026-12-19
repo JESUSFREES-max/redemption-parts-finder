@@ -918,8 +918,18 @@ rows: [
 { brand: 'Toyota', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a knock sensor IS fitted; its number was not verified in this build. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Knock Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a knock sensor IS fitted; its number was not verified in this build - a sensor fault is proven by circuit testing and a scan-tool knock check before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Monte Carlo open). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25907,26049,26310,26491,26703,26920,27137,27354,27571,27784,27999]);
+], [25907,26049,26310,26491,26703,26920,27137,27354,27571,27784,27999,28209]);
 RPF_REGISTER("g|1978", [
 {
 partId: 'timing-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1020,5 +1030,15 @@ rows: [
 { brand: 'Toyota', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing cover gasket IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Timing Cover Gasket - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing cover gasket IS fitted; its number was not verified in this build - the gasket is renewed whenever the cover is removed, and the front seal is counted with the job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Monte Carlo open). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25910,26344,26541,26705,26922,27139,27356,27573,27786,28001]);
+], [25910,26344,26541,26705,26922,27139,27356,27573,27786,28001,28211]);

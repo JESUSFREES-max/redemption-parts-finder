@@ -745,8 +745,18 @@ rows: [
 { brand: 'Toyota', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a camshaft position sensor form was not verified in this build - see also the cam position sensor entry for this car, and never buy both views for the same job; a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Camshaft Position Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a camshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal and circuit testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Monte Carlo open). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25861,26046,26306,26488,26604,26700,26717,26917,26934,27134,27151,27351,27368,27568,27585,27781,27799,27996,28086]);
+], [25861,26046,26306,26488,26604,26700,26717,26917,26934,27134,27151,27351,27368,27568,27585,27781,27799,27996,28086,28206]);
 RPF_REGISTER("g|1950", [
 {
 partId: 'crankshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -927,8 +937,18 @@ rows: [
 { brand: 'Toyota', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a crankshaft position sensor form was not verified in this build - see also the crank position sensor entry for this car, and never buy both views for the same job; a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Crankshaft Position Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - this engine uses more than one crank sensor view in some catalogs, so the sensor form and location are matched to the one removed; a fault is proven by signal and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Monte Carlo open). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25862,26047,26489,26603,26701,26716,26918,26933,27135,27150,27352,27367,27569,27584,27782,27798,27997,28087]);
+], [25862,26047,26489,26603,26701,26716,26918,26933,27135,27150,27352,27367,27569,27584,27782,27798,27997,28087,28207]);
 RPF_REGISTER("g|2044", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1029,8 +1049,18 @@ rows: [
 { brand: 'Kia', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> blend door actuators ARE fitted; their numbers by position were not verified in this build - the failed actuator is identified by scan and access on the car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Blend Door Actuator - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a blend door actuator form was not verified in this build - the temperature-door control form fitted to this car is confirmed on the car before ordering, and a fault is proven by door movement and control testing first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Corolla finish). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26032,26247,26481,26558,26898,27115,27288,27553,27719,27931]);
+], [26032,26247,26481,26558,26898,27115,27288,27553,27719,27931,28189]);
 RPF_REGISTER("g|2065", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

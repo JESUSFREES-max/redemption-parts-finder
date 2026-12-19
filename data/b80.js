@@ -987,8 +987,18 @@ rows: [
 { brand: 'Toyota', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain IS fitted; its number was not verified in this build - a chain fault is proven by noise, stretch and timing testing before the chain is condemned, and guides and tensioner are counted with the job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Timing Chain - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain IS fitted; its number was not verified in this build - see also the timing chain kit entry for this car, and never buy both views for the same job; a chain is replaced on proven stretch, guide wear or noise, with the tensioner and guides counted with the job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Monte Carlo open). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990]);
+], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202]);
 RPF_REGISTER("g|2125", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

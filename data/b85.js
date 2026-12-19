@@ -1189,8 +1189,18 @@ rows: [
 { brand: 'Toyota', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a PCV hose IS fitted; its number was not verified in this build - a hose is matched by measured size at the run being replaced. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'PCV Hose - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> PCV hoses ARE fitted; their numbers by run were not verified in this build - hose is matched by shape and inside diameter to the piece removed, and a collapsed or cracked hose is replaced, not cleaned and reused. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Monte Carlo open). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26081,26350,26550,26715,26932,27149,27366,27583,27797,28011]);
+], [26081,26350,26550,26715,26932,27149,27366,27583,27797,28011,28220]);
 RPF_REGISTER("g|2106", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

@@ -674,8 +674,18 @@ rows: [
 { brand: 'Kia', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C refrigerant specification and charge amount apply to this car; the exact refrigerant type and charge were not verified in this build, so none is printed - the type on the underhood label for this car governs, and types are never mixed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'A/C Refrigerant - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the refrigerant type for this 1998 car is R-134a; the total charge weight was not verified in this build - the charge is read from the underhood A/C label on this car before any refrigerant is bought, and a low charge means a leak to find, not just a top-up. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Corolla finish). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26559,26899,27116,27289,27554,27720,27932]);
+], [26559,26899,27116,27289,27554,27720,27932,28190]);
 RPF_REGISTER("g|2100", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

@@ -784,8 +784,18 @@ rows: [
 { brand: 'Kia', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this car carries a tire mobility kit (compressor + sealant) was not verified in this build - it is the alternative to a spare on cars so equipped, not an addition to one; sealant has an expiry date, so check the date on the bottle fitted before relying on it. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Tire Mobility Kit - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no tire mobility kit number was verified in this build - mobility kits are a later, spare-less arrangement; this car carries a spare (see the spare tire entries), so no mobility kit is bought for it. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Corolla finish). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26038,26909,27126,27339,27549,27762,27988]);
+], [26038,26909,27126,27339,27549,27762,27988,28200]);
 RPF_REGISTER("g|2104", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
