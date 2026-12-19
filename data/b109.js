@@ -976,8 +976,18 @@ rows: [
 { brand: 'Kia', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a wiper motor IS fitted; its number was not verified in this build - a motor fault is proven by electrical testing and ruling out the linkage first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-motor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Wiper Motor - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Wiper Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a wiper motor IS fitted; its number was not verified in this build - a motor fault is proven by power, ground and linkage testing before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25435,26026,26229,26463,26688,26880,27097,27319,27529,27765,27964]);
+], [25435,26026,26229,26463,26688,26880,27097,27319,27529,27765,27964,28170]);
 RPF_REGISTER("g|1945", [
 {
 partId: 'belt-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1078,8 +1088,18 @@ rows: [
 { brand: 'Kia', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a belt tensioner IS fitted; its number was not verified in this build - a tensioner fault is proven by deflection and bearing testing, and it is counted with any belt job. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'belt-tensioner', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Belt Tensioner - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a belt tensioner IS fitted; its number was not verified in this build - see also the drive belt tensioner entry for this car, and never buy both views for the same job; a tensioner fault is proven by travel, bearing and belt-tracking checks first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25855,26215,26454,26674,26864,27081,27303,27513,27734,27944]);
+], [25855,26215,26454,26674,26864,27081,27303,27513,27734,27944,28154]);
 RPF_REGISTER("g|2063", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

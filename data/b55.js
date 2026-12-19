@@ -1036,3 +1036,35 @@ rows: [
 companion: '<b>Interval verified for 2026, number held:</b> the genuine 2026 Duramax supplement\'s Maintenance Schedule (p.60) reads <b>Replace fuel filter every 36,000 km (22,500 mi), or every two years, or when the CHANGE FUEL FILTER message comes on, whichever comes first</b> — sooner with biodiesel use, excessive dust, off-road or extended towing (towing is this truck\'s home ground — do not stretch it). The supplement carries a full Fuel Filter Replacement procedure (p.24) and a fuel filter life display. <b>No filter part number is printed in the 2026 books read</b>, so none is headlined — confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19606,19774]);
+RPF_REGISTER("g|2128", [
+{
+partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Power Steering Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Power Steering Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Power Steering Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Power Steering Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a power steering fluid applies only if this car has hydraulic steering; its steering form was not verified in this build, so no fluid spec is printed - confirm the steering form on the car first (see the power steering pump entry). Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Power Steering Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Power Steering Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Power Steering Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Power Steering Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a power steering fluid applies only if this car has hydraulic steering; its steering form was not verified in this build, so no fluid spec is printed - confirm the steering form on the car first (see the power steering pump entry). Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Power Steering Fluid - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Power Steering Fluid - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Power Steering Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Power Steering Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a power steering fluid specification was not verified in this build - the fluid type is read from the reservoir cap or owner manual for this car before buying, and a low level means a leak to find, not just a top-up. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [27675,27888,28146]);

@@ -998,5 +998,15 @@ rows: [
 { brand: 'Kia', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight bulbs ARE fitted; their bulb type and number were not verified in this build, so no bulb type is printed - the type marked on the bulb removed from this car governs, and bulbs are priced as a pair. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Headlight Bulb - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a headlight bulb form was not verified in this build - the bulb type is read off the bulb removed from this car before ordering, and a lamp fault is proven by power and ground testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26869,27086,27308,27518,27739,27954]);
+], [26869,27086,27308,27518,27739,27954,28159]);

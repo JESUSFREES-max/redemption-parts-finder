@@ -760,8 +760,18 @@ rows: [
 { brand: 'Kia', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a serpentine drive belt IS fitted; its number and length were not verified in this build - belt routing and length are confirmed against the routing diagram on the car before ordering, and tensioner and idlers are counted with the job. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Serpentine Belt - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a serpentine belt IS fitted; its number was not verified in this build - see also the drive belt entry for this car, and never buy both views for the same job; a belt is replaced on proven cracking, glazing or stretch, and the routing is photographed before removal. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25854,26212,26861,27078,27300,27510,27731,27941]);
+], [25854,26212,26861,27078,27300,27510,27731,27941,28151]);
 RPF_REGISTER("g|1951", [
 {
 partId: 'coolant-temperature-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

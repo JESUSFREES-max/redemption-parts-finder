@@ -516,8 +516,18 @@ rows: [
 { brand: 'Kia', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side were not verified in this build - an assembly is replaced on proven lens or housing damage, and bulbs and aiming are counted with the job. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Headlight Assembly - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a headlight assembly IS fitted; its number was not verified in this build by side - an assembly is replaced on proven damage or lens failure, and aim is checked after replacement. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955]);
+], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160]);
 RPF_REGISTER("g|2022", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

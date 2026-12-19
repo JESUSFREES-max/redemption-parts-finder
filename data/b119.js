@@ -937,5 +937,15 @@ rows: [
 { brand: 'Kia', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake light bulbs ARE fitted; their bulb type and number were not verified in this build - the type marked on the bulb removed from this car governs, and a brake-light fault is proven to be the bulb and not the switch or wiring first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Brake Light Bulb - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Brake Light Bulb - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake light bulb form was not verified in this build - the bulb type is read off the bulb removed from this car before ordering, and a lamp fault is proven by switch and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26682,26873,27090,27312,27522,27743,27958]);
+], [26682,26873,27090,27312,27522,27743,27958,28163]);

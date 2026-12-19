@@ -748,5 +748,15 @@ rows: [
 { brand: 'Honda', part: 'Clutch Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> clutch hydraulic fluid applies only on a manual car and on this model shares the brake-fluid system in the form this part type assumes was not fully verified in this build - confirm the transmission and reservoir arrangement on the car before ordering; see the brake fluid entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-fluid', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Clutch Fluid - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Clutch Fluid - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Clutch Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Clutch Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a clutch fluid form was not verified in this build - it applies only to manual-transmission cars with a hydraulic clutch; the fluid type is read from the reservoir cap or owner manual for this car before buying. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26019,26854,27008,27225,27434]);
+], [26019,26854,27008,27225,27434,28144]);

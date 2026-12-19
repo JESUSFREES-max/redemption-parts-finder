@@ -917,5 +917,15 @@ rows: [
 { brand: 'Kia', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this Lighting-view part type is counted separately in the coverage tree; the exterior bulb set on this car was not verified in this build - see also the individual bulb entries for this car, and never buy both views for the same bulb. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Exterior Light Bulbs - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exterior light bulbs ARE fitted; their types by position were not verified in this build - this is the collective view; see also the individual bulb entries for this car, and never buy both views for the same job. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26461,26685,26876,27093,27315,27525,27746,27961]);
+], [26461,26685,26876,27093,27315,27525,27746,27961,28166]);
