@@ -1079,8 +1079,18 @@ rows: [
 { brand: 'Kia', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this car carries a tire repair kit instead of a spare was not verified in this build - check what is actually in the under-floor compartment before ordering, and do not buy a repair kit and a spare kit blindly for the same car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1516-1519). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Tire Repair Kit - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a tire repair kit was not verified in this build - the equipment actually fitted in this cars load floor governs before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [16439,26037,26670,26908,27125,27338,27548,27761]);
+], [16439,26037,26670,26908,27125,27338,27548,27761,27987]);
 RPF_REGISTER("g|1535", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
@@ -1259,8 +1269,18 @@ rows: [
 { brand: 'Kia', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V battery cables; their numbers/form were not verified in this build - a terminal is condemned on proven cracking, stretching or voltage-drop evidence; when assembling any electrical connection, add dielectric grease to prevent corrosion. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Battery Terminal Ends - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their form was not verified in this build - a terminal fault is proven by voltage-drop testing, and the ends fitted to this car govern before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25962,26237,26470,26659,26888,27105,27327,27537,27750]);
+], [25962,26237,26470,26659,26888,27105,27327,27537,27750,27976]);
 RPF_REGISTER("g|2035", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1403,5 +1423,15 @@ rows: [
 { brand: 'Kia', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> liftgate support struts ARE fitted (this is an SUV liftgate); their numbers were not verified in this build - struts are replaced in pairs and condemned on proven inability to hold the gate open. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Liftgate Support Strut - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> liftgate support struts ARE fitted; their numbers were not verified in this build - struts are priced and replaced as a pair, and a weak strut is proven on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26451,26655,26860,27014,27231,27679]);
+], [26451,26655,26860,27014,27231,27679,27970]);

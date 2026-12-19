@@ -832,8 +832,18 @@ rows: [
 { brand: 'Kia', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a wiper linkage IS fitted; its number was not verified in this build - a linkage fault is proven by seized-pivot or stripped-drive evidence with the motor running before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1516-1519). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Wiper Linkage - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Wiper Linkage - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a wiper linkage IS fitted; its number was not verified in this build - a linkage fault is proven by inspection of the pivots and bushings on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26027,26230,26464,26689,26881,27098,27320,27530,27766]);
+], [26027,26230,26464,26689,26881,27098,27320,27530,27766,27965]);
 RPF_REGISTER("g|2087", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

@@ -560,5 +560,15 @@ rows: [
 { brand: 'Kia', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a battery charger / maintainer is a universal shop accessory, not a car-specific part - no car-specific number applies and none is printed here; any quality 12V charger/maintainer rated for this battery type serves. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-charger', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Battery Charger / Maintainer - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a battery charger / maintainer is shop equipment used with this car, not a part fitted to it; no vehicle part number applies - charger choice is by battery type and size on the car being charged. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26663,26892,27109,27331,27541,27754]);
+], [26663,26892,27109,27331,27541,27754,27980]);

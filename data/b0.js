@@ -1066,8 +1066,18 @@ rows: [
 { brand: 'Kia', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front wiper blades ARE fitted; their lengths were not verified in this build - no lengths are printed here; match each removed blade by length and connector form, driver and passenger sides may differ. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1516-1519). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Front Wiper Blades - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Front Wiper Blades - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Front Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front wiper blades ARE fitted; their lengths by side were not verified in this build, so no length is printed - blade length is measured on the blades removed from this car before ordering, and blades are priced as the front pair. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26025,26078,26686,26878,27095,27317,27527,27763]);
+], [26025,26078,26686,26878,27095,27317,27527,27763,27962]);
 RPF_REGISTER("g|2110", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

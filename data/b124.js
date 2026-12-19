@@ -764,8 +764,18 @@ rows: [
 { brand: 'Kia', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this car carries a tire mobility kit (compressor + sealant) was not verified in this build - it is the alternative to a spare on cars so equipped, not an addition to one; sealant has an expiry date, so check the date on the bottle fitted before relying on it. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1516-1519). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Tire Mobility Kit - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a tire mobility kit (compressor + sealant) was not verified in this build - it is the alternative to a spare on cars so equipped, not an addition to one; sealant has an expiry date, so check the date on the bottle fitted before relying on it. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26038,26909,27126,27339,27549,27762]);
+], [26038,26909,27126,27339,27549,27762,27988]);
 RPF_REGISTER("g|2104", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

@@ -907,5 +907,15 @@ rows: [
 { brand: 'Kia', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the general exterior bulb view for this car - every exterior bulb is covered individually above by position; do not buy a bulb twice under two names. No bulb types are printed here; match each removed bulb exactly. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Exterior Light Bulbs - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this Lighting-view part type is counted separately in the coverage tree; the exterior bulb set on this car was not verified in this build - see also the individual bulb entries for this car, and never buy both views for the same bulb. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26461,26685,26876,27093,27315,27525,27746]);
+], [26461,26685,26876,27093,27315,27525,27746,27961]);

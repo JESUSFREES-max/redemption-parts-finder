@@ -750,8 +750,18 @@ rows: [
 { brand: 'Kia', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a serpentine drive belt IS fitted; its length/part number was not verified in this build - a belt is condemned on cracking, glazing or proven slip evidence, and the tensioner and pulleys are checked at the same time; match the routing off the underhood diagram. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Serpentine Belt - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a serpentine drive belt IS fitted; its number and length were not verified in this build - belt routing and length are confirmed against the routing diagram on the car before ordering, and tensioner and idlers are counted with the job. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25854,26212,26861,27078,27300,27510,27731]);
+], [25854,26212,26861,27078,27300,27510,27731,27941]);
 RPF_REGISTER("g|1951", [
 {
 partId: 'coolant-temperature-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

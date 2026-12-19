@@ -983,5 +983,15 @@ rows: [
 { brand: 'Kia', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the general drive belt tensioner view for this car - the belt tensioner covered above serves this engine; do not buy the same tensioner twice under two names. Its number was not verified in this build. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Drive Belt Tensioner - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this Belts-view part type is counted separately in the coverage tree; its form on this car was not verified in this build - see also the belt-tensioner entry for this car, and never buy both views for the same tensioner. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26023,26216,26455,26675,26865,27082,27304,27514,27735]);
+], [26023,26216,26455,26675,26865,27082,27304,27514,27735,27945]);

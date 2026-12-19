@@ -1417,5 +1417,15 @@ rows: [
 { brand: 'Kia', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> vacuum hoses are fitted on this engine; they are serviced by size and routing off the removed hose - no single catalog number applies, and a vacuum leak is proven by smoke or scan-data testing before hoses are renewed wholesale. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Vacuum Hose - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum hoses ARE fitted; their sizes by run were not verified in this build - a vacuum hose is matched by measured inside diameter at the run being replaced, and a vacuum leak is proven by testing before hoses are blamed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26024,26219,26458,26678,26868,27085,27307,27517,27738]);
+], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948]);

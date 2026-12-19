@@ -496,8 +496,18 @@ rows: [
 { brand: 'Kia', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted, left and right; their numbers by side were not verified in this build - an assembly is replaced on proven damage, lens or internal reflector evidence, and the aim is checked after fitting. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Headlight Assembly - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side were not verified in this build - an assembly is replaced on proven lens or housing damage, and bulbs and aiming are counted with the job. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25932,26220,26459,26679,26870,27087,27309,27519,27740]);
+], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955]);
 RPF_REGISTER("g|2022", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

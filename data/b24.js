@@ -926,8 +926,18 @@ rows: [
 { brand: 'Kia', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether a spare tire is fitted, and its size if fitted, were not verified in this build - the size is stamped on the spare itself and on the tire placard; match the removed spare exactly and never run a compact spare beyond its marked speed/distance limits. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1516-1519). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Spare Tire - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a spare tire was not verified in this build - the equipment actually fitted in this cars load floor governs, and a spare is matched to the road tires fitted. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26669,26907,27124,27337,27547,27760]);
+], [26669,26907,27124,27337,27547,27760,27986]);
 RPF_REGISTER("g|2127", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
@@ -978,5 +988,15 @@ rows: [
 { brand: 'Kia', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight bulbs ARE fitted; their bulb type was not verified in this build - the type is marked on the removed bulb and in the owner manual bulb chart for this car, neither read for a printed type here; match the removed bulb exactly. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Headlight Bulb - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight bulbs ARE fitted; their bulb type and number were not verified in this build, so no bulb type is printed - the type marked on the bulb removed from this car governs, and bulbs are priced as a pair. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26869,27086,27308,27518,27739]);
+], [26869,27086,27308,27518,27739,27954]);

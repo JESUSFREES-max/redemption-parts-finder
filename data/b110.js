@@ -591,8 +591,18 @@ rows: [
 { brand: 'Kia', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the general drive belt view for this car - the serpentine belt covered above is the drive belt on this engine; do not buy the same belt twice under two names. Its number was not verified in this build. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Drive Belt - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this Belts-view part type is counted separately in the coverage tree; the drive belt form on this car was not verified in this build - see also the serpentine-belt entry for this car, and never buy both views for the same belt. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11973,12005,21515,26213,26672,26862,27079,27301,27511,27732]);
+], [11973,12005,21515,26213,26672,26862,27079,27301,27511,27732,27942]);
 RPF_REGISTER("g|1145", [
 {
 partId: 'wiper-blades-front', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,

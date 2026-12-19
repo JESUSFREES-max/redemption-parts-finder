@@ -1398,5 +1398,15 @@ rows: [
 { brand: 'Kia', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> lug nuts ARE fitted; their thread size and seat form were not verified in this build - match the removed nut by thread and seat, and torque every wheel to the specification in the owner manual for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lug-nuts', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Lug Nuts - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Lug Nuts - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Lug Nuts - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> lug nuts ARE fitted; their thread size and seat form were not verified in this build, so none is printed - thread and seat are confirmed on the studs and wheels fitted to this car before ordering, and nuts are priced as the full set for the wheels disturbed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26666,26904,27121,27334,27544,27757]);
+], [26666,26904,27121,27334,27544,27757,27983]);

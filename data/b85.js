@@ -1231,5 +1231,15 @@ rows: [
 { brand: 'Kia', part: 'Ignition Control Module - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether a separate ignition control module in the form this part type assumes is fitted on this car was not verified in this build - on modern coil-on-plug cars the switching is commonly handled inside the coils and the engine computer; confirm the form on the car and prove any module fault by signal testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1516-1519). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-control-module', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Ignition Control Module - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Ignition Control Module - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Ignition Control Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Ignition Control Module - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a separate ignition control module in the form this part type assumes was not verified in this build - on this engine ignition control is integrated with the coils and engine control; a module fault is proven by electrical testing before any part is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26629,26798,27067,27343,27560,27774]);
+], [26629,26798,27067,27343,27560,27774,27953]);

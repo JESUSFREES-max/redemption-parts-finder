@@ -1348,5 +1348,15 @@ rows: [
 { brand: 'Kia', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tires ARE fitted; their size and load/speed rating are set by the tire placard on the driver\'s door jamb for this car, not read for a printed size in this build - no size is printed here; match the placard on this car and replace in axle pairs at minimum. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Tire - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tires ARE fitted; their size was not verified in this build, so no size is printed - the size on the tire placard and the tires fitted to this car govern, and tires are priced per corner with fitting counted. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26664,26902,27119,27332,27542,27755]);
+], [26664,26902,27119,27332,27542,27755,27981]);
