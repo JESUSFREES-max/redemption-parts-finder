@@ -1133,5 +1133,15 @@ rows: [
 { brand: 'Kia', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust pipes and a resonator ARE fitted; their numbers by section were not verified in this build - the failed section is identified on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Exhaust Pipe / Resonator - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust pipe and resonator sections ARE fitted; their numbers by section were not verified in this build - a section is replaced on proven perforation, never on surface rust alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26175,26633,26819,27074,27279,27710,27922]);
+], [26175,26633,26819,27074,27279,27710,27922,28136]);

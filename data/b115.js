@@ -603,5 +603,15 @@ rows: [
 { brand: 'Kia', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted; its number was not verified in this build - a gauge fault is proven to be the sender and not the cluster or wiring first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Fuel Level Sending Unit - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted; its number was not verified in this build - a sender fault is proven by resistance testing across the sweep before the sender is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25928,26162,26408,26596,26806,27038,27255,27464,27687,27898]);
+], [25928,26162,26408,26596,26806,27038,27255,27464,27687,27898,28123]);

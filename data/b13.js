@@ -494,8 +494,18 @@ rows: [
 { brand: 'Kia', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> catalytic converters ARE fitted; their numbers by bank and position were not verified in this build - a converter is replaced only on proven failure, never on a sensor code alone. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Catalytic Converter - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a catalytic converter IS fitted; its number was not verified in this build - a converter fault is proven by backpressure and efficiency testing and by fixing the root cause first; a converter killed by a misfire or oil burning will fail again if the cause is not repaired. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26169,26415,26520,26813,27068,27273,27482,27704,27916]);
+], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130]);
 RPF_REGISTER("g|2103", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -566,8 +576,18 @@ rows: [
 { brand: 'Kia', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rack and pinion steering gear IS fitted; its number was not verified in this build - a rack is replaced only on proven internal play or leakage, and an alignment follows replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rack & Pinion Steering Gear - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rack and pinion steering gear IS fitted; its number was not verified in this build - a gear fault is proven by play, leak and assist testing before the gear is condemned, and alignment is checked after replacement. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26618,26786,27030,27247,27456,27663,27876]);
+], [26618,26786,27030,27247,27456,27663,27876,28104]);
 RPF_REGISTER("g|2105", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -638,5 +658,15 @@ rows: [
 { brand: 'Kia', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuses and relays ARE fitted; their ratings by circuit were not verified in this build - a blown fuse is a symptom, and its cause is proven before the fuse is replaced. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Fuses & Relays - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted; their ratings and numbers by circuit were not verified in this build - the rating is read off the fuse or relay removed from this car, and a blown fuse is a symptom to diagnose, never the repair itself. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26623,26792,27061,27297,27507,27728,27940]);
+], [26623,26792,27061,27297,27507,27728,27940,28110]);

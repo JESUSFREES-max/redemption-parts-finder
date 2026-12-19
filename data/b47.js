@@ -837,5 +837,15 @@ rows: [
 { brand: 'Kia', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electronic throttle body IS fitted; its number was not verified in this build - a throttle fault is proven by scan and wiring testing first, and a relearn follows replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Throttle Body - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body IS fitted; its number was not verified in this build - a throttle fault is proven by signal and mechanical testing before the body is condemned, and the intake gasket is counted with the job. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26160,26406,26516,26804,27036,27253,27462,27685,27896]);
+], [26160,26406,26516,26804,27036,27253,27462,27685,27896,28121]);

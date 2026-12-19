@@ -1000,5 +1000,15 @@ rows: [
 { brand: 'Kia', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; their numbers by bank and position were not verified in this build - see also the upstream and downstream entries for this car, and never buy overlapping sensors twice for the same position. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oxygen (O2) Sensor - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; their numbers by position were not verified in this build - see also the separate upstream and downstream entries for this car, and a sensor fault is proven by signal testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26170,26630,26814,27069,27274,27705,27917]);
+], [26170,26630,26814,27069,27274,27705,27917,28131]);

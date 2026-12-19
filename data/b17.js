@@ -735,8 +735,18 @@ rows: [
 { brand: 'Toyota', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a camshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Camshaft Position Sensor - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a camshaft position sensor form was not verified in this build - see also the cam position sensor entry for this car, and never buy both views for the same job; a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25861,26046,26306,26488,26604,26700,26717,26917,26934,27134,27151,27351,27368,27568,27585,27781,27799,27996]);
+], [25861,26046,26306,26488,26604,26700,26717,26917,26934,27134,27151,27351,27368,27568,27585,27781,27799,27996,28086]);
 RPF_REGISTER("g|1950", [
 {
 partId: 'crankshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -907,8 +917,18 @@ rows: [
 { brand: 'Toyota', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Crankshaft Position Sensor - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor form was not verified in this build - see also the crank position sensor entry for this car, and never buy both views for the same job; a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25862,26047,26489,26603,26701,26716,26918,26933,27135,27150,27352,27367,27569,27584,27782,27798,27997]);
+], [25862,26047,26489,26603,26701,26716,26918,26933,27135,27150,27352,27367,27569,27584,27782,27798,27997,28087]);
 RPF_REGISTER("g|2044", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1091,8 +1111,18 @@ rows: [
 { brand: 'Kia', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an alternator IS fitted; its number and output rating were not verified in this build - a charging fault is proven by output and wiring testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Alternator - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator IS fitted; its number was not verified in this build - a charging fault is proven by output and voltage-drop testing before the alternator is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26143,26294,26787,27056,27292,27502,27723,27935]);
+], [26143,26294,26787,27056,27292,27502,27723,27935,28105]);
 RPF_REGISTER("g|2120", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

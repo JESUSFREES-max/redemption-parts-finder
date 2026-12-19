@@ -1100,5 +1100,15 @@ rows: [
 { brand: 'Kia', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> injector seals ARE fitted; their kit number was not verified in this build - seals are renewed whenever an injector is removed, and the full set for all disturbed injectors is priced, not a single seal. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Fuel Injector Seal Kit - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel injector seal kit IS fitted; its number was not verified in this build - seals are renewed whenever an injector is removed, and a seal leak is proven before injectors are condemned. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26166,26412,26600,26810,27042,27259,27468,27691,27902]);
+], [26166,26412,26600,26810,27042,27259,27468,27691,27902,28127]);

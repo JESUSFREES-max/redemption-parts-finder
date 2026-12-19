@@ -652,8 +652,18 @@ rows: [
 { brand: 'Kia', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sway bar links ARE fitted front and rear; their numbers by position were not verified in this build - a link is replaced on proven play or a torn boot, usually in pairs per axle. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Sway Bar Link - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar links ARE fitted; their numbers were not verified in this build - a link fault is proven by play and noise testing on the car first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25880,26133,26392,26512,26777,27021,27238,27447,27654,27867]);
+], [25880,26133,26392,26512,26777,27021,27238,27447,27654,27867,28095]);
 RPF_REGISTER("g|1970", [
 {
 partId: 'ac-compressor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

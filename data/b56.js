@@ -793,8 +793,18 @@ rows: [
 { brand: 'Toyota', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an oil drain plug gasket IS fitted; its number was not verified in this build - see also the oil drain plug entry for this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oil Drain Plug Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug gasket IS fitted; its size and number were not verified in this build - see also the oil drain plug and washer entry for this car, and a new gasket goes on at every oil change. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20685,26017,26119,26259,26440,26613,26641,26747,26844,26944,26998,27161,27215,27378,27424,27595,27664,27809,27877,28021]);
+], [20685,26017,26119,26259,26440,26613,26641,26747,26844,26944,26998,27161,27215,27378,27424,27595,27664,27809,27877,28021,28088]);
 RPF_REGISTER("g|1734", [
 {
 partId: 'valve-cover-gasket', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,

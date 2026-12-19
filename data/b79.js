@@ -589,8 +589,18 @@ rows: [
 { brand: 'Kia', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel pump flange seal IS fitted; its number was not verified in this build - the seal is renewed whenever the pump module is removed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Fuel Pump Flange Seal - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pump flange seal form was not verified in this build - a seal is renewed whenever the pump module is removed, and an EVAP or fuel smell fault is proven by testing first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26010,26168,26414,26602,26812,27044,27261,27470,27693,27904]);
+], [26010,26168,26414,26602,26812,27044,27261,27470,27693,27904,28129]);
 RPF_REGISTER("g|2109", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
