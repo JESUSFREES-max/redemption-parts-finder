@@ -986,8 +986,18 @@ rows: [
 { brand: 'Kia', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - shocks are replaced in pairs and condemned on leak/damping evidence. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Shock Absorber - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this position-view part type is counted separately in the coverage tree; rear shock absorbers ARE fitted and their numbers were not verified in this build - see also the shock-absorber entry for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25919,26139,26328,26592,26783,27027,27244,27453,27660]);
+], [25919,26139,26328,26592,26783,27027,27244,27453,27660,27873]);
 RPF_REGISTER("g|2089", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {

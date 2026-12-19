@@ -726,5 +726,15 @@ rows: [
 { brand: 'Kia', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> CV axles ARE fitted (left and right differ); their numbers by side were not verified in this build - an axle is ordered by side and VIN, condemned on boot/joint evidence. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'CV Axle - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Kia', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> CV axles ARE fitted; their numbers by side and drive configuration (FWD/AWD) were not verified in this build - a clicking or torn-boot axle is proven by inspection and the side and spline count confirmed on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26179,26333,26523,26823,26977,27194,27403,27628]);
+], [26179,26333,26523,26823,26977,27194,27403,27628,27842]);

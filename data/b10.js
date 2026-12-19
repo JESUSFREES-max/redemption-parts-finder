@@ -642,8 +642,18 @@ rows: [
 { brand: 'Kia', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sway bar (stabilizer) links ARE fitted front and rear; their numbers by position were not verified in this build - a link is condemned on joint play/noise evidence. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Sway Bar Link - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar links ARE fitted front and rear; their numbers by position were not verified in this build - a link is replaced on proven play or a torn boot, usually in pairs per axle. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25880,26133,26392,26512,26777,27021,27238,27447,27654]);
+], [25880,26133,26392,26512,26777,27021,27238,27447,27654,27867]);
 RPF_REGISTER("g|1970", [
 {
 partId: 'ac-compressor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

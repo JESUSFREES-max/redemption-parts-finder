@@ -1156,5 +1156,15 @@ rows: [
 { brand: 'Kia', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front differential on this car is integrated in the automatic transaxle and shares its fluid - see the transmission fluid entry in Filters & Fluids; there is no separate front-differential fill to buy. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Front Differential Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this car the front differential is housed with the automatic transaxle; whether it takes a separate fluid in the form this part type assumes was not verified in this build - confirm the service form before ordering any fluid. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26534,26831,26985,27202,27411,27635]);
+], [26534,26831,26985,27202,27411,27635,27848]);

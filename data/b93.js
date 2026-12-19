@@ -1224,8 +1224,18 @@ rows: [
 { brand: 'Kia', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted (left and right differ); their numbers by side were not verified in this build - an alignment follows every tie rod replacement. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Tie Rod End - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers by side were not verified in this build - play is proven first, ends are usually priced as a pair, and an alignment follows replacement. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25879,26131,26775,27019,27236,27445,27652]);
+], [25879,26131,26775,27019,27236,27445,27652,27865]);
 RPF_REGISTER("g|1966", [
 {
 partId: 'brake-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

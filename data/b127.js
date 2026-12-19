@@ -1123,8 +1123,18 @@ rows: [
 { brand: 'Kia', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether the automatic transmission filter on this car is a serviceable external/pan filter or an internal unit replaced only on overhaul was not verified in this build - confirm the service form before ordering; do not assume a pan-drop filter service. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Transmission Filter - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter IS fitted inside this automatic; its number was not verified in this build - the filter is serviced with a fluid service, and the pan and sealing form are confirmed before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25897,26182,26334,26526,26826,26980,27197,27406,27631]);
+], [25897,26182,26334,26526,26826,26980,27197,27406,27631,27845]);
 RPF_REGISTER("g|1991", [
 {
 partId: 'fuel-pressure-regulator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1320,5 +1330,15 @@ rows: [
 { brand: 'Kia', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an automatic transmission fluid specification entry: the fluid specification and service quantity are set by Kia service data for this exact transmission, neither read for a printed spec in this build - no fluid spec is printed here; using the wrong ATF specification damages this transmission, so match the Kia spec for the transmission code on the car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Transmission Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an automatic transmission fluid spec and capacity apply to this car; the exact fluid spec was not verified in this build, so no fluid is printed - only the fluid specified for this exact automatic is used, never a generic substitute. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26850,27004,27221,27430,27669]);
+], [26850,27004,27221,27430,27669,27882]);

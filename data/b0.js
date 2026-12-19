@@ -1108,5 +1108,15 @@ rows: [
 { brand: 'Kia', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether a separate rear cabin air filter exists on this car in the form this part type assumes was not verified in this build - the cabin filter covered in this category is the front unit; confirm a separate rear filter on the car before ordering one. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Cabin Air Filter - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a separate rear cabin air filter in the form this part type assumes was not verified in this build - confirm whether a rear filter exists on the car before ordering; the main cabin filter is covered by its own entry. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26642,26845,26999,27665]);
+], [26642,26845,26999,27665,27878]);

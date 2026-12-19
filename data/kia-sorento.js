@@ -4128,5 +4128,505 @@ rows: [
 { brand: 'Kia', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> radiator hose O-ring sealing IS fitted where this car uses quick-connect hose joints; its size and number were not verified in this build - confirm the joint form on the hose before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Heater Hose Connector & Clip - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hose connectors and clips ARE fitted; their numbers and form were not verified in this build - a connector leak is proven by pressure testing and the connector identified by position before ordering, and brittle plastic connectors are renewed with the hose work. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'CV Axle - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Kia', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> CV axles ARE fitted; their numbers by side and drive configuration (FWD/AWD) were not verified in this build - a clicking or torn-boot axle is proven by inspection and the side and spline count confirmed on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Half Shaft / Drive Axle - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; the drive axles ARE fitted and their numbers were not verified in this build - see also the cv-axle entry for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Clutch Kit - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Clutch Kit - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Clutch Kit - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Clutch Kit - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the US-market 2020 Sorento 3.3L was sold with an automatic transmission only - there is no manual gearbox on this car. There is no clutch kit to replace. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Transmission Filter - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter IS fitted inside this automatic; its number was not verified in this build - the filter is serviced with a fluid service, and the pan and sealing form are confirmed before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Universal Joint (U-Joint) - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether the AWD version of this car carries serviceable universal joints in its propeller shaft in the form this part type assumes was not verified in this build - FWD cars have no propeller shaft; confirm the drive configuration and joint form on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Differential Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a differential fluid spec applies to the AWD version of this car; the spec and capacity were not verified in this build, so no fluid is printed - confirm the drive configuration and see the front/rear differential fluid entries for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Front Differential Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this car the front differential is housed with the automatic transaxle; whether it takes a separate fluid in the form this part type assumes was not verified in this build - confirm the service form before ordering any fluid. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Differential Fluid - LSD - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Differential Fluid - LSD - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether any 2020 Sorento 3.3L carries a limited-slip rear differential in the form this part type assumes was not verified in this build, so no LSD fluid is printed - confirm the rear differential form on the car (see the rear-differential-fluid entry) before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Transaxle / e-Motor Fluid - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no rear e-motor transaxle on this gasoline car - this car is a gasoline non-hybrid - it has no electric drive motor or traction battery system. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-axle-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Front Axle Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; front axle gear service on this car is covered by the transaxle and transfer case entries - the fluid spec was not verified in this build, so no fluid is printed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Axle Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; on AWD cars the rear axle takes the rear differential fluid - see the rear-differential-fluid entry for this car; its spec was not verified in this build. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Differential Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on AWD cars a rear differential IS fitted; its fluid spec and capacity were not verified in this build, so no fluid is printed - FWD cars have no rear differential; confirm the drive configuration on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Transfer Case Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Transfer Case Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on AWD cars a transfer case IS fitted; its fluid spec and capacity were not verified in this build, so no fluid is printed - FWD cars have no transfer case; confirm the drive configuration on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'e-LSD Fluid - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'e-LSD Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'e-LSD Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'e-LSD Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no electronic limited-slip differential (e-LSD) on this car - that system belongs to other Kia/Hyundai performance and EV models. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Transmission Mount - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted; its number was not verified in this build - a mount is replaced on proven sagging, cracking or torn rubber, and the engine mounts are checked at the same time. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Shift Cable - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift cable IS fitted on this automatic; its number was not verified in this build - a shift fault is proven to be the cable and not the range switch or linkage adjustment first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Transmission Axle Seal (Front Diff) - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transaxle axle seals ARE fitted; their numbers by side were not verified in this build - a seal leak is proven to be the seal and not axle play first, and seals are renewed whenever an axle is removed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Transmission Output Shaft Seal - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission output shaft seal IS fitted in the form this automatic uses; its number was not verified in this build - confirm the seal position on the transaxle before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Transmission Front Pump Seal - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front pump seal IS fitted inside this automatic; its number was not verified in this build - replacing it means transaxle removal, so the leak is proven to be the pump seal and not the converter or pan first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Shock Absorber - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shock absorbers ARE fitted at the rear of this car; their numbers were not verified in this build - a shock is replaced on proven leakage, damage or failed damping, in axle pairs. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Strut Assembly - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut assemblies ARE fitted; their numbers by side were not verified in this build - whether a bare strut or a loaded assembly is the better buy is priced for the whole job, and struts are replaced in pairs with an alignment after. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Control Arm - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> control arms ARE fitted; their numbers by position and side were not verified in this build - see also the front-control-arm entry for this car, and never buy overlapping arms twice for the same position. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Ball Joint - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ball joints ARE fitted; whether they are serviced separately or only with the control arm on this car was not verified in this build - confirm the service form on the car before ordering, and play is proven by a loaded/unloaded check first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Tie Rod End - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers by side were not verified in this build - play is proven first, ends are usually priced as a pair, and an alignment follows replacement. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Inner Tie Rod - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Inner Tie Rod - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inner tie rods ARE fitted; their numbers were not verified in this build - inner play is proven with the boot moved back, and an alignment follows replacement. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Sway Bar Link - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar links ARE fitted front and rear; their numbers by position were not verified in this build - a link is replaced on proven play or a torn boot, usually in pairs per axle. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Sway Bar Bushing - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar bushings ARE fitted; their size and numbers by position were not verified in this build - the bar diameter is measured on the car before ordering if no verified number is in hand. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Wheel Bearing & Hub Assembly - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel bearing and hub assemblies ARE fitted; their numbers by position were not verified in this build - a bearing fault is proven by noise/play testing and the corner identified before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Strut / Shock Mount - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Strut / Shock Mount - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> strut and shock mounts ARE fitted; their numbers by position were not verified in this build - a mount is replaced on proven bearing roughness, cracking or sagging, and is counted with any strut job. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Front Control Arm - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this position-view part type is counted separately in the coverage tree; front control arms ARE fitted and their numbers by side were not verified in this build - see also the control-arm entry for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Front Suspension Strut - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this position-view part type is counted separately in the coverage tree; the front suspension struts ARE fitted and their numbers were not verified in this build - see also the strut-assembly entry for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Shock Absorber - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this position-view part type is counted separately in the coverage tree; rear shock absorbers ARE fitted and their numbers were not verified in this build - see also the shock-absorber entry for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Shock Mount - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is replaced on proven cracking or separation, and is counted with any rear shock job. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Power Steering Pump - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Power Steering Pump - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Power Steering Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Power Steering Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car steers with a hydraulic pump or an electric motor-driven system in the form this part type assumes was not verified in this build, so no pump is asserted - confirm the steering form on the car before ordering; a steering fault is proven by assist/voltage testing first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rack & Pinion Steering Gear - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rack and pinion steering gear IS fitted; its number was not verified in this build - a rack is replaced only on proven internal play or leakage, and an alignment follows replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Oil Drain Plug Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this Filters-view part type is counted separately in the coverage tree; the drain plug sealing washer IS fitted and its number was not verified in this build - see also the oil-drain-plug and drain-plug-gasket entries for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Cabin Air Filter - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a separate rear cabin air filter in the form this part type assumes was not verified in this build - confirm whether a rear filter exists on the car before ordering; the main cabin filter is covered by its own entry. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Engine Oil - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Engine Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine oil spec and capacity apply to this 3.3L V6; the exact grade and capacity were not verified in this build, so no oil is printed - the grade on the filler cap and in the owners manual for this car governs. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Engine Specifications - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this specification-view part type is counted in the coverage tree; the full specification table for this engine was not verified in this build, so no figures are printed - specifications are taken from the factory service information for this exact engine before they are relied on. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'EV System Coolant - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'EV System Coolant - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'EV System Coolant - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'EV System Coolant - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no EV system coolant on this gasoline car - it has no electric drive system or traction battery cooling loop; its only coolant is the engine coolant covered in this category. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Transmission Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an automatic transmission fluid spec and capacity apply to this car; the exact fluid spec was not verified in this build, so no fluid is printed - only the fluid specified for this exact automatic is used, never a generic substitute. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Manual Transmission Fluid - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Manual Transmission Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Manual Transmission Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Manual Transmission Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the US-market 2020 Sorento 3.3L was sold with an automatic transmission only - there is no manual gearbox on this car. There is no manual gearbox fluid to service. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Reduction Gear Fluid - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no EV reduction gear on this gasoline car - reduction gear fluid belongs to electric drive units, which this car does not have. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Brake Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Brake Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Brake Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake fluid spec applies to this car; the exact DOT grade was not verified in this build, so no fluid is printed - the grade on the master cylinder cap for this car governs, and old fluid is never topped up as a fix for a proven leak. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Clutch Fluid - 2020 Kia Sorento 3.3L V6 (NOT EQUIPPED)',
+oemBrand: 'Kia', oemPart: 'Clutch Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6',
+rows: [
+{ brand: 'Kia', part: 'Clutch Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Clutch Fluid - NOT EQUIPPED on the 2020 Sorento 3.3L V6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has an automatic transmission only - there is no clutch pedal, clutch master cylinder or clutch fluid reservoir to service. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'chassis-lubrication', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Chassis Lubrication (Spec) - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether any chassis point on this car takes grease in the form this specification assumes was not verified in this build - most joints on this car are sealed for life; a point is greased only if a fitting is actually fitted. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Power Steering Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Power Steering Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Power Steering Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Power Steering Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a power steering fluid applies only if this car has hydraulic steering; its steering form was not verified in this build, so no fluid spec is printed - confirm the steering form on the car first (see the power steering pump entry). Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Windshield Washer Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> windshield washer fluid IS used on this car; no specific product number is printed for a universal consumable - freeze protection is matched to the season. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Washer Reservoir - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a washer reservoir IS fitted; its number was not verified in this build - a reservoir is replaced on proven cracking, and a no-spray fault is proven to be the reservoir and not the pump, hoses or nozzles first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [16,17,157,158,159,160,161,162,163,164,543,544,545,874,1875,1876,1877,4599,4600,4601,4602,4603,4604,4605,4606,4607,4608,4609,8598,8599,8600,8601,8602,8603,8604,8605,8606,8607,8608,8609,8610,8611,8612,8613,8614,8615,8616,8617,14989,14990,14991,14992,14993,14994,14995,14996,14997,14998,14999,15000,15001,15002,15003,15004,15005,15006,15007,15008,15009,15010,15011,15012,15013,15014,15015,15016,15017,15018,15019,15020,15021,15022,15023,15024,15025,16929,16930,16931,16932,16933,16934,16935,16936,16937,16938,16939,16940,16941,16942,16943,16944,16945,16946,16947,16948,16949,16950,16951,16952,16953,16954,16955,16956,16957,16958,16959,16960,16961,16962,16963,16964,16965,16966,16967,16968,16969,16970,27561,27562,27563,27564,27565,27566,27567,27568,27569,27570,27571,27572,27573,27574,27575,27576,27577,27578,27579,27580,27581,27582,27583,27584,27585,27586,27587,27588,27589,27590,27591,27592,27593,27594,27595,27596,27597,27598,27599,27600,27601,27602,27603,27604,27605,27606,27607,27608,27609,27610,27611,27612,27613,27614,27615,27616,27617,27618,27619,27620,27621,27622,27623,27624,27625,27626,27627,27628,27629,27630,27631,27632,27633,27634,27635,27636,27637,27638,27639,27640,27641,27642,27643,27644,27645,27646,27647,27648,27649,27650,27651,27652,27653,27654,27655,27656,27657,27658,27659,27660,27661,27662,27663,27664,27665,27666,27667,27668,27669,27670,27671,27672,27673,27674,27675,27676,27677,27678,27679,27680,27681,27682,27683,27684,27685,27686,27687,27688,27689,27690,27691,27692,27693,27694,27695,27696,27697,27698,27699,27700,27701,27702,27703,27704,27705,27706,27707,27708,27709,27710,27711,27712,27713,27714,27715,27716,27717,27718,27719,27720,27721,27722,27723,27724,27725,27726,27727,27728,27729,27730,27731,27732,27733,27734,27735,27736,27737,27738,27739,27740,27741,27742,27743,27744,27745,27746,27747,27748,27749,27750,27751,27752,27753,27754,27755,27756,27757,27758,27759,27760,27761,27762,27763,27764,27765,27766,27767,27768,27769,27770,27771,27772,27773,27774,27775,27776,27777,27778,27779,27780,27781,27782,27783,27784,27785,27786,27787,27788,27789,27790,27791,27792,27793,27794,27795,27796,27797,27798,27799,27800,27801,27802,27803,27804,27805,27806,27807,27808,27809,27810,27811,27812,27813,27814,27815,27816,27817,27818,27819,27820,27821,27822,27823,27824,27825,27826,27827,27828,27829,27830,27831,27832,27833,27834,27835,27836,27837,27838,27839,27840]);
+], [16,17,157,158,159,160,161,162,163,164,543,544,545,874,1875,1876,1877,4599,4600,4601,4602,4603,4604,4605,4606,4607,4608,4609,8598,8599,8600,8601,8602,8603,8604,8605,8606,8607,8608,8609,8610,8611,8612,8613,8614,8615,8616,8617,14989,14990,14991,14992,14993,14994,14995,14996,14997,14998,14999,15000,15001,15002,15003,15004,15005,15006,15007,15008,15009,15010,15011,15012,15013,15014,15015,15016,15017,15018,15019,15020,15021,15022,15023,15024,15025,16929,16930,16931,16932,16933,16934,16935,16936,16937,16938,16939,16940,16941,16942,16943,16944,16945,16946,16947,16948,16949,16950,16951,16952,16953,16954,16955,16956,16957,16958,16959,16960,16961,16962,16963,16964,16965,16966,16967,16968,16969,16970,27561,27562,27563,27564,27565,27566,27567,27568,27569,27570,27571,27572,27573,27574,27575,27576,27577,27578,27579,27580,27581,27582,27583,27584,27585,27586,27587,27588,27589,27590,27591,27592,27593,27594,27595,27596,27597,27598,27599,27600,27601,27602,27603,27604,27605,27606,27607,27608,27609,27610,27611,27612,27613,27614,27615,27616,27617,27618,27619,27620,27621,27622,27623,27624,27625,27626,27627,27628,27629,27630,27631,27632,27633,27634,27635,27636,27637,27638,27639,27640,27641,27642,27643,27644,27645,27646,27647,27648,27649,27650,27651,27652,27653,27654,27655,27656,27657,27658,27659,27660,27661,27662,27663,27664,27665,27666,27667,27668,27669,27670,27671,27672,27673,27674,27675,27676,27677,27678,27679,27680,27681,27682,27683,27684,27685,27686,27687,27688,27689,27690,27691,27692,27693,27694,27695,27696,27697,27698,27699,27700,27701,27702,27703,27704,27705,27706,27707,27708,27709,27710,27711,27712,27713,27714,27715,27716,27717,27718,27719,27720,27721,27722,27723,27724,27725,27726,27727,27728,27729,27730,27731,27732,27733,27734,27735,27736,27737,27738,27739,27740,27741,27742,27743,27744,27745,27746,27747,27748,27749,27750,27751,27752,27753,27754,27755,27756,27757,27758,27759,27760,27761,27762,27763,27764,27765,27766,27767,27768,27769,27770,27771,27772,27773,27774,27775,27776,27777,27778,27779,27780,27781,27782,27783,27784,27785,27786,27787,27788,27789,27790,27791,27792,27793,27794,27795,27796,27797,27798,27799,27800,27801,27802,27803,27804,27805,27806,27807,27808,27809,27810,27811,27812,27813,27814,27815,27816,27817,27818,27819,27820,27821,27822,27823,27824,27825,27826,27827,27828,27829,27830,27831,27832,27833,27834,27835,27836,27837,27838,27839,27840,27841,27842,27843,27844,27845,27846,27847,27848,27849,27850,27851,27852,27853,27854,27855,27856,27857,27858,27859,27860,27861,27862,27863,27864,27865,27866,27867,27868,27869,27870,27871,27872,27873,27874,27875,27876,27877,27878,27879,27880,27881,27882,27883,27884,27885,27886,27887,27888,27889,27890]);

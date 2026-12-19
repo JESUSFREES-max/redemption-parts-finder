@@ -1140,5 +1140,15 @@ rows: [
 { brand: 'Kia', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the front strut covered by the strut assembly entry above - do not buy the same strut twice under two names. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Front Suspension Strut - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this position-view part type is counted separately in the coverage tree; the front suspension struts ARE fitted and their numbers were not verified in this build - see also the strut-assembly entry for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26138,26327,26591,26782,27026,27243,27452,27659]);
+], [26138,26327,26591,26782,27026,27243,27452,27659,27872]);

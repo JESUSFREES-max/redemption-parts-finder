@@ -827,5 +827,15 @@ rows: [
 { brand: 'Kia', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a brake fluid specification entry: the fluid type is marked on the master cylinder reservoir cap for this car, not read in this build - no fluid type is printed here; match the cap marking exactly and never mix fluid types. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Brake Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Brake Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Brake Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake fluid spec applies to this car; the exact DOT grade was not verified in this build, so no fluid is printed - the grade on the master cylinder cap for this car governs, and old fluid is never topped up as a fix for a proven leak. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26648,26853,27007,27224,27433,27672]);
+], [26648,26853,27007,27224,27433,27672,27885]);

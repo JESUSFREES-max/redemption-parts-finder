@@ -793,8 +793,18 @@ rows: [
 { brand: 'Kia', part: 'Power Steering Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this car steers with a hydraulic pump or an electric motor-driven system in the form this part type assumes was not verified in this build, so no pump is asserted - confirm the steering form on the car before ordering; a steering fault is proven by assist/voltage testing first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Power Steering Pump - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Power Steering Pump - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Power Steering Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Power Steering Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car steers with a hydraulic pump or an electric motor-driven system in the form this part type assumes was not verified in this build, so no pump is asserted - confirm the steering form on the car before ordering; a steering fault is proven by assist/voltage testing first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25917,27662]);
+], [25917,27662,27875]);
 RPF_REGISTER("g|2090", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -835,8 +845,18 @@ rows: [
 { brand: 'Kia', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> universal joints are fitted only on the AWD propshaft; this car\'s drive configuration (FWD versus AWD) was not verified in this build, so no joint is asserted - confirm AWD hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Universal Joint (U-Joint) - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether the AWD version of this car carries serviceable universal joints in its propeller shaft in the form this part type assumes was not verified in this build - FWD cars have no propeller shaft; confirm the drive configuration and joint form on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26426,26829,26983,27633]);
+], [26426,26829,26983,27633,27846]);
 RPF_REGISTER("g|2121", [
 {
 partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

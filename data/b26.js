@@ -1331,8 +1331,18 @@ rows: [
 { brand: 'Kia', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a chassis lubrication specification entry: which points on this car are sealed-for-life versus serviceable was not verified in this build, so no grease specification or point list is printed here - a sealed joint with a torn boot is replaced, not greased. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Chassis Lubrication (Spec) - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether any chassis point on this car takes grease in the form this specification assumes was not verified in this build - most joints on this car are sealed for life; a point is greased only if a fitting is actually fitted. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26020,26650,26855,27009,27226,27435,27674]);
+], [26020,26650,26855,27009,27226,27435,27674,27887]);
 RPF_REGISTER("g|2092", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

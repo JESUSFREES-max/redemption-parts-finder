@@ -841,5 +841,15 @@ rows: [
 { brand: 'Kia', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rear differential fluid applies only on the AWD version; the specified fluid/quantity was not verified to a Kia source in this build - confirm AWD hardware and the spec before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Differential Fluid - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on AWD cars a rear differential IS fitted; its fluid spec and capacity were not verified in this build, so no fluid is printed - FWD cars have no rear differential; confirm the drive configuration on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26535,26836,26990,27640]);
+], [26535,26836,26990,27640,27853]);

@@ -818,5 +818,15 @@ rows: [
 { brand: 'Kia', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an engine oil specification entry: the viscosity grade and approval specification are set by the oil filler cap and the owner manual for this exact engine, neither read for a printed spec in this build - no grade or quantity is printed here; match the cap/manual for this car. This car came in for oil-leak diagnosis (INV-000346) - a leak is fixed at its source, never by topping up. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Engine Oil - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Engine Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine oil spec and capacity apply to this 3.3L V6; the exact grade and capacity were not verified in this build, so no oil is printed - the grade on the filler cap and in the owners manual for this car governs. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26643,26846,27000,27217,27426,27666]);
+], [26643,26846,27000,27217,27426,27666,27879]);

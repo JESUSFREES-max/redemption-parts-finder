@@ -590,5 +590,15 @@ rows: [
 { brand: 'Kia', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this car carries a rear differential at all depends on AWD fitment, and no limited-slip (LSD) specification was verified for it in this build - do not buy LSD fluid on assumption; confirm the AWD rear unit on the car first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Rear Differential Fluid - LSD - 2020 Kia Sorento 3.3L V6 (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Differential Fluid - LSD - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether any 2020 Sorento 3.3L carries a limited-slip rear differential in the form this part type assumes was not verified in this build, so no LSD fluid is printed - confirm the rear differential form on the car (see the rear-differential-fluid entry) before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26013,27636]);
+], [26013,27636,27849]);
