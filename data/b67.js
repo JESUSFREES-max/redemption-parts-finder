@@ -538,8 +538,18 @@ rows: [
 { brand: 'Toyota', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission front pump seal is fitted only on the automatic version of this car; that split and its number were not verified in this build - confirm the transmission on the car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Transmission Front Pump Seal - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted; its number was not verified in this build - a leak is proven by cleaning and inspection first, and the seal is renewed when the transaxle or torque converter is removed for a seal job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074]);
+], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341]);
 RPF_REGISTER("g|2058", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

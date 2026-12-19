@@ -813,8 +813,18 @@ rows: [
 { brand: 'Chevrolet', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an oil drain plug gasket form was not verified in this build - the gasket is matched to the plug and pan removed and renewed at every oil change; see also the oil drain plug entry for this car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Oil Drain Plug Gasket - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug gasket form was not verified in this build - this is the Filters & Fluids view; see also the Engine drain plug gasket entry for this car, and never buy both views for the same job. The gasket is renewed at every oil change. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20685,26017,26119,26259,26440,26613,26641,26747,26844,26944,26998,27161,27215,27378,27424,27595,27664,27809,27877,28021,28088,28276]);
+], [20685,26017,26119,26259,26440,26613,26641,26747,26844,26944,26998,27161,27215,27378,27424,27595,27664,27809,27877,28021,28088,28276,28342]);
 RPF_REGISTER("g|1734", [
 {
 partId: 'valve-cover-gasket', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,

@@ -1023,5 +1023,15 @@ rows: [
 { brand: 'Toyota', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a drive belt tensioner IS fitted; its number was not verified in this build - see also the belt tensioner entry for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Drive Belt Tensioner - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a drive belt tensioner IS fitted; its number was not verified in this build - a tensioner fault is proven by pulley bearing, spring and travel testing, ruling out the belt itself, before it is condemned. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26023,26216,26455,26675,26865,27082,27304,27514,27735,27945,28155]);
+], [26023,26216,26455,26675,26865,27082,27304,27514,27735,27945,28155,28361]);

@@ -1049,5 +1049,15 @@ rows: [
 { brand: 'Honda', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine coolant IS required for this car; its Honda type/specification was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source - confirm the specified type in the owner\'s manual before ordering, and never mix coolant types. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Coolant / Antifreeze - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Coolant / Antifreeze - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the coolant specification for this car was not verified in this build - this is the Filters & Fluids view; see also the Cooling coolant entries for this car. The coolant type is confirmed from the owner documentation before any coolant claim is printed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26848,27002,27219,27428]);
+], [26848,27002,27219,27428,28346]);
