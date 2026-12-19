@@ -1040,7 +1040,7 @@ rows: [
 companion: '<b>Held honestly:</b> a belt tensioner IS fitted; its number was not verified in this build - a tensioner is condemned on proven weak spring force, bearing noise or pulley wobble evidence, tested with the belt off. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25855,26215,26454,26674,26864,27081,27303,27513]);
-RPF_REGISTER("g|2061", [
+RPF_REGISTER("g|2062", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Front Suspension Strut — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

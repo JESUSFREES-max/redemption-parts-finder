@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 air-filter number, so none is printed. The 2026 Getting Started Guide (Subaru of America, read first-hand this run) shows the air cleaner element in the engine-compartment layout but prints no number. This catalog headlines <b>Subaru 16546AA170</b> at the <b>2025</b> scope, carried there from the live 2022-2024 BRZ entry — that scope is pointed at, not stretched: confirm the 2026 number by VIN or by matching the element removed. <b>Traps, carried as warnings:</b> 16546AA16A is the Outback / Forester / Ascent element — NOT the BRZ — and 15208AA170 is this car oil filter, not its air filter. Grey rows are placeholders only.'
 }
 ], [22641,22762]);
-RPF_REGISTER("g|2005", [
+RPF_REGISTER("g|2006", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Filter Bracket Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -705,7 +705,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil filter bracket/housing gasket or O-ring IS fitted at the filter bracket; its number/form was not verified in this build - an oil leak there is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25983,26353,26605,26719,26936,27153,27370,27587]);
-RPF_REGISTER("g|2079", [
+RPF_REGISTER("g|2080", [
 {
 partId: 'clutch-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Clutch Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -757,7 +757,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether a service clutch kit applies depends on the transmission fitted: a CVT car has no service clutch kit, while a manual car does - the transmission on the specific car was not verified in this build, so the kit is HELD rather than printed; confirm the transmission before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26181,26825,26979,27196,27405]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -807,5 +807,15 @@ rows: [
 { brand: 'Honda', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake fluid IS required for this car; its DOT specification was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source - confirm the specification on the master cylinder cap before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Brake Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Brake Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Brake Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake fluid specification entry: the fluid type is marked on the master cylinder reservoir cap for this car, not read in this build - no fluid type is printed here; match the cap marking exactly and never mix fluid types. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26648,26853,27007,27224,27433]);
+], [26648,26853,27007,27224,27433,27672]);

@@ -712,7 +712,7 @@ rows: [
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
 ], [23099,23100,23242]);
-RPF_REGISTER("g|2067", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'fuel-injector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -782,5 +782,15 @@ rows: [
 { brand: 'Honda', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel injectors ARE fitted (direct injection on the K24W1); their numbers were not verified in this build - an injector is condemned on balance/flow/leak testing, and seals are renewed on removal. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Fuel Injector - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> direct (GDI) fuel injectors ARE fitted, one per cylinder in the cylinder head; their numbers were not verified in this build - an injector fault is proven by balance/leak testing and by ruling out plug, coil and compression causes first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26158,26404,26515,26802,27034,27251,27460]);
+], [26158,26404,26515,26802,27034,27251,27460,27683]);

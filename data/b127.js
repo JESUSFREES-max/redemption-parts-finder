@@ -1115,7 +1115,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether the automatic transmission filter on this car is a serviceable external/pan filter or an internal unit replaced only on overhaul was not verified in this build - confirm the service form before ordering; do not assume a pan-drop filter service. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25897,26182,26334,26526,26826,26980,27197,27406,27631]);
-RPF_REGISTER("g|1989", [
+RPF_REGISTER("g|1990", [
 {
 partId: 'fuel-pressure-regulator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fuel Pressure Regulator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1186,9 +1186,19 @@ rows: [
 { brand: 'Honda', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel pressure regulation arrangement IS fitted; whether it is a separate service part in the form this part type assumes, versus control through the pump/HPFP system, was not verified in this build - confirm the hardware form before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Fuel Pressure Regulator - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel pressure regulation on this GDI system is split between the in-tank regulator and the high-pressure pump control; a separate regulator in the form this part type assumes, and its number, were not verified in this build - pressure faults are proven by measured pressure testing on both the low and high sides first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25927,26159,26594,26803,27035,27252,27461]);
-RPF_REGISTER("g|2080", [
+], [25927,26159,26594,26803,27035,27252,27461,27684]);
+RPF_REGISTER("g|2081", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1250,7 +1260,7 @@ rows: [
 companion: '<b>Held honestly:</b> wiper blades ARE fitted (front pair); their lengths were not verified in this build, so no length is printed - match off the removed blades by length and fitting type; see the front wiper blades entry below. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26227,26462,26877,27094,27316,27526]);
-RPF_REGISTER("g|2124", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1290,5 +1300,15 @@ rows: [
 { brand: 'Honda', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> transmission fluid IS required (CVT fluid on CVT cars; manual fluid on manual cars); its Honda specification was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source - confirm the transmission and the specified fluid before ordering, the two fluids are not interchangeable. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Transmission Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an automatic transmission fluid specification entry: the fluid specification and service quantity are set by Kia service data for this exact transmission, neither read for a printed spec in this build - no fluid spec is printed here; using the wrong ATF specification damages this transmission, so match the Kia spec for the transmission code on the car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26850,27004,27221,27430]);
+], [26850,27004,27221,27430,27669]);

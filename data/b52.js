@@ -1277,7 +1277,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a rear shock number for the 2026 car. Buy by VIN; trim and wheel package (19-in. LT vs 21-in. RS) may split the tuning. A Blazer EV shock on the shared Ultium platform is <b>NEEDS CONFIRMATION</b>, never an assumption. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
 }
 ], [22178,22295,22418]);
-RPF_REGISTER("g|1991", [
+RPF_REGISTER("g|1992", [
 {
 partId: 'exhaust-manifold-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Exhaust Manifold Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1349,7 +1349,7 @@ rows: [
 companion: '<b>Held honestly:</b> an exhaust manifold gasket/sealing arrangement IS fitted; its number/form was not verified in this build - renewed whenever the manifold is removed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25931,26177,26635,26821,27076,27281,27490]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2107", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

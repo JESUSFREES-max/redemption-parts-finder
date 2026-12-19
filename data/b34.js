@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Genesis/Hyundai primary source read this run prints a 2026 2.5T filter number, so none is headlined. This is not a new gap — the live layer\'s Batch 213 research already held the 2.5T filter for 2024, the only earlier 2.5T year, so there is no verified 2.5T number at ANY year in this catalog to carry. <b>Warnings:</b> do NOT order the 2.0T car\'s spin-on can (Hyundai 26300-35505, live 2019-2023) for this engine — the 2.0L is a different, discontinued engine — and do NOT order the 3.3T cartridge (own entry) either; the two 2026 engines do not share a filter. Match the filter removed or confirm by VIN at a Genesis parts counter. Grey rows are placeholders only.'
 }
 ], [23408,23418,23448,23458,23518,24323]);
-RPF_REGISTER("g|1996", [
+RPF_REGISTER("g|1997", [
 {
 partId: 'timing-chain-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Chain Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1370,7 +1370,7 @@ rows: [
 companion: '<b>Held honestly:</b> a timing chain kit (chain, guides, tensioner, sprockets/CVVT units as needed) IS the service form for this engine; the kit contents/number were not verified in this build - scope the job from the diagnosis before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25944,26041,26302,26484,26695,26912,27129,27346,27563]);
-RPF_REGISTER("g|2019", [
+RPF_REGISTER("g|2020", [
 {
 partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Water Pump Mounting Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1442,7 +1442,7 @@ rows: [
 companion: '<b>Held honestly:</b> the water pump mounting seal form on this engine (cut gasket versus O-ring/liquid seal) was not verified to a Kia number in this build - confirm the form on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26002,26575,26757,26974,27191,27499,27625]);
-RPF_REGISTER("g|2052", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'canister-close-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Canister Close Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

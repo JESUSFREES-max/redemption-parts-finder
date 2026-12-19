@@ -822,7 +822,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a radiator part number to the 2026 BRZ — the 2026 Getting Started Guide (read first-hand this run) shows the radiator cap in the engine-compartment layout but prints no radiator number. None is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
 }
 ], [22748,22797]);
-RPF_REGISTER("g|2110", [
+RPF_REGISTER("g|2111", [
 {
 partId: 'engine-specs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Specifications - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -872,5 +872,15 @@ rows: [
 { brand: 'Honda', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the published specification set for this engine (capacities, torques, clearances) was not verified in a primary Honda source read in this build, so no figures are printed here - an unverified figure is disclosed and held, never guessed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Engine Specifications - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine specifications reference entry: displacement, power and torque figures for this 2.4L GDI were not verified to a primary Kia source read in this build, so no figures are printed here - specifications are reference only, nothing is bought for this entry. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26644,26847,27001,27218,27427]);
+], [26644,26847,27001,27218,27427,27667]);

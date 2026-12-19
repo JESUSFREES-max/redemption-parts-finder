@@ -847,7 +847,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 Niro plug type, so none is headlined. This catalog\'s Niro research HELD the plugs for BOTH generations on the same evidence gap, and nothing read this run settles it: no Kia dealer-catalog or NGK-catalog application naming the Niro has been retrieved. <b>Lead, aggregator-tier only (disclosed, NOT headlined):</b> DENSO cross data lists the 18846-11070 plug family (= NGK SILZKR7B11 family) among Niro/Ioniq fitments, but 18846-11070 is a generic Hyundai/Kia number shared across many engines, and the twin Ioniq Hybrid\'s plugs were held on exactly this evidence. The job quantity is a <b>set of 4</b> — a single plug is never the job. CARRIED CONTEXT (labelled): the SG2 replacement interval recorded in the live research is 96,000 mi (the DE car\'s is 105,000 mi) — intervals carried, the plug number still owed a Kia dealer VIN-catalog or NGK Part Finder read. Buy the genuine plug when the number is confirmed for your VIN — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [23485,23505]);
-RPF_REGISTER("g|1995", [
+RPF_REGISTER("g|1996", [
 {
 partId: 'timing-chain', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Chain — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -939,7 +939,7 @@ rows: [
 companion: '<b>Held honestly:</b> a timing chain IS fitted (chain drive); its number was not verified in this build - chain work is condemned on stretch/guide/tensioner evidence and rattle diagnosis, not on mileage alone. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25943,26040,26301,26483,26694,26911,27128,27345,27562]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2124", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',

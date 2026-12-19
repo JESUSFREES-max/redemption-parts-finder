@@ -715,7 +715,7 @@ rows: [
 companion: '<b>Held honestly:</b> ball joints ARE fitted; whether the service form on this car is a separate joint or the joint supplied with the control arm was not verified in this build - confirm the service form before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25878,26130,26390,26584,26774,27018,27235,27444,27651]);
-RPF_REGISTER("g|1986", [
+RPF_REGISTER("g|1987", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Ignition Switch — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -797,7 +797,7 @@ rows: [
 companion: '<b>Held honestly:</b> an ignition switch / start switch IS fitted (form by trim - key vs push-button - was not verified in this build); its number was not verified - a switch fault is proven by power-output testing across positions before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25923,26146,26399,26621,26790,27059,27295,27505]);
-RPF_REGISTER("g|2073", [
+RPF_REGISTER("g|2074", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Upstream (Air/Fuel) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -837,5 +837,15 @@ rows: [
 { brand: 'Honda', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upstream air/fuel ratio sensor IS fitted ahead of the catalyst; its number was not verified in this build - a fault is proven by live-data response testing; this sensor is not interchangeable with the downstream sensor. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Oxygen Sensor - Upstream (Air/Fuel) - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upstream air/fuel oxygen sensor IS fitted ahead of the converter; its number was not verified in this build - a sensor fault is proven by live data and heater-circuit testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26171,26815,27070,27275]);
+], [26171,26815,27070,27275,27706]);

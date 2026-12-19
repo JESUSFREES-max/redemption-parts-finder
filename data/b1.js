@@ -357,7 +357,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this torque is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s wheel-change procedure states: slide the wheel onto the centering pin, tighten the bolts evenly in a diagonal pattern in the order 1 to 5, first to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This SUV uses wheel BOLTS, not lug nuts. Never oil or grease the threads; tighten fully only with the vehicle on the ground, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap carried from the live layer:</b> 150 Nm was verified in the EQE SUV\'s own manual — it was not assumed from the EQS SUV, even though the bigger SUV\'s book prints the same figure. <b>Held:</b> the bolt\'s own Mercedes-Benz part number — not published in the owner\'s literature, in the live layer or this run. Grey rows.'
 }
 ], [24098,24146]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'thermostat-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Thermostat O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -450,7 +450,7 @@ rows: [
 companion: '<b>Held honestly:</b> a thermostat seal/O-ring IS fitted; its size/number was not verified in this build - a new seal goes in with every thermostat. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26000,26121,26381,26573,26755,26972,27189,27497,27623]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2067", [
 {
 partId: 'fuel-pump', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Pump — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -500,5 +500,15 @@ rows: [
 { brand: 'Honda', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel pump IS fitted (in-tank); its number was not verified in this build - a pump is condemned only after pressure/volume testing and power/ground checks prove it, never on a code alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Fuel Pump - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> two fuel pumps serve this GDI car - a low-pressure in-tank pump and the engine-mounted high-pressure pump covered separately below; the in-tank pump number was not verified in this build - a pump fault is proven by measured fuel pressure/volume testing before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26156,26800,27032,27249,27458]);
+], [26156,26800,27032,27249,27458,27681]);

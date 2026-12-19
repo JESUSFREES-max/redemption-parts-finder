@@ -646,8 +646,18 @@ rows: [
 { brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their numbers/dimensions were not verified in this build - matched by VIN, condemned on measured thickness/runout. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Rear Brake Rotors - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number was not verified in this build - a rotor is condemned on measured thickness/runout evidence, replaced in pairs. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25848,26113,26322,26503,26764,27049,27266,27475]);
+], [25848,26113,26322,26503,26764,27049,27266,27475,27697]);
 RPF_REGISTER("g|1957", [
 {
 partId: 'heater-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

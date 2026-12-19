@@ -916,9 +916,19 @@ rows: [
 { brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - condemned only after vacuum/hold testing proves it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Brake Booster - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted; its number was not verified in this build - a booster fault is proven by vacuum hold and pedal-feel testing before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25886,26117,26387,26507,26768,27053,27270,27479]);
-RPF_REGISTER("g|2023", [
+], [25886,26117,26387,26507,26768,27053,27270,27479,27701]);
+RPF_REGISTER("g|2024", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'High-Pressure Fuel Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -958,9 +968,19 @@ rows: [
 { brand: 'Honda', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted - the K24W1 is direct-injected; its number was not verified in this build - condemned only after low-pressure supply, control and pressure testing prove it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'High-Pressure Fuel Pump - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Kia', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on this GDI engine; its number was not verified in this build - a pump fault is proven by high-side pressure testing against specification before ordering, and its mounting seal and follower are inspected at the same time. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26007,26410,27257,27466]);
-RPF_REGISTER("g|2070", [
+], [26007,26410,27257,27466,27689]);
+RPF_REGISTER("g|2071", [
 {
 partId: 'injector-seal-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector Seal Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1030,5 +1050,15 @@ rows: [
 { brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> injector seals ARE required whenever a direct injector is removed; the seal kit number was not verified in this build - never reuse direct-injector seals. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Fuel Injector Seal Kit - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GDI injector seals ARE fitted and are one-time-use whenever an injector is removed; their kit number was not verified in this build - never refit a disturbed GDI injector on its old seals. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26166,26412,26600,26810,27042,27259,27468]);
+], [26166,26412,26600,26810,27042,27259,27468,27691]);

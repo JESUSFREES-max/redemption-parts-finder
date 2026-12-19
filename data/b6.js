@@ -962,7 +962,7 @@ rows: [
 companion: '<b>Held honestly:</b> sway bar bushings ARE fitted; their size/number was not verified in this build - bushings are matched by bar diameter, measured on the car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25881,26134,26393,26587,26778,27022,27239,27448,27655]);
-RPF_REGISTER("g|2089", [
+RPF_REGISTER("g|2090", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Fluid - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1022,5 +1022,15 @@ rows: [
 { brand: 'Honda', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> washer fluid IS used on this car; no Honda-specific product number applies in the form this part type assumes was verified in this build - use a quality washer fluid suited to the season. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Windshield Washer Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> windshield washer fluid is a universal consumable; no car-specific number applies - no number is printed here; any quality washer fluid serves, with a winter grade where temperatures require it. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26448,26652,26857,27011,27228,27437]);
+], [26448,26652,26857,27011,27228,27437,27676]);

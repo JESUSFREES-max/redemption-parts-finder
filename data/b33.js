@@ -832,7 +832,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> <b>Motorcraft PAG refrigerant oil YN-12-D, WSH-M1C231-B</b> is carried from this catalog\'s verified 2024 Super Duty layer, where the 2024 book printed it paired with this truck line\'s R-134a system. No 2026 primary source read this run prints a compressor-oil change — and none prints a 2026 system quantity either, so the 2024 layer\'s system figure is NOT headlined at 2026 scope: oil quantity follows the service procedure for the component being replaced, and the under-hood label governs the refrigerant side. Grey rows.'
 }
 ], [19717,19759,19925]);
-RPF_REGISTER("g|2007", [
+RPF_REGISTER("g|2008", [
 {
 partId: 'vacuum-pump-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Vacuum Pump Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -914,7 +914,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether a separate vacuum pump and gasket are fitted in the form this part type assumes was not verified in this build - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25985,26090,26610,26744,26941,27158,27375,27592]);
-RPF_REGISTER("g|2049", [
+RPF_REGISTER("g|2050", [
 {
 partId: 'radiator-cap', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Cap — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -996,7 +996,7 @@ rows: [
 companion: '<b>Held honestly:</b> the pressure cap on this car sits on the coolant reservoir rather than the radiator on many builds of this model; the cap number/rating was not verified in this build - never guess the pressure rating, match it off the removed cap. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26065,26312,26496,26737,26966,27183,27400,27617]);
-RPF_REGISTER("g|2097", [
+RPF_REGISTER("g|2098", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Control Arm - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

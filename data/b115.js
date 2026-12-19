@@ -503,7 +503,7 @@ rows: [
 companion: '<b>Held honestly:</b> no surge tank pressure cap part number or pressure rating naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed — a rating is never guessed from a generic cap chart. <b>Carried, labelled:</b> the live 2026 layer records, from the 2026 owner\'s manual, that this truck uses a <b>coolant surge tank pressure cap, not an old-style radiator-neck cap</b> — never turn it hot, turn slowly about one full turn, wait out a hiss, and refit it tightly or coolant loss and engine damage may occur — and that the book prints no cap rating or number; the live 2025 layer\'s coolant entry records the system the cap seals as <b>DEX-COOL 50/50 only, gas cooling system 15.4 qt</b>, with diesel cooling held to the Duramax supplement there. Both carried as context only, never as a 2025 cap source. Confirm by VIN; a Duramax truck also has a separate low-temperature circuit to identify before ordering. Grey rows are placeholders only.'
 }
 ], [25789,25807]);
-RPF_REGISTER("g|1990", [
+RPF_REGISTER("g|1991", [
 {
 partId: 'fuel-level-sending-unit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fuel Level Sending Unit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -583,5 +583,15 @@ rows: [
 { brand: 'Honda', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted (with the in-tank module arrangement); its number/form was not verified in this build - a sender fault is proven by resistance/level testing before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Fuel Level Sending Unit - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted in the tank; its number was not verified in this build - a sender fault is proven by resistance sweep testing and by ruling out the cluster and wiring first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25928,26162,26408,26596,26806,27038,27255,27464]);
+], [25928,26162,26408,26596,26806,27038,27255,27464,27687]);

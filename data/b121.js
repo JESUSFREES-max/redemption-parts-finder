@@ -676,7 +676,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22515,22555,22595]);
-RPF_REGISTER("g|2040", [
+RPF_REGISTER("g|2041", [
 {
 partId: 'side-mirror', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Side Mirror — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

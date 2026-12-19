@@ -732,7 +732,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - replacement is a transmission-out job, proven by leak evidence first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25913,26088,26356,26608,26722,26939,27156,27373,27590]);
-RPF_REGISTER("g|2038", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'wiper-linkage', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wiper Linkage — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -814,7 +814,7 @@ rows: [
 companion: '<b>Held honestly:</b> a wiper linkage IS fitted; its number was not verified in this build - linkage wear is proven by lost-motion/play at the pivots with the motor disconnected before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26027,26230,26464,26689,26881,27098,27320,27530]);
-RPF_REGISTER("g|2085", [
+RPF_REGISTER("g|2086", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',

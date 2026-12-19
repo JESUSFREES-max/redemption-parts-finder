@@ -773,7 +773,29 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and states the split that governs it — the gas L8T runs a gasoline fuel system, while the Duramax supplement covers <b>diesel fuel, biodiesel limits, water-in-fuel and a replaceable fuel filter on a Fuel Filter Life system</b>, so a high-pressure diesel injection supply is not a gasoline in-tank pump application — and the live 2025 layer\'s fuel-tank entry records tank sizes splitting by cab, bed and engine; both carried as context only, never as a 2025 pump source. Pump fitment follows engine, tank and VIN; never cross L8T and L5P fuel parts. Grey rows are placeholders only.'
 }
 ], [25781,25799]);
-RPF_REGISTER("g|2088", [
+RPF_REGISTER("g|1983", [
+{
+partId: 'power-steering-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Power Steering Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Power Steering Pump — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Power Steering Pump — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Power Steering Pump — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no power steering pump number was verified in a primary Ford source read this run — the Diesel Supplement\'s complete service-parts chart lists no pump, and no Ford catalog page tying a pump number to the 2000 F-250 7.3L was read. <b>Verified context:</b> the pump is engine-driven and feeds the Ford XR-50 steering gear (Ford\'s 2000 Super Duty specifications: steering type Power, Ford XR-50, ratio 17:1, power steering fluid cooler standard); the Owner Guide warns never to hold the steering wheel at full lock for more than a few seconds with the engine running, because that can damage the power steering pump. The pump\'s fluid specification (MERCON XT-2-QDX) is covered on the separate power-steering-fluid entry. The application splits by pulley/reservoir configuration, so confirm by VIN in the Ford catalog before buying. Grey rows are placeholders only — live rows owed behind the best-value gate.'
+},
+{
+partId: 'power-steering-pump', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Power Steering Pump - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Power Steering Pump - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Power Steering Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Power Steering Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car steers with a hydraulic pump or an electric motor-driven system in the form this part type assumes was not verified in this build, so no pump is asserted - confirm the steering form on the car before ordering; a steering fault is proven by assist/voltage testing first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [25917,27662]);
+RPF_REGISTER("g|2089", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -815,7 +837,7 @@ rows: [
 companion: '<b>Held honestly:</b> universal joints are fitted only on the AWD propshaft; this car\'s drive configuration (FWD versus AWD) was not verified in this build, so no joint is asserted - confirm AWD hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26426,26829,26983,27633]);
-RPF_REGISTER("g|2119", [
+RPF_REGISTER("g|2120", [
 {
 partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Light Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

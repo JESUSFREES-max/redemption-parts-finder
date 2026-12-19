@@ -979,7 +979,7 @@ rows: [
 companion: '<b>Held honestly:</b> the oil pan sealing form on this engine (cut gasket versus liquid gasket) was not verified to a Kia number in this build - confirm the form on the car before ordering; see also the oil pan sealant entry. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25865,26542,26706,26923,27140,27357,27574]);
-RPF_REGISTER("g|2058", [
+RPF_REGISTER("g|2059", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
