@@ -1378,8 +1378,18 @@ rows: [
 { brand: 'Kia', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain kit route may exist for this engine, but its contents and number were not verified in this build - price the complete kit against the chain, guides, tensioners and seals bought separate, total cost and waste, before choosing a route; never buy two overlapping kits. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1520-1523). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Timing Chain Kit - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain kit form was not verified; its number was not verified in this build - see also the timing-chain entry for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25944,26041,26302,26484,26695,26912,27129,27346,27563,27777]);
+], [25944,26041,26302,26484,26695,26912,27129,27346,27563,27777,27991]);
 RPF_REGISTER("g|2021", [
 {
 partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1552,5 +1562,15 @@ rows: [
 { brand: 'Kia', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a canister close valve IS fitted; its number was not verified in this build - its function is proven by actuation and leak testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Canister Close Valve - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close valve IS fitted; its number was not verified in this build. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26080,26349,26549,26714,26931,27148,27365,27582,27796]);
+], [26080,26349,26549,26714,26931,27148,27365,27582,27796,28010]);

@@ -784,5 +784,15 @@ rows: [
 { brand: 'Kia', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> throttle body sealing IS fitted; whether it is a formed gasket, O-ring, or both, and any number, were not verified in this build - old sealing is never reused after the throttle body is lifted. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Throttle Body Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26084,26352,26551,26718,26935,27152,27369,27586,27800]);
+], [26084,26352,26551,26718,26935,27152,27369,27586,27800,28012]);

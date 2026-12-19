@@ -1063,5 +1063,15 @@ rows: [
 { brand: 'Kia', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this engine carries a separate oil cooler with its own gasket in the form this part type assumes was not verified in this build - confirm the cooler form on the engine before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oil Cooler Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries an oil cooler gasket in the form this part type assumes was not verified in this build - confirm the cooler form on the engine before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25914,26086,26606,26720,26937,27154,27371,27588,27802]);
+], [25914,26086,26606,26720,26937,27154,27371,27588,27802,28014]);

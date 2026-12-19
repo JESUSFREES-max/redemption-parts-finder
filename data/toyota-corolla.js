@@ -3485,5 +3485,465 @@ rows: [
 { brand: 'Toyota spec', part: 'Radiator hoses (each, by position / by VIN — No. 1/inlet and No. 2/outlet are separate parts) — numbers HELD, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>HELD — the Toyota radiator hose numbers, both positions:</b> no Toyota primary catalog line pinning a 16571- (No. 1/inlet) or 16572- (No. 2/outlet) hose number to the 2014-2019 US ZRE172 cars was read this run, so none is headlined for either position. This run\'s read of the autoparts.toyota.com product page for radiator hose 16571-0V050 printed no fitment pinning that number to this Corolla scope — a product page for another application is not evidence for this car, and that number is NOT this entry\'s number. <b>Design verified for this generation</b> from Toyota service-manual text read via search this run: the two hoses are factory PNCs <b>16571C (No. 1 radiator hose, to the cylinder head sub-assembly)</b> and <b>16572D (No. 2 radiator hose, to the water inlet)</b> — two different moulded parts, serviced separately. <b>Position trap, stated:</b> never order one number for both positions, and match the hose removed (routing and ends) before ordering. <b>Splits stated:</b> the 2ZR-FE cars and the 2ZR-FAE (LE Eco) cars are checked by VIN at order time; refill with Toyota Super Long Life Coolant only — type and capacities are on the scoped coolant-antifreeze entry (Batch 1272). <b>Fence:</b> the Corolla iM / 2019 hatchback is a different application and is not this sedan entry\'s basis, and no hose number is carried across the 2013/2014 generation break from the 2010-2013 entry. Order by VIN until a Toyota catalog line releases the numbers. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-belt-kit', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Timing Belt Kit - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Timing Belt Kit - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Timing Belt Kit - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Timing Belt Kit - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the 1ZZ-FE engine in this car is timing-chain driven - there is no timing belt or timing belt kit to buy; see the timing chain entries for this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Timing Chain - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain IS fitted; its number was not verified in this build - a chain fault is proven by noise, stretch and timing testing before the chain is condemned, and guides and tensioner are counted with the job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Timing Chain Kit - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain kit form was not verified; its number was not verified in this build - see also the timing-chain entry for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Timing Chain Tensioner - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain tensioner IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Engine Mount - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted; their numbers by position were not verified in this build - a mount fault is proven by movement and inspection on the car first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Valve Cover Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a valve cover gasket IS fitted; its number was not verified in this build - an oil leak is proven to be this gasket and not the PCV or seals first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Engine Valve Springs - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine valve springs ARE fitted; their number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Camshaft Position Sensor - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a camshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Crankshaft Position Sensor - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Coolant Temperature Sensor - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant temperature sensor IS fitted; its number was not verified in this build. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Knock Sensor - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a knock sensor IS fitted; its number was not verified in this build. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Mass Air Flow Sensor - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted; its number was not verified in this build - a MAF fault is proven by live-data and cleaning/testing before replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Timing Cover Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing cover gasket IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oil Pan Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil pan gasket / sealant form was not verified; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Head Gasket Set - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket set IS fitted; its number was not verified in this build - a head gasket fault is proven by pressure, leak-down and chemical testing before teardown. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Intake Manifold Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an intake manifold gasket IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Turbocharger - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Turbocharger - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Turbocharger - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Turbocharger - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car is naturally aspirated - it has no turbocharger to buy; see the naturally aspirated intake and exhaust entries for this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Diverter Valve (Turbo Bypass) - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car is naturally aspirated with no turbocharger - it has no turbo bypass / diverter valve to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-valve', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'PCV Valve - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted; its number was not verified in this build - a PCV fault is proven by shake/flow testing first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Purge Control Valve - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a purge control valve IS fitted; its number was not verified in this build - an EVAP fault is proven by smoke and signal testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'EVAP Canister - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP canister IS fitted; its number was not verified in this build - an EVAP leak is proven by smoke testing before the canister is condemned. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Canister Close Valve - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close valve IS fitted; its number was not verified in this build. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'PCV Hose - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV hose IS fitted; its number was not verified in this build - a hose is matched by measured size at the run being replaced. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Throttle Body Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oil Filter Bracket Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil filter bracket gasket form was not verified; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oil Cooler Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries an oil cooler gasket in the form this part type assumes was not verified in this build - confirm the cooler form on the engine before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Crankshaft Front Seal - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted; its number was not verified in this build - a seal leak is proven to be this seal and not the pan or cover first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Main Seal - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - a seal leak is proven to be this seal before the transmission is removed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Cam Adjuster Magnet Seal - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a cam adjuster magnet seal in the form this part type assumes was not verified in this build - this engine predates that form on many applications; confirm on the engine before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Vacuum Pump Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a separate vacuum pump gasket was not verified in this build - on this car vacuum is engine-supplied on most applications; confirm on the engine before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Dipstick Tube O-Ring - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oil Drain Plug & Washer - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug and washer ARE fitted; their thread size was not verified in this build, so none is printed - thread is confirmed on the plug removed from this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oil Drain Plug Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug gasket IS fitted; its number was not verified in this build - see also the oil drain plug entry for this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oil Pan Sealant - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil pan sealant form was not verified; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Turbo Oil Feed O-Ring - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car is naturally aspirated with no turbocharger - it has no turbo oil feed O-ring to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Turbo Banjo Washer (12 mm) - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car is naturally aspirated with no turbocharger - it has no turbo banjo washer to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Turbo Coolant Banjo Washer (14 mm) - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car is naturally aspirated with no turbocharger - it has no turbo coolant banjo washer to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Turbo Oil Return Gasket - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car is naturally aspirated with no turbocharger - it has no turbo oil return gasket to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Turbo Outlet Pipe O-Ring - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car is naturally aspirated with no turbocharger - it has no turbo outlet pipe O-ring to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Breather Tube Flange Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a breather tube flange gasket form was not verified; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Radiator - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted; its number was not verified in this build - a radiator fault is proven by pressure testing and ruling out hoses, cap and fan first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Hybrid Inverter Radiator - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline non-hybrid car - it has no hybrid inverter and no inverter radiator; its only engine radiator is covered elsewhere in this catalog. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Water Pump - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump IS fitted; its number was not verified in this build - a pump fault is proven by bearing, leak and flow testing first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Auxiliary Water Pump - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a separate auxiliary water pump was not verified in this build - on this gasoline car the main pump is engine-driven; confirm on the car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Thermostat - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted; its number and temperature rating was not verified in this build - a thermostat fault is proven by temperature testing first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Upper Radiator Hose - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - a hose is replaced on proven swelling or leakage, and clamps and coolant are counted with the job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [3,4,5,21,22,74,75,76,77,88,131,132,1878,1879,1880,1881,1882,4625,4626,4627,4628,4629,4630,4631,4632,4633,4634,4635,4636,7781,7782,7783,7784,7785,7786,7787,7788,7789,7790,7791,7792,7793,7794,7795,7796,7797,7798,7799,7800,8391,8392,8393,8394,8395,8396,8397,8398,8399,8400,8401,8402,8403,8404,8405,8406,8407,8408,8409,8410,13787,13788,13789,13790,13791,13792,13793,13794,13795,13796,13797,13798,13799,13800,13801,13802,13803,13804,13805,13806,13807,13808,13809,13810,13811,13812,13813,13814,13815,13816,13817,13818,13819,13820,17983,17984,17985,17986,17987,17988,17989,17990,17991,17992,17993,17994,17995,17996,17997,17998,17999,18000,18001,18002,18003,18004,18005,18006,18007,18008,18009,18010,18011,18012,18013,18014,18015,18016,18017,18018,18019,18020,18021,18022,18023,18024,24843,24844,24845,24846,24847,24848,24849,24850,24851,24852,24853,24854,24855,24856,24857,24858,24859,24860,24861,24862,24863,24864,24865,24866,24867,24868,24869,24870,24871,24872,24873,24874,24875,24876,24877,24878,24879,24880,24881,24882,24883,24884,24885,24886,24887,24888,24889,24890,24891,24892,24893,24894,24895,24896,24897,24898,24899,24900,24901,24902,24903,24904,24905,24906,24907,24908,24909,24910,24911,24912,24913,24914,24915,24916,24917,24918,24919,24920,24921,24922,24923,24924,24925,24926,24927,24928,24929,24930,24931,24932,24933,24934,24935,24936,24937,24938,24939,24940,24941,24942,24943,24944,24945,24946,24947,24948,24949,24950,24951,24952,25040,25041,25042,25043,25044,25045,25046,25047,25048,25049,25089,25090,25091,25092,25093,25094,25095,25096,25097,25098,25122,25123,25124,25125,25126,25127,25128,25129,25130,25131,25142,25143,25144,25145,25146,25147,25148,25149,25150,25151,25152,25153,25154,25155,25156,25157,25158,25159,25160,25161,25181,25182,25183,25184,25185,25186,25187,25188,25189,25190,25191,25192,25193,25194,25195,25196,25197,25198,25199,25200,25221,25222,25223,25224,25225,25226,25227,25228,25229,25230,25474,25475]);
+], [3,4,5,21,22,74,75,76,77,88,131,132,1878,1879,1880,1881,1882,4625,4626,4627,4628,4629,4630,4631,4632,4633,4634,4635,4636,7781,7782,7783,7784,7785,7786,7787,7788,7789,7790,7791,7792,7793,7794,7795,7796,7797,7798,7799,7800,8391,8392,8393,8394,8395,8396,8397,8398,8399,8400,8401,8402,8403,8404,8405,8406,8407,8408,8409,8410,13787,13788,13789,13790,13791,13792,13793,13794,13795,13796,13797,13798,13799,13800,13801,13802,13803,13804,13805,13806,13807,13808,13809,13810,13811,13812,13813,13814,13815,13816,13817,13818,13819,13820,17983,17984,17985,17986,17987,17988,17989,17990,17991,17992,17993,17994,17995,17996,17997,17998,17999,18000,18001,18002,18003,18004,18005,18006,18007,18008,18009,18010,18011,18012,18013,18014,18015,18016,18017,18018,18019,18020,18021,18022,18023,18024,24843,24844,24845,24846,24847,24848,24849,24850,24851,24852,24853,24854,24855,24856,24857,24858,24859,24860,24861,24862,24863,24864,24865,24866,24867,24868,24869,24870,24871,24872,24873,24874,24875,24876,24877,24878,24879,24880,24881,24882,24883,24884,24885,24886,24887,24888,24889,24890,24891,24892,24893,24894,24895,24896,24897,24898,24899,24900,24901,24902,24903,24904,24905,24906,24907,24908,24909,24910,24911,24912,24913,24914,24915,24916,24917,24918,24919,24920,24921,24922,24923,24924,24925,24926,24927,24928,24929,24930,24931,24932,24933,24934,24935,24936,24937,24938,24939,24940,24941,24942,24943,24944,24945,24946,24947,24948,24949,24950,24951,24952,25040,25041,25042,25043,25044,25045,25046,25047,25048,25049,25089,25090,25091,25092,25093,25094,25095,25096,25097,25098,25122,25123,25124,25125,25126,25127,25128,25129,25130,25131,25142,25143,25144,25145,25146,25147,25148,25149,25150,25151,25152,25153,25154,25155,25156,25157,25158,25159,25160,25161,25181,25182,25183,25184,25185,25186,25187,25188,25189,25190,25191,25192,25193,25194,25195,25196,25197,25198,25199,25200,25221,25222,25223,25224,25225,25226,25227,25228,25229,25230,25474,25475,27989,27990,27991,27992,27993,27994,27995,27996,27997,27998,27999,28000,28001,28002,28003,28004,28005,28006,28007,28008,28009,28010,28011,28012,28013,28014,28015,28016,28017,28018,28019,28020,28021,28022,28023,28024,28025,28026,28027,28028,28029,28030,28031,28032,28033,28034]);

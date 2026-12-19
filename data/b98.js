@@ -713,8 +713,18 @@ rows: [
 { brand: 'Kia', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oil filter bracket/housing sealing IS fitted on this engine; its number and form were not verified in this build - prove the leak is the bracket seal and not the filter or drain plug first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oil Filter Bracket Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil filter bracket gasket form was not verified; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25983,26353,26605,26719,26936,27153,27370,27587,27801]);
+], [25983,26353,26605,26719,26936,27153,27370,27587,27801,28013]);
 RPF_REGISTER("g|2081", [
 {
 partId: 'clutch-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

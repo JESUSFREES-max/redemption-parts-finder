@@ -797,5 +797,15 @@ rows: [
 { brand: 'Kia', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an oil drain plug and washer ARE fitted; their thread size and number were not verified in this build - the plug and washer are replaced together when the threads or sealing face are damaged, and the washer is renewed at oil changes. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oil Drain Plug & Washer - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug and washer ARE fitted; their thread size was not verified in this build, so none is printed - thread is confirmed on the plug removed from this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26612,26746,26943,27160,27377,27594,27808]);
+], [26612,26746,26943,27160,27377,27594,27808,28020]);

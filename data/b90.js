@@ -297,5 +297,15 @@ rows: [
 { brand: 'Kia', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> head gaskets ARE fitted, one per bank on this V6; the set number and its real contents were not verified in this build - count head bolts (torque-to-yield, one-time use), intake and exhaust gaskets and seals the job needs before choosing a set versus buying separate, total cost and waste. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1520-1523). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Head Gasket Set - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket set IS fitted; its number was not verified in this build - a head gasket fault is proven by pressure, leak-down and chemical testing before teardown. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25866,26053,26543,26707,26924,27141,27358,27575,27788]);
+], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003]);

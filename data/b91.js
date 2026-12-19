@@ -968,8 +968,18 @@ rows: [
 { brand: 'Kia', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> valve springs ARE fitted, one set per valve on this V6; their number was not verified in this build - springs are normally replaced only on proven fatigue, breakage or a full head rebuild, and the full count for both heads is priced before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Engine Valve Springs - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine valve springs ARE fitted; their number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25946,26045,26341,26552,26699,26916,27133,27350,27567,27791]);
+], [25946,26045,26341,26552,26699,26916,27133,27350,27567,27791,27995]);
 RPF_REGISTER("g|2027", [
 {
 partId: 'hpfp-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

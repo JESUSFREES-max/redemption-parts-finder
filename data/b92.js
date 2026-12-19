@@ -889,5 +889,15 @@ rows: [
 { brand: 'Hyundai', part: 'Auxiliary Water Pump — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the check was done in this build — the 2013 Owner\'s Manual read here speaks of a single water pump and its drive belt (the overheating procedure checks whether the water pump drive belt is missing or tight), and no auxiliary or electric coolant pump is mentioned anywhere in the manual material read — but no service-manual cooling-system component list enumerating the pumps on this car was read in this build, so a verified negative is NOT claimed on that evidence alone. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Auxiliary Water Pump - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a separate auxiliary water pump was not verified in this build - on this gasoline car the main pump is engine-driven; confirm on the car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25952,26101]);
+], [25952,26101,28032]);
