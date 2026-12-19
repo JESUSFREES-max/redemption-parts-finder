@@ -798,5 +798,15 @@ rows: [
 { brand: 'Honda', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine oil for this car is a full-synthetic 0W-20 grade in general Honda practice for this engine, but the exact grade and capacity were not verified in a primary Honda source read in this build, so no specification is printed as fact here - confirm the grade/capacity on the car\'s oil cap and owner\'s manual before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Engine Oil - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Engine Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine oil IS required for this car; its viscosity grade/specification was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source - confirm the grade on the oil cap and in the owner\'s manual before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26643,26846,27000,27217]);
+], [26643,26846,27000,27217,27426]);

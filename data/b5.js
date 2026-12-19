@@ -508,8 +508,18 @@ rows: [
 { brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by EVAP leak testing / cap seal inspection before ordering, and the cap is matched by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Filler Cap - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by EVAP seal testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12080,12287,25408,26210,26450,26654,26859,27013,27230]);
+], [12080,12287,25408,26210,26450,26654,26859,27013,27230,27439]);
 RPF_REGISTER("g|1131", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,

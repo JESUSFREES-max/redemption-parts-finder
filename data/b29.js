@@ -632,5 +632,15 @@ rows: [
 { brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electric radiator/condenser cooling fan arrangement IS fitted; the fan/motor/shroud numbers by position were not verified in this build - a fan fault is proven by command/power testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Cooling Fan - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric cooling fan assembly IS fitted; its number was not verified in this build - a fan fault is proven by command/scan and direct-power testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25871,26064,26375,26498,26734,26963,27180]);
+], [25871,26064,26375,26498,26734,26963,27180,27397]);

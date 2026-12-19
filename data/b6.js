@@ -992,5 +992,15 @@ rows: [
 { brand: 'Honda', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield washer fluid entry: any standard washer fluid serves; no Honda number applies to this consumable in the form catalogued here - fill to the reservoir mark and do not use plain water where freezing is possible. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Windshield Washer Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> washer fluid IS used on this car; no Honda-specific product number applies in the form this part type assumes was verified in this build - use a quality washer fluid suited to the season. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26448,26652,26857,27011,27228]);
+], [26448,26652,26857,27011,27228,27437]);

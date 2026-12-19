@@ -1029,5 +1029,15 @@ rows: [
 { brand: 'Honda', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> strut assemblies ARE fitted; their numbers by position were not verified in this build - confirm loaded-assembly vs bare-strut form before ordering so springs/mounts are not double-bought. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Strut Assembly - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut assemblies ARE fitted; their numbers by side were not verified in this build - a strut is ordered by side and VIN, condemned on leak/damping evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26128,26389,26510,26772,27016,27233]);
+], [26128,26389,26510,26772,27016,27233,27442]);

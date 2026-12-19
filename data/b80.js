@@ -949,5 +949,15 @@ rows: [
 { brand: 'Honda', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine coolant IS used in this car (Honda long-life blue coolant is the factory fill family in general Honda practice), but the exact product number was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Coolant / Antifreeze - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant / Antifreeze - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine coolant IS required for this car; its Honda type/specification was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source - confirm the specified type in the owner\'s manual before ordering, and never mix coolant types. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26848,27002,27219]);
+], [26848,27002,27219,27428]);

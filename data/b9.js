@@ -311,5 +311,15 @@ rows: [
 { brand: 'Honda', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the radiator hose set (upper and lower) IS fitted; the set number was not verified in this build - see the separate upper and lower hose entries; do not buy the same hoses twice under two names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Radiator Hoses - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the hose-set listing for the same upper and lower radiator hoses covered by their own entries in this category - do not buy the same hoses twice under two names; see the upper and lower radiator hose entries. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25994,26105,26316,26566,26732,26961,27178]);
+], [25994,26105,26316,26566,26732,26961,27178,27395]);

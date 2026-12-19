@@ -4149,5 +4149,505 @@ rows: [
 { brand: 'Honda', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a thermostat IS fitted; its number was not verified in this build - thermostat condition is proven by warm-up/scan temperature behaviour before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Upper Radiator Hose - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - a hose is matched by shape off the removed hose and renewed on swelling/softness evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Radiator Hoses - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the hose-set listing for the same upper and lower radiator hoses covered by their own entries in this category - do not buy the same hoses twice under two names; see the upper and lower radiator hose entries. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Lower Radiator Hose - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted; its number was not verified in this build - matched by shape off the removed hose. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Cooling Fan - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric cooling fan assembly IS fitted; its number was not verified in this build - a fan fault is proven by command/scan and direct-power testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Inverter Coolant Hoses - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there are no inverter coolant hoses on this gasoline car - it has no hybrid inverter cooling loop. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-core-support', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Radiator Core Support - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted; its number was not verified in this build - a support is a collision-repair part, ordered by VIN after damage inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Radiator Cap - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a pressure cap IS fitted (on the reservoir/radiator neck arrangement for this car); its pressure rating/number was not verified in this build - confirm the rating printed on the cap on the car before ordering, never substitute a different pressure. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Coolant Reservoir - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir/overflow tank IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Coolant Flange - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a separate coolant flange in the form this part type assumes is fitted, versus the thermostat/outlet housing arrangement, was not verified in this build - confirm the hardware form on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'CV Axle - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Honda', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> CV axles ARE fitted (front, left and right differ); their numbers by side were not verified in this build - an axle is ordered by side and VIN, condemned on boot/joint/noise evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Half Shaft / Drive Axle - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the tree\'s second listing for the same front drive axles covered by the CV axle entry above - do not buy the same axle twice under two names; see the CV axle entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Clutch Kit - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Clutch Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Clutch Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a service clutch kit applies depends on the transmission fitted: a CVT car has no service clutch kit, while a manual car does - the transmission on the specific car was not verified in this build, so the kit is HELD rather than printed; confirm the transmission before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Transmission Filter - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter IS fitted on the CVT arrangement for this model; its number/form was not verified in this build - confirm the form (inline vs in-pan) on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Torque Converter - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted with the CVT; its number was not verified in this build - converter work is scoped only after transmission diagnosis proves it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Complete Transmission - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a complete transmission assembly IS fitted (CVT or manual by car); its assembly number was not verified in this build - confirm by VIN before ordering, and never order an assembly on a code alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Universal Joint (U-Joint) - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a front-wheel-drive car with CV axles and no propshaft - there are no driveshaft U-joints to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Differential Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this front-wheel-drive car the front differential is integral with the transaxle and shares the transmission fluid - there is no separate differential fluid service in the form this part type assumes; see the transmission fluid entry in Filters & Fluids, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Front Differential Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the same transaxle-integral front differential covered by the differential fluid entry above - it shares the transmission fluid; do not service it as a separate fluid under two names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Differential Fluid - LSD - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive car has no rear differential, limited-slip or otherwise - there is no rear differential fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Transaxle / e-Motor Fluid - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no rear transaxle or e-motor on this gasoline front-wheel-drive car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-axle-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Front Axle Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the same transaxle-integral front drive covered by the differential fluid entries above - it shares the transmission fluid; see the transmission fluid entry in Filters & Fluids. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Axle Fluid - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Axle Fluid - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Axle Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Axle Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive car has no rear axle drive - there is no rear axle fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Differential Fluid - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Differential Fluid - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Differential Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Differential Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive car has no rear differential - see the rear differential fluid entries above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Transfer Case Fluid - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Transfer Case Fluid - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Transfer Case Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transfer Case Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive car has no transfer case - there is no transfer case fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'e-LSD Fluid - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'e-LSD Fluid - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'e-LSD Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'e-LSD Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no electronic limited-slip differential on this car - there is no e-LSD fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Transmission Mount - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted; its number was not verified in this build - a mount is ordered by position and VIN, condemned on collapse/vibration evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Shift Cable - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift cable/linkage IS fitted (form differs CVT vs manual); its number was not verified in this build - confirm the transmission and cable form on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Transmission Axle Seal (Front Diff) - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transmission axle seals ARE fitted where the CV axles enter the transaxle; their numbers by side were not verified in this build - a seal leak is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Transmission Output Shaft Seal - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a separate output shaft seal in the form this part type assumes is fitted, versus the axle seals covered above, was not verified in this build - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Transmission Front Pump Seal - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front pump/converter seal arrangement IS fitted inside the transmission; its number was not verified in this build - replacement is a transmission-out job, proven by leak evidence first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Oil Drain Plug Gasket - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the drain plug sealing washer covered with the oil drain plug entry in Engine - do not buy it twice under two names; a new washer goes on at every oil change. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Rear Cabin Air Filter - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no rear cabin air filter on this sedan - cabin filtration is the single front cabin filter. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Engine Oil - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Engine Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine oil IS required for this car; its viscosity grade/specification was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source - confirm the grade on the oil cap and in the owner\'s manual before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Engine Specifications - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the published specification set for this engine (capacities, torques, clearances) was not verified in a primary Honda source read in this build, so no figures are printed here - an unverified figure is disclosed and held, never guessed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Coolant / Antifreeze - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant / Antifreeze - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine coolant IS required for this car; its Honda type/specification was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source - confirm the specified type in the owner\'s manual before ordering, and never mix coolant types. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'EV System Coolant - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'EV System Coolant - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'EV System Coolant - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'EV System Coolant - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no EV system coolant loop on this gasoline car - engine coolant is covered above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Transmission Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transmission fluid IS required (CVT fluid on CVT cars; manual fluid on manual cars); its Honda specification was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source - confirm the transmission and the specified fluid before ordering, the two fluids are not interchangeable. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Manual Transmission Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Manual Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this fluid applies only if the specific car is a manual - its specification was not verified in this build; confirm the transmission fitted before ordering. See the transmission fluid entry above. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Reduction Gear Fluid - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no reduction gear / e-motor drive unit on this gasoline car - there is no reduction gear fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Brake Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake fluid IS required for this car; its DOT specification was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source - confirm the specification on the master cylinder cap before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Clutch Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Clutch Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Clutch Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Clutch Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> clutch hydraulic fluid applies only on a manual car and on this model shares the brake-fluid system in the form this part type assumes was not fully verified in this build - confirm the transmission and reservoir arrangement on the car before ordering; see the brake fluid entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Chassis Lubrication (Spec) - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the chassis lubrication specification for this car (sealed joints vs serviceable fittings) was not verified in a primary Honda source read in this build, so no procedure is printed here - inspect the joints on the car before ordering grease or fittings. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Power Steering Fluid - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Power Steering Fluid - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Power Steering Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Power Steering Fluid - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car uses electric power steering - there is no hydraulic power steering pump, reservoir, or fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Windshield Washer Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> washer fluid IS used on this car; no Honda-specific product number applies in the form this part type assumes was verified in this build - use a quality washer fluid suited to the season. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Washer Reservoir - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a washer reservoir IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Fuel Filler Cap - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by EVAP seal testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Liftgate Support Strut - 2017 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Liftgate Support Strut - NOT EQUIPPED on the 2017 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Liftgate Support Strut - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Liftgate Support Strut - NOT EQUIPPED on the 2017 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this sedan has a trunk, not a liftgate - there is no liftgate support strut to buy; trunk support hardware differs and was not verified in this build. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'shock-absorber', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Shock Absorber - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - a shock is condemned on leak/bounce/damping evidence, replaced in pairs. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Strut Assembly - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut assemblies ARE fitted; their numbers by side were not verified in this build - a strut is ordered by side and VIN, condemned on leak/damping evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Control Arm - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> control arms ARE fitted (front lower, and rear links); their numbers by position were not verified in this build - an arm is ordered by position/side and VIN, condemned on bushing/ball-joint evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11,12,25,26,78,79,80,81,138,139,484,485,486,487,492,493,4278,4279,4280,4281,4282,4283,4284,4285,4286,4287,4288,4289,4290,7332,7333,7334,7335,7336,7337,7338,7339,7340,7341,7342,7343,7344,7345,7346,7347,7348,7349,7350,7670,7671,7672,7673,7674,7675,7676,7677,7678,7679,7680,7681,7682,7683,7684,7685,7686,7687,7688,7689,8248,8249,8250,8251,8252,8253,8254,8255,8256,8257,8258,13620,13621,13622,13623,13624,13625,13626,13627,13628,13629,13630,13631,13632,13633,13634,13635,13636,17773,17774,17775,17776,17777,17778,17779,17780,17781,17782,17783,17784,17785,17786,17787,17788,17789,17790,17791,17792,17793,17794,17795,17796,17797,17798,17799,17800,17801,17802,17803,17804,17805,17806,17807,17808,17809,17810,17811,17812,17813,17814,27127,27128,27129,27130,27131,27132,27133,27134,27135,27136,27137,27138,27139,27140,27141,27142,27143,27144,27145,27146,27147,27148,27149,27150,27151,27152,27153,27154,27155,27156,27157,27158,27159,27160,27161,27162,27163,27164,27165,27166,27167,27168,27169,27170,27171,27172,27173,27174,27175,27176,27177,27178,27179,27180,27181,27182,27183,27184,27185,27186,27187,27188,27189,27190,27191,27192,27193,27194,27195,27196,27197,27198,27199,27200,27201,27202,27203,27204,27205,27206,27207,27208,27209,27210,27211,27212,27213,27214,27215,27216,27217,27218,27219,27220,27221,27222,27223,27224,27225,27226,27227,27228,27229,27230,27231,27232,27233,27234,27235,27236,27237,27238,27239,27240,27241,27242,27243,27244,27245,27246,27247,27248,27249,27250,27251,27252,27253,27254,27255,27256,27257,27258,27259,27260,27261,27262,27263,27264,27265,27266,27267,27268,27269,27270,27271,27272,27273,27274,27275,27276,27277,27278,27279,27280,27281,27282,27283,27284,27285,27286,27287,27288,27289,27290,27291,27292,27293,27294,27295,27296,27297,27298,27299,27300,27301,27302,27303,27304,27305,27306,27307,27308,27309,27310,27311,27312,27313,27314,27315,27316,27317,27318,27319,27320,27321,27322,27323,27324,27325,27326,27327,27328,27329,27330,27331,27332,27333,27334,27335,27336,27337,27338,27339,27340,27341,27342,27343,27344,27345,27346,27347,27348,27349,27350,27351,27352,27353,27354,27355,27356,27357,27358,27359,27360,27361,27362,27363,27364,27365,27366,27367,27368,27369,27370,27371,27372,27373,27374,27375,27376,27377,27378,27379,27380,27381,27382,27383,27384,27385,27386,27387,27388,27389,27390,27391,27392,27393]);
+], [11,12,25,26,78,79,80,81,138,139,484,485,486,487,492,493,4278,4279,4280,4281,4282,4283,4284,4285,4286,4287,4288,4289,4290,7332,7333,7334,7335,7336,7337,7338,7339,7340,7341,7342,7343,7344,7345,7346,7347,7348,7349,7350,7670,7671,7672,7673,7674,7675,7676,7677,7678,7679,7680,7681,7682,7683,7684,7685,7686,7687,7688,7689,8248,8249,8250,8251,8252,8253,8254,8255,8256,8257,8258,13620,13621,13622,13623,13624,13625,13626,13627,13628,13629,13630,13631,13632,13633,13634,13635,13636,17773,17774,17775,17776,17777,17778,17779,17780,17781,17782,17783,17784,17785,17786,17787,17788,17789,17790,17791,17792,17793,17794,17795,17796,17797,17798,17799,17800,17801,17802,17803,17804,17805,17806,17807,17808,17809,17810,17811,17812,17813,17814,27127,27128,27129,27130,27131,27132,27133,27134,27135,27136,27137,27138,27139,27140,27141,27142,27143,27144,27145,27146,27147,27148,27149,27150,27151,27152,27153,27154,27155,27156,27157,27158,27159,27160,27161,27162,27163,27164,27165,27166,27167,27168,27169,27170,27171,27172,27173,27174,27175,27176,27177,27178,27179,27180,27181,27182,27183,27184,27185,27186,27187,27188,27189,27190,27191,27192,27193,27194,27195,27196,27197,27198,27199,27200,27201,27202,27203,27204,27205,27206,27207,27208,27209,27210,27211,27212,27213,27214,27215,27216,27217,27218,27219,27220,27221,27222,27223,27224,27225,27226,27227,27228,27229,27230,27231,27232,27233,27234,27235,27236,27237,27238,27239,27240,27241,27242,27243,27244,27245,27246,27247,27248,27249,27250,27251,27252,27253,27254,27255,27256,27257,27258,27259,27260,27261,27262,27263,27264,27265,27266,27267,27268,27269,27270,27271,27272,27273,27274,27275,27276,27277,27278,27279,27280,27281,27282,27283,27284,27285,27286,27287,27288,27289,27290,27291,27292,27293,27294,27295,27296,27297,27298,27299,27300,27301,27302,27303,27304,27305,27306,27307,27308,27309,27310,27311,27312,27313,27314,27315,27316,27317,27318,27319,27320,27321,27322,27323,27324,27325,27326,27327,27328,27329,27330,27331,27332,27333,27334,27335,27336,27337,27338,27339,27340,27341,27342,27343,27344,27345,27346,27347,27348,27349,27350,27351,27352,27353,27354,27355,27356,27357,27358,27359,27360,27361,27362,27363,27364,27365,27366,27367,27368,27369,27370,27371,27372,27373,27374,27375,27376,27377,27378,27379,27380,27381,27382,27383,27384,27385,27386,27387,27388,27389,27390,27391,27392,27393,27394,27395,27396,27397,27398,27399,27400,27401,27402,27403,27404,27405,27406,27407,27408,27409,27410,27411,27412,27413,27414,27415,27416,27417,27418,27419,27420,27421,27422,27423,27424,27425,27426,27427,27428,27429,27430,27431,27432,27433,27434,27435,27436,27437,27438,27439,27440,27441,27442,27443]);

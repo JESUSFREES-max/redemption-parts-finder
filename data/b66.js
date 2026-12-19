@@ -793,5 +793,15 @@ rows: [
 { brand: 'Honda', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> control arms ARE fitted; their numbers by position/side were not verified in this build - an arm is condemned on bushing/ball-joint or damage evidence and ordered by position and side; see the front control arm entry below. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Control Arm - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> control arms ARE fitted (front lower, and rear links); their numbers by position were not verified in this build - an arm is ordered by position/side and VIN, condemned on bushing/ball-joint evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26129,26511,26773,27017,27234]);
+], [26129,26511,26773,27017,27234,27443]);

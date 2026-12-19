@@ -725,8 +725,18 @@ rows: [
 { brand: 'Honda', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a torque converter IS fitted between the engine and the CVT; its number was not verified in this build - a converter is condemned on shudder/lockup diagnosis, never on mileage alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Torque Converter - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted with the CVT; its number was not verified in this build - converter work is scoped only after transmission diagnosis proves it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25898,26183,26335,26827,26981,27198]);
+], [25898,26183,26335,26827,26981,27198,27407]);
 RPF_REGISTER("g|2067", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

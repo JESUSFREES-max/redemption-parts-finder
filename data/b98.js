@@ -735,8 +735,18 @@ rows: [
 { brand: 'Honda', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a clutch kit applies only to the manual-transmission version of this car (the volume car is a CVT automatic with no clutch kit to replace); the kit number for the manual car was not verified in this build - confirm the transmission type on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Clutch Kit - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Clutch Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Clutch Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a service clutch kit applies depends on the transmission fitted: a CVT car has no service clutch kit, while a manual car does - the transmission on the specific car was not verified in this build, so the kit is HELD rather than printed; confirm the transmission before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26181,26825,26979,27196]);
+], [26181,26825,26979,27196,27405]);
 RPF_REGISTER("g|2107", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -777,5 +787,15 @@ rows: [
 { brand: 'Honda', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake fluid IS used in this car (DOT 3 / DOT 4 family in general practice); the exact Honda product number was not verified in a primary Honda source read in this build, so it is HELD here - fluid is condemned on moisture/age test, and the system is bled after any hydraulic opening. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Brake Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake fluid IS required for this car; its DOT specification was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source - confirm the specification on the master cylinder cap before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26648,26853,27007,27224]);
+], [26648,26853,27007,27224,27433]);

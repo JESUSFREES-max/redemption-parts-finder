@@ -860,5 +860,15 @@ rows: [
 { brand: 'Honda', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> manual transmission fluid applies only to the manual-transmission version of this car; its product number was not verified in this build - confirm the transmission type on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Manual Transmission Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Manual Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this fluid applies only if the specific car is a manual - its specification was not verified in this build; confirm the transmission fitted before ordering. See the transmission fluid entry above. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26018,26851,27005,27222]);
+], [26018,26851,27005,27222,27431]);

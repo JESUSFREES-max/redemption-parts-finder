@@ -656,8 +656,18 @@ rows: [
 { brand: 'Honda', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> transaxle axle seals ARE fitted where the CV axles enter the case (left and right can differ); their numbers were not verified in this build - a seal leak is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Transmission Axle Seal (Front Diff) - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transmission axle seals ARE fitted where the CV axles enter the transaxle; their numbers by side were not verified in this build - a seal leak is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26014,26197,26532,26841,26995,27212]);
+], [26014,26197,26532,26841,26995,27212,27421]);
 RPF_REGISTER("g|2031", [
 {
 partId: 'clutch-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -698,5 +708,15 @@ rows: [
 { brand: 'Honda', part: 'Clutch Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> clutch fluid applies only to the manual-transmission version of this car and is brake fluid from the shared reservoir family; its product number was not verified in this build - confirm the transmission type on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Clutch Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Clutch Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Clutch Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Clutch Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> clutch hydraulic fluid applies only on a manual car and on this model shares the brake-fluid system in the form this part type assumes was not fully verified in this build - confirm the transmission and reservoir arrangement on the car before ordering; see the brake fluid entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26019,26854,27008,27225]);
+], [26019,26854,27008,27225,27434]);

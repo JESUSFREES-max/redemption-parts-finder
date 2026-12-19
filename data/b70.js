@@ -706,5 +706,15 @@ rows: [
 { brand: 'Honda', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front CV axles ARE fitted (left and right differ); their numbers by side were not verified in this build - an axle is condemned on torn-boot/clicking/vibration evidence and ordered by side and VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'CV Axle - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Honda', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> CV axles ARE fitted (front, left and right differ); their numbers by side were not verified in this build - an axle is ordered by side and VIN, condemned on boot/joint/noise evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26179,26333,26523,26823,26977,27194]);
+], [26179,26333,26523,26823,26977,27194,27403]);

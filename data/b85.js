@@ -1047,8 +1047,18 @@ rows: [
 { brand: 'Honda', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> shock absorber / strut units ARE fitted; their numbers by position were not verified in this build - a unit is condemned on leak, damage or proven damping-loss evidence and ordered by position; see the position-specific entries below. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Shock Absorber - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - a shock is condemned on leak/bounce/damping evidence, replaced in pairs. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25877,26127,26388,26583,26771,27015,27232]);
+], [25877,26127,26388,26583,26771,27015,27232,27441]);
 RPF_REGISTER("g|2052", [
 {
 partId: 'pcv-hose', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

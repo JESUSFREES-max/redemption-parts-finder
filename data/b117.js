@@ -862,5 +862,15 @@ rows: [
 { brand: 'Honda', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the engine specification record for this car (capacities, grades, service intervals) was not verified in a primary Honda source read in this build, so no specification table is printed here - specifications join this entry only from the owner\'s manual or Honda service data. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Engine Specifications - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the published specification set for this engine (capacities, torques, clearances) was not verified in a primary Honda source read in this build, so no figures are printed here - an unverified figure is disclosed and held, never guessed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26644,26847,27001,27218]);
+], [26644,26847,27001,27218,27427]);

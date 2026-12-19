@@ -823,5 +823,15 @@ rows: [
 { brand: 'Honda', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the differential on this front-wheel-drive car is integrated in the transaxle and is serviced with the transmission fluid - there is no separate differential fill in the form this part type assumes; the fluid itself is covered in Filters & Fluids. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Differential Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this front-wheel-drive car the front differential is integral with the transaxle and shares the transmission fluid - there is no separate differential fluid service in the form this part type assumes; see the transmission fluid entry in Filters & Fluids, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26533,26830,26984,27201]);
+], [26533,26830,26984,27201,27410]);

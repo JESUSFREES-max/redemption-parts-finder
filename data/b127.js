@@ -1083,8 +1083,18 @@ rows: [
 { brand: 'Honda', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the CVT on this car carries filter/strainer hardware whose service form and number were not verified in this build - confirm the service procedure for the exact unit before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Transmission Filter - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter IS fitted on the CVT arrangement for this model; its number/form was not verified in this build - confirm the form (inline vs in-pan) on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25897,26182,26334,26526,26826,26980,27197]);
+], [25897,26182,26334,26526,26826,26980,27197,27406]);
 RPF_REGISTER("g|1989", [
 {
 partId: 'fuel-pressure-regulator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1230,5 +1240,15 @@ rows: [
 { brand: 'Honda', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the CVT on this car uses a CVT-specific fluid (the HCF-2 family in general Honda practice); the exact product number was not verified in a primary Honda source read in this build, so it is HELD here - never substitute ordinary ATF in a Honda CVT. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Transmission Fluid - 2017 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transmission fluid IS required (CVT fluid on CVT cars; manual fluid on manual cars); its Honda specification was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source - confirm the transmission and the specified fluid before ordering, the two fluids are not interchangeable. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26850,27004,27221]);
+], [26850,27004,27221,27430]);
