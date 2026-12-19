@@ -1349,7 +1349,7 @@ rows: [
 companion: '<b>Held honestly:</b> an exhaust manifold gasket/sealing arrangement IS fitted; its number/form was not verified in this build - renewed whenever the manifold is removed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25931,26177,26635,26821,27076,27281,27490]);
-RPF_REGISTER("g|2105", [
+RPF_REGISTER("g|2106", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1399,5 +1399,15 @@ rows: [
 { brand: 'Honda', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the same transaxle-integral front drive covered by the differential fluid entries above - it shares the transmission fluid; see the transmission fluid entry in Filters & Fluids. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-axle-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Front Axle Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front axle on this car is the transaxle output - it shares the automatic transmission fluid covered in Filters & Fluids; no separate front-axle fluid spec is printed here. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26638,26834,26988,27205,27414]);
+], [26638,26834,26988,27205,27414,27638]);

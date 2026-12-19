@@ -976,9 +976,19 @@ rows: [
 { brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the rear-specific listing for the shock absorbers covered by the shock absorber entry in the previous batch - do not buy the same unit twice under two names; see that entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Rear Shock Absorber - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - shocks are replaced in pairs and condemned on leak/damping evidence. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25919,26139,26328,26592,26783,27027,27244,27453]);
-RPF_REGISTER("g|2086", [
+], [25919,26139,26328,26592,26783,27027,27244,27453,27660]);
+RPF_REGISTER("g|2087", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {
 partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

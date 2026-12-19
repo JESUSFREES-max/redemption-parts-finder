@@ -615,7 +615,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Toyota primary source read this run prints a 2026 filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>90915-YZZN1</b> is a SPIN-ON filter verified in this catalog for the Crown Hybrid MAX at 2023-2025 — the SAME filter as the 2.5L Hybrid, unlike the air filter and plugs, which split — with WIX WL10332 recorded there as the correct cross. It is not asserted for 2026 until a 2026 Toyota source is read. <b>Warnings carried from the live layer:</b> the 04152-YZZA1 cartridge does NOT fit this engine, and WIX 51394 is the WRONG WIX. Oil for this car is SAE 0W-20, 5.6 qt with filter (own entry, carried). Match the filter removed or confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
 }
 ], [23578,23608,24264]);
-RPF_REGISTER("g|2095", [
+RPF_REGISTER("g|2096", [
 {
 partId: 'wheel-hub-assembly', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Wheel Bearing & Hub Assembly - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -665,5 +665,15 @@ rows: [
 { brand: 'Honda', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheel bearing/hub assemblies ARE fitted; their numbers by corner were not verified in this build - condemned on noise/play evidence proven by road test and lift check. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Wheel Bearing & Hub Assembly - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel bearing and hub assemblies ARE fitted; their numbers by position were not verified in this build - a bearing is condemned on noise/play evidence proven on a lift, not by code alone. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26588,26779,27023,27240,27449]);
+], [26588,26779,27023,27240,27449,27656]);

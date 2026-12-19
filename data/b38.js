@@ -975,7 +975,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read this run prints a 2021 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2026 G80 layer carries for this partId (its 2025 layer records \'Filter number HELD\' too). <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24554,24574]);
-RPF_REGISTER("g|2083", [
+RPF_REGISTER("g|2084", [
 {
 partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Inner Tie Rod - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1035,5 +1035,15 @@ rows: [
 { brand: 'Honda', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> inner tie rods ARE fitted; their numbers by side were not verified in this build - condemned on play evidence under the boot, alignment required after replacement. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Inner Tie Rod - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Inner Tie Rod - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inner tie rods ARE fitted; their numbers were not verified in this build - inner joint play is proven by inspection with the boot moved before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26391,26586,26776,27020,27237,27446]);
+], [26391,26586,26776,27020,27237,27446,27653]);

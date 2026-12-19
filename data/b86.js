@@ -596,7 +596,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), read in the Q8 family owner\'s manual with Audi\'s all-model 501 14 wording behind it; genuine 1-litre bottle <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number; change every <b>2 years</b> (carried, not 2026-verified). Plain non-LV DOT 4 does NOT meet it — the LV fluid matters for the ABS/ESP pump, especially in the cold. Grey rows.'
 }
 ], [24128,24138,24168]);
-RPF_REGISTER("g|2027", [
+RPF_REGISTER("g|2028", [
 {
 partId: 'transmission-axle-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Axle Seal (Front Diff) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -666,9 +666,19 @@ rows: [
 { brand: 'Honda', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> transmission axle seals ARE fitted where the CV axles enter the transaxle; their numbers by side were not verified in this build - a seal leak is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Transmission Axle Seal (Front Diff) - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transaxle axle seals ARE fitted where the CV axles enter; their numbers by side were not verified in this build - a seal leak is proven by cleaning and re-inspection (this car came in for oil-leak diagnosis, INV-000346, and transaxle fluid must be distinguished from engine oil). Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26014,26197,26532,26841,26995,27212,27421]);
-RPF_REGISTER("g|2031", [
+], [26014,26197,26532,26841,26995,27212,27421,27645]);
+RPF_REGISTER("g|2032", [
 {
 partId: 'clutch-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Clutch Fluid — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

@@ -528,5 +528,37 @@ rows: [
 { brand: 'Honda', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> radiator hose joint seals/O-rings in the form this part type assumes were not verified in this build - most hose joints on this car seal by the hose and clamp; confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Radiator Hose O-Ring - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> where a hose joint on this car seals with an O-ring, its size/number was not verified in this build - match it off the removed O-ring by size and renew it whenever the joint is opened. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26003,26576,26758,26975,27192,27500]);
+], [26003,26576,26758,26975,27192,27500,27626]);
+RPF_REGISTER("g|2027", [
+{
+partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Rear Differential Fluid — LSD — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Rear Differential Fluid — LSD — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Rear Differential Fluid — LSD — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Rear Differential Fluid — LSD — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear differential fluid itself is verified (F1TZ-19580-B 75W-140, WSL-M2C192-A, with Traction-Lok friction modifier C8AZ-19B546-A, batches 1336-1339), but no separate LSD-specific fluid product number beyond that record was verified in a primary Ford source read in this build, so none is printed here. Use the rear-differential-fluid entry for the verified spec. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Rear Differential Fluid - LSD - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Differential Fluid - LSD - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a rear differential at all depends on AWD fitment, and no limited-slip (LSD) specification was verified for it in this build - do not buy LSD fluid on assumption; confirm the AWD rear unit on the car first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26013,27636]);

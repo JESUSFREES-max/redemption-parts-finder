@@ -1214,8 +1214,18 @@ rows: [
 { brand: 'Honda', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted (left and right differ); their numbers by side were not verified in this build - condemned on play evidence, alignment required after replacement. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Tie Rod End - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted (left and right differ); their numbers by side were not verified in this build - an alignment follows every tie rod replacement. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25879,26131,26775,27019,27236,27445]);
+], [25879,26131,26775,27019,27236,27445,27652]);
 RPF_REGISTER("g|1965", [
 {
 partId: 'brake-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1298,7 +1308,7 @@ rows: [
 companion: '<b>Held honestly:</b> brake hoses ARE fitted; their numbers by position were not verified in this build - a hose is condemned on cracking, swelling or restriction evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25884,26115,26386,26505,26766,27051,27268,27477]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2115", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Lug Nuts - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

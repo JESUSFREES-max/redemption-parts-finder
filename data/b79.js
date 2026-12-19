@@ -551,7 +551,7 @@ rows: [
 companion: '<b>Held honestly:</b> a fuel pump module flange seal IS fitted; its number was not verified in this build - renewed whenever the module is removed, and the tank area is checked for leaks after. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26010,26168,26414,26602,26812,27044,27261,27470]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2107", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -581,5 +581,15 @@ rows: [
 { brand: 'Subaru', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this overlaps the rear differential fluid entry in batch 1442 on this car; no separate spec is printed here, so the same fluid is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Rear Axle Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear axle fluid applies only if this car is the AWD version; its drive configuration was not verified in this build, so no fluid spec is printed - confirm AWD hardware on the car first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26639,26835,26989]);
+], [26639,26835,26989,27639]);

@@ -791,7 +791,7 @@ rows: [
 companion: 'Capacities <b>verified for 2026 for the F-350</b>: the genuine 2026 owner\'s manual (Fuel Tank Capacity - Gasoline / - Diesel, printed pp.216-217), complete-vehicle lines only: <b>gas 34.0 gal for every wheelbase except 176-in, which takes 48.0 gal; diesel 29.0 gal (142/148-in wheelbase), 34.0 gal (160/164-in), 48.0 gal (176-in)</b>. Ford Media\'s 2026 Technical Specifications print the same ladder by cab and do NOT split it by model — the F-350 (SRW or DRW) takes these same complete-vehicle tanks; that sameness was read in both sources this run, not assumed from the F-250 layer. The incomplete-vehicle and aft-axle tank lines in the shared Super Duty book are chassis-cab figures and are NOT claimed for an F-350 pickup. Confirm your wheelbase before ordering; tank, pump module and sender numbers HELD by VIN. Grey rows.'
 }
 ], [19684,19726]);
-RPF_REGISTER("g|2077", [
+RPF_REGISTER("g|2078", [
 {
 partId: 'half-shaft-drive-axle', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Half Shaft / Drive Axle — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -861,5 +861,15 @@ rows: [
 { brand: 'Honda', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the tree\'s second listing for the same front drive axles covered by the CV axle entry above - do not buy the same axle twice under two names; see the CV axle entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Half Shaft / Drive Axle - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the same half shaft / drive axle covered by the CV axle entry above - do not buy the same axle twice under two names. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26180,26424,26524,26824,26978,27195,27404]);
+], [26180,26424,26524,26824,26978,27195,27404,27629]);

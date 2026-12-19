@@ -992,7 +992,7 @@ rows: [
 companion: '<b>Held honestly:</b> a mounting seal for the high-pressure fuel pump IS fitted; its number was not verified in this build - renewed whenever the pump is removed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26009,27260,27469]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'spare-tire-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Spare Tire & Jack Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

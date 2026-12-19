@@ -1298,7 +1298,7 @@ rows: [
 companion: '<b>Held honestly:</b> the CVVT (cam adjuster) system on this engine uses seals/O-rings whose exact form/number was not verified in this build - confirm the seal on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25984,26609,26743,26940,27157,27374,27591]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2029", [
 {
 partId: 'transmission-output-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Output Shaft Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1368,5 +1368,15 @@ rows: [
 { brand: 'Honda', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether a separate output shaft seal in the form this part type assumes is fitted, versus the axle seals covered above, was not verified in this build - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Transmission Output Shaft Seal - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission output shaft seal IS fitted; its number was not verified in this build - matched off the removed seal by size. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26015,26198,26538,26842,26996,27213,27422]);
+], [26015,26198,26538,26842,26996,27213,27422,27646]);

@@ -737,7 +737,7 @@ rows: [
 companion: '<b>Held honestly:</b> a torque converter IS fitted with the CVT; its number was not verified in this build - converter work is scoped only after transmission diagnosis proves it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25898,26183,26335,26827,26981,27198,27407]);
-RPF_REGISTER("g|2067", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

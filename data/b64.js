@@ -816,8 +816,18 @@ rows: [
 { brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a complete transmission assembly IS fitted (CVT or manual by car); its assembly number was not verified in this build - confirm by VIN before ordering, and never order an assembly on a code alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Complete Transmission - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a complete automatic transmission assembly IS the unit in this car; its assembly number was not verified in this build - a complete unit is scoped only after transmission diagnosis proves it, and is confirmed by VIN and transmission code before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25899,26184,26425,26528,26828,26982,27199,27408]);
+], [25899,26184,26425,26528,26828,26982,27199,27408,27632]);
 RPF_REGISTER("g|2021", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -878,9 +888,19 @@ rows: [
 { brand: 'Honda', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hose connectors/clips ARE fitted at the heater core pipes; their numbers were not verified in this build - a brittle connector is matched off the removed part before the hoses are disturbed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Heater Hose Connector & Clip - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hose connectors/clips ARE fitted; their numbers were not verified in this build - plastic connectors embrittle with age and are matched off the removed connector. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26004,26577,26759,26976,27193,27501]);
-RPF_REGISTER("g|2071", [
+], [26004,26577,26759,26976,27193,27501,27627]);
+RPF_REGISTER("g|2072", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

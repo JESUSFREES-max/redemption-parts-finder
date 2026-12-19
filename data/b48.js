@@ -472,7 +472,7 @@ rows: [
 companion: '<b>Held honestly:</b> engine mounts ARE fitted (positions differ); their numbers by position were not verified in this build - a mount is ordered by position and VIN, condemned on collapse/leak/vibration evidence. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25859,26043,26304,26486,26697,26914,27131,27348,27565]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2047", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

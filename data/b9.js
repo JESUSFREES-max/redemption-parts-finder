@@ -321,5 +321,15 @@ rows: [
 { brand: 'Honda', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the hose-set listing for the same upper and lower radiator hoses covered by their own entries in this category - do not buy the same hoses twice under two names; see the upper and lower radiator hose entries. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Radiator Hoses - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the radiator hose set view of the upper and lower hoses covered separately in this category - do not buy the same hoses twice under two names; price the pair the job actually needs. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25994,26105,26316,26566,26732,26961,27178,27395]);
+], [25994,26105,26316,26566,26732,26961,27178,27395,27612]);

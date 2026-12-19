@@ -569,7 +569,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether this car meters air with a MAF sensor in the form this part type assumes, versus a speed-density arrangement, was not verified in this build - confirm the sensor fitted on the car before ordering, and never condemn a sensor without signal testing. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26006,26595,26805,27037,27254,27463]);
-RPF_REGISTER("g|2063", [
+RPF_REGISTER("g|2064", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

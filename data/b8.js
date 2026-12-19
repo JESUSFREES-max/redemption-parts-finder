@@ -791,9 +791,19 @@ rows: [
 { brand: 'Honda', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> water pump union/joint O-rings in the form this part type assumes were not verified to a Honda number in this build - confirm the joint hardware on the car and renew its O-ring whenever the pump is disturbed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Water Pump Union O-Ring - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump union O-ring IS fitted where the pump meets its pipe/housing; its size/number was not verified in this build - match it off the removed O-ring by size. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26001,26574,26756,26973,27190,27498]);
-RPF_REGISTER("g|2091", [
+], [26001,26574,26756,26973,27190,27498,27624]);
+RPF_REGISTER("g|2092", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -843,5 +853,15 @@ rows: [
 { brand: 'Honda', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> on this front-wheel-drive car the front differential is integral with the transaxle and shares the transmission fluid - there is no separate differential fluid service in the form this part type assumes; see the transmission fluid entry in Filters & Fluids, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Differential Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
+oemBrand: 'Kia', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry is the general differential-fluid view: on this car the front differential shares the transaxle and the rear differential exists only on AWD - the specified fluid/quantity was not verified to a Kia source in this build, so no spec is printed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26533,26830,26984,27201,27410]);
+], [26533,26830,26984,27201,27410,27634]);

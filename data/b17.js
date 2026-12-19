@@ -849,7 +849,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is the tree second listing for the same crankshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the crankshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25862,26047,26489,26603,26701,26716,26918,26933,27135,27150,27352,27367,27569,27584]);
-RPF_REGISTER("g|2041", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Blend Door Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -931,7 +931,7 @@ rows: [
 companion: '<b>Held honestly:</b> blend door actuator(s) ARE fitted; their numbers by door/position were not verified in this build - an actuator fault is proven by scan-tool position feedback and output testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26032,26247,26481,26558,26898,27115,27288,27553]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2063", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -993,7 +993,7 @@ rows: [
 companion: '<b>Held honestly:</b> an alternator IS fitted; its number and output rating were not verified in this build, so no amp rating is printed - an alternator is condemned only on proven charging-output failure after battery, cable and belt causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26143,26294,26787,27056,27292,27502]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2118", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
