@@ -528,8 +528,18 @@ rows: [
 { brand: 'Kia', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a front pump seal IS fitted inside this automatic; its number was not verified in this build - replacing it means transaxle removal, so the leak is proven to be the pump seal and not the converter or pan first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Transmission Front Pump Seal - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission front pump seal is fitted only on the automatic version of this car; that split and its number were not verified in this build - confirm the transmission on the car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26016,26260,26539,26843,26997,27214,27423,27647,27860]);
+], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074]);
 RPF_REGISTER("g|2058", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

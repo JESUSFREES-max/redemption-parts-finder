@@ -1439,5 +1439,15 @@ rows: [
 { brand: 'Kia', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; front axle gear service on this car is covered by the transaxle and transfer case entries - the fluid spec was not verified in this build, so no fluid is printed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-axle-fluid', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Front Axle Fluid - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front axle fluid spec view was not verified in this build - the front axle differential is integral to the transaxle on this car; see the transmission fluid entries for this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26638,26834,26988,27205,27414,27638,27851]);
+], [26638,26834,26988,27205,27414,27638,27851,28065]);

@@ -686,8 +686,18 @@ rows: [
 { brand: 'Kia', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> transaxle axle seals ARE fitted; their numbers by side were not verified in this build - a seal leak is proven to be the seal and not axle play first, and seals are renewed whenever an axle is removed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Transmission Axle Seal (Front Diff) - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission axle seal IS fitted; its number was not verified in this build - a seal leak is proven to be this seal before an axle is removed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26014,26197,26532,26841,26995,27212,27421,27645,27858]);
+], [26014,26197,26532,26841,26995,27212,27421,27645,27858,28072]);
 RPF_REGISTER("g|2034", [
 {
 partId: 'clutch-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

@@ -775,8 +775,18 @@ rows: [
 { brand: 'Honda', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether a service clutch kit applies depends on the transmission fitted: a CVT car has no service clutch kit, while a manual car does - the transmission on the specific car was not verified in this build, so the kit is HELD rather than printed; confirm the transmission before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Clutch Kit - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Clutch Kit - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Clutch Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this specific car takes a clutch kit depends on its transmission - a manual car takes one, an automatic does not; that split was not verified for this car in this build, so the kit number is held - confirm the transmission on the car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26181,26825,26979,27196,27405]);
+], [26181,26825,26979,27196,27405,28056]);
 RPF_REGISTER("g|2113", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

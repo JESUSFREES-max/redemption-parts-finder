@@ -1460,5 +1460,15 @@ rows: [
 { brand: 'Kia', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission output shaft seal IS fitted in the form this automatic uses; its number was not verified in this build - confirm the seal position on the transaxle before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Transmission Output Shaft Seal - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission output shaft seal form was not verified; its number was not verified in this build - confirm the seal position on the transaxle fitted to this car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26015,26198,26538,26842,26996,27213,27422,27646,27859]);
+], [26015,26198,26538,26842,26996,27213,27422,27646,27859,28073]);

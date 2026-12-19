@@ -829,5 +829,15 @@ rows: [
 { brand: 'Kia', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant outlet/flange parts ARE fitted on this engine; their numbers and material were not verified in this build - a metal upgrade is preferred over plastic where a verified metal version exists, and the leak is proven to be the flange and not its seal or hose first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Coolant Flange - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a coolant flange in the form this part type assumes was not verified in this build - confirm the housing form on the engine before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25996,26108,26377,26569,26739,26968,27185,27402,27619,27833]);
+], [25996,26108,26377,26569,26739,26968,27185,27402,27619,27833,28045]);

@@ -3945,5 +3945,515 @@ rows: [
 { brand: 'Toyota', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - a hose is replaced on proven swelling or leakage, and clamps and coolant are counted with the job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Intercooler Water Pump - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Intercooler Water Pump - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Intercooler Water Pump - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Intercooler Water Pump - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car is naturally aspirated with no turbocharger and no intercooler - it has no intercooler water pump to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Intercooler Coolant - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Intercooler Coolant - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Intercooler Coolant - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Intercooler Coolant - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has no intercooler circuit - the only coolant is the engine coolant covered in the coolant entries for this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Inverter Water Pump - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Inverter Water Pump - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Inverter Water Pump - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Inverter Water Pump - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline non-hybrid car - it has no hybrid inverter and no inverter water pump; its engine water pump is covered elsewhere in this catalog. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-hoses', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Radiator Hoses - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hoses ARE fitted as a set view; their numbers were not verified in this build - see also the separate upper and lower radiator hose entries for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Lower Radiator Hose - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted; its number was not verified in this build - a hose is replaced on proven swelling or leakage, and clamps and coolant are counted with the job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Cooling Fan - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cooling fan IS fitted; its number was not verified in this build - a fan fault is proven by power, ground and relay testing before the fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Inverter Coolant Hoses - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline non-hybrid car - it has no inverter coolant hoses; its engine coolant hoses are covered elsewhere in this catalog. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-core-support', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Radiator Core Support - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted; its number was not verified in this build - a support is replaced on proven collision or corrosion damage, never on a guess. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Radiator Cap - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator cap IS fitted; its number and pressure rating were not verified in this build, so none is printed - the rating is read off the cap removed from this car, and a cap fault is proven by pressure testing. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Coolant Reservoir - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir IS fitted; its number was not verified in this build - a reservoir is replaced on proven cracking or leakage. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Coolant Flange - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a coolant flange in the form this part type assumes was not verified in this build - confirm the housing form on the engine before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Coolant Flange O-Ring - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Coolant Flange O-Ring - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant flange O-ring form was not verified; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Coolant Pipe - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant pipe IS fitted; its number was not verified in this build - a pipe leak is proven by pressure testing and ruling out its seals first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Coolant Temp Sensor Seal & Clip - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant temperature sensor seal and clip form was not verified; its number was not verified in this build. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Thermostat O-Ring - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat O-ring IS fitted; its number was not verified in this build - see also the thermostat entry for this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Water Pump Union O-Ring - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump union O-ring form was not verified; its number was not verified in this build - see also the water pump entry for this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Water Pump Mounting Gasket - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump mounting gasket IS fitted; its number was not verified in this build - see also the water pump entry for this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Radiator Hose O-Ring - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator hose O-ring form was not verified; its number was not verified in this build - most hoses on this car are clamped rubber; confirm a sealed joint exists on the run being replaced before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Heater Hose Connector & Clip - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater hose connector and clip form was not verified; its number was not verified in this build - a connector is replaced on proven leakage or brittleness. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'CV Axle - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> CV axles ARE fitted (front, left and right); their numbers by side were not verified in this build - an axle fault is proven by boot, play and noise testing first, and the side is confirmed on the car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Half Shaft / Drive Axle - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a half shaft / drive axle view was not verified; its number was not verified in this build - see also the CV axle entry for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Clutch Kit - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Clutch Kit - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Clutch Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this specific car takes a clutch kit depends on its transmission - a manual car takes one, an automatic does not; that split was not verified for this car in this build, so the kit number is held - confirm the transmission on the car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Transmission Filter - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter form was not verified; its number was not verified in this build - the automatic and manual forms differ; confirm the transmission on the car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Torque Converter - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter is fitted only on the automatic version of this car; that split and its number were not verified in this build - confirm the transmission on the car, and a converter fault is proven by stall and lockup testing before the converter is condemned. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Complete Transmission - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a complete transmission IS fitted (automatic or manual by car); its assembly number was not verified in this build - confirm the transmission type and code on the car before ordering, and a transmission fault is proven by diagnosis before a complete unit is condemned. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Universal Joint (U-Joint) - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a front-wheel-drive car with a transverse transaxle and CV axles - it has no propshaft and no universal joint to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'differential-fluid', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Differential Fluid - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a differential fluid spec view was not verified in this build - on this front-wheel-drive car the differential is integral to the transaxle; see the transmission fluid entries for this car and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Front Differential Fluid - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front differential fluid spec view was not verified in this build - the front differential is integral to the transaxle on this car; see the transmission fluid entries for this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Differential Fluid - LSD - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a front-wheel-drive car - it has no rear differential and no LSD rear fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Transaxle / e-Motor Fluid - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a front-wheel-drive gasoline car - it has no rear transaxle and no e-motor, so there is no rear transaxle fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-axle-fluid', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Front Axle Fluid - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front axle fluid spec view was not verified in this build - the front axle differential is integral to the transaxle on this car; see the transmission fluid entries for this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Axle Fluid - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Rear Axle Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Rear Axle Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Rear Axle Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a front-wheel-drive car - it has no rear axle drive unit and no rear axle fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Differential Fluid - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Rear Differential Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Rear Differential Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Rear Differential Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a front-wheel-drive car - it has no rear differential and no rear differential fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Transfer Case Fluid - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Transfer Case Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Transfer Case Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Transfer Case Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a front-wheel-drive car with no transfer case - there is no transfer case fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'e-LSD Fluid - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'e-LSD Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'e-LSD Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'e-LSD Fluid - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has no electronic limited-slip differential - there is no e-LSD fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Transmission Mount - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted; its number was not verified in this build - a mount fault is proven by movement and inspection on the car first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Shift Cable - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift cable form was not verified; its number was not verified in this build - the automatic and manual forms differ; confirm the transmission on the car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Transmission Axle Seal (Front Diff) - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission axle seal IS fitted; its number was not verified in this build - a seal leak is proven to be this seal before an axle is removed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Transmission Output Shaft Seal - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission output shaft seal form was not verified; its number was not verified in this build - confirm the seal position on the transaxle fitted to this car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Transmission Front Pump Seal - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission front pump seal is fitted only on the automatic version of this car; that split and its number were not verified in this build - confirm the transmission on the car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Front Brake Pads - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted; their number was not verified in this build - pads are replaced on measured thickness, and rotors, hardware and fluid are counted with the job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Brake Pads - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car takes rear brake pads depends on its rear brake form - this car line uses rear drum brakes on this year, so a rear pad form was not verified in this build; see the rear brake shoes entry for this car and confirm the rear brake form on the car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Brake Shoes - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Rear Brake Shoes - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake shoes ARE fitted (rear drum brakes); their number was not verified in this build - shoes are replaced on measured lining, and drums, hardware and wheel cylinders are inspected with the job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-rotors', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Front Brake Rotors - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Front Brake Rotors - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Front Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Front Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake rotors ARE fitted; their number was not verified in this build - a rotor is replaced on measured thickness and runout, never on appearance alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Brake Rotors - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Rear Brake Rotors - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Rear Brake Rotors - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Rear Brake Rotors - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car uses rear drum brakes on this year - it has no rear brake rotors to buy; see the rear brake shoes entry for this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Brake Caliper - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted (front); their numbers by side were not verified in this build - a caliper fault is proven by piston, slide and leak testing first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Brake Hose - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake hoses ARE fitted; their numbers by position were not verified in this build - a hose is replaced on proven cracking, swelling or leakage. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Brake Master Cylinder - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted; its number was not verified in this build - a master cylinder fault is proven by pedal and pressure testing before it is condemned. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Brake Booster - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - a booster fault is proven by vacuum and pedal testing before it is condemned. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'ABS Wheel Speed Sensor - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this specific car is fitted with ABS was not verified in this build, so the wheel speed sensor number is held - confirm ABS on the car first, and a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Electric Parking Brake Actuator - 1998 Toyota Corolla 1.8L (NOT EQUIPPED)',
+oemBrand: 'Toyota', oemPart: 'Electric Parking Brake Actuator - NOT EQUIPPED on the 1998 Corolla 1.8L',
+rows: [
+{ brand: 'Toyota', part: 'Electric Parking Brake Actuator - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Electric Parking Brake Actuator - NOT EQUIPPED on the 1998 Corolla 1.8L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car uses a cable-operated mechanical parking brake on this year - it has no electric parking brake actuator to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
 }
-], [3,4,5,21,22,74,75,76,77,88,131,132,1878,1879,1880,1881,1882,4625,4626,4627,4628,4629,4630,4631,4632,4633,4634,4635,4636,7781,7782,7783,7784,7785,7786,7787,7788,7789,7790,7791,7792,7793,7794,7795,7796,7797,7798,7799,7800,8391,8392,8393,8394,8395,8396,8397,8398,8399,8400,8401,8402,8403,8404,8405,8406,8407,8408,8409,8410,13787,13788,13789,13790,13791,13792,13793,13794,13795,13796,13797,13798,13799,13800,13801,13802,13803,13804,13805,13806,13807,13808,13809,13810,13811,13812,13813,13814,13815,13816,13817,13818,13819,13820,17983,17984,17985,17986,17987,17988,17989,17990,17991,17992,17993,17994,17995,17996,17997,17998,17999,18000,18001,18002,18003,18004,18005,18006,18007,18008,18009,18010,18011,18012,18013,18014,18015,18016,18017,18018,18019,18020,18021,18022,18023,18024,24843,24844,24845,24846,24847,24848,24849,24850,24851,24852,24853,24854,24855,24856,24857,24858,24859,24860,24861,24862,24863,24864,24865,24866,24867,24868,24869,24870,24871,24872,24873,24874,24875,24876,24877,24878,24879,24880,24881,24882,24883,24884,24885,24886,24887,24888,24889,24890,24891,24892,24893,24894,24895,24896,24897,24898,24899,24900,24901,24902,24903,24904,24905,24906,24907,24908,24909,24910,24911,24912,24913,24914,24915,24916,24917,24918,24919,24920,24921,24922,24923,24924,24925,24926,24927,24928,24929,24930,24931,24932,24933,24934,24935,24936,24937,24938,24939,24940,24941,24942,24943,24944,24945,24946,24947,24948,24949,24950,24951,24952,25040,25041,25042,25043,25044,25045,25046,25047,25048,25049,25089,25090,25091,25092,25093,25094,25095,25096,25097,25098,25122,25123,25124,25125,25126,25127,25128,25129,25130,25131,25142,25143,25144,25145,25146,25147,25148,25149,25150,25151,25152,25153,25154,25155,25156,25157,25158,25159,25160,25161,25181,25182,25183,25184,25185,25186,25187,25188,25189,25190,25191,25192,25193,25194,25195,25196,25197,25198,25199,25200,25221,25222,25223,25224,25225,25226,25227,25228,25229,25230,25474,25475,27989,27990,27991,27992,27993,27994,27995,27996,27997,27998,27999,28000,28001,28002,28003,28004,28005,28006,28007,28008,28009,28010,28011,28012,28013,28014,28015,28016,28017,28018,28019,28020,28021,28022,28023,28024,28025,28026,28027,28028,28029,28030,28031,28032,28033,28034]);
+], [3,4,5,21,22,74,75,76,77,88,131,132,1878,1879,1880,1881,1882,4625,4626,4627,4628,4629,4630,4631,4632,4633,4634,4635,4636,7781,7782,7783,7784,7785,7786,7787,7788,7789,7790,7791,7792,7793,7794,7795,7796,7797,7798,7799,7800,8391,8392,8393,8394,8395,8396,8397,8398,8399,8400,8401,8402,8403,8404,8405,8406,8407,8408,8409,8410,13787,13788,13789,13790,13791,13792,13793,13794,13795,13796,13797,13798,13799,13800,13801,13802,13803,13804,13805,13806,13807,13808,13809,13810,13811,13812,13813,13814,13815,13816,13817,13818,13819,13820,17983,17984,17985,17986,17987,17988,17989,17990,17991,17992,17993,17994,17995,17996,17997,17998,17999,18000,18001,18002,18003,18004,18005,18006,18007,18008,18009,18010,18011,18012,18013,18014,18015,18016,18017,18018,18019,18020,18021,18022,18023,18024,24843,24844,24845,24846,24847,24848,24849,24850,24851,24852,24853,24854,24855,24856,24857,24858,24859,24860,24861,24862,24863,24864,24865,24866,24867,24868,24869,24870,24871,24872,24873,24874,24875,24876,24877,24878,24879,24880,24881,24882,24883,24884,24885,24886,24887,24888,24889,24890,24891,24892,24893,24894,24895,24896,24897,24898,24899,24900,24901,24902,24903,24904,24905,24906,24907,24908,24909,24910,24911,24912,24913,24914,24915,24916,24917,24918,24919,24920,24921,24922,24923,24924,24925,24926,24927,24928,24929,24930,24931,24932,24933,24934,24935,24936,24937,24938,24939,24940,24941,24942,24943,24944,24945,24946,24947,24948,24949,24950,24951,24952,25040,25041,25042,25043,25044,25045,25046,25047,25048,25049,25089,25090,25091,25092,25093,25094,25095,25096,25097,25098,25122,25123,25124,25125,25126,25127,25128,25129,25130,25131,25142,25143,25144,25145,25146,25147,25148,25149,25150,25151,25152,25153,25154,25155,25156,25157,25158,25159,25160,25161,25181,25182,25183,25184,25185,25186,25187,25188,25189,25190,25191,25192,25193,25194,25195,25196,25197,25198,25199,25200,25221,25222,25223,25224,25225,25226,25227,25228,25229,25230,25474,25475,27989,27990,27991,27992,27993,27994,27995,27996,27997,27998,27999,28000,28001,28002,28003,28004,28005,28006,28007,28008,28009,28010,28011,28012,28013,28014,28015,28016,28017,28018,28019,28020,28021,28022,28023,28024,28025,28026,28027,28028,28029,28030,28031,28032,28033,28034,28035,28036,28037,28038,28039,28040,28041,28042,28043,28044,28045,28046,28047,28048,28049,28050,28051,28052,28053,28054,28055,28056,28057,28058,28059,28060,28061,28062,28063,28064,28065,28066,28067,28068,28069,28070,28071,28072,28073,28074,28075,28076,28077,28078,28079,28080,28081,28082,28083,28084,28085]);

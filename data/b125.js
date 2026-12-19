@@ -872,5 +872,15 @@ rows: [
 { brand: 'Kia', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a lower radiator hose IS fitted; its number was not verified in this build - hoses are replaced on proven softness, swelling or cracking, and both radiator hoses are usually priced together. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Lower Radiator Hose - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted; its number was not verified in this build - a hose is replaced on proven swelling or leakage, and clamps and coolant are counted with the job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25870,26063,26315,26500,26733,26962,27179,27396,27613,27827]);
+], [25870,26063,26315,26500,26733,26962,27179,27396,27613,27827,28039]);

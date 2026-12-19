@@ -588,8 +588,18 @@ rows: [
 { brand: 'Kia', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> radiator hose O-ring sealing IS fitted where this car uses quick-connect hose joints; its size and number were not verified in this build - confirm the joint form on the hose before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Radiator Hose O-Ring - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator hose O-ring form was not verified; its number was not verified in this build - most hoses on this car are clamped rubber; confirm a sealed joint exists on the run being replaced before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26003,26576,26758,26975,27192,27500,27626,27840]);
+], [26003,26576,26758,26975,27192,27500,27626,27840,28052]);
 RPF_REGISTER("g|2029", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

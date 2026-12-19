@@ -341,5 +341,15 @@ rows: [
 { brand: 'Kia', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this set-view part type covers the radiator hoses as a set; the set contents and numbers were not verified in this build - see also the upper-radiator-hose and lower-radiator-hose entries for this car, and never buy overlapping singles and a set. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Radiator Hoses - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hoses ARE fitted as a set view; their numbers were not verified in this build - see also the separate upper and lower radiator hose entries for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826]);
+], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826,28038]);

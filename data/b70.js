@@ -736,5 +736,15 @@ rows: [
 { brand: 'Kia', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> CV axles ARE fitted; their numbers by side and drive configuration (FWD/AWD) were not verified in this build - a clicking or torn-boot axle is proven by inspection and the side and spline count confirmed on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'CV Axle - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> CV axles ARE fitted (front, left and right); their numbers by side were not verified in this build - an axle fault is proven by boot, play and noise testing first, and the side is confirmed on the car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26179,26333,26523,26823,26977,27194,27403,27628,27842]);
+], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054]);

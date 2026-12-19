@@ -458,8 +458,18 @@ rows: [
 { brand: 'Kia', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> thermostat O-ring sealing IS fitted; its size and number were not verified in this build - the ring is renewed whenever the thermostat is replaced and is never reused. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Thermostat O-Ring - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat O-ring IS fitted; its number was not verified in this build - see also the thermostat entry for this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26000,26121,26381,26573,26755,26972,27189,27497,27623,27837]);
+], [26000,26121,26381,26573,26755,26972,27189,27497,27623,27837,28049]);
 RPF_REGISTER("g|2068", [
 {
 partId: 'fuel-pump', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

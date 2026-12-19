@@ -1024,8 +1024,18 @@ rows: [
 { brand: 'Kia', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this car carries a cap on the radiator itself or only on the pressurized reservoir, and any cap number or pressure rating, were not verified in this build - confirm the cap location and rating on the car before ordering; a cap is tested for holding pressure before it is blamed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Radiator Cap - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator cap IS fitted; its number and pressure rating were not verified in this build, so none is printed - the rating is read off the cap removed from this car, and a cap fault is proven by pressure testing. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26065,26312,26496,26737,26966,27183,27400,27617,27831]);
+], [26065,26312,26496,26737,26966,27183,27400,27617,27831,28043]);
 RPF_REGISTER("g|2099", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
