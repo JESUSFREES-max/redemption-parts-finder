@@ -940,7 +940,29 @@ rows: [
 companion: '<b>Held honestly:</b> valve springs ARE fitted; their number was not verified in this build - springs are normally replaced only during head work, matched by position. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25946,26045,26341,26552,26699,26916,27133]);
-RPF_REGISTER("g|2042", [
+RPF_REGISTER("g|2025", [
+{
+partId: 'hpfp-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'HPFP Mounting Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'HPFP Mounting Seal — number HELD',
+rows: [
+{ brand: 'Ford', part: 'HPFP Mounting Seal — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'HPFP Mounting Seal — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no mounting seal number was verified in a primary Ford source read in this build, so none is printed (see high-pressure-fuel-pump). Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'HPFP Mounting Seal - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a high-pressure fuel pump mounting seal IS fitted; its number was not verified in this build - the seal is renewed whenever the pump is removed; match it off the removed seal. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26009,27260]);
+RPF_REGISTER("g|2044", [
 {
 partId: 'spare-tire-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Spare Tire & Jack Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

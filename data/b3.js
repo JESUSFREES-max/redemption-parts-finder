@@ -489,7 +489,7 @@ rows: [
 companion: '<b>Held honestly:</b> wheel hubs ARE fitted at all four corners, but Honda does not sell this car\'s front end as one hub assembly: at the front the BEARING ASSY., FR. HUB is a press-in bearing serviced separately from the HUB ASSY., FR., while the rear is a bolt-on hub/bearing unit - and the rear unit differs FWD vs AWD. The one Honda dealer catalog page read in this build (AutoNation Parts) was for a CR-V front wheel bearing listed for 4WD, which does not settle a hub-assembly number for the US 2016 car, front or rear, so no number is printed - state front vs rear and FWD vs AWD before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25882,26135,26394]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'fuel-tank', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Tank — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -539,5 +539,15 @@ rows: [
 { brand: 'Subaru', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel tank IS fitted; its number/capacity was not verified in this build - no capacity is printed here; a tank is replaced on damage/leak evidence only and matched by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Fuel Tank - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted; its number/capacity was not verified in this build - no capacity is printed here; a tank is replaced on damage/leak evidence only and matched by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26163,26409,26597,26807,27039]);
+], [26163,26409,26597,26807,27039,27256]);

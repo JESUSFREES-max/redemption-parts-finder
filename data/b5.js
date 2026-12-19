@@ -498,8 +498,18 @@ rows: [
 { brand: 'Subaru', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by EVAP leak testing / cap seal inspection before ordering, and the cap is matched by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Fuel Filler Cap - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by EVAP leak testing / cap seal inspection before ordering, and the cap is matched by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12080,12287,25408,26210,26450,26654,26859,27013]);
+], [12080,12287,25408,26210,26450,26654,26859,27013,27230]);
 RPF_REGISTER("g|1131", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
@@ -976,3 +986,35 @@ rows: [
 companion: '<b>Held honestly:</b> coolant pipes/passages ARE fitted on this engine; their numbers were not verified in this build - a pipe is condemned on corrosion/leak evidence at its O-ring joints. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25998,26110,26379,26571,26741,26970,27187]);
+RPF_REGISTER("g|2117", [
+{
+partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted (front disc brakes); their shape number was not verified in this build - pads are ordered by VIN after confirming the caliper/rotor form on the car, and are replaced as an axle set with the rotor condition checked at the same time. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Front Brake Pads - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted; their number/shape was not verified in this build - pads are condemned on measured remaining thickness and ordered by exact shape; measure before ordering, never by year alone. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Front Brake Pads - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted; their number/shape was not verified in this build - pads are condemned on measured remaining thickness and ordered by exact shape; measure before ordering, never by year alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26760,27045,27262]);

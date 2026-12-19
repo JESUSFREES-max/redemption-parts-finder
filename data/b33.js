@@ -894,7 +894,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether a separate vacuum pump and gasket are fitted in the form this part type assumes was not verified in this build (brake vacuum on this car is conventionally intake-sourced) - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25985,26090,26610,26744,26941,27158]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2048", [
 {
 partId: 'radiator-cap', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Cap — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -956,7 +956,7 @@ rows: [
 companion: '<b>Held honestly:</b> a radiator/pressure cap IS fitted (on the reservoir side of this system as catalogued); its number and pressure rating were not verified in this build - a cap is condemned on seal/pressure-test evidence, never on age alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26065,26312,26496,26737,26966,27183]);
-RPF_REGISTER("g|2091", [
+RPF_REGISTER("g|2093", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Control Arm - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -986,5 +986,15 @@ rows: [
 { brand: 'Subaru', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the front-position listing of the control arm entry in batch 1444; no separate number is printed here, so the same arm is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Front Control Arm - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the front-position listing of the control arm entry in batch 1466; no separate number is printed here, so the same arm is not double-bought under two names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26590,26781,27025]);
+], [26590,26781,27025,27242]);

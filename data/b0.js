@@ -956,7 +956,7 @@ rows: [
 companion: '<b>Held honestly:</b> an intake manifold gasket IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25911,26054,26347,26544,26708,26925,27142]);
-RPF_REGISTER("g|2034", [
+RPF_REGISTER("g|2036", [
 {
 partId: 'wiper-blades-front', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Wiper Blades — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1008,7 +1008,7 @@ rows: [
 companion: '<b>Held honestly:</b> front wiper blades ARE fitted; their lengths by side were not verified in this build - no length is printed here; match off the removed blades - driver and passenger lengths commonly differ, so do not assume a matched pair. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26025,26078,26686,26878,27095]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2104", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -712,7 +712,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - replacement is a transmission-out job, proven by leak evidence first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25913,26088,26356,26608,26722,26939,27156]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2037", [
 {
 partId: 'wiper-linkage', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wiper Linkage — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

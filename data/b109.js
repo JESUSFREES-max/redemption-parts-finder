@@ -1000,7 +1000,7 @@ rows: [
 companion: '<b>Held honestly:</b> a belt tensioner IS fitted for the accessory drive; its number was not verified in this build - a tensioner is condemned on bearing noise, weak tension or pulley misalignment evidence, checked with the belt off. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25855,26215,26454,26674,26864,27081]);
-RPF_REGISTER("g|2058", [
+RPF_REGISTER("g|2060", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Front Suspension Strut — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1050,5 +1050,15 @@ rows: [
 { brand: 'Subaru', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the front-position listing overlapping the strut assembly entry in batch 1444; no separate number is printed here, so the same strut is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Front Suspension Strut - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the front-position listing overlapping the strut assembly entry in batch 1466; no separate number is printed here, so the same strut is not double-bought under two names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26138,26327,26591,26782,27026]);
+], [26138,26327,26591,26782,27026,27243]);

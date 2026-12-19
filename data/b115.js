@@ -563,5 +563,15 @@ rows: [
 { brand: 'Subaru', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted in the tank; its number was not verified in this build - a sender fault is proven by resistance-sweep testing across the float travel before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Fuel Level Sending Unit - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted in the tank; its number was not verified in this build - a sender fault is proven by resistance-sweep testing across the float travel before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25928,26162,26408,26596,26806,27038]);
+], [25928,26162,26408,26596,26806,27038,27255]);

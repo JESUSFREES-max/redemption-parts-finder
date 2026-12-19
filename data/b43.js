@@ -675,7 +675,7 @@ rows: [
 companion: '<b>Held honestly:</b> a valve cover gasket IS fitted; its number was not verified in this build - this is the gasket disturbed for the PCV/valve-cover work on this car (Boniface job, INV-000345). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25860,26044,26305,26487,26698,26915,27132]);
-RPF_REGISTER("g|2059", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Steering Rack — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

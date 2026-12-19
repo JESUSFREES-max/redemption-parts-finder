@@ -1037,9 +1037,19 @@ rows: [
 { brand: 'Subaru', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> shock absorber / strut units ARE fitted; their numbers by position were not verified in this build - a unit is condemned on leak, damage or proven damping-loss evidence and ordered by position; see the position-specific entries below. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Shock Absorber - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shock absorber / strut units ARE fitted; their numbers by position were not verified in this build - a unit is condemned on leak, damage or proven damping-loss evidence and ordered by position; see the position-specific entries below. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25877,26127,26388,26583,26771,27015]);
-RPF_REGISTER("g|2050", [
+], [25877,26127,26388,26583,26771,27015,27232]);
+RPF_REGISTER("g|2052", [
 {
 partId: 'pcv-hose', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Hose — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1101,7 +1111,7 @@ rows: [
 companion: '<b>Held honestly:</b> a PCV hose IS fitted between the valve and intake; its number was not verified in this build - a cracked/collapsed hose is matched off the removed hose. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26081,26350,26550,26715,26932,27149]);
-RPF_REGISTER("g|2098", [
+RPF_REGISTER("g|2100", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

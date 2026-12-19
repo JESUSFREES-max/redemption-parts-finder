@@ -743,7 +743,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Calipers vary by position, single- vs dual-rear-wheel and brake package; confirm by position and VIN, with seal/hardware audit owed on any caliper listing. <b>Carried, labelled:</b> the existing 2025 front-brake-pads entry records the pad life system and axle-set service from the 2025 manual, and the live 2026 Sierra 3500HD layer holds calipers on this same held basis with DOT 4 fluid — carried as labelled context only, never as a 2025 caliper number. GMC Pressroom\'s 2025 specifications (read first-hand this run) confirm four-wheel disc brakes. Grey rows are placeholders only.'
 }
 ], [22046,22097,22130,22209,22292,22409,22495,22535,25704,25746,25766]);
-RPF_REGISTER("g|2056", [
+RPF_REGISTER("g|2058", [
 {
 partId: 'control-arm', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Control Arm — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -783,5 +783,15 @@ rows: [
 { brand: 'Subaru', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> control arms ARE fitted; their numbers by position/side were not verified in this build - an arm is condemned on bushing/ball-joint or damage evidence and ordered by position and side; see the front control arm entry in batch 1445. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Control Arm - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> control arms ARE fitted; their numbers by position/side were not verified in this build - an arm is condemned on bushing/ball-joint or damage evidence and ordered by position and side; see the front control arm entry below. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26129,26511,26773,27017]);
+], [26129,26511,26773,27017,27234]);

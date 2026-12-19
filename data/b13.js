@@ -404,7 +404,7 @@ rows: [
 companion: 'EPA FuelEconomy.gov 2026 BMW X1 listings (fueleconomy.gov, read first-hand this run): <b>every 2026 X1 runs Premium Gasoline</b> — xDrive28i <b>28 MPG combined (25 city / 34 hwy), 400-mile total range</b>; M35i <b>27 MPG combined (24 city / 32 hwy), 386-mile total range</b>. No tank capacity or octane number is printed in the EPA pages read this run, so neither is headlined here — do not borrow the F48 tank figure or another BMW model\'s octane line. <b>Trap:</b> the X2 and X3 EPA figures are different cars and never transfer. Grey rows.'
 }
 ], [23018,23175]);
-RPF_REGISTER("g|2068", [
+RPF_REGISTER("g|2070", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Catalytic Converter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -454,9 +454,19 @@ rows: [
 { brand: 'Subaru', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> catalytic converter(s) ARE fitted in the exhaust manifold/front-pipe assembly as catalogued for this platform; their number/form was not verified in this build - a converter is condemned only on proven restriction/efficiency failure after sensor, misfire and exhaust-leak causes are ruled out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Catalytic Converter - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converter(s) ARE fitted; their number/form was not verified in this build - a converter is condemned only on proven restriction/efficiency failure after sensor, misfire and exhaust-leak causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26169,26415,26520,26813,27068]);
-RPF_REGISTER("g|2095", [
+], [26169,26415,26520,26813,27068,27273]);
+RPF_REGISTER("g|2097", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rack & Pinion Steering Gear - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -486,9 +496,19 @@ rows: [
 { brand: 'Subaru', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electric rack & pinion steering gear IS fitted; its number was not verified in this build - a rack is condemned only on proven play, leak (boot fluid) or assist-fault evidence after tie rods and alignment causes are ruled out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Rack & Pinion Steering Gear - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric rack & pinion steering gear IS fitted; its number was not verified in this build - a rack is condemned only on proven play or assist-fault evidence after tie rods and alignment causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26618,26786,27030]);
-RPF_REGISTER("g|2097", [
+], [26618,26786,27030,27247]);
+RPF_REGISTER("g|2099", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuses & Relays - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

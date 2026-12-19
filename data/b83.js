@@ -794,7 +794,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant temperature sensor IS fitted; its number was not verified in this build - sensor readings are verified against actual temperature before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25863,26048,26342,26490,26702,26919,27136]);
-RPF_REGISTER("g|2072", [
+RPF_REGISTER("g|2074", [
 {
 partId: 'exhaust-manifold', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Exhaust Manifold — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -782,7 +782,7 @@ rows: [
 companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the accessory drive as catalogued; their number(s) by position were not verified in this build - a pulley is condemned on bearing noise/play evidence with the belt off. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25856,26217,26676,26866,27083]);
-RPF_REGISTER("g|2054", [
+RPF_REGISTER("g|2056", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',

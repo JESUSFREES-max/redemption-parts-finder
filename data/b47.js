@@ -727,7 +727,7 @@ rows: [
 companion: '<b>Held honestly:</b> a torque converter IS fitted between the engine and the CVT; its number was not verified in this build - a converter is condemned on shudder/lockup diagnosis, never on mileage alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25898,26183,26335,26827,26981,27198]);
-RPF_REGISTER("g|2065", [
+RPF_REGISTER("g|2067", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -777,5 +777,15 @@ rows: [
 { brand: 'Subaru', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electronic throttle body IS fitted; its number was not verified in this build - a throttle body is condemned only on proven actuator/response fault after cleaning and relearn, wiring and PCM causes are ruled out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Throttle Body - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted; its number was not verified in this build - a throttle body is condemned only on proven actuator/response fault after cleaning and relearn, wiring and control causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26160,26406,26516,26804,27036]);
+], [26160,26406,26516,26804,27036,27253]);

@@ -685,7 +685,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil filter bracket/housing gasket or O-ring IS fitted at the filter bracket; its number/form was not verified in this build - an oil leak there is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25983,26353,26605,26719,26936,27153]);
-RPF_REGISTER("g|2076", [
+RPF_REGISTER("g|2078", [
 {
 partId: 'clutch-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Clutch Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -727,7 +727,7 @@ rows: [
 companion: '<b>Held honestly:</b> a clutch kit applies only to the manual-transmission version of this car (the volume car is a CVT automatic with no clutch kit to replace); the kit number for the manual car was not verified in this build - confirm the transmission type on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26181,26825,26979,27196]);
-RPF_REGISTER("g|2105", [
+RPF_REGISTER("g|2107", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

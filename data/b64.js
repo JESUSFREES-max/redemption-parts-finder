@@ -860,7 +860,7 @@ rows: [
 companion: '<b>Held honestly:</b> heater hose connectors/clips ARE fitted at the heater core pipes; their numbers were not verified in this build - a brittle connector is matched off the removed part before the hoses are disturbed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26004,26577,26759,26976,27193]);
-RPF_REGISTER("g|2069", [
+RPF_REGISTER("g|2071", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -900,5 +900,15 @@ rows: [
 { brand: 'Subaru', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oxygen/air-fuel sensors ARE fitted (upstream air/fuel and downstream O2 - see the position entries in batch 1450); their numbers were not verified in this build - a sensor fault is proven by live-data response testing and by ruling out exhaust leaks and wiring first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Oxygen (O2) Sensor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oxygen/air-fuel sensors ARE fitted (upstream air/fuel and downstream O2 - see the position entries below); their numbers were not verified in this build - a sensor fault is proven by live-data response testing and by ruling out exhaust leaks and wiring first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26170,26630,26814,27069]);
+], [26170,26630,26814,27069,27274]);

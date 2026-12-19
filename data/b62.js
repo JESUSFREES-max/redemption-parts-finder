@@ -513,5 +513,15 @@ rows: [
 { brand: 'Subaru', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on cracking/collapse evidence and renewed when the rear unit is out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Rear Shock Mount - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on cracking/collapse evidence and renewed when the rear unit is out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25970,26140,26396,26619,26784,27028]);
+], [25970,26140,26396,26619,26784,27028,27245]);

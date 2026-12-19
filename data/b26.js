@@ -1201,7 +1201,7 @@ rows: [
 companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V cables; their form was not verified in this build - terminals are replaced on corrosion/stretch evidence, matched off the removed terminals (never lead-terminal substitutions on a car whose terminals are not lead - match the material on the car); when assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25962,26237,26470,26659,26888,27105]);
-RPF_REGISTER("g|2030", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Chassis Lubrication (Spec) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1253,7 +1253,7 @@ rows: [
 companion: '<b>Held honestly:</b> chassis lubrication points on this car are largely sealed-for-life in general practice; the specified grease/lubrication record was not verified in a primary Honda source read in this build, so no specification is printed as fact here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26020,26650,26855,27009,27226]);
-RPF_REGISTER("g|2084", [
+RPF_REGISTER("g|2086", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1293,5 +1293,15 @@ rows: [
 { brand: 'Subaru', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> liftgate support struts ARE fitted (sold by side/pair as catalogued); their numbers were not verified in this build - struts are condemned on sag/failure evidence and renewed in pairs so lift force stays even. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Liftgate Support Strut - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> trunk/liftgate support struts in the form this part type assumes ARE fitted on this car (trunk lid supports by body style); their numbers were not verified in this build - struts are condemned on sag/failure evidence and renewed in pairs so lift force stays even; confirm body style (sedan vs coupe) first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26451,26655,26860,27014]);
+], [26451,26655,26860,27014,27231]);

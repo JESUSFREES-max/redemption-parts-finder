@@ -959,7 +959,7 @@ rows: [
 companion: '<b>Held honestly:</b> the oil pan on this engine seals with liquid gasket rather than a cut pan gasket in the form this part type assumes; that was not verified to a Honda number in this build - see the oil pan sealant entry, and confirm the form on the car. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25865,26542,26706,26923,27140]);
-RPF_REGISTER("g|2055", [
+RPF_REGISTER("g|2057", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1009,5 +1009,15 @@ rows: [
 { brand: 'Subaru', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> strut assemblies ARE fitted front (and rear strut-type units, see their entries); their numbers by position were not verified in this build - confirm loaded-assembly vs bare-strut form before ordering so springs/mounts are not double-bought. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Strut Assembly - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> strut assemblies ARE fitted; their numbers by position were not verified in this build - confirm loaded-assembly vs bare-strut form before ordering so springs/mounts are not double-bought. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26128,26389,26510,26772,27016]);
+], [26128,26389,26510,26772,27016,27233]);

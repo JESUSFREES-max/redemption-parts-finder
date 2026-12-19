@@ -899,7 +899,7 @@ rows: [
 companion: '<b>Held honestly:</b> a timing chain IS fitted (K24W1 chain drive); its number was not verified in this build - chain work is condemned on stretch/guide/tensioner evidence and VTC rattle diagnosis, not on mileage alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25943,26040,26301,26483,26694,26911,27128]);
-RPF_REGISTER("g|2115", [
+RPF_REGISTER("g|2119", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',

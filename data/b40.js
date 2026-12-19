@@ -896,8 +896,18 @@ rows: [
 { brand: 'Subaru', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted; its number was not verified in this build - a booster fault is proven by the pedal/hiss/vacuum-hold tests and by ruling out the check valve and vacuum supply first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Brake Booster - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted; its number was not verified in this build - a booster fault is proven by pedal/hiss/vacuum-hold tests and by ruling out the check valve and vacuum supply first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25886,26117,26387,26507,26768,27053]);
+], [25886,26117,26387,26507,26768,27053,27270]);
 RPF_REGISTER("g|2023", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -918,9 +928,19 @@ rows: [
 { brand: 'Honda', part: 'High Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted - it has to be: Honda Newsroom lists Fuel Injection: Direct for every 2016 CR-V trim, and direct injection only works at rail pressures no in-tank pump can make. The pump is the engine-mounted, camshaft-driven mechanical pump on the cylinder head, fed at low pressure by the in-tank module (verified 17045-T1W-A01 in batch 1374, Honda Service Bulletin 24-073), and it is a different part from that in-tank pump - do not let a listing sell you the tank module under this name, or this pump under the fuel-pump name. The pump numbers in circulation for the 2.4L Earth Dreams family come from non-Honda sources only; as already recorded on the fuel-pump entry in batch 1374, this number was not read in a primary Honda source in this build and stays held here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'High-Pressure Fuel Pump - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Honda', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted on this direct-injected engine (cam-driven, feeding the direct injectors); its number was not verified in this build - a pump fault is proven by rail-pressure testing (commanded vs actual) before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26007,26410]);
-RPF_REGISTER("g|2067", [
+], [26007,26410,27257]);
+RPF_REGISTER("g|2069", [
 {
 partId: 'injector-seal-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector Seal Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -970,5 +990,15 @@ rows: [
 { brand: 'Subaru', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel injector seals/O-rings ARE fitted and are renewed whenever an injector is removed; their number/kit form was not verified in this build - never reuse a disturbed injector seal; see the injector entry in batch 1446. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Fuel Injector Seal Kit - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injector seals ARE fitted and are renewed whenever an injector is removed; their number/kit form was not verified in this build - never reuse a disturbed direct-injector seal. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26166,26412,26600,26810,27042]);
+], [26166,26412,26600,26810,27042,27259]);

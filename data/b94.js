@@ -753,7 +753,7 @@ rows: [
 companion: '<b>Held honestly:</b> a shift cable/linkage IS fitted (floor shifter to transaxle); its number was not verified in this build - a cable fault is proven by adjustment/binding inspection before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25906,26196,26436,26531,26840,26994,27211]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2064", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -769,7 +769,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is the tree\'s second listing for the same crankshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the crankshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25862,26047,26489,26603,26701,26716,26918,26933,27135,27150]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2041", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Blend Door Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -831,7 +831,7 @@ rows: [
 companion: '<b>Held honestly:</b> blend/mode door actuator(s) ARE fitted; their numbers by position were not verified in this build - an actuator fault is proven by scan/calibration and access inspection before ordering, matched by position. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26032,26247,26481,26558,26898,27115]);
-RPF_REGISTER("g|2060", [
+RPF_REGISTER("g|2062", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -873,7 +873,7 @@ rows: [
 companion: '<b>Held honestly:</b> an alternator IS fitted; its number/output rating was not verified in this build - a charging fault is proven by voltage-drop, output and diode-ripple testing and by ruling out battery and cable causes first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26143,26294,26787,27056]);
-RPF_REGISTER("g|2112", [
+RPF_REGISTER("g|2114", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

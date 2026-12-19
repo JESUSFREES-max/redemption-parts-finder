@@ -731,5 +731,15 @@ rows: [
 { brand: 'Subaru', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake calipers ARE fitted front and rear; their numbers by position/side were not verified in this build - a caliper is condemned on leak, seized piston/slide or uneven-pad-wear evidence and ordered by position and side; slides and seals are checked before condemning the caliper body. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Brake Caliper - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted front and rear; their numbers by position/side were not verified in this build - a caliper is condemned on leak, seized piston/slide or uneven-pad-wear evidence and ordered by position and side. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25883,26114,26323,26504,26765,27050]);
+], [25883,26114,26323,26504,26765,27050,27267]);

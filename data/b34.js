@@ -1402,7 +1402,7 @@ rows: [
 companion: '<b>Held honestly:</b> the water pump mounting seal/gasket form on this engine was not verified in this build - confirm the sealing form (gasket vs O-ring vs liquid gasket) on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26002,26575,26757,26974,27191]);
-RPF_REGISTER("g|2049", [
+RPF_REGISTER("g|2051", [
 {
 partId: 'canister-close-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Canister Close Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
