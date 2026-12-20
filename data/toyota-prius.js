@@ -2461,7 +2461,7 @@ title: 'Lower Radiator Hose (Radiator Hose No.2) — 2010–2015 Toyota Prius (1
 oemBrand: 'Toyota (OEM)', oemPart: '16572-37120',
 rows: [
 { brand: 'Toyota (OEM)', part: '16572-37120', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '16572-37120', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Gates', part: '23767 (each - lower)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FGates%2FRadiator_Hose%2F2012%2FGAT23767.html' }, { brand: 'Toyota (OEM)', part: '16572-37120', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Toyota names hoses by number, not upper/lower: this is <b>Hose, Radiator No.2, 16572-37120</b>, quantity <b>1</b>, read on the PartSouq ZVW30 Radiator & Water Outlet diagram. It connects toward the radiator pipe <b>16577-37020</b>. Trace the hose on the car before ordering and do not rely on a seller’s upper/lower label. Clips are <b>96136-44301</b>, quantity 2. Source: PartSouq diagram 1603.',
 },
