@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T17:29:56.095Z",
+ "generatedAt": "2026-12-20T17:43:25.787Z",
  "source": "ebay-browse-api",
  "dryRun": false,
  "marketplace": "EBAY_US",
@@ -17,7 +17,7 @@
    "itemUrl": "https://www.ebay.com/itm/206756614481?_skw=XTOOL+D7+bidirectional+scan+tool&hash=item3023a79151%3Ag%3A5oQAAeSwkrhrGK9E&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
    "listingsConsidered": 11,
    "listingsRejectedByGuard": 39,
-   "fetchedAt": "2026-12-20T17:29:56.095Z"
+   "fetchedAt": "2026-12-20T17:43:25.787Z"
   },
   "Mityvac MV8000 vacuum brake bleeder kit": {
    "fromPrice": 56.55,
@@ -29,7 +29,7 @@
    "itemUrl": "https://www.ebay.com/itm/880209644259?_skw=Mityvac+MV8000&hash=itemccf0954ae3%3Ag%3AbXIAAeSwozxrIajy&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
    "listingsConsidered": 29,
    "listingsRejectedByGuard": 20,
-   "fetchedAt": "2026-12-20T17:29:56.095Z"
+   "fetchedAt": "2026-12-20T17:43:25.787Z"
   },
   "Gloveworks HD 8 mil nitrile gloves": {
    "fromPrice": 21.99,
@@ -41,7 +41,7 @@
    "itemUrl": "https://www.ebay.com/itm/176936659689?_skw=Gloveworks+HD+8+mil+nitrile+gloves&hash=item29323f2ae9%3Ag%3AvuAAAeSwTTNpCPKC&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
    "listingsConsidered": 30,
    "listingsRejectedByGuard": 13,
-   "fetchedAt": "2026-12-20T17:29:56.095Z"
+   "fetchedAt": "2026-12-20T17:43:25.787Z"
   },
   "itm:406791747456": {
    "fromPrice": 149.99,
@@ -52,7 +52,7 @@
    "title": "HERCULES 20V Brushless 1/2\" Impact Wrench 1200 FT LBS (Tool Only) HCB86B2 New!!",
    "itemUrl": "https://www.ebay.com/itm/406791747456?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050",
    "condition": "New",
-   "fetchedAt": "2026-12-20T17:29:56.095Z"
+   "fetchedAt": "2026-12-20T17:43:25.787Z"
   },
   "itm:197038409385": {
    "fromPrice": 197.99,
@@ -63,7 +63,7 @@
    "title": "US Seller - More savings inside Thermal Master P2 Thermal Imaging Camera",
    "itemUrl": "https://www.ebay.com/itm/197038409385?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050",
    "condition": "New",
-   "fetchedAt": "2026-12-20T17:29:56.095Z"
+   "fetchedAt": "2026-12-20T17:43:25.787Z"
   },
   "itm:266563967601": {
    "fromPrice": 69.99,
@@ -74,7 +74,7 @@
    "title": "TOMLOV DM9 7\" LCD Digital Coin Microscope 1200X 12MP Soldering Microscope Camera",
    "itemUrl": "https://www.ebay.com/itm/266563967601?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050",
    "condition": "New",
-   "fetchedAt": "2026-12-20T17:29:56.095Z"
+   "fetchedAt": "2026-12-20T17:43:25.787Z"
   },
   "itm:285197283354": {
    "fromPrice": 389.9,
@@ -83,9 +83,9 @@
    "shipping": 0,
    "itemId": "v1|285197283354|0",
    "title": "VEVOR Portable 3/4 HP Refrigerant Recovery Machine for Vapor Liquid Refrigerant",
-   "itemUrl": "https://www.ebay.com/itm/285197283354?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8vfxvE%2FUVHSaadTmplIRtkyMqpuvhYAX9q%2B%2B5h62lqhCfZ8Cq7zhLcTExKuv2omfmxsIACLt0jVxA2ZcCr%2BoUHGtKiWMsA17Kg38xYYP2quAwAdiiDVvoUSdIOL%2BRliqXCCqZwg07quD76IsOw5jpCyhlihPa7wpiER6768glB1QktVQ6IWjv0Ic0K81EFjYM%3D",
+   "itemUrl": "https://www.ebay.com/itm/285197283354?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8vfxvE%2FUVHSaadTmplIRtkyMqpuvhYAX9q%2B%2B5h62lqhNTMmubS2SXQWAhQgxbLN8veCkABD4cfAvBNf5r%2B9A9ZKEeXAkAg%2F1bHjElKtRr%2BFWGT7w9g2fsh1yDkSloTPZfqOjlrnGonwdwxcOwfgupDl3U%2Fg%2FP89yFjbX3cbuyZqo16tnmnGspC%2BTvuZayphWc%3D",
    "condition": "New",
-   "fetchedAt": "2026-12-20T17:29:56.095Z"
+   "fetchedAt": "2026-12-20T17:43:25.787Z"
   }
  },
  "missing": {
