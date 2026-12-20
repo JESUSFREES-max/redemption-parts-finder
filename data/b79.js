@@ -517,8 +517,18 @@ rows: [
 { brand: 'Lexus', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a motor is condemned only after power, ground, resistor/control and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Blower Motor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build (front, and rear where fitted) - a blower fault is proven by power, ground and resistor/module testing before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25448,25894,26245,26479,26556,26896,27113,27286,27551,27717,27929,28187,28390,28547]);
+], [25448,25894,26245,26479,26556,26896,27113,27286,27551,27717,27929,28187,28390,28547,28771]);
 RPF_REGISTER("g|2033", [
 {
 partId: 'fuel-pump-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -649,8 +659,18 @@ rows: [
 { brand: 'Lexus', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel pump flange seal form was not verified in this build - the seal is matched to the one removed when the module is serviced. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Fuel Pump Flange Seal - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pump flange seal IS fitted at the tank module; its number was not verified in this build - the seal is renewed whenever the module is removed, and the seal removed is matched before buying. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26010,26168,26414,26602,26812,27044,27261,27470,27693,27904,28129,28330,28520]);
+], [26010,26168,26414,26602,26812,27044,27261,27470,27693,27904,28129,28330,28520,28766]);
 RPF_REGISTER("g|2114", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

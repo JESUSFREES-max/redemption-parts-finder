@@ -748,5 +748,15 @@ rows: [
 { brand: 'Lexus', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the fuse and relay layout for this car was not verified in this build - fuse type, rating and position are read from the fuse-box cover and owner manual for this car before buying; a blown fuse is a symptom, and its circuit is proven before the fuse is simply replaced. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2014,
+title: 'Fuses & Relays - 2011-2014 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted (in the totally integrated power module); their ratings and positions were not verified in this build for the 2011-2014 scope - each fuse/relay is matched by rating and position from the cover diagram for the specific van before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26623,26792,27061,27297,27507,27728,27940,28110,28311,28565]);
+], [26623,26792,27061,27297,27507,27728,27940,28110,28311,28565,28808]);
