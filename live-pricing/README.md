@@ -65,3 +65,31 @@ exactly how the page will consume the JSON.
    consecutive days with no qualifying Associates sales — fold a
    sales-activity check into the weekly affiliate monitor so the feed
    never silently dies.
+
+---
+
+# eBay live pricing — search leg + item leg
+
+Two coverage legs feed one file, `ebay-prices.json`, baked every 4
+hours by `.github/workflows/ebay-prices.yml` (Browse API; displayed
+data must be ≤ 6 hours old per eBay's license, and the page hides
+anything older):
+
+| Leg | Coverage | Extractor | Pricing |
+|---|---|---|---|
+| Search | eBay `/sch/` rows, keyed by the row's `_nkw` query | `extract-ebay-queries.py` → `ebay-queries.json` | one `item_summary/search` per query; lowest total (item + known shipping), new + Buy It Now |
+| Item (added 2026-12-20) | eBay `/itm/<id>` rows, keyed `itm:<id>` | `extract-ebay-items.py` → `ebay-items.json` (651 unique ids / ~3,336 row occurrences at build time) | one `getItem` per id (with `get_item_by_legacy_id` fallback), the listing's own total; Fixed Price only, known shipping only |
+
+Both legs are priced by `fetch-ebay-prices.mjs` in one run and merged
+into the same `prices` map; the page's single loader
+(`rpfApplyEbayPrices`) fills both span kinds — `ebayPriceSpan` emits
+`data-q` = the query for `/sch/` rows and `itm:<id>` for `/itm/` rows.
+The item leg ports its getItem/itemTotal/carry-forward code from
+`fetch-ebay-prices-main.mjs` (the main site's fetcher, which has run
+`itm:` keys since 2026-12-16): on a transient API failure an item
+keeps its previous bake's price with the ORIGINAL `fetchedAt`, so the
+6-hour rule still retires it — prices are never invented. Quota:
+~252 queries + 651 items ≈ 903 calls/refresh ≈ 5,400/day vs the
+~5,000/day standard Browse quota; items run in reuse-weight order so
+a quota-short run covers the highest-traffic listings first and
+carries the rest forward.
