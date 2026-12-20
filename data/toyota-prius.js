@@ -2090,7 +2090,7 @@ title: 'Coolant Temperature Sensor — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '89422-33030',
 rows: [
 { brand: 'Toyota (OEM)', part: '89422-33030', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '89422-33030', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Standard', part: 'TX40 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FStandard%2FCoolant_Temperature_Sensor%2F2012%2FSITX40.html' }, { brand: 'Toyota (OEM)', part: '89422-33030', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Engine coolant temperature sensor for EFI, PNC 89422, quantity <b>1</b>: <b>89422-33030</b> in the US EPC for the ZVW30. Note a second number, 89422-33040, appears on general Prius dealer category pages — it is not the number the ZVW30 EFI diagram lists, so match by VIN and by the number on the old sensor. This is the engine-loop sensor; the inverter cooling loop uses separate sensors and is a different part. Source: ToyoDIY US diagram 84-04 Electronic Fuel Injection System, 2012 Prius.',
 },
@@ -2793,7 +2793,7 @@ title: 'Tie Rod End (Outer) — 2010–2015 Toyota Prius (1.8L Hybrid, Per Side)
 oemBrand: 'Toyota (OEM)', oemPart: 'RH 45046-49225 / LH 45047-49165',
 rows: [
 { brand: 'Toyota (OEM)', part: 'RH 45046-49225 / LH 45047-49165', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'RH 45046-49225 / LH 45047-49165', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Moog', part: 'ES800841 (each - RH/passenger side)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FMoog%2FTie_Rod_End%2F2012%2FMOES800841.html' }, { brand: 'Moog', part: 'ES800842 (each - LH/driver side)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FMoog%2FTie_Rod_End%2F2012%2FMOES800842.html' }, { brand: 'Toyota (OEM)', part: 'RH 45046-49225 / LH 45047-49165', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Outer tie rod end sub-assembly, <b>1 per side</b>: <b>RH 45046-49225, LH 45047-49165</b>, shown for the whole ZVW30 run in the PartSouq front steering gear & link diagrams read first-hand (2009-04–2011-12 and 2011-12 onward, US and Japan catalog cars). Left and right are <b>different numbers</b> — check the side stamped/ordered, and have toe set after replacement. Source: PartSouq factory catalog, ZVW30.'
 },
@@ -3464,7 +3464,7 @@ title: 'Door Lock Actuator (Front Door Lock Assembly With Motor, Per Door) — 2
 oemBrand: 'Toyota (OEM)', oemPart: '69040-47060',
 rows: [
 { brand: 'Toyota (OEM)', part: '69040-47060', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '69040-47060', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Dorman', part: '931-494 (each - front LH/driver door only)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FDorman%2FDoor_Lock_Actuator%2F2012%2FRB931494.html' }, { brand: 'Toyota (OEM)', part: '69040-47060', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Toyota sells the actuator as the complete <b>LOCK ASSEMBLY, FRONT/REAR DOOR W/MOTOR</b> — latch and motor are one unit, one per door, <b>4 doors = 4 different numbers</b>. Verified on the Toyota dealer channel this run: <b>front left (driver) 69040-47060</b> — fitment page lists the ZVW30 US model codes explicitly. The other three positions, from factory-code parts listings for 2010 ZVW30 cars: <b>front right 69030-47060, rear right 69050-47070, rear left 69060-47070</b> — confirm the rear numbers by VIN at the counter, as they were not read on a Toyota catalog diagram page this run. Dealer sites also show a later front-left listing, 69040-47110 — if the counter supersedes to it, that is the number to take. Identify by door position; left and right do not swap. Grey rows.'
 },
