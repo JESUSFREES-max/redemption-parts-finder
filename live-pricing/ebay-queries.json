@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20T13:32:44.383882+00:00",
+ "generatedAt": "2026-12-20T17:21:52.827395+00:00",
  "source": "index.html + data/*.js ebay.com/sch/i.html _nkw values (510 files scanned)",
- "uniqueQueries": 252,
- "totalEbaySearchRowOccurrences": 682,
+ "uniqueQueries": 251,
+ "totalEbaySearchRowOccurrences": 674,
  "queries": [
   {
    "query": "FRAM CF12157 cabin air filter",
@@ -22,10 +22,6 @@
   },
   {
    "query": "ACDelco A3221C air filter",
-   "rows": 8
-  },
-  {
-   "query": "Mopar 04892339AA oil filter",
    "rows": 8
   },
   {
