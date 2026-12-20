@@ -207,7 +207,7 @@ rows: [
 companion: 'Held honestly — a genuine first-coverage gap proved by this run’s audit (no Golf R brake-hose entry exists at any year, and the partId is valid in PARTS): <b>no VW primary source read this run pins a brake hose or line number to the 2025 car</b>, so none is printed rather than borrowed. Inspect hoses for cracking, chafing, swelling and leaks at every brake service, and replace by position: front and rear hoses are different parts, left and right may differ, and a hose is ordered for its exact corner with its banjo and bracket fittings matched to the hose removed. Confirm by VIN. Grey rows are placeholders only.',
 }
 ], [25207,25234]);
-RPF_REGISTER("g|1952", [
+RPF_REGISTER("g|1951", [
 {
 partId: 'head-gasket-set', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Head Gasket Set — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -327,5 +327,15 @@ rows: [
 { brand: 'Dodge', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a head gasket set IS fitted; its number was not verified in this build - head gaskets are bought as the job in hand requires, with the intake, exhaust and valve seals counted before ordering so no overlapping sets are bought. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Head Gasket Set - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket set IS fitted; its number was not verified in this build - a head gasket is condemned only on proven combustion, coolant or oil leakage testing, never on age alone. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622]);
+], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622,28822]);

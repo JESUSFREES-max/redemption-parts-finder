@@ -731,7 +731,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s remote key section (p.17) instructs: insert the new battery positive side facing up and <b>replace with a CR2450 Lithium or equivalent battery</b>; pull the seal by its tab, do not use a metal object to remove the old cell, and reseat the seal in its groove so liquids cannot enter. <b>Trap:</b> CR2450 is larger than the common CR2032 — do not force the common cell in. Fob number HELD. Grey rows.'
 }
 ], [19617,19785]);
-RPF_REGISTER("g|2025", [
+RPF_REGISTER("g|2024", [
 {
 partId: 'pump-union-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Water Pump Union O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -853,7 +853,7 @@ rows: [
 companion: '<b>Held honestly:</b> a water pump union O-ring size was not verified in this build - the O-ring is sized from the one removed before buying. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26001,26574,26756,26973,27190,27498,27624,27838,28050,28242,28467,28670]);
-RPF_REGISTER("g|2099", [
+RPF_REGISTER("g|2098", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

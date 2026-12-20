@@ -1052,7 +1052,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: CARTRIDGE element <b>MANN HU 7049 z</b> (Audi <b>06M115561H</b> family, kit <b>06M198405F</b>), verified FOR THE RS Q8 BY NAME there — MAHLE application data for the <b>OX 1184D</b> names the Q8 (4MN) RS Mild Hybrid quattro, 3996, and gives OE refs 06M115561E / 06M115561H with the HU 7049 z as its cross. <b>Conflicts already disclosed in the live entries and kept:</b> MAHLE North America\'s OX1348 listing and the FRAM cross conflict with the TecDoc-verified OX 1184D, so neither is printed. <b>Traps:</b> 079-prefix numbers are the old 4.2 V8, 06E is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24134,24164]);
-RPF_REGISTER("g|1971", [
+RPF_REGISTER("g|1970", [
 // Batches 1336-1339: 2000 Ford F-250 Super Duty 7.3L Power Stroke whole-car layer x40 (third whole-car run) — built 2026-12-17.
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1195,7 +1195,7 @@ rows: [
 companion: '<b>Held honestly:</b> a transmission filter IS fitted inside the 62TE transaxle; its number was not verified in this build - the filter is serviced with a fluid and pan service, never on guesswork. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25897,26182,26334,26526,26826,26980,27197,27406,27631,27845,28057,28248,28474,28711]);
-RPF_REGISTER("g|1990", [
+RPF_REGISTER("g|1989", [
 {
 partId: 'fuel-pressure-regulator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fuel Pressure Regulator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1328,7 +1328,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether this van carries a serviceable separate fuel pressure regulator, or regulation is in the pump module, was not verified in this build - that form is confirmed on the van before ordering, and pressure is proven with a gauge first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511,28699]);
-RPF_REGISTER("g|2087", [
+RPF_REGISTER("g|2086", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1410,7 +1410,7 @@ rows: [
 companion: '<b>Held honestly:</b> wiper blades ARE fitted (front pair; this car has no rear wiper - see the rear wiper entry); their lengths were not verified in this build - this is the collective wiper blades view; see also the front wiper blades entry for this car, and never buy both views for the same job. Blade lengths are measured on the blades removed before ordering. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers - collective view, batch 1588). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26227,26462,26877,27094,27316,27526,28167,28404]);
-RPF_REGISTER("g|2131", [
+RPF_REGISTER("g|2130", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',

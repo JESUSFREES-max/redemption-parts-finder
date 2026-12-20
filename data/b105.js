@@ -758,7 +758,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed — no dimension is borrowed from the 2026 layer, the Silverado, or any other year. <b>Carried, labelled:</b> the live 2026 layer records that its manual prints no rear rotor diameter, thickness or part number, that rear rotors differ SRW vs DRW, and the related wheel-nut torque of <b>140 lb ft</b> with a warning that uneven wheel-nut torque causes pulsation and rotor damage; the live 2025 layer\'s brake-fluid entry records the system fluid as <b>GM approved DOT 4 only</b>. Both carried as context only, never as a 2025 rotor source. Rotors are replaced in axle pairs with pads as a set; confirm by axle, SRW/DRW and VIN, and measure the rotor coming off. Grey rows are placeholders only.'
 }
 ], [21046,21218,25791,25809]);
-RPF_REGISTER("g|2116", [
+RPF_REGISTER("g|2115", [
 {
 partId: 'engine-oil', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Oil - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

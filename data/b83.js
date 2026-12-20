@@ -782,7 +782,7 @@ rows: [
 companion: '<b>Held honestly:</b> a serpentine belt IS fitted; its number was not verified in this build - belt length and rib count are matched to the belt removed, and the tensioner is proven first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25854,26212,26861,27078,27300,27510,27731,27941,28151,28750]);
-RPF_REGISTER("g|1950", [
+RPF_REGISTER("g|1949", [
 {
 partId: 'coolant-temperature-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Temperature Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -922,9 +922,19 @@ rows: [
 { brand: 'Dodge', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a coolant temperature sensor IS fitted; its number was not verified in this build - a sensor fault is proven by live-data plausibility and resistance testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Coolant Temperature Sensor - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant temperature sensor IS fitted; its number was not verified in this build - a sensor fault is proven by resistance/signal and circuit testing against actual coolant temperature first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25863,26048,26342,26490,26702,26919,27136,27353,27570,27783,27998,28208,28414,28617]);
-RPF_REGISTER("g|2082", [
+], [25863,26048,26342,26490,26702,26919,27136,27353,27570,27783,27998,28208,28414,28617,28817]);
+RPF_REGISTER("g|2081", [
 {
 partId: 'exhaust-manifold', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Exhaust Manifold — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

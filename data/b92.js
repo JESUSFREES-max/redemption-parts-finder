@@ -869,7 +869,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>low-series headlamp H11L/9005LL, 62/69 W; fog lamp H11 62 W or LED; mid/high-series headlamps are LED assemblies, not a bulb swap</b>. Headlamp bulbs must carry an authorized D.O.T. marking per the book. Confirm your truck\'s series first — most higher-trim 2026 trucks have no replaceable headlight bulb at all. Grey rows.'
 }
 ], [19698,19740,19908]);
-RPF_REGISTER("g|2000", [
+RPF_REGISTER("g|1999", [
 {
 partId: 'auxiliary-water-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Auxiliary Water Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -919,5 +919,15 @@ rows: [
 { brand: 'Dodge', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this van carries an auxiliary water pump, and its form, were not verified in this build - that fitment is confirmed on the car before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Auxiliary Water Pump - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the auxiliary water pump form for this car (where fitted, including the charge-air cooling circuit) was not verified in this build - whether the specific car carries one and its number are confirmed on the car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25952,26101,28032,28449,28652]);
+], [25952,26101,28032,28449,28652,28850]);

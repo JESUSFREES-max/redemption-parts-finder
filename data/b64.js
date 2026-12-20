@@ -736,7 +736,7 @@ rows: [
 companion: '<b>Held honestly:</b> no refrigerant type or charge weight naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed, and no R-1234yf/R-134a name or gram figure is borrowed from secondary guides or another model year. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records that the 2026 manual\'s Capacities table defers refrigerant type and charge to <b>the refrigerant label under the hood</b> — carried as corroboration of the label-governs rule only, never as a 2025 source. Read the label on YOUR truck before any A/C service; do not top up from a generic chart. Grey rows are placeholders only.'
 }
 ], [25700,25740,25760]);
-RPF_REGISTER("g|1973", [
+RPF_REGISTER("g|1972", [
 {
 partId: 'complete-transmission', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Complete Transmission — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -868,7 +868,7 @@ rows: [
 companion: '<b>Held honestly:</b> a complete 62TE transaxle assembly IS fitted; its assembly number was not verified in this build - confirm by VIN before ordering any complete unit. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2027", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose Connector & Clip — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -980,7 +980,7 @@ rows: [
 companion: '<b>Held honestly:</b> a heater hose connector and clip form was not verified in this build - the connector form is matched to the one removed before ordering, and a connector is replaced on proven cracking or leakage first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28470,28673]);
-RPF_REGISTER("g|2079", [
+RPF_REGISTER("g|2078", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

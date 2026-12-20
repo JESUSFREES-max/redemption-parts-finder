@@ -557,258 +557,6 @@ companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-mot
 ], [22385,22432]);
 RPF_REGISTER("g|1948", [
 {
-partId: 'camshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Camshaft Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Camshaft Position Sensor — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Camshaft Position Sensor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Camshaft Position Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no camshaft position (CMP) sensor number was verified in a primary Ford source read this run — the Diesel Supplement never names the sensor or a number for it. Secondary sources conflict on the suffix chain (an original, a later revision tied to recall-era grey sensors, and a current Motorcraft listing whose page does not establish 2000 F-250 fitment without a vehicle selected), so no suffix is printed: printing the wrong one is a real-world harm on this famously failure-prone sensor. Confirm the current Ford number by VIN in the Ford/Motorcraft catalog. Grey rows are placeholders only.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Camshaft Position Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Camshaft Position Sensor — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Camshaft Position Sensor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Camshaft Position Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the MD service manual confirms TWO camshaft position sensors (intake and exhaust, Hall-effect) on this engine, but prints no part number, and whether intake and exhaust share one number was not primary-verified. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Camshaft Position Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted - TWO of them, Sensor A and Sensor B, per Honda service information for this engine, and both appear in the Owners Manual emissions parts list. A and B are different positions; do not order a single sensor without knowing which one the code names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Camshaft Position Sensor - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted - the Dual VVT-i 2GR-FXE reads camshaft position on both banks (intake and exhaust camshafts), so more than one sensor is fitted and the fault code (for example a bank/intake vs bank/exhaust code) decides which one is being replaced. Camshaft-sensor numbers circulating for 2GR engines in aftermarket cross-reference listings (Denso and other makers\' interchange lists, marketplace listings) are secondary sources, they span several different Lexus sensor numbers for different engines, and no Lexus dealer catalog page tying one of them to the US 2011 RX 450h was read in this build, so no number is printed rather than guessed. Match the number off the sensor being replaced, confirm bank and intake vs exhaust position, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cam-position-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Camshaft Position Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted (one per bank, feeding the VVT-i control); their numbers were not verified in this build - bank and intake/exhaust position matter, so confirm by VIN and by the sensor\'s position before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Camshaft Position Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> camshaft position sensor(s) ARE fitted for the AVCS variable valve timing; their number and count/positions were not verified in this build - a sensor is condemned on its code plus signal testing, never on the code alone, then ordered by bank/position and VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cam-position-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Camshaft Position Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the tree\'s second listing of the camshaft position sensor - the same hardware as the Engine camshaft position sensor entry in batch 1413; no separate number is printed here. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Camshaft Position Sensor - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> camshaft position sensor(s) ARE fitted; their number was not verified in this build - a sensor fault is proven by scope/signal testing and wiring checks before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cam-position-sensor', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Camshaft Position Sensor - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the tree\'s second listing of the camshaft position sensor covered by the camshaft position sensor entry in batch 1434; no separate number is printed here, so the same sensor is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Camshaft Position Sensor - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a camshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/signal testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cam-position-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Camshaft Position Sensor - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the tree\'s second listing for the same camshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the camshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Camshaft Position Sensor - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a camshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/signal testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cam-position-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Camshaft Position Sensor - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the tree\'s second listing for the same camshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the camshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Camshaft Position Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a camshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/signal testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cam-position-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Camshaft Position Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the tree second listing for the same camshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the camshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Camshaft Position Sensor - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted; their numbers by bank and position were not verified in this build - a sensor fault is proven by signal testing and by ruling out wiring and connector faults first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1520-1523). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cam-position-sensor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Camshaft Position Sensor - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; camshaft position sensors ARE fitted and their numbers by bank were not verified in this build - see also the camshaft-position-sensor entry for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cam-position-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Camshaft Position Sensor - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a camshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Camshaft Position Sensor - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a camshaft position sensor form was not verified in this build - see also the cam position sensor entry for this car, and never buy both views for the same job; a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Camshaft Position Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a camshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal and circuit testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Monte Carlo open). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cam-position-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Camshaft Position Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a camshaft position sensor view was not separated in this build - see also the camshaft position sensor entry for this car, and never buy both views for the same job; a fault is proven by signal and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Camshaft Position Sensor - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted; their numbers were not verified in this build - a sensor fault is proven by signal and circuit testing before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cam-position-sensor', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Camshaft Position Sensor - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the second catalog view of the camshaft position sensor; see also the camshaft-position-sensor entry for this car, and never buy both views for the same job. A sensor fault is proven by signal and circuit testing before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'camshaft-position-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Camshaft Position Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted; their numbers by bank were not verified in this build - a sensor fault is proven by scope/scan and circuit testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cam-position-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Camshaft Position Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Camshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; camshaft position sensors ARE fitted and their numbers by bank were not verified in this build - see also the camshaft-position-sensor entry for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25861,26046,26306,26488,26604,26700,26717,26917,26934,27134,27151,27351,27368,27568,27585,27781,27799,27996,28086,28206,28266,28412,28429,28615,28632]);
-RPF_REGISTER("g|1949", [
-{
 partId: 'crankshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crankshaft Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
 oemBrand: 'Ford', oemPart: 'Crankshaft Position Sensor — number HELD',
@@ -1047,9 +795,19 @@ rows: [
 { brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; a crankshaft position sensor IS fitted and its number was not verified in this build - see also the crankshaft-position-sensor entry for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Crankshaft Position Sensor - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal and circuit testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25862,26047,26489,26603,26701,26716,26918,26933,27135,27150,27352,27367,27569,27584,27782,27798,27997,28087,28207,28265,28413,28428,28616,28631]);
-RPF_REGISTER("g|2049", [
+], [25862,26047,26489,26603,26701,26716,26918,26933,27135,27150,27352,27367,27569,27584,27782,27798,27997,28087,28207,28265,28413,28428,28616,28631,28816]);
+RPF_REGISTER("g|2048", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Blend Door Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1191,7 +949,7 @@ rows: [
 companion: '<b>Held honestly:</b> blend door actuators ARE fitted; their numbers by position were not verified in this build - an actuator fault is proven by command and calibration testing before an actuator is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26032,26247,26481,26558,26898,27115,27288,27553,27719,27931,28189,28392,28549,28773]);
-RPF_REGISTER("g|2070", [
+RPF_REGISTER("g|2069", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1313,7 +1071,7 @@ rows: [
 companion: '<b>Held honestly:</b> an alternator IS fitted; its number was not verified in this build for the 2011-2014 scope - an alternator is condemned only on proven output and circuit testing after the battery is proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807]);
-RPF_REGISTER("g|2125", [
+RPF_REGISTER("g|2124", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

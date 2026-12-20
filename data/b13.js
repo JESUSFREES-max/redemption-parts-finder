@@ -404,7 +404,7 @@ rows: [
 companion: 'EPA FuelEconomy.gov 2026 BMW X1 listings (fueleconomy.gov, read first-hand this run): <b>every 2026 X1 runs Premium Gasoline</b> — xDrive28i <b>28 MPG combined (25 city / 34 hwy), 400-mile total range</b>; M35i <b>27 MPG combined (24 city / 32 hwy), 386-mile total range</b>. No tank capacity or octane number is printed in the EPA pages read this run, so neither is headlined here — do not borrow the F48 tank figure or another BMW model\'s octane line. <b>Trap:</b> the X2 and X3 EPA figures are different cars and never transfer. Grey rows.'
 }
 ], [23018,23175]);
-RPF_REGISTER("g|2078", [
+RPF_REGISTER("g|2077", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Catalytic Converter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -536,7 +536,7 @@ rows: [
 companion: '<b>Held honestly:</b> a catalytic converter IS fitted; its number was not verified in this build - a converter is condemned only on proven restriction or efficiency codes after sensors and leaks are proven first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729]);
-RPF_REGISTER("g|2108", [
+RPF_REGISTER("g|2107", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rack & Pinion Steering Gear - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -648,7 +648,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rack and pinion steering gear IS fitted; its number was not verified in this build - a rack is condemned only on proven internal leakage or play after the tie rods, pump supply and fluid are proven first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698]);
-RPF_REGISTER("g|2110", [
+RPF_REGISTER("g|2109", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuses & Relays - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

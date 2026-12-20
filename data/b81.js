@@ -1351,7 +1351,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether this van carries a serviceable separate fuel filter, or the filter is in-tank with the pump module, was not verified in this build - that form is confirmed on the van before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676]);
-RPF_REGISTER("g|1986", [
+RPF_REGISTER("g|1985", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'ABS Wheel Speed Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
