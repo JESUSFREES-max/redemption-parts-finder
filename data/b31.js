@@ -852,8 +852,18 @@ rows: [
 { brand: 'Chevrolet', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a radiator core support IS fitted; its number was not verified in this build - a support is replaced on proven collision or corrosion damage, matched to the panel removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-core-support', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Radiator Core Support - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted; its number was not verified in this build - a support is replaced only on proven damage, and its form is matched to the one removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25995,26107,26376,26568,26736,26965,27182,27399,27616,27830,28042,28234]);
+], [25995,26107,26376,26568,26736,26965,27182,27399,27616,27830,28042,28234,28459]);
 RPF_REGISTER("g|2082", [
 {
 partId: 'oxygen-sensor-downstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

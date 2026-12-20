@@ -1097,8 +1097,18 @@ rows: [
 { brand: 'Chevrolet', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> shock absorbers ARE fitted at the rear on this car; their numbers were not verified in this build - a shock is replaced on proven damping loss, leakage or damage, in axle pairs. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Shock Absorber - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shock absorbers ARE fitted; their numbers by position were not verified in this build - the position and form are matched to the unit removed before ordering, and a unit is condemned only on proven leakage, damage or failed damping. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25877,26127,26388,26583,26771,27015,27232,27441,27648,27861,28089,28291]);
+], [25877,26127,26388,26583,26771,27015,27232,27441,27648,27861,28089,28291,28491]);
 RPF_REGISTER("g|2061", [
 {
 partId: 'pcv-hose', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

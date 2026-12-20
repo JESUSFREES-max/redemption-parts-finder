@@ -756,5 +756,15 @@ rows: [
 { brand: 'Chevrolet', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> CV axles ARE fitted; their numbers by side were not verified in this build - an axle is replaced on proven joint wear, clicking or a torn boot, and the side, shaft length and ABS ring form are matched to the axle removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'CV Axle - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> CV axles ARE fitted; their numbers by side were not verified in this build - the side, spline and length form are matched to the axle removed before ordering, and an axle is condemned only on proven joint play, noise or a torn boot with joint damage. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054,28245]);
+], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054,28245,28471]);

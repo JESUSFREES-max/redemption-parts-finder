@@ -478,8 +478,18 @@ rows: [
 { brand: 'Chevrolet', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a thermostat seal form was not verified in this build - the seal is matched to the thermostat housing removed and is renewed whenever the housing is opened; see also the thermostat entry for this car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Thermostat O-Ring - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat O-ring size was not verified in this build - the ring is sized from the old ring when the thermostat housing is opened, and every opened joint gets a new ring. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26000,26121,26381,26573,26755,26972,27189,27497,27623,27837,28049,28241]);
+], [26000,26121,26381,26573,26755,26972,27189,27497,27623,27837,28049,28241,28466]);
 RPF_REGISTER("g|2074", [
 {
 partId: 'fuel-pump', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

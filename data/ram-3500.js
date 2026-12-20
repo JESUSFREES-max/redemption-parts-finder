@@ -21,7 +21,7 @@ rows: [
 { brand: 'Mopar (OEM)', part: '5083285AA', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/227611399857?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Fleetguard', part: 'LF16035', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Fleetguard+LF16035+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/223237756324?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147299526624?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3976A', price: 'See today\'s price', where: 'eBay',
@@ -41,7 +41,7 @@ url: 'https://www.ebay.com/itm/325522375941?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'FRAM', part: 'CA10261', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/206743387539?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Fleetguard', part: 'AF27684', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Fleetguard+AF27684+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/407094275802?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Mopar <b>53034051AB</b>, verified for the 3500 by name for BOTH engines: the HD airbox is shared between the 6.4L gas and the 6.7L Cummins, so one filter serves both. Install with the metal stabilizer bars facing down. <b>Trap:</b> the Ram 1500 filter (68441763AA family) is a different airbox and does NOT fit.'
 },
@@ -81,7 +81,7 @@ title: 'Fuel Filters — 2019–2024 Ram 3500 (6.7L Cummins Diesel)',
 oemBrand: 'Mopar (OEM)', oemPart: '68157291AA',
 rows: [
 { brand: 'Mopar (OEM)', part: '68157291AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68157291AA+fuel+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/366729737481?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Fleetguard', part: 'FS53000', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/178271974617?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '33255', price: 'See today\'s price', where: 'eBay',
