@@ -1154,7 +1154,7 @@ rows: [
 companion: '<b>Held honestly:</b> no control arm part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Upper vs lower, left vs right and 2WD vs 4WD are separate parts, and whether a ball joint services separately from its arm is service-manual data held with the numbers. The 2025 truck\'s front suspension is an independent short/long-arm design with torsion bars (GMC Pressroom specifications, read first-hand this run). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Confirm by position, side and VIN. Grey rows are placeholders only.'
 }
 ], [22023,22055,22213,22252,22296,22328,25705,25751,25770]);
-RPF_REGISTER("g|1959", [
+RPF_REGISTER("g|1958", [
 {
 partId: 'tie-rod-end', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod End — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1274,9 +1274,19 @@ rows: [
 { brand: 'Dodge', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tie rod ends ARE fitted; their numbers by side were not verified in this build - the side is matched before ordering, a joint is condemned on measured play first, and an alignment follows any tie rod work. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Tie Rod End - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tie rod ends ARE fitted; their numbers by side were not verified in this build - an end is condemned on proven play, and alignment is set after replacement. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25879,26131,26775,27019,27236,27445,27652,27865,28093,28295,28495,28687]);
-RPF_REGISTER("g|1964", [
+], [25879,26131,26775,27019,27236,27445,27652,27865,28093,28295,28495,28687,28889]);
+RPF_REGISTER("g|1963", [
 {
 partId: 'brake-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Brake Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1416,9 +1426,19 @@ rows: [
 { brand: 'Dodge', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake hoses ARE fitted; their numbers by position were not verified in this build - the position and length are matched to the hose removed before ordering, and a hose is replaced on proven cracking, swelling or leakage first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Brake Hose - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake hoses ARE fitted; their numbers by position were not verified in this build - a hose is replaced on proven cracking, swelling or restriction, and the hose removed is matched before buying. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25884,26115,26386,26505,26766,27051,27268,27477,27699,27911,28081,28286,28555,28678]);
-RPF_REGISTER("g|2121", [
+], [25884,26115,26386,26505,26766,27051,27268,27477,27699,27911,28081,28286,28555,28678,28880]);
+RPF_REGISTER("g|2120", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Lug Nuts - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

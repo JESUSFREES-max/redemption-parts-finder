@@ -555,259 +555,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
 ], [22385,22432]);
-RPF_REGISTER("g|1948", [
-{
-partId: 'crankshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Crankshaft Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Crankshaft Position Sensor — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Crankshaft Position Sensor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Crankshaft Position Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no crankshaft position sensor or number is named in the Ford primary sources read this run — the Diesel Supplement\'s only named engine sensors are the engine oil temperature (EOT) and barometric pressure (BARO) sensors, for the glow-plug system. Secondary literature treats the camshaft position sensor (see that entry, also held) as this engine\'s position/speed signal source, but that architecture claim was not read in a Ford primary source this run, so it is not printed as a verified negative either. Do not buy a listing sold as a crankshaft position sensor for this truck without a Ford catalog referee — most cross back to the CMP sensor. Grey rows are placeholders only.'
-},
-{
-partId: 'crankshaft-position-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Crankshaft Position Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Crankshaft Position Sensor — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Crankshaft Position Sensor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Crankshaft Position Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor is fitted (this car was booked for a crank/no-start diagnostic — this sensor is on the suspect list), but no number for it was verified in a primary Hyundai source read in this build; secondary cross-references alone do not settle it. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crankshaft-position-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Crankshaft Position Sensor - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted - it is the engine-speed/position input the hybrid system also relies on to restart the gasoline engine. Trap, stated so it is not misread: Toyota\'s own catalog page for a crank position sensor was read in full in this build, but the page text read ties that sensor to other Toyota applications and NOT to the US 2011 RX 450h, and aftermarket crank-sensor guides list several different Lexus sensor numbers for different engines and years - none of that verifies a number for this car, so no number is printed. Match the number off the sensor being replaced and confirm by VIN before ordering; on a no-start complaint, note Lexus\'s own tech tip that low 12-volt battery voltage can set crank/cam sensor circuit codes (P0335/P0340) without a failed sensor. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crank-position-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Crankshaft Position Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted on the 2GR-FXE (the hybrid system cannot time injection, ignition or the motor-generators without it); its number for the US 2011 RX 450h was not verified in this build, and a crank sensor from the non-hybrid RX 350 is not carried onto this car by guess. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crankshaft-position-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Crankshaft Position Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - confirm power, ground and signal before replacing, then order by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crank-position-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Crankshaft Position Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the tree\'s second listing of the crankshaft position sensor - the same hardware as the Engine crankshaft position sensor entry in batch 1413; no separate number is printed here, so the sensor is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crankshaft-position-sensor', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Crankshaft Position Sensor - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/signal testing and wiring checks before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crank-position-sensor', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Crankshaft Position Sensor - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the tree\'s second listing of the crankshaft position sensor covered by the crankshaft position sensor entry in batch 1434; no separate number is printed here, so the same sensor is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crankshaft-position-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Crankshaft Position Sensor - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/signal testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crank-position-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Crankshaft Position Sensor - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the tree\'s second listing for the same crankshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the crankshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crankshaft-position-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Crankshaft Position Sensor - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/signal testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crank-position-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Crankshaft Position Sensor - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the tree\'s second listing for the same crankshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the crankshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crankshaft-position-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Crankshaft Position Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/signal testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crank-position-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Crankshaft Position Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the tree second listing for the same crankshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the crankshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crankshaft-position-sensor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Crankshaft Position Sensor - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal testing during a crank/no-start or stall before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1520-1523). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crank-position-sensor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Crankshaft Position Sensor - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; the crankshaft position sensor IS fitted and its number was not verified in this build - see also the crankshaft-position-sensor entry for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crank-position-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Crankshaft Position Sensor - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crankshaft-position-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Crankshaft Position Sensor - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor form was not verified in this build - see also the crank position sensor entry for this car, and never buy both views for the same job; a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crankshaft-position-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Crankshaft Position Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - this engine uses more than one crank sensor view in some catalogs, so the sensor form and location are matched to the one removed; a fault is proven by signal and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Monte Carlo open). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crank-position-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Crankshaft Position Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor view was not separated in this build - see also the crankshaft position sensor entry for this car, and never buy both views for the same job; the sensor form and location are matched to the one removed, and a fault is proven by signal and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crankshaft-position-sensor', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Crankshaft Position Sensor - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal and circuit testing before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crank-position-sensor', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Crankshaft Position Sensor - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the second catalog view of the crankshaft position sensor; see also the crankshaft-position-sensor entry for this car, and never buy both views for the same job. A sensor fault is proven by signal and circuit testing before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crankshaft-position-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Crankshaft Position Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/scan and circuit testing first; this is a documented common crank/no-start cause family-wide, so it is tested early, not guessed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crank-position-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Crankshaft Position Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; a crankshaft position sensor IS fitted and its number was not verified in this build - see also the crankshaft-position-sensor entry for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'crank-position-sensor', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Crankshaft Position Sensor - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Crankshaft Position Sensor - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal and circuit testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25862,26047,26489,26603,26701,26716,26918,26933,27135,27150,27352,27367,27569,27584,27782,27798,27997,28087,28207,28265,28413,28428,28616,28631,28816]);
-RPF_REGISTER("g|2048", [
+RPF_REGISTER("g|2047", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Blend Door Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -949,7 +697,7 @@ rows: [
 companion: '<b>Held honestly:</b> blend door actuators ARE fitted; their numbers by position were not verified in this build - an actuator fault is proven by command and calibration testing before an actuator is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26032,26247,26481,26558,26898,27115,27288,27553,27719,27931,28189,28392,28549,28773]);
-RPF_REGISTER("g|2069", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1069,9 +817,19 @@ rows: [
 { brand: 'Dodge', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an alternator IS fitted; its number was not verified in this build for the 2011-2014 scope - an alternator is condemned only on proven output and circuit testing after the battery is proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Alternator - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator IS fitted; its number and output rating were not verified in this build - an alternator is condemned on proven charging output and diode testing after the battery and cables are proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807]);
-RPF_REGISTER("g|2124", [
+], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28900]);
+RPF_REGISTER("g|2123", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

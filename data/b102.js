@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2024: no Audi primary source read first-hand this run prints an oil filter part number for the 8Y car, so none is headlined — the same hold the live 2022, 2023 and 2026 A3 layers carry for this partId. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies the cartridge element <b>06L115562B</b> for the 8V 1.8T and 2.0T cars from Audi of America\'s 2015 service chart — the 2024 car is the later 8Y generation with a revised engine, so that number is named here only as context and is NOT carried across the generation change as a fitment. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24484,24825]);
-RPF_REGISTER("g|2012", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'turbo-feed-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Banjo Washer (12 mm) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1310,7 +1310,7 @@ rows: [
 companion: '<b>Held honestly:</b> the turbo oil feed banjo washer size named for this part type was not verified for this engine in this build - the washer removed is measured before buying, and banjo washers are renewed whenever the joint is opened. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25989,28442,28843]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2015", [
 {
 partId: 'breather-flange-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Breather Tube Flange Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

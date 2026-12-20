@@ -676,9 +676,19 @@ rows: [
 { brand: 'Dodge', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number was not verified in this build for the 2011-2014 scope - the rotor diameter and form are measured from the rotor removed before ordering, and rotors are replaced in axle pairs on proven thickness or runout failure first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Rear Brake Rotors - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number was not verified in this build - a rotor is replaced on proven thickness, runout or scoring against the service limit, never on appearance alone. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25848,26113,26322,26503,26764,27049,27266,27475,27697,27909,28805]);
-RPF_REGISTER("g|1956", [
+], [25848,26113,26322,26503,26764,27049,27266,27475,27697,27909,28805,28877]);
+RPF_REGISTER("g|1955", [
 {
 partId: 'heater-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

@@ -376,7 +376,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Atlas was verified this run. The manifold feeds the turbocharger — order by VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20749,21011]);
-RPF_REGISTER("g|1969", [
+RPF_REGISTER("g|1968", [
 {
 partId: 'ac-condenser', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'A/C Condenser — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -518,7 +518,7 @@ rows: [
 companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is replaced on proven leakage or blockage, and the receiver-drier/desiccant is renewed with it. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545,28769]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2065", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -540,7 +540,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted - Honda Newsroom 2016 CR-V Specifications & Features lists MacPherson Strut front suspension on every trim. In Honda terminology the mount is the RUBBER COMP., FR. SHOCK ABSORBER MOUNTING at the top of each strut, with the strut bearing (BEARING, FR. SHOCK ABSORBER MOUNTING) catalogued as a separate part - a mount and a bearing are not the same Honda part. Numbers in retailer listings for this generation conflict between markets, and no US Honda dealer catalog page tying a mount or bearing number to the 2016 US CR-V was read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26136,26395]);
-RPF_REGISTER("g|2119", [
+RPF_REGISTER("g|2118", [
 {
 partId: 'battery-charger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Charger / Maintainer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -207,7 +207,7 @@ rows: [
 companion: 'Held honestly — a genuine first-coverage gap proved by this run’s audit (no Golf R brake-hose entry exists at any year, and the partId is valid in PARTS): <b>no VW primary source read this run pins a brake hose or line number to the 2025 car</b>, so none is printed rather than borrowed. Inspect hoses for cracking, chafing, swelling and leaks at every brake service, and replace by position: front and rear hoses are different parts, left and right may differ, and a hose is ordered for its exact corner with its banjo and bracket fittings matched to the hose removed. Confirm by VIN. Grey rows are placeholders only.',
 }
 ], [25207,25234]);
-RPF_REGISTER("g|1951", [
+RPF_REGISTER("g|1950", [
 {
 partId: 'head-gasket-set', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Head Gasket Set — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

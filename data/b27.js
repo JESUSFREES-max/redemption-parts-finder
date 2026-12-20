@@ -541,7 +541,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read first-hand this run prints an air element number for either 2021 engine, so none is headlined — the same hold the live 2018, 2019 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2021; how many elements a 2021 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. <b>Facelift note:</b> 2021\'s redesigned front fascia and intakes are styling/airflow changes documented in the pressroom release; no 2021 source read this run states an airbox or element change, so none is claimed either way. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24555,24766]);
-RPF_REGISTER("g|2004", [
+RPF_REGISTER("g|2003", [
 {
 partId: 'electrical-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Electrical Connector / Housing — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -661,5 +661,15 @@ rows: [
 { brand: 'Dodge', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> electrical connector and housing forms for this van were not verified in this build - a connector is matched terminal-by-terminal to the one removed before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Electrical Connector / Housing - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connectors and housings ARE fitted throughout this car; their numbers by application were not verified in this build - the connector removed is matched by terminal count, keying and seal form before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25973,26624,26793,27062,27298,27508,27729,27971,28111,28312,28566,28705]);
+], [25973,26624,26793,27062,27298,27508,27729,27971,28111,28312,28566,28705,28906]);

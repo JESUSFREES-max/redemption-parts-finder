@@ -522,7 +522,7 @@ rows: [
 companion: '<b>Held honestly:</b> engine mounts ARE fitted; their numbers by position were not verified in this build - a mount is condemned on proven collapse, separation or excess movement first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25859,26043,26304,26486,26697,26914,27131,27348,27565,27779,27993,28409,28612,28812]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2052", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

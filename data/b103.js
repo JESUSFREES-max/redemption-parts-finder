@@ -808,7 +808,7 @@ rows: [
 companion: 'CARRIED honestly for 2026: no 2026 BMW primary source read this run prints a coolant spec or canister number. CARRIED CONTEXT (labelled): this catalog\'s live 2025 X6 layer records from the 2025 Owner\'s Manual (p.369) — <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification; do not mix coolant additives of different colors; use a 50:50 mixing ratio of water to coolant additive</b>, level just below the max mark in the reservoir filler neck, checked cold — with the green HT-12 canister <b>83192468442</b> standing on earlier X6-by-name verification in that layer. <b>Rule, unchanged:</b> blue G48 (82141467704) must NOT be added to an HT-12-filled car. Total system capacity was printed in neither layer and stays HELD. Confirm the colour in your reservoir before any fill. Grey rows.'
 }
 ], [23272,23349]);
-RPF_REGISTER("g|1975", [
+RPF_REGISTER("g|1974", [
 {
 partId: 'knock-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Knock Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -962,7 +962,7 @@ rows: [
 companion: '<b>Held honestly:</b> knock sensors ARE fitted; their numbers by bank were not verified in this build - a sensor fault is proven by circuit and signal testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25907,26049,26310,26491,26703,26920,27137,27354,27571,27784,27999,28209,28415,28618,28818]);
-RPF_REGISTER("g|1976", [
+RPF_REGISTER("g|1975", [
 {
 partId: 'timing-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Cover Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

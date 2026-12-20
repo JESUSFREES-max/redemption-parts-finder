@@ -694,7 +694,7 @@ rows: [
 companion: '<b>Held honestly for 2026.</b> This entry plus the transmission-fluid entry are where the gas set\'s engine-oil slot lives in the EV layers (Batch 1094 treatment): there is no engine on this truck and no engine-oil filter exists for it. Whether the 2026 Silverado EV\'s drive units carry a serviceable oil filter at all is not stated in any primary source read this run — no 2026 owner manual was reachable, and the live Silverado EV layer likewise prints no drive-unit filter (its transmission-fluid entry holds \'any filter\' with the capacities) — so neither the part\'s existence as a service item nor any number is asserted here, and no filter is copied from another GM EV or from an aftermarket cross. If a filter is found on the unit at service time, match the number on the part removed. Grey rows are placeholders only.'
 }
 ], [23642,23712,23808,23868]);
-RPF_REGISTER("g|2060", [
+RPF_REGISTER("g|2059", [
 {
 partId: 'throttle-body-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

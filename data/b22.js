@@ -791,7 +791,7 @@ rows: [
 companion: 'Capacities <b>verified for 2026 for the F-350</b>: the genuine 2026 owner\'s manual (Fuel Tank Capacity - Gasoline / - Diesel, printed pp.216-217), complete-vehicle lines only: <b>gas 34.0 gal for every wheelbase except 176-in, which takes 48.0 gal; diesel 29.0 gal (142/148-in wheelbase), 34.0 gal (160/164-in), 48.0 gal (176-in)</b>. Ford Media\'s 2026 Technical Specifications print the same ladder by cab and do NOT split it by model — the F-350 (SRW or DRW) takes these same complete-vehicle tanks; that sameness was read in both sources this run, not assumed from the F-250 layer. The incomplete-vehicle and aft-axle tank lines in the shared Super Duty book are chassis-cab figures and are NOT claimed for an F-350 pickup. Confirm your wheelbase before ordering; tank, pump module and sender numbers HELD by VIN. Grey rows.'
 }
 ], [19684,19726]);
-RPF_REGISTER("g|2084", [
+RPF_REGISTER("g|2083", [
 {
 partId: 'half-shaft-drive-axle', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Half Shaft / Drive Axle — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

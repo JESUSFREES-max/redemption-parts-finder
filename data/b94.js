@@ -609,7 +609,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake booster part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025:</b> GMC Pressroom\'s 2025 Sierra HD specifications (read first-hand this run) list the brake type as <b>hydraulic power-assisted Hydroboost brake booster, four-wheel disc brakes with ABS</b> — the booster type is Hydroboost, not vacuum. Booster fitment may still split by engine (gas vs Duramax); confirm by VIN. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds the booster number on this same held basis, and notes the Duramax exhaust brake is engine braking, not the service-brake booster — carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [25745,25765]);
-RPF_REGISTER("g|1953", [
+RPF_REGISTER("g|1952", [
 {
 partId: 'upper-radiator-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Upper Radiator Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -761,7 +761,7 @@ rows: [
 companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - a hose is replaced on proven cracking, swelling or collapse, and the hose removed is matched before buying. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25869,26062,26314,26499,26731,26960,27177,27394,27611,27825,28034,28229,28454,28657,28856]);
-RPF_REGISTER("g|1974", [
+RPF_REGISTER("g|1973", [
 {
 partId: 'shift-cable', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Shift Cable — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -903,7 +903,7 @@ rows: [
 companion: '<b>Held honestly:</b> a shift cable IS fitted on the 62TE; its number was not verified in this build - cable adjustment and bushing condition are proven before a cable is condemned. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487,28725]);
-RPF_REGISTER("g|2071", [
+RPF_REGISTER("g|2070", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

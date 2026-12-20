@@ -884,7 +884,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cartridge number for any engine in this merged scope, and the V8 / OCTA numbers were HELD in this catalog\'s live 2025 layer too, so no number is headlined here. CARRIED CONTEXT (labelled, not 2026 headlines): the live layer carries the Ingenium cartridges <b>LR073669</b> for the 2.0L P300 (90/110) and <b>LR133455</b> for the 3.0L I6 (P400 AND the six-cylinder 130 P300) — named here only so the carried context is auditable; neither is asserted for 2026, and neither fits a V8 car. The filter CAP LR133514 is a separate service part, not the filter. <b>Trap:</b> the two Ingenium elements do not interchange — a 130 P300 ordered as a 2.0L car gets the wrong cartridge. Order by VIN and match the number on the element removed. Grey rows are placeholders only.'
 }
 ], [23348,23368]);
-RPF_REGISTER("g|1977", [
+RPF_REGISTER("g|1976", [
 {
 partId: 'intake-manifold-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Intake Manifold Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1036,7 +1036,7 @@ rows: [
 companion: '<b>Held honestly:</b> intake manifold gaskets ARE fitted; their number was not verified in this build - gaskets are renewed whenever the manifold is removed. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213,28420,28623,28823]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'wiper-blades-front', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Wiper Blades — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1168,7 +1168,7 @@ rows: [
 companion: '<b>Held honestly:</b> front wiper blades ARE fitted; their lengths were not verified in this build - each blade length is measured from the blade removed before buying. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26025,26078,26686,26878,27095,27317,27527,27763,27962,28168,28371,28587,28785]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2113", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

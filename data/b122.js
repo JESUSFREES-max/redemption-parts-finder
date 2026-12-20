@@ -671,7 +671,7 @@ rows: [
 companion: '<b>Held honestly:</b> no idler pulley number or count for the 2026 Atlas was verified in a primary source this run. Confirm the pulley layout on the car and order by VIN. Grey rows are placeholders only.'
 }
 ], [20864,20904,20992]);
-RPF_REGISTER("g|1963", [
+RPF_REGISTER("g|1962", [
 {
 partId: 'brake-caliper', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Brake Caliper — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -811,5 +811,15 @@ rows: [
 { brand: 'Dodge', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake calipers ARE fitted; their numbers by corner were not verified in this build for the 2011-2014 scope - the corner is matched before ordering, and a caliper is condemned on proven seizure or leakage first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Brake Caliper - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted; their numbers by position were not verified in this build - a caliper is condemned on proven piston, seal or slide failure after the hose and pads are proven first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25883,26114,26323,26504,26765,27050,27267,27476,27698,27910,28080,28285,28554,28806]);
+], [25883,26114,26323,26504,26765,27050,27267,27476,27698,27910,28080,28285,28554,28806,28879]);

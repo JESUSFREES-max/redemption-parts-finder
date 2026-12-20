@@ -772,7 +772,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints this for the 2026 car, and the 2026 Owner\'s Manual was not publicly accessible this run (BMW manuals are served by VIN / the My BMW app; only the 2019 G07 book surfaced in search and was NOT used), so no 2026 filter number is printed. Carried context: this catalog held the LCI B58 filter number at the 2025 scope too and orders it by VIN — a secondary database number for this engine was NOT used, as that source itself flags the figure as the 2025 one. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [22640,22883]);
-RPF_REGISTER("g|1954", [
+RPF_REGISTER("g|1953", [
 {
 partId: 'lower-radiator-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Lower Radiator Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

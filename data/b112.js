@@ -862,7 +862,7 @@ rows: [
 companion: '<b>Held honestly:</b> an idler pulley IS fitted in the accessory drive; its number was not verified in this build - each pulley is spun and proven before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25856,26217,26676,26866,27083,27305,27515,27736,27946,28156,28362,28576,28755]);
-RPF_REGISTER("g|2063", [
+RPF_REGISTER("g|2062", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',

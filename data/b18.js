@@ -514,7 +514,7 @@ rows: [
 companion: 'Held honestly: the live 2025 Gas layer records that the 2025 owner book prints pedal and pad data only (<b>pad wear limit 0.04 in (1 mm)</b>) — <b>no rotor diameter, thickness, minimum-thickness limit or part number</b> — and no Toyota primary source read this run pins any of them to the 2025 Hybrid, so none is printed rather than borrowed. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records front rotor 43512-0E060; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle; wheel nut torque on refit is 76 ft·lbf per the live 2025 layer. Order by VIN and match the rotors removed. Grey rows are placeholders only.'
 }
 ], [25171,25231,25244]);
-RPF_REGISTER("g|1988", [
+RPF_REGISTER("g|1987", [
 {
 partId: 'ground-strap', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Ground Strap — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -654,5 +654,15 @@ rows: [
 { brand: 'Dodge', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ground straps ARE fitted; their numbers were not verified in this build - a strap is condemned on proven voltage drop or visible breakage/corrosion first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Ground Strap - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ground straps ARE fitted; their numbers by position were not verified in this build - a strap is condemned on proven voltage-drop or continuity testing and visible breakage, and connections are cleaned and protected on refitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25925,26150,26402,26625,26794,27063,27299,27509,27730,27972,28112,28313,28567,28706]);
+], [25925,26150,26402,26625,26794,27063,27299,27509,27730,27972,28112,28313,28567,28706,28907]);
