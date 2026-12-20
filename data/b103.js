@@ -764,7 +764,7 @@ rows: [
 companion: 'Lamp structure <b>verified for 2026</b> in the genuine 2026 manual\'s lighting chapter (pp.300-303): the <b>base headlight assembly has serviceable turn signal, low-beam and high-beam bulbs</b> (owner replacement procedure printed); <b>midlevel headlight and uplevel turn signal replacement are dealer service</b>; the <b>uplevel taillights, turn signals, stoplights and back-up lights are LEDs</b> (dealer replacement), while the base taillight assembly has serviceable bulbs; and the book warns <b>do not replace incandescent bulbs with aftermarket LED replacement bulbs</b>. The 2026 book prints <b>no bulb part numbers</b>, so none are headlined — match the bulb coming out and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19622,19790]);
-RPF_REGISTER("g|1726", [
+RPF_REGISTER("g|1725", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Upstream Oxygen Sensor — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -786,7 +786,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Toyota catalog line pinning an upstream sensor number to the 2026 Tacoma was verified this run. Upstream and downstream sensors are different parts on this truck and are never swapped by connector similarity; confirm position and number from the old sensor\'s label or by VIN. Other T24A applications\' sensors are <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
 ], [20750,22029]);
-RPF_REGISTER("g|1867", [
+RPF_REGISTER("g|1866", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: '7 Series', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 BMW 7 Series (LC-18 / HT-12 Green, 83192468442 CARRIED From The Live 2025 Layer — See Companion)',
@@ -808,7 +808,7 @@ rows: [
 companion: 'CARRIED honestly for 2026: no 2026 BMW primary source read this run prints a coolant spec or canister number. CARRIED CONTEXT (labelled): this catalog\'s live 2025 X6 layer records from the 2025 Owner\'s Manual (p.369) — <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification; do not mix coolant additives of different colors; use a 50:50 mixing ratio of water to coolant additive</b>, level just below the max mark in the reservoir filler neck, checked cold — with the green HT-12 canister <b>83192468442</b> standing on earlier X6-by-name verification in that layer. <b>Rule, unchanged:</b> blue G48 (82141467704) must NOT be added to an HT-12-filled car. Total system capacity was printed in neither layer and stays HELD. Confirm the colour in your reservoir before any fill. Grey rows.'
 }
 ], [23272,23349]);
-RPF_REGISTER("g|1977", [
+RPF_REGISTER("g|1976", [
 {
 partId: 'knock-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Knock Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -940,9 +940,19 @@ rows: [
 { brand: 'Lexus', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> knock sensors ARE fitted; their numbers were not verified in this build - a sensor fault is proven by circuit testing and ruling out fuel and carbon causes first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Knock Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> knock sensors ARE fitted; their number was not verified in this build - a sensor fault is proven by scan data and circuit testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25907,26049,26310,26491,26703,26920,27137,27354,27571,27784,27999,28209,28415]);
-RPF_REGISTER("g|1978", [
+], [25907,26049,26310,26491,26703,26920,27137,27354,27571,27784,27999,28209,28415,28618]);
+RPF_REGISTER("g|1977", [
 {
 partId: 'timing-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Cover Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1062,5 +1072,15 @@ rows: [
 { brand: 'Lexus', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing cover gasket/seal arrangement IS fitted; its number/form was not verified in this build - the sealing form is matched to the cover removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Timing Cover Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing cover gasket/seal set IS fitted; its number was not verified in this build - the cover sealing form for this engine is confirmed on the cover removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25910,26344,26541,26705,26922,27139,27356,27573,27786,28001,28211,28417]);
+], [25910,26344,26541,26705,26922,27139,27356,27573,27786,28001,28211,28417,28620]);

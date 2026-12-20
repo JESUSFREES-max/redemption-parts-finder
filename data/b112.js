@@ -708,7 +708,7 @@ rows: [
 companion: '<b>Held honestly:</b> no blower motor part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Separate a control/resistor complaint from the motor itself before ordering, check the cabin air filter first on a weak-airflow complaint, and confirm by VIN and HVAC configuration (single-zone vs dual-zone). Grey rows are placeholders only.'
 }
 ], [17626,20767,21943,22021,22069,22113,22145,22222,22306,22341,25703,25744]);
-RPF_REGISTER("g|1786", [
+RPF_REGISTER("g|1785", [
 {
 partId: 'coolant-reservoir', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -730,7 +730,7 @@ rows: [
 companion: 'The manual\'s motor-compartment list (read this run via the manual mirror) names <b>two reservoirs — heater coolant reservoir and power control unit coolant reservoir</b> — checked between their MAX and MIN lines with the EV system cold. The two reservoirs serve different coolant classes and are not interchangeable by shape. Reservoir and cap numbers HELD by VIN and circuit.'
 }
 ], [22073,22110]);
-RPF_REGISTER("g|1946", [
+RPF_REGISTER("g|1945", [
 {
 partId: 'idler-pulley', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Idler Pulley — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -852,7 +852,7 @@ rows: [
 companion: '<b>Held honestly:</b> idler pulleys ARE fitted; their number and count by position were not verified in this build - the position is matched to the pulley removed before ordering, and a pulley is condemned on proven bearing roughness or wobble. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25856,26217,26676,26866,27083,27305,27515,27736,27946,28156,28362,28576]);
-RPF_REGISTER("g|2065", [
+RPF_REGISTER("g|2064", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',

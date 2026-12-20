@@ -785,7 +785,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a disc number or diameter to the 2026 U11, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front disc <b>34116865713</b> at 330 mm (cross-reference level there) — carried only. Discs split by trim and brake option: measure the disc diameter and thickness on the car (minimum thickness is stamped on the disc) and order by VIN. Rotors are replaced in <b>pairs</b>. Grey rows are placeholders only.'
 }
 ], [15871,22988,23016,23170]);
-RPF_REGISTER("g|1809", [
+RPF_REGISTER("g|1808", [
 {
 partId: 'key-fob-battery', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Ford Mustang Mach-E (Cell HELD for 2026)',
@@ -857,7 +857,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 fob cell, so none is printed as 2026 verification — the 2026 sources do confirm every 2026 BRZ uses the access key fob with push-button start (press kit and compare sheet, read first-hand this run), so a fob cell exists on every car. This catalog carries <b>CR2032</b> at the <b>2025</b> scope from the live 2022-2024 BRZ manual record (button battery CR2032 or equivalent, positive side facing upward) — that scope is pointed at, not stretched. Match the cell stamped in the fob in hand: the stamp on the cell removed is the final word, and a thinner cell sits loose while a thicker one must never be forced. No reprogramming is needed after a battery change. Grey rows.'
 }
 ], [22489,22529,22569,22616,22656,22702,22776]);
-RPF_REGISTER("g|1821", [
+RPF_REGISTER("g|1820", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Volkswagen Golf GTI (2026 Number HELD)',
@@ -879,7 +879,7 @@ rows: [
 companion: 'Verified for 2026 first-hand this run: the 2026 BRZ Getting Started Guide (Subaru of America, MSA5B2606A) first-service table lists <b>Replace HVAC System A/C filter</b> as a scheduled service item on the 2026 car — the element is a real replacement part on this year, not an if-equipped guess. <b>Number HELD:</b> no source read this run prints the 2026 element number. This catalog headlines <b>Subaru 72880AJ010</b> at the <b>2025</b> scope, carried there from the live 2022-2024 BRZ entry — that scope is pointed at, not stretched: confirm by VIN or by matching the filter behind the glove box. <b>Warning, carried:</b> the Impreza / Forester / Outback cabin filters (72880FG000 / FL00A / FL000 families) do NOT fit this car. Grey rows.'
 }
 ], [22642,22763]);
-RPF_REGISTER("g|1897", [
+RPF_REGISTER("g|1896", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Audi SQ7 (4M — G12evo Premix G12E0501GRTU — CARRIED From The Live 2020–2024 Layer)',

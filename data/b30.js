@@ -251,7 +251,7 @@ rows: [
 companion: 'One element for BOTH engines. Disclosure: <b>A3228C / GM 84612001</b> is carried from this catalog live 2023-2024 Savana air-filter entry — the 2023 and 2024 GMC manuals read there print a single air-filter row for both engines, and the 2023 book single six-screw housing procedure confirms the housings unified for 2023 on. The 2025 schedule, read first-hand this run, still calls for engine air filter replacement every 45,000 miles or 48 months. <b>Trap: do not carry the 2021-2022 6.6L element A3221C forward — from 2023 the 6.6L converged on A3228C.</b> Confirm by VIN and match the element coming out if there is any doubt. Grey rows.'
 }
 ], [16107,16265]);
-RPF_REGISTER("g|1730", [
+RPF_REGISTER("g|1729", [
 // Batch 960: GMC Yukon 2026 second layer — built 2026-12-13.
 {
 partId: 'transmission-filter', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
@@ -274,7 +274,7 @@ rows: [
 companion: 'Service entry, <b>verified for 2026</b> on the service: the 2026 combined Yukon/Yukon XL manual\'s severe-service schedule calls for an <b>automatic transmission fluid AND filter change at 45,000 mi</b>. No GM filter number was verified for 2026, so none is printed — confirm by VIN. The fluid is DEXRON ULV (see the transmission-fluid entry). Grey rows are placeholders only.'
 }
 ], [20815,21258]);
-RPF_REGISTER("g|1910", [
+RPF_REGISTER("g|1909", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2024, y1: 2024,
 title: 'Engine Air Filter — 2024 Mercedes-Benz E-Class (Each, By Engine/VIN) — HELD',

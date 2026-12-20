@@ -564,7 +564,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the Porsche kit number — no Porsche primary source read this run prints one for 2026, so none is published. Carried context from the 2025 layer, labelled as such: US specification data there lists a <b>tire mobility kit</b> among the car\'s equipment alongside the collapsible spare — sealant and a compressor for a temporary repair to reach a tire shop, not a permanent fix. Check the sealant bottle\'s expiry date whenever the spare is checked, and replace an expired or used bottle by VIN at a Porsche Center. Grey rows are placeholders only.'
 }
 ], [15464,15537,23114]);
-RPF_REGISTER("g|1898", [
+RPF_REGISTER("g|1897", [
 {
 partId: 'brake-fluid', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Brake Fluid (DOT 4 LV) — 2026 Audi SQ7 (4M — B 000750M3 — CARRIED From The Live 2020–2024 Layer)',
@@ -596,7 +596,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), read in the Q8 family owner\'s manual with Audi\'s all-model 501 14 wording behind it; genuine 1-litre bottle <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number; change every <b>2 years</b> (carried, not 2026-verified). Plain non-LV DOT 4 does NOT meet it — the LV fluid matters for the ABS/ESP pump, especially in the cold. Grey rows.'
 }
 ], [24128,24138,24168]);
-RPF_REGISTER("g|2036", [
+RPF_REGISTER("g|2035", [
 {
 partId: 'transmission-axle-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Axle Seal (Front Diff) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -718,7 +718,7 @@ rows: [
 companion: '<b>Held honestly:</b> a transmission axle seal form was not verified in this build - seals are matched by side to the seal removed, and a seal is replaced on proven leakage at that axle joint. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26014,26197,26532,26841,26995,27212,27421,27645,27858,28072,28263,28488]);
-RPF_REGISTER("g|2040", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'clutch-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Clutch Fluid — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

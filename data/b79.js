@@ -233,7 +233,7 @@ rows: [
 companion: 'Set of 6. The plug TYPE is <b>verified for 2026</b>: <b>NGK DILZKR7B11G</b> is printed for the 2026 Ridgeline in Honda dealer service material reproducing the 2026 Owner\'s Manual (read first-hand this run). The Honda-box number <b>12290-R9P-A01</b> and the factory gap <b>0.044 in</b> are <b>carried</b> from this catalog\'s live 2017-2025 Ridgeline entries (DENSO cross-reference / owner\'s manuals there) and labelled carried for 2026. Maintenance Minder sub item 4, with the timing belt. <b>Trap:</b> 12290-R70-A01 / NGK ILZKR7B11 (7751) is the 2006-2014 first-generation plug — it does not fit. Counterfeit caution on iridium plugs — buy traceable. Grey rows.'
 }
 ], [18449,18528]);
-RPF_REGISTER("g|1745", [
+RPF_REGISTER("g|1744", [
 {
 partId: 'rear-brake-rotors', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Infiniti QX80 — HELD (No Number Verified for 2026)',
@@ -355,7 +355,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or minimum-thickness figure naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> regenerative braking does much of the rear braking work on this EV, so rear rotors corrode as often as they wear — inspect before selling — and the rear axle carries the electric parking brake (the live 2023-2026 rear-brake-pads entry records the service-mode rule before the rear pistons are pushed back). <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source — a 2026 or Subaru Solterra rear rotor is <b>NEEDS CONFIRMATION</b> for this car, never assumed. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20968,22045,22096,22129,22171,22208,22408,22494,22534,22676,22716,25717]);
-RPF_REGISTER("g|1758", [
+RPF_REGISTER("g|1757", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'ES', engine: 'ES 350h Hybrid', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Lexus ES 350h — Number HELD',
@@ -377,7 +377,7 @@ rows: [
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no oil filter part number</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. The Toyota cartridge/spin-on numbers carried in this catalog for the sibling NX 350h and RX 350h hybrids are <b>not extended to the UX 300h</b> here, however likely they look — the M20A-FXS installation has not been verified against a primary catalog. Confirm by VIN before ordering. Grey rows.'
 }
 ], [21733,23738]);
-RPF_REGISTER("g|1927", [
+RPF_REGISTER("g|1926", [
 {
 partId: 'blower-motor', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Blower Motor — 2010–2015 Toyota Prius (Number HELD)',
@@ -519,7 +519,7 @@ rows: [
 companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a motor is condemned only after power, ground, resistor/control and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25448,25894,26245,26479,26556,26896,27113,27286,27551,27717,27929,28187,28390,28547]);
-RPF_REGISTER("g|2034", [
+RPF_REGISTER("g|2033", [
 {
 partId: 'fuel-pump-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fuel Pump Flange Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -651,7 +651,7 @@ rows: [
 companion: '<b>Held honestly:</b> a fuel pump flange seal form was not verified in this build - the seal is matched to the one removed when the module is serviced. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26010,26168,26414,26602,26812,27044,27261,27470,27693,27904,28129,28330,28520]);
-RPF_REGISTER("g|2115", [
+RPF_REGISTER("g|2114", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

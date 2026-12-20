@@ -533,7 +533,7 @@ rows: [
 companion: 'Service <b>verified for 2026, number held</b>: the 2026 manual\'s Owner Checks (p.290) order <b>Air Conditioning Desiccant replacement every seven years</b> — the system requires it for longevity and efficient operation, and the book calls the service complex (dealer). The headlamp-fogging desiccant mentioned elsewhere in the book is a DIFFERENT part — do not merge them. No desiccant number was printed in a 2026 source read this run. Grey rows are placeholders only.'
 }
 ], [20555,20572,20640]);
-RPF_REGISTER("g|1801", [
+RPF_REGISTER("g|1800", [
 {
 partId: 'blower-motor', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Blower Motor — 2026 Genesis GV70 (Number HELD)',
@@ -555,7 +555,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
 ], [22385,22432]);
-RPF_REGISTER("g|1949", [
+RPF_REGISTER("g|1948", [
 {
 partId: 'camshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Camshaft Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -785,9 +785,29 @@ rows: [
 { brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the second catalog view of the camshaft position sensor; see also the camshaft-position-sensor entry for this car, and never buy both views for the same job. A sensor fault is proven by signal and circuit testing before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Camshaft Position Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted; their numbers by bank were not verified in this build - a sensor fault is proven by scope/scan and circuit testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Camshaft Position Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; camshaft position sensors ARE fitted and their numbers by bank were not verified in this build - see also the camshaft-position-sensor entry for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25861,26046,26306,26488,26604,26700,26717,26917,26934,27134,27151,27351,27368,27568,27585,27781,27799,27996,28086,28206,28266,28412,28429]);
-RPF_REGISTER("g|1950", [
+], [25861,26046,26306,26488,26604,26700,26717,26917,26934,27134,27151,27351,27368,27568,27585,27781,27799,27996,28086,28206,28266,28412,28429,28615,28632]);
+RPF_REGISTER("g|1949", [
 {
 partId: 'crankshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crankshaft Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1007,9 +1027,29 @@ rows: [
 { brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the second catalog view of the crankshaft position sensor; see also the crankshaft-position-sensor entry for this car, and never buy both views for the same job. A sensor fault is proven by signal and circuit testing before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Crankshaft Position Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/scan and circuit testing first; this is a documented common crank/no-start cause family-wide, so it is tested early, not guessed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Crankshaft Position Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; a crankshaft position sensor IS fitted and its number was not verified in this build - see also the crankshaft-position-sensor entry for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25862,26047,26489,26603,26701,26716,26918,26933,27135,27150,27352,27367,27569,27584,27782,27798,27997,28087,28207,28265,28413,28428]);
-RPF_REGISTER("g|2050", [
+], [25862,26047,26489,26603,26701,26716,26918,26933,27135,27150,27352,27367,27569,27584,27782,27798,27997,28087,28207,28265,28413,28428,28616,28631]);
+RPF_REGISTER("g|2049", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Blend Door Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1141,7 +1181,7 @@ rows: [
 companion: '<b>Held honestly:</b> blend door actuators ARE fitted; their numbers by position were not verified in this build - the position is matched to the actuator removed before ordering, and an actuator fault is proven by scan and movement testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26032,26247,26481,26558,26898,27115,27288,27553,27719,27931,28189,28392,28549]);
-RPF_REGISTER("g|2071", [
+RPF_REGISTER("g|2070", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1253,7 +1293,7 @@ rows: [
 companion: '<b>Held honestly:</b> an alternator IS fitted; its number was not verified in this build - a charging fault is proven by output and voltage-drop testing and by ruling out the battery, cables and belt before the alternator is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560]);
-RPF_REGISTER("g|2126", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

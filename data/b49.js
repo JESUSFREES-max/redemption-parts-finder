@@ -896,7 +896,7 @@ rows: [
 companion: 'Bulb chart <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Exterior Bulb Specification Chart, printed pp.480-481), pickup lines: <b>front side marker W5W low series (LED mid/high); reverse WT21W low series; license 168 low series (LED high); pickup rear brake/tail/side-marker 3157K and rear turn 3175K low/mid series (high series all-LED); cargo lamp 912 or LED; clearance and identification lamps LED</b>. Chassis-cab combined lines in the shared book are not applied to this pickup. <b>LED lamps are not serviceable items</b> per the book. Assembly numbers HELD. Grey rows.'
 }
 ], [19697,19739,19907]);
-RPF_REGISTER("g|1986", [
+RPF_REGISTER("g|1985", [
 {
 partId: 'rear-shock-absorber', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Shock Absorber — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1028,7 +1028,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - the form is matched to the unit removed before ordering, and shocks are replaced in axle pairs. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25919,26139,26328,26592,26783,27027,27244,27453,27660,27873,28101,28303,28503]);
-RPF_REGISTER("g|2095", [
+RPF_REGISTER("g|2094", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {
 partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

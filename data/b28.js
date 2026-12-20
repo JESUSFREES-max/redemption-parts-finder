@@ -1152,7 +1152,7 @@ rows: [
 companion: 'P.780 3,471 cm3 V6 displacement and plugs; p.691 sub item 4 timing belt and water pump inspection, with footnote <b>60,000 miles in very high/low temperatures or towing</b>. The book prints no gasket material, head-bolt reuse rule or set contents — a complete set vs base set plus missing seals is priced only after Honda contents are confirmed, never two overlapping sets. Grey rows.'
 }
 ], [13535,13781]);
-RPF_REGISTER("g|1911", [
+RPF_REGISTER("g|1910", [
 {
 partId: 'engine-air-filter', make: 'Buick', model: 'Envision', y0: 2024, y1: 2024,
 title: 'Engine Air Filter — 2024 Buick Envision (Number HELD For 2024, Order By VIN, See Companion)',
@@ -1174,7 +1174,7 @@ rows: [
 companion: 'HELD honestly for 2024 on the number and on the interval: no Audi primary source read first-hand this run prints an air element number or a 2024 interval for the 8Y car, so neither is headlined — the same hold the live 2026 A3 layer carries for this partId. <b>SECONDARY (labelled, not 2024 verification):</b> a dealer-compiled reproduction of the MY2024 Audi schedule prints the air filter at 60,000 miles for all models except the RS 6 / RS 7 — the same interval the live 2022 layer verified from the MY2022 schedule — recorded here as a lead only, not as a verified 2024 fact. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies panel element <b>5Q0129620B</b> for the 8V cars — a different airbox generation; do not assume it fits the 8Y car. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24515,24826]);
-RPF_REGISTER("g|1915", [
+RPF_REGISTER("g|1914", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2022, y1: 2022,
 title: 'Engine Air Filter — 2022 Mercedes-Benz S-Class (Number HELD For 2022, By Engine/VIN — See Companion)',
@@ -1196,7 +1196,7 @@ rows: [
 companion: 'HELD honestly for 2022: no primary source read first-hand this run prints an air element number for either 2022 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2022; how many elements a 2022 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24595,24796]);
-RPF_REGISTER("g|2015", [
+RPF_REGISTER("g|2014", [
 {
 partId: 'turbo-coolant-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Coolant Banjo Washer (14 mm) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

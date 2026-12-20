@@ -558,7 +558,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fuel (p.267) recommends <b>regular unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 87 or greater</b>, TOP TIER Approved Gasoline highly recommended (ACDelco Fuel System Cleaner at every oil change or 7,500 miles where TOP TIER is unavailable). <b>Only a truck with a yellow sticker on the fuel door may use E85/FlexFuel</b> (p.268); all other trucks are capped at 15 percent ethanol, and E85 is unsuitable below -18 degrees C. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19601,19769]);
-RPF_REGISTER("g|1830", [
+RPF_REGISTER("g|1829", [
 {
 partId: 'tpms-sensor', make: 'Subaru', model: 'BRZ', y0: 2026, y1: 2026,
 title: 'TPMS Sensor — 2026 Subaru BRZ (System Verified for 2026 With Individual Pressure Display; Sensor Number HELD)',
@@ -580,7 +580,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no 2026 sensor number is printed — held at the 2025 scope in this catalog as well, where the system is a direct Tire Pressure Monitor. Confirm the sensor by VIN before selling one, and reset / relearn the system after a sensor or rotation service per the car\'s manual. A persistent warning with correct placard pressures is a system diagnosis first. Grey rows are placeholders only.'
 }
 ], [22791,22906]);
-RPF_REGISTER("g|1878", [
+RPF_REGISTER("g|1877", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Aviator', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Lincoln Aviator (Number HELD For 2026 — Set Of 6, Order By VIN)',
@@ -612,7 +612,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; this is a V6, and a single plug is never the job). The earlier-year pairing is named here only as do-not-carry context: <b>18852-09070 (NGK stock 97976, dealer-only)</b> is verified in this catalog for the G70 3.3T at 2019-2022 ONLY — the live entry itself holds 2023-2024, so it is not asserted for 2026 either. The live entry also records the Genesis schedule interval of <b>42,000 miles</b> for the turbo cars, carried here as schedule context, not 2026 verification. <b>Warnings:</b> do not substitute the 2.0T or 2.5T plugs. Order by VIN and match the number on a plug removed from the car; buy genuine — counterfeit risk is judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
 }
 ], [23395,24317,24326]);
-RPF_REGISTER("g|2007", [
+RPF_REGISTER("g|2006", [
 {
 partId: 'diverter-valve', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Diverter Valve (Turbo Bypass) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -634,7 +634,7 @@ rows: [
 companion: '<b>Held honestly:</b> a turbo bypass/diverter arrangement IS fitted; its number/form was not verified in this build - its form is confirmed on the part removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25982,28422]);
-RPF_REGISTER("g|2042", [
+RPF_REGISTER("g|2041", [
 {
 partId: 'washer-reservoir', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Washer Reservoir — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -756,7 +756,7 @@ rows: [
 companion: '<b>Held honestly:</b> a washer reservoir IS fitted; its number was not verified in this build - a reservoir is replaced on proven leakage or cracking, proven first, and its form is matched to the one removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26021,26209,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531]);
-RPF_REGISTER("g|2054", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'tire-mobility-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tire Mobility Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -858,7 +858,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether this car carries a tire mobility kit (sealant and inflator in place of a spare) was not verified in this build - the kit fitment is confirmed on the car before ordering; see also the spare tire entries for this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607]);
-RPF_REGISTER("g|2110", [
+RPF_REGISTER("g|2109", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Cables - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

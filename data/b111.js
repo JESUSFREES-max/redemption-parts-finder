@@ -516,7 +516,7 @@ rows: [
 companion: 'Verified for 2024 — the honest answer to a steering-fluid lookup on this car, following this catalog\'s treatment of electric-steering cars and the live 2026 X7 layer: the G07 X7 steers <b>electrically</b>, so there is <b>no hydraulic steering fluid to check, top up or buy, no hydraulic pump and no reservoir</b>. Consistent with that, the <b>2024 book\'s operating-fluids record (fuel p.371-372, engine oil p.375, coolant LC-18 — read first-hand by Batch 1258)</b> names no steering fluid for this car, and no 2024 primary source read this run lists one. Heavy steering or a steering warning is an <b>electrical diagnosis, not a fluid top-up</b>. Grey rows are placeholders only — this entry exists so the answer is on the record.'
 }
 ], [15561,15904,15975,16050,16168,21619,22665,22693,22744,22837,22916,25120]);
-RPF_REGISTER("g|1724", [
+RPF_REGISTER("g|1723", [
 {
 partId: 'idler-pulley', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Idler Pulley — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -548,7 +548,7 @@ rows: [
 companion: '<b>Held honestly:</b> no idler pulley part number, and no pulley position count, for the L84/L87 was verified from a primary GM source naming the 2025 Yukon in this run, so neither is printed. Confirm by VIN and match the pulley removed. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, p.412), read first-hand this run, prints the <b>Engine Drive Belt Routing as one diagram headed \'5.3L and 6.2L Engines\'</b> — the routing the idler(s) sit in is a combined-V8 fact in the 2025 book itself (the belt itself is the live drive-belt entry, which records that one shared diagram does not prove one shared belt number — the same discipline applies to the pulleys in that routing). <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same pulley number on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [20743,20833,25634]);
-RPF_REGISTER("g|1760", [
+RPF_REGISTER("g|1759", [
 {
 partId: 'radiator-cap', make: 'Nissan', model: 'Murano', y0: 2026, y1: 2026,
 title: 'Radiator / Coolant Reservoir Cap — 2026 Nissan Murano (Pressure Type, Genuine Only — Number HELD) (CARRIED — Verified for 2025, Same Generation)',
@@ -580,7 +580,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2026 book verifies the coolant (OAT to MS.90032, p.310) but prints no cap number or pressure rating, so both stay HELD rather than borrowed from an older Pacifica book or another Pentastar vehicle. Never open a cap hot. Grey rows are placeholders only.'
 }
 ], [21875,22010,22188]);
-RPF_REGISTER("g|1838", [
+RPF_REGISTER("g|1837", [
 {
 partId: 'key-fob', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Remote Key — 2026 Chevrolet Blazer (2026 Number HELD)',
@@ -612,7 +612,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 remote key or transmitter number, so none is printed. A replacement remote is a programming / provisioning job, not just a part sale — confirm by VIN and budget the procedure. (The fob BATTERY is its own entry in this batch, held for 2026 with the 2025 CR2032 figure pointed at, not stretched.) Grey rows are placeholders only.'
 }
 ], [22832,22859,22915]);
-RPF_REGISTER("g|2011", [
+RPF_REGISTER("g|2010", [
 {
 partId: 'dipstick-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Dipstick Tube O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -732,5 +732,15 @@ rows: [
 { brand: 'Lexus', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted; its size/number was not verified in this build - the O-ring size is measured on the one removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Dipstick Tube O-Ring - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a dipstick tube O-ring size was not verified in this build - the O-ring is sized from the one removed before buying. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25986,26359,26611,26745,26942,27159,27376,27593,27807,28019,28274,28437]);
+], [25986,26359,26611,26745,26942,27159,27376,27593,27807,28019,28274,28437,28640]);

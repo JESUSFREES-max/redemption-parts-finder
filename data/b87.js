@@ -390,7 +390,7 @@ rows: [
 companion: 'Fuel <b>verified for 2026</b>: the 2026 manual\'s Recommended Fuel (1.3L L3 Engine) section (pp.202-203) states <b>regular unleaded ASTM D4814, 87 or greater</b> and, in the same section, <b>do not use any fuel labeled E85 or FlexFuel and do not use gasoline with ethanol levels greater than 15% by volume</b>. The 1.2L\'s yellow-cap E85 rule does NOT transfer to this engine. TOP TIER recommended; without it, ACDelco Fuel System Treatment Plus – Gasoline at every oil change or 9,000 mi (p.203). Below-87 octane, methanol, methylal, ferrocene, aniline and MMT fuels are prohibited. Tank 13.2 gal (fuel-tank entry). Grey rows are placeholders only.'
 }
 ], [20532,20616]);
-RPF_REGISTER("g|1806", [
+RPF_REGISTER("g|1805", [
 {
 partId: 'cooling-fan', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Cooling Fan — 2026 Chevrolet Equinox EV',
@@ -412,7 +412,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a cooling-fan number for the 2026 N car. The N thermal package (N Battery conditioning, upgraded coolant heater — Hyundai North America, read this run) is reworked hardware; fan numbers HELD by VIN, never borrowed from the standard car or the Ioniq 5 N. Grey rows are placeholders only.'
 }
 ], [22434,22472]);
-RPF_REGISTER("g|1924", [
+RPF_REGISTER("g|1923", [
 {
 partId: 'ac-condenser', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'A/C Condenser — 2025 Toyota Camry Hybrid (Number HELD, Confirm By VIN)',
@@ -434,7 +434,7 @@ rows: [
 companion: 'Held honestly — first A/C condenser coverage for the Highlander Hybrid in this catalog (the partId is live for Highlander only in the 2025 Gas layer): <b>no Toyota primary source read this run pins a condenser number to the 2025 Hybrid</b>, and the Gas layer holds its own number the same way, so none is printed rather than borrowed across powertrains. Condenser fitment follows the car’s A/C system and front-end build — confirm by VIN and match the condenser removed, including its receiver/drier arrangement. Grey rows are placeholders only.'
 }
 ], [25238,25249]);
-RPF_REGISTER("g|1983", [
+RPF_REGISTER("g|1982", [
 {
 partId: 'oil-drain-plug', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Drain Plug — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -456,7 +456,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil drain plug IS fitted in the oil pan, but no Hyundai source read in this build states its part number or its thread/size — the drain-plug torque figures found in this build were for the automatic transaxle or from secondary sources, not the engine oil pan plug in a primary Hyundai source — so no thread, size, or number is printed rather than guessed from retailer listings. Measure the fitted plug / confirm by VIN in the Hyundai catalog before ordering, and renew the plug washer/gasket at every oil change. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25915,26092]);
-RPF_REGISTER("g|2090", [
+RPF_REGISTER("g|2089", [
 {
 partId: 'mass-air-flow-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Mass Air Flow Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',

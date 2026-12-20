@@ -748,7 +748,7 @@ rows: [
 companion: 'Deferral and intervals <b>verified for 2026</b>: Recommended Fluids (p.293) say <b>Rear Axle (All-Wheel Drive) — see your dealer</b>, with no viscosity, spec or capacity printed, so no gear oil is claimed from habit; the schedule prints the service points — <b>150,000 mi Normal (p.289), 75,000 mi Severe (p.290)</b> — and the no-direct-power-wash warning for the output seals. Additive/locker needs by VIN are <b>NEEDS CONFIRMATION</b> before anything is drained. AWD means the 1.3L 9-speed car; FWD CVT cars have no rear axle fluid. Grey rows are placeholders only.'
 }
 ], [20539,20624]);
-RPF_REGISTER("g|1775", [
+RPF_REGISTER("g|1774", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'ABS Wheel Speed Sensors — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — No Toyota Catalog Line Verified)',
@@ -820,7 +820,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a wheel-speed-sensor number. Sensors split by corner and are HELD by VIN; the Genesis US window sticker read this run verifies only the driver-assist context these sensors feed (Forward Collision-Avoidance Assist, Blind-Spot Collision Avoidance-Assist, Parking Distance Warning). Grey rows are placeholders only.'
 }
 ], [22026,22059,22100,22135,22183,22323,22372]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2038", [
 {
 partId: 'transmission-fluid-manual', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Manual Transmission Fluid — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

@@ -689,7 +689,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.30: <b>windshield wiper/washer system freeze protection and filling fluid checked</b> at every 20,000-mile Standard service; the 2026 guide again lists heated washer nozzles. Reservoir capacity and any VW fluid number unprinted: <b>HELD</b>. Use proper washer fluid rated for your winter temperatures, never plain water in freezing weather. Grey rows.'
 }
 ], [12944,14282,21903]);
-RPF_REGISTER("g|1797", [
+RPF_REGISTER("g|1796", [
 {
 partId: 'wiper-motor', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Wiper Motor — 2026 Toyota Crown Signia (2.5L Hybrid)',
@@ -711,7 +711,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a wiper-motor number for the 2026 car. The 2026 owner book\'s fuse list (read this run) shows a dedicated <b>Rear Wiper</b> circuit, confirming front and rear motors are separate service questions, each HELD by VIN and position. A gas-Equinox motor never applies. Grey rows are placeholders only.'
 }
 ], [22308,22427]);
-RPF_REGISTER("g|1810", [
+RPF_REGISTER("g|1809", [
 {
 partId: 'brake-hose', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Hoses — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -753,7 +753,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake hoses part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> hose length and fittings split by position and corner; confirm by position and VIN and match the hose removed — never substitute a hose by approximate length. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22497,22537,22577,25663]);
-RPF_REGISTER("g|1860", [
+RPF_REGISTER("g|1859", [
 {
 partId: 'tire', make: 'BMW', model: '5 Series', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Tires — 2026 BMW 530i (2026 Sizes And Pressures HELD — See Companion)',
@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints 2026 U11 tire sizes or pressures, so none is headlined and none is carried — the live F48 layer carries no tire entry to carry from, and no X2/X3 size is borrowed. The governing source for YOUR car is the <b>tire pressure label on the driver\'s door pillar</b>: read the size and pressures there before ordering or inflating, and check whether the fitment is staggered before ordering four identical tires. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [23019,23020,23021,23176]);
-RPF_REGISTER("g|1880", [
+RPF_REGISTER("g|1879", [
 {
 partId: 'engine-air-filter', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Mazda MX-5 Miata (Replace Every 37,500 Miles / 3 Years Carried — Mazda Element Number HELD For 2026)',
@@ -917,7 +917,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971129620</b> (revisions A / B) is the one long panel element verified in this catalog for every 971 engine at 2017-2023, with MAHLE LX 6118 / LX 6232 recorded there as the maker crosses for the same element class. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s element (97011022001) is a different, smaller filter and will not fit the 971 airbox; do not assume it fits the 972 either. Porsche\'s schedule in the live layer replaces the element at 80,000 miles / 4 years — carried as schedule context only. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23414,23444,23454,23464,23524,23564,23604,23614,24265,24295,24305,24315]);
-RPF_REGISTER("g|2089", [
+RPF_REGISTER("g|2088", [
 {
 partId: 'ac-compressor-oil', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'A/C Compressor Oil — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1029,7 +1029,7 @@ rows: [
 companion: '<b>Held honestly:</b> an A/C compressor oil type was not verified in this build - the oil type and quantity are read from the service data for this car and the compressor being fitted before buying. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394,28551]);
-RPF_REGISTER("g|2108", [
+RPF_REGISTER("g|2107", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Brake Shoes - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -820,7 +820,7 @@ rows: [
 companion: 'Fitment entry, <b>verified for 2026</b> on size: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the <b>rear disc at 13.6 x 1.0 in (345 x 20.0 mm), vented Duralife</b>. No GM rotor number was verified for 2026, so none is printed. The rear calipers carry the electric parking brake — put them in service mode before piston work. Grey rows are placeholders only.'
 }
 ], [19113,21255]);
-RPF_REGISTER("g|1812", [
+RPF_REGISTER("g|1811", [
 {
 partId: 'rear-shock-absorber', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Ford Mustang Mach-E (Integral link; numbers HELD)',
@@ -862,7 +862,7 @@ rows: [
 companion: 'BMW Group U.S. press release (June 18, 2024, read first-hand this run): the rear axle is a <b>five-link axle in lightweight aluminum/steel construction</b> on both models, with M-specific elastokinematics and electronically controlled Adaptive M dampers on the M50. Damper numbers HELD by model, suspension option and VIN — never sell an M50 electronic damper as a 30 part or the reverse. Job label <b>pair</b> where both sides are replaced. Grey rows.'
 }
 ], [22502,22542,22582,22625]);
-RPF_REGISTER("g|1875", [
+RPF_REGISTER("g|1874", [
 {
 partId: 'oil-filter', make: 'BMW', model: 'X6', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 BMW X6 (Cartridge, By Engine/VIN — Numbers HELD For 2026, Order By VIN)',
@@ -884,7 +884,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cartridge number for any engine in this merged scope, and the V8 / OCTA numbers were HELD in this catalog\'s live 2025 layer too, so no number is headlined here. CARRIED CONTEXT (labelled, not 2026 headlines): the live layer carries the Ingenium cartridges <b>LR073669</b> for the 2.0L P300 (90/110) and <b>LR133455</b> for the 3.0L I6 (P400 AND the six-cylinder 130 P300) — named here only so the carried context is auditable; neither is asserted for 2026, and neither fits a V8 car. The filter CAP LR133514 is a separate service part, not the filter. <b>Trap:</b> the two Ingenium elements do not interchange — a 130 P300 ordered as a 2.0L car gets the wrong cartridge. Order by VIN and match the number on the element removed. Grey rows are placeholders only.'
 }
 ], [23348,23368]);
-RPF_REGISTER("g|1979", [
+RPF_REGISTER("g|1978", [
 {
 partId: 'intake-manifold-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Intake Manifold Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1014,9 +1014,19 @@ rows: [
 { brand: 'Lexus', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> intake manifold gaskets ARE fitted; their numbers were not verified in this build - gaskets are replaced when the manifold is removed or on proven leakage. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Intake Manifold Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> intake manifold gaskets ARE fitted (upper and lower); their number was not verified in this build - the set form is matched to the manifold removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213,28420]);
-RPF_REGISTER("g|2045", [
+], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213,28420,28623]);
+RPF_REGISTER("g|2044", [
 {
 partId: 'wiper-blades-front', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Wiper Blades — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1138,7 +1148,7 @@ rows: [
 companion: '<b>Held honestly:</b> front wiper blade sizes for this car were not verified in this build - blade lengths are measured off the blades removed before buying, driver and passenger sides may differ; see also the wiper blades entry for this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26025,26078,26686,26878,27095,27317,27527,27763,27962,28168,28371,28587]);
-RPF_REGISTER("g|2116", [
+RPF_REGISTER("g|2115", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

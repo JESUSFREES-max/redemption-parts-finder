@@ -675,7 +675,7 @@ rows: [
 companion: '<b>Routing verified for 2026, numbers held:</b> the genuine 2026 Duramax supplement\'s Engine Drive Belt Routing page (p.65) prints <b>single-generator and dual-generator routings plus a separate Fan Drive Belt Routing</b> — this diesel runs TWO belts, and which engine belt a truck takes depends on its generator fitment. No belt part number is printed in the supplement or the owner\'s manual, so none is headlined. Match generator count and belt length off YOUR truck and confirm by VIN. Grey rows.'
 }
 ], [19655,19828]);
-RPF_REGISTER("g|1747", [
+RPF_REGISTER("g|1746", [
 {
 partId: 'front-brake-rotors', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Kia EV9 (14.2 in Vented Disc — Rotor Number HELD)',
@@ -717,7 +717,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (spec data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>4-wheel antilock, 4-wheel disc brakes with DURALIFE rotors</b> for this truck. <b>Carried, labelled:</b> the live 2026 layer prints no rotor diameter, thickness or number either — it warns that improperly torqued wheel nuts can lead to brake pulsation and rotor damage and sets wheel nut torque at <b>140 lb ft (190 Nm)</b> — and the live 2025 layer\'s front-brake-pads entry records pads replaced as complete axle sets under a Brake Pad Life system; both carried as context only, never as a 2025 rotor source. Rotor fitment splits by SRW vs DRW and front axle rating; confirm by VIN, and never borrow a Silverado 3500HD rotor figure for this GMC. Grey rows are placeholders only.'
 }
 ], [21045,21217,25778,25797]);
-RPF_REGISTER("g|1975", [
+RPF_REGISTER("g|1974", [
 {
 partId: 'transmission-mount', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Mount — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

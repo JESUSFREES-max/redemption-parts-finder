@@ -282,7 +282,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual prints <b>6.2L V8 cooling system 15.1 US qt (14.3 L)</b> of <b>DEX-COOL 50/50</b> — the 6.2L holds about half a quart LESS than the 5.3L, a split that is easy to get backwards, so check which engine your XL carries before filling. Grey rows are placeholders only.'
 }
 ], [19129,21241]);
-RPF_REGISTER("g|1804", [
+RPF_REGISTER("g|1803", [
 {
 partId: 'steering-rack', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Steering Rack — 2026 Genesis GV70 (Number HELD)',
@@ -304,7 +304,7 @@ rows: [
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
 ], [22390,22456]);
-RPF_REGISTER("g|1989", [
+RPF_REGISTER("g|1988", [
 {
 partId: 'door-lock-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Door Lock Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -426,7 +426,7 @@ rows: [
 companion: '<b>Held honestly:</b> door lock actuators ARE fitted; their numbers by door were not verified in this build - the door is matched to the actuator removed before ordering, and an actuator fault is proven by command and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109,28564]);
-RPF_REGISTER("g|1994", [
+RPF_REGISTER("g|1993", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Headlight Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -548,7 +548,7 @@ rows: [
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side and by lamp option were not verified in this build - the side and option are matched to the assembly removed before ordering, and an assembly is replaced on proven damage or internal failure first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160,28580]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2027", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Hose O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -660,7 +660,7 @@ rows: [
 companion: '<b>Held honestly:</b> a radiator hose O-ring size was not verified in this build - where a hose joint uses a ring, it is sized from the old ring at that joint before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2034", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Differential Fluid — LSD — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

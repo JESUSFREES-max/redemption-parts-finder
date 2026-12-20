@@ -309,7 +309,7 @@ rows: [
 companion: 'Spec <b>verified for 2026</b>: same 2026 book — <b>DEX-COOL 50/50 only</b> (p.293) and the <b>1.3L system at 7.8 qt (7.4 L)</b> (p.296), a full quart-plus more than the 1.2L — do not copy the other engine\'s capacity onto a fill order. Drain/fill at <b>150,000 mi or six years</b>. GMW3420 wording is <b>CARRIED</b> from this catalog\'s 2020-2025 GX verification on the basis stated in the 1.2L entry. Surge-tank cap, thermostat and pump numbers are held in their own entries. Grey rows.'
 }
 ], [20530,20614]);
-RPF_REGISTER("g|1750", [
+RPF_REGISTER("g|1749", [
 {
 partId: 'cv-axle', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Shafts / CV Axles — 2026 Kia EV9 (RWD Rear / AWD Front + Rear) — HELD',
@@ -351,7 +351,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Tesla catalog line pinning a drive shaft / half-shaft number to the Model Y was verified in any year, and none for 2025 this run — the same hold the live 2026 layer carries. Layout, verified by the EPA 2025 record in the engine-specs entry: the Long Range RWD car drives the REAR wheels only (single 221 kW ACPM motor); Dual Motor cars add front shafts — a front CV axle order for an RWD car is a part for hardware the car does not have. Shafts mate to the drive units (KAF1 fluid — see the gearbox-fluid entry, verified for 2025 in batch 1257). Confirm by VIN, drivetrain and side. Grey rows are placeholders only.'
 }
 ], [21051,21186,21227,25065]);
-RPF_REGISTER("g|1773", [
+RPF_REGISTER("g|1772", [
 {
 partId: 'tie-rod-end', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Tie Rod Ends — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — EPS Rack, Free Play Verified)',
@@ -453,7 +453,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tie rod end part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> ends are bought by side and VIN, with an alignment budgeted after replacement; the 2025 Owner Manual specifications, read first-hand this run, give the steering check this part is judged against — <b>free play less than 1.2 in. (30 mm)</b> — and excess play is diagnosed across the end, the inner joint and the rack before any one part is sold. <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source — never borrow a Solterra end on platform similarity. Grey rows are placeholders only.'
 }
 ], [22024,22057,22107,22181,22215,22254,22298,22331,22476,25726]);
-RPF_REGISTER("g|1816", [
+RPF_REGISTER("g|1815", [
 {
 partId: 'lug-nuts', make: 'Genesis', model: 'Electrified GV70', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wheel Bolts — 2026 Genesis Electrified GV70 (Bolts, not nuts; 2026 torque HELD)',
@@ -485,7 +485,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 wheel bolt torque, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2020 A3 layer verifies <b>120 Nm (90 ft lbs)</b> for the 8V car — do not assume it carries to 2026; confirm the torque for the actual car. These are bolts, not lug nuts, despite the partId name. Tighten crosswise and re-check with a torque wrench. Grey rows are placeholders only.'
 }
 ], [22520,22854,23191]);
-RPF_REGISTER("g|1980", [
+RPF_REGISTER("g|1979", [
 {
 partId: 'crankshaft-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crankshaft Seal (Front) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -507,7 +507,7 @@ rows: [
 companion: '<b>Held honestly:</b> the front crankshaft seal IS fitted — the MD service manual\'s Timing System procedure installs it as its own step, "Using the SST (09455-21200), reassemble the timing chain cover oil seal" — the seal pressed into the timing chain cover, around the front of the crankshaft behind the crankshaft pulley. That procedure prints the special-tool number but no seal part number, and no Hyundai catalog number was verified for the 2013 sedan 1.8L in this build. This entry is the front (timing-cover) crankshaft seal; the rear seal is covered separately under rear-main-seal in this same batch. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) emission-control section, the 2013 Elantra (MD) Hyundai service manual — Evaporative Emission Control System schematic diagrams, Fuel System specifications, Timing System and Cylinder Block repair procedures — and Hyundai TSB 13-FL-002 coverage cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25912,26087]);
-RPF_REGISTER("g|2030", [
+RPF_REGISTER("g|2029", [
 {
 partId: 'maf-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Mass Air Flow (MAF) Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -619,7 +619,7 @@ rows: [
 companion: '<b>Held honestly:</b> a MAF sensor IS fitted; its number was not verified in this build - a sensor is condemned on proven signal testing against a known-good reading first, and the intake tract is checked for leaks before the sensor is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26006,26595,26805,27037,27254,27463,27686,27897,28122,28323,28513]);
-RPF_REGISTER("g|2072", [
+RPF_REGISTER("g|2071", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

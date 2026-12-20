@@ -518,7 +518,7 @@ rows: [
 companion: '<b>Carried context, stated plainly:</b> this catalog\'s live Civic entries document this generation\'s TPMS as an <b>indirect</b> system (wheel-speed based — no in-wheel pressure sensors to buy), carried for 2026 and labelled carried; the 2026 manual material read this run confirms TPMS is standard equipment but does not re-state the sensing method, so <b>confirm on YOUR car</b>: if a tire shop finds no sensor in the wheel, there is none to replace, and the system is recalibrated after rotations and pressure changes per the manual. No sensor part number is printed. Grey rows are placeholders only.'
 }
 ], [17814,17970]);
-RPF_REGISTER("g|1829", [
+RPF_REGISTER("g|1828", [
 {
 partId: 'serpentine-belt', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
 title: 'Serpentine / Auxiliary Belt — 2026 Volvo XC40 B4 / B5 — HELD (No 2026 Belt Data Primary-Verified)',

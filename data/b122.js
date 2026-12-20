@@ -639,7 +639,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s diesel fluids table</b> (p.350: same Mopar OAT 10 Year/150,000 Mile recommendation) and capacities (p.354): <b>Cooling System — 6.7L Engine: 22 qt (21 L)</b>. The OAT mixing cautions printed with the diesel table (p.351) match the gas book: a non-OAT emergency fill means drain, flush and refill with OAT conforming to MS.90032. Grey rows.'
 }
 ], [19523,19565]);
-RPF_REGISTER("g|1732", [
+RPF_REGISTER("g|1731", [
 {
 partId: 'idler-pulley', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Idler Pulley — 2026 Toyota Sequoia — HELD (No Number Verified for 2026)',
@@ -671,7 +671,7 @@ rows: [
 companion: '<b>Held honestly:</b> no idler pulley number or count for the 2026 Atlas was verified in a primary source this run. Confirm the pulley layout on the car and order by VIN. Grey rows are placeholders only.'
 }
 ], [20864,20904,20992]);
-RPF_REGISTER("g|1965", [
+RPF_REGISTER("g|1964", [
 {
 partId: 'brake-caliper', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Brake Caliper — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

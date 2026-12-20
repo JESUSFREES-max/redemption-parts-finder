@@ -1165,7 +1165,7 @@ rows: [
 companion: 'Set of 4 — the quantity the job needs. <b>Verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Engine Specifications table (p.402) gives the L3B plug gap as <b>0.65-0.75 mm (0.026-0.030 in), preset — re-gapping is not recommended and can damage the plug</b>, and the schedule (p.394) sets <b>replacement every 60,000 mi</b> for the 2.7L L4 Turbo only, inspecting wires and/or boots. <b>Number HELD, exactly as the live 2025 entry holds it:</b> no GM or ACDelco catalog line naming a plug number for the 2026 car was verified this run. <b>Carried, labelled carried:</b> the live 2019-2024 entry publishes ACDelco 41-106-IP for this engine — carried provenance, not re-verified for 2026, and not headlined. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Confirm by VIN. Grey rows.'
 }
 ], [17346,17482]);
-RPF_REGISTER("g|1755", [
+RPF_REGISTER("g|1754", [
 {
 partId: 'ac-compressor', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'A/C Compressor — 2026 Cadillac Lyriq (HELD — No Compressor Number Verified)',
@@ -1187,7 +1187,7 @@ rows: [
 companion: '<b>Held honestly: no A/C compressor part number was verified for the 2026 RZ in any source read this run, so none is printed.</b> This is an electric (high-voltage-driven) BEV compressor, not a belt-driven gas-car unit — no Lexus gas-model compressor number is borrowed, and the refrigerant itself is a hood-label item on this car (see this layer\'s refrigerant entry, which notes the book\'s flammable-refrigerant symbol). Compressor service is registered-technician work per the hood label. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [21593,21660]);
-RPF_REGISTER("g|1851", [
+RPF_REGISTER("g|1850", [
 {
 partId: 'wiper-blades', make: 'BMW', model: 'X7', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 BMW X7 (2026 Sizes and Numbers HELD)',
@@ -1209,7 +1209,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
 ], [22909,23174]);
-RPF_REGISTER("g|2003", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'battery-terminal-ends', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Battery Terminal Ends — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1341,7 +1341,7 @@ rows: [
 companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their form was not verified in this build - the terminal form is matched to the terminal removed before ordering, and corroded terminals are cleaned and protected with dielectric grease at fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25962,26237,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596]);
-RPF_REGISTER("g|2041", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Chassis Lubrication (Spec) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1453,7 +1453,7 @@ rows: [
 companion: '<b>Held honestly:</b> the chassis lubrication specification for this car was not verified in this build - whether any joint on this car is serviceable with grease, and the grease type, are confirmed on the car before buying; sealed joints take no grease. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528]);
-RPF_REGISTER("g|2098", [
+RPF_REGISTER("g|2097", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',

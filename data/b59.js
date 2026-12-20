@@ -950,7 +950,7 @@ rows: [
 companion: 'Spec entry: the 2025 books cover the windshield washer in the DIY maintenance items but print <b>no reservoir capacity and no fluid specification</b> beyond ordinary windshield washer fluid (with antifreeze protection where winters require it) — so no litre figure is asserted here rather than borrowed from another Lexus. One reservoir serves the windshield only: this coupe has <b>no rear wiper and no rear washer</b>. Fill to the neck. Grey rows.'
 }
 ], [15961,16006]);
-RPF_REGISTER("g|1887", [
+RPF_REGISTER("g|1886", [
 {
 partId: 'transmission-fluid', make: 'MINI', model: 'Countryman', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 MINI Countryman Gas (Automatic AM-S7 Gearbox Verified For 2026 — Fluid HELD, As In The Live 2025 U25 Layer)',
@@ -972,7 +972,7 @@ rows: [
 companion: 'Verified for 2026: the gearbox assignment — EPA FuelEconomy.gov lists every 2026 Cooper Hardtop configuration read this run as <b>Automatic (AM-S7)</b>; there is no manual 2026 car in the EPA list, and the live manual-transmission entry ends at 2022, so no manual entry is built for 2026. HELD honestly: the fluid itself — no 2026 primary source read this run prints a fluid name, number or capacity, and the live Cooper Hardtop layer already HELD the dedicated dual-clutch fluid number for its 2019-on DCT cars. <b>Critical trap carried from the live layer:</b> the F56 Aisin Steptronic ATF 6 bottle (83222355599) in the live automatic entry is for those Aisin cars only and must never be poured into a dual-clutch car on a shared listing — resolve by the transmission code on the car, never by model name. Identify by VIN/unit at a MINI counter. Grey rows are placeholders only.'
 }
 ], [23601,24300]);
-RPF_REGISTER("g|2063", [
+RPF_REGISTER("g|2062", [
 {
 partId: 'pump-union-o-ring', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Pump Union O-Ring — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — pump pipe-union sealing not proven either way)',

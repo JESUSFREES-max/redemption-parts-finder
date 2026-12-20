@@ -552,7 +552,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual Capacities table (p.398) prints <b>short wheelbase 90.8 L / 24.0 gal, long wheelbase 106.0 L / 28.0 gal</b> — this one book covers Escalade and Escalade ESV, and wheelbase decides capacity, so tank, pump, sender and seals are by VIN and HELD. <b>Disclosed:</b> Cadillac Pressroom Arabia prints the ESV tank as 28.3 gal — the Escalade own manual 28.0 gal governs here and the pressroom figure is not scoped. Short/long and L87/LT4 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12622,13294,13659,14302,19402]);
-RPF_REGISTER("g|1962", [
+RPF_REGISTER("g|1961", [
 {
 partId: 'sway-bar-link', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Sway Bar Link — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -684,7 +684,7 @@ rows: [
 companion: '<b>Held honestly:</b> sway bar links ARE fitted; their numbers by axle were not verified in this build - the link form and length are matched to the one removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25880,26133,26392,26512,26777,27021,27238,27447,27654,27867,28095,28297,28497]);
-RPF_REGISTER("g|1970", [
+RPF_REGISTER("g|1969", [
 {
 partId: 'ac-compressor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'A/C Compressor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

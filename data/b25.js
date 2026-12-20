@@ -317,7 +317,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Buick Pressroom\'s 2026 Encore GX specifications (read first-hand this run) rate the <b>ECOTEC 1.2L Turbo I-3 at 137 hp @ 5000 rpm and 162 lb-ft @ 2500 rpm</b> (aluminum block/head, DOHC, direct injection, 75 x 90.5 mm), paired with the <b>CVT on front-wheel drive</b>, and the genuine <b>2026 Owner\'s Manual (GMNA-Localizing-U.S./Canada/Mexico-19039668), Technical Data p.297</b> names this engine <b>1.2L L3 Gas Engine (LBP), VIN code P</b>, plug gap <b>0.6-0.7 mm</b>. Standard engine; the 1.3L is available and standard on Sport Touring/Avenir. <b>Code trap:</b> the 2020-2024 GX 1.2L was LIH, VIN 2, on 5W-30 — LBP/VIN P is the 2025-2026 code and the old guidance must never land on this car. Grey rows.'
 }
 ], [20521,20605]);
-RPF_REGISTER("g|1757", [
+RPF_REGISTER("g|1756", [
 {
 partId: 'rear-brake-pads', make: 'Lexus', model: 'ES', y0: 2026, y1: 2026,
 title: 'Rear Brake Pads — 2026 Lexus ES — Pad Number HELD',
@@ -339,7 +339,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints a 2026 rear pad number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer carries <b>PAB698451 (2019+ form 95B698451H)</b> for the 330 mm steel rear brakes — labelled carried; measure the rear disc before ordering, because larger rear-brake options take a different set (carried warning). Job label <b>axle set</b>. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [21727,23095]);
-RPF_REGISTER("g|1893", [
+RPF_REGISTER("g|1892", [
 {
 partId: 'coolant-antifreeze', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant — 2026 Mercedes-Benz EQE Sedan (MB Spec 320.1, 50–55% — Drive 11.0/12.0 L, HV Battery 13.0 L — CARRIED From The Live 2023–2025 Layer)',
@@ -361,7 +361,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this spec is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual states: only use coolant <b>premixed with the required antifreeze protection</b> and approved for Mercedes-Benz, per the <b>Mercedes-Benz Specifications for Operating Fluids 320.1</b>; antifreeze concentrate proportion <b>minimum 50%</b> (protection to about -35°F / -37°C), <b>maximum 55%</b> (to about -49°F / -45°C). Two circuits, filled separately in that book\'s table: <b>drive system 11.6 US qt (11.0 L) on the 350+, 12.7 US qt (12.0 L) on the 4MATIC models; high-voltage battery 13.7 US qt (13.0 L) on ALL models</b> (the separate AMG EQE 53 table in that book reads the same 12 L drive / 13 L battery). <b>Trim-name flag:</b> those table labels are the PRE-2026 trim names — for 2026 the non-AMG cars are renamed 320+ / 320 4MATIC SUV (see the engine-specs entry), and no 2026 source read this run re-states this table under the new names, so the capacities are carried as the same X294 car\'s figures, not as a 2026 trim-by-trim table. <b>Climate note, carried from the same live-layer manual work:</b> R-1234yf refrigerant only, 1150 ± 10 g on all models, PAG oil 160 ± 10 g — workshop-only, and there is no standalone A/C entry in this layer. <b>Trap:</b> the EQE sedan\'s capacities were never consulted for this entry in the live layer and are not consulted here — every figure is from the EQE SUV\'s own book as carried. Have coolant replaced regularly at a qualified specialist workshop per the manual. Grey rows.'
 }
 ], [24095,24145]);
-RPF_REGISTER("g|2125", [
+RPF_REGISTER("g|2124", [
 {
 partId: 'water-pump-drive-belt', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Water Pump Drive Belt - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

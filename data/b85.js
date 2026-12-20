@@ -977,7 +977,7 @@ rows: [
 companion: 'BMW Canada (bmw.ca) BMW X7 (G07) technical data page, read first-hand this run: <b>gasoline 48 Volt mild-hybrid, 375 hp, 398 lb-ft, 8-speed automatic, all-wheel drive, 6 cylinders, 2,998 cm3 displacement, tank capacity 83 L</b>; length 5,172 mm, wheelbase 3,105 mm. bmwusa.com All BMW Models page, read first-hand this run lists the <b>2026 X7 xDrive40i, 3.0-liter BMW TwinPower Turbo inline 6-cylinder, xDrive, starting MSRP $87,500</b> — the 2026 car and this powertrain are confirmed by BMW itself. Same output tune as the 2025 LCI car in this catalog, but these figures were read on BMW pages this run, not carried. Grey rows, reference entry.'
 }
 ], [15465,15687,16562,22878]);
-RPF_REGISTER("g|1959", [
+RPF_REGISTER("g|1958", [
 {
 partId: 'shock-absorber', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Shock Absorber — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1109,7 +1109,7 @@ rows: [
 companion: '<b>Held honestly:</b> shock absorbers ARE fitted; their numbers by position were not verified in this build - the position and form are matched to the unit removed before ordering, and a unit is condemned only on proven leakage, damage or failed damping. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25877,26127,26388,26583,26771,27015,27232,27441,27648,27861,28089,28291,28491]);
-RPF_REGISTER("g|2061", [
+RPF_REGISTER("g|2060", [
 {
 partId: 'pcv-hose', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Hose — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1229,9 +1229,19 @@ rows: [
 { brand: 'Lexus', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> PCV hoses ARE fitted; their numbers were not verified in this build - hose form and routing are matched to the hose removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'PCV Hose - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> PCV hoses ARE fitted; their numbers were not verified in this build - a hose is matched to the hose removed before ordering and replaced on proven cracking or collapse first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26081,26350,26550,26715,26932,27149,27366,27583,27797,28011,28220,28427]);
-RPF_REGISTER("g|2112", [
+], [26081,26350,26550,26715,26932,27149,27366,27583,27797,28011,28220,28427,28630]);
+RPF_REGISTER("g|2111", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

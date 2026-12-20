@@ -817,7 +817,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement (pp.53-54) explains this second circuit — it <b>maintains the correct working temperature for the diesel fuel and the diesel exhaust fluid (DEF) injector</b> — is filled with the same <b>DEX-COOL 50/50 mixture</b>, and its Capacities table (p.64) prints <b>Low Temperature Cooling Circuit 1.9 L / 2.0 qt</b>. It is a SEPARATE circuit from the 29.0 qt engine system — do not lump the two capacities together. Grey rows.'
 }
 ], [19646,19824]);
-RPF_REGISTER("g|1738", [
+RPF_REGISTER("g|1737", [
 {
 partId: 'cv-axle', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'CV Axles — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -839,7 +839,7 @@ rows: [
 companion: '<b>Held honestly:</b> front CV axles exist only on <b>4WD models</b> — Ford\'s 2026 Order Guide (read first-hand this run) sells the Active in <b>4x2 and 4x4</b>, with 4x4 standard on the upper series; a 4x2 Expedition has no front axles. No axle number was verified for 2026 — confirm by side and VIN and match the axle removed. Grey rows are placeholders only.'
 }
 ], [20883,20922]);
-RPF_REGISTER("g|1896", [
+RPF_REGISTER("g|1895", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Audi SQ7 (4M, 4.0L V8 TFSI — VW 511 00, SAE 0W-40, 9.5 L With Filter — CARRIED From The Live 2025 Entry)',
@@ -871,7 +871,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong; the underhood sticker on the individual car is the final word on the standard. The 2026 car keeps the same 4.0L twin-turbo V8 at the Performance tune (verified for 2026 in the engine-specs entry), but the oil standard and capacity are still carried, not 2026-verified. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
 }
 ], [24123,24133,24163]);
-RPF_REGISTER("g|1967", [
+RPF_REGISTER("g|1966", [
 {
 partId: 'brake-master-cylinder', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Brake Master Cylinder — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

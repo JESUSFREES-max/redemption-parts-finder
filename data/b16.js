@@ -630,7 +630,7 @@ rows: [
 companion: 'Configuration <b>verified for 2026, number and rating held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) prints <b>two different gas drive-belt routings — 6.6L Engine (Single Generator) and 6.6L Engine (Dual Generator)</b> (Engine Drive Belt Routing, pp.373-374), and the 6.6L Duramax supplement (86595977 C, read first-hand this run) prints <b>single-generator, dual-generator and fan drive belt routings for the L5P diesel</b> (p.65). The manuals print <b>no alternator amp rating or part number</b>, so none is claimed — do not import a rating from a dealer listing or a Sierra page. Held by VIN, engine (L8T gas vs L5P diesel) and single/dual fitment. Grey rows.'
 }
 ], [20191,20228]);
-RPF_REGISTER("g|1849", [
+RPF_REGISTER("g|1848", [
 {
 partId: 'wiper-blades-front', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Audi Q3 (2026 Sizes and Numbers HELD)',
@@ -652,7 +652,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints 2026 front blade sizes or numbers, so neither is headlined rather than copied from a retailer fitment chart. Blades are a <b>pair</b> — the two sides are not assumed the same length. Match the blades coming off the car or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22874,23188]);
-RPF_REGISTER("g|1891", [
+RPF_REGISTER("g|1890", [
 {
 partId: 'oil-filter', make: 'Nissan', model: 'Leaf', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Unit Oil Filter — 2026 Nissan Leaf (Filter Existence And Number HELD For 2026)',
@@ -694,7 +694,7 @@ rows: [
 companion: '<b>Held honestly for 2026.</b> This entry plus the transmission-fluid entry are where the gas set\'s engine-oil slot lives in the EV layers (Batch 1094 treatment): there is no engine on this truck and no engine-oil filter exists for it. Whether the 2026 Silverado EV\'s drive units carry a serviceable oil filter at all is not stated in any primary source read this run — no 2026 owner manual was reachable, and the live Silverado EV layer likewise prints no drive-unit filter (its transmission-fluid entry holds \'any filter\' with the capacities) — so neither the part\'s existence as a service item nor any number is asserted here, and no filter is copied from another GM EV or from an aftermarket cross. If a filter is found on the unit at service time, match the number on the part removed. Grey rows are placeholders only.'
 }
 ], [23642,23712,23808,23868]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'throttle-body-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -814,5 +814,15 @@ rows: [
 { brand: 'Lexus', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a throttle body gasket IS fitted; its number was not verified in this build - the gasket is replaced when the throttle body is removed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Throttle Body Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket IS fitted; its number was not verified in this build - the gasket form is matched to the throttle body removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26084,26352,26551,26718,26935,27152,27369,27586,27800,28012,28267,28430]);
+], [26084,26352,26551,26718,26935,27152,27369,27586,27800,28012,28267,28430,28633]);

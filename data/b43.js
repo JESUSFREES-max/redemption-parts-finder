@@ -507,7 +507,7 @@ rows: [
 companion: 'Spec <b>verified for 2026</b>: the 2026 manual\'s Recommended Fluids (p.293) specify a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, and Capacities (p.296) print the <b>1.2L cooling system at 6.7 qt (6.3 L)</b>; the schedule drains and fills at <b>150,000 mi or six years</b> (p.289). The GMW3420 standard named in this catalog\'s live 2020-2025 Encore GX coolant verification is <b>CARRIED</b> on that basis — the 2026 fluids table read this run names DEX-COOL without re-printing the standard number. Never mix green conventional coolant into DEX-COOL. Check level cold, on a level surface. Grey rows.'
 }
 ], [20529,20613]);
-RPF_REGISTER("g|1729", [
+RPF_REGISTER("g|1728", [
 {
 partId: 'ignition-coils', make: 'Acura', model: 'MDX', engine: '3.5L V6', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Acura MDX 3.5L — HELD (No Number Verified for 2026)',
@@ -539,7 +539,7 @@ rows: [
 companion: '<b>Held honestly:</b> no coil number was verified for 2026 in a primary source this run. Verified context only: the manual (p.698) specifies <b>DENSO EC22HPR-D7 iridium-tipped plugs, gap 0.027 in. (0.7 mm), do not adjust the gap</b> (live spark-plugs entry) — the V6 job quantity is a <b>set of 6</b> where coils are replaced as a set. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20801,20802,20868]);
-RPF_REGISTER("g|1866", [
+RPF_REGISTER("g|1865", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLE', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Mercedes-Benz GLE (Number HELD For 2026, See Companion)',
@@ -571,7 +571,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 filter number, so none is headlined and none is carried as a headline. This catalog\'s live 2025 S-Class layer HELD this same scope for both engines: no Mercedes source read there prints a W223 oil filter number. The W222 numbers in this catalog (A2761800009 for the M276 V6 car; A1761800800 for the W222 V8 car) appear here ONLY as a do-not-carry warning — both were verified for W222 installations only and are not carried across the generation change or forward a year on habit. Whether the \'3.0L I6 (M256)\' and \'4.0L V8 (M176)\' share one cartridge on this car is NEEDS CONFIRMATION by VIN. The filter is replaced with the oil at every Service A and B. Match the number on the cartridge removed. Grey rows are placeholders only.'
 }
 ], [23238,23288,23338]);
-RPF_REGISTER("g|1872", [
+RPF_REGISTER("g|1871", [
 {
 partId: 'engine-air-filter', make: 'Cadillac', model: 'CT5', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Cadillac CT5 (Numbers HELD For 2026 — Life System And Housing Split Carried In Companion)',
@@ -603,7 +603,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number for either engine, so none is headlined. CARRIED CONTEXT (labelled, not 2026 headlines): this catalog\'s live 2025 X6 layer carries the LCI B58 element as BMW <b>13715A24FB2</b> (single panel filter) and the S68 car as a PAIR of two different elements, <b>13718091495 (cyl 1-4) + 13718091496 (cyl 5-8)</b> — both standing there on earlier X6-by-name ETK verification; neither is asserted for 2026 here. <b>Traps:</b> the pre-LCI element 13718577171 does NOT fit the LCI airbox; the B58 car\'s single element does not fit the V8, the N63 pair 13718613250/251 does not carry over, and a V8 job needs BOTH bank elements, never one. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [23314,23324,23354]);
-RPF_REGISTER("g|1948", [
+RPF_REGISTER("g|1947", [
 {
 partId: 'valve-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Valve Cover Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -733,9 +733,19 @@ rows: [
 { brand: 'Lexus', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a valve cover gasket IS fitted; its number was not verified in this build - a gasket is replaced on proven leakage, with the cover and fasteners inspected first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Valve Cover Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve cover gaskets ARE fitted (one per bank); their number was not verified in this build - a gasket is replaced on proven leakage, and the sealing surfaces are cleaned before fitting. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25860,26044,26305,26487,26698,26915,27132,27349,27566,27780,27994,28204,28410]);
-RPF_REGISTER("g|2070", [
+], [25860,26044,26305,26487,26698,26915,27132,27349,27566,27780,27994,28204,28410,28613]);
+RPF_REGISTER("g|2069", [
 {
 partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Steering Rack — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

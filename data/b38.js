@@ -931,7 +931,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 SmartKey or transmitter number, so none is printed — the same hold as the 2025 layer. Book-verified key fact for 2026: the battery is a CR 2032 3 V cell (live 2026 key-fob-battery entry, read in the 2026 book this run). A replacement key is a programming/provisioning job, not just a part sale — confirm by VIN and budget the procedure. Grey rows are placeholders only.'
 }
 ], [13449,14464,14699,15012,23065]);
-RPF_REGISTER("g|1854", [
+RPF_REGISTER("g|1853", [
 {
 partId: 'headlight-assembly', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Headlamp Assembly — 2026 Mercedes-Benz E-Class (LED Unit, Each Side By VIN — Number HELD)',
@@ -953,7 +953,7 @@ rows: [
 companion: 'HELD on the number: no primary source read this run prints a 2026 headlamp assembly number, so none is printed. Verified equipment for 2026 in the Owner\'s Manual (OMF6051U, pp.692-693, read first-hand this run): headlights are LED dealer-replacement units — the assembly splits by side and equipment, so confirm by VIN before ordering. This scope is new in the 2026 layer (the live earlier-year layer carried the lighting entry under headlight-bulb only). Grey rows are placeholders only.'
 }
 ], [22994,23157]);
-RPF_REGISTER("g|1912", [
+RPF_REGISTER("g|1911", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2021, y1: 2021,
 title: 'Oil Filter — 2021 Mercedes-Benz S-Class (Number HELD For 2021, Order By VIN — See Companion)',
@@ -975,7 +975,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read this run prints a 2021 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2026 G80 layer carries for this partId (its 2025 layer records \'Filter number HELD\' too). <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24554,24574]);
-RPF_REGISTER("g|2013", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Oil Feed O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -997,7 +997,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo oil feed O-rings ARE fitted (turbo engine); their size/number was not verified in this build - sizes are measured on the rings removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25988,28441]);
-RPF_REGISTER("g|2092", [
+RPF_REGISTER("g|2091", [
 {
 partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Inner Tie Rod - 2016 Honda CR-V 2.4L K24W9 (HELD)',

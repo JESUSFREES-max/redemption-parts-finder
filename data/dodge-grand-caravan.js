@@ -402,5 +402,505 @@ rows: [
 { brand: 'Dodge spec', part: 'H11LL', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '2015 User Guide replacement-bulbs table: headlamp <b>H11LL</b> (long-life H11 family; existing exterior-bulbs entry carries the wider chart). Single designation shown in rows read — confirm lamp equipment/photo before ordering, replace in pairs, do not touch glass. 2020 book also shows H11LL but years between were not all opened, so this entry stays 2015. No verified specific listing — grey rows.'
+},
+{
+partId: 'timing-belt-kit', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Timing Belt Kit - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Timing Belt Kit - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Timing Belt Kit - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Timing Belt Kit - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the 3.6L Pentastar V6 is timing-chain driven - there is no timing belt and no timing belt kit to buy for it. The timing chain entries for this car are the ones that apply. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Timing Chain - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain IS fitted; its number was not verified in this build - a chain is condemned only on proven stretch, guide wear or timing correlation faults proven by diagnosis first, never on mileage alone. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Timing Chain Kit - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain kit form was not verified in this build - the kit contents (chains, guides, tensioners, phasers) are counted against what the job in hand needs before ordering, so no overlapping pieces are bought twice. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Timing Chain Tensioner - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing chain tensioners ARE fitted; their numbers by position were not verified in this build - the position is matched to the tensioner removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Engine Mount - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted; their numbers by position were not verified in this build - the position is matched to the mount removed before ordering, and a mount is condemned on proven collapse, separation or fluid loss first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Valve Cover Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve cover gaskets ARE fitted (one per bank); their number was not verified in this build - a gasket is replaced on proven leakage, and the sealing surfaces are cleaned before fitting. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Engine Valve Springs - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine valve springs ARE fitted; their number was not verified in this build - a spring is condemned only on proven breakage or measured weak pressure first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Camshaft Position Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted; their numbers by bank were not verified in this build - a sensor fault is proven by scope/scan and circuit testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Crankshaft Position Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/scan and circuit testing first; this is a documented common crank/no-start cause family-wide, so it is tested early, not guessed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Coolant Temperature Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant temperature sensor IS fitted; its number was not verified in this build - a sensor fault is proven by live-data plausibility and resistance testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Knock Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> knock sensors ARE fitted; their number was not verified in this build - a sensor fault is proven by scan data and circuit testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Mass Air Flow Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Mass Air Flow Sensor - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Mass Air Flow Sensor - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Mass Air Flow Sensor - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the 3.6L Pentastar uses speed-density fuel control with a manifold absolute pressure (MAP) sensor - there is no mass air flow sensor fitted to this engine, so there is nothing to buy for this part type. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Timing Cover Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing cover gasket/seal set IS fitted; its number was not verified in this build - the cover sealing form for this engine is confirmed on the cover removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Oil Pan Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil pan gasket/seal form was not verified in this build - whether this pan seals with a formed gasket or sealant is confirmed on the pan removed before ordering; see also the oil pan sealant entry for this car. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Head Gasket Set - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket set IS fitted; its number was not verified in this build - head gaskets are bought as the job in hand requires, with the intake, exhaust and valve seals counted before ordering so no overlapping sets are bought. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Intake Manifold Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> intake manifold gaskets ARE fitted (upper and lower); their number was not verified in this build - the set form is matched to the manifold removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Turbocharger - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Turbocharger - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Turbocharger - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Turbocharger - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the 3.6L Pentastar in this van is naturally aspirated - there is no turbocharger fitted, so there is nothing to buy for this part type. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Diverter Valve (Turbo Bypass) - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbocharger on this naturally aspirated engine, so there is no turbo bypass/diverter valve fitted. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-valve', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'PCV Valve - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted; its number was not verified in this build - a PCV fault is proven by inspection and vacuum testing before the valve is condemned. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Purge Control Valve - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP purge control valve IS fitted; its number was not verified in this build - a valve fault is proven by command, vacuum and circuit testing before the valve is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'EVAP Canister - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP canister IS fitted; its number was not verified in this build - a canister is condemned only on proven saturation, damage or a failed leak test after the valves and hoses are proven first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Canister Close Valve - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close/vent valve IS fitted; its number was not verified in this build - a valve fault is proven by command and circuit testing before the valve is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'PCV Hose - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> PCV hoses ARE fitted; their numbers were not verified in this build - a hose is matched to the hose removed before ordering and replaced on proven cracking or collapse first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Crankshaft Position Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; a crankshaft position sensor IS fitted and its number was not verified in this build - see also the crankshaft-position-sensor entry for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Camshaft Position Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; camshaft position sensors ARE fitted and their numbers by bank were not verified in this build - see also the camshaft-position-sensor entry for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Throttle Body Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket IS fitted; its number was not verified in this build - the gasket form is matched to the throttle body removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Oil Filter Bracket Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil filter housing/bracket gasket set IS fitted; its number was not verified in this build - on this engine the filter housing is a known oil-leak point, proven by cleaning and leak inspection before parts are ordered. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Oil Cooler Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil cooler gasket set IS fitted; its number was not verified in this build - the cooler on this engine sits with the filter housing in the valley; a leak is proven by cleaning and inspection before parts are ordered. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Crankshaft Front Seal - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted; its number was not verified in this build - a seal is replaced on proven leakage, and the sealing surface is inspected before fitting. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Rear Main Seal - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - a rear main leak is proven by cleaning and dye/inspection after the PCV system and other rear-engine leaks are ruled out first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Cam Adjuster Magnet Seal - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam adjuster/phaser seal form for this engine was not verified in this build - the seal form is matched to the seal removed before ordering, and no seal is bought until that form is proven in hand. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Vacuum Pump Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this engine carries a separate vacuum pump, and its gasket form, were not verified in this build - that form is confirmed on the car before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Dipstick Tube O-Ring - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a dipstick tube O-ring size was not verified in this build - the O-ring is sized from the one removed before buying. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Oil Drain Plug & Washer - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug and washer form was not verified in this build - the thread form is matched to the plug removed before ordering; see also the oil drain plug gasket entry for this car. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Oil Drain Plug Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; an oil drain plug gasket form was not verified in this build - see also the oil-drain-plug-gasket entry for this car. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Oil Pan Sealant - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan sealant specification for this engine was not verified in this build - the sealant type is read from the service information for this car before buying; see also the oil pan gasket entry for this car. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Turbo Oil Feed O-Ring - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbocharger on this naturally aspirated engine, so there is no turbo oil feed line and no turbo oil feed O-ring fitted. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Turbo Banjo Washer (12 mm) - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbocharger on this naturally aspirated engine, so there are no turbo banjo washers fitted. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Turbo Coolant Banjo Washer (14 mm) - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbocharger on this naturally aspirated engine, so there are no turbo coolant banjo washers fitted. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Turbo Oil Return Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbocharger on this naturally aspirated engine, so there is no turbo oil return line or gasket fitted. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Turbo Outlet Pipe O-Ring - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbocharger on this naturally aspirated engine, so there is no turbo outlet pipe and no turbo outlet pipe O-ring fitted. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Breather Tube Flange Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a breather tube flange gasket form was not verified in this build - the gasket form is matched to the one removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Hybrid Inverter Radiator - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline non-hybrid van - there is no hybrid inverter and no inverter radiator fitted. The radiator entry for this car is the one that applies. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Water Pump - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump IS fitted; its number was not verified in this build - a pump is condemned on proven bearing, seal or impeller failure, and the belt and tensioner are inspected at the same time. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Auxiliary Water Pump - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this van carries an auxiliary water pump, and its form, were not verified in this build - that fitment is confirmed on the car before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Intercooler Water Pump - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Intercooler Water Pump - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this naturally aspirated engine has no intercooler, so there is no intercooler water pump fitted. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Intercooler Coolant - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Intercooler Coolant - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Intercooler Coolant - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Intercooler Coolant - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this naturally aspirated engine has no intercooler circuit, so there is no separate intercooler coolant for this car. The coolant/antifreeze entry for this car is the one that applies. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Inverter Water Pump - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Inverter Water Pump - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Inverter Water Pump - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Inverter Water Pump - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline non-hybrid van - there is no hybrid inverter and no inverter water pump fitted. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Thermostat - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted; its number was not verified in this build - a thermostat fault is proven by temperature behaviour and testing before the thermostat is condemned, and the housing form is matched before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Upper Radiator Hose - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - the hose form is matched to the hose removed before ordering, and a hose is replaced on proven cracking, swelling or leakage first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [703,704,705,706,707,4761,4762,4763,4764,4765,4766,4767,4768,4769,4770,4771,4772,4773,4774,4775,4776,4777,4778,9279,9280,9281,9282,9283,9284,9285,9286,9287,9288,9289,9290,9291,9292,9293]);
+], [703,704,705,706,707,4761,4762,4763,4764,4765,4766,4767,4768,4769,4770,4771,4772,4773,4774,4775,4776,4777,4778,9279,9280,9281,9282,9283,9284,9285,9286,9287,9288,9289,9290,9291,9292,9293,28608,28609,28610,28611,28612,28613,28614,28615,28616,28617,28618,28619,28620,28621,28622,28623,28624,28625,28626,28627,28628,28629,28630,28631,28632,28633,28634,28635,28636,28637,28638,28639,28640,28641,28642,28643,28644,28645,28646,28647,28648,28649,28650,28651,28652,28653,28654,28655,28656,28657]);

@@ -1119,7 +1119,7 @@ rows: [
 companion: 'Split <b>verified for 2026</b>: the 2026 manual\'s Recommended Fluids (p.293) list <b>CVT — High Performance CVT Fluid, see your dealer</b> and <b>9-Speed — DEXRON VI Automatic Transmission Fluid</b> as separate lines, and Buick Pressroom\'s 2026 sheet fixes the pairings: <b>CVT on 1.2L and 1.3L FWD (final drive 5.45), 9-speed on 1.3L AWD only (final drive 3.17)</b> — the gearbox mapping the 2025 layer had to hold is verified for 2026. Severe service at 45,000 mi changes CVT fluid AND filter, 9-speed fluid only (schedule codes MRG / M3F, p.290). <b>Never put DEXRON VI in the CVT</b> — the two fluids are not interchangeable and the wrong one kills the box. Capacities HELD. Grey rows.'
 }
 ], [20536,20621]);
-RPF_REGISTER("g|1739", [
+RPF_REGISTER("g|1738", [
 {
 partId: 'ball-joint', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Ball Joints — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -1192,7 +1192,7 @@ rows: [
 companion: '<b>Held honestly:</b> no ball joints part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> upper and lower joints are different parts and side/position matters: confirm by position and VIN and match the joint removed; no suspension figure from the 2026 layer is asserted for 2025. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20892,20931,21058,21187,21229,25099,25659]);
-RPF_REGISTER("g|1813", [
+RPF_REGISTER("g|1812", [
 {
 partId: 'cv-axle', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Half-Shafts — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -1234,7 +1234,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a half-shaft number. Verified drive layout (bmwusa.com / press release, read this run): <b>xDrive all-wheel drive is standard on both 2026 models</b>, so the car carries front and rear drive shafts through the transfer case — buy by axle, side and VIN, and never by a rear-drive BMW listing. Grey rows are placeholders only.'
 }
 ], [22509,22549,22589,22631]);
-RPF_REGISTER("g|1844", [
+RPF_REGISTER("g|1843", [
 {
 partId: 'brake-fluid', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Audi Q3 (2026 Standard and Bottle Number HELD)',
@@ -1266,7 +1266,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 brake-fluid standard or a bottle number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2024 A6 C8 layer verifies <b>VW 501 14 (DOT 4 LV), genuine bottle B 000750M3, replaced every 2 years</b> for the earlier car — confirm the standard for the actual 2026 car by VIN/book and use only sealed fluid. Grey rows are placeholders only.'
 }
 ], [22845,23183,23254]);
-RPF_REGISTER("g|1908", [
+RPF_REGISTER("g|1907", [
 {
 partId: 'transmission-fluid', make: 'Mercedes-Benz', model: 'GLC', y0: 2024, y1: 2024,
 title: 'Transmission Fluid — 2024 Mercedes-Benz GLC (9-Speed Automatic Verified For 2024 — Fluid Spec And Capacity HELD)',
@@ -1288,7 +1288,7 @@ rows: [
 companion: 'Verified for 2024: the gearbox itself — Mercedes-Benz USA\'s 2024 guide names the <b>9G-TRONIC 9-speed automatic</b> on both 2024 sedans and the EPA certifies every 2024 E-Class configuration as <b>Automatic 9-spd</b>. <b>HELD honestly:</b> no source read this run prints the W214 fluid approval or capacity for 2024, so neither is printed — the same hold the live 2025 and 2026 W214 layers carry for this partId. <b>Do-not-carry:</b> the W213 transmission-fluid entry (9G-Tronic 725.0 practice, MB 236.17) must not be carried forward to 2024 on a shared gearbox name — the live W214 layers refuse the same carry. Fluid service is by VIN-specified fluid only. Grey rows are placeholders only.'
 }
 ], [24490,24500]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2121", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

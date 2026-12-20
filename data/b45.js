@@ -901,7 +901,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 owner\'s manual\'s Automatic Transmission Fluid Capacity and Specification section (printed p.236) names <b>Motorcraft MERCON ULV, XT-12-QULV, WSS-M2C949-A</b> and no other fluid — only ULV where ULV is required. Ford Media\'s 2026 Technical Specifications print the gearbox totals: <b>TorqShift-G 10R100 oil capacity 13.2 qt (12.5 L); Heavy-Duty TorqShift 10R140 18.1 qt (17.1 L)</b> — whole-gearbox totals, a drain-and-fill takes less. The transfer case and steering take MERCON LV or HT PSF, different fluids (own entries). Never borrow an F-150 fill figure. Grey rows.'
 }
 ], [19686,19728]);
-RPF_REGISTER("g|1857", [
+RPF_REGISTER("g|1856", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 BMW 5 Series (2026 Spec HELD — See Companion)',
@@ -923,7 +923,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 coolant specification or a canister number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer records the split <b>LC-87 blue to Dec 2018 / LC-18 HT-12 green (canister 83192468442) from Jan 2019</b> — F48-era context, carried only; confirm the U11 spec and the colour in your reservoir before any fill, and never mix blue and green coolants. Total system capacity was printed in neither layer. Grey rows.'
 }
 ], [23010,23164]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'drive-belt-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Drive Belt Tensioner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

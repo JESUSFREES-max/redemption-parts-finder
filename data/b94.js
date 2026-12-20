@@ -514,7 +514,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>specified Honda DPSF-II, capacity change 1.92 US qt (1.82 L)</b>. Rear differential fluid is Maintenance Minder sub item 6; the book footnote: mountainous low-speed driving or trailer towing means a change at 7,500 miles, then every 15,000 miles. Every 2025 Ridgeline is AWD. Do not substitute a generic GL-5 gear oil for DPSF-II. Grey rows.'
 }
 ], [15142,15174]);
-RPF_REGISTER("g|1831", [
+RPF_REGISTER("g|1830", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Chevrolet Blazer 2.0L Turbo (2026 Number HELD)',
@@ -587,7 +587,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints a 2026 oil filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies cartridge <b>06L115562B</b> for the 8V car — the 2026 car is the later 8Y generation, so confirm by VIN and match the element removed before ordering. Grey rows are placeholders only.'
 }
 ], [22802,22803,22840,22884,22918,22940,23178]);
-RPF_REGISTER("g|1931", [
+RPF_REGISTER("g|1930", [
 {
 partId: 'brake-booster', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Brake Booster — 2025 Chevrolet Silverado 3500HD (HELD — Number and Type Not Verified for 2025; Gas vs Diesel Fitment May Differ)',
@@ -609,7 +609,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake booster part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025:</b> GMC Pressroom\'s 2025 Sierra HD specifications (read first-hand this run) list the brake type as <b>hydraulic power-assisted Hydroboost brake booster, four-wheel disc brakes with ABS</b> — the booster type is Hydroboost, not vacuum. Booster fitment may still split by engine (gas vs Duramax); confirm by VIN. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds the booster number on this same held basis, and notes the Duramax exhaust brake is engine braking, not the service-brake booster — carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [25745,25765]);
-RPF_REGISTER("g|1955", [
+RPF_REGISTER("g|1954", [
 {
 partId: 'upper-radiator-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Upper Radiator Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -739,9 +739,19 @@ rows: [
 { brand: 'Lexus', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - hose form is matched to the hose removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Upper Radiator Hose - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - the hose form is matched to the hose removed before ordering, and a hose is replaced on proven cracking, swelling or leakage first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25869,26062,26314,26499,26731,26960,27177,27394,27611,27825,28034,28229,28454]);
-RPF_REGISTER("g|1976", [
+], [25869,26062,26314,26499,26731,26960,27177,27394,27611,27825,28034,28229,28454,28657]);
+RPF_REGISTER("g|1975", [
 {
 partId: 'shift-cable', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Shift Cable — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -873,7 +883,7 @@ rows: [
 companion: '<b>Held honestly:</b> a shift cable form was not verified in this build - whether this car uses a cable or an electronic shift arrangement is confirmed on the car before ordering, and a cable fault is proven by adjustment and movement testing first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487]);
-RPF_REGISTER("g|2073", [
+RPF_REGISTER("g|2072", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

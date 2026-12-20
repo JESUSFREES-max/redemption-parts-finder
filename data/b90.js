@@ -185,7 +185,7 @@ rows: [
 companion: 'Capacities <b>verified for 2026 in the 2026 manual\'s diesel specifications</b> (p.354): fuel rows <b>28 gal (Standard Cab Longbed), 31 gal (Crew/Mega Cab Shortbed), 32 gal (Crew Cab Longbed), 50 gal (Crew Cab Longbed — If Equipped)</b> and <b>Diesel Exhaust Fluid Tank 7.5 gal (28.4 L)</b>. Configuration governs — read the truck\'s own build, never the trim badge. Tank and DEF pump/sender numbers HELD by VIN. Grey rows.'
 }
 ], [19521,19563]);
-RPF_REGISTER("g|1923", [
+RPF_REGISTER("g|1922", [
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Brake Lines and Hoses — 2025 Toyota Camry Hybrid (Numbers HELD, Confirm By Position And VIN)',
@@ -207,7 +207,7 @@ rows: [
 companion: 'Held honestly — a genuine first-coverage gap proved by this run’s audit (no Golf R brake-hose entry exists at any year, and the partId is valid in PARTS): <b>no VW primary source read this run pins a brake hose or line number to the 2025 car</b>, so none is printed rather than borrowed. Inspect hoses for cracking, chafing, swelling and leaks at every brake service, and replace by position: front and rear hoses are different parts, left and right may differ, and a hose is ordered for its exact corner with its banjo and bracket fittings matched to the hose removed. Confirm by VIN. Grey rows are placeholders only.',
 }
 ], [25207,25234]);
-RPF_REGISTER("g|1953", [
+RPF_REGISTER("g|1952", [
 {
 partId: 'head-gasket-set', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Head Gasket Set — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -317,5 +317,15 @@ rows: [
 { brand: 'Lexus', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a head gasket set IS fitted; its number was not verified in this build - a head gasket job is proven by leak testing first, and surfaces are measured before parts are ordered. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Head Gasket Set - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket set IS fitted; its number was not verified in this build - head gaskets are bought as the job in hand requires, with the intake, exhaust and valve seals counted before ordering so no overlapping sets are bought. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419]);
+], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622]);

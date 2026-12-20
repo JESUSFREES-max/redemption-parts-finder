@@ -721,7 +721,7 @@ rows: [
 companion: '<b>Held honestly:</b> same basis as the front entry, with the electric parking brake at the rear — sizes, minimum thickness and numbers held by VIN. Rotors are a <b>pair</b>. Grey rows are placeholders only.'
 }
 ], [17807,17977,18021,18107]);
-RPF_REGISTER("g|1746", [
+RPF_REGISTER("g|1745", [
 {
 partId: 'iccu', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'ICCU — Integrated Charging Control Unit — 2026 Kia EV9 — HELD (No Number Verified for 2026)',
@@ -743,7 +743,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints an ICCU part number for the 2026 Ioniq 5. Charging context verified this run is the port/charge-time side only (native NACS, CCS adapter times — Hyundai USA and the catalog\'s 2026 battery-charger entry). The ICCU is a high-voltage charging unit: diagnose charging faults with Hyundai service data, never swap in an EV6/Ioniq 6/GV60 unit on E-GMP similarity, and never guess a number from recall-era coverage of earlier cars. Grey rows are placeholders only.'
 }
 ], [21040,22075]);
-RPF_REGISTER("g|1753", [
+RPF_REGISTER("g|1752", [
 {
 partId: 'ignition-coils', make: 'Acura', model: 'ADX', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Acura ADX — HELD (No Number Verified in Any Year)',
@@ -875,7 +875,7 @@ rows: [
 companion: '<b>Held honestly:</b> ignition coils ARE fitted (one per cylinder, coil-on-plug); their number was not verified in this build - a coil fault is proven by swap testing to another cylinder and circuit testing before a coil is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [21359,26151,26320,26626,26795,27064,27340,27557,27771,27950,28113,28314,28568]);
-RPF_REGISTER("g|1884", [
+RPF_REGISTER("g|1883", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Hyundai Venue 1.6L — HELD (No Plug Type Verified For 2026; Job Quantity Is A Set Of 4)',
@@ -897,7 +897,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 Niro plug type, so none is headlined. This catalog\'s Niro research HELD the plugs for BOTH generations on the same evidence gap, and nothing read this run settles it: no Kia dealer-catalog or NGK-catalog application naming the Niro has been retrieved. <b>Lead, aggregator-tier only (disclosed, NOT headlined):</b> DENSO cross data lists the 18846-11070 plug family (= NGK SILZKR7B11 family) among Niro/Ioniq fitments, but 18846-11070 is a generic Hyundai/Kia number shared across many engines, and the twin Ioniq Hybrid\'s plugs were held on exactly this evidence. The job quantity is a <b>set of 4</b> — a single plug is never the job. CARRIED CONTEXT (labelled): the SG2 replacement interval recorded in the live research is 96,000 mi (the DE car\'s is 105,000 mi) — intervals carried, the plug number still owed a Kia dealer VIN-catalog or NGK Part Finder read. Buy the genuine plug when the number is confirmed for your VIN — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [23485,23505]);
-RPF_REGISTER("g|1997", [
+RPF_REGISTER("g|1996", [
 {
 partId: 'timing-chain', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Chain — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1027,9 +1027,19 @@ rows: [
 { brand: 'Lexus', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain IS fitted; its number was not verified in this build - a chain is replaced only on proven stretch, guide wear or noise, never on mileage alone. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Timing Chain - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain IS fitted; its number was not verified in this build - a chain is condemned only on proven stretch, guide wear or timing correlation faults proven by diagnosis first, never on mileage alone. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406]);
-RPF_REGISTER("g|2131", [
+], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609]);
+RPF_REGISTER("g|2130", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',

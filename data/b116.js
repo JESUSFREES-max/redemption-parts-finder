@@ -899,7 +899,7 @@ rows: [
 companion: '<b>Held honestly:</b> Subaru owner\'s manuals do not print the refrigerant type or charge — the same hold as this catalog\'s live entries for the prior cars — and no 2026 primary source stating them was read this run, so neither is printed rather than borrowed from another year. <b>The underhood A/C label on YOUR car is the authority</b> for type and weighed charge. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
 }
 ], [17173,17412]);
-RPF_REGISTER("g|1744", [
+RPF_REGISTER("g|1743", [
 {
 partId: 'front-brake-rotors', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Infiniti QX80 — HELD (No Number Verified for 2026)',
@@ -1021,7 +1021,7 @@ rows: [
 companion: 'Ford 2026 Technical Specifications: front brakes are <b>power anti-lock discs with 12.1 in outer / 6.5 in inner rotors</b> on the 2026 Transit — the dimensions are verified, the rotor part number is HELD (no Ford source read this run prints one). Measure the disc on the actual van (diameter and thickness) and confirm by VIN before ordering; rotors are replaced in <b>pairs</b>, with pads as an axle set. Grey rows, hunts owed.'
 }
 ], [20966,22044,22095,22128,22170,22207,22407,22493,22533,22573,22675,22715]);
-RPF_REGISTER("g|1839", [
+RPF_REGISTER("g|1838", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Audi Q3 (2026 Grade and Capacity HELD — Sticker Governs)',
@@ -1054,7 +1054,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Audi primary source read this run prints the 2026 oil standard, viscosity or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 layer charts the earlier 3.0L V6 at <b>7.6 L with filter</b>, with Audi\'s table listing VW 508 00 / 504 00 / 511 00 for the family and <b>the standard on the car\'s engine-compartment label governing</b> — the 2026 car is a new generation, so confirm standard and fill on the actual car\'s label/book before buying. An oil meeting the wrong VW standard is the wrong oil even at the right viscosity. Grey rows are placeholders only.'
 }
 ], [22839,23177,23250]);
-RPF_REGISTER("g|2032", [
+RPF_REGISTER("g|2031", [
 {
 partId: 'cam-follower', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Cam Follower — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1116,7 +1116,7 @@ rows: [
 companion: '<b>Held honestly:</b> an HPFP cam follower form was not verified in this build - the follower form at the pump drive is matched to the one removed when the pump is serviced, and it is inspected for wear at that time. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26008,27258,27467,27690,27901,28517]);
-RPF_REGISTER("g|2128", [
+RPF_REGISTER("g|2127", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -354,7 +354,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2024:</b> the 2024 Kia Sportage Owner Manual specifications chapter, read first-hand this run via its published transcription, lists <b>one gas engine — Smartstream G2.5 GDi, 2,497 cc (152.3 cu in), bore x stroke 88.5 x 101.5 mm, firing order 1-3-4-2, 4 cylinders inline</b>; the book prints the displacement as 2,497 (152.3) under a [cu in (cc)] heading — the unit labels are reversed in the book (the same quirk the live 2025 layer disclosed), values left as the car actually is. Same chapter: <b>wheelbase 108.5 in, GVW 4,674 lb FWD / 4,850 lb AWD</b>. EPA FuelEconomy.gov independently confirms the 2024 US gas car: 2.5 L, 4 cyl, Automatic (S8), Regular Gasoline (FWD 28/25/33 mpg, AWD 25/23/26). <b>Fence:</b> Hybrid/PHEV (1.6 T-GDi, separate book, inverter coolant) never sells here; global 2.0/1.6T/diesel cars are not US gas Sportages, and the 2017-2022 QL car (2.4L/2.0T) is a different generation. Engine code/output are not printed in the specifications table read this run and stay HELD. Tucson and 2023/2025 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13687,13721,25544]);
-RPF_REGISTER("g|1725", [
+RPF_REGISTER("g|1724", [
 {
 partId: 'exhaust-manifold', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Exhaust Manifold — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -376,7 +376,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Atlas was verified this run. The manifold feeds the turbocharger — order by VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20749,21011]);
-RPF_REGISTER("g|1971", [
+RPF_REGISTER("g|1970", [
 {
 partId: 'ac-condenser', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'A/C Condenser — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -508,7 +508,7 @@ rows: [
 companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is replaced on proven leakage, proven by dye or electronic leak testing first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545]);
-RPF_REGISTER("g|2068", [
+RPF_REGISTER("g|2067", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -530,7 +530,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted - Honda Newsroom 2016 CR-V Specifications & Features lists MacPherson Strut front suspension on every trim. In Honda terminology the mount is the RUBBER COMP., FR. SHOCK ABSORBER MOUNTING at the top of each strut, with the strut bearing (BEARING, FR. SHOCK ABSORBER MOUNTING) catalogued as a separate part - a mount and a bearing are not the same Honda part. Numbers in retailer listings for this generation conflict between markets, and no US Honda dealer catalog page tying a mount or bearing number to the 2016 US CR-V was read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26136,26395]);
-RPF_REGISTER("g|2121", [
+RPF_REGISTER("g|2120", [
 {
 partId: 'battery-charger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Charger / Maintainer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

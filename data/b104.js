@@ -561,7 +561,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s 6.4L chassis table (p.352) recommends <b>Mopar Transfer Case Lubricant for Borg Warner 44-44 and 44-45</b>. 4WD trucks only — a 4x2 has no transfer case. The gas Maintenance Plan (p.289) carries the inspect/change lines (change at the stated intervals and for police/taxi/fleet/frequent-towing use). Capacity HELD. Grey rows.'
 }
 ], [19526,19568]);
-RPF_REGISTER("g|1727", [
+RPF_REGISTER("g|1726", [
 {
 partId: 'mass-air-flow-sensor', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Mass Air Flow Sensor — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -623,7 +623,7 @@ rows: [
 companion: '<b>Held honestly:</b> no mass air flow sensor part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the 2025 book\'s Motorcraft Parts table (p.416, batch 1311 run) pins the air filter as FA-1883 (the live 2025 engine-air-filter entry) but prints no MAF number; confirm by VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20760,20873,20912,21005,21952,25678]);
-RPF_REGISTER("g|1788", [
+RPF_REGISTER("g|1787", [
 {
 partId: 'wheel-rim', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wheels / Rims — 2026 Extension — 2026 Subaru Solterra Electric AWD (Number HELD — No Subaru Catalog Line Verified)',
@@ -645,7 +645,7 @@ rows: [
 companion: 'Cadillac Pressroom 2026 OPTIQ Specifications (read first-hand this run): <b>US wheel size 20 in standard, 21 in optional</b>, matched to the 245/50R20 / 275/40R21 self-sealing fitments, and the turning circle changes with the fitment — <b>37 ft (11.25 m) with the 20 in tire, 37.5 ft (11.44 m) with the 21 in</b>. A replacement wheel must match the original\'s load rating, diameter, width and offset; this is a 5,121-5,342 lb car (Pressroom curb weights), so a light-duty crossover wheel is not a substitute. Wheel part numbers by design/trim HELD by VIN. Grey rows.'
 }
 ], [22101,22123]);
-RPF_REGISTER("g|1840", [
+RPF_REGISTER("g|1839", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Audi Q3 (2026 Number HELD)',
@@ -697,7 +697,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies panel element <b>5Q0129620B</b> for the 8V car — do not assume it fits the 8Y car; confirm by VIN or match the element removed. Grey rows are placeholders only.'
 }
 ], [22841,22885,22919,22941,23179]);
-RPF_REGISTER("g|1873", [
+RPF_REGISTER("g|1872", [
 {
 partId: 'cabin-air-filter', make: 'Subaru', model: 'WRX', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Subaru WRX (Number HELD For 2026 — Glove Box / Damper Shaft Carried In Companion)',
@@ -729,7 +729,7 @@ rows: [
 companion: 'HELD honestly for 2026 — and held in the live layer too: this catalog\'s live ZE1 cabin-air-filter entry verifies the item itself (Replace in-cabin microfilter is a standing item in the ZE1 Service and Maintenance Guide schedules, and Nissan USA maintains a dedicated in-cabin microfilter page for the car) but holds its Nissan part number, because no Nissan parts-catalog source retrieved for this catalog publishes it for the ZE1. The 2026 car has an all-new cabin, so there is no earlier Leaf number to carry even if one existed. This is the ONLY air filter this car has — there is no engine-air-filter on a Leaf in any year of this catalog, because there is no engine intake. <b>Traps:</b> the ZE0 and ZE1 filters are different generations\' parts and are NOT verified for the 2026 car by any source naming it; and in-cabin microfilter is Nissan\'s lineup-wide name, so a same-named listing for another Nissan proves nothing about 2026 Leaf fitment. Match the element removed or confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
 }
 ], [23333,23623,23644]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2020", [
 {
 partId: 'coolant-flange', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Flange — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -861,7 +861,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant flange form was not verified in this build - whether this car uses a separate flange and its form are confirmed on the car before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25996,26108,26377,26569,26739,26968,27185,27402,27619,27833,28045,28237,28462]);
-RPF_REGISTER("g|2134", [
+RPF_REGISTER("g|2133", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',

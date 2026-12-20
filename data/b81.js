@@ -1341,7 +1341,7 @@ rows: [
 companion: '<b>Held honestly:</b> a fuel filter form was not verified in this build - whether the filter is serviceable separately or lives in the tank module on this car is confirmed from the service data for this car before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509]);
-RPF_REGISTER("g|1987", [
+RPF_REGISTER("g|1986", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'ABS Wheel Speed Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

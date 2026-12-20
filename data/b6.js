@@ -796,7 +796,7 @@ rows: [
 companion: 'Gas-only, stated plainly: ignition coils exist on the <b>gas 6.6L V8 (L8T)</b> — the Duramax L5P diesel has <b>no ignition coils and no spark plugs</b> (it uses glow plugs / wait-to-start, supplement p.4), so do not order this partId for a diesel. For the gas truck, the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) verifies the ignition service around the coils: <b>replace spark plugs and inspect plug wires and/or boots every 97,500 mi</b> (Maintenance Schedule, p.365) with plug gap <b>0.95-1.10 mm (0.037-0.043 in), preset, do not re-gap</b> (Engine Specifications, p.373). Coil number is not printed — held by VIN. Grey rows.'
 }
 ], [20221,20238]);
-RPF_REGISTER("g|1782", [
+RPF_REGISTER("g|1781", [
 {
 partId: 'cv-axle', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Shafts / Half Shafts — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -848,7 +848,7 @@ rows: [
 companion: '<b>Verified for 2025:</b> EPA FuelEconomy.gov\'s spec data for the 2025 bZ4X AWD lists <b>80 kW AC Synchronous</b> motors (the dual-motor AWD car; the FWD car is single-motor), and the Toyota USA Newsroom 2026 release presents the <b>silicon carbide (SiC) eAxle upgrade as a 2026 change</b> — so the 2025 car\'s drive units are the pre-SiC generation. Shaft part numbers are not printed in either source: HELD. Buy by position (front / rear AWD only) and VIN; a 2026 SiC-era shaft or a Solterra shaft is <b>NEEDS CONFIRMATION</b> for a 2025 car, never assumed interchangeable in either direction. <b>Carried, labelled:</b> the live 2026 layer\'s SiC/338 hp facts are carried here as contrast only, never as 2025 specifications. Grey rows are placeholders only.'
 }
 ], [22060,22219,22302,22336,25706]);
-RPF_REGISTER("g|1905", [
+RPF_REGISTER("g|1904", [
 {
 partId: 'cabin-air-filter', make: 'Porsche', model: 'Panamera', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Porsche Panamera (Number HELD For 2025, Order By VIN)',
@@ -870,7 +870,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 cabin filter number, so none is headlined — the same hold the live 2026 GLB layer carries for this partId. The earlier-year number is named here only as do-not-carry context: <b>A2478300800</b> (later Mercedes numbers A2478301702 and A2478307203 are supersessions of the same filter) is the activated-charcoal element verified in this catalog for the GLB (247) at 2020-2024, with MANN CUK 28 013 / FP 28 013 and Hengst E5965LC recorded there as maker crosses. It is not asserted for 2025 until a 2025 Mercedes source is read. The element sits below the glove compartment. <b>Fence:</b> this filter family is shared across the MFA2 platform in the live layer (A-Class / GLA / EQB entries record the same OE family) — that sharing is live-layer context, not a 2025 verification, and no sibling model\'s entry is a substitute for confirming this car by VIN. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [24416,24546]);
-RPF_REGISTER("g|1963", [
+RPF_REGISTER("g|1962", [
 {
 partId: 'sway-bar-bushing', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Sway Bar Bushing — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1002,7 +1002,7 @@ rows: [
 companion: '<b>Held honestly:</b> sway bar bushings ARE fitted; their numbers and bar diameter were not verified in this build - the bushing bore is matched to the bar diameter measured on this car before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25881,26134,26393,26587,26778,27022,27239,27448,27655,27868,28096,28298,28498]);
-RPF_REGISTER("g|2097", [
+RPF_REGISTER("g|2096", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Fluid - 2016 Honda CR-V 2.4L K24W9 (HELD)',

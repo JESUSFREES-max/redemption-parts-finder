@@ -592,260 +592,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 number, so none is printed or gap for the 2026 B58 cars, so neither is printed — the same hold as the 2025 layer, which refused to carry the pre-LCI B58 plug across generations or models. Job quantity <b>set of 6</b>; this entry serves both B58 cars. Order by VIN and match a plug removed. Grey rows.'
 }
 ], [15852,15853,16532,21970,22969,22970,23009]);
-RPF_REGISTER("g|1723", [
-{
-partId: 'drain-plug-gasket', make: 'Nissan', model: 'Kicks', engine: '2.0L', y0: 2026, y1: 2026,
-title: 'Oil Drain Plug Gasket — 2026 Nissan Kicks 2.0L — HELD (No Washer Number Verified for This Car)',
-oemBrand: 'Nissan spec', oemPart: 'Oil drain plug gasket — number HELD',
-rows: [
-{ brand: 'Nissan spec', part: 'Oil drain plug gasket — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan spec', part: 'Oil drain plug gasket — number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: '<b>Held honestly:</b> OM26EM\'s oil pages read this run verify the oil spec and capacities but <b>no drain-plug washer number or plug torque was pinned to the 2026 car</b> in a Nissan source, so none is headlined. <b>Trap:</b> do not carry old Nissan crush-washer numbers onto the MR20DD pan on assumption. Fit a new washer at every oil change once the number is VIN-confirmed; sold singly and in packs — pack quantity belongs on the listing. Grey rows are placeholders only. <b>2026 SPLIT: this is the NEW-generation Kicks only. Kicks Play is a SEPARATE old-generation (1.6L) car — Nissan published a separate Kicks Play owner\'s manual for 2025 and no 2026 Kicks Play book was found this run; Play is fenced/HELD and never covered here — never use this entry for a Kicks Play, and interchange with 2018-2024 Kicks or Kicks Play NEEDS CONFIRMATION</b> by VIN in Nissan catalog data. Grey rows, hunts owed.'
-},
-{
-partId: 'oil-drain-plug-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Oil Drain Plug Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Oil Drain Plug Gasket — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Oil Drain Plug Gasket — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Oil Drain Plug Gasket — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the oil drain plug itself is held (batches 1336-1339), and no drain plug gasket number or size was verified in a primary Ford source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-// Batches 1356-1359: 2013 Hyundai Elantra sedan 1.8L Nu MPI whole-car layer x40 — built 2026-12-17.
-{
-partId: 'oil-drain-plug-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Oil Drain Plug Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Oil Drain Plug Gasket — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Oil Drain Plug Gasket — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Oil Drain Plug Gasket — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an oil drain plug IS fitted — the 2013 Elantra sedan Owner\'s Manual (US edition) references the drain plug directly in its ENGINE COOLANT warnings ("do not remove the radiator cap or the drain plug while the engine and radiator are hot") and its maintenance section covers the engine oil and filter change the plug serves — and a sealing washer/gasket under that plug is the standard Hyundai arrangement, with secondary sources commonly naming an aluminum crush washer for this plug. But no source read in this build prints a Hyundai part number for the drain plug gasket tied to the 2013 Elantra 1.8L: the number secondary listings attach to it also appears in a sister-brand (Kia) Theta II bulletin for different models and engines, which does not verify it for this car, and no Hyundai catalog page for the 2013 sedan 1.8L was read. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Brake System and Suspension System specifications and Cooling System inspection text — and the 2013 Elantra sedan Owner\'s Manual (US edition) ENGINE COOLANT and maintenance sections) — so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drain-plug-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Oil Drain Plug Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Oil Drain Plug Gasket — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Oil Drain Plug Gasket — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Oil Drain Plug Gasket — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an oil drain plug gasket/washer IS fitted at the sump drain plug and is a replace-at-each-oil-change item (the drain plug itself was covered as oil-drain-plug in the Engine batches; oil spec/capacity in batch 1351: 5W-20, 4.23 US qt). The sources read in this build print no part number for the gasket and do not settle its material (aluminium crush vs rubber-sealed), so none is printed rather than guessed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oil-drain-plug-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Oil Drain Plug Gasket - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an engine oil drain plug gasket IS fitted - a one-time-use crush washer under the oil pan drain bolt, renewed at every oil change (the Owners Manual specifies the oil change itself: 4.4 US qt, 4.6 US qt including filter, Honda Genuine Motor Oil 0W-20 recommended). This is the same washer covered under drain-plug-gasket in batch 1385: the 14 mm number that circulates for it (94109-14000) was searched for in this build but was NOT read on a Honda dealer catalog page tying it to the 2016 CR-V 2.4L - it appeared only in secondary/aftermarket sources, which are discovery only here - so it is not printed under this name either. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drain-plug-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Oil Drain Plug Gasket - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the drain plug sealing gasket IS a service item on this car - a fresh gasket at every oil change is the cheap cure for the classic slow pan-plug weep; its number was not verified in this build (see also the Filters & Fluids drain-plug-gasket entry in batch 1407 - the same physical gasket under the tree\'s second listing). Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oil-drain-plug-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Oil Drain Plug Gasket - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the drain plug gasket IS a service item on this car, replaced at every oil change; its number was not verified in this build (see also the Engine drain-plug-gasket entry in batch 1405 - the same physical gasket under the tree\'s second listing). Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drain-plug-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Oil Drain Plug Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the Engine listing of the drain plug gasket - the same crush washer as the previous entry and the Filters & Fluids oil-drain-plug-gasket entry; no separate number is printed here, so the washer is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oil-drain-plug-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Oil Drain Plug Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the Filters & Fluids listing of the drain plug gasket covered in the engine section (batch 1418); no separate number is printed here, so the same gasket is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drain-plug-gasket', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Oil Drain Plug Gasket - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the engine-section listing of the drain plug gasket covered by the oil drain plug & washer entry above; no separate number is printed here, so the same washer is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oil-drain-plug-gasket', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Oil Drain Plug Gasket - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the filters-section listing of the drain plug gasket covered by the oil drain plug & washer entry in batch 1437; no separate number is printed here, so the same washer is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drain-plug-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Oil Drain Plug Gasket - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the drain plug sealing washer covered with the drain plug entry above - do not buy it twice under two names; a new washer goes on at every oil change. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oil-drain-plug-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Oil Drain Plug Gasket - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an oil drain plug sealing washer IS fitted and is renewed at every oil change; its size/number were not verified in this build - match the washer off the removed plug (see also the Engine drain plug entry; do not buy it twice). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drain-plug-gasket', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Oil Drain Plug Gasket - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the drain plug sealing washer covered with the drain plug entry above - do not buy it twice under two names; a new washer goes on at every oil change. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oil-drain-plug-gasket', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Oil Drain Plug Gasket - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the drain plug sealing washer covered with the oil drain plug entry in Engine - do not buy it twice under two names; a new washer goes on at every oil change. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drain-plug-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Oil Drain Plug Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the drain plug sealing washer covered with the drain plug entry above - do not buy it twice under two names; a new washer goes on at every oil change. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oil-drain-plug-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Oil Drain Plug Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an oil drain plug gasket/washer IS fitted and renewed at every oil change; its size/number was not verified in this build - match it off the removed washer by size. Note this is the Filters & Fluids view of the drain plug sealing washer also listed in Engine - do not buy it twice. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drain-plug-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Oil Drain Plug Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; the drain plug sealing washer IS fitted and its number was not verified in this build - see also the oil-drain-plug entry for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oil-drain-plug-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Oil Drain Plug Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this Filters-view part type is counted separately in the coverage tree; the drain plug sealing washer IS fitted and its number was not verified in this build - see also the oil-drain-plug and drain-plug-gasket entries for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oil-drain-plug-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Oil Drain Plug Gasket - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an oil drain plug gasket IS fitted; its number was not verified in this build - see also the oil drain plug entry for this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drain-plug-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Oil Drain Plug Gasket - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an oil drain plug gasket IS fitted; its size and number were not verified in this build - see also the oil drain plug and washer entry for this car, and a new gasket goes on at every oil change. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drain-plug-gasket', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Oil Drain Plug Gasket - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an oil drain plug gasket form was not verified in this build - the gasket is matched to the plug and pan removed and renewed at every oil change; see also the oil drain plug entry for this car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oil-drain-plug-gasket', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Oil Drain Plug Gasket - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an oil drain plug gasket form was not verified in this build - this is the Filters & Fluids view; see also the Engine drain plug gasket entry for this car, and never buy both views for the same job. The gasket is renewed at every oil change. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drain-plug-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Oil Drain Plug Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the Engine view of the oil drain plug gasket; see also the Filters & Fluids oil drain plug gasket entry, and never buy both views for the same job. Its number was not verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oil-drain-plug-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Oil Drain Plug Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Oil Drain Plug Gasket - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an oil drain plug gasket size was not verified in this build - the gasket is sized from the plug removed at the oil change, and a new gasket goes on at every oil change; see also the oil drain plug entry for this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [20685,26017,26119,26259,26440,26613,26641,26747,26844,26944,26998,27161,27215,27378,27424,27595,27664,27809,27877,28021,28088,28276,28342,28439,28521]);
-RPF_REGISTER("g|1734", [
+RPF_REGISTER("g|1733", [
 {
 partId: 'valve-cover-gasket', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Valve Cover Gaskets — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -867,7 +614,7 @@ rows: [
 companion: '<b>Held honestly:</b> no valve cover gasket number for either bank of the 2026 Expedition\'s V6 was verified this run. The job quantity is a <b>pair — one gasket per bank</b> — plus plug-tube seals where fitted, all by VIN; a seal audit is owed with the job. Grey rows are placeholders only.'
 }
 ], [20875,20914]);
-RPF_REGISTER("g|1735", [
+RPF_REGISTER("g|1734", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Turbochargers — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -889,7 +636,7 @@ rows: [
 companion: '<b>Held honestly:</b> the <b>twin-turbo 3.5L EcoBoost application is verified for 2026</b> (live engine-specs entry: standard <b>400 hp / 480 lb-ft</b>, High-Output <b>440 hp / 510 lb-ft</b>), but no turbocharger number for either side was verified this run. Left and right are separate numbers — confirm by side and VIN, and plan feed/return seals and gaskets with the job. Grey rows are placeholders only.'
 }
 ], [20877,20916]);
-RPF_REGISTER("g|2012", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'oil-pan-sealant', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Pan Sealant — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -999,5 +746,15 @@ rows: [
 { brand: 'Lexus', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oil pan sealant may be the sealing form for this engine; whether sealant vs a formed gasket applies was not verified in this build - the form is confirmed on the pan removed before ordering, and both are never bought for the same job. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Oil Pan Sealant - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan sealant specification for this engine was not verified in this build - the sealant type is read from the service information for this car before buying; see also the oil pan gasket entry for this car. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25987,26614,26748,26945,27162,27379,27596,27810,28022,28277,28440]);
+], [25987,26614,26748,26945,27162,27379,27596,27810,28022,28277,28440,28643]);
