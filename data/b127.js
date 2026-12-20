@@ -1348,8 +1348,18 @@ rows: [
 { brand: 'Toyota', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wiper blades ARE fitted; their lengths by position were not verified in this build - the length is measured off the blade removed from this car before ordering; see also the front wiper blades entry, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Wiper Blades - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Wiper Blades - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wiper blades ARE fitted (front pair; this car has no rear wiper - see the rear wiper entry); their lengths were not verified in this build - this is the collective wiper blades view; see also the front wiper blades entry for this car, and never buy both views for the same job. Blade lengths are measured on the blades removed before ordering. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers - collective view, batch 1588). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26227,26462,26877,27094,27316,27526,28167]);
+], [26227,26462,26877,27094,27316,27526,28167,28404]);
 RPF_REGISTER("g|2126", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

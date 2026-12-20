@@ -784,5 +784,15 @@ rows: [
 { brand: 'Toyota', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C compressor IS fitted; its number was not verified in this build - a compressor fault is proven by pressure, clutch and circuit testing before the compressor is condemned, and the refrigerant and oil are counted with the job. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'A/C Compressor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted; its number was not verified in this build - a compressor fault is proven by pressure, clutch and circuit testing before the compressor is condemned, and the refrigerant and oil are counted with the job. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25892,26242,26477,26553,26893,27110,27283,27492,27714,27926,28184]);
+], [25892,26242,26477,26553,26893,27110,27283,27492,27714,27926,28184,28387]);

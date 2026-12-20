@@ -1079,8 +1079,18 @@ rows: [
 { brand: 'Toyota', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a blend door actuator form was not verified in this build - the temperature-door control form fitted to this car is confirmed on the car before ordering, and a fault is proven by door movement and control testing first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Corolla finish). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Blend Door Actuator - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a blend door actuator form was not verified in this build - the temperature-door control form fitted to this car is confirmed on the car before ordering, and a fault is proven by door movement and control testing first. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26032,26247,26481,26558,26898,27115,27288,27553,27719,27931,28189]);
+], [26032,26247,26481,26558,26898,27115,27288,27553,27719,27931,28189,28392]);
 RPF_REGISTER("g|2065", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

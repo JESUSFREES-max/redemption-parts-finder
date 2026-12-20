@@ -684,8 +684,18 @@ rows: [
 { brand: 'Toyota', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the refrigerant type for this 1998 car is R-134a; the total charge weight was not verified in this build - the charge is read from the underhood A/C label on this car before any refrigerant is bought, and a low charge means a leak to find, not just a top-up. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Corolla finish). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'A/C Refrigerant - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the refrigerant type for this 1998 car is R-134a; the total charge weight was not verified in this build - the charge is read from the underhood A/C label on this car before any refrigerant is bought, and a low charge means a leak to find, not just a top-up. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26559,26899,27116,27289,27554,27720,27932,28190]);
+], [26559,26899,27116,27289,27554,27720,27932,28190,28393]);
 RPF_REGISTER("g|2100", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

@@ -1132,5 +1132,15 @@ rows: [
 { brand: 'Toyota', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a spare tire and jack kit IS fitted; its number was not verified in this build - the jack, tools and carrier form are matched to the kit in this car before ordering, and the spare is inspected and inflated on a schedule, not only when it is needed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Corolla finish). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Spare Tire & Jack Kit - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire and jack kit IS fitted; its number was not verified in this build - the jack, tools and carrier form are matched to the kit in this car before ordering, and the spare is inspected and inflated on a schedule, not only when it is needed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26036,26668,26906,27123,27336,27546,27759,27985,28197]);
+], [26036,26668,26906,27123,27336,27546,27759,27985,28197,28400]);

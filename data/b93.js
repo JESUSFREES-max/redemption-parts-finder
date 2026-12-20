@@ -1458,5 +1458,15 @@ rows: [
 { brand: 'Toyota', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> lug nuts ARE fitted; their thread and seat form were not verified in this build - the thread and seat are matched to the nut and wheel removed from this car before ordering, and torque is set from the owner manual for this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Corolla finish). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'Lug Nuts - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'Lug Nuts - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Lug Nuts - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> lug nuts ARE fitted; their thread and seat form were not verified in this build - the thread and seat are matched to the nut and wheel removed from this car before ordering, and torque is set from the owner manual for this car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26666,26904,27121,27334,27544,27757,27983,28195]);
+], [26666,26904,27121,27334,27544,27757,27983,28195,28398]);

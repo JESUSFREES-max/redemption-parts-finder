@@ -1007,8 +1007,18 @@ rows: [
 { brand: 'Toyota', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C compressor oil type and quantity were not verified in this build - the oil type and amount are matched to the compressor fitted and the amount recovered, read from the underhood label or the compressor maker before buying. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Corolla finish). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
+title: 'A/C Compressor Oil - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
+oemBrand: 'Chevrolet', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor oil type and quantity were not verified in this build - the oil type and amount are matched to the compressor fitted and the amount recovered, read from the underhood label or the compressor maker before buying. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26249,26560,26900,27117,27290,27555,27721,27933,28191]);
+], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394]);
 RPF_REGISTER("g|2102", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
