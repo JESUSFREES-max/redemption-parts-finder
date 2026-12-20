@@ -829,5 +829,15 @@ rows: [
 { brand: 'Dodge', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a muffler IS fitted; its number was not verified in this build - the exhaust layout is matched under the van before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Muffler - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> mufflers ARE fitted; their numbers were not verified in this build - a muffler is replaced on proven corrosion, damage or internal failure, never on surface rust alone. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25888,26173,26419,26631,26817,27072,27277,27486,27708,27920,28134,28335,28538,28733]);
+], [25888,26173,26419,26631,26817,27072,27277,27486,27708,27920,28134,28335,28538,28733,28958]);

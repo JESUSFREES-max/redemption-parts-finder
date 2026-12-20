@@ -775,8 +775,18 @@ rows: [
 { brand: 'Dodge', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a torque converter IS fitted in the 62TE; its number was not verified in this build - a converter is condemned only on proven shudder, code and fluid evidence first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Torque Converter - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted; its number was not verified in this build for the automatic transmission - a converter is condemned only on proven stall, lockup and contamination testing first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712]);
+], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28926]);
 RPF_REGISTER("g|2073", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -907,5 +917,15 @@ rows: [
 { brand: 'Dodge', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a throttle body IS fitted; its number was not verified in this build - a throttle body fault is proven by scan, circuit and relearn testing before the body is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Throttle Body - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> throttle bodies ARE fitted; their number was not verified in this build - a throttle fault is proven by command, position feedback and circuit testing, and the bore is cleaned before a body is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26160,26406,26516,26804,27036,27253,27462,27685,27896,28121,28322,28512,28704]);
+], [26160,26406,26516,26804,27036,27253,27462,27685,27896,28121,28322,28512,28704,28913]);

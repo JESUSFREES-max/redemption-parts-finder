@@ -1027,5 +1027,15 @@ rows: [
 { brand: 'Dodge', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upstream oxygen sensor IS fitted on each bank; its number was not verified in this build - bank 1 vs bank 2 is confirmed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Oxygen Sensor — Upstream (Air/Fuel) - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> upstream air/fuel sensors ARE fitted; their numbers by bank were not verified in this build - a sensor fault is proven by signal and circuit testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26171,26815,27070,27275,27706,27918,28132,28333,28536,28731]);
+], [26171,26815,27070,27275,27706,27918,28132,28333,28536,28731,28956]);
