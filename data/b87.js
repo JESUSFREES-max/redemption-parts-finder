@@ -576,5 +576,15 @@ rows: [
 { brand: 'Infiniti', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the air-metering sensor number for this engine was not verified in this build - air-metering faults are proven by signal, circuit and intake-leak testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Mass Air Flow Sensor — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal testing against calculated load after intake leaks and a dirty element are ruled out first; cleaning is tried before replacement where the element is serviceable. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26343,26517,26704,26921,27138,27355,27572,27785,28000,28210,28416,28819]);
+], [26343,26517,26704,26921,27138,27355,27572,27785,28000,28210,28416,28819,29021]);

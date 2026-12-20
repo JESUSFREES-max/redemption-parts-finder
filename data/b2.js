@@ -1113,5 +1113,15 @@ rows: [
 { brand: 'Infiniti', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oil cooler gaskets ARE fitted; their number was not verified in this build - a leak is proven by cleaning and tracing before the cooler is resealed. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Oil Cooler Gasket — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the engine oil cooler arrangement for this engine was not verified in this build - whether the specific engine carries a serviceable oil cooler and gasket is confirmed on the car before ordering, so this part type is held rather than called not equipped. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25914,26086,26606,26720,26937,27154,27371,27588,27802,28014,28269,28432,28635,28833]);
+], [25914,26086,26606,26720,26937,27154,27371,27588,27802,28014,28269,28432,28635,28833,29037]);

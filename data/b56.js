@@ -766,5 +766,15 @@ rows: [
 { brand: 'Infiniti', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil pan sealant specification for this engine was not verified in this build - sealant is applied only to the joints the factory procedure specifies, in the grade that procedure names. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Oil Pan Sealant — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan sealant specification for this engine was not verified in a primary source in this build - the sealant type specified for the specific engine is confirmed before the pan is sealed, and surfaces are prepared to that specification. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25987,26614,26748,26945,27162,27379,27596,27810,28022,28277,28440,28643,28841]);
+], [25987,26614,26748,26945,27162,27379,27596,27810,28022,28277,28440,28643,28841,29045]);

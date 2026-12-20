@@ -635,8 +635,18 @@ rows: [
 { brand: 'Infiniti', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a radiator IS fitted; its number was not verified in this build - a radiator is condemned on proven leakage or blockage after pressure testing, never on age alone. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Radiator — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted; its number was not verified in this build - a radiator is condemned on proven leakage or internal blockage after the cap, hoses and fan operation are proven first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11086,12146,12180,25853,26059,26311,26493,26723,26952,27169,27386,27603,27817,28029,28221,28447,28848]);
+], [11086,12146,12180,25853,26059,26311,26493,26723,26952,27169,27386,27603,27817,28029,28221,28447,28848,29052]);
 RPF_REGISTER("g|1187", [
 {
 partId: 'transmission-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,

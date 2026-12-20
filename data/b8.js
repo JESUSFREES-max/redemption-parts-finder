@@ -863,7 +863,7 @@ rows: [
 companion: '<b>Held honestly:</b> a water pump union O-ring IS fitted; its number and size were not verified in this build - the seal removed is measured and matched before buying. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26001,26574,26756,26973,27190,27498,27624,27838,28050,28242,28467,28670,28867]);
-RPF_REGISTER("g|2097", [
+RPF_REGISTER("g|2098", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

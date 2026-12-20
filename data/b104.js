@@ -881,7 +881,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant flange IS fitted where the hoses and thermostat housing meet; its number was not verified in this build - a flange is replaced on proven warping, cracking or seal failure after the leak is traced first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25996,26108,26377,26569,26739,26968,27185,27402,27619,27833,28045,28237,28462,28665,28862]);
-RPF_REGISTER("g|2131", [
+RPF_REGISTER("g|2132", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
