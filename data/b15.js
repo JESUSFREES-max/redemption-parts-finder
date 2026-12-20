@@ -1189,5 +1189,15 @@ rows: [
 { brand: 'Infiniti', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> strut assemblies ARE fitted at the front; their numbers by side were not verified in this build - a strut is condemned on proven leakage, damping loss or bearing/mount failure first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Strut Assembly — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> strut assemblies ARE fitted; their numbers by position were not verified in this build - a strut is condemned on proven leakage, loss of damping or bearing/mount failure after the rest of the corner is proven first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26128,26389,26510,26772,27016,27233,27442,27649,27862,28090,28292,28492,28684,28886]);
+], [26128,26389,26510,26772,27016,27233,27442,27649,27862,28090,28292,28492,28684,28886,29082]);

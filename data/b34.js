@@ -1550,8 +1550,18 @@ rows: [
 { brand: 'Infiniti', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a water pump mounting gasket IS fitted; its number was not verified in this build - the gasket removed is matched before buying, and the gasket is renewed whenever the pump is removed. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Water Pump Mounting Gasket — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump mounting gasket / seal IS fitted; its number was not verified in this build - the seal is renewed whenever the pump is removed, and the removed seal is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,28868]);
+], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,28868,29071]);
 RPF_REGISTER("g|2057", [
 {
 partId: 'canister-close-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

@@ -603,5 +603,15 @@ rows: [
 { brand: 'Infiniti', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on proven separation or cracking. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Rear Shock Mount — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on proven cracking, collapse or noise traced to it, and the removed mount is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25970,26140,26396,26619,26784,27028,27245,27454,27661,27874,28102,28304,28504,28696,28897]);
+], [25970,26140,26396,26619,26784,27028,27245,27454,27661,27874,28102,28304,28504,28696,28897,29093]);

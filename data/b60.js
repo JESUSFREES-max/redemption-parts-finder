@@ -1021,5 +1021,15 @@ rows: [
 { brand: 'Infiniti', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a brake master cylinder IS fitted; its number was not verified in this build - a master cylinder is condemned on proven internal bypass or leakage after air and fluid condition are proven first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Brake Master Cylinder — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted; its number was not verified in this build - a master cylinder is condemned on proven internal bypass or leakage after the booster and ABS actuator are ruled out first; on this hybrid the brake actuator assembly arrangement is confirmed by VIN before ordering. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25885,26116,26324,26506,26767,27052,27269,27478,27700,27912,28082,28287,28556,28679,28881]);
+], [25885,26116,26324,26506,26767,27052,27269,27478,27700,27912,28082,28287,28556,28679,28881,29077]);

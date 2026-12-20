@@ -821,5 +821,15 @@ rows: [
 { brand: 'Infiniti', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake calipers ARE fitted; their numbers by position were not verified in this build - a caliper is condemned on proven piston, seal or slide failure after the hose and pads are proven first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Brake Caliper — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted; their numbers by position were not verified in this build - a caliper is condemned on proven seizure, leakage or uneven wear after the hose, slides and pads are proven first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25883,26114,26323,26504,26765,27050,27267,27476,27698,27910,28080,28285,28554,28806,28879]);
+], [25883,26114,26323,26504,26765,27050,27267,27476,27698,27910,28080,28285,28554,28806,28879,29075]);

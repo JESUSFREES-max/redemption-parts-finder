@@ -1440,7 +1440,7 @@ rows: [
 companion: '<b>Held honestly:</b> wiper blades ARE fitted (front pair; this car has no rear wiper - see the rear wiper entry); their lengths were not verified in this build - this is the collective wiper blades view; see also the front wiper blades entry for this car, and never buy both views for the same job. Blade lengths are measured on the blades removed before ordering. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers - collective view, batch 1588). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26227,26462,26877,27094,27316,27526,28167,28404]);
-RPF_REGISTER("g|2130", [
+RPF_REGISTER("g|2132", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',

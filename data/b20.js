@@ -706,7 +706,7 @@ rows: [
 companion: '<b>Held honestly:</b> the A/C refrigerant type and charge for this car were not verified in this build - the refrigerant type and charge weight are read off the underhood label on this car before buying or charging; do not print a type or weight from memory. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26559,26899,27116,27289,27554,27720,27932,28190,28393,28550]);
-RPF_REGISTER("g|2104", [
+RPF_REGISTER("g|2106", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuel (Spec) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

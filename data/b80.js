@@ -1079,7 +1079,7 @@ rows: [
 companion: '<b>Held honestly:</b> a timing chain IS fitted; its number was not verified in this build - a chain is condemned on proven stretch measurement, guide/tensioner wear or timing correlation faults after the tensioner and VVT operation are proven first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609,28810,29011]);
-RPF_REGISTER("g|2129", [
+RPF_REGISTER("g|2131", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1131,7 +1131,7 @@ rows: [
 companion: '<b>Held honestly:</b> the coolant specification for this car was not verified in this build - this is the Filters & Fluids view; see also the Cooling coolant entries for this car. The coolant type is confirmed from the owner documentation before any coolant claim is printed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26848,27002,27219,27428,28346]);
-RPF_REGISTER("g|2134", [
+RPF_REGISTER("g|2136", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
