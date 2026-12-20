@@ -629,5 +629,15 @@ rows: [
 { brand: 'Infiniti', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel tank IS fitted; its number was not verified in this build - a tank is replaced only on proven damage or leakage, never on a level or vapour fault alone. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Fuel Tank — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted; its number was not verified in this build - a tank is replaced only on proven damage or leakage, and the tank fitted to the specific car is matched by VIN before ordering. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26163,26409,26597,26807,27039,27256,27465,27688,27899,28124,28325,28515,28761,28916]);
+], [26163,26409,26597,26807,27039,27256,27465,27688,27899,28124,28325,28515,28761,28916,29135]);

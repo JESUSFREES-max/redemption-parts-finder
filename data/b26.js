@@ -1511,8 +1511,18 @@ rows: [
 { brand: 'Infiniti', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the chassis lubrication specification for this car was not verified in a primary source in this build - only the fittings and joints the factory procedure names are lubricated, in the grade that procedure names. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Chassis Lubrication (Spec) — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the chassis lubrication specification for this car was not verified in this build - which points, if any, are serviceable and what lubricant they take is confirmed on the car before buying, so this part type is held rather than guessed. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28948]);
+], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28948,29156]);
 RPF_REGISTER("g|2095", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

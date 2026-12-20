@@ -1036,7 +1036,29 @@ rows: [
 companion: '<b>Interval verified for 2026, number held:</b> the genuine 2026 Duramax supplement\'s Maintenance Schedule (p.60) reads <b>Replace fuel filter every 36,000 km (22,500 mi), or every two years, or when the CHANGE FUEL FILTER message comes on, whichever comes first</b> — sooner with biodiesel use, excessive dust, off-road or extended towing (towing is this truck\'s home ground — do not stretch it). The supplement carries a full Fuel Filter Replacement procedure (p.24) and a fuel filter life display. <b>No filter part number is printed in the 2026 books read</b>, so none is headlined — confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19606,19774]);
-RPF_REGISTER("g|2135", [
+RPF_REGISTER("g|2119", [
+{
+partId: 'ev-system-coolant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'EV System Coolant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'EV System Coolant - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'EV System Coolant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'EV System Coolant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the inverter/power-control-unit cooling loop on this hybrid is a separate circuit with its own reservoir, pump and radiator (its parts are in the Cooling entries already in this catalog), and per the coolant entry already in this catalog both circuits fill with the same Toyota Super Long Life Coolant - there is no separate EV-only coolant product for this car. No separate EV coolant number is printed here; service the inverter loop from the coolant/antifreeze entry. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'EV System Coolant — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'EV System Coolant - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'EV System Coolant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'EV System Coolant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hybrid/inverter system coolant specification and part for this car were not verified in this build - the coolant type is confirmed from the car and its documentation before buying, never guessed, so this part type is held rather than printed unverified. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26645,29152]);
+RPF_REGISTER("g|2137", [
 {
 partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Power Steering Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',

@@ -1152,5 +1152,15 @@ rows: [
 { brand: 'Infiniti', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the washer fluid specification is a standard owner-service item - the fluid used is matched to the climate the car is driven in, and the reservoir is never filled with plain water in freezing conditions. Scoped 2016-2021 here because a separate verified 2022-only washer fluid entry already exists for this car. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Windshield Washer Fluid — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> windshield washer fluid is used on this car; no specific branded product is printed here - washer fluid is chosen by climate and label specification, so this part type is held as a specification entry rather than a numbered part. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28950]);
+], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28950,29158]);

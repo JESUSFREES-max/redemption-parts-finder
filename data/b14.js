@@ -867,5 +867,15 @@ rows: [
 { brand: 'Infiniti', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> transmission mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on proven collapse, separation or excess movement first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-mount', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Transmission Mount — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transaxle mounts ARE fitted; their numbers by position were not verified in this build - a mount is condemned on proven collapse, cracking or movement traced to it, and the removed mount is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25901,26195,26435,26530,26839,26993,27210,27419,27643,27856,28070,28261,28486,28724,28937]);
+], [25901,26195,26435,26530,26839,26993,27210,27419,27643,27856,28070,28261,28486,28724,28937,29126]);
