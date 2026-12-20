@@ -2139,8 +2139,8 @@ partId: 'head-gasket-set', make: 'Toyota', model: 'Prius', submodel: 'Prius', mo
 title: 'Head Gasket Set — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '04112-37254',
 rows: [
-{ brand: 'Toyota (OEM)', part: '04112-37254', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '04112-37254', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Fel-Pro', part: 'HS 26515 PT-1 (set)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B01ENWWJ0E?tag=redemptionm06-20' },
+{ brand: 'Fel-Pro', part: 'HS 26515 PT-1 (set)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fhead-gasket-set%2Ffelpro%2Ffphs26515pt1' }, { brand: 'Toyota (OEM)', part: '04112-37254', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Toyota valve grind (head) gasket kit, current dealer number <b>04112-37254</b>, superseding 04112-37250 through 04112-37253. The EPC splits the kit by production: 04112-37250 (04/2009–09/2011), 04112-37251 (12/2011–01/2012), 04112-37252 (03/2012–01/2015) — order by VIN so the kit matches the head gasket revision. The head gasket alone also splits: <b>11115-37051</b> (to 09/2011) and <b>11115-37060</b> (12/2011 onward, later 11115-37061). The full overhaul kit is the separate 04111-3731x series. Kit quantity <b>1</b> per engine; head bolts are not the gasket kit — check them separately. Sources: autoparts.toyota.com dealer page for 04112-37254, ToyoDIY diagrams 11-03 and 11-04.',
 },
@@ -2150,7 +2150,7 @@ title: 'Intake Manifold Gasket — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '17177-37030',
 rows: [
 { brand: 'Toyota (OEM)', part: '17177-37030', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '17177-37030', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Fel-Pro', part: 'MS 97144 (set)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fintake-manifold-gasket%2Ffelpro%2Ffpms97144' }, { brand: 'Toyota (OEM)', part: '17177-37030', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Gasket, intake manifold to head No.1, PNC 17177, quantity <b>1</b>: <b>17177-37030</b>, superseded by 17177-0T020 in the current dealer catalog (listed as the previous version). Renew it every time the manifold comes off — it must come off for knock sensor and PCV work, and the EGR passages in this manifold are a known carbon-clog job on this engine. Sources: PartSouq ZVW30 Manifold diagram 17-01, autoparts.toyota.com dealer page for 17177-0T020, ToyoDIY diagram 17-01.',
 },
@@ -2269,7 +2269,7 @@ partId: 'oil-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', mot
 title: 'Oil Drain Plug — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '90341-12012',
 rows: [
-{ brand: 'Toyota (OEM)', part: '90341-12012', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dorman', part: '090-049CD (each, M12-1.25)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B07QNLNDKV?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '90341-12012', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Oil pan drain plug, PNC 12101A, quantity <b>1</b>: <b>90341-12012</b>. Its gasket is a separate, replace-every-oil-change part: <b>90430-12031</b>, quantity <b>1</b> — never reuse the old drain plug gasket. Source: ToyoDIY US diagram 11-05 Cylinder Block, 2012 Prius.',
@@ -2431,7 +2431,7 @@ title: 'Thermostat (Water Inlet Sub-Assembly with Thermostat) — 2010–2015 To
 oemBrand: 'Toyota (OEM)', oemPart: '16031-37010',
 rows: [
 { brand: 'Toyota (OEM)', part: '16031-37010', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '16031-37010', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'AISIN', part: 'THT-017 (thermostat with housing, each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fthermostat%2Faisin%2Fasctht017' }, { brand: 'Toyota (OEM)', part: '16031-37010', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Toyota does not sell a bare thermostat cartridge for this car in the EPC — it is the <b>water inlet sub-assembly with thermostat, 16031-37010</b>, quantity <b>1</b>, read on the PartSouq Radiator & Water Outlet diagram and confirmed on Toyota and Lexus dealer pages. Opening temperature is about <b>82°C</b>. Fit a new water inlet housing gasket (see thermostat-o-ring entry) whenever it is opened. Sources: PartSouq ZVW30 diagram 1603, autoparts.toyota.com, parts.lexus.com.',
 },
@@ -2511,7 +2511,7 @@ title: 'Coolant Reservoir (Engine Reserve Tank) — 2010–2015 Toyota Prius (1.
 oemBrand: 'Toyota (OEM)', oemPart: '16480-28080',
 rows: [
 { brand: 'Toyota (OEM)', part: '16480-28080', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '16480-28080', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Dorman', part: '603-782 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fcoolant-reservoir%2Fdorman%2Frb603782' }, { brand: 'Toyota (OEM)', part: '16480-28080', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Engine coolant reserve tank, <b>16480-28080</b>, quantity <b>1</b>, sold without the cap — order the cap separately (see radiator-cap entry). Read on both the 2009 and 2012 PartSouq Radiator & Water Outlet pages, so no split was seen. Do not confuse it with the separate inverter reserve tank, <b>G92A0-47010</b> (later G92A0-47011 family) on the inverter-cooling diagram. Source: PartSouq diagram 1603.',
 },
@@ -2783,7 +2783,7 @@ title: 'Ball Joint (Front Lower) — 2010–2015 Toyota Prius (1.8L Hybrid, Per 
 oemBrand: 'Toyota (OEM)', oemPart: '43330-49185',
 rows: [
 { brand: 'Toyota (OEM)', part: '43330-49185', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '43330-49185', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Moog', part: 'K500207 (each - front lower, per side; job takes 2)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fball-joint%2Fmoog%2Fmok500207' }, { brand: 'Toyota (OEM)', part: '43330-49185', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Front lower ball joint assembly <b>43330-49185</b>, <b>same number left and right, 1 per side, 2 per car</b>, in every PartSouq ZVW30 front axle arm diagram read first-hand (early and late production). It bolts to the lower arm — it is <b>not</b> part of the arm number (<b>48068-47050 / 48069-47050</b>) and is replaced separately. Castle nut <b>90171-14013</b> is listed with it in the diagram. Source: PartSouq factory catalog, ZVW30.'
 },
@@ -2812,8 +2812,8 @@ partId: 'sway-bar-link', make: 'Toyota', model: 'Prius', submodel: 'Prius', moto
 title: 'Sway Bar Link (Front) — 2010–2015 Toyota Prius (1.8L Hybrid, Per Side; No Rear Bar Fitted)',
 oemBrand: 'Toyota (OEM)', oemPart: '48820-47020 (front, both sides)',
 rows: [
-{ brand: 'Toyota (OEM)', part: '48820-47020 (front, both sides)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '48820-47020 (front, both sides)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Moog', part: 'K750043 (each - front; job takes 2)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B001ILOGJG?tag=redemptionm06-20' },
+{ brand: 'Moog', part: 'K750043 (each - front; job takes 2)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fsway-bar-link%2Fmoog%2Fmok750043' }, { brand: 'Toyota (OEM)', part: '48820-47020 (front, both sides)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Front stabilizer link <b>48820-47020</b>, <b>same number left and right, 1 per side, 2 per car</b>, in the PartSouq ZVW30 front spring & shock diagram read first-hand for early, facelift and late cars. REAR: the ZVW30 rear diagram read first-hand shows a torsion-beam axle with <b>no rear stabilizer bar, link or bush</b> — there is no rear sway-bar link to order on this car. A brief 2011 European-catalog Type A link (<b>48820-42030</b>) appears in some non-US diagrams; US cars use <b>48820-47020</b> — identify by the link removed if in doubt. Source: PartSouq factory catalog, ZVW30.'
 },
@@ -2833,7 +2833,7 @@ title: 'Wheel Hub Assembly — 2010–2015 Toyota Prius (1.8L Hybrid, Front And 
 oemBrand: 'Toyota (OEM)', oemPart: 'Front 43550-47011 (supersedes 43550-47010) / Rear 42450-47040',
 rows: [
 { brand: 'Toyota (OEM)', part: 'Front 43550-47011 (supersedes 43550-47010) / Rear 42450-47040', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Front 43550-47011 (supersedes 43550-47010) / Rear 42450-47040', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Timken', part: 'HA590411 (each - FRONT hub assembly)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fwheel-hub%2Ftimken%2Ftmha590411' }, { brand: 'Moog', part: '512505 (each - REAR hub assembly)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fwheel-hub%2Fmoog%2Fmo512505' }, { brand: 'Toyota (OEM)', part: 'Front 43550-47011 (supersedes 43550-47010) / Rear 42450-47040', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Bolt-on hub & bearing assemblies, <b>1 per corner</b>. FRONT: <b>43550-47011</b>, the supersession of <b>43550-47010</b> (Toyota dealer parts record read this run: 43550-47010 fits 2010–2013 and is replaced by 43550-47011; dealer listing shows 43550-47011 for 2010–2015), same unit left and right, with the ABS magnetic encoder built in. REAR: <b>42450-47040</b> for the whole 2010–2015 run, same unit left and right. Front and rear hubs are <b>different parts and do not interchange</b>. Sources: Toyota dealer parts pages (ToyotaPartsDeal / Sparks Toyota) and aftermarket crosses naming the same OE numbers, corroborating only.'
 },
@@ -2903,7 +2903,7 @@ title: 'TPMS Sensor (Tire Pressure Monitor Valve) — 2010–2015 Toyota Prius (
 oemBrand: 'Toyota (OEM)', oemPart: '42607-33011',
 rows: [
 { brand: 'Toyota (OEM)', part: '42607-33011', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '42607-33011', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Denso', part: '550-0103 (each; 4 for a full set)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Ftpms-sensor%2Fdenso%2Fnp5500103' }, { brand: 'Toyota (OEM)', part: '42607-33011', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Tire pressure monitor valve sub-assembly <b>42607-33011</b>, <b>4 per car (1 per road wheel)</b>, in the Toyota EPC disc wheel diagram read first-hand (2012 ZVW30, diagram 41-03); the valve fitting kit in the same diagram is <b>04423-33030</b>. The compact spare is <b>not</b> fitted with a TPMS valve (owner’s manual). Sensor IDs must be registered/relearned to the car after replacement — a new sensor alone does not clear the warning light. Aftermarket listings name the same sensor family as PMV-107J / 42607-33021; the number headlined here is the one in the Toyota diagram read. Source: Toyota EPC mirror (ToyoDIY), ZVW30.'
 },
