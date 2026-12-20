@@ -828,5 +828,15 @@ rows: [
 { brand: 'Dodge', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hoses ARE fitted; their numbers were not verified in this build - each hose is matched to the hose removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Heater Hose - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Heater Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted; their numbers by position were not verified in this build - a hose is replaced on proven softening, swelling, cracking or leakage, and the removed hose is matched before buying. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25875,26218,26457,26677,26867,27084,27306,27516,27737,27947,28157,28363,28577,28756]);
+], [25875,26218,26457,26677,26867,27084,27306,27516,27737,27947,28157,28363,28577,28756,28970]);

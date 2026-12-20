@@ -527,8 +527,18 @@ rows: [
 { brand: 'Dodge', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build (front, and rear where fitted) - a blower fault is proven by power, ground and resistor/module testing before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Blower Motor - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
+oemBrand: 'Infiniti', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'Infiniti', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a blower fault is proven by power, ground and control-signal testing before a motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25448,25894,26245,26479,26556,26896,27113,27286,27551,27717,27929,28187,28390,28547,28771]);
+], [25448,25894,26245,26479,26556,26896,27113,27286,27551,27717,27929,28187,28390,28547,28771,28975]);
 RPF_REGISTER("g|2031", [
 {
 partId: 'fuel-pump-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
