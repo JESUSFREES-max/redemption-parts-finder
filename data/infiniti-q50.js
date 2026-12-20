@@ -138,7 +138,7 @@ title: 'Front Brake Pads (Standard) — Infiniti Q50 (Brembo P 56 106 — OEM nu
 oemBrand: 'Brembo (maker data)', oemPart: 'Brembo P 56 106 (FMSI D1736)',
 rows: [
 { brand: 'Brembo', part: 'P 56 106', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Brembo', part: 'P 56 106', price: '—', where: 'eBay', nolisting: true }
+{ brand: 'PowerStop', part: '17-1736 (front axle set - standard brakes only)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FInfiniti%2FQ50%2FPowerstop%2FBrake_Pad_Set%2F2019%2FLuxe%2F6_Cyl_3-dot-0L%2FP15171736.html' }, { brand: 'Brembo', part: 'P56106N (front axle set - standard brakes only)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FInfiniti%2FQ50%2FBrembo%2FBrake_Pad_Set%2F2019%2FLuxe%2F6_Cyl_3-dot-0L%2FBRP56106N.html' }, { brand: 'Brembo', part: 'P 56 106', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Maker row carries this entry: <b>Brembo\'s own catalog</b> number <b>P 56 106</b> (Akebono system, FMSI D1736 shape) for the standard (non-Sport) Q50 front brake. <b>OEM number HELD:</b> D1060-4GA0A / -4GA5A / -4CC0A all appear in cross lists and no EPC source separates them, so none is printed as the Q50 number. <b>Sport / Red Sport cars are different</b> (Akebono 4-piston, 355 mm discs) — their pad number is held entirely; do not use this pad on a Sport. No verified specific listing yet — grey rows.'
 },

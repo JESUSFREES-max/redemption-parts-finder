@@ -222,7 +222,7 @@ title: 'Rear Brake Pads — 2011–2017 Lexus CT 200h (04466-76012, FMSI D1423; 
 oemBrand: 'Lexus (OEM)', oemPart: '04466-76012 — FMSI 8463-D1423',
 rows: [
 { brand: 'Lexus (OEM)', part: '04466-76012', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: '04466-76012', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'PowerStop', part: '17-1423 (rear axle set)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FLexus%2FCT200h%2FPowerstop%2FBrake_Pad_Set%2F2015%2FBase%2F4_Cyl_1-dot-8L%2FP15171423.html' }, { brand: 'Akebono', part: 'ACT1354C (rear axle set - replaces OE 04466-76012)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FLexus%2FCT200h%2FAkebono%2FBrake_Pad_Set%2F2015%2FBase%2F4_Cyl_1-dot-8L%2FAKACT1354C.html' }, { brand: 'Lexus (OEM)', part: '04466-76012', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Lexus Impact chart: CT200h ZWA10 rear 04466-76012 for both 12/2010-12/2013 and 12/2013-07/2017; DRiV/Wagner OEX1423 detail lists Lexus CT200h 2011-2017 rear, FMSI 8463-D1423. <b>The pad does not split, but early fit-kit hardware does</b> (04948-76000 vs 04948-47010 by ZWA10 variant through 12/2013; 04948-76000 after; shim kit 04946-47070). Same D1423 shape does NOT prove the same rear rotor diameter — see the two-design rear rotor entry. No verified specific listing yet — grey rows.'
 },
@@ -243,7 +243,7 @@ title: 'Rear Brake Rotors — 2011–2017 Lexus CT 200h (TWO DIAMETERS: 259 or 2
 oemBrand: 'Lexus (OEM)', oemPart: '259 mm: 42431-12310 group OR 279 mm: 42431-52160 — verify by measurement/VIN',
 rows: [
 { brand: 'Lexus (OEM)', part: '259 mm or 279 mm (measure)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: '259 mm or 279 mm (measure)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'PowerStop', part: 'JBR1560EVC (set of 2 - 279 mm design ONLY, measure first)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FLexus%2FCT200h%2FPowerstop%2FBrake_Disc%2F2015%2FBase%2F4_Cyl_1-dot-8L%2FSET-P15JBR1560EVC-2.html' }, { brand: 'Lexus (OEM)', part: '259 mm or 279 mm (measure)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Both designs exist in US cataloging and neither universal claim is safe.</b> 259 mm solid (Brembo 08.A534.31, Wagner BD126558, Raybestos 580704; 9 mm thick, 7.5 mm minimum) and 279 mm (Brembo 08.D416.11, Wagner BD180447, Raybestos 980916, EBC RK7577 listed 2011-2017 CT200h rear 279 mm). A US application explicitly distinguishes 2011-2014 CT200h with 259 mm from 2011-2014 with 279 mm, but the deciding factor — F SPORT, package, production or equipment — was not cleanly proven. Many Prius/CT kits silently supply the 259 mm Prius-size rotor for every CT. <b>Measure the old rotor (259 mm is about 10.2 in, 279 mm about 11.0 in) or verify by VIN before ordering.</b> No verified specific listing yet — grey rows.'
 },
