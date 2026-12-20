@@ -1188,5 +1188,15 @@ rows: [
 { brand: 'Toyota', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rear cabin air filter form was not verified in this build - see also the cabin air filter entry for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Rear Cabin Air Filter - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear cabin air filter form was not verified in this build - whether this car carries a separate rear filter and its form are confirmed on the car before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26642,26845,26999,27665,27878,28140]);
+], [26642,26845,26999,27665,27878,28140,28522]);

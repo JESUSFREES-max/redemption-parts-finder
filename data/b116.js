@@ -1104,8 +1104,18 @@ rows: [
 { brand: 'Kia', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the high-pressure pump drive follower on this engine was not verified in this build - its form is confirmed on the engine before ordering, and it is counted with any high-pressure pump job. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'HPFP Cam Follower - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an HPFP cam follower form was not verified in this build - the follower form at the pump drive is matched to the one removed when the pump is serviced, and it is inspected for wear at that time. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26008,27258,27467,27690,27901]);
+], [26008,27258,27467,27690,27901,28517]);
 RPF_REGISTER("g|2128", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

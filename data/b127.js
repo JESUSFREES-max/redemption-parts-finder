@@ -1286,8 +1286,18 @@ rows: [
 { brand: 'Chevrolet', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel pressure regulator IS fitted; its number was not verified in this build - a regulator fault is proven by fuel pressure testing (key-on, running and vacuum-applied) before it is condemned, ruling out the pump and filter first. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Fuel Pressure Regulator - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pressure regulator form was not verified in this build - whether regulation is by a separate regulator or by pump control on this car is confirmed on the car before ordering, and pressure is proven with a gauge first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321]);
+], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511]);
 RPF_REGISTER("g|2088", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
