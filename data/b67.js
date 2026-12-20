@@ -632,3 +632,25 @@ rows: [
 companion: '<b>Held honestly:</b> radiator hoses ARE fitted (upper and lower, verified as part types in batch 1374) and in Honda practice they seal on the radiator and engine outlet/inlet necks with clamps - no separate radiator hose seal for this car was read in a primary Honda source in this build, and a separate seal is not assumed to be a Honda part for this car. No seal number is printed rather than inventing one for a clamped hose joint. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26124,26384]);
+RPF_REGISTER("g|2123", [
+{
+partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Hybrid Battery Pack - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hybrid battery pack IS fitted and its form IS verified from the Lexus 2011 RX 450h release (pressroom.lexus.com, re-read this run): a compact 288V DC nickel-metal-hydride (NiMH) pack under the rear seat, boosted to 650V by the power control unit. The pack is a high-voltage, dealer-level assembly - no pack part number is printed and a pack is never ordered from a general listing; pack faults are diagnosed at the module level first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Hybrid Battery Pack — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Hybrid Battery Pack - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a hybrid battery pack IS fitted; its number was not verified in this build - a pack is condemned only on proven cell/block failure from hybrid-system diagnostics after cooling, wiring and control causes are ruled out first, and the pack is matched by VIN before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26660,29180]);

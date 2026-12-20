@@ -588,8 +588,18 @@ rows: [
 { brand: 'Infiniti', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by seal and EVAP pressure testing before a cap is condemned. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Fuel Filler Cap — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap is replaced on proven seal failure after it is reseated until it clicks and the evaporative fault is rechecked first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12080,12287,25408,26210,26450,26654,26859,27013,27230,27439,27678,27969,28149,28357,28532,28748,28952]);
+], [12080,12287,25408,26210,26450,26654,26859,27013,27230,27439,27678,27969,28149,28357,28532,28748,28952,29193]);
 RPF_REGISTER("g|1132", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
@@ -1156,7 +1166,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant pipes ARE fitted; their numbers by position were not verified in this build - a pipe is replaced on proven corrosion or leakage, and the removed pipe is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239,28464,28667,28864,29067]);
-RPF_REGISTER("g|2131", [
+RPF_REGISTER("g|2134", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',

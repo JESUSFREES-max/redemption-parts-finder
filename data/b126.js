@@ -880,5 +880,15 @@ rows: [
 { brand: 'Infiniti', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheels ARE fitted; their numbers by size and style were not verified in this build - the diameter, width, offset and bolt pattern are read off the wheel fitted to the specific car before buying. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Wheel / Rim — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels ARE fitted; their numbers by size and trim were not verified in this build - the wheel fitted to the specific car is matched by size, offset and VIN before ordering. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26034,26252,26473,26665,26903,27120,27333,27543,27756,27982,28194,28397,28602,28799,29002]);
+], [26034,26252,26473,26665,26903,27120,27333,27543,27756,27982,28194,28397,28602,28799,29002,29200]);

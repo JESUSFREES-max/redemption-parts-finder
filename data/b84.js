@@ -922,8 +922,18 @@ rows: [
 { brand: 'Infiniti', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield IS fitted; was not verified was not verified in this build - glass is replaced on proven damage; the exact glass variant (sensors, camera and heating options fitted to the specific car) is confirmed by VIN before ordering. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Windshield — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield IS fitted; its number was not verified in this build - glass is replaced on proven cracking or damage, and the glass fitted to the specific car (sensors/camera options) is matched by VIN before ordering. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11091,26029,26232,26466,26691,26883,27100,27322,27532,27768,27967,28173,28376,28592,28790,28992]);
+], [11091,26029,26232,26466,26691,26883,27100,27322,27532,27768,27967,28173,28376,28592,28790,28992,29174]);
 RPF_REGISTER("g|1030", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,

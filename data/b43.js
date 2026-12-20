@@ -809,7 +809,7 @@ rows: [
 companion: '<b>Held honestly:</b> the reduction gear arrangement for this hybrid transaxle was not verified in this build - whether it is serviced separately from the transaxle ATF on the specific car is confirmed before ordering, so this part type is held rather than guessed. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26647,29154]);
-RPF_REGISTER("g|2140", [
+RPF_REGISTER("g|2143", [
 {
 partId: 'e-lsd-fluid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'e-LSD Fluid - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',

@@ -1058,7 +1058,7 @@ rows: [
 companion: '<b>Held honestly:</b> the hybrid/inverter system coolant specification and part for this car were not verified in this build - the coolant type is confirmed from the car and its documentation before buying, never guessed, so this part type is held rather than printed unverified. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26645,29152]);
-RPF_REGISTER("g|2137", [
+RPF_REGISTER("g|2140", [
 {
 partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Power Steering Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
