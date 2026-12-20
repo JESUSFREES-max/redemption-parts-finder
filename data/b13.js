@@ -626,8 +626,18 @@ rows: [
 { brand: 'Lexus', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a steering rack IS fitted; its number was not verified in this build - this car uses an electric rack; a rack is condemned only on proven play, noise or assist failure after power, ground and control testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Rack & Pinion Steering Gear - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rack and pinion steering gear IS fitted; its number was not verified in this build - a rack is condemned only on proven internal leakage or play after the tie rods, pump supply and fluid are proven first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506]);
+], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698]);
 RPF_REGISTER("g|2110", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

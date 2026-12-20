@@ -966,8 +966,18 @@ rows: [
 { brand: 'Lexus', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - a booster fault is proven by pedal-feel, vacuum/assist and hold testing before the booster is condemned. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Brake Booster - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - a booster fault is proven by vacuum and pedal testing before the booster is condemned. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25886,26117,26387,26507,26768,27053,27270,27479,27701,27913,28083,28288,28557]);
+], [25886,26117,26387,26507,26768,27053,27270,27479,27701,27913,28083,28288,28557,28680]);
 RPF_REGISTER("g|2015", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

@@ -424,8 +424,18 @@ rows: [
 { brand: 'Lexus', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> door lock actuators ARE fitted; their numbers by door were not verified in this build - the door is matched to the actuator removed before ordering, and an actuator fault is proven by command and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Door Lock Actuator - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door lock actuators ARE fitted (including the sliding doors); their numbers by door were not verified in this build - the door is matched before ordering, and a fault is proven by command and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109,28564]);
+], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109,28564,28703]);
 RPF_REGISTER("g|1993", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -658,8 +668,18 @@ rows: [
 { brand: 'Lexus', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a radiator hose O-ring size was not verified in this build - where a hose joint uses a ring, it is sized from the old ring at that joint before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Radiator Hose O-Ring - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator hose O-ring size was not verified in this build - the O-ring is sized from the one removed before buying. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469]);
+], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469,28672]);
 RPF_REGISTER("g|2034", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

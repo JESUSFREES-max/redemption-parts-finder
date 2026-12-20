@@ -853,5 +853,15 @@ rows: [
 { brand: 'Lexus', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> control arms ARE fitted; their numbers by position and side were not verified in this build - the position, side and bushing/ball-joint form are matched to the arm removed before ordering, and an arm is condemned on proven bushing or joint failure. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Control Arm - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> control arms ARE fitted; their numbers by position were not verified in this build - see also the front control arm entry for this car, and an arm is condemned on proven bushing or ball-joint failure first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26129,26511,26773,27017,27234,27443,27650,27863,28091,28293,28493]);
+], [26129,26511,26773,27017,27234,27443,27650,27863,28091,28293,28493,28685]);

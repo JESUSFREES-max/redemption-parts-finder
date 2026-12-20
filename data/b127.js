@@ -1306,8 +1306,18 @@ rows: [
 { brand: 'Lexus', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel pressure regulator form was not verified in this build - whether regulation is by a separate regulator or by pump control on this car is confirmed on the car before ordering, and pressure is proven with a gauge first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Fuel Pressure Regulator - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this van carries a serviceable separate fuel pressure regulator, or regulation is in the pump module, was not verified in this build - that form is confirmed on the van before ordering, and pressure is proven with a gauge first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511]);
+], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511,28699]);
 RPF_REGISTER("g|2087", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
