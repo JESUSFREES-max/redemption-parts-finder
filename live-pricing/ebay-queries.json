@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20T01:32:04.316815+00:00",
+ "generatedAt": "2026-12-20T05:17:09.962767+00:00",
  "source": "index.html + data/*.js ebay.com/sch/i.html _nkw values (510 files scanned)",
- "uniqueQueries": 255,
- "totalEbaySearchRowOccurrences": 685,
+ "uniqueQueries": 252,
+ "totalEbaySearchRowOccurrences": 682,
  "queries": [
   {
    "query": "FRAM CF12157 cabin air filter",
@@ -897,19 +897,7 @@
    "rows": 1
   },
   {
-   "query": "Fleetguard LF16035 oil filter",
-   "rows": 1
-  },
-  {
    "query": "FRAM PH3976A oil filter",
-   "rows": 1
-  },
-  {
-   "query": "Fleetguard AF27684 air filter",
-   "rows": 1
-  },
-  {
-   "query": "Mopar 68157291AA fuel filter",
    "rows": 1
   },
   {
