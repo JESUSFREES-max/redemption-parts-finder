@@ -724,7 +724,7 @@ var CATEGORIES = [
 // First user: C-HR rear brake pads (build-date split, both pads verified
 // from Toyota's Fast Moving Parts Catalog: 04466-10010 to 05/2018
 // production, 04466-F4010 from 06/2018, Japan-built ZGX10).
-var RPF_BUILD = '85031ec87881';
+var RPF_BUILD = '54b4963be33a';
 var VERIFIED = [];
 // ================= ON-DEMAND CATALOG (page split, 2026-12-17) =================
 // The catalog no longer rides inside this page. Each vehicle's entries
@@ -1845,10 +1845,14 @@ return all;
 // loader (trailing script block) fills from
 // live-pricing/ebay-prices.json, keyed by the row's own _nkw query
 // decoded exactly as extract-ebay-queries.py decodes it (unquote_plus
-// + strip). /itm/ rows, grey rows and non-eBay rows get no span —
-// no matching priced query, no printed price.
+// + strip). Since 2026-12-20 a live /itm/ row gets the same span keyed
+// "itm:<item id>" — the item leg of fetch-ebay-prices.mjs prices those
+// keys via getItem into the same ebay-prices.json. Grey rows and
+// non-eBay rows get no span — no matching priced key, no printed price.
 function ebayPriceSpan(r) {
 if (r.where !== 'eBay' || !r.url) return '';
+var itm = r.url.match(/ebay\.com\/itm\/(\d+)/);
+if (itm) return '<span class="ebay-price" data-q="' + encodeURIComponent('itm:' + itm[1]) + '" hidden></span>';
 if (r.url.indexOf('/sch/i.html') === -1) return '';
 var m = r.url.match(/[?&]_nkw=([^&]*)/);
 if (!m) return '';
@@ -2676,6 +2680,12 @@ return st;
 } catch (e) { return null; }
 }
 function restoreRpfStateNow() {
+// LOGO = CLEAN HOME (De, 2026-12-20): a ?norestore=1 load — the
+// homepage's embedded Finder on a logo / Back-to-Home arrival — skips
+// the session restore for this load only. The saved state is left
+// untouched; a direct Finder visit still resumes where the visitor
+// left off.
+if (/[?&]norestore=1(?:&|$)/.test(location.search)) return;
 var st = loadRpfState();
 if (!st) return;
 if (st.vehicle && st.vehicle.make && st.vehicle.model) {
@@ -2765,6 +2775,9 @@ if (document.visibilityState === 'hidden') rfPlaceSave();
 });
 function rfPlaceRestore() {
 try {
+// LOGO = CLEAN HOME (De, 2026-12-20): no scroll restore on a
+// ?norestore=1 load (logo / Back-to-Home arrival via the homepage).
+if (/[?&]norestore=1(?:&|$)/.test(location.search)) return;
 var raw = localStorage.getItem(RF_PLACE_KEY);
 if (!raw) return;
 var st = JSON.parse(raw);
