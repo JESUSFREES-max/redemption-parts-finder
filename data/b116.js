@@ -1166,5 +1166,15 @@ rows: [
 { brand: 'Kia', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rear wiper blade IS fitted; its length was not verified in this build - blade length is measured on the blade removed from this car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Rear Wiper Blade - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear wiper blade size was not verified in this build - the blade length is measured off the blade removed before buying. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26687,26879,27096,27764,27963]);
+], [26687,26879,27096,27764,27963,28588]);

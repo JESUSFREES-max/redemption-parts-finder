@@ -414,8 +414,18 @@ rows: [
 { brand: 'Toyota', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> door lock actuators ARE fitted; the 1998-1999 numbers by door were not verified in this build - the verified catalog entry for this car line covers 2000-2002 front doors only, so this year is held rather than extended without a primary Toyota source; an actuator fault is proven by power, ground and latch testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Door Lock Actuator - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door lock actuators ARE fitted; their numbers by door were not verified in this build - the door is matched to the actuator removed before ordering, and an actuator fault is proven by command and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109]);
+], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109,28564]);
 RPF_REGISTER("g|1994", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -526,8 +536,18 @@ rows: [
 { brand: 'Toyota', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a headlight assembly IS fitted; its number was not verified in this build by side - an assembly is replaced on proven damage or lens failure, and aim is checked after replacement. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Headlight Assembly - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side and by lamp option were not verified in this build - the side and option are matched to the assembly removed before ordering, and an assembly is replaced on proven damage or internal failure first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160]);
+], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160,28580]);
 RPF_REGISTER("g|2028", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

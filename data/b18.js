@@ -634,5 +634,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ground straps ARE fitted; their numbers by run were not verified in this build - a strap is replaced on proven voltage drop or corrosion damage, matched by length and eyelet form to the strap removed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Ground Strap - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ground straps ARE fitted; their numbers and locations were not verified in this build - a ground fault is proven by voltage-drop testing under load before a strap is condemned, and the mating surfaces are cleaned to bright metal at fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25925,26150,26402,26625,26794,27063,27299,27509,27730,27972,28112,28313]);
+], [25925,26150,26402,26625,26794,27063,27299,27509,27730,27972,28112,28313,28567]);

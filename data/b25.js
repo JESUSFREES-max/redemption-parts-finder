@@ -441,5 +441,15 @@ rows: [
 { brand: 'Toyota', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a water pump drive belt form was not verified in this build - on this engine the pump drive arrangement is confirmed on the car before ordering, and see also the serpentine and drive belt entries. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Water Pump Drive Belt - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Water Pump Drive Belt - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump drive belt form was not verified in this build - how the water pump on this engine is driven is confirmed on the car before ordering, and no separate belt is bought until that drive form is proven in hand. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26673,26863,27080,27302,27512,27733,27943,28153]);
+], [26673,26863,27080,27302,27512,27733,27943,28153,28573]);

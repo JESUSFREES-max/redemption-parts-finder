@@ -846,8 +846,18 @@ rows: [
 { brand: 'Chevrolet', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no tire mobility kit number was verified in this build - mobility kits are a later, spare-less arrangement; this car carries a spare (see the spare tire entries), so no mobility kit is bought for it. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Tire Mobility Kit - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a tire mobility kit (sealant and inflator in place of a spare) was not verified in this build - the kit fitment is confirmed on the car before ordering; see also the spare tire entries for this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26038,26909,27126,27339,27549,27762,27988,28200,28403]);
+], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607]);
 RPF_REGISTER("g|2110", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -938,5 +948,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery cables ARE fitted; their numbers by run were not verified in this build - a cable is replaced on proven voltage drop or corrosion damage, matched by length and terminal form to the cable removed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Battery Cables - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables ARE fitted; their numbers were not verified in this build - a cable fault is proven by voltage-drop testing under load before a cable is condemned, and corroded ends are cleaned and protected first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26620,26789,27058,27294,27504,27725,27937,28107,28309]);
+], [26620,26789,27058,27294,27504,27725,27937,28107,28309,28562]);

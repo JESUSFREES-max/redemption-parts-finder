@@ -788,5 +788,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hoses ARE fitted; their numbers by run were not verified in this build - a hose is matched by form, diameter and routing to the hose removed, and a soft, swollen or cracked hose is replaced, not reused. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Heater Hose - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Heater Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted; their numbers were not verified in this build - the hose is matched to the one removed before ordering, and a hose is replaced on proven cracking, swelling or leakage first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25875,26218,26457,26677,26867,27084,27306,27516,27737,27947,28157,28363]);
+], [25875,26218,26457,26677,26867,27084,27306,27516,27737,27947,28157,28363,28577]);

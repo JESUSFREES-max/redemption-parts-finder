@@ -1043,5 +1043,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a drive belt tensioner IS fitted; its number was not verified in this build - a tensioner fault is proven by pulley bearing, spring and travel testing, ruling out the belt itself, before it is condemned. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Drive Belt Tensioner - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a drive belt tensioner form was not verified in this build - whether this car carries a tensioner separate from the belt tensioner entry, and its form, are confirmed on the car before ordering; see also the belt tensioner entry for this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26023,26216,26455,26675,26865,27082,27304,27514,27735,27945,28155,28361]);
+], [26023,26216,26455,26675,26865,27082,27304,27514,27735,27945,28155,28361,28575]);

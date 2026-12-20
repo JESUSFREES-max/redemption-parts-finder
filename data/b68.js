@@ -875,8 +875,18 @@ rows: [
 { brand: 'Chevrolet', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an ignition switch IS fitted; its number was not verified in this build - a switch fault is proven by circuit testing across its positions before the switch is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Ignition Switch - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car uses push-button start; the start switch IS fitted; its number was not verified in this build - a switch fault is proven by scan and circuit testing, and a no-start is never blamed on the switch before the fob, brake switch and starter circuits are proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310]);
+], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310,28563]);
 RPF_REGISTER("g|2081", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

@@ -1386,8 +1386,18 @@ rows: [
 { brand: 'Chevrolet', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake hoses ARE fitted; their numbers by position were not verified in this build - a hose is matched by length, fittings and position to the hose removed, and a cracked or swollen hose is replaced, not reused. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Brake Hose - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake hoses ARE fitted; their numbers by position were not verified in this build - the position is matched to the hose removed before ordering, and a hose is replaced on proven cracking, bulging or leakage first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25884,26115,26386,26505,26766,27051,27268,27477,27699,27911,28081,28286]);
+], [25884,26115,26386,26505,26766,27051,27268,27477,27699,27911,28081,28286,28555]);
 RPF_REGISTER("g|2123", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

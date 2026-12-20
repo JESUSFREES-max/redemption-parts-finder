@@ -1447,5 +1447,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> vacuum hoses ARE fitted; they are matched by inside diameter and routing to the hose removed - a vacuum leak is proven by testing (smoke / gauge) before hoses are condemned by the metre. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Vacuum Hose - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum hose sizes for this car were not verified in this build - hose is sized from the hose removed at the joint being serviced, and a vacuum fault is proven by smoke or gauge testing before hose is blamed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948,28158,28364]);
+], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948,28158,28364,28578]);

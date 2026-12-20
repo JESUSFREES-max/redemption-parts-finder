@@ -892,8 +892,18 @@ rows: [
 { brand: 'Chevrolet', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield IS fitted; its number was not verified in this build - glass is replaced only on proven damage; the glass form and any mirror mount are matched to the glass removed before ordering. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Windshield - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield part form was not verified in this build - the glass form, including any camera, sensor and heating options carried in the glass, is matched to the glass being replaced by the glass installer before ordering, and camera calibration follows a glass replacement. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11091,26029,26232,26466,26691,26883,27100,27322,27532,27768,27967,28173,28376]);
+], [11091,26029,26232,26466,26691,26883,27100,27322,27532,27768,27967,28173,28376,28592]);
 RPF_REGISTER("g|1030", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,

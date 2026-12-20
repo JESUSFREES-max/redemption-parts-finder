@@ -1162,5 +1162,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a spare tire and jack kit IS fitted; its number was not verified in this build - the jack, tools and carrier form are matched to the kit in this car before ordering, and the spare is inspected and inflated on a schedule, not only when it is needed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Spare Tire & Jack Kit - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this car carries a spare tire and jack kit, and its form, were not verified in this build - the trunk/underfloor fitment is confirmed on the car before ordering; see also the spare tire and tire mobility kit entries for this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26036,26668,26906,27123,27336,27546,27759,27985,28197,28400]);
+], [26036,26668,26906,27123,27336,27546,27759,27985,28197,28400,28604]);
