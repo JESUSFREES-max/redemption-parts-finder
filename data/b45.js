@@ -615,8 +615,18 @@ rows: [
 { brand: 'Chevrolet', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a radiator IS fitted; its number was not verified in this build - a radiator is replaced on proven leakage or blockage, proven by a cooling-system pressure test first, never on age alone. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Radiator - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted; its number was not verified in this build - a radiator is replaced only on proven leakage or blockage. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11086,12146,12180,25853,26059,26311,26493,26723,26952,27169,27386,27603,27817,28029,28221]);
+], [11086,12146,12180,25853,26059,26311,26493,26723,26952,27169,27386,27603,27817,28029,28221,28447]);
 RPF_REGISTER("g|1187", [
 {
 partId: 'transmission-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -913,7 +923,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 coolant specification or a canister number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer records the split <b>LC-87 blue to Dec 2018 / LC-18 HT-12 green (canister 83192468442) from Jan 2019</b> — F48-era context, carried only; confirm the U11 spec and the colour in your reservoir before any fill, and never mix blue and green coolants. Total system capacity was printed in neither layer. Grey rows.'
 }
 ], [23010,23164]);
-RPF_REGISTER("g|2037", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'drive-belt-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Drive Belt Tensioner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

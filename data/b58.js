@@ -789,5 +789,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a thermostat IS fitted; its number was not verified in this build - a thermostat fault is proven by warm-up and temperature testing before the thermostat is condemned, and its seal is counted with the job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Thermostat - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted; its number was not verified in this build - a thermostat fault is proven by temperature testing before it is condemned. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20680,25852,26061,26293,26495,26730,26959,27176,27393,27610,27824,28033,28228]);
+], [20680,25852,26061,26293,26495,26730,26959,27176,27393,27610,27824,28033,28228,28453]);

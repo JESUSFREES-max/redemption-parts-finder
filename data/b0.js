@@ -1004,9 +1004,19 @@ rows: [
 { brand: 'Chevrolet', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> intake manifold gaskets ARE fitted; their individual numbers were not verified in this build - see also the intake manifold gasket set entry for this car. The known failure on these engines is the plastic-carrier lower intake gasket; the metal-carrier design is the preferred replacement, and the full caution on the head gasket set entry for this car applies. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Monte Carlo open). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Intake Manifold Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> intake manifold gaskets ARE fitted; their numbers were not verified in this build - gaskets are replaced when the manifold is removed or on proven leakage. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213]);
-RPF_REGISTER("g|2039", [
+], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213,28420]);
+RPF_REGISTER("g|2045", [
 {
 partId: 'wiper-blades-front', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Wiper Blades — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1118,7 +1128,7 @@ rows: [
 companion: '<b>Held honestly:</b> front wiper blades ARE fitted; their lengths by side were not verified in this build - blade length is measured on the blades removed from this car before ordering, and blades are priced as the front pair. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26025,26078,26686,26878,27095,27317,27527,27763,27962,28168,28371]);
-RPF_REGISTER("g|2110", [
+RPF_REGISTER("g|2116", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

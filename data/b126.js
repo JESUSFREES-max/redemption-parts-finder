@@ -720,7 +720,7 @@ rows: [
 companion: '<b>Held honestly:</b> front brake rotors ARE fitted; their number was not verified in this build - a rotor is replaced on measured thickness and runout, never on appearance alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25847,26112,26321,26763,27048,27265,27474,27908,28078]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2052", [
 {
 partId: 'wheel-rim', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wheel / Rim — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

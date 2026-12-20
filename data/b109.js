@@ -1110,7 +1110,7 @@ rows: [
 companion: '<b>Held honestly:</b> a belt tensioner IS fitted; its number was not verified in this build - see also the drive belt tensioner entry for this car, and never buy both views for the same job; a tensioner fault is proven by travel, bearing and belt-tracking checks first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25855,26215,26454,26674,26864,27081,27303,27513,27734,27944,28154]);
-RPF_REGISTER("g|2063", [
+RPF_REGISTER("g|2069", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Front Suspension Strut — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -694,7 +694,7 @@ rows: [
 companion: '<b>Held honestly for 2026.</b> This entry plus the transmission-fluid entry are where the gas set\'s engine-oil slot lives in the EV layers (Batch 1094 treatment): there is no engine on this truck and no engine-oil filter exists for it. Whether the 2026 Silverado EV\'s drive units carry a serviceable oil filter at all is not stated in any primary source read this run — no 2026 owner manual was reachable, and the live Silverado EV layer likewise prints no drive-unit filter (its transmission-fluid entry holds \'any filter\' with the capacities) — so neither the part\'s existence as a service item nor any number is asserted here, and no filter is copied from another GM EV or from an aftermarket cross. If a filter is found on the unit at service time, match the number on the part removed. Grey rows are placeholders only.'
 }
 ], [23642,23712,23808,23868]);
-RPF_REGISTER("g|2056", [
+RPF_REGISTER("g|2062", [
 {
 partId: 'throttle-body-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -804,5 +804,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a throttle body gasket IS fitted; its number was not verified in this build - the gasket is renewed whenever the throttle body is removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Throttle Body Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket IS fitted; its number was not verified in this build - the gasket is replaced when the throttle body is removed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26084,26352,26551,26718,26935,27152,27369,27586,27800,28012,28267]);
+], [26084,26352,26551,26718,26935,27152,27369,27586,27800,28012,28267,28430]);

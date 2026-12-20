@@ -612,7 +612,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 remote key or transmitter number, so none is printed. A replacement remote is a programming / provisioning job, not just a part sale — confirm by VIN and budget the procedure. (The fob BATTERY is its own entry in this batch, held for 2026 with the 2025 CR2032 figure pointed at, not stretched.) Grey rows are placeholders only.'
 }
 ], [22832,22859,22915]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'dipstick-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Dipstick Tube O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -722,5 +722,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a dipstick tube O-ring form was not verified in this build - the seal is matched by size to the seal removed, and every opened joint gets a new seal. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Dipstick Tube O-Ring - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted; its size/number was not verified in this build - the O-ring size is measured on the one removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25986,26359,26611,26745,26942,27159,27376,27593,27807,28019,28274]);
+], [25986,26359,26611,26745,26942,27159,27376,27593,27807,28019,28274,28437]);

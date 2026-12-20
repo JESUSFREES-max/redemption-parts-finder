@@ -988,9 +988,19 @@ rows: [
 { brand: 'Chevrolet', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine valve springs ARE fitted; their number was not verified in this build - springs are replaced on proven breakage or measured weakness during a head job, never on age alone. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Monte Carlo open). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Engine Valve Springs - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve springs ARE fitted; their number was not verified in this build - springs are replaced only on proven breakage or measured weakness. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25946,26045,26341,26552,26699,26916,27133,27350,27567,27791,27995,28205]);
-RPF_REGISTER("g|2027", [
+], [25946,26045,26341,26552,26699,26916,27133,27350,27567,27791,27995,28205,28411]);
+RPF_REGISTER("g|2033", [
 {
 partId: 'hpfp-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Mounting Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1042,7 +1052,7 @@ rows: [
 companion: '<b>Held honestly:</b> a high-pressure pump mounting seal IS fitted; its number was not verified in this build - the seal is renewed whenever the pump is removed. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26009,27260,27469,27692,27903]);
-RPF_REGISTER("g|2047", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'spare-tire-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Spare Tire & Jack Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

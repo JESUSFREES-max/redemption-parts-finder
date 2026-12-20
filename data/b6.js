@@ -992,7 +992,7 @@ rows: [
 companion: '<b>Held honestly:</b> sway bar bushings ARE fitted; their numbers by position and bar diameter were not verified in this build - the bushing inside diameter is matched to the bar diameter measured on the car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25881,26134,26393,26587,26778,27022,27239,27448,27655,27868,28096,28298]);
-RPF_REGISTER("g|2091", [
+RPF_REGISTER("g|2097", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Fluid - 2016 Honda CR-V 2.4L K24W9 (HELD)',

@@ -760,9 +760,19 @@ rows: [
 { brand: 'Chevrolet', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - a leak is proven by cleaning and inspection first, and the seal is renewed when the transaxle or flexplate is removed for a seal job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Rear Main Seal - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - a seal is replaced on proven leakage proven to be the seal, not a cover or pan leak. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25913,26088,26356,26608,26722,26939,27156,27373,27590,27804,28016,28271]);
-RPF_REGISTER("g|2040", [
+], [25913,26088,26356,26608,26722,26939,27156,27373,27590,27804,28016,28271,28434]);
+RPF_REGISTER("g|2046", [
 {
 partId: 'wiper-linkage', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wiper Linkage — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -884,7 +894,7 @@ rows: [
 companion: '<b>Held honestly:</b> a wiper linkage IS fitted; its number was not verified in this build - a linkage fault is proven by play and binding inspection with the motor disconnected first. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26027,26230,26464,26689,26881,27098,27320,27530,27766,27965,28171,28374]);
-RPF_REGISTER("g|2087", [
+RPF_REGISTER("g|2093", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',

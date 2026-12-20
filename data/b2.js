@@ -1083,5 +1083,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an oil cooler gasket form was not verified in this build - whether this car carries an engine oil cooler in its fitted equipment is confirmed on the car before ordering, and no gasket is bought for a cooler that is not fitted. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Oil Cooler Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil cooler gasket arrangement IS fitted; its number/form was not verified in this build - the form is confirmed on the cooler removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25914,26086,26606,26720,26937,27154,27371,27588,27802,28014,28269]);
+], [25914,26086,26606,26720,26937,27154,27371,27588,27802,28014,28269,28432]);

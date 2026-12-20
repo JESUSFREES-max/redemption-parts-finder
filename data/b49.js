@@ -1018,7 +1018,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - see also the shock absorber entry for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25919,26139,26328,26592,26783,27027,27244,27453,27660,27873,28101,28303]);
-RPF_REGISTER("g|2089", [
+RPF_REGISTER("g|2095", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {
 partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

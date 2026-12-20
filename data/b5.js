@@ -964,7 +964,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22842,22920,22942,23180]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2023", [
 {
 partId: 'coolant-pipe', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Pipe — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1086,7 +1086,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant pipes ARE fitted; their numbers by run were not verified in this build - a pipe is matched by shape and diameter to the pipe removed, and a corroded pipe is replaced, not patched. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2129", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',

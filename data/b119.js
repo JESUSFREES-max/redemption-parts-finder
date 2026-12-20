@@ -825,7 +825,7 @@ rows: [
 companion: '<b>Held honestly:</b> a power steering pump IS fitted; its number was not verified in this build - a pump fault is proven by pressure and flow testing, ruling out fluid level, belt and hose faults, before the pump is condemned. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25917,27662,27875,28103,28305]);
-RPF_REGISTER("g|2090", [
+RPF_REGISTER("g|2096", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -877,7 +877,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether the AWD version of this car carries serviceable universal joints in its propeller shaft in the form this part type assumes was not verified in this build - FWD cars have no propeller shaft; confirm the drive configuration and joint form on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26426,26829,26983,27633,27846]);
-RPF_REGISTER("g|2121", [
+RPF_REGISTER("g|2127", [
 {
 partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Light Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

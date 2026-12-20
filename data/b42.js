@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22867,23187]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2059", [
 // Batches 1352-1355: 2013 Hyundai Elantra sedan 1.8L Nu MPI whole-car layer x40 — built 2026-12-17.
 {
 partId: 'evap-canister', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -906,5 +906,17 @@ rows: [
 { brand: 'Chevrolet', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an EVAP canister IS fitted; its number was not verified in this build - a canister is replaced on proven saturation, damage or a failed EVAP test, never on a code alone. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Monte Carlo open). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1591 entries - 2024-2026 Lexus TX 350 2.4L Turbo ONLY. Grey only.
+
+{
+partId: 'evap-canister', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'EVAP Canister - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
+oemBrand: 'Lexus', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP canister IS fitted; its number was not verified in this build - a canister is replaced only on proven saturation, damage or failed leak testing. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26079,26300,26548,26713,26930,27147,27364,27581,27795,28009,28218]);
+], [26079,26300,26548,26713,26930,27147,27364,27581,27795,28009,28218,28425]);

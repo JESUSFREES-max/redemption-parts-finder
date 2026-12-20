@@ -1321,7 +1321,7 @@ rows: [
 companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their form was not verified in this build - a terminal fault is proven by voltage-drop testing under load, and when assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25962,26237,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2041", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Chassis Lubrication (Spec) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1423,7 +1423,7 @@ rows: [
 companion: '<b>Held honestly:</b> the chassis lubrication specification for this car was not verified in this build - which fittings are greasable and the grease specification are confirmed on the car and in its service documentation before any claim is printed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353]);
-RPF_REGISTER("g|2092", [
+RPF_REGISTER("g|2098", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',

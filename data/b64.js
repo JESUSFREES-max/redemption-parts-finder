@@ -848,7 +848,7 @@ rows: [
 companion: '<b>Held honestly:</b> a complete transaxle assembly number was not verified in this build - an assembly is sourced by the transaxle code and VIN on this car, and a used or remanufactured unit is never ordered from a generic listing alone. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250]);
-RPF_REGISTER("g|2023", [
+RPF_REGISTER("g|2029", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose Connector & Clip — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -940,7 +940,7 @@ rows: [
 companion: '<b>Held honestly:</b> a heater hose connector and clip form was not verified; its number was not verified in this build - a connector is replaced on proven leakage or brittleness. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26004,26577,26759,26976,27193,27501,27627,27841,28053]);
-RPF_REGISTER("g|2074", [
+RPF_REGISTER("g|2080", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

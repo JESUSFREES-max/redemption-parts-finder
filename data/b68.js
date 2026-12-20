@@ -867,7 +867,7 @@ rows: [
 companion: '<b>Held honestly:</b> an ignition switch IS fitted; its number was not verified in this build - a switch fault is proven by circuit testing across its positions before the switch is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310]);
-RPF_REGISTER("g|2075", [
+RPF_REGISTER("g|2081", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Upstream (Air/Fuel) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

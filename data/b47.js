@@ -757,7 +757,7 @@ rows: [
 companion: '<b>Held honestly:</b> a torque converter IS fitted; its number was not verified in this build - a converter fault is proven by stall, lockup and contamination testing before the converter is condemned, never on a code alone. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25898,26183,26335,26827,26981,27198,27407,28058,28249]);
-RPF_REGISTER("g|2070", [
+RPF_REGISTER("g|2076", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

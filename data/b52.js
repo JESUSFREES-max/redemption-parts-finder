@@ -1389,7 +1389,7 @@ rows: [
 companion: '<b>Held honestly:</b> exhaust manifold gaskets ARE fitted; their numbers were not verified in this build - see also the Fel-Pro MS 95586 exhaust manifold gasket set verified for this engine in the Monte Carlo gasket research in project.md; a gasket is renewed whenever a manifold is removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25931,26177,26635,26821,27076,27281,27490,27712,27924,28138,28339]);
-RPF_REGISTER("g|2108", [
+RPF_REGISTER("g|2114", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
