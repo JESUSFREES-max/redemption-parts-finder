@@ -881,8 +881,18 @@ rows: [
 { brand: 'Lexus', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a shift cable form was not verified in this build - whether this car uses a cable or an electronic shift arrangement is confirmed on the car before ordering, and a cable fault is proven by adjustment and movement testing first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Shift Cable - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift cable IS fitted on the 62TE; its number was not verified in this build - cable adjustment and bushing condition are proven before a cable is condemned. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487]);
+], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487,28725]);
 RPF_REGISTER("g|2072", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

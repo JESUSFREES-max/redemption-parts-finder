@@ -847,5 +847,15 @@ rows: [
 { brand: 'Lexus', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission mount IS fitted; its number was not verified in this build - the mount position and form are matched to the one removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-mount', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Transmission Mount - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted; its number was not verified in this build - a mount is replaced on proven sag, cracking or clunk evidence first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25901,26195,26435,26530,26839,26993,27210,27419,27643,27856,28070,28261,28486]);
+], [25901,26195,26435,26530,26839,26993,27210,27419,27643,27856,28070,28261,28486,28724]);

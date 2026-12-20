@@ -754,8 +754,18 @@ rows: [
 { brand: 'Lexus', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a washer reservoir IS fitted; its number was not verified in this build - a reservoir is replaced on proven leakage or cracking, proven first, and its form is matched to the one removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Washer Reservoir - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted; its number was not verified in this build - the reservoir and its pump are proven first when washers fail. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26021,26209,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531]);
+], [26021,26209,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531,28747]);
 RPF_REGISTER("g|2053", [
 {
 partId: 'tire-mobility-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

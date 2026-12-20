@@ -1402,5 +1402,505 @@ rows: [
 { brand: 'Dodge', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ignition coils ARE fitted (coil-on-plug); their number was not verified in this build - a coil fault is proven by swap testing and scope/scan data before a coil is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'CV Axle - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a CV axle IS fitted on each front side; its number was not verified in this build - side, length and spline count are matched to the axle removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Half Shaft / Drive Axle - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a half shaft / drive axle IS fitted; its number was not verified in this build - it is the same front drive shaft family as the CV axle entry, matched to the shaft removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Clutch Kit - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Clutch Kit - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Clutch Kit - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Clutch Kit - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this van was built with the 62TE automatic transaxle only - there is no manual clutch and no clutch kit. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Transmission Filter - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter IS fitted inside the 62TE transaxle; its number was not verified in this build - the filter is serviced with a fluid and pan service, never on guesswork. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Torque Converter - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted in the 62TE; its number was not verified in this build - a converter is condemned only on proven shudder, code and fluid evidence first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Complete Transmission - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a complete 62TE transaxle assembly IS fitted; its assembly number was not verified in this build - confirm by VIN before ordering any complete unit. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Universal Joint (U-Joint) - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive van has CV shafts and no propshaft - there are no universal joints to buy; see the CV axle entries for this van. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'differential-fluid', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Differential Fluid - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no separate differential fluid number was verified in this build - on this front-wheel-drive transaxle the final drive is lubricated by the transaxle fluid itself (ATF+4 family); see the transmission fluid entries. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Front Differential Fluid - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no separate front differential fluid number was verified in this build - the front final drive shares the transaxle fluid on this van; see the transmission fluid entries. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Rear Differential Fluid — LSD - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Rear Differential Fluid — LSD - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Rear Differential Fluid — LSD - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Rear Differential Fluid — LSD - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive van has no rear differential and no limited-slip differential - there is no rear LSD fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Rear Transaxle / e-Motor Fluid - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this van has no rear transaxle and no e-motor - there is no rear transaxle fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-axle-fluid', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Front Axle Fluid - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no separate front axle fluid number was verified in this build - the front axle is inside the transaxle and shares its fluid; see the transmission fluid entries. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Rear Axle Fluid - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Rear Axle Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Rear Axle Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Rear Axle Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive van has no rear axle drive unit - there is no rear axle fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Rear Differential Fluid - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Rear Differential Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Rear Differential Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Rear Differential Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive van has no rear differential - there is no rear differential fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Transfer Case Fluid - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Transfer Case Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Transfer Case Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Transfer Case Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this front-wheel-drive van has no transfer case - there is no transfer case fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'e-LSD Fluid - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'e-LSD Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'e-LSD Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'e-LSD Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this van has no electronic limited-slip differential - there is no e-LSD fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Transmission Mount - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted; its number was not verified in this build - a mount is replaced on proven sag, cracking or clunk evidence first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Shift Cable - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift cable IS fitted on the 62TE; its number was not verified in this build - cable adjustment and bushing condition are proven before a cable is condemned. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Transmission Axle Seal (Front Diff) - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission axle seal IS fitted where each CV axle enters the transaxle; its number was not verified in this build - side is confirmed before ordering, and a seal is replaced on proven leakage first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Transmission Output Shaft Seal - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission output shaft seal IS fitted; its number was not verified in this build - the exact seal position is confirmed on the transaxle before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Transmission Front Pump Seal - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted; its number was not verified in this build - this seal is normally reached only with the transaxle removed, and leakage is proven first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Catalytic Converter - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a catalytic converter IS fitted; its number was not verified in this build - a converter is condemned only on proven restriction or efficiency codes after sensors and leaks are proven first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Oxygen (O2) Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; their numbers were not verified in this build - bank and position are proven with live data before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Oxygen Sensor — Upstream (Air/Fuel) - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upstream oxygen sensor IS fitted on each bank; its number was not verified in this build - bank 1 vs bank 2 is confirmed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Oxygen Sensor — Downstream - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Oxygen Sensor — Downstream - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Oxygen Sensor — Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Oxygen Sensor — Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a downstream oxygen sensor IS fitted; its number was not verified in this build - bank and position are confirmed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Muffler - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler IS fitted; its number was not verified in this build - the exhaust layout is matched under the van before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Exhaust Manifold - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold IS fitted on each bank of the Pentastar; its number was not verified in this build - on this engine a manifold may be integral with the cylinder head on some years, and that form is confirmed on the van before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Exhaust Pipe / Resonator - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust pipe and resonator sections ARE fitted; their numbers were not verified in this build - each section is matched to the section removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'EGR Valve - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this van carries a serviceable separate EGR valve, or EGR is handled by valve timing with no separate valve, was not verified in this build - that form is confirmed on the van before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Exhaust Manifold Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold gasket IS fitted where a separate manifold is used; its number was not verified in this build - bank and manifold form are confirmed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Turbo-to-Catalyst Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the 3.6L Pentastar in this van is naturally aspirated - there is no turbocharger and no turbo-to-catalyst gasket. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Oil Drain Plug Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug gasket IS fitted (Filters & Fluids view); its number was not verified in this build - the plug thread and gasket form are matched to the plug removed at the oil change. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Rear Cabin Air Filter - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this van carries a separate rear cabin air filter, beyond the front cabin filter, was not verified in this build - that form is confirmed in the van before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Engine Specifications - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the engine specification record for the 3.6L Pentastar in this van was not verified first-hand in this build - capacities and torques are taken from the owner information for the van, never guessed here. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'EV System Coolant - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'EV System Coolant - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'EV System Coolant - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'EV System Coolant - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline non-hybrid van - there is no EV system coolant circuit. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Manual Transmission Fluid - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Manual Transmission Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Manual Transmission Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Manual Transmission Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this van was built with an automatic transaxle only - there is no manual transmission and no manual transmission fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Reduction Gear Fluid - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this gasoline van has no electric reduction gear - there is no reduction gear fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Clutch Fluid - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Clutch Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Clutch Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Clutch Fluid - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this van was built with an automatic transaxle only - there is no clutch and no clutch fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'chassis-lubrication', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2019,
+title: 'Chassis Lubrication (Spec) - 2011-2019 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the chassis lubrication specification for this van was not verified first-hand in this build - a separate 2020-only entry already exists for this part type, so this entry is scoped 2011-2019; most joints on this van are sealed for life, and any serviceable point is confirmed on the van first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Washer Reservoir - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted; its number was not verified in this build - the reservoir and its pump are proven first when washers fail. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Fuel Filler Cap - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap is replaced on a proven seal or EVAP leak test, not on a code alone. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Liftgate Support Strut - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> liftgate support struts ARE fitted on the rear liftgate; their numbers were not verified in this build - struts are sold and replaced as a matched pair. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Serpentine Belt - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a serpentine belt IS fitted; its number was not verified in this build - belt length and rib count are matched to the belt removed, and the tensioner is proven first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Drive Belt - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a drive belt IS fitted (the serpentine accessory drive); its number was not verified in this build - see the serpentine belt entry for this van. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Water Pump Drive Belt - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (NOT EQUIPPED)',
+oemBrand: 'Dodge', oemPart: 'Water Pump Drive Belt - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)',
+rows: [
+{ brand: 'Dodge', part: 'Water Pump Drive Belt - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Water Pump Drive Belt - NOT EQUIPPED on the 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the water pump on this engine is driven by the main serpentine belt - there is no separate water pump drive belt. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'belt-tensioner', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Belt Tensioner - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a belt tensioner IS fitted; its number was not verified in this build - tensioner bearing and spring are proven before replacement. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Drive Belt Tensioner - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a drive belt tensioner IS fitted (the serpentine tensioner); its number was not verified in this build - see the belt tensioner entry for this van. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Idler Pulley - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Idler Pulley - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an idler pulley IS fitted in the accessory drive; its number was not verified in this build - each pulley is spun and proven before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Heater Hose - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Heater Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted; their numbers were not verified in this build - each hose is matched to the hose removed before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
+title: 'Vacuum Hose - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
+oemBrand: 'Dodge', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Dodge', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum hoses ARE fitted; their numbers were not verified in this build - vacuum hose is matched by inner diameter and the leaking section is proven first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [703,704,705,706,707,4761,4762,4763,4764,4765,4766,4767,4768,4769,4770,4771,4772,4773,4774,4775,4776,4777,4778,9279,9280,9281,9282,9283,9284,9285,9286,9287,9288,9289,9290,9291,9292,9293,28608,28609,28610,28611,28612,28613,28614,28615,28616,28617,28618,28619,28620,28621,28622,28623,28624,28625,28626,28627,28628,28629,28630,28631,28632,28633,28634,28635,28636,28637,28638,28639,28640,28641,28642,28643,28644,28645,28646,28647,28648,28649,28650,28651,28652,28653,28654,28655,28656,28657,28658,28659,28660,28661,28662,28663,28664,28665,28666,28667,28668,28669,28670,28671,28672,28673,28674,28675,28676,28677,28678,28679,28680,28681,28682,28683,28684,28685,28686,28687,28688,28689,28690,28691,28692,28693,28694,28695,28696,28697,28698,28699,28700,28701,28702,28703,28704,28705,28706,28707]);
+], [703,704,705,706,707,4761,4762,4763,4764,4765,4766,4767,4768,4769,4770,4771,4772,4773,4774,4775,4776,4777,4778,9279,9280,9281,9282,9283,9284,9285,9286,9287,9288,9289,9290,9291,9292,9293,28608,28609,28610,28611,28612,28613,28614,28615,28616,28617,28618,28619,28620,28621,28622,28623,28624,28625,28626,28627,28628,28629,28630,28631,28632,28633,28634,28635,28636,28637,28638,28639,28640,28641,28642,28643,28644,28645,28646,28647,28648,28649,28650,28651,28652,28653,28654,28655,28656,28657,28658,28659,28660,28661,28662,28663,28664,28665,28666,28667,28668,28669,28670,28671,28672,28673,28674,28675,28676,28677,28678,28679,28680,28681,28682,28683,28684,28685,28686,28687,28688,28689,28690,28691,28692,28693,28694,28695,28696,28697,28698,28699,28700,28701,28702,28703,28704,28705,28706,28707,28708,28709,28710,28711,28712,28713,28714,28715,28716,28717,28718,28719,28720,28721,28722,28723,28724,28725,28726,28727,28728,28729,28730,28731,28732,28733,28734,28735,28736,28737,28738,28739,28740,28741,28742,28743,28744,28745,28746,28747,28748,28749,28750,28751,28752,28753,28754,28755,28756,28757]);
