@@ -1354,5 +1354,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted; its number was not verified in this build - a seal is replaced on a proven leak at the seal lip after PCV pressure causes are ruled out, and the seal is renewed whenever the front cover work exposes it. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Crankshaft Front Seal - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted; its number was not verified in this build - a front-seal leak is proven by cleaning and re-inspection (and ruling out the cover/pan) before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26355,26607,26721,26938,27155,27372,27589,27803,28015,28270,28433,28636,28834,29038]);
+], [26355,26607,26721,26938,27155,27372,27589,27803,28015,28270,28433,28636,28834,29038,29232]);

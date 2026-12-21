@@ -973,5 +973,15 @@ rows: [
 { brand: 'Dodge', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no separate differential fluid number was verified in this build - on this front-wheel-drive transaxle the final drive is lubricated by the transaxle fluid itself (ATF+4 family); see the transmission fluid entries. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Differential Fluid - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front differential lives inside the dual-clutch transaxle and shares its fluid - there is no separate differential fluid product for this car; service fluid is ordered from the transmission fluid entry, never from a generic gear-oil listing. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26533,26830,26984,27201,27410,27634,27847,28061,28252,28715]);
+], [26533,26830,26984,27201,27410,27634,27847,28061,28252,28715,29253]);

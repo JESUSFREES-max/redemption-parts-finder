@@ -1047,8 +1047,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil pan sealing arrangement for this engine was not verified in this build - whether the pan is sealed with a formed gasket or sealant on the specific engine is confirmed before buying; a pan leak is proven at the seal line after higher leaks are ruled out first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Oil Pan Gasket - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil pan seal arrangement IS fitted; its form (gasket vs sealant) and number were not verified in this build - a pan leak is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28821,29023]);
+], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28821,29023,29217]);
 RPF_REGISTER("g|2063", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

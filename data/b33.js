@@ -972,8 +972,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the vacuum pump arrangement for this car was not verified in this build - this hybrid uses an electric brake vacuum supply rather than a proven engine-driven pump, so whether a serviceable vacuum pump gasket is fitted is confirmed on the car before ordering, and this part type is held rather than called not equipped. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Vacuum Pump Gasket - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this engine carries a separate mechanical vacuum pump and gasket in this application was not verified in this build, so no form or number is printed - confirm the arrangement on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25985,26090,26610,26744,26941,27158,27375,27592,27806,28018,28436,28639,28837,29041]);
+], [25985,26090,26610,26744,26941,27158,27375,27592,27806,28018,28436,28639,28837,29041,29235]);
 RPF_REGISTER("g|2054", [
 {
 partId: 'radiator-cap', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

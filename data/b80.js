@@ -1077,8 +1077,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain IS fitted; its number was not verified in this build - a chain is condemned on proven stretch measurement, guide/tensioner wear or timing correlation faults after the tensioner and VVT operation are proven first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Timing Chain - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain IS fitted (chain drive); its number was not verified in this build - chain work is condemned on stretch/guide/tensioner evidence and rattle diagnosis, not on mileage alone. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609,28810,29011]);
+], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609,28810,29011,29205]);
 RPF_REGISTER("g|2136", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

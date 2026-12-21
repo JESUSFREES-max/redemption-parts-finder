@@ -886,8 +886,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a complete hybrid transaxle IS fitted; its number was not verified in this build - a transaxle is condemned only on proven internal failure after fluid, electrical and hybrid-system causes are ruled out first, and the unit fitted to the specific car is matched by VIN before ordering. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Complete Transmission - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the complete transaxle IS a fitted assembly (6-speed dual-clutch hybrid transaxle); its assembly number was not verified in this build and a unit is never ordered from a general listing - internal faults are diagnosed first, and a replacement unit is ordered by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713,28927,29115]);
+], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713,28927,29115,29251]);
 RPF_REGISTER("g|2026", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
