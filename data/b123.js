@@ -1102,5 +1102,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front fog lights ARE fitted on most trims (lamp and bulb forms differ); their numbers were not verified in this build - a fog light is matched by side and form on the car, and a bulb-only fault is proven before an assembly is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Fog Light - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fog lights ARE fitted only on the trims that carry them - a Camry without the fog-light option has no fog light to buy; no lamp or bulb form is printed here because the trim split was not verified in this build - the bumper on the actual car is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28985,29386,29519]);
+], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28985,29386,29519,29718]);

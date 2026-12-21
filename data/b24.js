@@ -986,8 +986,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a space-saver spare tire IS fitted on most US cars; its size/number were not verified in this build - the spare size is read from the sidewall of the spare actually in the trunk, and a spare is condemned on age and cracking as well as tread. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Spare Tire - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire IS fitted on most forms of this generation (a temporary spare under the trunk floor - some forms substitute a repair kit, so the trunk floor of the actual car is the referee); no spare size is printed here because it was not verified in this build - the placard on the actual car carries the spare size. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29512]);
+], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29512,29744]);
 RPF_REGISTER("g|2142", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
@@ -1098,5 +1108,15 @@ rows: [
 { brand: 'Infiniti', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the headlight bulb arrangement for this car was not verified in this build - whether the specific car carries serviceable bulbs or sealed LED units is confirmed on the car before ordering; a lighting fault is proven by power, ground and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Headlight Bulb - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight bulbs ARE fitted (lamp form differs by trim and year within this generation - LED-equipped trims service the lamp as an assembly rather than a bulb); no bulb form is printed here because the trim split was not verified in this build - the bulb or lamp on the actual car is the referee, and bulbs are handled without touching the glass. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28980]);
+], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28980,29713]);

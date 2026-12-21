@@ -1507,5 +1507,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> vacuum hoses are matched by internal diameter, wall form and the routing on the actual car - there is no single part number for this part type; a hose is condemned on proven cracking, collapse or leak testing (smoke/vacuum), and emissions-related vacuum faults are proven before hoses are replaced on suspicion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Vacuum Hose - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum hoses ARE fitted in small runs on this generation (much of the vacuum plumbing of older cars is replaced by electric actuators here); their numbers were not verified in this build - vacuum hose is matched by measured inside diameter and renewed on proven cracking or collapse evidence, by run. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948,28158,28364,28578,28757,28971,29167,29359,29538]);
+], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948,28158,28364,28578,28757,28971,29167,29359,29538,29712]);

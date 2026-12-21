@@ -930,5 +930,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheels ARE fitted in several diameters and styles by option; their numbers were not verified in this build - a wheel is matched by diameter, width, offset and bolt pattern measured on the removed wheel, never by model name alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Wheel / Rim - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels ARE fitted (diameters and widths differ by trim within this generation); no wheel size or number is printed here because the trim split was not verified in this build - the tire placard and the wheel on the actual car are the referees, and a replacement wheel is matched on diameter, width, offset and bolt pattern together. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26034,26252,26473,26665,26903,27120,27333,27543,27756,27982,28194,28397,28602,28799,29002,29200,29388,29508]);
+], [26034,26252,26473,26665,26903,27120,27333,27543,27756,27982,28194,28397,28602,28799,29002,29200,29388,29508,29742]);

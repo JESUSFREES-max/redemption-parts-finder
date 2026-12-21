@@ -680,5 +680,15 @@ rows: [
 { brand: 'Hyundai', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a coolant temperature sensor seal/clip arrangement IS fitted; its form was not verified in this build - the removed seal is matched before ordering, and the sensor is renewed with its seal. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Coolant Temp Sensor Seal & Clip - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant temperature sensor seal and retaining clip ARE fitted at the sensor joint; their numbers were not verified in this build - the seal is renewed whenever the sensor comes out, never reused once compressed, and the clip is checked for spring tension before it goes back. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25999,26380,26572,26742,26971,27188,27496,27622,27836,28048,28240,28465,28668,28865,29068,29279]);
+], [25999,26380,26572,26742,26971,27188,27496,27622,27836,28048,28240,28465,28668,28865,29068,29279,29691]);

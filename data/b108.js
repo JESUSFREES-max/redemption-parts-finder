@@ -546,8 +546,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator; its number was not verified in this build - a condenser is renewed on proven leak or restriction evidence, and the desiccant is renewed with it whenever the system is opened. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'A/C Condenser - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted (the receiver/drier arrangement is integrated in detail on this generation); its number was not verified in this build - a condenser is condemned on proven leak or restriction evidence, and its seals are renewed whenever a joint is opened. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545,28769,28973,29185,29500]);
+], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545,28769,28973,29185,29500,29735]);
 RPF_REGISTER("g|2065", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -730,5 +740,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a battery charger/maintainer is a shop accessory, not a part fitted to this car - there is no vehicle part number for it; the 12V battery itself is covered in the battery-12v entry, and charging faults are proven with battery and alternator testing before anything is ordered. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-charger', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Battery Charger / Maintainer - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> SHOP ACCESSORY note: a battery charger/maintainer is shop equipment used on this car, not a part fitted to it - there is no vehicle part number to verify. The 12V battery itself is covered in the 12v-battery entry, and charging follows the battery maker\'s procedure for the battery type fitted. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26663,26892,27109,27331,27541,27754,27980,28183,28386,28600,28798,29001,29183,29374,29498]);
+], [26663,26892,27109,27331,27541,27754,27980,28183,28386,28600,28798,29001,29183,29374,29498,29733]);

@@ -923,5 +923,15 @@ rows: [
 { brand: 'Hyundai', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a hybrid battery cooling fan IS fitted; its number was not verified in this build - a fan fault is proven by commanded operation and temperature evidence before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Hybrid Battery Cooling Fan - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hybrid Battery Cooling Fan - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a hybrid battery cooling fan IS fitted on Hybrid models only; its number was not verified in this build - a fan is condemned on proven power and operation testing after its filter is proven clean, because a clogged filter imitates a cooling fault. HYBRID ONLY: this part exists only on the Hybrid models of this generation - gas models do not carry it. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26661,29181,29372]);
+], [26661,29181,29372,29731]);

@@ -1590,8 +1590,18 @@ rows: [
 { brand: 'Hyundai', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a water pump mounting seal arrangement IS fitted; its form (gasket vs O-ring vs sealant) and number were not verified in this build - confirm the form on removal before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Water Pump Mounting Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump mounting seal/gasket IS fitted at the pump-to-engine joint (form differs by engine - the Hybrid pump arrangement differs in detail); its number was not verified in this build - the seal is renewed whenever the pump comes off, never reused. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,28868,29071,29282]);
+], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,28868,29071,29282,29694]);
 RPF_REGISTER("g|2057", [
 {
 partId: 'canister-close-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

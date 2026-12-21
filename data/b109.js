@@ -1056,8 +1056,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a front wiper motor IS fitted (the Avant adds a separate rear motor); its number was not verified in this build - a motor is condemned on proven power, ground, park-switch and linkage-freedom testing, never on a dead-wiper complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-motor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Wiper Motor - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Wiper Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front wiper motor IS fitted; its number was not verified in this build - a motor is condemned on proven power, ground and signal testing after the linkage is proven free, never on a dead-wiper complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25435,26026,26229,26463,26688,26880,27097,27319,27529,27765,27964,28170,28373,28589,28787,28989,29171,29363,29524]);
+], [25435,26026,26229,26463,26688,26880,27097,27319,27529,27765,27964,28170,28373,28589,28787,28989,29171,29363,29524,29722]);
 RPF_REGISTER("g|1944", [
 {
 partId: 'belt-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1208,8 +1218,18 @@ rows: [
 { brand: 'Hyundai', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a belt tensioner arrangement IS fitted; its form/number was not verified in this build - a tensioner is condemned on proven bearing/pivot wear or weak spring evidence, and is renewed with the belt when either is proven. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Belt Tensioner - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a belt tensioner IS fitted on the gas engines; its number was not verified in this build - a tensioner is condemned on proven weak-spring, bearing or alignment evidence, and it is renewed with the belt when its pulley bearing is rough. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25855,26215,26454,26674,26864,27081,27303,27513,27734,27944,28154,28574,28753,28967,29355]);
+], [25855,26215,26454,26674,26864,27081,27303,27513,27734,27944,28154,28574,28753,28967,29355,29708]);
 RPF_REGISTER("g|2066", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

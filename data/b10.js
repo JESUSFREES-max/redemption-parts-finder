@@ -904,5 +904,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C compressor IS fitted (clutch and control-valve forms differ by build); its number was not verified in this build - a compressor is condemned only on proven pressure, clutch/valve and leak testing after the rest of the system is proven, never on a warm-air complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'A/C Compressor - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted (the Hybrid uses an electric compressor - an entirely different unit from the belt-driven gas compressor); its number was not verified in this build - a compressor is condemned on proven pressure and electrical testing after charge level is proven, never on a warm-air complaint alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25892,26242,26477,26553,26893,27110,27283,27492,27714,27926,28184,28387,28544,28768,28972,29184,29375,29499]);
+], [25892,26242,26477,26553,26893,27110,27283,27492,27714,27926,28184,28387,28544,28768,28972,29184,29375,29499,29734]);

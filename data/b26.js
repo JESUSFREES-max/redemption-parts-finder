@@ -1169,8 +1169,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a plug-style tire repair kit is a shop/consumable item, not a part fitted to this car - there is no vehicle part number for it; cars without a usable spare rely on the tire mobility kit entry instead. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Tire Repair Kit - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a tire repair kit is fitted only on the forms of this generation that carry no spare tire - a Camry with a temporary spare has no factory repair kit to renew; where one is fitted, its sealant has an expiry date that is checked at service. No kit number was verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29005,29202,29391,29513]);
+], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29005,29202,29391,29513,29745]);
 RPF_REGISTER("g|1535", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
@@ -1429,8 +1439,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery terminal ends ARE fitted (the battery lives in the trunk on this car, with a pyrotechnic disconnect on the positive side); their numbers/forms were not verified in this build - terminals are condemned on proven voltage-drop and clamp-integrity testing, never on appearance alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Battery Terminal Ends - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V battery cables; their numbers were not verified in this build - a terminal end is condemned on proven corrosion, cracking or looseness evidence (the terminal must clamp tight and stay tight), and the connection is cleaned and protected when it goes back together. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25962,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28997,29179,29370,29494]);
+], [25962,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28997,29179,29370,29494,29729]);
 RPF_REGISTER("g|2038", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1591,8 +1611,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this car\'s suspension joints are sealed for life with no grease fittings - there is no chassis grease product or schedule item to buy for it; a joint with a split boot or proven play is renewed as a part (see the suspension entries), not greased back to life. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Chassis Lubrication (Spec) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> SPEC entry: chassis lubrication points on this car are limited (sealed joints predominate on this generation); no specification figure is printed here because none was verified against the factory service information in this build - a figure that cannot be verified is left blank rather than guessed, and any joint that takes grease is served at inspection on proven dryness evidence. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28948,29156,29346,29486]);
+], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28948,29156,29346,29486,29701]);
 RPF_REGISTER("g|2097", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

@@ -814,8 +814,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted (versions with and without headlamp washers differ); its number was not verified in this build - a reservoir is renewed on proven cracking or pump-grommet leak evidence, matched by the equipment on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Washer Reservoir - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted; its number was not verified in this build - a reservoir is condemned on proven cracking or leak evidence, and its pump and level sensor are proven before the tank is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26021,26209,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531,28747,28951,29159,29349,29487]);
+], [26021,26209,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531,28747,28951,29159,29349,29487,29702]);
 RPF_REGISTER("g|2051", [
 {
 partId: 'tire-mobility-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -966,8 +976,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a tire mobility kit (sealant + inflator) is fitted on cars built without a spare; whether this car carries a spare or a mobility kit is decided by what is in its trunk - the sealant bottle has an expiry date and is renewed on date or after use, matched by the bottle form in the kit. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Tire Mobility Kit - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: a tire mobility kit on this car is the same provision as the tire repair kit covered in the tire-repair-kit entry (compressor plus sealant, on the forms with no spare) - see that entry. This general view exists so the provision is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29006,29203,29392,29514]);
+], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29006,29203,29392,29514,29746]);
 RPF_REGISTER("g|2114", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

@@ -656,8 +656,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (halogen and xenon/LED forms differ by equipment and are NOT interchangeable); their numbers were not verified in this build - an assembly is matched by lamp technology and side on the car, and renewed on proven lens, reflector or internal-fault evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Headlight Assembly - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (left/right forms differ, and forms differ by trim); their numbers were not verified in this build - an assembly is condemned on proven lens, reflector or internal-LED failure evidence after power and ground at the connector are proven, by side. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160,28580,28779,28981,29195,29382,29515]);
+], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160,28580,28779,28981,29195,29382,29515,29714]);
 RPF_REGISTER("g|2025", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -808,8 +818,18 @@ rows: [
 { brand: 'Hyundai', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether the radiator hose connections on this car use separate O-ring seals was not verified in this build, so no form or number is printed - inspect the hose ends on removal before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Radiator Hose O-Ring - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hose joint seals/O-rings ARE fitted at the quick-connect hose joints of this generation; their numbers were not verified in this build - a seal is matched by measured size and renewed whenever its joint is opened, and a joint is leak-checked under pressure after service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469,28672,28869,29072,29283]);
+], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469,28672,28869,29072,29283,29695]);
 RPF_REGISTER("g|2032", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

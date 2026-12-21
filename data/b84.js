@@ -952,8 +952,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield IS fitted (versions with rain/light sensor and lane-assist camera areas differ); its number was not verified in this build - glass is matched by the sensor/camera equipment on the actual car and fitted by a glass specialist, with camera calibration after replacement where equipped. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Windshield - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield IS fitted (glass forms differ by the camera/options fitted at the glass - the sensor/camera bracket arrangement differs by trim); its number was not verified in this build - glass is matched to the actual car by VIN and options, and camera calibration follows a glass change where the car carries one. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11091,26029,26232,26466,26691,26883,27100,27322,27532,27768,27967,28173,28376,28592,28790,28992,29174,29366,29527]);
+], [11091,26029,26232,26466,26691,26883,27100,27322,27532,27768,27967,28173,28376,28592,28790,28992,29174,29366,29527,29725]);
 RPF_REGISTER("g|1030", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,

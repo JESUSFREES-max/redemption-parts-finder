@@ -856,5 +856,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> side mirrors ARE fitted (power, heated and folding forms differ by equipment); their numbers were not verified in this build - a mirror is matched by side, function set and cap form on the car, and glass-only damage is renewed as glass where the housing is sound. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Side Mirror - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> side mirrors ARE fitted (left/right forms differ, and forms differ by trim options such as turn signals and blind-spot indicators); their numbers were not verified in this build - a mirror is condemned on proven glass, motor or housing evidence, by side, after power at the connector is proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26030,26233,26467,26692,26884,27101,27323,27533,27769,27968,28174,28377,28593,28791,28993,29175,29367,29528]);
+], [26030,26233,26467,26692,26884,27101,27323,27533,27769,27968,28174,28377,28593,28791,28993,29175,29367,29528,29726]);

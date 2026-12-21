@@ -837,8 +837,18 @@ rows: [
 { brand: 'Hyundai', part: 'Reduction Gear Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this hybrid transaxle carries a separately serviced reduction-gear fluid apart from its transaxle fluid was not verified in this build, so no product or number is printed - service fluid is ordered from the transmission fluid entry unless Hyundai service data for the VIN says otherwise. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Reduction Gear Fluid - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Reduction Gear Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Reduction Gear Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Reduction Gear Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the reduction gears on this car live inside the transaxle (the Hybrid eCVT power-split device and the automatic both carry their reduction gearing internally) and share the transaxle fluid - there is no separate reduction-gear fluid service apart from the transaxle service covered in the transmission-fluid entry. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26647,29154,29345]);
+], [26647,29154,29345,29699]);
 RPF_REGISTER("g|2147", [
 {
 partId: 'e-lsd-fluid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,

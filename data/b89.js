@@ -888,5 +888,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hoses ARE fitted between the engine and the heater core (shapes and quick-connect forms differ by position); their numbers were not verified in this build - hoses are matched by shape, diameter and connector form on removal, and renewed on proven swelling, cracking or weep evidence at the connections. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Heater Hose - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Heater Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted between the engine and the heater core (routing differs by engine); their numbers were not verified in this build - a hose is condemned on proven swelling, cracking or leak evidence, and hoses are renewed in pairs on a high-mileage car. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25875,26218,26457,26677,26867,27084,27306,27516,27737,27947,28157,28363,28577,28756,28970,29166,29358,29537]);
+], [25875,26218,26457,26677,26867,27084,27306,27516,27737,27947,28157,28363,28577,28756,28970,29166,29358,29537,29711]);

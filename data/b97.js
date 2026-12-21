@@ -443,8 +443,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> license plate bulbs are a bulb-type item: the bulb type is read from the removed bulb or the bulb chart in the owner\'s manual for the actual car - that chart was not read in this build, so no bulb type is printed here. LED-equipped cars have no replaceable bulb for this position. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'License Plate Bulb - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'License Plate Bulb - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> license plate bulbs ARE fitted (bulb-type on this generation); no bulb form is printed here because it was not verified in this build - the bulb on the actual car is the referee, and both bulbs are renewed together. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [10636,26684,26875,27092,27314,27524,27745,27960,28165,28369,28585,28784,28986,29199,29387,29520]);
+], [10636,26684,26875,27092,27314,27524,27745,27960,28165,28369,28585,28784,28986,29199,29387,29520,29719]);
 RPF_REGISTER("g|1072", [
 {
 partId: 'engine-air-filter', make: 'Ram', model: '2500', y0: 2025, y1: 2025,

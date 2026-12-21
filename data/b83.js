@@ -800,8 +800,18 @@ rows: [
 { brand: 'Hyundai', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the accessory drive belt arrangement on this hybrid (which components it drives, including the hybrid starter-generator belt where separate) was not verified in this build - belts are matched by length/rib count on removal and ordered by VIN; a belt is renewed on proven cracking/glazing evidence, and tension is checked at the same time. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Serpentine Belt - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a serpentine drive belt IS fitted on the gas engines (the Hybrid arrangement differs in detail); its number and length were not verified in this build - a belt is condemned on proven cracking, glazing or noise evidence after the tensioner and pulleys are proven, never on mileage alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25854,26212,26861,27078,27300,27510,27731,27941,28151,28750,28964,29352]);
+], [25854,26212,26861,27078,27300,27510,27731,27941,28151,28750,28964,29352,29705]);
 RPF_REGISTER("g|1948", [
 {
 partId: 'coolant-temperature-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

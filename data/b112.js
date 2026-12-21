@@ -880,8 +880,18 @@ rows: [
 { brand: 'Hyundai', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> idler pulley(s) are fitted in the belt run; their count/numbers were not verified in this build - a pulley is condemned on proven bearing noise/wobble evidence. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Idler Pulley - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Idler Pulley - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> idler/guide pulleys ARE fitted in the accessory drive on the gas engines; their numbers were not verified in this build - a pulley is condemned on proven bearing roughness or wobble evidence, by position, and pulleys are spun by hand whenever the belt is off. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25856,26217,26676,26866,27083,27305,27515,27736,27946,28156,28362,28576,28755,28969,29357]);
+], [25856,26217,26676,26866,27083,27305,27515,27736,27946,28156,28362,28576,28755,28969,29357,29710]);
 RPF_REGISTER("g|2062", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
