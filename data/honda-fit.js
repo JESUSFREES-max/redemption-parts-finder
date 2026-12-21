@@ -25,7 +25,7 @@ url: 'https://www.ebay.com/itm/307337224165?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ECOGARD', part: 'XA10424', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/860037115051?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11949', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11949+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11949+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10212', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/257797920884?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'XA10424', price: 'See today\'s price', where: 'Amazon',

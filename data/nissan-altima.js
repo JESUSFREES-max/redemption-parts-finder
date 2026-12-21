@@ -89,7 +89,7 @@ title: 'Spark Plugs — 2019–2025 Nissan Altima (2.5L)',
 oemBrand: 'DENSO (OE type)', oemPart: 'DXE22H11C (Nissan OE number pending dealer confirmation)',
 rows: [
 { brand: "DENSO", part: "DXE22H11C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+DXE22H11C+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+DXE22H11C+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.043 in (1.1 mm). The plug TYPE is <b>DENSO DXE22H11C</b> (DENSO stock 3529), read directly in the Nissan owner\'s-manual specification tables for every year of this generation. <b>Honest note:</b> Nissan\'s boxed part number for this plug is not yet confirmed from a Nissan catalog for the Altima, so the verified DENSO row carries this entry.'
 },
@@ -99,7 +99,7 @@ title: 'Oil Filter — 2019–2024 Nissan Altima (2.0L VC-Turbo)',
 oemBrand: 'Nissan (OEM)', oemPart: '15208-65F1B',
 rows: [
 { brand: "Nissan (OEM)", part: "15208-65F1B", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Nissan Value Advantage", part: "A5208-65F1PNW", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/198815768734?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

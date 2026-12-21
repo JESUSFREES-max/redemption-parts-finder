@@ -31,12 +31,12 @@ title: 'Cabin Air Filter — 2022–2024 Subaru BRZ',
 oemBrand: 'Subaru (OEM)', oemPart: '72880AJ010',
 rows: [
 { brand: 'Subaru (OEM)', part: '72880AJ010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880AJ010+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880AJ010+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10549', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: '24212', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24212+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24212+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 1827', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+1827+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+1827+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The cabin filter CARRIES OVER from gen 1 — Subaru <b>72880AJ010</b>, the same element Toyota boxes as 88568-37020 (FRAM\'s CF10549 reference list names all three OE numbers together, and its fit list names the BRZ 2013–2024). <b>Warning:</b> the Impreza/Forester/Outback cabin filters (72880FG000 / FL00A / FL000 families) do NOT fit this car.'
 },
@@ -48,9 +48,9 @@ rows: [
 { brand: 'DENSO', part: 'ZXE27HBR8', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327408102424?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'VXEBH27', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VXEBH27+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VXEBH27+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Subaru (OEM)', part: '22401AA801', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+22401AA801+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+22401AA801+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. Subaru <b>22401AA801</b> = <b>DENSO ZXE27HBR8</b> — the BRZ owner\'s manual specifies this DENSO type for the FA24 at 0.031 in. (0.8 mm), and DENSO\'s own cross-reference pairs 22401AA800/AA801 with ZXE27HBR8 (VXEBH27 is its Iridium Tough counterpart). Do not adjust the gap. <b>Critical traps:</b> NGK ILKAR8H6 / 22401AA830 (turbo FA20) and SILKFR8A6 (turbo FA24) are NOT this car, and the FB-engine plugs from this catalog\'s other Subarus (22401AA940, 22401AA781) are different engines entirely.'
 },

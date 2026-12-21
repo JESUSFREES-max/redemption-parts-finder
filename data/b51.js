@@ -5,11 +5,11 @@ title: 'Engine Air Filter — 2016–2023 Mazda CX-9 (2.5L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PY8W-13-3A0',
 rows: [
 { brand: 'FRAM', part: 'CA12167', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12167+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12167+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PY8W-13-3A0', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8W-13-3A0+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8W-13-3A0+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA9790', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9790+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9790+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'FRAM\'s application list verifies <b>CA12167</b> for the CX-9 2016–2023 2.5L; WIX WA9790 and the genuine <b>PY8W-13-3A0</b> come from maker cross lists against the same OEM number.'
 },
@@ -54,7 +54,7 @@ title: 'Spark Plugs — 2021 Nissan Rogue (2.5L, T33)',
 oemBrand: 'Nissan (OEM)', oemPart: 'Nissan number not yet verified',
 rows: [
 { brand: 'DENSO', part: 'DXE22H11C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+DXE22H11C+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+DXE22H11C+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. The 2021 car\'s 2.5L (PR25DD) takes the <b>DENSO DXE22H11C</b> (DENSO stock 3529), gap 0.043 in — that type and gap are printed in Nissan\'s own owner\'s-manual spec table. Nissan\'s 22401-series number for this plug is not printed yet: dealer-catalog candidates conflict, so it waits for a Nissan catalog session rather than a guess. <b>Warning:</b> the older Rogue\'s FXE20HE11C and NGK DILKAR6A-11 are widely listed for the 2021 — both are wrong for this engine.'
 },

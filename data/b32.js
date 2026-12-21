@@ -19,7 +19,7 @@ rows: [
 { brand: 'NGK', part: '92217 (DILKAR7B8)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/187111907707?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Subaru (OEM)', part: '22401AA880', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+22401AA880+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+22401AA880+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, Laser Iridium. Subaru\'s manuals specify NGK <b>DILKAR7B8</b> (stock 92217) for the 2.0L FB20 — Subaru number <b>22401AA880</b>. No DENSO equivalent exists in DENSO\'s own cross list. <b>Traps:</b> the widely mislisted 22401AA781 / SILZKAR7B11 fits the pre-2017 port-injection cars, NOT this Impreza, and 22401AA940 / DILKAR7Q8 is the 2.5L plug.'
 }
@@ -67,7 +67,7 @@ rows: [
 { brand: 'EPAuto', part: 'GP934', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0DT2WJ4J9?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '17220-61A-A00', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-61A-A00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-61A-A00+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'JS Filters', part: 'A2840', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Panel filter — Acura <b>17220-61A-A00</b>, a NEW number for this generation: filter maker JS Filters assigns its A2840 to the MDX 3.5L by name and cross-references exactly this one OEM number, and a Honda dealer page confirms 61A-A00 as the genuine element for the platform sibling sharing that element. EPAuto Amazon row first. <b>Warnings:</b> the 2014–2020 elements 17220-5J6-A00/-A10 do NOT fit, and the Type S 3.0L Turbo takes a different element.'

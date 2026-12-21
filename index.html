@@ -191,6 +191,9 @@ font-size: 15px; font-weight: 800; letter-spacing: 0.02em;
 table.compare td.where a.order-btn { display: inline-block; font-weight: 900; padding: 8px 14px; border-radius: 9px; text-decoration: none; font-size: 13.5px; white-space: nowrap; }
 table.compare td.where a.order-btn.amz { background: #e0a966; color: #1a1206; }
 table.compare td.where a.order-btn.ebay { background: #0f2439; color: #fff; border: 1px solid #334155; }
+table.compare td.where a.order-btn.teal { background: #0f766e; color: #ffffff; }
+table.compare tr.teal-search td { background: #f0fdfa; }
+.teal-key { display: inline-block; width: 11px; height: 11px; border-radius: 3px; background: #0f766e; vertical-align: -1px; margin-right: 5px; }
 table.compare td.where .ebay-price { display: block; margin-top: 6px; font-size: 12.5px; font-weight: 700; color: #9fd3a8; }
 table.compare td.where a.order-btn.best-price { outline:3px solid #5b21b6; outline-offset:2px; box-shadow:0 0 12px 2px rgba(139,92,246,.65), 0 0 3px 1px rgba(196,181,253,.9); background-image:linear-gradient(135deg, rgba(255,255,255,.28), rgba(255,255,255,0) 45%); }
 .order-hint { font-size: 13.5px; color: #92400e; font-weight: 700; margin: 10px 0 0; }
@@ -722,7 +725,7 @@ var CATEGORIES = [
 // First user: C-HR rear brake pads (build-date split, both pads verified
 // from Toyota's Fast Moving Parts Catalog: 04466-10010 to 05/2018
 // production, 04466-F4010 from 06/2018, Japan-built ZGX10).
-var RPF_BUILD = 'b278b16c044d';
+var RPF_BUILD = 'fb467e745acc';
 var VERIFIED = [];
 // ================= ON-DEMAND CATALOG (page split, 2026-12-17) =================
 // The catalog no longer rides inside this page. Each vehicle's entries
@@ -1860,7 +1863,68 @@ q = q.replace(/^\s+|\s+$/g, '');
 if (!q) return '';
 return '<span class="ebay-price" data-q="' + encodeURIComponent(q) + '" hidden></span>';
 }
-function rowsTableHtml(rows) {
+// ================= TEAL PREFILLED SEARCH (De, 2026-12-21) =================
+// TEAL = no verified listing was found for that store, so the slot is
+// an honest PREFILLED SEARCH instead of a bare search link or a dead
+// grey slot: the link opens the store with the search already run, and
+// the query is BUILT HERE, by code, from the row's own brand + part
+// number + the part's name (brand + number + description — never
+// hand-typed, never dressed as a listing: the button says "Search").
+// This amends the old blanket search-link ban for the no-listing case
+// only; a verified specific listing (the normal order rows) always
+// wins and replaces the teal slot whenever a hunt verifies one.
+// Applies to every monetized store with a trackable search form:
+// Amazon (tag=redemptionm06-20), eBay (campid=5339257663), CarParts.com
+// (Rakuten LinkSynergy deeplink, id=OsxjxD8Dok8, mid=53571). ECS
+// Tuning has NO fabricable tracked search URL — its Impact links are
+// pre-generated per product (onepath shortlinks) — so an ECS
+// no-listing row stays an honest grey slot until a verified ECS
+// listing exists; no untracked link is ever shipped in its place.
+// The pre-deploy gate (qa/gate-rules-2026-12-16.py, TEAL checks)
+// refuses any stored search-URL row that is not exactly the URL this
+// builder produces, and the weekly liveness sweep audits for drift.
+var TEAL_HEX = '#0f766e';
+function tealCleanBrand(b) {
+return String(b || '').replace(/\s*\(OEM\)\s*/g, ' ').replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
+}
+function tealCleanPart(p) {
+return String(p || '').replace(/\([^)]*\)/g, ' ').replace(/[\u2014\u2013]/g, ' ').replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
+}
+function tealQuery(r, partName) {
+return (tealCleanBrand(r.brand) + ' ' + tealCleanPart(r.part) + ' ' + (partName || '')).replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
+}
+function tealSearchUrl(r, partName) {
+var q = tealQuery(r, partName);
+if (!q) return '';
+var enc = encodeURIComponent(q);
+if (r.where === 'eBay') return 'https://www.ebay.com/sch/i.html?_nkw=' + enc.replace(/%20/g, '+') + '&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1';
+if (r.where === 'Amazon') return 'https://www.amazon.com/s?k=' + enc + '&tag=redemptionm06-20';
+if (r.where === 'CarParts.com' || r.where === 'CarParts') return 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=' + encodeURIComponent('https://www.carparts.com/search?q=' + enc);
+return '';
+}
+function isStoreSearchUrl(url) {
+if (!url) return false;
+return url.indexOf('ebay.com/sch/') !== -1 ||
+url.indexOf('amazon.com/s?') !== -1 ||
+url.indexOf('amazon.com/s/') !== -1 ||
+url.indexOf('carparts.com/search') !== -1 ||
+(url.indexOf('linksynergy.com/deeplink') !== -1 && url.indexOf('carparts.com%2Fsearch') !== -1) ||
+url.indexOf('ecstuning.com/Search') !== -1 ||
+url.indexOf('ecstuning.com/search') !== -1;
+}
+function tealUrlFor(r, partName) {
+// A row renders TEAL when it carries no verified listing: either it
+// is a nolisting row (its URL is built fresh here) or its stored URL
+// is itself a store search URL (the legacy /sch/ stock — rebuilt here
+// from the row's own data, so the shipped query always carries the
+// number + description whatever the stored text once said). Returns
+// '' when the store has no trackable search form (ECS) — the caller
+// then falls back to the honest grey slot.
+if (r.nolisting) return tealSearchUrl(r, partName);
+if (r.url && isStoreSearchUrl(r.url)) return tealSearchUrl(r, partName);
+return '';
+}
+function rowsTableHtml(rows, partName) {
 // GOLD PICK (De, 2026-12-07): a row whose Amazon listing is a part De
 // has personally bought, installed and proven gets a gold highlight +
 // badge. Evidence-backed ASINs only — see the GOLD PICK rule in
@@ -1895,7 +1959,7 @@ var STORE_RANK = { 'Amazon': 0, 'CarParts.com': 1, 'CarParts': 1, 'ECS Tuning': 
 rows = rows.map(function (r, ix) { return { r: r, ix: ix }; }).sort(function (a, b) {
 // BEST-PRICE ORDER (De, 2026-12-15): purple best-price first, then
 // gold, then other live rows, then grey - store order within a tier.
-function tier(r) { if (r.bestPrice) return 0; if (isGoldPick(r)) return 1; if (r.nolisting) return 3; return 2; }
+function tier(r) { if (r.bestPrice) return 0; if (isGoldPick(r)) return 1; if (r.nolisting || (r.url && isStoreSearchUrl(r.url))) return 3; return 2; }
 var ta = tier(a.r), tb = tier(b.r);
 if (ta !== tb) return ta - tb;
 var ra = STORE_RANK[a.r.where]; if (ra === undefined) ra = 3;
@@ -1903,21 +1967,38 @@ var rb = STORE_RANK[b.r.where]; if (rb === undefined) rb = 3;
 if (ra !== rb) return ra - rb;
 return a.ix - b.ix;
 }).map(function (x) { return x.r; });
-var anyListing = false;
-for (var j = 0; j < rows.length; j++) { if (!rows[j].nolisting) anyListing = true; }
+var anyListing = false, anyTeal = false;
+for (var j = 0; j < rows.length; j++) {
+if (tealUrlFor(rows[j], partName)) anyTeal = true;
+else if (!rows[j].nolisting) anyListing = true;
+}
 var h = '';
 if (anyListing) {
 h += '<p class="order-hint">🛒 Tap a button to open that part\'s listing and order it — the store ships it to you. Prices are live at the store.</p>';
 }
-if (anyListing) {
+if (anyListing || anyTeal) {
 h += '<p class="affiliate-disclosure"><strong>Affiliate disclosure:</strong> The order buttons below are affiliate links to Amazon, CarParts.com, ECS Tuning and eBay. If you buy through one, Redemption Mobile Service may earn a commission on the qualifying purchase — at no extra cost to you.</p>';
 }
 h += '<table class="compare"><thead><tr><th>Brand</th><th>Part #</th><th>Order</th></tr></thead><tbody>';
 for (var i = 0; i < rows.length; i++) {
 var r = rows[i];
-if (r.nolisting) {
+var teal = tealUrlFor(r, partName);
+if (teal) {
+// TEAL RULE (De, 2026-12-21): no verified listing at this store —
+// the slot is a TEAL prefilled search, labeled as a search, with the
+// query built by tealSearchUrl() from this row's own brand + part
+// number + the part's name. Never dressed as a listing.
+h += '<tr class="teal-search"><td>' + esc(r.brand) +
+(r.dePick ? '<br><span class="pick-badge">\u2605 De\'s Pick</span>' : '') +
+'</td><td>' + esc(r.part) +
+'</td><td class="where"><a class="order-btn teal" href="' + teal + '" target="_blank" rel="noopener sponsored">' +
+'Search ' + esc(r.where) + ' for this part →</a>' +
+(r.where === 'eBay' ? ebayPriceSpan({ where: 'eBay', url: teal }) : '') + '</td></tr>';
+} else if (r.nolisting) {
 // NO-LISTING RULE: no verified listing exists for this part at this
-// store — show a greyed, non-clickable slot, never a search link.
+// store, and the store has no trackable prefilled-search form (ECS
+// Tuning / Impact) — show a greyed, non-clickable slot, never an
+// untracked link.
 h += '<tr class="nolisting"><td>' + esc(r.brand) +
 (r.dePick ? '<br><span class="pick-badge">\u2605 De\'s Pick</span>' : '') +
 '</td><td>' + esc(r.part) +
@@ -1940,7 +2021,10 @@ for (var k = 0; k < rows.length; k++) { if (rows[k].bestPrice) anyBest = true; }
 if (anyBest) {
 h += '<p class="order-note">\u{1F49C} <strong>Purple outline + glow</strong> = the best verified price we found across these stores \u2014 price first, best shipping breaks a tie.</p>';
 }
-if (anyListing) {
+if (anyTeal) {
+h += '<p class="order-note"><span class="teal-key"></span><strong>Teal button</strong> = we have not verified a listing at that store yet — it opens the store with this exact part already searched (part number + description), so you can check the live results yourself. It is a search, not a listing.</p>';
+}
+if (anyListing || anyTeal) {
 h += '<p class="order-note">Ordering through these links may earn Redemption a small commission — at no extra cost to you. Thank you for supporting Redemption Mobile Service. 🙏</p>';
 }
 return h;
@@ -1957,7 +2041,7 @@ var h = '';
 if (part) {
 h += headlineHtml(brand, part, rows);
 }
-if (rows && rows.length) h += rowsTableHtml(rows);
+if (rows && rows.length) h += rowsTableHtml(rows, (PARTS[e.partId] ? PARTS[e.partId].name : ''));
 if (opt && opt.note) h += '<p class="variant-note">' + opt.note + '</p>';
 return h;
 }
@@ -2005,7 +2089,7 @@ if (!df) return '';
 var h = '<div class="dontforget"><div class="df-head">⚠ DON\'T FORGET THESE — ' + esc(df.title) + '</div>';
 if (df.why) h += '<p>' + df.why + '</p>';
 if (df.included) h += '<p class="df-incl">' + df.included + '</p>';
-if (df.rows && df.rows.length) h += rowsTableHtml(df.rows);
+if (df.rows && df.rows.length) h += rowsTableHtml(df.rows, (df.partId && PARTS[df.partId] ? PARTS[df.partId].name : df.title));
 if (df.partId) h += '<p><button type="button" class="df-jump" onclick="dfJump(\'' + df.partId + '\')">See the full ' + esc(df.title) + ' entry →</button></p>';
 h += '</div>';
 return h;

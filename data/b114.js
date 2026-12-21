@@ -169,7 +169,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ACDelco', part: '41-114 (ONE plug — buy 6 for the V6, 8 for the V8)', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 { brand: "GM (OEM)", part: "12622441", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+12622441+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Iridium plug — ACDelco <b>41-114</b> is GM part number <b>12622441</b>, the same plug two ways, listed for BOTH engines in every 2021–2024 Express manual read (2022, 2023 and 2024 tables read in full). Factory gap 0.037–0.043 in, preset — do not re-gap. <b>Trap:</b> the old 6.0L’s 41-110 does NOT carry to the 6.6L. Set of 6 (4.3L) or 8 (6.6L).'
 },
@@ -183,7 +183,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ACDelco', part: '41-114 (ONE plug — buy 6 for the V6, 8 for the V8)', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 { brand: "GM (OEM)", part: "12622441", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+12622441+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Iridium plug — ACDelco <b>41-114</b> is GM part number <b>12622441</b>, the same plug two ways, listed for BOTH engines in every 2021–2024 Savana manual read (2022, 2023 and 2024 tables read in full). Factory gap 0.037–0.043 in, preset — do not re-gap. <b>Trap:</b> the old 6.0L’s 41-110 does NOT carry to the 6.6L. Set of 6 (4.3L) or 8 (6.6L).'
 },

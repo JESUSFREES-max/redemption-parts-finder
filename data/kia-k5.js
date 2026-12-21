@@ -50,7 +50,7 @@ rows: [
 url: 'https://www.amazon.com/dp/B0BLGQHF22?tag=redemptionm06-20' },
 { brand: 'Kia (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CF12820', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Kia <b>97133-L1000</b> (the same filter Hyundai catalogs also as 97133-L0000 — one filter, two numbers, NOT a split), verified for the K5 in FRAM\'s CF12820 maker application naming the 2021–2024 K5.'
 },
@@ -62,7 +62,7 @@ rows: [
 { brand: 'Hyundai/Kia (OEM)', part: '18875-08085', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B08LH4ZL1Z?tag=redemptionm06-20' },
 { brand: 'NGK', part: '95077 (SILZKR8J8GS)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95077+SILZKR8J8GS+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95077+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Kia (OEM)', part: '18875-08085', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/256680287715?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

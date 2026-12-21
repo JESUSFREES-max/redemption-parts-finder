@@ -62,9 +62,9 @@ rows: [
 { brand: 'ECOGARD', part: 'XA11539', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07FFW7B5V?tag=redemptionm06-20' },
 { brand: 'Lexus (OEM)', part: '17801-F0050', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+17801-F0050+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+17801-F0050+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12377', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12377+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12377+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10859', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/375480624669?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

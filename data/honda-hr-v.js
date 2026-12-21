@@ -11,7 +11,7 @@ url: 'https://www.amazon.com/dp/B0009H52BG?tag=redemptionm06-20' },
 { brand: 'Honda (OEM)', part: '15400-PLM-A02 (6-pack + drain washers)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/301489138519?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'W 610/6', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+610%2F6+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+W+610%2F6+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Honda <b>15400-PLM-A02</b> is the standard Honda filter for the HR-V 1.8L (MANN-FILTER\'s own catalog crosses its W 610/6 to this number for the HR-V). A crush washer (94109-14000) goes on the drain plug at every change.'
 },
@@ -21,7 +21,7 @@ title: 'Engine Air Filter — 2016–2022 Honda HR-V (1.8L)',
 oemBrand: 'Honda (OEM)', oemPart: '17220-51B-H00',
 rows: [
 { brand: 'Honda (OEM)', part: '17220-51B-H00', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-51B-H00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-51B-H00+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'XA10483', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01M1HYDSB?tag=redemptionm06-20' }
 ],
@@ -52,7 +52,7 @@ url: 'https://www.ebay.com/itm/364215208007?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'DENSO', part: '3483 (DXU22HCR-D11S)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/307248897620?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Honda (OEM)', part: '12290-R1A-A01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+12290-R1A-A01+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+12290-R1A-A01+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '95710 (DILZKR7B11GS)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00I0O5LM0?tag=redemptionm06-20' },
 { brand: 'DENSO', part: '3483 (DXU22HCR-D11S) (each — spark plug sold individually; buy 4 for the job)', price: 'See today\'s price', where: 'CarParts.com',

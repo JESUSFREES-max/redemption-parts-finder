@@ -7,7 +7,7 @@ rows: [
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KWELWOW?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57002', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

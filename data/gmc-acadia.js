@@ -29,7 +29,7 @@ rows: [
 url: 'https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA12166', price: '—', where: 'eBay', nolisting: true },
 { brand: 'ACDelco', part: 'A3212C (GM 23321606)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'GM’s manuals list <b>23321606 / ACDelco A3212C</b> — the same filter as the Traverse. <b>Warning:</b> the 2017–2019 Acadia manuals print A3083C for the 3.6L — that is a GM carryover error (A3083C fits the old 2007–2016 Acadia); do not order it for this truck.'
 },

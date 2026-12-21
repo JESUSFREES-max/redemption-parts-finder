@@ -7,9 +7,9 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/287406594890?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -23,7 +23,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'C 30 005', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/355279138078?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '5QM-129-620', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+5QM-129-620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11499', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Mahle', part: '5Q0129620B / LX 3502 (1 engine air filter)', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/KBQWox' }
@@ -49,7 +49,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'W 712/95', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00K3KTMRO?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '04E-115-561-H', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+04E-115-561-H+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+04E-115-561-H+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL7503', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487064877?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH11457', price: '—', where: 'eBay', nolisting: true },
@@ -64,7 +64,7 @@ title: 'Engine Air Filter — 2019–2021 Volkswagen Golf (1.4T)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5QM-129-620-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5QM-129-620-B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+5QM-129-620-B+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620-B+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — VW <b>5QM-129-620-B</b> from the Golf charts\' own 1.4L sections (2020 + 2021). OEM row only: the FRAM/WIX/Bosch numbers circulating for this element rest on retailer pairings and a conflicting cross, so no aftermarket row is published until a maker catalog confirms one.'
 },

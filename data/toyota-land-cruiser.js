@@ -31,9 +31,9 @@ title: 'Cabin Air Filter — 2024–2026 Toyota Land Cruiser',
 oemBrand: 'Toyota (OEM)', oemPart: '87139-60030',
 rows: [
 { brand: "Toyota (OEM)", part: "87139-60030", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-60030+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-60030+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM) charcoal", part: "87139-30110", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-30110+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+charcoal+87139-30110+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "K&N", part: "VF2080", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/335282372153?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -45,7 +45,7 @@ title: 'Spark Plugs — 2024–2026 Toyota Land Cruiser (2.4L Turbo Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-A1008',
 rows: [
 { brand: "NGK", part: "DILZKAR8E7H", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-A1008", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

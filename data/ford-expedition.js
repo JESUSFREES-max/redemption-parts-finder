@@ -25,7 +25,7 @@ url: "https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "FA-1883", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA10262", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "49883", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/145873004534?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -51,9 +51,9 @@ title: 'Spark Plugs — 2015–2017 Ford Expedition (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-534',
 rows: [
 { brand: "Motorcraft", part: "SP-534", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-534+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-534+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Motorcraft", part: "SP-580 (current service form of SP-534)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-580+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-580+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.030–0.033 in. The 2015–2016 Expedition manuals list <b>SP-534</b> (2017 is the same manual family); Ford now sells this plug as <b>SP-580 / SP-580X</b> — same plug, current number. <b>Do NOT use SP-550 or SP-578 here</b> — those are the later Expedition plugs. No Amazon listing was verified by name for this plug, so these rows are eBay only.'
 },
@@ -77,7 +77,7 @@ url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "Motorcraft", part: "SP-578", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "SP-578", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Motorcraft", part: "SP-594 (current service form of SP-578)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B084T7SFG3?tag=redemptionm06-20" }
 ],
@@ -109,7 +109,7 @@ url: "https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "FA-1883", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA10262", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "49883", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/145873004534?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

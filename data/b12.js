@@ -43,7 +43,7 @@ url: 'https://www.amazon.com/dp/B0009H51MG?tag=redemptionm06-20' },
 { brand: 'WIX', part: '46116', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873003977?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA4309', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA4309+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA4309+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — FRAM\'s own application data names the Murano 3.5L 2015–2024 for <b>CA4309</b>, and WIX <b>46116</b> crosses the same element; both maker rows are verified for this car. FRAM Amazon row first. The makers cross these rows to Nissan\'s 16546-V0100 family, but the current Nissan suffix could not be confirmed from a Nissan catalog — confirm it by VIN before ordering the OEM box rather than guessing. <b>Warning:</b> 16546-4BA1A is the Rogue/Qashqai element (a different filter) despite constant marketplace conflation.'
 },
@@ -57,7 +57,7 @@ url: 'https://www.amazon.com/dp/B0009H51MG?tag=redemptionm06-20' },
 { brand: 'WIX', part: '46116', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873003977?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA4309', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA4309+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA4309+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — FRAM\'s fitment data names the Maxima for every year 2016–2023 for <b>CA4309</b>, and WIX <b>46116</b> crosses the same element; both maker rows are verified for this car. FRAM Amazon row first. The makers cross these rows to Nissan\'s 16546-V0100 family, but the current Nissan suffix could not be confirmed from a Nissan catalog — confirm it by VIN before ordering the OEM box rather than guessing. <b>Warnings:</b> 16546-4BA1A is the Rogue element and 16500-4RA0A is this car\'s air-cleaner housing, not the filter.'
 },

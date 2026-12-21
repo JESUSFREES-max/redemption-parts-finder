@@ -22,7 +22,7 @@ title: 'Engine Air Filter — 2019–2021 Volkswagen Jetta (1.4T)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5QM-129-620-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5QM-129-620-B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM+129+620+B+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620-B+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — VW <b>5QM 129 620 B</b>, the Jetta 1.4T element in Volkswagen\'s own charts. <b>Traps:</b> the 5Q0-129-620-B/C/D and 5QM-129-620-A family (the Tiguan rows) does NOT cross to this B element, and the Taos chart\'s 5QM-129-629-B is a different part. OEM row only — no maker-catalog equivalent was verified for this exact number.'
 },

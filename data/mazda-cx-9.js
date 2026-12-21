@@ -5,7 +5,7 @@ title: 'Oil Filter — 2016–2023 Mazda CX-9 (2.5L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PY8W-14-302',
 rows: [
 { brand: 'Mazda (OEM)', part: 'PY8W-14-302', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8W-14-302+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8W-14-302+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Turbo-specific filter. Mazda bulletin RF-16-03: the 2.5T requires the unique <b>PY8W-14-302</b> (two white bands), which is <b>NOT interchangeable</b> with the non-turbo SkyActiv filter PE01-14-302A — same thread size, different spec, and the wrong filter risks engine damage. US successor number 1WPY-14-302 is the same filter. No aftermarket cross is listed yet: maker crosses conflate the turbo and non-turbo filters, so only the genuine row is shown.'
 },
@@ -15,7 +15,7 @@ title: 'Spark Plugs — 2016–2023 Mazda CX-9 (2.5L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PY8V-18-110',
 rows: [
 { brand: 'Mazda (OEM)', part: 'PY8V-18-110', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8V-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8V-18-110+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. Mazda\'s owner\'s manuals (2018/2020/2023 CX-9) specify the genuine plug <b>PY8V-18-110</b> for the 2.5T. <b>Warning:</b> NGK ILKAR7L11 (94124) is the NON-turbo plug (it crosses PE5R-18-110) despite retail pages attaching it to this vehicle — do not use it here.'
 },
@@ -25,11 +25,11 @@ title: 'Engine Air Filter — 2016–2023 Mazda CX-9 (2.5L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PY8W-13-3A0',
 rows: [
 { brand: 'FRAM', part: 'CA12167', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12167+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12167+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PY8W-13-3A0', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8W-13-3A0+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8W-13-3A0+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA9790', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9790+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9790+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'FRAM\'s application list verifies <b>CA12167</b> for the CX-9 2016–2023 2.5L; WIX WA9790 and the genuine <b>PY8W-13-3A0</b> come from maker cross lists against the same OEM number.'
 },
@@ -39,9 +39,9 @@ title: 'Cabin Air Filter — 2016–2023 Mazda CX-9 (2.5L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'TK48-61-J6X',
 rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'TK48-61-J6X', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+TK48-61-J6X+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+TK48-61-J6X+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. WIX and Baldwin maker listings both name <b>TK48-61-J6X</b> as the OE cabin element for this CX-9; FRAM\'s fit list verifies <b>CF12157</b> for 2016–2023.'
 },

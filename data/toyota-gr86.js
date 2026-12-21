@@ -7,7 +7,7 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90915-YZZS1', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/123021318766?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: 'SU003-08412', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+SU003-08412+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+SU003-08412+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57055', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/374839725567?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -19,7 +19,7 @@ title: 'Engine Air Filter — 2022–2024 Toyota GR86 (2.4L FA24)',
 oemBrand: 'Toyota (OEM)', oemPart: 'SU003-09025',
 rows: [
 { brand: 'Toyota (OEM)', part: 'SU003-09025', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+SU003-09025+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+SU003-09025+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12289', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/297987645193?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10807', price: 'See today\'s price', where: 'eBay',
@@ -36,9 +36,9 @@ rows: [
 url: 'https://www.ebay.com/itm/285188508677?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10549', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: '24212', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24212+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24212+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 1827', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+1827+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+1827+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The cabin filter CARRIES OVER from gen 1 — Toyota\'s cabin chart lists <b>88568-37020</b> (also boxed as SU003-02112) for the FA20 2017–2020 AND the FA24 2022– rows. <b>Warning:</b> the Camry/Corolla 87139-family filters do NOT fit this car. FRAM\'s current number for this OE family is CF10549 (older CF10285 listings are superseded).'
 },
@@ -50,9 +50,9 @@ rows: [
 { brand: 'DENSO', part: 'ZXE27HBR8', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327408102424?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'VXEBH27', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VXEBH27+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VXEBH27+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: 'SU003-04931', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+SU003-04931+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+SU003-04931+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. The plug did NOT change with the new engine: Toyota <b>SU003-04931</b> = <b>DENSO ZXE27HBR8</b>, gap 0.031 in. (0.8 mm) — both owner\'s manuals and Toyota\'s plug chart list the same box for FA20 and FA24. Use only iridium plugs; do not adjust the gap. <b>Critical traps:</b> NGK ILKAR8H6 / 22401AA830 is the turbo FA20 (WRX) plug at 0.6 mm, and NGK SILKFR8A6 is the TURBO FA24 plug — neither fits this naturally-aspirated car. No NGK row exists for this plug — none is listed rather than inventing one.'
 },

@@ -18,9 +18,9 @@ title: 'Oil Filter — 2019–2020 Chevrolet Express (6.0L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF48E',
 rows: [
 { brand: "ACDelco", part: "PF48E", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF48E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF48E+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "19303975", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+19303975+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+19303975+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. the 2020 Chevrolet Express owner\'s manual (GMNA 13882570), read directly — its Maintenance Replacement Parts table lists the 6.0L V8 oil filter as GM <b>19303975</b> / ACDelco <b>PF48E</b> — a DIFFERENT filter from the 4.3L V6\'s PF63E in the same van; the two are not interchangeable. No Amazon ASIN was verified for PF48E, so only eBay rows are shown.'
 },
@@ -32,7 +32,7 @@ rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'the 2020 Chevrolet Express owner\'s manual (GMNA 13882570), read directly — its Maintenance Replacement Parts table lists the 4.3L V6 engine air filter as GM <b>84065602</b> / ACDelco <b>A3228C</b>. <b>Trap:</b> the 6.0L V8 takes A3221C — a different element.'
 },
@@ -42,9 +42,9 @@ title: 'Engine Air Filter — 2019–2020 Chevrolet Express (6.0L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3221C',
 rows: [
 { brand: "ACDelco", part: "A3221C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84000015+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'the 2020 Chevrolet Express owner\'s manual (GMNA 13882570), read directly — its Maintenance Replacement Parts table lists the 6.0L V8 engine air filter as GM <b>84000015</b> / ACDelco <b>A3221C</b>. <b>Trap:</b> the 4.3L V6 takes A3228C — a different element.'
 },
@@ -97,7 +97,7 @@ url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
 { brand: "ACDelco", part: "PF63", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/236489362072?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12707246", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+12707246+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12707246+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10255", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/375522297176?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -111,7 +111,7 @@ rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -123,9 +123,9 @@ title: 'Engine Air Filter — 2021–2022 Chevrolet Express (6.6L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3221C',
 rows: [
 { brand: "ACDelco", part: "A3221C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84000015+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -139,7 +139,7 @@ rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84612001", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84612001+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84612001+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -155,7 +155,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ACDelco', part: '41-114 (ONE plug — buy 6 for the V6, 8 for the V8)', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 { brand: "GM (OEM)", part: "12622441", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+12622441+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Iridium plug — ACDelco <b>41-114</b> is GM part number <b>12622441</b>, the same plug two ways, listed for BOTH engines in every 2021–2024 Express manual read (2022, 2023 and 2024 tables read in full). Factory gap 0.037–0.043 in, preset — do not re-gap. <b>Trap:</b> the old 6.0L’s 41-110 does NOT carry to the 6.6L. Set of 6 (4.3L) or 8 (6.6L).'
 },

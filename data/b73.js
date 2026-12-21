@@ -171,7 +171,7 @@ url: 'https://www.amazon.com/dp/B00NPZS6RQ?tag=redemptionm06-20' },
 { brand: 'DENSO', part: 'FK20HBR8', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/267832203707?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01263+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01263+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3491 (FK20HBR8) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3491' }
 ],
@@ -185,7 +185,7 @@ rows: [
 { brand: 'DENSO', part: 'FK20HBR8', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/267832203707?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01263+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01263+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium. The direct-injected 2GR-FKS kept the 2017–2019 plug: factory plug is the <b>DENSO FK20HBR8</b> (stock 3491; Toyota <b>90919-01263</b> is the same plug in a Toyota box), gap <b>0.031 in.</b> Do not substitute the FK20HR11 used through 2016.'
 },
@@ -273,7 +273,7 @@ title: 'Cabin Air Filter — 2015–2016 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2015–2016 manual tables list Motorcraft <b>FP-71</b> (no "A"). No aftermarket cabin number for this car is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -283,7 +283,7 @@ title: 'Cabin Air Filter — 2017–2018 Ford Fusion (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2017 and 2018 Fusion manuals list Motorcraft <b>FP-71</b> (no \'A\') for the 1.5L EcoBoost. The 2019–2020 cars take FP-71A — see that entry. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -293,7 +293,7 @@ title: 'Cabin Air Filter — 2018 Ford Fusion (2.5L)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2018 Fusion manual lists Motorcraft <b>FP-71</b> (no \'A\') for the 2.5L. The 2019–2020 cars take FP-71A — see that entry. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 }
@@ -305,7 +305,7 @@ title: 'Cabin Air Filter — 2022–2024 Toyota Tundra (3.4L Twin-Turbo V6)',
 oemBrand: 'Toyota (OEM)', oemPart: '87139-0C010',
 rows: [
 { brand: 'Toyota (OEM)', part: '87139-0C010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-0C010+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-0C010+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Toyota\'s own parts site (autoparts.toyota.com) lists <b>87139-0C010</b> as the cabin air filter (Air Refiner Element) for this Tundra. Behind the glove box.'
 },

@@ -127,7 +127,7 @@ url: 'https://www.amazon.com/dp/B00A1X8J6S?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57047', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element (production number 04152-31090) for the 2GR-FKS V6 — verified for the ES 350 by name; 0W-20, 5.7 qt with filter per the ES manual. <b>Traps:</b> 90915-YZZN1 is a spin-on for other Toyotas and does NOT fit this cartridge housing, and 90915-YZZF1 belongs to the older cars. The 2025 car is unchanged — confirm by VIN as always.'
 },
@@ -141,7 +141,7 @@ url: 'https://www.amazon.com/dp/B00A1X8J6S?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57047', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element (same element as 04152-31090 / 04152-31110) for the 2GR-FE V6 — Toyota\'s Fast Moving Parts Catalog lists <b>04152-YZZA1</b> for the full 2013–2018 Avalon run with no split, with WIX 57047 and FRAM CH9972 as the maker crosses. <b>Trap:</b> this is a cartridge in a reusable housing, NOT the spin-on 90915-YZZN1 of newer 4-cylinder Toyotas.'
 },
@@ -157,7 +157,7 @@ url: 'https://www.ebay.com/itm/163335810320?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "WIX", part: "57047", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CH9972", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Is your GS 350 rear-wheel drive or all-wheel drive?',
@@ -167,7 +167,7 @@ options: [
 { label: 'All-wheel drive (AWD)', oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA5',
 rows: [
 { brand: "Toyota (OEM)", part: "04152-YZZA5", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA5+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA5+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57173", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/145873070795?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -186,7 +186,7 @@ url: "https://www.amazon.com/dp/B07Y5MZKTT?tag=redemptionm06-20" },
 { brand: "WIX", part: "57047", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CH9972", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element. A Lexus dealer oil guide tables <b>04152-YZZA1</b> by name for \'IS 200t, IS 300 RWD\'; WIX 57047 and FRAM CH9972 are the maker crosses for that element. <b>Note:</b> the V6 IS oil filter is NOT published yet — its short/long cartridge split is still being verified by VIN, so do not use this number on a V6 car.'
 },

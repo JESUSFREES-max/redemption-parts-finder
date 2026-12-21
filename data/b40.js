@@ -5,9 +5,9 @@ title: 'Spark Plugs — 2022–2024 Toyota Tundra (3.4L Twin-Turbo V6)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01295',
 rows: [
 { brand: 'Toyota (OEM)', part: '90919-01295', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01295+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01295+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'EC22HPR-D7', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+EC22HPR-D7+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+EC22HPR-D7+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.027 in (0.7 mm) — do not adjust the gap; Toyota calls for replacement every 40,000 miles on this engine. The Tundra owner\'s manuals (2022–2024) specify DENSO <b>EC22HPR-D7</b>, the plug sold by Toyota as <b>90919-01295</b>. The old 5.7L V8 plugs and the 90919-01247 plug do not fit this engine.'
 },

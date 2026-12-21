@@ -37,7 +37,7 @@ url: 'https://www.ebay.com/itm/357751149093?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "WIX", part: "WA11687", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/318916368122?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA12931", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12931+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12931+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the air box. Nissan <b>16546-6TA0A</b> — WIX WA11687 and FRAM CA12931 cross families agree on this number for the 2022–2025 Pathfinder (shared with the Infiniti QX60 3.5L). <b>Traps:</b> 16546-6CA0A is a Nissan Cube filter (one letter off) and 16546-3TA0A fits the older Murano-based car — neither fits this Pathfinder.'
 },
@@ -62,9 +62,9 @@ rows: [
 { brand: "DENSO", part: "FXE22HR-11", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/298639302410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "DENSO", part: "IXEH22TT", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "NGK", part: "DF7H-11B (1317)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DF7H-11B+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DF7H-11B+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.043 in (1.1 mm). Nissan\'s Pathfinder owner\'s manuals (2022 through 2025, read directly) specify <b>FXE22HR-11</b> for the 3.5L VQ35DD — a DENSO-type plug; DENSO\'s IXEH22TT is its Iridium TT cross and NGK\'s DF7H-11B (stock 1317) crosses the same type. <b>Trap:</b> some guides quote a 0.044 in gap — Nissan\'s manuals say 0.043 in. Nissan\'s boxed part number for this plug is not printed until a Nissan catalog confirms it.'
 },

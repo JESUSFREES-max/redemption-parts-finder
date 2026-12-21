@@ -19,7 +19,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K+115+562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>06K 115 562</b>. Some VW chart printings show \'562L\' — that suffix flips within single model years and no orderable 562L part exists in the VW catalog or any maker cross; it is a charting artifact, not a split. MANN HU 6013 z first pick. <b>Traps:</b> the Tiguan\'s build-date filter 06L-115-562-B and MANN HU 6002 z do NOT apply to the Atlas.'
 },
@@ -31,7 +31,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K+115+562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>06K 115 562</b> from the combined \'Atlas / Atlas Cross Sport\' charts (2021 reads it plainly; the 2020 chart\'s \'562L\' is the same charting artifact resolved on the Atlas — no orderable 562L exists). MANN HU 6013 z first pick. <b>Trap:</b> the Tiguan\'s 06L-115-562-B does NOT apply here.'
 },
@@ -45,7 +45,7 @@ url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/322267766691?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element — Volkswagen <b>06K 115 562</b>, verified for the GTI by name in VW of America\'s 2017 and 2018 Golf/GTI charts. Oil: VW 502 00 synthetic 5W-40/5W-30, 6.0 qt. MANN <b>HU 6013 z</b> names the GTI in MANN\'s own application guide — Amazon row first. <b>Warnings:</b> unlike the Tiguan, the GTI has NO 2018 build-date split — its split is the 2019 engine change; the base Golf 1.4T\'s spin-on 04E 115 561 H does NOT fit.'
 },
@@ -57,9 +57,9 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/287406594890?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -73,9 +73,9 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/287406594890?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -89,9 +89,9 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/287406594890?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

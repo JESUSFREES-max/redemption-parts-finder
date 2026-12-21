@@ -58,7 +58,7 @@ title: 'Oil Filter — 2022–2025 Hyundai Tucson (2.5L)',
 oemBrand: 'Hyundai (OEM)', oemPart: '26350-2S000',
 rows: [
 { brand: "Hyundai (OEM)", part: "26350-2S000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: "WIX", part: "WL10514", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/364068189156?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
@@ -113,7 +113,7 @@ rows: [
 { brand: "ECOGARD", part: "XC11893", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12820", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Hyundai (OEM)", part: "97133-L1000", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-L1000</b> (also cataloged as 97133-L0000 — one filter, two numbers), verified FOR THE TUCSON in ECOGARD\'s and FRAM\'s application data naming Tucson 2022–2025, both engines. <b>Trap:</b> the old Tucson\'s 97133-D1000 does NOT fit this generation. Spark plugs for this generation are not listed yet — the manuals print no plug number and the candidates conflict, so they are held rather than guessed.'

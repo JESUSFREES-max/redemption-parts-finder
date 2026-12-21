@@ -96,7 +96,7 @@ rows: [
 { brand: 'NGK', part: '91970 (ILNAR8B7G)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ACDelco (OEM)', part: '41-123', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-123+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-123+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-123</b> (GM 12637199) from the genuine 2016 Encore manual — 2016 ONLY: 2017–2018 LE2 cars take 41-153 and 2019 takes 41-157. NGK\'s ILNAR8B7G / 91970 is the maker cross for this application. <b>Trap:</b> these are 12 mm plugs — the base LUV engine\'s 14 mm 41-121 plugs cannot thread into this head.'
 },

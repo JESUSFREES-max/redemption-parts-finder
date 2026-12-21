@@ -5,7 +5,7 @@ title: 'Spark Plugs — 2016–2023 Mazda CX-9 (2.5L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PY8V-18-110',
 rows: [
 { brand: 'Mazda (OEM)', part: 'PY8V-18-110', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8V-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8V-18-110+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. Mazda\'s owner\'s manuals (2018/2020/2023 CX-9) specify the genuine plug <b>PY8V-18-110</b> for the 2.5T. <b>Warning:</b> NGK ILKAR7L11 (94124) is the NON-turbo plug (it crosses PE5R-18-110) despite retail pages attaching it to this vehicle — do not use it here.'
 },
@@ -78,11 +78,11 @@ title: 'Cabin Air Filter — 2021–2023 Hyundai Santa Fe',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-L1000',
 rows: [
 { brand: 'FRAM', part: 'CF12820', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Hyundai/Kia (OEM)', part: '97133-L1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai%2FKia+97133-L1000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 23 024', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+23+024+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+23+024+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'XC11893', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -94,11 +94,11 @@ title: 'Cabin Air Filter — 2021–2025 Kia Sorento MQ4',
 oemBrand: 'Kia (OEM)', oemPart: '97133-L1000',
 rows: [
 { brand: 'FRAM', part: 'CF12820', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Hyundai/Kia (OEM)', part: '97133-L1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai%2FKia+97133-L1000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 23 024', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+23+024+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+23+024+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'XC11893', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -113,7 +113,7 @@ rows: [
 url: 'https://www.amazon.com/dp/B0BLGQHF22?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CF12820', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-L1000</b>; the Hyundai dealer catalog also lists this same filter as <b>97133-L0000</b> — one filter, two catalog numbers, NOT a production split (FRAM\'s CF12820 maker cross covers both numbers for this car).'
 },
@@ -126,7 +126,7 @@ rows: [
 url: 'https://www.amazon.com/dp/B0BLGQHF22?tag=redemptionm06-20' },
 { brand: 'Kia (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CF12820', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Kia <b>97133-L1000</b> (the same filter Hyundai catalogs also as 97133-L0000 — one filter, two numbers, NOT a split), verified for the K5 in FRAM\'s CF12820 maker application naming the 2021–2024 K5.'
 },
@@ -138,7 +138,7 @@ rows: [
 { brand: "ECOGARD", part: "XC11893", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12820", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Kia (OEM)", part: "97133-L1000", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — Kia <b>97133-L1000</b> (also cataloged as 97133-L0000 — one filter, two numbers, not a split), verified FOR THE K4 BY NAME in ECOGARD\'s XC11893 application table (2025–2026, both engines). <b>Trap:</b> the Forte\'s cabin filter 97133-F2000 does NOT fit the K4. Engine air filter and spark plugs for this car are not listed yet — no primary source names them for the K4, so they are held rather than guessed.'
@@ -151,7 +151,7 @@ rows: [
 { brand: "ECOGARD", part: "XC11893", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF12820", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Hyundai (OEM)", part: "97133-L1000", price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-L1000</b> (also cataloged as 97133-L0000 — one filter, two numbers), verified FOR THE TUCSON in ECOGARD\'s and FRAM\'s application data naming Tucson 2022–2025, both engines. <b>Trap:</b> the old Tucson\'s 97133-D1000 does NOT fit this generation. Spark plugs for this generation are not listed yet — the manuals print no plug number and the candidates conflict, so they are held rather than guessed.'
@@ -162,11 +162,11 @@ title: 'Cabin Air Filter — 2024–2025 Hyundai Santa Fe',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-L1000',
 rows: [
 { brand: "FRAM", part: "CF12820", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Hyundai/Kia (OEM)", part: "97133-L1000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai%2FKia+97133-L1000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "MANN-FILTER", part: "CU 23 024", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+23+024+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+23+024+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ECOGARD", part: "XC11893", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -395,7 +395,7 @@ url: "https://www.amazon.com/dp/B0CX1ZRMT7?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3258C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/145827739913?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84848112", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84848112+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84848112+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3258C</b> (GM 84848112) from the genuine 2023 and 2024 Colorado manual tables; K&N\'s own listing covers the truck through 2025. The 2026 air filter is not yet confirmed from a source naming it, so this entry stops at 2025. <b>Trap:</b> A3195C was the old truck\'s filter — it does not carry over.'
 },
@@ -409,7 +409,7 @@ url: "https://www.amazon.com/dp/B0CX1ZRMT7?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3258C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/145827739913?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84848112", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84848112+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84848112+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3258C</b> (GM 84848112) from the genuine 2023 and 2024 Canyon manual tables, verified for the Canyon by name; K&N\'s own listing covers the truck through 2025. The 2026 air filter is not yet confirmed from a source naming it, so this entry stops at 2025. <b>Trap:</b> A3195C was the old truck\'s filter — it does not carry over.'
 },

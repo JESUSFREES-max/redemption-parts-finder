@@ -21,7 +21,7 @@ title: 'Engine Air Filter — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo)',
 oemBrand: 'Toyota (OEM)', oemPart: '17801-F0080',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-F0080', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0080+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0080+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-F0080</b>, listed for the Crown Hybrid MAX (TZSH35) in Toyota\'s own Fast Moving Parts chart. OEM row only — no WIX/FRAM cross for this number has been verified in a maker catalog yet. <b>Big warning:</b> 17801-F0050 is the Highlander/Grand Highlander GAS 2.4T element and does NOT fit the Crown MAX despite the same engine family; 17801-F0020 is the 2.5L Hybrid\'s filter and does not fit either.'
 },
@@ -33,9 +33,9 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-76020', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-76020+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-76020+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10322', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147300945878?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -47,7 +47,7 @@ title: 'Spark Plugs — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-A1008',
 rows: [
 { brand: 'NGK', part: 'DILZKAR8E7H', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-A1008', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

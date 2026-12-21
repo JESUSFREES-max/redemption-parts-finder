@@ -11,7 +11,7 @@ url: 'https://www.ebay.com/itm/264631131911?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'MAHLE', part: 'OX 1146 D', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/357779322910?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12059', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH12059+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH12059+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element kit — Toyota <b>04152-WAA03</b> (supersedes 04152-WAA02; BMW 11428583898 underneath — this car is BMW-built). MANN-FILTER is the OE supplier for this element and its HU 6022 z is the first pick. <b>Traps:</b> the 2.0L car\'s 04152-WAA01 element is shorter and does NOT fit; MANN HU 6013 z is a VW filter that surfaces in searches for this car and does NOT fit. Use named makers only — cheap no-name B58 elements are a documented collapse risk.'
 },
@@ -56,11 +56,11 @@ title: 'Cabin Air Filter — 2020–2024 Toyota GR Supra (both engines)',
 oemBrand: 'Toyota (OEM)', oemPart: '87139-WAA01',
 rows: [
 { brand: 'MANN-FILTER', part: 'CU 30 007', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+30+007+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+30+007+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 30 007', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/364067802927?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '87139-WAA01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-WAA01+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-WAA01+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MAHLE', part: 'LA 1398', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Microfilter — Toyota <b>87139-WAA01</b> (87139-WAA02 variant; BMW 64119382885 set underneath). CU 30 007 is the plain element, CUK 30 007 the carbon version. <b>Note:</b> listings quoting BMW 64119382886 are quoting the second element of the BMW set — confirm the listing is the full set. <b>Trap:</b> generic Toyota cabin numbers (87139-0D010 family) do NOT fit this BMW-built car.'
@@ -73,7 +73,7 @@ rows: [
 { brand: 'NGK', part: '96206 SILZKGR8E8S', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'NGK', part: '96206 SILZKGR8E8S', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Toyota (OEM)', part: '90118-WA461', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90118-WA461+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90118-WA461+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Toyota <b>90118-WA461</b> — the A90\'s plug, confirmed in DENSO\'s genuine-parts index and Toyota maintenance data. NGK cross RESOLVED 2026-12-06 (Batch 160 correction pass): Toyota\'s own spark-plug application guide lists <b>NGK SILZKGR8E8S (stock 96206)</b> against 90118-WA461 for the B58 Supra — the NGK rows above are grey only because no verified Amazon ASIN or specific eBay item has been pinned yet (buy genuine NGK from a trusted seller — counterfeit NGK plugs are common). <b>Trap:</b> NGK 94201 (SILZKGR8B8S) is the Gen-1 B58 plug and is mislisted for this car everywhere via copied Gen-1 content — do not buy it on a retailer fitment badge. The 2.0L car\'s plugs are not listed yet (no Toyota number verified).'
 },

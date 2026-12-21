@@ -31,7 +31,7 @@ title: 'Cabin Air Filter — 2019–2024 Kia Forte (2.0L)',
 oemBrand: 'Kia (OEM)', oemPart: '97133-F2000',
 rows: [
 { brand: 'Kia (OEM)', part: '97133-F2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-F2000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-F2000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Kia <b>97133-F2000</b> — verified for the Forte BD specifically in WIX catalog data (the Elantra AD uses the same number; each was checked separately). The filter sits behind the glove box. Only the genuine row is shown until a maker catalog confirms an aftermarket cross.'
 },
@@ -43,7 +43,7 @@ rows: [
 { brand: 'NGK', part: 'ILZKR8C8G', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/377601950595?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'SXU22HCR11S', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+SXU22HCR11S+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+SXU22HCR11S+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.032 in (0.8 mm). NGK\'s catalog data lists the <b>NGK ILZKR8C8G</b> Laser Iridium for the Forte 2.0L across 2019, 2022 and 2024, and DENSO\'s catalog marks the <b>SXU22HCR11S</b> as OEM. Kia does not publish the plug\'s OEM number in its manuals, so none is printed here yet. <b>Warning:</b> NGK SILZKR7B11 (9723) listings for this car are the older Nu GDI plug — not the plug NGK specifies for this engine.'
 },

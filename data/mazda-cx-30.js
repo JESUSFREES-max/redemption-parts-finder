@@ -56,7 +56,7 @@ rows: [
 { brand: 'NGK', part: '94124 (ILKAR7L11)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PE5R-18-110-A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Does your CX-30 have cylinder deactivation?',
@@ -66,7 +66,7 @@ options: [
 { label: 'With cylinder deactivation — P5SP-18-110', oemBrand: 'Mazda (OEM)', oemPart: 'P5SP-18-110',
 rows: [
 { brand: 'Mazda (OEM)', part: 'P5SP-18-110', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+P5SP-18-110+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+P5SP-18-110+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'Cars WITH cylinder deactivation take Mazda <b>P5SP-18-110</b> per the 2023–2024 CX-30 manuals. No NGK or DENSO cross for this number has been verified in a maker catalog yet, so only the genuine row is shown.' }
 ]

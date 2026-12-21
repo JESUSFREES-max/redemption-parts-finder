@@ -101,7 +101,7 @@ note: 'The upgraded odor-and-allergen element. Volkswagen\'s 2021 Tiguan chart l
 { label: 'Harmful-substance (charcoal) filter', oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-653',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-819-653', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-653+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-653+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'The charcoal harmful-substance element — the premium option in Volkswagen\'s own chart for this car.' }
 ]

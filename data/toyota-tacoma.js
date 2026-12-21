@@ -86,7 +86,7 @@ title: 'Spark Plugs — 2024–2026 Toyota Tacoma (2.4L Turbo / Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-A1008',
 rows: [
 { brand: "NGK", part: "DILZKAR8E7H", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-A1008", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -98,11 +98,11 @@ title: 'Engine Air Filter — 2024–2025 Toyota Tacoma (2.4L Turbo / Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: 'CA10755 / 49430 family (Toyota OE number pending VIN confirmation)',
 rows: [
 { brand: "FRAM", part: "CA10755", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10755+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10755+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "49430", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/363641470700?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Purolator", part: "A36116", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Purolator+A36116+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Purolator+A36116+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — four maker catalogs (FRAM, WIX, Mahle, Purolator) converge on this element for the 2024–2025 Tacoma, gas and hybrid. <b>Honest note:</b> Toyota\'s own OE number for this element (lead 17801-0P051) is not yet confirmed from a Toyota catalog line naming the Tacoma, so the verified maker rows carry this entry until a VIN check lands. <b>Trap:</b> the old truck\'s 17801-0P100 does not carry over. The 2026 filter is not yet confirmed, so this entry stops at 2025.'
 },
@@ -112,7 +112,7 @@ title: 'Cabin Air Filter — 2024–2026 Toyota Tacoma (2.4L Turbo / Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: 'CF12964 family (Toyota OE number pending VIN confirmation)',
 rows: [
 { brand: "FRAM", part: "CF12964", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12964+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12964+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WP10652", price: '—', where: 'eBay', nolisting: true },
 { brand: "Premium Guard", part: "PC99474X", price: '—', where: 'eBay', nolisting: true }
 ],

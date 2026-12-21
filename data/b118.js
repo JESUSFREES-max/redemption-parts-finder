@@ -51,7 +51,7 @@ url: 'https://www.ebay.com/itm/257841324907?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: 'WA10807', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/375480624686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'EPAuto', part: 'GP586', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=EPAuto+GP586+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=EPAuto+GP586+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-F0020</b> (service number 17801-YZZ16), listed for the Grand Highlander Hybrid by engine code in Toyota\'s own Fast Moving Parts chart; FRAM <b>CA12289</b> is first pick. <b>Warning:</b> 17801-F0050 is the GAS car\'s filter and does NOT fit the hybrid — combo listings blur this split in both directions.'
 },
@@ -67,7 +67,7 @@ url: 'https://www.amazon.com/dp/B0DY8RVBT9?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10807', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/375480624686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'EPAuto', part: 'GP586', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=EPAuto+GP586+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=EPAuto+GP586+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-F0020</b> (service 17801-YZZ16), listed for the Crown 2.5L Hybrid (AZSH35) by engine code in Toyota\'s own Fast Moving Parts chart; WIX <b>WA10807</b> names the Crown 2023–2026 and FRAM <b>CA12289</b> is first pick. <b>Warnings:</b> 17801-F0080 is the Hybrid MAX filter and 17801-F0050 is the Highlander gas filter — neither fits this car.'
 },
@@ -213,7 +213,7 @@ rows: [
 { brand: 'Kia (OEM)', part: '18857-09085', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/117178198489?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'SILZKR8H9G', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+SILZKR8H9G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+SILZKR8H9G+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. Per Kia bulletin PS608, the updated 2.0T plug is <b>18857-09085</b>, replacing 18849-09085 (longer thread shoulder to protect the insulator). The NGK cross SILZKR8H9G comes from TecDoc catalog data. <b>Scope is 2017–2018 per the Kia bulletin</b> — the 2019–2022 turbo plug is not yet verified, and the 2.4L plug (18849-11070) does NOT fit this engine.'
 },

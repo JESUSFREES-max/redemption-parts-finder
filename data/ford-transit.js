@@ -43,7 +43,7 @@ title: 'Spark Plugs — 2020–2022 Ford Transit (3.5L V6 PFDi)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-520',
 rows: [
 { brand: "Motorcraft", part: "SP-520", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-520+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-520+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. The 2020 and 2022 Transit manuals’ 3.5L Duratec (PFDi) Motorcraft tables, read directly, list <b>SP-520</b>; factory gap 0.049–0.053 in. <b>2023 note:</b> no distinct 2023 Transit manual exists and the 2023 plug is not published here until a primary source settles it — the 2024 van changed to SP-589 (see that entry), so do not assume either number for a 2023 without checking. No aftermarket cross was verified from a maker catalog.'
 },
@@ -63,7 +63,7 @@ title: 'Spark Plugs — 2020–2023 Ford Transit (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-580',
 rows: [
 { brand: "Motorcraft", part: "SP-580", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-580+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-580+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. The Transit EcoBoost Motorcraft tables list <b>SP-580</b> (2021 table read in full; 2020 rests on that same manual family, bracketed by 2024); factory gap 0.030–0.033 in. <b>Trap:</b> the F-150 and Expedition 3.5L EcoBoost plugs (SP-578, SP-594, SP-550, SP-596) are all WRONG for the Transit — same engine family, different plugs. No NGK cross was verified from NGK’s own catalog.'
 },

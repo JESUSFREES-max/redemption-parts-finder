@@ -31,7 +31,7 @@ title: 'Cabin Air Filter — 2017–2020 Hyundai Elantra (2.0L)',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-F2000',
 rows: [
 { brand: 'Hyundai (OEM)', part: '97133-F2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-F2000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-F2000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Hyundai <b>97133-F2000</b>, verified for the Elantra AD in WIX catalog data across 2017, 2019 and 2020. The filter sits behind the glove box. Only the genuine row is shown — the aftermarket crosses (WIX WP10319, FRAM CF12058) appear only in retailer lists so far, and we never publish a number a maker catalog has not confirmed.'
 },
@@ -43,7 +43,7 @@ rows: [
 { brand: 'NGK', part: 'ILZKR8C8G', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/377601950595?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'SXU22HCR11S', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+SXU22HCR11S+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+SXU22HCR11S+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.032 in (0.8 mm). NGK\'s catalog data for this engine lists the <b>NGK ILZKR8C8G</b> Laser Iridium, and DENSO\'s catalog marks the <b>SXU22HCR11S</b> as the OEM plug. Hyundai does not publish the plug\'s OEM number in its manuals, so no Hyundai number is printed here yet. <b>Warning:</b> the widely listed NGK SILZKR7B11 (9723) is the older Nu GDI plug — NGK\'s catalog does NOT list it for this Atkinson-cycle 2.0L; do not buy it for this car.'
 },

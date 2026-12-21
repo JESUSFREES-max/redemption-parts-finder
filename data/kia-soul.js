@@ -40,7 +40,7 @@ rows: [
 { brand: 'WIX', part: 'WP10265', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/375480627632?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Kia (OEM)', part: '97133-D3200', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-D3200+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-D3200+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Kia <b>97133-D3200</b>, the Soul\'s OWN number for this element (dealer-confirmed for the 2020 Soul, and grouped with the family in maker cross data). Same element serves both engines and the Soul EV. FRAM <b>CF12160</b> leads — the established first pick for this exact element across this catalog. <b>Traps:</b> 97133-B2000 is the 2014–2019 Soul\'s filter — different element; 97133-D1000 / -D3000 / -J9000 are sibling cars\' headline numbers for the same physical filter, not the Soul\'s; 97133-L1000 does not fit. No ECOGARD row: its two candidate numbers conflict in cross lists.'
 },
@@ -50,9 +50,9 @@ title: 'Spark Plugs — 2020–2022 Kia Soul 1.6L Turbo',
 oemBrand: 'Kia (OEM)', oemPart: '18849-08080',
 rows: [
 { brand: 'NGK', part: '94595 (SILZKR8E8G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94595+SILZKR8E8G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94595+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Kia (OEM)', part: '18849-08080', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+18849-08080+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+18849-08080+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.032 in. (0.8 mm), 42,000-mile interval per the Soul\'s manual turbo schedule. NGK\'s own catalog assigns <b>SILZKR8E8G (stock 94595)</b> to Kia\'s 1.6L G4FJ engine — the Soul Turbo\'s engine — and NGK cross data pairs it with Kia <b>18849-08080</b>; the NGK row leads. <b>Warnings:</b> the Turbo was dropped after 2022 — there is no 2023+ Soul Turbo; 18849-09085 (2.0T cars) and 18875-08085 (Smartstream 1.6T, a different engine) do NOT fit. 2.0L Soul plugs are not published yet — the widely listed SILZKR7B11 is a documented wrong plug for this Atkinson-cycle engine family, and the correct plug still needs a Soul-named primary source, so it is held rather than guessed.'
 },

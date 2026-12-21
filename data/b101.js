@@ -244,7 +244,7 @@ url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06L-115-562-B', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198728432649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Genuine Volkswagen Audi', part: '06L-115-562-B', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/4a4q6Z' }
 ],

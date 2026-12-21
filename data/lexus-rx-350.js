@@ -25,7 +25,7 @@ url: 'https://www.ebay.com/itm/266254665157?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: '49430', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/363641470700?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10755', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10755+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10755+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'EPAuto', part: 'GP075', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01GIK5924?tag=redemptionm06-20' }
 ],
@@ -41,7 +41,7 @@ url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Lexus (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/407354076563?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/353792719597?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

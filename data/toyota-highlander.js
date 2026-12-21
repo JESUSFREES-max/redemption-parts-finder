@@ -124,7 +124,7 @@ rows: [
 { brand: 'DENSO', part: 'FK20HBR8', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/267832203707?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01263+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01263+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium. The direct-injected 2GR-FKS kept the 2017–2019 plug: factory plug is the <b>DENSO FK20HBR8</b> (stock 3491; Toyota <b>90919-01263</b> is the same plug in a Toyota box), gap <b>0.031 in.</b> Do not substitute the FK20HR11 used through 2016.'
 },
@@ -150,7 +150,7 @@ title: 'Spark Plugs — 2023–2024 Toyota Highlander (2.4L Turbo)',
 oemBrand: 'Toyota (OEM)', oemPart: 'Toyota number not yet verified',
 rows: [
 { brand: 'NGK', part: 'DILZKAR8E7H', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. Toyota\'s manuals and Fast Moving Parts chart specify the <b>NGK DILZKAR8E7H</b> for the 2.4L turbo, gap <b>0.028 in.</b>, on a shorter 40,000-mile change interval — Toyota switched this engine to NGK, and <b>no DENSO plug exists for it</b>. Toyota\'s own box number waits for a dealer catalog check rather than a guess, so confirm it by VIN if you want the Toyota-boxed plug. Ignore pages quoting a 0.044 in. gap for this engine — that is the old V6 figure.'
 },

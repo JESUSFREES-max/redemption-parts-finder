@@ -105,7 +105,7 @@ rows: [
 { brand: 'DENSO', part: 'FC20HR-Q8', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/860052318352?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01297', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01297+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01297+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. Toyota\'s spark-plug chart names <b>90919-01297 = DENSO FC20HR-Q8</b> for the gas M20A-FKS. <b>Big trap:</b> most listings push 90919-01289 / FC16HR-Q8 for \'Corolla Cross\' — that is the HYBRID (M20A-FXS) plug and is WRONG for the gas car. No NGK row — no NGK primary-catalog pairing to this plug was verified.'
 }
@@ -122,7 +122,7 @@ url: 'https://www.ebay.com/itm/128067924738?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: '57002', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'W 6018', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+6018+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+W+6018+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter for the naturally aspirated 2.5L Skyactiv-G. Mazda also sells this filter as <b>1WPE-14-302</b> (its value-line number) — same application. <b>Turbo owners:</b> the 2.5T takes a different filter (PY8W-14-302 / 1WPY-14-302) — do not use this one.'
 },
@@ -134,11 +134,11 @@ rows: [
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KWELWOW?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57002', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'W 6018', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+6018+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+W+6018+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — one filter serves both SkyActiv engines (the same <b>PE01-14-302A</b> this catalog verifies for the CX-5; Bosch\'s maker catalog crosses the PE01-14-302 family for the Mazda3). Use the SkyActiv-spec filter, not the older Mazda3 filter.'
 },
@@ -150,11 +150,11 @@ rows: [
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KWELWOW?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57002', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'W 6018', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+6018+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+W+6018+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Spin-on filter. MANN-FILTER’s catalog lists the <b>PE01-14-302</b> family as the OE numbers for the Mazda6 2.5 SkyActiv-G — the same filter this catalog verifies for the CX-5 and Mazda3. Use the SkyActiv-spec filter (WIX 57002 is the SkyActiv-specific WIX). <b>2018 2.5T turbo cars take a different filter (PY8W-14-302) — not this one.</b>'
 },
@@ -166,7 +166,7 @@ rows: [
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00KWELWOW?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE01-14-302A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57002', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

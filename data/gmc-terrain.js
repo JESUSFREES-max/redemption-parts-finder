@@ -20,7 +20,7 @@ oemBrand: 'ACDelco (OEM)', oemPart: 'A3226C (GM 23279657)',
 rows: [
 { brand: 'ACDelco (OEM)', part: 'A3226C', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CA12260', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3226C</b> (GM 23279657) from the genuine Terrain manuals, all engines. FRAM\'s CA12260 crosses this GM number. <b>Trap:</b> 2021 and newer Terrains take A3240C — retailer listings that show A3240C fitting 2018–2020 are wrong per the manuals.'
 },
@@ -32,7 +32,7 @@ rows: [
 { brand: 'ACDelco (OEM)', part: 'A3240C', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/366507331345?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12260', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3240C</b> (GM 84390002) from the genuine Terrain manuals, 2021–2024. FRAM\'s CA12260 crosses this GM number as well as the earlier one. <b>Trap:</b> 2018–2020 Terrains take A3226C despite retailer "fits all years" claims.'
 },

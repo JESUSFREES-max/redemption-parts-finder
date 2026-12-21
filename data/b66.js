@@ -37,7 +37,7 @@ url: 'https://www.amazon.com/dp/B00J5ZL42O?tag=redemptionm06-20' },
 { brand: 'Mazda (OEM)', part: 'PE07-13-3A0A', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/190841967501?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MAHLE', part: 'LX 4143', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MAHLE+LX+4143+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=MAHLE+LX+4143+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Panel filter in the engine airbox. FRAM’s own application data lists the CA11259 for the Mazda6 2.5L (2014–2021); MAHLE’s catalog crosses its LX 4143 to Mazda <b>PE07-13-3A0A</b> — the same filter verified for the CX-5 and Mazda3. Non-turbo cars only.'
 },
@@ -64,7 +64,7 @@ rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'the 2020 Chevrolet Express owner\'s manual (GMNA 13882570), read directly — its Maintenance Replacement Parts table lists the 4.3L V6 engine air filter as GM <b>84065602</b> / ACDelco <b>A3228C</b>. <b>Trap:</b> the 6.0L V8 takes A3221C — a different element.'
 },
@@ -76,7 +76,7 @@ rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'the 2019 GMC Savana owner\'s manual (GMNA 12146167), read directly — its Maintenance Replacement Parts table lists the 4.3L V6 engine air filter as GM <b>84065602</b> / ACDelco <b>A3228C</b>. <b>Trap:</b> the 6.0L V8 takes A3221C — a different element.'
 },
@@ -88,7 +88,7 @@ rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -102,7 +102,7 @@ rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84612001", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84612001+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84612001+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -116,7 +116,7 @@ rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -130,7 +130,7 @@ rows: [
 { brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/366516157801?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84612001", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84612001+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84612001+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

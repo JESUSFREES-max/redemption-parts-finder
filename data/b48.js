@@ -5,13 +5,13 @@ title: 'Engine Air Filter — 2023–2025 Toyota Corolla Cross Hybrid (2.0L)',
 oemBrand: 'Toyota (OEM)', oemPart: '17801-F2060',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-F2060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F2060+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F2060+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '17801-24040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-24040+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-24040+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12654', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12654+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12654+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA9938', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9938+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9938+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — the hybrid takes its OWN element: Toyota\'s chart lists <b>17801-F2060</b> and <b>17801-24040</b> for the hybrid (a build-source split — <b>match the number printed on your old filter</b>; the FRAM/WIX crosses are verified against 24040). <b>The gas car\'s 17801-F0020 does NOT fit the hybrid</b> — the opposite of the RAV4 family pattern.'
 },
@@ -33,7 +33,7 @@ title: 'Engine Air Filter — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo)',
 oemBrand: 'Toyota (OEM)', oemPart: '17801-F0080',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-F0080', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0080+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0080+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-F0080</b>, listed for the Crown Hybrid MAX (TZSH35) in Toyota\'s own Fast Moving Parts chart. OEM row only — no WIX/FRAM cross for this number has been verified in a maker catalog yet. <b>Big warning:</b> 17801-F0050 is the Highlander/Grand Highlander GAS 2.4T element and does NOT fit the Crown MAX despite the same engine family; 17801-F0020 is the 2.5L Hybrid\'s filter and does not fit either.'
 },
@@ -59,7 +59,7 @@ url: 'https://www.ebay.com/itm/133441587522?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: '49746', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198715401127?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11257', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11257+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11257+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Mopar <b>04861746AB</b> (supersedes 04861746AA). WIX\'s own application list names the Charger 3.6L for its 49746 across the full 2015–2023 run, with this OEM number. OEM kept first — no verified option clearly separates on price/shipping. <b>Traps:</b> Grand Cherokee/Durango air numbers (04861756AA family) do NOT transfer to this car, and 68172459AA is the 6.2L Hellcat filter.'
 },
@@ -73,7 +73,7 @@ url: 'https://www.ebay.com/itm/133441587522?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: '49746', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198715401127?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11257', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11257+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11257+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Mopar <b>04861746AB</b> (supersedes 04861746AA). WIX\'s own application list names the Challenger 3.6L for its 49746 across the full 2015–2023 run, with this OEM number. OEM kept first — no verified option clearly separates on price/shipping. <b>Traps:</b> Grand Cherokee/Durango air numbers (04861756AA family) do NOT transfer to this car, and 68172459AA is the 6.2L Hellcat filter.'
 },

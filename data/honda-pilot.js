@@ -108,7 +108,7 @@ title: 'Transmission Fluid (ATF Type 2.0) — 2023–2025 Honda Pilot (3.5L V6, 
 oemBrand: 'Honda (OEM)', oemPart: '08200-9015',
 rows: [
 { brand: 'Honda (OEM)', part: '08200-9015', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+08200-9015+ATF+Type+2.0&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+08200-9015+Transmission+Fluid&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The 10-speed automatic in this Pilot takes <b>Honda ATF Type 2.0</b> only — quart bottle <b>08200-9015</b>, per the owner\'s manual (change capacity 3.9 US qt 2WD / 4.4 US qt AWD; Honda specifies dealer service and says do not mix fluids). <b>Serious warning:</b> bottle <b>08200-9020 is NOT Type 2.0</b> — it is Honda HCF-2 CVT fluid (American Honda bulletin 21-047) and must never go in this transmission. DW-1 is also wrong for this car.'
 },
@@ -118,7 +118,7 @@ title: 'Transmission Fluid — 2016–2022 Honda Pilot (6-Speed & 9-Speed)',
 oemBrand: 'Honda (OEM)', oemPart: '08200-9008',
 rows: [
 { brand: 'Honda (OEM)', part: '08200-9008', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+08200-9008+ATF+DW-1&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+08200-9008+Transmission+Fluid&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Which gear selector does your Pilot have?',
@@ -128,7 +128,7 @@ options: [
 { label: 'Electronic push-button gear selector (9-speed automatic)', oemBrand: 'Honda (OEM)', oemPart: '08200-9017',
 rows: [
 { brand: 'Honda (OEM)', part: '08200-9017', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+08200-9017+ATF+Type+3.1&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+08200-9017+Transmission+Fluid&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'Electronic-selector cars have the ZF 9-speed: Honda specifies <b>ATF Type 3.1</b>, quart <b>08200-9017</b> (change 3.5 US qt) — named in the 2016/2019 owner\'s manuals and American Honda bulletin 17-009. Do NOT use DW-1, and do NOT believe pages claiming this gearbox takes Type 2.0 — that fluid belongs to the 2023+ 10-speed.' }
 ]

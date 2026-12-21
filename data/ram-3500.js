@@ -5,7 +5,7 @@ title: 'Oil Filter — 2019–2024 Ram 3500 (6.4L Hemi V8)',
 oemBrand: 'Mopar (OEM)', oemPart: 'MO-339 (04892339AA)',
 rows: [
 { brand: 'Mopar (OEM)', part: 'MO-339 (04892339AA)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+MO-339+04892339AA+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+MO-339+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '57060', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH10060', price: 'See today\'s price', where: 'eBay',
@@ -25,7 +25,7 @@ url: 'https://www.ebay.com/itm/223237756324?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: '57620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147299526624?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH3976A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3976A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3976A+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Mopar <b>5083285AA</b> (MO-285), verified for the 3500 Cummins by name in WIX application data; Fleetguard LF16035 is the Cummins Filtration premium equivalent (Fleetguard makes the Mopar-branded filter). <b>Trap:</b> 2025 and newer Cummins trucks take a cartridge filter (68677810AA) — this spin-on ends at 2024.'
 },

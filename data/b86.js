@@ -5,7 +5,7 @@ title: 'Cabin Air Filter — 2017–2020 Hyundai Elantra (2.0L)',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-F2000',
 rows: [
 { brand: 'Hyundai (OEM)', part: '97133-F2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-F2000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-F2000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Hyundai <b>97133-F2000</b>, verified for the Elantra AD in WIX catalog data across 2017, 2019 and 2020. The filter sits behind the glove box. Only the genuine row is shown — the aftermarket crosses (WIX WP10319, FRAM CF12058) appear only in retailer lists so far, and we never publish a number a maker catalog has not confirmed.'
 },
@@ -15,7 +15,7 @@ title: 'Cabin Air Filter — 2019–2024 Kia Forte (2.0L)',
 oemBrand: 'Kia (OEM)', oemPart: '97133-F2000',
 rows: [
 { brand: 'Kia (OEM)', part: '97133-F2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-F2000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-F2000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Kia <b>97133-F2000</b> — verified for the Forte BD specifically in WIX catalog data (the Elantra AD uses the same number; each was checked separately). The filter sits behind the glove box. Only the genuine row is shown until a maker catalog confirms an aftermarket cross.'
 }

@@ -60,7 +60,7 @@ title: '12V Battery — 2015–2019 Subaru Outback (2.5L)',
 oemBrand: 'BCI Group', oemPart: '25',
 rows: [
 { brand: 'Interstate', part: 'MT-25', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Interstate+MT-25+battery&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Interstate+MT-25+12V+Car+Battery&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'For the 2.5L (the 3.6L takes Group 35). Group 25 and Group 35 share a footprint but the terminals are reversed — they do not interchange, so match the label. Interstate\'s own MT-25 product page lists the 2015–2019 Outback as a fit.'
 },
@@ -104,7 +104,7 @@ rows: [
 { brand: 'Subaru (OEM)', part: '72880FL00A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147582362319?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12436', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. Subaru <b>72880FL00A</b> (superseding 72880FL000) fits this Outback, all trims and engines — the same filter this site lists for the Crosstrek. <b>Warnings:</b> 72880AL00A is the 2015–2019 Outback filter and does not carry over, and 72880FG000 is an older, half-inch-off size that almost fits — do not use either.'

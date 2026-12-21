@@ -5,7 +5,7 @@ title: 'Transmission Fluid — 2016–2022 Honda Pilot (6-Speed & 9-Speed)',
 oemBrand: 'Honda (OEM)', oemPart: '08200-9008',
 rows: [
 { brand: 'Honda (OEM)', part: '08200-9008', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+08200-9008+ATF+DW-1&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+08200-9008+Transmission+Fluid&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Which gear selector does your Pilot have?',
@@ -15,7 +15,7 @@ options: [
 { label: 'Electronic push-button gear selector (9-speed automatic)', oemBrand: 'Honda (OEM)', oemPart: '08200-9017',
 rows: [
 { brand: 'Honda (OEM)', part: '08200-9017', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+08200-9017+ATF+Type+3.1&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+08200-9017+Transmission+Fluid&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'Electronic-selector cars have the ZF 9-speed: Honda specifies <b>ATF Type 3.1</b>, quart <b>08200-9017</b> (change 3.5 US qt) — named in the 2016/2019 owner\'s manuals and American Honda bulletin 17-009. Do NOT use DW-1, and do NOT believe pages claiming this gearbox takes Type 2.0 — that fluid belongs to the 2023+ 10-speed.' }
 ]
@@ -40,7 +40,7 @@ title: 'Spark Plugs — 2023–2025 Honda Accord Hybrid (2.0L)',
 oemBrand: 'Honda (OEM)', oemPart: '12290-6MA-J01',
 rows: [
 { brand: 'NGK', part: 'DILZKAR7G11Y', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR7G11Y+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR7G11Y+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Honda (OEM)', part: '12290-6MA-J01', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/820157335553?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -52,7 +52,7 @@ title: 'Spark Plugs — 2023–2026 Honda CR-V Hybrid (2.0L)',
 oemBrand: 'Honda (OEM)', oemPart: '12290-6MA-J01',
 rows: [
 { brand: 'NGK', part: 'DILZKAR7G11Y', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR7G11Y+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR7G11Y+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Honda (OEM)', part: '12290-6MA-J01', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/820157335553?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

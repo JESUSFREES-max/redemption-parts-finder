@@ -9,7 +9,7 @@ url: 'https://www.amazon.com/dp/B00A1X8J6S?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57047', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element (production number 04152-31090) for the 2GR-FKS V6 — verified for the ES 350 by name; 0W-20, 5.7 qt with filter per the ES manual. <b>Traps:</b> 90915-YZZN1 is a spin-on for other Toyotas and does NOT fit this cartridge housing, and 90915-YZZF1 belongs to the older cars. The 2025 car is unchanged — confirm by VIN as always.'
 },
@@ -21,9 +21,9 @@ rows: [
 { brand: 'ECOGARD', part: 'XA11539', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07FFW7B5V?tag=redemptionm06-20' },
 { brand: 'Lexus (OEM)', part: '17801-F0050', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+17801-F0050+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+17801-F0050+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12377', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12377+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12377+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10859', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/375480624669?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

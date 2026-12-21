@@ -21,7 +21,7 @@ options: [
 { label: 'Built Oct 2020 – Jul 2022', oemBrand: 'Nissan (OEM)', oemPart: '15208-65F1B',
 rows: [
 { brand: 'Nissan (OEM)', part: '15208-65F1B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan Value Advantage', part: 'A5208-65F1PNW', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198815768734?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -40,7 +40,7 @@ url: 'https://www.amazon.com/dp/B0009H51MG?tag=redemptionm06-20' },
 { brand: 'WIX', part: '46116', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873003977?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA4309', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA4309+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA4309+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — FRAM\'s fitment data names the Maxima for every year 2016–2023 for <b>CA4309</b>, and WIX <b>46116</b> crosses the same element; both maker rows are verified for this car. FRAM Amazon row first. The makers cross these rows to Nissan\'s 16546-V0100 family, but the current Nissan suffix could not be confirmed from a Nissan catalog — confirm it by VIN before ordering the OEM box rather than guessing. <b>Warnings:</b> 16546-4BA1A is the Rogue element and 16500-4RA0A is this car\'s air-cleaner housing, not the filter.'
 },
@@ -52,9 +52,9 @@ rows: [
 { brand: 'EPAuto', part: 'CP776', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07MBR7G7R?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '27277-3JC1A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+27277-3JC1A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+27277-3JC1A+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11776', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11776+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11776+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Nissan <b>27277-3JC1A</b> (suffixes -3JC1B/-3JC1C/-3JC2A/-9NM0A are the same filter); the EPAuto CP776 listing names the Maxima 2016–2023 against this exact OEM number, and FRAM <b>CF11776</b> / WIX WP10009 cross it in maker data. EPAuto Amazon row first. <b>Trap:</b> 27277-4M400 / FRAM CF10140 is the 2004–2008 Maxima filter.'
 },

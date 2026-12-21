@@ -62,7 +62,7 @@ rows: [
 { brand: "ACDelco", part: "A3212C", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20" },
 { brand: "ACDelco", part: "A3212C (GM 23321606)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. GM\'s Enclave manual tables list <b>23321606 / ACDelco A3212C</b> unchanged across 2018–2024 (the same filter the Traverse uses). <b>Trap:</b> A3083C is the FIRST-generation (2013–2017) Enclave filter — some manual-mirror sites serve the 2012 manual under 2018–2024 labels. No aftermarket number is verified from a maker catalog yet, so only the genuine rows are shown.'
 },
@@ -72,7 +72,7 @@ title: 'Cabin Air Filter — 2018–2024 Buick Enclave (3.6L V6)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF179C',
 rows: [
 { brand: "ACDelco", part: "CF179C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF179C+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF179C+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Every Enclave manual checked (2018–2024) lists ACDelco <b>CF179C</b> (GM 20958479 for 2018–19, GM 13508023 for 2020–24). <b>Trap:</b> this car does NOT take the Traverse\'s CF185 even though the two SUVs share a platform — order CF179C. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
 },

@@ -21,7 +21,7 @@ title: 'Engine Air Filter — 2015–2016 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s 2015–2016 manual tables list Motorcraft <b>FA-1912</b> (no "A") for the 2.0L. No aftermarket number for this filter is verified from a maker catalog yet, so only the genuine row is shown. The 2019+ cars take the revised FA-1912A — see that entry.'
 },
@@ -41,7 +41,7 @@ title: 'Cabin Air Filter — 2015–2016 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2015–2016 manual tables list Motorcraft <b>FP-71</b> (no "A"). No aftermarket cabin number for this car is verified from a maker catalog yet, so only the genuine row is shown.'
 },

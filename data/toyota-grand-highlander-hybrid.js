@@ -27,7 +27,7 @@ url: 'https://www.ebay.com/itm/257841324907?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: 'WA10807', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/375480624686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'EPAuto', part: 'GP586', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=EPAuto+GP586+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=EPAuto+GP586+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-F0020</b> (service number 17801-YZZ16), listed for the Grand Highlander Hybrid by engine code in Toyota\'s own Fast Moving Parts chart; FRAM <b>CA12289</b> is first pick. <b>Warning:</b> 17801-F0050 is the GAS car\'s filter and does NOT fit the hybrid — combo listings blur this split in both directions.'
 },
@@ -41,7 +41,7 @@ url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-58010', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/840109821526?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Toyota\'s own Fast Moving Parts chart for the GRAND Highlander names charcoal <b>87139-58010</b> (pollen version 87139-0R030, same housing) for both powertrains, and FRAM <b>CF12157</b> names the Grand Highlander 2024–2025 in FRAM application data. FRAM Amazon row first. <b>Warnings:</b> 87139-0E040 is the REGULAR Highlander\'s number — it only circulates for this car inside aftermarket cross lists; 87139-07020 / CF10285 is the old size and does NOT fit.'
 },

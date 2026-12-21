@@ -17,7 +17,7 @@ title: 'Engine Air Filter — 2018–2021 Volkswagen Atlas (3.6L VR6)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
 rows: [
 { brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/227597110841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -44,7 +44,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K+115+562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>06K 115 562</b>. Some VW chart printings show \'562L\' — that suffix flips within single model years and no orderable 562L part exists in the VW catalog or any maker cross; it is a charting artifact, not a split. MANN HU 6013 z first pick. <b>Traps:</b> the Tiguan\'s build-date filter 06L-115-562-B and MANN HU 6002 z do NOT apply to the Atlas.'
 },
@@ -54,7 +54,7 @@ title: 'Engine Air Filter — 2018–2021 Volkswagen Atlas (2.0L Turbo)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
 rows: [
 { brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/227597110841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -79,7 +79,7 @@ title: 'Spark Plugs — 2018–2021 Volkswagen Atlas (2.0L Turbo)',
 oemBrand: 'NGK (plug maker)', oemPart: 'ILFER7B8EG (95749)',
 rows: [
 { brand: 'NGK', part: '95749 (ILFER7B8EG)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95749+ILFER7B8EG+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95749+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. NGK\'s own catalog lists <b>ILFER7B8EG</b> (stock 95749, gap 0.032 in., torque 30 Nm) for the Atlas 2.0L for every year 2018–2021 with no split. The Volkswagen-boxed plug number is not stated in any VW source found, so it is withheld rather than guessed — the NGK is the plug-maker original. <b>Trap:</b> NGK PLFER7A8EG / 94833 belongs to other EA888 engines and is NOT the Atlas plug.'
 },

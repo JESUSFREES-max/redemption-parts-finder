@@ -7,7 +7,7 @@ rows: [
 { brand: 'ACDelco', part: 'UPF64R', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/157892897745?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '12670058', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12670058+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12670058+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The GM 2016 and 2017 Malibu manuals list GM <b>12670058</b> / ACDelco <b>UPF64R</b> (the high-efficiency Ultraguard filter) for the 1.5L. The 2018 and later 1.5L cars take PF64 instead — see that entry. GM specified the UPF64R for these two years, so do not substitute a plain PF64 here.'
 },

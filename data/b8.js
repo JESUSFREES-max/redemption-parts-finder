@@ -333,7 +333,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'C 30 005', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/355279138078?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '5QM-129-620', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11499', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Mahle', part: '5Q0129620B / LX 3502 (1 engine air filter)', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/KBQWox' }
@@ -348,7 +348,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'C 30 005', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/355279138078?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '5QM-129-620', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+5QM-129-620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11499', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Mahle', part: '5Q0129620B / LX 3502 (1 engine air filter)', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/KBQWox' }

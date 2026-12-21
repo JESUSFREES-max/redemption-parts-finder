@@ -23,7 +23,7 @@ rows: [
 { brand: 'ACDelco', part: 'A3212C', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'A3212C (GM 23321606)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. GM\'s manual tables list <b>23321606 / ACDelco A3212C</b> unchanged across 2019–2023. No aftermarket number is verified from a maker catalog yet, so only the genuine rows are shown.'
 },

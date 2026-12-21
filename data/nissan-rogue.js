@@ -74,7 +74,7 @@ rows: [
 { brand: 'ECOGARD', part: 'XA12002', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B09Y2LQWQK?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '16546-6RA0A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6RA0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6RA0A+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12967', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: 'WA9994', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MANN-FILTER', part: 'C 20 906', price: '—', where: 'eBay', nolisting: true }
@@ -89,7 +89,7 @@ rows: [
 { brand: 'ECOGARD', part: 'XA12002', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B09Y2LQWQK?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '16546-6RC1A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6RC1A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6RC1A+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12967', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: 'WA9994', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MANN-FILTER', part: 'C 20 906', price: '—', where: 'eBay', nolisting: true }
@@ -104,7 +104,7 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'B7277-6RC0J', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/358837251614?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12552', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12552+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12552+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: 'VF2076', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/334965622007?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -116,7 +116,7 @@ title: 'Spark Plugs — 2021 Nissan Rogue (2.5L, T33)',
 oemBrand: 'Nissan (OEM)', oemPart: 'Nissan number not yet verified',
 rows: [
 { brand: 'DENSO', part: 'DXE22H11C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+DXE22H11C+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+DXE22H11C+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. The 2021 car\'s 2.5L (PR25DD) takes the <b>DENSO DXE22H11C</b> (DENSO stock 3529), gap 0.043 in — that type and gap are printed in Nissan\'s own owner\'s-manual spec table. Nissan\'s 22401-series number for this plug is not printed yet: dealer-catalog candidates conflict, so it waits for a Nissan catalog session rather than a guess. <b>Warning:</b> the older Rogue\'s FXE20HE11C and NGK DILKAR6A-11 are widely listed for the 2021 — both are wrong for this engine.'
 },
@@ -128,7 +128,7 @@ rows: [
 { brand: 'Nissan (OEM)', part: '22401-6RC1E', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/357873260629?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'ILMAR8G8GS', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+ILMAR8G8GS+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+ILMAR8G8GS+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of <b>3</b> — the 1.5L VC-Turbo is a 3-cylinder. Nissan dealer catalogs list <b>22401-6RC1E</b> for this engine; the plug is the <b>NGK ILMAR8G8GS</b>, gap 0.031 in, per Nissan\'s owner\'s-manual and service-manual spec tables. Neither Rogue 2.5L plug type fits this engine.'
 },

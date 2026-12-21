@@ -51,7 +51,7 @@ url: "https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20" },
 { brand: "NGK", part: "4904 (ILFR6T11)", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/128074034638?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-01191", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01191+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01191+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.043 in. (1.1 mm). Toyota specifies DENSO <b>SK20HR11</b> for the Sequoia 5.7L — sold by Toyota as <b>90919-01191</b>. <b>Do NOT use 90919-01247 / FK20HR11</b> — that is a V6 plug.'
 },

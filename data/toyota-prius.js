@@ -124,7 +124,7 @@ rows: [
 { brand: 'Akebono', part: 'ACT1354', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/355909365466?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: '04466-47101', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04466-47101+brake+pads&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04466-47101+Rear+Brake+Pads&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Akebono', part: 'ACT1354', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B003E26GOK?tag=redemptionm06-20' }
 ],
@@ -136,7 +136,7 @@ title: 'Front Brake Rotors — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '43512-47040',
 rows: [
 { brand: 'Toyota', part: '43512-47040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+43512-47040+rotor&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+43512-47040+Front+Brake+Rotors&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Vented front rotor, Toyota <b>43512-47040</b>. Only the genuine row is shown — no aftermarket cross was verified from a maker catalog this pass, and we never guess a rotor number. Text a photo of your old rotor or the door-jamb sticker to 360-772-8205 and we will pin the exact options.'
 },
@@ -146,7 +146,7 @@ title: 'Rear Brake Rotors — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '42431-12310',
 rows: [
 { brand: 'Toyota', part: '42431-12310', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+42431-12310+rotor&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+42431-12310+Rear+Brake+Rotors&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Solid rear rotor, 259 mm, Toyota <b>42431-12310</b>, with the drum-in-hat parking brake inside it. Only the genuine row is shown — no aftermarket cross was verified from a maker catalog this pass.'
 },
@@ -180,7 +180,7 @@ rows: [
 { brand: 'Toyota', part: '00272-SLLC2', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/158112321512?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Zerex', part: '910234', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Zerex+910234+Asian+Vehicle+Red&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Zerex+910234+Coolant+%2F+Antifreeze&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Zerex', part: 'Asian Vehicle Red', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0033QO022?tag=redemptionm06-20' }
 ],
 companion: 'Toyota <b>Super Long Life Coolant (pink)</b>, 00272-SLLC2, 1 gallon 50/50. Per the owner\'s manual this car runs SLLC in <b>both</b> loops: the engine loop (about 8.6 L total) and the separate inverter/converter loop (about 2.7 L). The two systems share the coolant type but never mix with other colors, and the inverter loop must be bled with its pump running (scan tool) after service.'
@@ -216,9 +216,9 @@ title: 'Wiper Blades — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '85222-75010',
 rows: [
 { brand: 'Toyota', part: '85222-75010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+85222-75010+wiper&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+85222-75010+Wiper+Blades&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: '85212-47040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+85212-47040+wiper&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+85212-47040+Wiper+Blades&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Sizes: <b>26 in driver, 19 in passenger, 16 in rear</b>, all years 2010–2015. The Toyota numbers (from TRICO\'s OE cross data) are <b>85222-75010</b> for the driver blade and <b>85212-47040</b> for the passenger blade — one row each above. The rear blade\'s Toyota number is not published here because it could not be verified; match the 16 in size.'
 },
@@ -228,7 +228,7 @@ title: 'Headlight Bulbs — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM spec)', oemPart: 'H11 / 9005',
 rows: [
 { brand: 'Sylvania', part: 'H11', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Sylvania+H11+headlight+bulb&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Sylvania+H11+Headlight+Bulb&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Sylvania', part: '9005', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327490571616?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Sylvania', part: 'H11', price: '—', where: 'Amazon', nolisting: true }
@@ -241,7 +241,7 @@ title: 'PCV Valve — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '12204-37010',
 rows: [
 { brand: 'Toyota', part: '12204-37010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+12204-37010+PCV&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+12204-37010+PCV+Valve&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: '12204-37010', price: '—', where: 'Amazon', nolisting: true }
 ],
 companion: 'Toyota <b>12204-37010</b>. It screws into the valve-cover ventilation case under the intake manifold — easiest to reach with the manifold off (the EGR-service moment); 20 N·m with thread adhesive. A sticking PCV feeds this engine\'s known oil-use and EGR carbon problems, so it is cheap insurance on a high-mile car.'
@@ -267,9 +267,9 @@ rows: [
 { brand: 'AISIN', part: 'WQT-001', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01D0JZBSS?tag=redemptionm06-20' },
 { brand: 'AISIN', part: 'WQT-001', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=AISIN+WQT-001&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=AISIN+WQT-001+Inverter+Water+Pump&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: 'G9040-52010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+G9040-52010+pump&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+G9040-52010+Inverter+Water+Pump&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The electric pump on the inverter\'s own pink-coolant loop. Current US service number is <b>G9040-52010</b>; earlier production cars carry G9040-48020 — AISIN (the OE maker) interchanges G9040-48020 / G9040-52010 / G9040-47090 as one pump family under <b>WQT-001</b>, so match the number on your old pump and any of the family fits. First pick is the AISIN pump on Amazon (its listing is verified against AISIN\'s own UPC for WQT-001). (Careful: WQT-800 looks similar but fits the older 2004–2009 Prius — not this car.)'
 },

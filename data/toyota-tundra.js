@@ -5,9 +5,9 @@ title: 'Spark Plugs — 2022–2024 Toyota Tundra (3.4L Twin-Turbo V6)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-01295',
 rows: [
 { brand: 'Toyota (OEM)', part: '90919-01295', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01295+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01295+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'EC22HPR-D7', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+EC22HPR-D7+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+EC22HPR-D7+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.027 in (0.7 mm) — do not adjust the gap; Toyota calls for replacement every 40,000 miles on this engine. The Tundra owner\'s manuals (2022–2024) specify DENSO <b>EC22HPR-D7</b>, the plug sold by Toyota as <b>90919-01295</b>. The old 5.7L V8 plugs and the 90919-01247 plug do not fit this engine.'
 },
@@ -17,7 +17,7 @@ title: 'Cabin Air Filter — 2022–2024 Toyota Tundra (3.4L Twin-Turbo V6)',
 oemBrand: 'Toyota (OEM)', oemPart: '87139-0C010',
 rows: [
 { brand: 'Toyota (OEM)', part: '87139-0C010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-0C010+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-0C010+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Toyota\'s own parts site (autoparts.toyota.com) lists <b>87139-0C010</b> as the cabin air filter (Air Refiner Element) for this Tundra. Behind the glove box.'
 },
@@ -71,7 +71,7 @@ url: 'https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20' },
 { brand: 'NGK', part: '4904 (ILFR6T11)', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/128074034638?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01191', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01191+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01191+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.044 in (1.1 mm). Toyota specifies DENSO <b>SK20HR11</b> for the 5.7L — the plug sold by Toyota as <b>90919-01191</b>, the same number this catalog verifies for the 2010–2013 4Runner. <b>Do NOT use 90919-01249 / FK20HBR11</b> — that is a direct-injection plug for other Toyota/Lexus engines.'
 },

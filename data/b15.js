@@ -16,7 +16,7 @@ title: 'Spark Plugs — 2020 Ford Mustang (5.0L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-551',
 rows: [
 { brand: 'Motorcraft', part: 'SP-551', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-551+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-551+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, iridium, factory gap 0.049–0.053 in. The Ford 2020 Mustang manual lists Motorcraft <b>SP-551</b> for the 5.0L — 2020 only in the manuals checked. The 2021 plug is not confirmed from a manual yet (2022 moved to SP-589), so 2021 is held rather than guessed.'
 }

@@ -48,11 +48,11 @@ title: 'Engine Air Filter — 2017–2024 Nissan Armada (5.6L V8)',
 oemBrand: 'Nissan (OEM)', oemPart: '16546-1LA0A',
 rows: [
 { brand: 'Nissan (OEM)', part: '16546-1LA0A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-1LA0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-1LA0A+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10298', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/154728848675?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11002', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11002+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11002+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Champion', part: 'AF5193', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Panel filter — Nissan <b>16546-1LA0A</b>: maker JS Filters assigns its Armada (USA) Y62 application to this OE family (the later suffix 16546-1LK0E appears in the same OE lists), and the Service-Pro/Champion application table names the Armada 5.6L for WIX <b>WA10298</b> / FRAM <b>CA11002</b>. <b>Big warning:</b> the Titan\'s 16546-EZ31A / FRAM CA12168 does NOT fit — same engine, different airbox. 16546-7S000 is the old 2005–2015 Armada.'

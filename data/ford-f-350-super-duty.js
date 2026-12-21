@@ -146,7 +146,7 @@ title: 'Spark Plugs — 2020–2022 Ford F-250/F-350 Super Duty (6.2L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-526',
 rows: [
 { brand: "Motorcraft", part: "SP-526", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-526+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-526+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.041–0.047 in. The 6.2L Motorcraft table in all three manuals (2020–2022) lists <b>SP-526</b>. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
 },

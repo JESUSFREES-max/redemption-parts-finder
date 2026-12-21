@@ -9,7 +9,7 @@ url: 'https://www.amazon.com/dp/B00C5T79PS?tag=redemptionm06-20' },
 { brand: 'Hyundai/Kia (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH3593A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3593A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3593A+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'X4459', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198820310772?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

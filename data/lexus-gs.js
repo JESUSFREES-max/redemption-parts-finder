@@ -9,7 +9,7 @@ url: 'https://www.ebay.com/itm/306792892747?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'NGK', part: '1501 (DFH6B-11A)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/125877377728?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Lexus (OEM)', part: '90919-01249', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01249+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01249+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3473 (FK20HBR11) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3473' }
 ],
@@ -39,7 +39,7 @@ url: 'https://www.ebay.com/itm/263670243551?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: '49240', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/257810052063?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10996', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10996+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10996+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '143-3652', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406880352369?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -55,7 +55,7 @@ url: 'https://www.ebay.com/itm/880184922659?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: 'WP10099', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/257698798878?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 2345', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CUK+2345+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CUK+2345+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Lexus <b>87139-30100</b> (service 87139-YZZ38) is assigned to all GS 350 body codes in maker catalog data, with WIX WP10099 and MANN CUK 2345 as the verified crosses. OEM kept first. <b>Trap:</b> 87139-50100 / FRAM CF10285 is the 2006–2011 GS filter that most generic listings push — it does NOT fit this generation.'
 },
@@ -71,7 +71,7 @@ url: 'https://www.ebay.com/itm/163335810320?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "WIX", part: "57047", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CH9972", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Is your GS 350 rear-wheel drive or all-wheel drive?',
@@ -81,7 +81,7 @@ options: [
 { label: 'All-wheel drive (AWD)', oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA5',
 rows: [
 { brand: "Toyota (OEM)", part: "04152-YZZA5", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA5+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA5+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57173", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/145873070795?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

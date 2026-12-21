@@ -21,9 +21,9 @@ title: 'Engine Air Filter — 2017–2023 Nissan Titan (5.6L V8)',
 oemBrand: 'Nissan (OEM)', oemPart: '16546-EZ31A',
 rows: [
 { brand: 'Nissan (OEM)', part: '16546-EZ31A', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-EZ31A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-EZ31A+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12168', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12168+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12168+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Champion', part: 'WAF5273', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Champion Laboratories’ application guide lists <b>16546-EZ31A</b> for the 2017 Titan 5.6L. <b>One letter matters:</b> Titan XD gas takes 16546-EZ31<b>B</b> and the XD diesel takes 16546-EZ40A — neither fits this truck. 16546-7S000 is the old 2004–2015 Titan filter. The 2024 model year is not published yet — its air filter was not confirmed in a primary Nissan source this pass.'

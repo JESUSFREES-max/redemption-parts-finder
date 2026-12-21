@@ -40,7 +40,7 @@ url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' },
 { brand: 'EPAuto', part: 'CP285', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B014TYRQUY?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-YZZ10', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-YZZ10+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-YZZ10+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Toyota\'s service element for this housing is <b>87139-YZZ10</b> (premium charcoal version 87139-YZZ20); the production elements 87139-07010 / 87139-07020 fit the same housing. FRAM\'s own catalog lists the CF10285 for the 2011–2020 Sienna 3.5L.'
 },
@@ -70,7 +70,7 @@ url: 'https://www.amazon.com/dp/B00NPZS6RQ?tag=redemptionm06-20' },
 { brand: 'DENSO', part: 'FK20HBR8', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/267832203707?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01263+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01263+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3491 (FK20HBR8) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3491' }
 ],

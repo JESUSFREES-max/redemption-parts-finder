@@ -9,7 +9,7 @@ url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/322267766691?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element — Volkswagen <b>06K 115 562</b>, verified for the GTI by name in VW of America\'s 2017 and 2018 Golf/GTI charts. Oil: VW 502 00 synthetic 5W-40/5W-30, 6.0 qt. MANN <b>HU 6013 z</b> names the GTI in MANN\'s own application guide — Amazon row first. <b>Warnings:</b> unlike the Tiguan, the GTI has NO 2018 build-date split — its split is the 2019 engine change; the base Golf 1.4T\'s spin-on 04E 115 561 H does NOT fit.'
 },
@@ -23,7 +23,7 @@ url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06L-115-562-B', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198728432649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Genuine Volkswagen Audi', part: '06L-115-562-B', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/4a4q6Z' }
 ],
@@ -37,7 +37,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'C 30 005', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/355279138078?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '5QM-129-620', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11499', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Mahle', part: '5Q0129620B / LX 3502 (1 engine air filter)', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/KBQWox' }
@@ -81,7 +81,7 @@ rows: [
 { brand: 'NGK', part: '94833 (PLFER7A8EG)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/860089887919?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '06K-905-601-D', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-905-601-D+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-905-601-D+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.032 in. (0.8 mm), 80,000-mile interval per VW\'s US maintenance schedules for the GTI. The plug is <b>NGK PLFER7A8EG (stock 94833)</b>; an ETKA-based account of the 2017 GTI names VW-boxed <b>06K 905 601 B, superseded by 06K 905 601 D</b> — the US engine codes were not named in the sources read, so confirm the VW box number by VIN before ordering it; the NGK row is the verified pick. <b>Warnings:</b> NGK ILFER7B8EG / 95749 is the ATLAS plug and does NOT fit the GTI; 2019–2021 (DKFA) plugs are not published yet — no primary source names that engine\'s plug.'
 },

@@ -7,9 +7,9 @@ rows: [
 { brand: 'DENSO', part: 'FXE22HR-11', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/298639302410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'IXEH22TT', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'DF7H-11B (1317)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DF7H-11B+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DF7H-11B+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.043 in (1.1 mm). The 2022 and 2025 Frontier owner\'s manuals specify <b>FXE22HR-11</b> for the 3.8L VQ38DD — a DENSO-type plug; DENSO\'s catalog lists IXEH22TT as its Iridium TT cross, and NGK\'s DF7H-11B (stock 1317) crosses the same application. The older 4.0L Frontier plugs do NOT carry over.'
 },

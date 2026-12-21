@@ -25,7 +25,7 @@ url: 'https://www.amazon.com/dp/B0BQVVBPS3?tag=redemptionm06-20' },
 { brand: 'WIX', part: '24017', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487080489?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 27 008', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+27+008+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+27+008+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The current number is <b>68079487AB</b> (supersedes 68079487AA) — WIX and MANN-FILTER cross data both name the Durango for it. The filter sits behind the glove box and swaps out in minutes with no tools.'
 },
@@ -47,7 +47,7 @@ title: 'Engine Air Filter — 2015–2016 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s 2015–2016 manual tables list Motorcraft <b>FA-1912</b> (no "A") for the 2.0L. No aftermarket number for this filter is verified from a maker catalog yet, so only the genuine row is shown. The 2019+ cars take the revised FA-1912A — see that entry.'
 },
@@ -57,7 +57,7 @@ title: 'Engine Air Filter — 2017–2018 Ford Fusion (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s 2017 and 2018 Fusion manuals list Motorcraft <b>FA-1912</b> (no \'A\') for the 1.5L EcoBoost. The 2019–2020 cars take the revised FA-1912A — see that entry. No aftermarket number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -67,7 +67,7 @@ title: 'Engine Air Filter — 2018 Ford Fusion (2.5L)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s 2018 Fusion manual lists Motorcraft <b>FA-1912</b> (no \'A\') for the 2.5L. The 2019–2020 cars take the revised FA-1912A — see that entry. <b>Hybrid warning:</b> the Fusion Hybrid takes FA-1911, a different filter — this entry is the gasoline 2.5L only.'
 }
@@ -79,9 +79,9 @@ title: 'Engine Air Filter — 2019–2020 Chevrolet Express (6.0L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3221C',
 rows: [
 { brand: "ACDelco", part: "A3221C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84000015+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'the 2020 Chevrolet Express owner\'s manual (GMNA 13882570), read directly — its Maintenance Replacement Parts table lists the 6.0L V8 engine air filter as GM <b>84000015</b> / ACDelco <b>A3221C</b>. <b>Trap:</b> the 4.3L V6 takes A3228C — a different element.'
 },
@@ -91,9 +91,9 @@ title: 'Engine Air Filter — 2019–2020 GMC Savana (6.0L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3221C',
 rows: [
 { brand: "ACDelco", part: "A3221C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84000015+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'the 2019 GMC Savana owner\'s manual (GMNA 12146167), read directly — its Maintenance Replacement Parts table lists the 6.0L V8 engine air filter as GM <b>84000015</b> / ACDelco <b>A3221C</b>. <b>Trap:</b> the 4.3L V6 takes A3228C — a different element.'
 },
@@ -103,9 +103,9 @@ title: 'Engine Air Filter — 2021–2022 Chevrolet Express (6.6L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3221C',
 rows: [
 { brand: "ACDelco", part: "A3221C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84000015+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -117,9 +117,9 @@ title: 'Engine Air Filter — 2021–2022 GMC Savana (6.6L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3221C',
 rows: [
 { brand: "ACDelco", part: "A3221C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84000015+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

@@ -7,11 +7,11 @@ rows: [
 { brand: "WIX", part: "57173XP", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B0BZSZWPDF?tag=redemptionm06-20" },
 { brand: "Lexus (OEM)", part: "04152-YZZA3", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+04152-YZZA3+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+04152-YZZA3+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57173", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/145873070795?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CH10158", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10158+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10158+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element in a reusable housing (not a spin-on). The GX 460\'s own Lexus number is <b>04152-YZZA3</b>; WIX 57173 and FRAM CH10158 are the maker crosses naming the GX. <b>Do NOT use 04152-YZZA1</b> (short cartridge, different engine family). Some cross lists lump YZZA5 in with this filter — no Lexus source names YZZA5 for the GX, so it is not listed here.'
 },

@@ -297,7 +297,7 @@ rows: [
 { brand: 'ACDelco', part: 'CF188', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/157680005220?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM (OEM)', part: '22808781', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22808781+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22808781+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM (OEM)', part: '23281440', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327336121268?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -323,7 +323,7 @@ rows: [
 { brand: 'ACDelco', part: 'CF188', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/157680005220?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM (OEM)', part: '22808781', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22808781+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22808781+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM (OEM)', part: '23281440', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327336121268?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

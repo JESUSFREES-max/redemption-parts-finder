@@ -17,7 +17,7 @@ title: 'Engine Air Filter — 2020–2021 Volkswagen Atlas Cross Sport (3.6L VR6
 oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
 rows: [
 { brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/227597110841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -44,7 +44,7 @@ rows: [
 { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K+115+562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element — VW <b>06K 115 562</b> from the combined \'Atlas / Atlas Cross Sport\' charts (2021 reads it plainly; the 2020 chart\'s \'562L\' is the same charting artifact resolved on the Atlas — no orderable 562L exists). MANN HU 6013 z first pick. <b>Trap:</b> the Tiguan\'s 06L-115-562-B does NOT apply here.'
 },
@@ -54,7 +54,7 @@ title: 'Engine Air Filter — 2020–2021 Volkswagen Atlas Cross Sport (2.0L Tur
 oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
 rows: [
 { brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/227597110841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

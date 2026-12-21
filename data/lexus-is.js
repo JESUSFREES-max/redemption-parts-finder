@@ -9,7 +9,7 @@ url: 'https://www.ebay.com/itm/306792892747?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'NGK', part: '1501 (DFH6B-11A)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/125877377728?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Lexus (OEM)', part: '90919-01249', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01249+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01249+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3473 (FK20HBR11) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3473' }
 ],
@@ -25,7 +25,7 @@ url: 'https://www.ebay.com/itm/263670243551?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: '49240', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/257810052063?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10996', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10996+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10996+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '143-3652', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406880352369?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -39,9 +39,9 @@ rows: [
 { brand: 'Lexus (OEM)', part: '87139-30100', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/880184922659?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF9882', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF9882+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF9882+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 2345', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CUK+2345+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CUK+2345+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Lexus <b>87139-30100</b> — DENSO\'s DCF389K cabin listing is catalogued for this OE number with Lexus IS 2013– fitment, and FRAM CF9882 / MANN CUK 2345 are its verified crosses. OEM kept first. <b>Trap:</b> 87139-30040 / FRAM CF10285 is the 2006–2013 car\'s element and does NOT fit this generation.'
 },
@@ -69,9 +69,9 @@ rows: [
 { brand: "NGK", part: "91961 (DILFR7K9G)", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/237127651855?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "DENSO", part: "VDKH22F", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VDKH22F+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VDKH22F+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Lexus (OEM)", part: "90919-01276", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01276+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01276+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.9 mm. DENSO\'s own bulletin ties <b>90919-01276 = DENSO VDKH22F / NGK DILFR7K9G (91961)</b> to the Lexus IS III 2.0L turbo by name — that is the IS 200t (2016–2017) and the rear-wheel-drive IS 300 (2018–2024). <b>Trap:</b> the all-wheel-drive IS 300 is a V6 and takes the V6 plugs — see those entries.'
 },
@@ -85,7 +85,7 @@ url: "https://www.amazon.com/dp/B07Y5MZKTT?tag=redemptionm06-20" },
 { brand: "WIX", part: "57047", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CH9972", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element. A Lexus dealer oil guide tables <b>04152-YZZA1</b> by name for \'IS 200t, IS 300 RWD\'; WIX 57047 and FRAM CH9972 are the maker crosses for that element. <b>Note:</b> the V6 IS oil filter is NOT published yet — its short/long cartridge split is still being verified by VIN, so do not use this number on a V6 car.'
 },

@@ -34,7 +34,7 @@ title: 'Engine Air Filter — 2011–2020 Dodge Grand Caravan (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: '04861737AA',
 rows: [
 { brand: 'Mopar (OEM)', part: '04861737AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+04861737AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+04861737AA+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49737', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198520163335?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11050', price: 'See today\'s price', where: 'eBay',
@@ -52,7 +52,7 @@ rows: [
 { brand: 'FRAM', part: 'CF10743', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00A0GIJHA?tag=redemptionm06-20' },
 { brand: 'Mopar (OEM)', part: '68127809AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68127809AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68127809AA+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24479', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/154728918806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

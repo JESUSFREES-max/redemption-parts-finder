@@ -37,7 +37,7 @@ rows: [
 { brand: 'Subaru (OEM)', part: '72880FL00A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147582362319?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12436', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. Subaru <b>72880FL00A</b> (superseding 72880FL000), with FRAM CF12436 and WIX WP10320 verified as crosses of FL00A. <b>Warnings:</b> 72880FL000 is the Forester SK / WRX filter — global listings claiming it for the Impreza are the trap; 72880FG000 is the older generation and 72880FN00A is 2024+. A conflicting CF12157 cross also circulates for this car — it is held until a maker session settles it, so no row is shown for it.'
@@ -50,7 +50,7 @@ rows: [
 { brand: 'NGK', part: '92217 (DILKAR7B8)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/187111907707?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Subaru (OEM)', part: '22401AA880', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+22401AA880+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+22401AA880+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, Laser Iridium. Subaru\'s manuals specify NGK <b>DILKAR7B8</b> (stock 92217) for the 2.0L FB20 — Subaru number <b>22401AA880</b>. No DENSO equivalent exists in DENSO\'s own cross list. <b>Traps:</b> the widely mislisted 22401AA781 / SILZKAR7B11 fits the pre-2017 port-injection cars, NOT this Impreza, and 22401AA940 / DILKAR7Q8 is the 2.5L plug.'
 },

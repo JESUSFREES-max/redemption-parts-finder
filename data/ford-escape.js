@@ -138,7 +138,7 @@ title: 'Engine Air Filter — 2020–2022 Ford Escape (1.5L & 2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1939',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1939', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1939+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1939+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10981', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147299104628?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -193,7 +193,7 @@ rows: [
 { brand: 'NGK', part: '95927 (4-pack)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-578', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. Ford\'s 2020 manual lists <b>SP-578</b> for the 2.0L; NGK\'s manufacturer data names their <b>ILTR6S8 (stock 95927)</b> Laser Iridium for the 2020–2022 Escape 2.0L. The 2023 plug is held until that year\'s manual table is verified — by 2024 both EcoBoosts take SP-597-X.'
 },

@@ -37,7 +37,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FA-2022', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/375925122396?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Premium Guard', part: 'PA99846', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Premium+Guard+PA99846+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Premium+Guard+PA99846+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Motorcraft <b>FA-2022</b> (Ford MB3Z-9601-A) for BOTH engines in every Bronco manual 2021–2024. <b>Traps:</b> the Bronco SPORT\'s FA-1939 does NOT fit the full-size Bronco, and the Raptor\'s FA-2058 is a different filter again. Premium Guard\'s row is from their own Bronco guide. WIX/FRAM crosses are held — interchange-list corroboration only, no maker-catalog confirmation.'
 },

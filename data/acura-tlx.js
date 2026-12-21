@@ -21,7 +21,7 @@ rows: [
 { brand: 'Honda / Acura (OEM)', part: '17220-5A2-A00', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/181567650073?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11476', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11476+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11476+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Acura <b>17220-5A2-A00</b> with FRAM CA11476, named for the TLX 2.4L (K24W7) in maker data. OEM kept first — no verified option clearly separates on price/shipping. <b>Traps:</b> the V6 TLX takes 17220-5J6-A10, and this number does NOT fit the ILX despite the shared 2.4L engine family.'
 },
@@ -42,11 +42,11 @@ title: 'Spark Plugs — 2015–2020 Acura TLX (2.4L)',
 oemBrand: 'Honda / Acura (OEM)', oemPart: '12290-5A2-A01',
 rows: [
 { brand: 'NGK', part: '91578 (DILKAR7G11GS)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91578+DILKAR7G11GS+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91578+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3492 (DXE22HQR-D11S)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198741121227?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Honda / Acura (OEM)', part: '12290-5A2-A01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+12290-5A2-A01+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+%2F+Acura+12290-5A2-A01+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3492 (DXE22HQR-D11S) (each — spark plug sold individually; buy 4 for the job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3492' }
 ],

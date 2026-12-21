@@ -13,7 +13,7 @@ url: 'https://www.ebay.com/itm/265316176120?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'X4610', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Honda/Acura <b>15400-PLM-A02</b>, verified FOR THE MDX by name in ECOGARD\'s maker catalog (2014–2020 MDX 3.5L) and FRAM\'s own 7317-family application list. WIX 57356 is the vehicle-application WIX pick.'
 },
@@ -27,7 +27,7 @@ url: 'https://www.amazon.com/dp/B01LWM3AMJ?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '17220-5J6-A10', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/292897310828?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12061', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12061+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12061+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10339', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/377170222177?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -39,9 +39,9 @@ title: 'Engine Air Filter — 2014–2015 Acura MDX (3.5L)',
 oemBrand: 'Acura (OEM)', oemPart: '17220-5J6-A00',
 rows: [
 { brand: 'Acura (OEM)', part: '17220-5J6-A00', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-5J6-A00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-5J6-A00+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'XA10222', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XA10222+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XA10222+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Acura <b>17220-5J6-A00</b>, the early element for this generation, verified in filter-maker catalog data naming the 2014 MDX 3.5L (ECOGARD XA10222 is a separate number for the early car). <b>Split:</b> from 2016 the MDX takes 17220-5J6-A10 — check the number on the old element if your car sits near the changeover. No Amazon listing was verified for this number, so both rows are eBay searches.'
 },
@@ -70,7 +70,7 @@ url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'Acura (OEM)', part: '12290-R9P-A01', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'VFXUHC22FG', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VFXUHC22FG+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VFXUHC22FG+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. The MDX factory owner\'s manual specifies <b>NGK DILZKR7B11G</b> — Acura <b>12290-R9P-A01</b> (NGK stock 95350); DENSO\'s own cross catalog ties this OEM number to its VFXUHC22FG. The NGK row is the factory plug itself, so it is first pick. Mind the <b>G</b> suffix — DILZKR7B11GS is a different plug.'
 },
@@ -84,9 +84,9 @@ url: 'https://www.amazon.com/dp/B079DYMS8Z?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
 { brand: 'ECOGARD', part: 'X4610', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Acura (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+15400-PLM-A02+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+15400-PLM-A02+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Acura <b>15400-PLM-A02</b>, a confirmed CARRYOVER from the 2014–2020 MDX: ECOGARD\'s own catalog lists the 2022–2025 MDX 3.5L by name for this filter family and FRAM\'s catalog names the MDX 2022–24. OEM Amazon row first. Type S (3.0L Turbo) is a different car — not covered by this entry.'
 },
@@ -98,7 +98,7 @@ rows: [
 { brand: 'EPAuto', part: 'GP934', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0DT2WJ4J9?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '17220-61A-A00', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-61A-A00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+17220-61A-A00+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'JS Filters', part: 'A2840', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Panel filter — Acura <b>17220-61A-A00</b>, a NEW number for this generation: filter maker JS Filters assigns its A2840 to the MDX 3.5L by name and cross-references exactly this one OEM number, and a Honda dealer page confirms 61A-A00 as the genuine element for the platform sibling sharing that element. EPAuto Amazon row first. <b>Warnings:</b> the 2014–2020 elements 17220-5J6-A00/-A10 do NOT fit, and the Type S 3.0L Turbo takes a different element.'
@@ -117,7 +117,7 @@ url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
 { brand: 'WIX', part: '49101', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487077849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Acura (OEM)', part: '80292-TYA-A41', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+80292-TYA-A41+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+80292-TYA-A41+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — this generation moves to the <b>CF11182</b> family: FRAM, ECOGARD and Premium Guard all name the 2022–2025 MDX for this element. ECOGARD Amazon row first. The OEM headline <b>80292-TYA-A41</b> is the dealer-confirmed number for the identical element on the platform sibling and appears in maker crosses for this car; some listings catalogue the same element under 80292-TYB-A51 — confirm by VIN before ordering the OEM box. <b>Warning:</b> 80292-SDA-407 / CF10134 is the 2014–2020 MDX filter and does NOT fit.'
 },
@@ -129,7 +129,7 @@ rows: [
 { brand: 'NGK', part: 'DILZKR7B11G', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'VFXUHC22FG', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VFXUHC22FG+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VFXUHC22FG+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Acura (OEM)', part: '12290-R9P-A01', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

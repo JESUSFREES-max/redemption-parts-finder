@@ -7,7 +7,7 @@ rows: [
 { brand: 'ACDelco', part: 'UPF64R', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/157892897745?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '12670058', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12670058+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12670058+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. The GM 2016 and 2017 Malibu manuals list GM <b>12670058</b> / ACDelco <b>UPF64R</b> (the high-efficiency Ultraguard filter) for the 1.5L. The 2018 and later 1.5L cars take PF64 instead — see that entry. GM specified the UPF64R for these two years, so do not substitute a plain PF64 here.'
 },
@@ -41,7 +41,7 @@ title: 'Engine Air Filter — 2016–2022 Chevrolet Malibu (1.5L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3208C',
 rows: [
 { brand: 'ACDelco', part: 'A3208C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3208C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3208C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '23430312', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/313407060613?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -53,9 +53,9 @@ title: 'Engine Air Filter — 2016–2022 Chevrolet Malibu (2.0L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3210C',
 rows: [
 { brand: 'ACDelco', part: 'A3210C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3210C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3210C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '23430313', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+23430313+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+23430313+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. The GM Malibu manuals list GM <b>23430313</b> / ACDelco <b>A3210C</b> for the 2.0L turbo in every year 2016–2022 — this number never changed. The 1.5L takes A3208C — do not mix them.'
 },
@@ -77,9 +77,9 @@ title: 'Spark Plugs — 2016 Chevrolet Malibu (1.5L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-123',
 rows: [
 { brand: 'ACDelco', part: '41-123', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-123+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-123+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '12637199', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12637199+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12637199+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.024–0.028 in. The GM 2016 Malibu manual lists GM <b>12637199</b> / ACDelco <b>41-123</b> for the 1.5L — 2016 only. The plug number changed for 2017 (41-153), again for 2019 (41-157) and again for 2020 (41-156); use the entry for your year.'
 },
@@ -90,7 +90,7 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-153',
 rows: [
 { brand: 'ACDelco', part: '41-153', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM', part: '12673527', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12673527+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12673527+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.024–0.028 in. The GM 2017 and 2018 Malibu manuals list GM <b>12673527</b> / ACDelco <b>41-153</b> for the 1.5L. The 2016 car takes 41-123 and the 2019 car takes 41-157 — use the entry for your year.'
 },
@@ -112,7 +112,7 @@ rows: [
 { brand: 'ACDelco', part: '41-156', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '12683541', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.024–0.028 in. The GM 2020 and 2021 Malibu manuals list GM <b>12683541</b> / ACDelco <b>41-156</b> for the 1.5L. The 2019 car takes 41-157 — use the entry for your year.'
 },
@@ -124,7 +124,7 @@ rows: [
 { brand: 'ACDelco', part: '41-125 (4-pack)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/275809848540?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '12647827', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12647827+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12647827+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.030–0.035 in. The GM Malibu manuals list GM <b>12647827</b> / ACDelco <b>41-125</b> for the 2.0L turbo in every year 2016–2022 — unlike the 1.5L, this number never changed. Note the wider gap than the 1.5L plugs.'
 },

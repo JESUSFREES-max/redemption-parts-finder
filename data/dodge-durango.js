@@ -37,7 +37,7 @@ url: 'https://www.amazon.com/dp/B0BQVVBPS3?tag=redemptionm06-20' },
 { brand: 'WIX', part: '24017', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487080489?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 27 008', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+27+008+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+27+008+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The current number is <b>68079487AB</b> (supersedes 68079487AA) — WIX and MANN-FILTER cross data both name the Durango for it. The filter sits behind the glove box and swaps out in minutes with no tools.'
 },

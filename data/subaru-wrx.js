@@ -33,7 +33,7 @@ title: 'Cabin Air Filter — 2022–2024 Subaru WRX',
 oemBrand: 'Subaru (OEM)', oemPart: '72880FL000',
 rows: [
 { brand: 'Subaru (OEM)', part: '72880FL000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880FL000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880FL000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Baldwin', part: 'PA10432', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406486987046?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP2242', price: '—', where: 'eBay', nolisting: true }

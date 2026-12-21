@@ -11,7 +11,7 @@ url: 'https://www.ebay.com/itm/128007656041?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: 'WL10033', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/363788039663?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Hyundai (OEM)', part: '26320-3CKB0', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26320-3CKB0+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26320-3CKB0+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge service kit — <b>26320-3CKB0</b>. <b>Warning:</b> the spin-on 26300-35505 used across most Hyundai/Kia models does <b>NOT fit</b> this car, and the older 26320-3CAA0 kit is not the Palisade\'s kit either. Purolator\'s own application data names the Palisade for this cartridge.'
 },
@@ -37,9 +37,9 @@ oemBrand: 'Hyundai (OEM)', oemPart: '97133-S8000',
 rows: [
 { brand: 'Hyundai (OEM)', part: '97133-S8000', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CF12936', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12936+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12936+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10080', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10080+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10080+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Hyundai <b>97133-S8000</b> is the Palisade\'s cabin filter (the accessory-pack number is S8C79-AC000). A similar number, 97133-S8100, shows up in wholesale listings unexplained — it is NOT verified for this car.'
 },

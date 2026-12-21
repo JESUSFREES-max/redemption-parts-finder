@@ -27,7 +27,7 @@ url: 'https://www.ebay.com/itm/128007656041?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: 'WL10033', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/363788039663?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Hyundai (OEM)', part: '26320-3CKB0', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26320-3CKB0+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26320-3CKB0+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge service kit — <b>26320-3CKB0</b>. <b>Warning:</b> the spin-on 26300-35505 used across most Hyundai/Kia models does <b>NOT fit</b> this car, and the older 26320-3CAA0 kit is not the Palisade\'s kit either. Purolator\'s own application data names the Palisade for this cartridge.'
 },
@@ -81,9 +81,9 @@ rows: [
 { brand: 'Lexus (OEM)', part: '87139-30100', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/880184922659?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF9882', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF9882+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF9882+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 2345', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CUK+2345+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CUK+2345+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Lexus <b>87139-30100</b> — DENSO\'s DCF389K cabin listing is catalogued for this OE number with Lexus IS 2013– fitment, and FRAM CF9882 / MANN CUK 2345 are its verified crosses. OEM kept first. <b>Trap:</b> 87139-30040 / FRAM CF10285 is the 2006–2013 car\'s element and does NOT fit this generation.'
 },
@@ -97,7 +97,7 @@ url: 'https://www.ebay.com/itm/880184922659?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: 'WP10099', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/257698798878?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 2345', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CUK+2345+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CUK+2345+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Lexus <b>87139-30100</b> (service 87139-YZZ38) is assigned to all GS 350 body codes in maker catalog data, with WIX WP10099 and MANN CUK 2345 as the verified crosses. OEM kept first. <b>Trap:</b> 87139-50100 / FRAM CF10285 is the 2006–2011 GS filter that most generic listings push — it does NOT fit this generation.'
 },

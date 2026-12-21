@@ -19,7 +19,7 @@ title: 'Engine Air Filter — 2021–2024 Ford Bronco Sport (1.5L & 2.0L EcoBoos
 oemBrand: 'Motorcraft', oemPart: 'FA-1939',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1939', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1939+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1939+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10981', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147299104628?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -64,7 +64,7 @@ rows: [
 { brand: 'NGK', part: '95927 (4-pack)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-578', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.028–0.031 in. The 2021 Bronco Sport manual lists <b>SP-578</b> for the 2.0L — one year only; from 2022 the manual plug is SP-594 (next entry). NGK 95927 (ILTR6S8) is the verified equivalent, mirroring this catalog\'s Escape 2.0L entry. Rows follow that entry\'s order (NGK first).'
 },

@@ -86,7 +86,7 @@ rows: [
 { brand: 'ACDelco', part: '41-156', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM', part: '12683541', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.024–0.028 in. The GM 2020 and 2021 Malibu manuals list GM <b>12683541</b> / ACDelco <b>41-156</b> for the 1.5L. The 2019 car takes 41-157 — use the entry for your year.'
 }
@@ -116,7 +116,7 @@ url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
 { brand: 'WIX', part: '49101', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487077849?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Acura (OEM)', part: '80292-TYA-A41', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+80292-TYA-A41+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+80292-TYA-A41+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — this generation moves to the <b>CF11182</b> family: FRAM, ECOGARD and Premium Guard all name the 2022–2025 MDX for this element. ECOGARD Amazon row first. The OEM headline <b>80292-TYA-A41</b> is the dealer-confirmed number for the identical element on the platform sibling and appears in maker crosses for this car; some listings catalogue the same element under 80292-TYB-A51 — confirm by VIN before ordering the OEM box. <b>Warning:</b> 80292-SDA-407 / CF10134 is the 2014–2020 MDX filter and does NOT fit.'
 },

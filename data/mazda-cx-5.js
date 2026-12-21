@@ -10,7 +10,7 @@ url: 'https://www.ebay.com/itm/128067924738?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: '57002', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'W 6018', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+6018+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+W+6018+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter for the naturally aspirated 2.5L Skyactiv-G. Mazda also sells this filter as <b>1WPE-14-302</b> (its value-line number) — same application. <b>Turbo owners:</b> the 2.5T takes a different filter (PY8W-14-302 / 1WPY-14-302) — do not use this one.'
 },
@@ -34,7 +34,7 @@ title: 'Cabin Air Filter — 2017–2022 Mazda CX-5 (2.5L)',
 oemBrand: 'Mazda (OEM)', oemPart: 'KD45-61-J6X',
 rows: [
 { brand: 'Mazda (OEM)', part: 'KD45-61-J6X', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+KD45-61-J6X+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+KD45-61-J6X+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11811', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/307209833069?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24103', price: 'See today\'s price', where: 'eBay',

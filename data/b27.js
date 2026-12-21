@@ -5,7 +5,7 @@ title: 'Cabin Air Filter — 2016–2021 Volkswagen Passat',
 oemBrand: 'Volkswagen (OEM)', oemPart: '1K0-819-644-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '1K0-819-644-B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+1K0-819-644-B+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+1K0-819-644-B+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 2939', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001DRNNKI?tag=redemptionm06-20' },
 { brand: 'MANN-FILTER', part: 'CU 2939', price: 'See today\'s price', where: 'eBay',
@@ -13,7 +13,7 @@ url: 'https://www.ebay.com/itm/153477368233?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: '24489', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487079615?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10373', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10373+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10373+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Which cabin filter grade does your Passat take?',
@@ -33,11 +33,11 @@ note: 'The odor &amp; allergen grade — MANN CUK 2939 (activated carbon) and WI
 { label: 'Odor & harmful substance (charcoal)', oemBrand: 'Volkswagen (OEM)', oemPart: '1K1-819-653-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '1K1-819-653-B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=VW+1K1-819-653-B+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+1K1-819-653-B+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 2939', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B001DRNNKI?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CF10373', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10373+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10373+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24489', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487079615?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

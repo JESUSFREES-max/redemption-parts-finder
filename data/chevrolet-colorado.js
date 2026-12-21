@@ -7,7 +7,7 @@ rows: [
 { brand: 'ACDelco', part: 'PF2129 (GM 25177917)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/156962435447?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH8765', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH8765+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH8765+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Purolator', part: 'L25274', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/307257974091?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -21,7 +21,7 @@ rows: [
 { brand: 'ACDelco', part: 'A3195C', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00S0A6FRE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA11959', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11959+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11959+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10256', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487065610?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -75,7 +75,7 @@ rows: [
 { brand: 'ACDelco', part: 'A3195C', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00S0A6FRE?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA11959', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11959+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11959+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10256', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487065610?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -157,7 +157,7 @@ url: "https://www.amazon.com/dp/B0CX1ZRMT7?tag=redemptionm06-20" },
 { brand: "ACDelco (OEM)", part: "A3258C", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/145827739913?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "84848112", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84848112+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84848112+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3258C</b> (GM 84848112) from the genuine 2023 and 2024 Colorado manual tables; K&N\'s own listing covers the truck through 2025. The 2026 air filter is not yet confirmed from a source naming it, so this entry stops at 2025. <b>Trap:</b> A3195C was the old truck\'s filter — it does not carry over.'
 },
@@ -185,7 +185,7 @@ url: 'https://www.ebay.com/itm/398123366995?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/820126560958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12688094", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12688094+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12688094+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.026–0.030 in preset — do not re-gap; 60,000-mile interval. ACDelco <b>41-106-IP</b> (GM 12688094) from the genuine 2023 and 2024 Colorado manual tables; the 2025–2026 scope rests on the unchanged 2.7L engine and gap spec (those manuals no longer print the plug number). <b>Traps:</b> plain 41-106 (no -IP) is a different plug; 41-115/41-130 were the old truck\'s plugs.'
 },

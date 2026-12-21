@@ -5,7 +5,7 @@ title: 'Coolant / Antifreeze — 2018–2020 Kia Sorento (3.3L V6)',
 oemBrand: 'Kia (OEM)', oemPart: 'UM040 CH012',
 rows: [
 { brand: 'Kia (OEM)', part: 'UM040 CH012', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+UM040+CH012+coolant&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+UM040+CH012+Coolant+%2F+Antifreeze&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Kia Long Life Coolant, part <b>UM040 CH012</b> — the coolant Kia\'s own service bulletins specify for this Sorento. Use the Kia long-life coolant; do not mix coolant colors/types.'
 },

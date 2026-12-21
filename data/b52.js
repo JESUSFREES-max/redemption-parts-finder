@@ -7,9 +7,9 @@ rows: [
 { brand: 'EPAuto', part: 'CP776', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07MBR7G7R?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '27277-3JC1A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+27277-3JC1A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+27277-3JC1A+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11776', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11776+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11776+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Nissan <b>27277-3JC1A</b> (later suffixes -3JC1B/-3JC1C/-3JC2A are the same filter family), verified for the Murano 2015–2024; FRAM <b>CF11776</b> and WIX WP10009 cross it in maker data. EPAuto Amazon row first. <b>Warning:</b> 27277-JA00A is the previous-generation (2009–2014) Murano filter.'
 },
@@ -21,9 +21,9 @@ rows: [
 { brand: 'EPAuto', part: 'CP776', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07MBR7G7R?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '27277-3JC1A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+27277-3JC1A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+27277-3JC1A+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11776', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11776+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11776+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Nissan <b>27277-3JC1A</b> (suffixes -3JC1B/-3JC1C/-3JC2A/-9NM0A are the same filter); the EPAuto CP776 listing names the Maxima 2016–2023 against this exact OEM number, and FRAM <b>CF11776</b> / WIX WP10009 cross it in maker data. EPAuto Amazon row first. <b>Trap:</b> 27277-4M400 / FRAM CF10140 is the 2004–2008 Maxima filter.'
 },

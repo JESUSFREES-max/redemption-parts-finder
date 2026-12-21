@@ -132,9 +132,9 @@ title: 'Engine Air Filter — 2017–2022 Hyundai Ioniq Hybrid (1.6L GDI)',
 oemBrand: 'Hyundai (OEM)', oemPart: '28113-G2700',
 rows: [
 { brand: 'Hyundai (OEM)', part: '28113-G2700', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-G2700+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-G2700+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-3077', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K%26N+33-3077+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=K%26N+33-3077+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter, Hyundai <b>28113-G2700</b> — WIX and Baldwin catalog data both list this OE number for the Ioniq. The number most listings shout, 28113-G2100, is the <b>Kia</b> number for the identical element (the Kia Niro twin) — same part, but the Hyundai number is G2700. 28113-F2000 (Elantra/Kona) does NOT fit this car. The K&N row is their washable performance panel for this air box.'
 },
@@ -148,7 +148,7 @@ url: 'https://www.ebay.com/itm/267216639658?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: 'WP2064', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/128235334532?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 24 004', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+24+004+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+24+004+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10889', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/187148547741?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

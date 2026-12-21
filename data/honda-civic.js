@@ -97,7 +97,7 @@ title: 'Engine Air Filter — 2022–2025 Honda Civic (2.0L)',
 oemBrand: 'Honda (OEM)', oemPart: '17220-5BA-A00',
 rows: [
 { brand: 'Honda (OEM)', part: '17220-5BA-A00', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-5BA-A00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-5BA-A00+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'A-Premium', part: '17220-5BA-A00', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BLGYXR39?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10416', price: 'See today\'s price', where: 'eBay',
@@ -150,7 +150,7 @@ url: 'https://www.ebay.com/itm/377170233872?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'NGK', part: '96964 (ONE plug — buy 4)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01MFAJYXY?tag=redemptionm06-20' },
 { brand: 'Honda (OEM)', part: '12290-RDF-A01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+12290-RDF-A01+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+12290-RDF-A01+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. The factory NGK plug is the <b>DILKAR7H11GS</b> (NGK 96964) — Honda <b>12290-RDF-A01</b>, carried over on the same K20C2 engine (the 11th-gen manual lists this type for 2.0L models and DENSO\'s own cross ties it to RDF-A01). Factory gap: 0.044 in. <b>Warning:</b> the manual table\'s ILZKAR8J8SY footnote belongs to the Type R, not this engine; the 1.5L Turbo takes a different plug.'
 },

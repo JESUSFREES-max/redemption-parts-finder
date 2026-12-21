@@ -13,7 +13,7 @@ url: 'https://www.ebay.com/itm/265316176120?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'X4610', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Honda/Acura <b>15400-PLM-A02</b>, verified FOR THE RDX by name in ECOGARD\'s maker catalog (2019–2026 RDX 2.0L) and FRAM\'s own 7317-family application list. WIX 57356 is the vehicle-application WIX pick (51356 is a different can height in the same family).'
 },
@@ -25,7 +25,7 @@ rows: [
 { brand: 'Acura (OEM)', part: '17220-5MS-H00', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/800772772572?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-3096', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K&N+33-3096+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=K%26N+33-3096+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Acura <b>17220-5MS-H00</b>, verified for the 2019–2024 RDX 2.0L in filter-maker application data (PRL names this OE number for the RDX; K&N\'s 33-3096 application names the same car). No Amazon listing was verified for this exact number, so both rows are eBay part-number searches.'
 },
@@ -37,7 +37,7 @@ rows: [
 { brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '80292-TBA-A11', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+80292-TBA-A11+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+80292-TBA-A11+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/237082286841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',

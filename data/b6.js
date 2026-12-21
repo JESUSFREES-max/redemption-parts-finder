@@ -59,9 +59,9 @@ title: 'Oil Filter — 2019–2020 Chevrolet Express (6.0L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF48E',
 rows: [
 { brand: "ACDelco", part: "PF48E", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF48E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF48E+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "19303975", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+19303975+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+19303975+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. the 2020 Chevrolet Express owner\'s manual (GMNA 13882570), read directly — its Maintenance Replacement Parts table lists the 6.0L V8 oil filter as GM <b>19303975</b> / ACDelco <b>PF48E</b> — a DIFFERENT filter from the 4.3L V6\'s PF63E in the same van; the two are not interchangeable. No Amazon ASIN was verified for PF48E, so only eBay rows are shown.'
 },
@@ -71,9 +71,9 @@ title: 'Oil Filter — 2019–2020 GMC Savana (6.0L V8)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF48E',
 rows: [
 { brand: "ACDelco", part: "PF48E", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF48E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF48E+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "19303975", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+19303975+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+19303975+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. the 2019 GMC Savana owner\'s manual (GMNA 12146167), read directly — its Maintenance Replacement Parts table lists the 6.0L V8 oil filter as GM <b>19303975</b> / ACDelco <b>PF48E</b> — a DIFFERENT filter from the 4.3L V6\'s PF63E in the same van; the two are not interchangeable. No Amazon ASIN was verified for PF48E, so only eBay rows are shown.'
 }

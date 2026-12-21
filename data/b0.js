@@ -19,7 +19,7 @@ rows: [
 { brand: 'Honda / Acura (OEM)', part: '17220-5A2-A00', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/181567650073?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11476', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11476+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11476+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Acura <b>17220-5A2-A00</b> with FRAM CA11476, named for the TLX 2.4L (K24W7) in maker data. OEM kept first — no verified option clearly separates on price/shipping. <b>Traps:</b> the V6 TLX takes 17220-5J6-A10, and this number does NOT fit the ILX despite the shared 2.4L engine family.'
 }
@@ -31,9 +31,9 @@ title: 'Cabin Air Filter — 2024–2026 Toyota Land Cruiser',
 oemBrand: 'Toyota (OEM)', oemPart: '87139-60030',
 rows: [
 { brand: "Toyota (OEM)", part: "87139-60030", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-60030+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-60030+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM) charcoal", part: "87139-30110", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-30110+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+charcoal+87139-30110+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "K&N", part: "VF2080", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/335282372153?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

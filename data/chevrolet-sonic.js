@@ -36,9 +36,9 @@ title: 'Engine Air Filter — 2012–2020 Chevrolet Sonic',
 oemBrand: 'GM (OEM)', oemPart: '96950990',
 rows: [
 { brand: 'FRAM', part: 'CA11222', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11222+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11222+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM (OEM)', part: '96950990', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+96950990+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+96950990+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — GM <b>96950990</b> in every Sonic owner manual from 2012 through 2020, both engines; GM prints the ACDelco number <b>A3229C</b> for it from 2018 on. FRAM CA11222 is the maker cross for this GM number. No WIX row is published — two conflicting WIX numbers circulate for this filter. <b>Trap:</b> ACDelco A3140C is sold as a GM OE air filter but no GM source ties it to the Sonic.'
 },
@@ -52,7 +52,7 @@ url: 'https://www.ebay.com/itm/327155241201?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: '24191', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198742415408?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10775', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10775+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10775+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. GM <b>13271190</b> / ACDelco <b>CF181</b> from the Sonic owner manuals for 2012–2015, with WIX 24191 and FRAM CF10775 as the crosses for this GM number. <b>Trap:</b> from 2016 the Sonic takes CF184 instead — listings that show one cabin filter for all 2012–2020 Sonics blur a real split.'
 },

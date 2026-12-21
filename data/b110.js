@@ -121,7 +121,7 @@ url: 'https://www.amazon.com/dp/B00C5T79PS?tag=redemptionm06-20' },
 { brand: 'Hyundai/Kia (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH3593A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3593A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3593A+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'X4459', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198820310772?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -137,7 +137,7 @@ url: 'https://www.amazon.com/dp/B00C5T79PS?tag=redemptionm06-20' },
 { brand: 'Hyundai/Kia (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'PH3593A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3593A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3593A+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'X4459', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198820310772?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -310,9 +310,9 @@ title: 'Cabin Air Filter — 2024–2025 Mazda CX-90',
 oemBrand: 'Mazda (OEM)', oemPart: 'KR9P-61-J6X',
 rows: [
 { brand: "WIX", part: "WP10915", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10915+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10915+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Mazda (OEM)", part: "KR9P-61-J6X", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+KR9P-61-J6X+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+KR9P-61-J6X+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — one element for both engines. Mazda <b>KR9P-61-J6X</b>: WIX\'s application data pairs its WP10915 with this OE number for the CX-90 in both engines, and maker catalog data names KR9P-61-J6X for the CX-60 / CX-70 / CX-90 platform. <b>Traps:</b> KD45-61-J6X (CX-5) and TK48-61-J6X (CX-9) do NOT fit this car. Oil and engine air filters for the CX-90 are not listed yet — the published candidates conflict, so they are held rather than guessed.'
 },
@@ -322,9 +322,9 @@ title: 'Cabin Air Filter — 2025 Mazda CX-70',
 oemBrand: 'Mazda (OEM)', oemPart: 'KR9P-61-J6X',
 rows: [
 { brand: "WIX", part: "WP10915", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10915+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10915+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Mazda (OEM)", part: "KR9P-61-J6X", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+KR9P-61-J6X+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+KR9P-61-J6X+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — one element for both engines. Mazda <b>KR9P-61-J6X</b>, named for the CX-70 by name in maker catalog data for this platform (CX-60 / CX-70 / CX-90), with WIX WP10915 as the maker cross. <b>Traps:</b> KD45-61-J6X (CX-5) and TK48-61-J6X (CX-9) do NOT fit. Oil and engine air filters for the CX-70 are not listed yet — the published candidates conflict, so they are held rather than guessed.'
 },

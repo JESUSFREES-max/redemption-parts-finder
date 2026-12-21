@@ -25,7 +25,7 @@ url: 'https://www.ebay.com/itm/176269289420?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'MANN-FILTER', part: 'C 28 035', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/267595066280?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA9834', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9834+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9834+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. The Purflux (FRAM-group) maker catalog lists Kia <b>28113-D3300</b> for the Sportage IV with both US engines — one element for the whole 2017–2022 run.'
 },
@@ -50,7 +50,7 @@ rows: [
 { brand: 'NGK', part: '92315 (SILZKR7E11)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/298679663853?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Kia (OEM)', part: '18849-11070', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+18849-11070+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+18849-11070+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium. Kia <b>18849-11070</b> is the NGK <b>SILZKR7E11</b> (stock 92315), gap 0.044 in. <b>2.4L ONLY</b> — the 2.0L Turbo takes a different plug (see the Sportage 2.0L Turbo entry).'
 },
@@ -62,7 +62,7 @@ rows: [
 { brand: 'Kia (OEM)', part: '18857-09085', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/117178198489?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'SILZKR8H9G', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+SILZKR8H9G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+SILZKR8H9G+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. Per Kia bulletin PS608, the updated 2.0T plug is <b>18857-09085</b>, replacing 18849-09085 (longer thread shoulder to protect the insulator). The NGK cross SILZKR8H9G comes from TecDoc catalog data. <b>Scope is 2017–2018 per the Kia bulletin</b> — the 2019–2022 turbo plug is not yet verified, and the 2.4L plug (18849-11070) does NOT fit this engine.'
 },

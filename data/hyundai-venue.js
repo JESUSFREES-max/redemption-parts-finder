@@ -23,11 +23,11 @@ rows: [
 { brand: 'Premium Guard', part: 'PA99526', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B08H8G5NR1?tag=redemptionm06-20' },
 { brand: 'ECOGARD', part: 'XA11891', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XA11891+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XA11891+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Hyundai (OEM)', part: '28113-K2100', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/267800119369?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-5103', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K%26N+33-5103+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=K%26N+33-5103+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Hyundai <b>28113-K2100</b>. ECOGARD\'s own product sheet for XA11891 names the Venue 1.6L and prints this OE cross; Premium Guard\'s own listing names the Venue for the full 2020–2025 run under the same number — that row leads on Amazon shipping. <b>Traps:</b> 28113-L1000 is the Sonata/K5 element and does NOT fit; non-US Venue filters (1.0T / 1.2L / diesel markets) are different parts. No WIX or MANN row — their numbers for this element rest on secondary cross lists only, so they are held.'
 },

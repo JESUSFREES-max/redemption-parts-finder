@@ -93,7 +93,7 @@ url: 'https://www.amazon.com/dp/B0009H52BG?tag=redemptionm06-20' },
 { brand: 'Honda (OEM)', part: '15400-PLM-A02 (6-pack + drain washers)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/301489138519?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'W 610/6', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+610%2F6+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+W+610%2F6+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter. Honda <b>15400-PLM-A02</b> is the standard Honda filter for the HR-V 1.8L (MANN-FILTER\'s own catalog crosses its W 610/6 to this number for the HR-V). A crush washer (94109-14000) goes on the drain plug at every change.'
 },
@@ -215,7 +215,7 @@ url: 'https://www.ebay.com/itm/265316176120?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'X4610', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Honda/Acura <b>15400-PLM-A02</b>, verified FOR THE RDX by name in ECOGARD\'s maker catalog (2019–2026 RDX 2.0L) and FRAM\'s own 7317-family application list. WIX 57356 is the vehicle-application WIX pick (51356 is a different can height in the same family).'
 },
@@ -233,7 +233,7 @@ url: 'https://www.ebay.com/itm/265316176120?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'X4610', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Honda/Acura <b>15400-PLM-A02</b>, verified FOR THE MDX by name in ECOGARD\'s maker catalog (2014–2020 MDX 3.5L) and FRAM\'s own 7317-family application list. WIX 57356 is the vehicle-application WIX pick.'
 },
@@ -247,9 +247,9 @@ url: 'https://www.amazon.com/dp/B079DYMS8Z?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
 { brand: 'ECOGARD', part: 'X4610', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Acura (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+15400-PLM-A02+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Acura+15400-PLM-A02+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter — Acura <b>15400-PLM-A02</b>, a confirmed CARRYOVER from the 2014–2020 MDX: ECOGARD\'s own catalog lists the 2022–2025 MDX 3.5L by name for this filter family and FRAM\'s catalog names the MDX 2022–24. OEM Amazon row first. Type S (3.0L Turbo) is a different car — not covered by this entry.'
 },

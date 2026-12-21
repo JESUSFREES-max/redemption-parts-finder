@@ -50,7 +50,7 @@ title: 'Spark Plugs — 2023–2025 Honda Accord Hybrid (2.0L)',
 oemBrand: 'Honda (OEM)', oemPart: '12290-6MA-J01',
 rows: [
 { brand: 'NGK', part: 'DILZKAR7G11Y', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR7G11Y+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR7G11Y+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Honda (OEM)', part: '12290-6MA-J01', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/820157335553?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

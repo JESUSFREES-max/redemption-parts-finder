@@ -191,7 +191,7 @@ url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FA-1883', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10262', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49883', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873004534?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -217,7 +217,7 @@ title: 'Spark Plugs — 2015–2019 Ford F-150 (2.7L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-542',
 rows: [
 { brand: 'Motorcraft', part: 'SP-542', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-542+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-542+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.028–0.031 in. Ford’s 2015 and 2018 owner’s manuals list <b>SP-542</b> for the 2.7L EcoBoost. <b>2020 trucks take SP-578</b> — see the 2020 entry. No NGK/DENSO equivalent is published yet: none was verified in the plug makers’ own catalogs this pass.'
 },
@@ -229,7 +229,7 @@ rows: [
 { brand: 'Motorcraft', part: 'SP-578', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'SP-578', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.028–0.031 in. Ford’s 2020 owner’s manual lists <b>SP-578</b> for the 2.7L EcoBoost — a new number for 2020, replacing the SP-542 used through 2019. Do not mix the two.'
 },
@@ -277,7 +277,7 @@ title: 'Spark Plugs — 2018–2020 Ford F-150 (3.3L V6)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-520',
 rows: [
 { brand: 'Motorcraft', part: 'SP-520', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-520+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-520+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, platinum, factory gap 0.049–0.053 in. Ford’s 2018 and 2020 owner manuals list <b>SP-520</b> for the 3.3L Duratec V6 (Ford Parts lists the current service plug as SP-520AX, the same plug). <b>Do NOT use SP-551</b> — that is the 5.0L V8 plug — or the EcoBoost plugs (SP-534/SP-578).'
 },
@@ -301,7 +301,7 @@ url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FA-1883', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10262', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Ford\'s owner\'s-manual Motorcraft tables list <b>FA-1883</b> (Ford 7C3Z-9601-A) for the 3.0L diesel — the same element the gas F-150s of these years use.'
 },

@@ -104,7 +104,7 @@ rows: [
 url: "https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20" },
 { brand: "FRAM", part: "CA12166", price: '—', where: 'eBay', nolisting: true },
 { brand: "ACDelco (OEM)", part: "A3212C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3212C</b> (GM 23321606), identical in every genuine Blazer manual read, all engines and all years 2019–2024. FRAM CA12166 is carried following the GMC Acadia precedent for this same GM number.'
 },

@@ -147,7 +147,7 @@ url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
 { brand: "ACDelco", part: "PF63", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/236489362072?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12707246", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+12707246+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12707246+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10255", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/375522297176?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -163,7 +163,7 @@ url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
 { brand: "ACDelco", part: "PF63", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/236489362072?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12707246", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+12707246+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12707246+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10255", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/375522297176?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -520,7 +520,7 @@ rows: [
 { brand: 'NGK', part: '92315 (SILZKR7E11)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/298679663853?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Kia (OEM)', part: '18849-11070', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+18849-11070+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+18849-11070+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium. Kia <b>18849-11070</b> is the NGK <b>SILZKR7E11</b> (stock 92315), gap 0.044 in. <b>2.4L ONLY</b> — the 2.0L Turbo takes a different plug (see the Sportage 2.0L Turbo entry).'
 },
@@ -645,9 +645,9 @@ rows: [
 { brand: 'DENSO', part: 'FXE22HR-11', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/298639302410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'IXEH22TT', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'DF7H-11B (1317)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DF7H-11B+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DF7H-11B+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.043 in (1.1 mm). The 2022 and 2025 Frontier owner\'s manuals specify <b>FXE22HR-11</b> for the 3.8L VQ38DD — a DENSO-type plug; DENSO\'s catalog lists IXEH22TT as its Iridium TT cross, and NGK\'s DF7H-11B (stock 1317) crosses the same application. The older 4.0L Frontier plugs do NOT carry over.'
 },
@@ -659,9 +659,9 @@ rows: [
 { brand: "DENSO", part: "FXE22HR-11", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/298639302410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "DENSO", part: "IXEH22TT", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "NGK", part: "DF7H-11B (1317)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DF7H-11B+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DF7H-11B+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.043 in (1.1 mm). Nissan\'s Pathfinder owner\'s manuals (2022 through 2025, read directly) specify <b>FXE22HR-11</b> for the 3.5L VQ35DD — a DENSO-type plug; DENSO\'s IXEH22TT is its Iridium TT cross and NGK\'s DF7H-11B (stock 1317) crosses the same type. <b>Trap:</b> some guides quote a 0.044 in gap — Nissan\'s manuals say 0.043 in. Nissan\'s boxed part number for this plug is not printed until a Nissan catalog confirms it.'
 },
@@ -757,7 +757,7 @@ url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "ACDelco", part: "41-156", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12683541", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.024–0.028 in preset — do not re-gap; 60,000-mile interval. ACDelco <b>41-156</b> (GM 12683541) from the genuine 2023 and 2024 Equinox manual tables. <b>Traps:</b> 41-153 ended in 2019; 41-125 was the old 2.0L plug.'
 },
@@ -771,7 +771,7 @@ url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "ACDelco", part: "41-156", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12683541", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.024–0.028 in preset — do not re-gap; 60,000-mile interval confirmed in the genuine 2026 manual for the LSD engine. ACDelco <b>41-156</b> (GM 12683541) carries over from the LSD manual tables; NGK 91970 is the verified cross for this exact GM plug number. <b>Traps:</b> 41-153 and 41-125 never reach this generation.'
 }
@@ -842,7 +842,7 @@ url: 'https://www.ebay.com/itm/398123366995?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/820126560958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12688094", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12688094+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12688094+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.026–0.030 in preset — do not re-gap; 60,000-mile interval. ACDelco <b>41-106-IP</b> (GM 12688094) from the genuine 2023 and 2024 Colorado manual tables; the 2025–2026 scope rests on the unchanged 2.7L engine and gap spec (those manuals no longer print the plug number). <b>Traps:</b> plain 41-106 (no -IP) is a different plug; 41-115/41-130 were the old truck\'s plugs.'
 },
@@ -856,7 +856,7 @@ url: 'https://www.ebay.com/itm/398123366995?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/820126560958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12688094", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12688094+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12688094+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.026–0.030 in preset — do not re-gap; 60,000-mile interval. ACDelco <b>41-106-IP</b> (GM 12688094) from the genuine 2023 and 2024 Canyon manual tables; the 2025–2026 scope rests on the unchanged 2.7L engine and gap spec (those manuals no longer print the plug number). <b>Traps:</b> plain 41-106 (no -IP) is a different plug; 41-115/41-130 were the old truck\'s plugs.'
 },

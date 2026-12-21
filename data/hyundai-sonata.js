@@ -33,9 +33,9 @@ title: 'Cabin Air Filter — 2015–2019 Hyundai Sonata (2.4L GDI)',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-C1000',
 rows: [
 { brand: 'Hyundai (OEM)', part: '97133-C1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-C1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-C1000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12159', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12159+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12159+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 26 019', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Hyundai <b>97133-C1000</b> (service variant -C1010, same housing), confirmed in maker catalogs (JS Filters and Purflux cross data name this number for the LF Sonata). <b>Do not confuse it with 97133-D1000</b> — that is the Tucson\'s filter. The filter sits behind the glove box.'
@@ -91,7 +91,7 @@ rows: [
 url: 'https://www.amazon.com/dp/B0BLGQHF22?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CF12820', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Hyundai <b>97133-L1000</b>; the Hyundai dealer catalog also lists this same filter as <b>97133-L0000</b> — one filter, two catalog numbers, NOT a production split (FRAM\'s CF12820 maker cross covers both numbers for this car).'
 },
@@ -103,7 +103,7 @@ rows: [
 { brand: 'Hyundai/Kia (OEM)', part: '18875-08085', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B08LH4ZL1Z?tag=redemptionm06-20' },
 { brand: 'NGK', part: '95077 (SILZKR8J8GS)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95077+SILZKR8J8GS+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95077+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Hyundai (OEM)', part: '18875-08085', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/256680287715?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

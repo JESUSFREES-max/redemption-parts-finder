@@ -17,7 +17,7 @@ title: 'Engine Air Filter — 2017–2018 Ford Fusion (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s 2017 and 2018 Fusion manuals list Motorcraft <b>FA-1912</b> (no \'A\') for the 1.5L EcoBoost. The 2019–2020 cars take the revised FA-1912A — see that entry. No aftermarket number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -37,7 +37,7 @@ title: 'Cabin Air Filter — 2017–2018 Ford Fusion (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2017 and 2018 Fusion manuals list Motorcraft <b>FP-71</b> (no \'A\') for the 1.5L EcoBoost. The 2019–2020 cars take FP-71A — see that entry. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -79,7 +79,7 @@ title: 'Engine Air Filter — 2018 Ford Fusion (2.5L)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1912', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. Ford\'s 2018 Fusion manual lists Motorcraft <b>FA-1912</b> (no \'A\') for the 2.5L. The 2019–2020 cars take the revised FA-1912A — see that entry. <b>Hybrid warning:</b> the Fusion Hybrid takes FA-1911, a different filter — this entry is the gasoline 2.5L only.'
 },
@@ -99,7 +99,7 @@ title: 'Cabin Air Filter — 2018 Ford Fusion (2.5L)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2018 Fusion manual lists Motorcraft <b>FP-71</b> (no \'A\') for the 2.5L. The 2019–2020 cars take FP-71A — see that entry. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 },

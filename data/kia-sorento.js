@@ -91,11 +91,11 @@ title: 'Cabin Air Filter — 2018–2020 Kia Sorento (3.3L V6)',
 oemBrand: 'Kia (OEM)', oemPart: '97133-C5000',
 rows: [
 { brand: 'Kia (OEM)', part: '97133-C5000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-C5000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-C5000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12214', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12214+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12214+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP2160', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP2160+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP2160+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'It sits behind the glove box and swaps out in minutes with no tools. One element, <b>97133-C5000</b>, serves the 2015–2020 Sorento; this entry is scoped to the 3.3L cars this catalog covers.'
 },
@@ -105,7 +105,7 @@ title: 'Coolant / Antifreeze — 2018–2020 Kia Sorento (3.3L V6)',
 oemBrand: 'Kia (OEM)', oemPart: 'UM040 CH012',
 rows: [
 { brand: 'Kia (OEM)', part: 'UM040 CH012', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+UM040+CH012+coolant&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+UM040+CH012+Coolant+%2F+Antifreeze&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Kia Long Life Coolant, part <b>UM040 CH012</b> — the coolant Kia\'s own service bulletins specify for this Sorento. Use the Kia long-life coolant; do not mix coolant colors/types.'
 },
@@ -127,7 +127,7 @@ oemBrand: 'Kia (OEM)', oemPart: '98350-2W000 / 98360-2S000',
 rows: [
 { brand: 'Kia (OEM)', part: '98350-2W000 (driver, 26 in)', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Kia (OEM)', part: '98360-2S000 (passenger, 16 in)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+98360-2S000+wiper+blade&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+98360-2S000+Wiper+Blades&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Driver side takes a <b>26-inch</b> blade, passenger side a <b>16-inch</b> blade, standard hook fitting. Any quality 26 in + 16 in hook-fit pair matches the factory sizes.'
 },
@@ -138,7 +138,7 @@ oemBrand: 'Kia (OEM)', oemPart: '26350-2S000',
 rows: [
 { brand: 'ECOGARD', part: 'S11914', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Hyundai/Kia (OEM)', part: '26350-2S000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai%2FKia+26350-2S000+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MAHLE', part: 'OX 1349', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406969098646?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
@@ -166,11 +166,11 @@ title: 'Cabin Air Filter — 2021–2025 Kia Sorento MQ4',
 oemBrand: 'Kia (OEM)', oemPart: '97133-L1000',
 rows: [
 { brand: 'FRAM', part: 'CF12820', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Hyundai/Kia (OEM)', part: '97133-L1000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai%2FKia+97133-L1000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 23 024', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+23+024+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+23+024+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ECOGARD', part: 'XC11893', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/307021726022?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

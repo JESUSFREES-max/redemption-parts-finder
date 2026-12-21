@@ -250,7 +250,7 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-153',
 rows: [
 { brand: 'ACDelco', part: '41-153', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM', part: '12673527', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12673527+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12673527+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.024–0.028 in. The GM 2017 and 2018 Malibu manuals list GM <b>12673527</b> / ACDelco <b>41-153</b> for the 1.5L. The 2016 car takes 41-123 and the 2019 car takes 41-157 — use the entry for your year.'
 },
@@ -261,7 +261,7 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-153',
 rows: [
 { brand: 'ACDelco', part: '41-153', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM', part: '12673527', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12673527+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12673527+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '91970 (ILNAR8B7G)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -277,7 +277,7 @@ rows: [
 { brand: "Premium Guard", part: "PG99676EX", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/128059823533?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Kia (OEM)", part: "26320-3N000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26320-3N000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26320-3N000+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Top-mounted CARTRIDGE service kit — not a spin-on. Kia <b>26320-3N000</b> from the genuine Kia EPC (PartSouq Carnival catalog, 3.5L Lambda-III); Premium Guard\'s PG99676EX application data names the Carnival 2022–2025 and leads here as the maker row covering the full run. <b>Traps:</b> the older Lambda spin-on filters (26300-35505 family) do NOT fit, and the 26350-2S000 cartridge is a different family. The Carnival\'s cabin filters and spark plugs are not published yet — neither could be verified in a Kia or maker catalog, so they are held rather than guessed.'
 },

@@ -17,7 +17,7 @@ rows: [
 { brand: "NGK", part: "94124 (ILKAR7L11)", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Mazda (OEM)", part: "PE5R-18-110-A", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium — replace at 75,000 miles on the PHEV. Mazda\'s CX-90 owner\'s manual specifies <b>PE5R-18-110-A</b> (or PE5S-18-110) for the e-SKYACTIV PHEV 2.5L; NGK\'s ILKAR7L11 (94124) is the verified plug-maker equivalent of the PE5R plug and leads here. <b>Trap:</b> the 3.3L Turbo six takes H302-18-110 — a completely different plug.'
 },
@@ -27,9 +27,9 @@ title: 'Cabin Air Filter — 2024–2025 Mazda CX-90',
 oemBrand: 'Mazda (OEM)', oemPart: 'KR9P-61-J6X',
 rows: [
 { brand: "WIX", part: "WP10915", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10915+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10915+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Mazda (OEM)", part: "KR9P-61-J6X", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+KR9P-61-J6X+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+KR9P-61-J6X+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — one element for both engines. Mazda <b>KR9P-61-J6X</b>: WIX\'s application data pairs its WP10915 with this OE number for the CX-90 in both engines, and maker catalog data names KR9P-61-J6X for the CX-60 / CX-70 / CX-90 platform. <b>Traps:</b> KD45-61-J6X (CX-5) and TK48-61-J6X (CX-9) do NOT fit this car. Oil and engine air filters for the CX-90 are not listed yet — the published candidates conflict, so they are held rather than guessed.'
 },

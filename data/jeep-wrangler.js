@@ -125,7 +125,7 @@ title: 'Spark Plugs — 2019–2023 Jeep Wrangler JL (2.0L Turbo)',
 oemBrand: 'Mopar (OEM)', oemPart: '68292346AA',
 rows: [
 { brand: 'NGK', part: '90219 (ILZKR7G7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+90219+ILZKR7G7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+90219+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: '68292346AA', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/285465675265?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -176,7 +176,7 @@ rows: [
 { brand: 'Akebono', part: 'ACT2186 (set of 4)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/135169714998?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: '68386838AD', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68386838AD+brake+pads&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68386838AD+Rear+Brake+Pads&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Akebono', part: 'ACT2186', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fakebono%2Fakact2186' }
 ],
@@ -190,9 +190,9 @@ rows: [
 { brand: 'Akebono', part: 'ACT2172 (set of 4)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/135169713923?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'TEXTAR', part: '2613601', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=TEXTAR+2613601+brake+pads&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=TEXTAR+2613601+Rear+Brake+Pads&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: '68385238AC', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68385238AC+brake+pads&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68385238AC+Rear+Brake+Pads&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'Standard package: Mopar <b>68385238AA to AC</b>, FMSI D2172 — TEXTAR\'s own cross lists only this family plus Akebono ACT2172 for this pad, a clean un-lumped cross.' },
 { label: '350 mm rear rotor (2021+, brake codes BR3/BR4/BR5)', note: 'This variant is real (a maker\'s own kit listing scopes 2021+ cars with codes BR3/BR4/BR5 to a 350 mm rear rotor) but its pad number is <b>not verified yet</b>, so nothing is sold for it here. Text De a photo of the pad or the VIN door-jamb sticker at 360-772-8205 for the exact number.' }

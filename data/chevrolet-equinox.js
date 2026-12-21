@@ -72,7 +72,7 @@ rows: [
 { brand: 'Weize', part: 'Platinum AGM — Group 47 (H5)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BXSPTMX2?tag=redemptionm06-20' },
 { brand: 'ACDelco (OEM)', part: '47G', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+47G+battery&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+47G+12V+Car+Battery&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Interstate', part: 'MTX-47/H5', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/186489583692?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -182,7 +182,7 @@ url: 'https://www.ebay.com/itm/366507331345?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "GM (OEM)", part: "84390002", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/267664906376?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA12260", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10771", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/125877184883?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -212,7 +212,7 @@ url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "ACDelco", part: "41-156", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12683541", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.024–0.028 in preset — do not re-gap; 60,000-mile interval. ACDelco <b>41-156</b> (GM 12683541) from the genuine 2023 and 2024 Equinox manual tables. <b>Traps:</b> 41-153 ended in 2019; 41-125 was the old 2.0L plug.'
 },
@@ -242,7 +242,7 @@ url: 'https://www.ebay.com/itm/366507331345?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "GM (OEM)", part: "84390002", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/267664906376?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA12260", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10771", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/125877184883?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -272,7 +272,7 @@ url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "ACDelco", part: "41-156", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12683541", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.024–0.028 in preset — do not re-gap; 60,000-mile interval confirmed in the genuine 2026 manual for the LSD engine. ACDelco <b>41-156</b> (GM 12683541) carries over from the LSD manual tables; NGK 91970 is the verified cross for this exact GM plug number. <b>Traps:</b> 41-153 and 41-125 never reach this generation.'
 },

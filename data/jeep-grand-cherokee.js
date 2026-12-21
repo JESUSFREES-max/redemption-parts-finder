@@ -112,7 +112,7 @@ rows: [
 { brand: 'ECOGARD', part: 'XA11975', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B09Y2GG6TP?tag=redemptionm06-20' },
 { brand: 'Mopar (OEM)', part: '68542769AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68542769AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68542769AA+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Mopar <b>68542769AA</b>, the NEW WL number from dealer tables, with ECOGARD\'s own application data naming the 2021–2025 Grand Cherokee L / 2022–2025 Grand Cherokee. <b>Warning:</b> the 2014–2020 car\'s 04861756AA does NOT fit the WL, whatever \'2011–2025\' listings claim. ECOGARD Amazon row is first pick.'
 },

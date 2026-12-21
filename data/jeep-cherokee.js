@@ -22,7 +22,7 @@ url: 'https://www.ebay.com/itm/147053746447?mkcid=1&mkrid=711-53200-19255-0&site
 url: 'https://www.ebay.com/itm/145873070806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH10125', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MANN-FILTER', part: 'W 815/81', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+815+81+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+W+815%2F81+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter (Mopar MO-339 family), verified for the Cherokee 2.4L in WIX\'s application data and Sogefi/Purflux\'s own catalog crosses. <b>Do not use the 3.2L\'s cartridge here</b> — the two Cherokee engines take completely different filters.'
 },
@@ -56,7 +56,7 @@ rows: [
 { brand: 'WIX', part: 'WA10937', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487004229?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar', part: '68245310AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68245310AA+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68245310AA+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The 2019 Cherokee changed air filters: WIX application data lists the <b>WA10937</b> for 2019 with OE number <b>68245310AA</b>. Do not order the 2014–2018 filter (52022378AA) for a 2019 — the housings differ.'
 },

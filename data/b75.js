@@ -94,7 +94,7 @@ options: [
 { label: 'Built Oct 2020 – Jul 2022', oemBrand: 'Nissan (OEM)', oemPart: '15208-65F1B',
 rows: [
 { brand: 'Nissan (OEM)', part: '15208-65F1B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan Value Advantage', part: 'A5208-65F1PNW', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198815768734?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -280,7 +280,7 @@ rows: [
 { brand: 'Subaru (OEM)', part: '72880FL00A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147582362319?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12436', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. Subaru <b>72880FL00A</b> (superseding 72880FL000) fits this Outback, all trims and engines — the same filter this site lists for the Crosstrek. <b>Warnings:</b> 72880AL00A is the 2015–2019 Outback filter and does not carry over, and 72880FG000 is an older, half-inch-off size that almost fits — do not use either.'
@@ -293,7 +293,7 @@ rows: [
 { brand: 'Subaru (OEM)', part: '72880FL00A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147582362319?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12436', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. Subaru <b>72880FL00A</b> (superseding 72880FL000) fits the Ascent, all years — the same filter this site lists for the Outback and Crosstrek; WIX\'s own catalog lists its WP10320 for the Ascent by name. <b>Warnings:</b> 72880FG000 is an older, half-inch-off size that does not fit, and 72880FN00A is the 2024+ Crosstrek/Impreza filter — not the Ascent. One combo kit cross-lists a Toyota CF12157 number for this car — that is a listing error; the verified FRAM cross is <b>CF12436</b>.'
@@ -306,7 +306,7 @@ rows: [
 { brand: 'Subaru (OEM)', part: '72880FL00A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147582362319?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12436', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box — Subaru <b>72880FL00A</b>, verified FOR THE LEGACY by name in three independent maker/dealer reads (the same filter as the Outback). <b>Trap:</b> 72880FL000 is the Forester SK / WRX filter — its fit lists never name the Legacy, so do NOT use it here; 72880AL00A is the pre-2020 car\'s filter.'
@@ -319,7 +319,7 @@ rows: [
 { brand: 'Subaru (OEM)', part: '72880FL00A', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147582362319?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12436', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12436+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Behind the glove box. Subaru <b>72880FL00A</b> (superseding 72880FL000), with FRAM CF12436 and WIX WP10320 verified as crosses of FL00A. <b>Warnings:</b> 72880FL000 is the Forester SK / WRX filter — global listings claiming it for the Impreza are the trap; 72880FG000 is the older generation and 72880FN00A is 2024+. A conflicting CF12157 cross also circulates for this car — it is held until a maker session settles it, so no row is shown for it.'
@@ -364,7 +364,7 @@ rows: [
 { brand: 'Mopar', part: '68247339AA', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147673230548?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12066', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12066+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12066+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'A-Premium', part: '68247339AA', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BLYNVGYT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10337', price: 'See today\'s price', where: 'eBay',
@@ -382,7 +382,7 @@ rows: [
 { brand: 'Mopar', part: '68247339AA', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147673230548?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12066', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12066+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12066+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'A-Premium', part: '68247339AA', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0BLYNVGYT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WA10337', price: 'See today\'s price', where: 'eBay',

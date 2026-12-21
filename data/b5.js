@@ -5,7 +5,7 @@ title: 'Oil Filter — 2016–2023 Mazda CX-9 (2.5L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PY8W-14-302',
 rows: [
 { brand: 'Mazda (OEM)', part: 'PY8W-14-302', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8W-14-302+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8W-14-302+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Turbo-specific filter. Mazda bulletin RF-16-03: the 2.5T requires the unique <b>PY8W-14-302</b> (two white bands), which is <b>NOT interchangeable</b> with the non-turbo SkyActiv filter PE01-14-302A — same thread size, different spec, and the wrong filter risks engine damage. US successor number 1WPY-14-302 is the same filter. No aftermarket cross is listed yet: maker crosses conflate the turbo and non-turbo filters, so only the genuine row is shown.'
 },

@@ -97,11 +97,11 @@ title: 'Cabin Air Filter — 2015–2023 Dodge Charger (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: '68071668AA',
 rows: [
 { brand: 'Mopar (OEM)', part: '68071668AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68071668AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68071668AA+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24048', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/154728916894?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11668', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11668+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11668+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'This filter lives under the hood at the cowl (passenger side), not behind the glove box. Mopar <b>68071668AA</b>, with WIX 24048 and FRAM CF11668 as the maker crosses named for the Charger. <b>Trap:</b> 05058693AA is the Avenger/Caliber/Journey cabin filter — it does NOT fit this car, and Ram cabin numbers do not transfer either.'
 },
@@ -111,11 +111,11 @@ title: 'Cabin Air Filter — 2015–2023 Dodge Challenger (3.6L V6)',
 oemBrand: 'Mopar (OEM)', oemPart: '68071668AA',
 rows: [
 { brand: 'Mopar (OEM)', part: '68071668AA', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68071668AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68071668AA+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24048', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/154728916894?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11668', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11668+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11668+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'This filter lives under the hood at the cowl (passenger side), not behind the glove box. Mopar <b>68071668AA</b>, with WIX 24048 and FRAM CF11668 as the maker crosses named for the Challenger. <b>Trap:</b> 05058693AA is the Avenger/Caliber/Journey cabin filter — it does NOT fit this car, and Ram cabin numbers do not transfer either.'
 }

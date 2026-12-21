@@ -23,9 +23,9 @@ rows: [
 { brand: 'EPAuto', part: 'CP776', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07MBR7G7R?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '27277-3JC1A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+27277-3JC1A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+27277-3JC1A+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11776', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11776+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11776+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Nissan <b>27277-3JC1A</b> (later suffixes -3JC1B/-3JC1C/-3JC2A are the same filter family), verified for the Murano 2015–2024; FRAM <b>CF11776</b> and WIX WP10009 cross it in maker data. EPAuto Amazon row first. <b>Warning:</b> 27277-JA00A is the previous-generation (2009–2014) Murano filter.'
 },
@@ -53,7 +53,7 @@ url: 'https://www.amazon.com/dp/B0009H51MG?tag=redemptionm06-20' },
 { brand: 'WIX', part: '46116', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873003977?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA4309', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA4309+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA4309+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — FRAM\'s own application data names the Murano 3.5L 2015–2024 for <b>CA4309</b>, and WIX <b>46116</b> crosses the same element; both maker rows are verified for this car. FRAM Amazon row first. The makers cross these rows to Nissan\'s 16546-V0100 family, but the current Nissan suffix could not be confirmed from a Nissan catalog — confirm it by VIN before ordering the OEM box rather than guessing. <b>Warning:</b> 16546-4BA1A is the Rogue/Qashqai element (a different filter) despite constant marketplace conflation.'
 },

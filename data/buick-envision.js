@@ -28,7 +28,7 @@ title: 'Engine Air Filter — 2018–2020 Buick Envision',
 oemBrand: 'ACDelco (OEM)', oemPart: 'A3197C (GM 22971580)',
 rows: [
 { brand: "ACDelco (OEM)", part: "A3197C", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3197C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3197C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3197C</b> from the genuine Envision manuals; the GM number 22971580 is unchanged from 2016–2017, only the ACDelco designation changed at 2018. OEM row only. <b>Trap:</b> the Equinox and Terrain air filters do NOT fit this car despite the shared platform.'
 },
@@ -102,7 +102,7 @@ title: 'Cabin Air Filter — 2021–2023 Buick Envision',
 oemBrand: 'ACDelco (OEM)', oemPart: 'CF206 (GM 13531636)',
 rows: [
 { brand: "ACDelco (OEM)", part: "CF206", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF206+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF206+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

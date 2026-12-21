@@ -6,7 +6,7 @@ oemBrand: 'Hyundai (OEM)', oemPart: '26350-2S000',
 rows: [
 { brand: 'ECOGARD', part: 'S11914', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Hyundai/Kia (OEM)', part: '26350-2S000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai%2FKia+26350-2S000+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MAHLE', part: 'OX 1349', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406969098646?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
@@ -20,7 +20,7 @@ oemBrand: 'Kia (OEM)', oemPart: '26350-2S000',
 rows: [
 { brand: 'ECOGARD', part: 'S11914', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Hyundai/Kia (OEM)', part: '26350-2S000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai%2FKia+26350-2S000+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MAHLE', part: 'OX 1349', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406969098646?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
@@ -61,7 +61,7 @@ title: 'Oil Filter — 2022–2025 Hyundai Tucson (2.5L)',
 oemBrand: 'Hyundai (OEM)', oemPart: '26350-2S000',
 rows: [
 { brand: "Hyundai (OEM)", part: "26350-2S000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: "WIX", part: "WL10514", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/364068189156?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
@@ -75,7 +75,7 @@ oemBrand: 'Hyundai (OEM)', oemPart: '26350-2S000',
 rows: [
 { brand: 'ECOGARD', part: 'S11914', price: '—', where: 'eBay', nolisting: true },
 { brand: "Hyundai/Kia (OEM)", part: "26350-2S000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai%2FKia+26350-2S000+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
 { brand: "MAHLE", part: "OX 1349", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/406969098646?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }

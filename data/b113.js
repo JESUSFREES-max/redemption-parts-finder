@@ -33,7 +33,7 @@ url: 'https://www.ebay.com/itm/377170233872?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'NGK', part: '96964 (ONE plug — buy 4)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01MFAJYXY?tag=redemptionm06-20' },
 { brand: 'Honda (OEM)', part: '12290-RDF-A01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+12290-RDF-A01+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+12290-RDF-A01+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. The factory NGK plug is the <b>DILKAR7H11GS</b> (NGK 96964) — Honda <b>12290-RDF-A01</b>, carried over on the same K20C2 engine (the 11th-gen manual lists this type for 2.0L models and DENSO\'s own cross ties it to RDF-A01). Factory gap: 0.044 in. <b>Warning:</b> the manual table\'s ILZKAR8J8SY footnote belongs to the Type R, not this engine; the 1.5L Turbo takes a different plug.'
 }
@@ -74,7 +74,7 @@ url: 'https://www.ebay.com/itm/147053746447?mkcid=1&mkrid=711-53200-19255-0&site
 url: 'https://www.ebay.com/itm/145873070806?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'PH10125', price: '—', where: 'eBay', nolisting: true },
 { brand: 'MANN-FILTER', part: 'W 815/81', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+W+815+81+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+W+815%2F81+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Spin-on filter (Mopar MO-339 family), verified for the Cherokee 2.4L in WIX\'s application data and Sogefi/Purflux\'s own catalog crosses. <b>Do not use the 3.2L\'s cartridge here</b> — the two Cherokee engines take completely different filters.'
 },
