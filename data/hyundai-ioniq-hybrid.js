@@ -28,6 +28,8 @@ partId: 'ac-condenser', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid',
 title: 'A/C Condenser — 2017–2022 Hyundai Ioniq Hybrid',
 oemBrand: 'Hyundai (OEM)', oemPart: '97606-G2000',
 rows: [
+{ brand: 'CSF', part: '10916 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FHyundai%2FIoniq%2FCSF%2FA-fs-C_Condenser%2F2018%2FHybrid_SE%2F4_Cyl_1-dot-6L%2FCSF10916.html' }, 
+{ brand: 'GPD', part: '30102C (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FHyundai%2FIoniq%2FGPD%2FA-fs-C_Condenser%2F2018%2FHybrid_SE%2F4_Cyl_1-dot-6L%2FGPD30102C.html' }, 
 { brand: 'TYC', part: '30102', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'TYC', part: '30102', price: '—', where: 'eBay', nolisting: true }
 ],
@@ -38,6 +40,7 @@ partId: 'radiator-core-support', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 
 title: 'Radiator Core Support — 2017–2022 Hyundai Ioniq Hybrid',
 oemBrand: 'Hyundai (OEM)', oemPart: '64101-G2000',
 rows: [
+{ brand: 'Sherman', part: 'HYIONI17-49AQ-0 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FHyundai%2FIoniq%2FSherman%2FRadiator_Support%2F2018%2FSHMHYIONI1749AQ0.html' }, 
 { brand: 'Hyundai (OEM)', part: '64101-G2000', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/920006767513?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'JZPARTFIT', part: '64101-G2000', price: '—', where: 'Amazon', nolisting: true }
@@ -49,6 +52,7 @@ partId: 'cooling-fan', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', 
 title: 'Cooling Fan Assembly — 2017–2022 Hyundai Ioniq Hybrid',
 oemBrand: 'Hyundai (OEM)', oemPart: '25380-G2000',
 rows: [
+{ brand: 'AISIN', part: 'CFMAZ-00077 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FHyundai%2FIoniq%2FAISIN%2FCooling_Fan_Assembly%2F2018%2FHybrid_SE%2F4_Cyl_1-dot-6L%2FASCCFMAZ00077.html' }, 
 { brand: 'TYC', part: '624770', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'TYC', part: '624770', price: '—', where: 'eBay', nolisting: true }
 ],
