@@ -987,5 +987,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an EGR valve IS fitted on this generation\'s engines (the 2.5L uses a cooled EGR arrangement feeding the intake); its number was not verified in this build - an EGR fault is proven by commanded-flow testing and passage inspection before the valve is condemned, because clogged passages imitate a failed valve. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'EGR Valve - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust gas recirculation IS fitted on the standard engines of this generation (the form and its passages differ by engine, and the Type R form differs again); no number was verified in this build - the valve is condemned on proven command-versus-flow testing with scan data after its passages are proven clear, because a carbon-blocked passage imitates a bad valve. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26634,26820,27075,27280,27489,27711,27923,28137,28338,28541,28736,28961,29337,29680]);
+], [26634,26820,27075,27280,27489,27711,27923,28137,28338,28541,28736,28961,29337,29680,29877]);

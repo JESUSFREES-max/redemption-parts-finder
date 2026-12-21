@@ -991,8 +991,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a shift cable IS fitted between the selector and the transaxle on automatic models; its number was not verified in this build - a cable is condemned on proven stretch, binding or broken-end evidence after adjustment is checked, never on a hard-shift complaint alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Shift Cable - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shift cables ARE fitted on the manual cars (a cable set), and a shift-by-wire / selector cable arrangement on the CVT forms differs completely; no number was verified in this build - a cable is condemned on proven binding or stretch evidence after its adjustment is proven, by the transmission the actual car carries. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487,28725,28938,29127,29263,29426,29655]);
+], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487,28725,28938,29127,29263,29426,29655,29895]);
 RPF_REGISTER("g|2076", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

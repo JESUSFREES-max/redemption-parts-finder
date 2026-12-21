@@ -1184,5 +1184,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an exhaust manifold IS fitted (the catalyst is close-coupled to it in detail that differs by engine); its number was not verified in this build - a manifold is condemned on proven cracking or flange-warp evidence, and its gasket is renewed whenever it comes off. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Exhaust Manifold - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold IS fitted on the naturally aspirated cars; on the turbo cars the manifold is integrated with the cylinder head and the turbocharger bolts to the head - so the form on the actual car is the referee and no number was verified in this build. A manifold is condemned on proven cracking or leak evidence at its joint after its gasket is proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26174,26632,26818,27073,27278,27487,27709,27921,28135,28336,28539,28734,28959,29146,29335,29477,29678]);
+], [26174,26632,26818,27073,27278,27487,27709,27921,28135,28336,28539,28734,28959,29146,29335,29477,29678,29875]);

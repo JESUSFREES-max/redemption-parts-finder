@@ -838,5 +838,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> SPEC entry: this generation runs on regular unleaded gasoline (the owner\'s manual fuel specification governs octane and ethanol limits); no spec figure is printed here beyond that because the exact manual wording was not verified in this build - the fuel filler door label and the owner\'s manual on the actual car are the referees, and ethanol content above the manual limit is never used. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Fuel (Spec) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry carries the fuel specification only: the standard engines are calibrated for regular unleaded gasoline and the Type R for premium unleaded - no octane figure is printed in this build because the exact requirement for the actual car is read from its fuel-door label and owners manual, which are the referee. No part is bought for this entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26593,26799,27031,27248,27680,27891,28317,28507,28758,29533,29659]);
+], [26593,26799,27031,27248,27680,27891,28317,28507,28758,29533,29659,29861]);

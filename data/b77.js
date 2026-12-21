@@ -892,5 +892,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel injectors ARE fitted - this generation\'s engines use BOTH port and direct injection on the 2.5L (D-4S), port injection details differing on the V6; their numbers were not verified in this build - an injector is condemned on proven balance, spray and electrical testing, by cylinder, and injector seals are renewed whenever an injector comes out. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Fuel Injector - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted (port injectors on the 2.0L, direct injectors on the turbo engines - the forms and service procedures are completely different); their numbers were not verified in this build - an injector is condemned on proven balance/flow or electrical evidence, by cylinder, and direct-injector seals are renewed whenever a direct injector comes out, never reused. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26158,26404,26515,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28911,29109,29319,29467,29662]);
+], [26158,26404,26515,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28911,29109,29319,29467,29662,29864]);

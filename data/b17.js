@@ -897,8 +897,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an alternator IS fitted on gas models (Hybrid models have no alternator - the hybrid system charges the 12V battery through a DC-DC converter); its number was not verified in this build - an alternator is condemned on proven charging-output and diode testing, never on a battery light alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Alternator - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator IS fitted (output rating differs by engine and trim); no number or rating was verified in this build, so no amperage figure is printed - an alternator is condemned on proven output and ripple testing after the battery, cables and drive belt are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28900,29306,29624]);
+], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28900,29306,29624,29849]);
 RPF_REGISTER("g|2140", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

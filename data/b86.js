@@ -756,8 +756,18 @@ rows: [
 { brand: 'Hyundai', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front transaxle axle seals ARE fitted (left and right may differ); their numbers by side were not verified in this build - a seal is ordered by side and VIN, renewed whenever an axle is removed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Transmission Axle Seal (Front Diff) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transaxle axle seals ARE fitted where the CV axles enter the case (forms differ by side and transmission); their numbers were not verified in this build - a seal is renewed whenever its axle comes out on a proven leak, never reused, and the leak is proven to be the seal and not the axle surface first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26014,26197,26532,26841,26995,27212,27421,27645,27858,28072,28263,28488,28726,28939,29128,29264]);
+], [26014,26197,26532,26841,26995,27212,27421,27645,27858,28072,28263,28488,28726,28939,29128,29264,29896]);
 RPF_REGISTER("g|2038", [
 {
 partId: 'clutch-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

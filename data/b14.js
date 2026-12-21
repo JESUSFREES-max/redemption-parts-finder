@@ -907,5 +907,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission mount IS fitted (form differs by transmission and engine); its number was not verified in this build - a mount is condemned on proven separation, sag or fluid-soak evidence, and mounts are checked as a set with the engine mounts. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-mount', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Transmission Mount - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted (forms differ by transmission - CVT and manual mounts differ); its number was not verified in this build - a mount is condemned on proven rubber separation or sag evidence, by position, and it is checked with the engine mounts as a set before one alone is blamed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25901,26195,26435,26530,26839,26993,27210,27419,27643,27856,28070,28261,28486,28724,28937,29126,29262,29425,29654]);
+], [25901,26195,26435,26530,26839,26993,27210,27419,27643,27856,28070,28261,28486,28724,28937,29126,29262,29425,29654,29894]);

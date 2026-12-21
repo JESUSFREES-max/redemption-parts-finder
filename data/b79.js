@@ -759,8 +759,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel pump module flange seal (tank gasket) IS fitted under the module lock ring; its number was not verified in this build - the seal is renewed whenever the module comes out, never reused, and the joint is leak-checked with the tank pressurized by the EVAP test after service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Fuel Pump Flange Seal - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pump module flange seal (tank O-ring) IS fitted at the pump module joint; its number was not verified in this build - the seal is renewed whenever the module comes out, never reused once compressed, because a reused seal imitates a bad sender as a fuel smell or leak. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26010,26168,26414,26602,26812,27044,27261,27470,27693,27904,28129,28330,28520,28766,28921,29140,29329,29672]);
+], [26010,26168,26414,26602,26812,27044,27261,27470,27693,27904,28129,28330,28520,28766,28921,29140,29329,29672,29869]);
 RPF_REGISTER("g|2124", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

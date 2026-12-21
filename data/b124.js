@@ -1138,5 +1138,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery cables ARE fitted (the battery lives in the trunk on this car, with long cable runs and a pyrotechnic disconnect on the positive side); their numbers/forms were not verified in this build - cables are condemned on proven voltage-drop testing, never on appearance alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Battery Cables - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables ARE fitted (the positive cable carries the battery sensor on this generation); their numbers were not verified in this build - a cable is condemned on proven voltage-drop testing under load, by cable, never on appearance alone, and a corroded terminal end is not proof the whole cable is bad. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26620,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28902,29098,29308,29457]);
+], [26620,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28902,29098,29308,29457,29851]);

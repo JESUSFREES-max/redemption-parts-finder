@@ -724,8 +724,18 @@ rows: [
 { brand: 'Hyundai', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the engine-cranking arrangement on this hybrid (conventional starter vs hybrid starter-generator) was not verified in this build, so no form or number is printed - prove a no-crank by signal and supply testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Starter Motor - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a starter motor IS fitted (the stop-start forms on later turbo cars use a heavier-duty starter than the standard forms); its number was not verified in this build - a starter is condemned on proven draw and voltage-drop testing after the battery and cables are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12154,20683,25535,25843,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28700,28901,29307]);
+], [12154,20683,25535,25843,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28700,28901,29307,29850]);
 RPF_REGISTER("g|1261", [
 {
 partId: 'valve-cover-gasket', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,
@@ -992,3 +1002,25 @@ rows: [
 companion: 'HELD honestly for 2024: no primary source read this run prints a 2024 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2022, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24494,24644,24664]);
+RPF_REGISTER("g|2162", [
+{
+partId: 'oxygen-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oxygen (O2) Sensor (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oxygen (O2) Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oxygen (O2) Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oxygen (O2) Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: this car carries an upstream air/fuel ratio sensor and a downstream oxygen sensor - they are different parts and are covered in the oxygen-sensor-upstream and oxygen-sensor-downstream entries. Order from those entries; this general view exists so the sensors are findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Oxygen (O2) Sensor (general view) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Oxygen (O2) Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oxygen (O2) Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oxygen (O2) Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: this car carries an upstream air/fuel sensor and a downstream oxygen sensor, covered in the oxygen-sensor-upstream and oxygen-sensor-downstream entries - order from those entries. This general view exists so the sensors are findable under either name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29674,29871]);

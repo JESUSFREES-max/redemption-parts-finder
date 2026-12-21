@@ -916,8 +916,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> complete transmissions ARE service items (8-speed automatic on gas models, hybrid transaxle on Hybrid models - the two are entirely different units); their assembly numbers were not verified in this build - confirm the exact unit by VIN before ordering, and a transmission is condemned on proven internal-failure evidence, not on a shift complaint alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Complete Transmission - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> complete transmission assemblies exist for this car in CVT, 6-speed manual and Type R forms - three completely different units; no assembly number was verified in this build because an assembly is identified by the transmission code on the actual unit and the VIN, never by model name alone. A complete unit is condemned only on proven internal-failure evidence after fluid, wiring and control causes are proven out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713,28927,29115,29251,29415,29643]);
+], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713,28927,29115,29251,29415,29643,29883]);
 RPF_REGISTER("g|2027", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

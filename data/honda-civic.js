@@ -2323,5 +2323,505 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on proven rubber cracking or separation evidence, and it is checked whenever the shock is out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Power Steering Pump - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Power Steering Pump - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Power Steering Pump - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Power Steering Pump - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this generation uses ELECTRIC power steering (a motor on the steering rack/column) - there is no hydraulic power steering pump, no hydraulic fluid circuit and nothing to buy for this part type. Steering assist faults are proven in the rack and its wiring - see the steering-rack entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'steering-rack', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Rack & Pinion Steering Gear - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric rack-and-pinion steering gear IS fitted; its number was not verified in this build - the rack is condemned on proven play, assist or torque-sensor evidence with scan data after the tie rods and wiring are proven, and the alignment is set after renewal. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Alternator - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator IS fitted (output rating differs by engine and trim); no number or rating was verified in this build, so no amperage figure is printed - an alternator is condemned on proven output and ripple testing after the battery, cables and drive belt are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Starter Motor - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a starter motor IS fitted (the stop-start forms on later turbo cars use a heavier-duty starter than the standard forms); its number was not verified in this build - a starter is condemned on proven draw and voltage-drop testing after the battery and cables are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Battery Cables - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables ARE fitted (the positive cable carries the battery sensor on this generation); their numbers were not verified in this build - a cable is condemned on proven voltage-drop testing under load, by cable, never on appearance alone, and a corroded terminal end is not proof the whole cable is bad. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Ignition Switch - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an ignition/start switch system IS fitted (push-button start on most trims, a keyed switch on the base forms); its number was not verified in this build - the switch is condemned on proven signal testing after the key fob battery, brake/clutch switch and wiring are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Door Lock Actuator - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door lock actuators ARE fitted in each door (forms differ by door and body); their numbers were not verified in this build - an actuator is condemned on proven command-versus-lock testing after its wiring at the door jamb is proven, by door. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Fuses & Relays - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the under-hood and cabin fuse boxes (ratings and positions differ by trim); no chart was verified in this build, so no rating or position figure is printed - a fuse is renewed only at the rating printed on the fuse-box lid chart for that position, and a fuse that blows again is a circuit fault to prove, never a reason to fit a bigger fuse. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Electrical Connector / Housing - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connectors and housings ARE fitted throughout the car (each circuit uses its own sealed connector form); no generic number exists or was verified in this build - a connector is condemned on proven pin-fit, corrosion or water-entry evidence, by circuit, and its seal is renewed with it. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Ground Strap - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine and body ground straps ARE fitted; their numbers were not verified in this build - a strap is condemned on proven voltage-drop testing under load between the engine, body and battery negative, never on green colour alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Ignition Coils - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted, one per cylinder (forms differ by engine); their numbers were not verified in this build - a coil is condemned on proven miss evidence moved cylinder-to-cylinder with the miss following the coil, after the plug and injector on that cylinder are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Spark Plug Wire Set - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this generation is coil-on-plug - each coil sits directly on its spark plug, so there is no spark plug wire set to buy. Ignition is covered in the ignition-coils and spark-plugs entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Distributor Cap & Rotor - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no distributor on this generation - ignition timing is electronic and the coils are fired by the engine computer, so there is no distributor cap or rotor to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Ignition Control Module - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Ignition Control Module - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Ignition Control Module - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Ignition Control Module - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate ignition control module on this generation - the coil drivers are integrated (in the coils / engine computer), so there is no standalone module to buy. Ignition faults are proven at the coil, plug and wiring - see the ignition-coils entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Fuel (Spec) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry carries the fuel specification only: the standard engines are calibrated for regular unleaded gasoline and the Type R for premium unleaded - no octane figure is printed in this build because the exact requirement for the actual car is read from its fuel-door label and owners manual, which are the referee. No part is bought for this entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Fuel Pump - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an in-tank electric fuel pump module IS fitted (the turbo cars carry a different pump form from the naturally aspirated cars, and the Type R differs again); its number was not verified in this build - a pump is condemned on proven pressure and volume testing against the service chart after its fuse, relay and wiring are proven, never on a no-start alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Fuel Filter - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel filter on this generation is part of the in-tank fuel pump module on the standard forms (not a separate inline service filter); no number was verified in this build - the filter is not condemned separately from proven pump pressure/volume evidence. Confirm the form on the actual car by VIN before ordering. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Fuel Injector - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted (port injectors on the 2.0L, direct injectors on the turbo engines - the forms and service procedures are completely different); their numbers were not verified in this build - an injector is condemned on proven balance/flow or electrical evidence, by cylinder, and direct-injector seals are renewed whenever a direct injector comes out, never reused. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Fuel Pressure Regulator - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel pressure regulation IS fitted (in-tank regulation on the port-injected forms, a high-pressure pump and rail control on the direct-injected turbo forms); no number was verified in this build - regulation is condemned on proven pressure testing against the service chart, by the system the actual car carries. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Throttle Body - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted (bore size differs by engine); its number was not verified in this build - a throttle body is condemned on proven command-versus-plate testing with scan data after its wiring is proven, and an idle complaint alone is not proof - the relearn procedure is run first after any battery or throttle service. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Fuel Level Sending Unit - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted as part of the in-tank module (a separate sender form is carried on some forms); its number was not verified in this build - the sender is condemned on proven resistance-sweep testing against the service chart after its wiring and ground are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Fuel Tank - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted (capacity and form differ by body - sedan, coupe and hatchback differ); no number or capacity figure was verified in this build - a tank is condemned on proven leak or damage evidence, and it is never repaired with sealant as a substitute for renewal on a proven leak. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Fuel Pump Flange Seal - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pump module flange seal (tank O-ring) IS fitted at the pump module joint; its number was not verified in this build - the seal is renewed whenever the module comes out, never reused once compressed, because a reused seal imitates a bad sender as a fuel smell or leak. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Catalytic Converter - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted (the turbo cars carry a close-coupled converter at the turbo outlet and the naturally aspirated cars at the exhaust manifold, with an underfloor unit behind them on most forms); no number was verified in this build - a converter is condemned on proven efficiency/backpressure testing after misfire, fuel-trim and oxygen-sensor causes are proven out, never on a converter code alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Oxygen (O2) Sensor (general view) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Oxygen (O2) Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oxygen (O2) Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oxygen (O2) Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: this car carries an upstream air/fuel sensor and a downstream oxygen sensor, covered in the oxygen-sensor-upstream and oxygen-sensor-downstream entries - order from those entries. This general view exists so the sensors are findable under either name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Oxygen Sensor - Upstream (Air/Fuel) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upstream air/fuel ratio sensor IS fitted ahead of the converter; its number was not verified in this build - the sensor is condemned on proven response testing with scan data and fuel trims after exhaust leaks ahead of it and its heater circuit are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Oxygen Sensor - Downstream - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Oxygen Sensor - Downstream - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a downstream oxygen sensor IS fitted behind the converter; its number was not verified in this build - the sensor is condemned on proven response testing against the upstream sensor, and a downstream code alone does not condemn the converter - the sensor is proven first. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Muffler - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler (rear silencer) IS fitted (single and dual-outlet forms differ by trim and body - the Type R carries a triple-outlet system); its number was not verified in this build - a muffler is condemned on proven corrosion, baffle-rattle or leak evidence, by the form on the actual car. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Exhaust Manifold - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold IS fitted on the naturally aspirated cars; on the turbo cars the manifold is integrated with the cylinder head and the turbocharger bolts to the head - so the form on the actual car is the referee and no number was verified in this build. A manifold is condemned on proven cracking or leak evidence at its joint after its gasket is proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Exhaust Pipe / Resonator - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust front/mid pipes and a resonator ARE fitted (forms differ by engine and body); their numbers were not verified in this build - a pipe section is condemned on proven corrosion or leak evidence, by section, and its gaskets and hangers are checked with it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'EGR Valve - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust gas recirculation IS fitted on the standard engines of this generation (the form and its passages differ by engine, and the Type R form differs again); no number was verified in this build - the valve is condemned on proven command-versus-flow testing with scan data after its passages are proven clear, because a carbon-blocked passage imitates a bad valve. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'CV Axle - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front CV axles ARE fitted (lengths differ by side, engine and transmission - manual, CVT and the Type R 6-speed all differ); their numbers were not verified in this build - an axle is condemned on proven joint-play, clicking-on-lock or torn-boot-with-joint-damage evidence, by side, and the axle on the actual car is measured before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Half Shaft / Drive Axle (general view) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Half Shaft / Drive Axle (general view) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Half Shaft / Drive Axle (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Half Shaft / Drive Axle (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front drive axles on this car are covered in the cv-axle entry (some forms also carry an intermediate half shaft on one side, whose bearing is proven separately before the axle is condemned) - order from that entry. This general view exists so the shafts are findable under either name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Clutch Kit - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Clutch Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Clutch Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a clutch kit IS fitted on the manual-transmission cars only (the 6-speed standard cars and the Type R - the CVT cars have no clutch kit); no number was verified in this build - a clutch is condemned on proven slip or release evidence after its hydraulics are proven, and the flywheel surface is measured and the release bearing renewed with the kit. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Transmission Filter - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transmission filtration IS fitted (the CVT carries an in-line/external filter element on most forms plus an internal strainer; the manual cars carry no service filter); no number was verified in this build - the filter form on the actual transmission is the referee, confirmed by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Torque Converter - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted on the CVT cars only (the manual cars have none); its number was not verified in this build - a converter is condemned on proven shudder/lockup testing with scan data after the CVT fluid condition and level are proven, never on a shudder complaint alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Complete Transmission - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> complete transmission assemblies exist for this car in CVT, 6-speed manual and Type R forms - three completely different units; no assembly number was verified in this build because an assembly is identified by the transmission code on the actual unit and the VIN, never by model name alone. A complete unit is condemned only on proven internal-failure evidence after fluid, wiring and control causes are proven out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Universal Joint (U-Joint) - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a front-wheel-drive car with no propshaft/drive shaft - there are no universal joints to buy. Drive is through the CV joints in the cv-axle entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Differential Fluid (separate) - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Differential Fluid (separate) - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Differential Fluid (separate) - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Differential Fluid (separate) - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate differential fluid fill on this car - the front differential lives inside the transaxle case and shares the transmission fluid, which is covered in the transmission-fluid entries. Nothing separate is bought for this part type. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-differential-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Front Differential Fluid (separate) - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Differential Fluid (separate) - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Differential Fluid (separate) - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Differential Fluid (separate) - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the front differential is inside the transaxle and shares the transmission fluid - there is no separate front differential fluid to buy. Fluid service is covered in the transmission-fluid entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Rear Differential Fluid - LSD - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this generation was never sold with all-wheel drive in the US - there is no rear differential and no rear LSD fluid to buy. The Type R limited-slip differential is a mechanical helical unit inside the front transaxle and shares its fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Rear Transaxle / e-Motor Fluid - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no rear transaxle and no e-motor on this gasoline front-wheel-drive generation - there is no rear transaxle fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-axle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Front Axle Fluid (general view) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Axle Fluid (general view) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Axle Fluid (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Axle Fluid (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: there is no separate front axle fluid fill on this car - the front axles turn in the transaxle, whose fluid is covered in the transmission-fluid entries. This general view exists so the fluid is findable under either name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Rear Axle Fluid - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Axle Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Axle Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Axle Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no rear axle on this front-wheel-drive generation - the rear wheels are on stub hubs with no drive, so there is no rear axle fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Rear Differential Fluid - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Differential Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Differential Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Differential Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no rear differential on this front-wheel-drive generation - there is no rear differential fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Transfer Case Fluid - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Transfer Case Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Transfer Case Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Transfer Case Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no transfer case on this front-wheel-drive generation - there is no transfer case fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'e-LSD Fluid - 2016-2021 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'e-LSD Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic',
+rows: [
+{ brand: 'Honda (OEM)', part: 'e-LSD Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'e-LSD Fluid - NOT EQUIPPED on the 2016-2021 Honda Civic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no electronic limited-slip differential on this generation - the Type R uses a mechanical helical LSD inside the transaxle sharing its fluid, and the standard cars use brake-based torque vectoring with no fluid at all. There is no e-LSD fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Transmission Mount - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted (forms differ by transmission - CVT and manual mounts differ); its number was not verified in this build - a mount is condemned on proven rubber separation or sag evidence, by position, and it is checked with the engine mounts as a set before one alone is blamed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Shift Cable - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shift cables ARE fitted on the manual cars (a cable set), and a shift-by-wire / selector cable arrangement on the CVT forms differs completely; no number was verified in this build - a cable is condemned on proven binding or stretch evidence after its adjustment is proven, by the transmission the actual car carries. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Transmission Axle Seal (Front Diff) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transaxle axle seals ARE fitted where the CV axles enter the case (forms differ by side and transmission); their numbers were not verified in this build - a seal is renewed whenever its axle comes out on a proven leak, never reused, and the leak is proven to be the seal and not the axle surface first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [9,10,23,24,140,567,568,569,570,571,572,4880,4881,4882,4883,4884,4885,4886,4887,4888,4889,4890,4891,4892,4893,4894,4895,4896,4897,4898,4899,7761,7762,7763,7764,7765,7766,7767,7768,7769,7770,7771,7772,7773,7774,7775,7776,7777,7778,7779,7780,13957,13958,13959,13960,13961,13962,13963,13964,13965,13966,13967,13968,13969,13970,13971,13972,13973,13974,13975,13976,13977,13978,13979,13980,13981,13982,13983,13984,13985,13986,13987,13988,13989,13990,17941,17942,17943,17944,17945,17946,17947,17948,17949,17950,17951,17952,17953,17954,17955,17956,17957,17958,17959,17960,17961,17962,17963,17964,17965,17966,17967,17968,17969,17970,17971,17972,17973,17974,17975,17976,17977,17978,17979,17980,17981,17982,29747,29748,29749,29750,29751,29752,29753,29754,29755,29756,29757,29758,29759,29760,29761,29762,29763,29764,29765,29766,29767,29768,29769,29770,29771,29772,29773,29774,29775,29776,29777,29778,29779,29780,29781,29782,29783,29784,29785,29786,29787,29788,29789,29790,29791,29792,29793,29794,29795,29796,29797,29798,29799,29800,29801,29802,29803,29804,29805,29806,29807,29808,29809,29810,29811,29812,29813,29814,29815,29816,29817,29818,29819,29820,29821,29822,29823,29824,29825,29826,29827,29828,29829,29830,29831,29832,29833,29834,29835,29836,29837,29838,29839,29840,29841,29842,29843,29844,29845,29846]);
+], [9,10,23,24,140,567,568,569,570,571,572,4880,4881,4882,4883,4884,4885,4886,4887,4888,4889,4890,4891,4892,4893,4894,4895,4896,4897,4898,4899,7761,7762,7763,7764,7765,7766,7767,7768,7769,7770,7771,7772,7773,7774,7775,7776,7777,7778,7779,7780,13957,13958,13959,13960,13961,13962,13963,13964,13965,13966,13967,13968,13969,13970,13971,13972,13973,13974,13975,13976,13977,13978,13979,13980,13981,13982,13983,13984,13985,13986,13987,13988,13989,13990,17941,17942,17943,17944,17945,17946,17947,17948,17949,17950,17951,17952,17953,17954,17955,17956,17957,17958,17959,17960,17961,17962,17963,17964,17965,17966,17967,17968,17969,17970,17971,17972,17973,17974,17975,17976,17977,17978,17979,17980,17981,17982,29747,29748,29749,29750,29751,29752,29753,29754,29755,29756,29757,29758,29759,29760,29761,29762,29763,29764,29765,29766,29767,29768,29769,29770,29771,29772,29773,29774,29775,29776,29777,29778,29779,29780,29781,29782,29783,29784,29785,29786,29787,29788,29789,29790,29791,29792,29793,29794,29795,29796,29797,29798,29799,29800,29801,29802,29803,29804,29805,29806,29807,29808,29809,29810,29811,29812,29813,29814,29815,29816,29817,29818,29819,29820,29821,29822,29823,29824,29825,29826,29827,29828,29829,29830,29831,29832,29833,29834,29835,29836,29837,29838,29839,29840,29841,29842,29843,29844,29845,29846,29847,29848,29849,29850,29851,29852,29853,29854,29855,29856,29857,29858,29859,29860,29861,29862,29863,29864,29865,29866,29867,29868,29869,29870,29871,29872,29873,29874,29875,29876,29877,29878,29879,29880,29881,29882,29883,29884,29885,29886,29887,29888,29889,29890,29891,29892,29893,29894,29895,29896]);

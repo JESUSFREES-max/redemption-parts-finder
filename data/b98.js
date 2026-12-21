@@ -897,8 +897,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a clutch kit applies ONLY to the 6-speed manual version of this car (automatics and the CVT have no clutch kit in this form); the manual car\'s kit number was not verified in this build - confirm the transmission type on the actual car first; a clutch is condemned on proven slip/release evidence, and the flywheel is inspected at the same time. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Clutch Kit - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Clutch Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Clutch Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a clutch kit IS fitted on the manual-transmission cars only (the 6-speed standard cars and the Type R - the CVT cars have no clutch kit); no number was verified in this build - a clutch is condemned on proven slip or release evidence after its hydraulics are proven, and the flywheel surface is measured and the release bearing renewed with the kit. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26181,26825,26979,27196,27405,28056,29248,29413]);
+], [26181,26825,26979,27196,27405,28056,29248,29413,29880]);
 RPF_REGISTER("g|2111", [
 {
 partId: 'inverter-coolant-hoses', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
