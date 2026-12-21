@@ -1120,8 +1120,18 @@ rows: [
 { brand: 'Infiniti', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted; its number was not verified in this build for the direct-injection system - a pump fault is proven by commanded-vs-actual rail pressure after low-side supply is proven first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'High-Pressure Fuel Pump - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on this GDI engine; its number was not verified in this build - a pump fault is proven by rail-pressure testing against spec before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26007,26410,27257,27466,27689,27900,28516,28917]);
+], [26007,26410,27257,27466,27689,27900,28516,28917,29325]);
 RPF_REGISTER("g|2075", [
 {
 partId: 'injector-seal-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1272,5 +1282,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel injector seals ARE fitted; their kit number was not verified in this build - the seals are renewed whenever an injector is removed, and the removed seals are matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Fuel Injector Seal Kit - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GDI injector seals ARE fitted (one kit per injector service); their number was not verified in this build - seals are one-time-use and are renewed every time an injector is removed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26166,26412,26600,26810,27042,27259,27468,27691,27902,28127,28328,28518,28764,28919,29138]);
+], [26166,26412,26600,26810,27042,27259,27468,27691,27902,28127,28328,28518,28764,28919,29138,29327]);

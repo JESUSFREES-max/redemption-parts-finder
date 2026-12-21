@@ -893,8 +893,18 @@ rows: [
 { brand: 'Infiniti', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ignition coils ARE fitted, one per cylinder on this coil-on-plug engine; their number was not verified in this build - a coil fault is proven by swapping the suspect coil to another cylinder and confirming the misfire follows it before a coil is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Ignition Coils - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted (one per cylinder, job takes 4); their number was not verified in this build - a coil fault is proven by swap testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [21359,26151,26320,26626,26795,27064,27340,27557,27771,27950,28113,28314,28568,28707,28908]);
+], [21359,26151,26320,26626,26795,27064,27340,27557,27771,27950,28113,28314,28568,28707,28908,29313]);
 RPF_REGISTER("g|1883", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,

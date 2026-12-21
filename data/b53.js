@@ -454,8 +454,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> door lock actuators ARE fitted; their numbers by door were not verified in this build - an actuator fault is proven by command and circuit testing, and latch/rod causes are ruled out before an actuator is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Door Lock Actuator - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door lock actuators ARE fitted (positions differ); their numbers by door were not verified in this build - an actuator is condemned on proven lock/unlock failure with good power and ground. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109,28564,28703,28904,29100]);
+], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109,28564,28703,28904,29100,29310]);
 RPF_REGISTER("g|1991", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

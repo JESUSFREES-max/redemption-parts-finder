@@ -97,7 +97,7 @@ url: 'https://www.amazon.com/dp/B000RDLBFS?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B000IY60VQ?tag=redemptionm06-20' },
 { brand: 'Lexus (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+04152-YZZA1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/232359032107?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element in a reusable housing — Lexus <b>04152-YZZA1</b> (production 04152-31090), verified for the 2016–2022 RX 350 in Lexus dealer data citing the Lexus manual/catalog specs; WIX <b>57047</b> names this car in AMSOIL\'s vehicle lookup. Oil: SAE 0W-20, 5.7 qt with filter (5.8 qt with the towing package). OEM Amazon row first. <b>Warning:</b> the spin-on 90915-YZZN1 is the 2023+ RX filter — it does NOT fit this V6.'
 },
@@ -113,7 +113,7 @@ url: 'https://www.amazon.com/dp/B000RDLBFS?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B000IY60VQ?tag=redemptionm06-20' },
 { brand: 'Lexus (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+04152-YZZA1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/232359032107?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element in a reusable housing — Lexus <b>04152-YZZA1</b> (production 04152-31090), verified for the RX 450h\'s 2GR-FXS hybrid V6 by name in Lexus dealer data; the SAME cartridge as the RX 350. Oil: SAE 0W-20, 5.7 qt with filter (5.8 qt with the towing package) per the RX 450h manual. OEM Amazon row first. <b>Warnings:</b> the spin-on 90915-YZZN1 is the 2023+ RX filter and does NOT fit, and 0W-16 is the 2023+ hybrid oil spec — not this car\'s.'
 },
@@ -955,8 +955,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the push-button start / power switch arrangement for this car was not verified in this build - whether a serviceable ignition switch part is fitted separately from the power switch assembly is confirmed on the car before ordering, so this part type is held rather than guessed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Ignition Switch - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the ignition/start switching arrangement (key vs push-button by trim) was not verified in this build, so no form or number is printed - confirm the trim arrangement on the actual car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28903,29099]);
+], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28903,29099,29309]);
 RPF_REGISTER("g|2078", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1077,5 +1087,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upstream air/fuel sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal, heater-circuit and fuel-trim testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Oxygen Sensor - Upstream (Air/Fuel) - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upstream air/fuel sensor IS fitted ahead of the catalyst; its number was not verified in this build - a sensor fault is proven by response testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26171,26815,27070,27275,27706,27918,28132,28333,28536,28731,28956,29143]);
+], [26171,26815,27070,27275,27706,27918,28132,28333,28536,28731,28956,29143,29332]);

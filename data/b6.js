@@ -5,7 +5,7 @@ title: 'Engine Air Filter — 2023–2025 Honda Accord Hybrid (2.0L)',
 oemBrand: 'Honda (OEM)', oemPart: '17220-6MA-J01',
 rows: [
 { brand: 'Honda (OEM)', part: '17220-6MA-J01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-6MA-J01+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/276267122271?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — the Hybrid takes its OWN element, Honda <b>17220-6MA-J01</b> (Honda 2025 parts-catalog data). <b>Warning:</b> the 1.5T car\'s 17220-64A-A00 does NOT fit the Hybrid, whatever combo-kit listings claim. OEM row only: no maker-catalog aftermarket cross was verified for this number.'
 },
@@ -15,7 +15,7 @@ title: 'Engine Air Filter — 2023–2026 Honda CR-V Hybrid (2.0L)',
 oemBrand: 'Honda (OEM)', oemPart: '17220-6MA-J01',
 rows: [
 { brand: 'Honda (OEM)', part: '17220-6MA-J01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-6MA-J01+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/276267122271?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ITESIER', part: 'Engine + Cabin Filter Kit (17220-6MA-J01)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0DZY385G8?tag=redemptionm06-20' }
 ],
@@ -1172,5 +1172,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> windshield washer fluid is used on this car; no specific branded product is printed here - washer fluid is chosen by climate and label specification, so this part type is held as a specification entry rather than a numbered part. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Windshield Washer Fluid - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> windshield washer fluid is a generic consumable; no Hyundai number applies and none is printed - any standard washer fluid serves, with a freeze-rated mix for winter. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28950,29158]);
+], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28950,29158,29348]);

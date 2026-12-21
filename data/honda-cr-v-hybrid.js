@@ -21,7 +21,7 @@ title: 'Engine Air Filter — 2023–2026 Honda CR-V Hybrid (2.0L)',
 oemBrand: 'Honda (OEM)', oemPart: '17220-6MA-J01',
 rows: [
 { brand: 'Honda (OEM)', part: '17220-6MA-J01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-6MA-J01+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/276267122271?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'ITESIER', part: 'Engine + Cabin Filter Kit (17220-6MA-J01)', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B0DZY385G8?tag=redemptionm06-20' }
 ],

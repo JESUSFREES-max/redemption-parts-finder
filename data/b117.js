@@ -954,5 +954,15 @@ rows: [
 { brand: 'Infiniti', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the engine specification set for this engine (capacities, torques and clearances) was not verified in a primary source in this build - every figure used on a job is taken from the factory procedure for that specific job, never from a general table. Scoped 2016-2021 here because a separate verified 2022-only specification entry already exists for this car. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Engine Specifications - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification record, not a buyable part: capacities, plug gap, torque and fluid specs for this engine are taken from the underhood labels and the Hyundai service data for the exact VIN - no spec is printed here because none was verified in a primary Hyundai source in this build. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28943]);
+], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28943,29342]);

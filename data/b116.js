@@ -1124,8 +1124,18 @@ rows: [
 { brand: 'Infiniti', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the high-pressure pump follower arrangement for this engine was not verified in this build - the follower is inspected whenever the high-pressure pump is removed, and a worn follower is replaced on proven wear, never as a guess. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'HPFP Cam Follower - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an HPFP cam follower/tappet arrangement IS fitted under the high-pressure pump; its form and number were not verified in this build - the follower is inspected for wear whenever the pump is removed and renewed on scoring evidence. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26008,27258,27467,27690,27901,28517,28918]);
+], [26008,27258,27467,27690,27901,28517,28918,29326]);
 RPF_REGISTER("g|2134", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

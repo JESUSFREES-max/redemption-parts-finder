@@ -1040,8 +1040,18 @@ rows: [
 { brand: 'Kia', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> spark plugs ARE fitted (six, one per cylinder); their number, heat range and gap were not verified in this build, so none is printed - plugs are priced and bought as the full set of six for the job, never a single plug as the headline, and a plug fault is proven before the set is condemned. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plugs', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Spark Plugs - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Spark Plugs - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Spark Plugs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> spark plugs ARE fitted (job takes 4); their number, gap and thread spec were not verified in this build - plugs are ordered by VIN from the underhood emissions label spec, never from a generic iridium listing. Counterfeit risk is real on plug listings - buy only from a verified seller. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11893,27770,27949]);
+], [11893,27770,27949,29312]);
 RPF_REGISTER("g|1320", [
 {
 partId: 'transmission-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,

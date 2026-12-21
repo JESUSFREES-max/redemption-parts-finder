@@ -181,7 +181,7 @@ title: 'Spark Plugs — 2023–2026 Chevrolet Colorado (2.7L Turbo)',
 oemBrand: 'ACDelco (GM OEM)', oemPart: '41-106-IP (GM 12688094)',
 rows: [
 { brand: "NGK", part: "94956 (ILNFR9B7G)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+94956+ILNFR9B7G+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/398123366995?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/820126560958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12688094", price: "See today's price", where: "eBay",

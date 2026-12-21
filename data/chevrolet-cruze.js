@@ -56,7 +56,7 @@ url: 'https://www.ebay.com/itm/267375778053?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'GM', part: '13356914', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/197695994483?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11966+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/306364826697?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The 2016 GM Cruze manual lists GM <b>13356914</b> / ACDelco <b>CF184</b>; FRAM CF11966 is verified for the Cruze 2016–2019 by name. (This one number is shared with the 2016 Cruze Limited — the cabin filter is the one part the two 2016 cars have in common.) From 2017 the manual spec changes to CF185 — see that entry.'
 },
@@ -70,7 +70,7 @@ url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'CF185', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/960312251945?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11966+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/306364826697?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24211', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/257815507585?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],

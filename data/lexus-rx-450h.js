@@ -11,7 +11,7 @@ url: 'https://www.amazon.com/dp/B000RDLBFS?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B000IY60VQ?tag=redemptionm06-20' },
 { brand: 'Lexus (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+04152-YZZA1+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/232359032107?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'CARTRIDGE element in a reusable housing — Lexus <b>04152-YZZA1</b> (production 04152-31090), verified for the RX 450h\'s 2GR-FXS hybrid V6 by name in Lexus dealer data; the SAME cartridge as the RX 350. Oil: SAE 0W-20, 5.7 qt with filter (5.8 qt with the towing package) per the RX 450h manual. OEM Amazon row first. <b>Warnings:</b> the spin-on 90915-YZZN1 is the 2023+ RX filter and does NOT fit, and 0W-16 is the 2023+ hybrid oil spec — not this car\'s.'
 },

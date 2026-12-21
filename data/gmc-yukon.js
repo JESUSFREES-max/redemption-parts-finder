@@ -44,7 +44,7 @@ url: 'https://www.ebay.com/itm/157680005220?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'GM (OEM)', part: '22808781', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22808781+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM (OEM)', part: '23281440', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+23281440+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/327336121268?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'ACDelco <b>CF188</b> covers the whole 2015–2020 run, but the GM number on the box splits by year: <b>22808781</b> for 2015–2016 and <b>23281440</b> for 2017–2020 (per GMC\'s own manuals) — either GM row is the same CF188 element for its years. The 2021 Yukon takes CF185 and the 2022 and newer Yukon takes CF206C instead — see those entries.'
 },

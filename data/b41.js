@@ -299,7 +299,7 @@ url: 'https://www.ebay.com/itm/157680005220?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'GM (OEM)', part: '22808781', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22808781+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM (OEM)', part: '23281440', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+23281440+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/327336121268?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'ACDelco <b>CF188</b> covers the whole 2015–2020 run, but the GM number on the box splits by year: <b>22808781</b> for 2015–2016 and <b>23281440</b> for 2017–2020 (per GMC\'s own manuals) — either GM row is the same CF188 element for its years. The 2021 Yukon takes CF185 and the 2022 and newer Yukon takes CF206C instead — see those entries.'
 },
@@ -311,7 +311,7 @@ rows: [
 { brand: "ACDelco", part: "CF188", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/157680005220?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "23281440", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+23281440+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/327336121268?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'ACDelco CF188 is GM part number <b>23281440</b> on the Suburban, per GM\'s Tahoe/Suburban manuals (identical in the 2019 and 2020 tables). The 2021 Suburban takes CF185 and the 2022 and newer Suburban takes CF206C instead (combined Tahoe/Suburban manuals) — see the Tahoe entries.'
 },
@@ -325,7 +325,7 @@ url: 'https://www.ebay.com/itm/157680005220?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'GM (OEM)', part: '22808781', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=GM+22808781+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'GM (OEM)', part: '23281440', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+23281440+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/327336121268?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'ACDelco <b>CF188</b> covers the whole 2015–2020 run, but the GM number on the box splits by year: <b>22808781</b> for 2015–2016 and <b>23281440</b> for 2017–2020 (per GMC\'s own manuals) — either GM row is the same CF188 element for its years. The 2021 Yukon takes CF185 and the 2022 and newer Yukon takes CF206C instead — see those entries.'
 }
@@ -714,8 +714,18 @@ rows: [
 { brand: 'Infiniti', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starter is condemned on proven draw and engagement testing after battery, cables and relay supply are proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Starter Motor - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the engine-cranking arrangement on this hybrid (conventional starter vs hybrid starter-generator) was not verified in this build, so no form or number is printed - prove a no-crank by signal and supply testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12154,20683,25535,25843,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28700,28901]);
+], [12154,20683,25535,25843,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28700,28901,29307]);
 RPF_REGISTER("g|1261", [
 {
 partId: 'valve-cover-gasket', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,

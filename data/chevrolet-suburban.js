@@ -34,7 +34,7 @@ rows: [
 { brand: "ACDelco", part: "CF188", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/157680005220?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "23281440", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+23281440+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/327336121268?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'ACDelco CF188 is GM part number <b>23281440</b> on the Suburban, per GM\'s Tahoe/Suburban manuals (identical in the 2019 and 2020 tables). The 2021 Suburban takes CF185 and the 2022 and newer Suburban takes CF206C instead (combined Tahoe/Suburban manuals) — see the Tahoe entries.'
 },

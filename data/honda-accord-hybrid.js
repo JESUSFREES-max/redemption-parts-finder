@@ -21,7 +21,7 @@ title: 'Engine Air Filter — 2023–2025 Honda Accord Hybrid (2.0L)',
 oemBrand: 'Honda (OEM)', oemPart: '17220-6MA-J01',
 rows: [
 { brand: 'Honda (OEM)', part: '17220-6MA-J01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-6MA-J01+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/276267122271?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — the Hybrid takes its OWN element, Honda <b>17220-6MA-J01</b> (Honda 2025 parts-catalog data). <b>Warning:</b> the 1.5T car\'s 17220-64A-A00 does NOT fit the Hybrid, whatever combo-kit listings claim. OEM row only: no maker-catalog aftermarket cross was verified for this number.'
 },
