@@ -804,8 +804,18 @@ rows: [
 { brand: 'Hyundai', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted; its number was not verified in this build - a reservoir is ordered by VIN and condemned on proven crack/leak evidence. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Washer Reservoir - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted (versions with and without headlamp washers differ); its number was not verified in this build - a reservoir is renewed on proven cracking or pump-grommet leak evidence, matched by the equipment on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26021,26209,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531,28747,28951,29159,29349]);
+], [26021,26209,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531,28747,28951,29159,29349,29487]);
 RPF_REGISTER("g|2051", [
 {
 partId: 'tire-mobility-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1088,5 +1098,15 @@ rows: [
 { brand: 'Hyundai', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery cables ARE fitted; their forms/numbers by position were not verified in this build - a cable is condemned on proven voltage-drop evidence under load, not on appearance. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Battery Cables - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables ARE fitted (the battery lives in the trunk on this car, with long cable runs and a pyrotechnic disconnect on the positive side); their numbers/forms were not verified in this build - cables are condemned on proven voltage-drop testing, never on appearance alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26620,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28902,29098,29308]);
+], [26620,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28902,29098,29308,29457]);

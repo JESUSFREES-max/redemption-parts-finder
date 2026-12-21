@@ -1066,8 +1066,18 @@ rows: [
 { brand: 'Hyundai', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the rear shock listing for the same rear shocks covered in the shock absorber entry in this batch - order once, by position and VIN; no second number is printed here. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Rear Shock Absorber - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the rear damper is covered in the shock-absorber entry - order from that entry after matching the damper version (standard vs sport suspension) on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25919,26139,26328,26592,26783,27027,27244,27453,27660,27873,28101,28303,28503,28695,28896,29092,29302]);
+], [25919,26139,26328,26592,26783,27027,27244,27453,27660,27873,28101,28303,28503,28695,28896,29092,29302,29453]);
 RPF_REGISTER("g|2092", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {

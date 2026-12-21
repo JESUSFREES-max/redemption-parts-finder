@@ -1200,5 +1200,15 @@ rows: [
 { brand: 'Hyundai', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oxygen sensors ARE fitted (upstream and downstream positions are covered in their own entries in this batch); no number is printed here - order by position from those entries. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Oxygen (O2) Sensor - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: oxygen sensors are covered in position in the upstream and downstream entries - order by position from those entries, never from this general view. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26170,26630,26814,27069,27274,27705,27917,28131,28332,28535,28730,28955,29142,29331]);
+], [26170,26630,26814,27069,27274,27705,27917,28131,28332,28535,28730,28955,29142,29331,29473]);

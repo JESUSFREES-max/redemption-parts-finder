@@ -1223,5 +1223,15 @@ rows: [
 { brand: 'Hyundai', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust pipe/resonator sections ARE fitted; their forms were not verified in this build - sections are matched by shape/routing on the car and ordered by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Exhaust Pipe / Resonator - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust pipe and resonator sections ARE fitted between the downpipe and the rear muffler (sedan/Avant layouts differ); their numbers were not verified in this build - sections are matched by shape, flange form and body style on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26175,26633,26819,27074,27279,27710,27922,28136,28337,28540,28735,28960,29147,29336]);
+], [26175,26633,26819,27074,27279,27710,27922,28136,28337,28540,28735,28960,29147,29336,29478]);

@@ -564,8 +564,18 @@ rows: [
 { brand: 'Hyundai', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> catalytic converter(s) ARE fitted; their number/form (manifold-integrated vs underfloor) was not verified in this build - a converter is condemned only on proven efficiency/backpressure testing after ruling out sensors and misfire. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Catalytic Converter - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a catalytic converter IS fitted, close-coupled at the turbocharger downpipe; its number was not verified in this build - a converter is condemned only on proven restriction or efficiency testing after the engine faults that kill converters (misfire, oil burning) are fixed first. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141,29330]);
+], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141,29330,29472]);
 RPF_REGISTER("g|2111", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -706,8 +716,18 @@ rows: [
 { brand: 'Hyundai', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electric rack-and-pinion steering gear IS fitted; its number was not verified in this build - a gear is condemned on proven play/leak/assist-motor evidence and ordered by VIN. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Rack & Pinion Steering Gear - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a steering rack IS fitted (hydraulic on earlier B8 cars, electromechanical on later B8.5 cars - the forms are not interchangeable); its number was not verified in this build - a rack is condemned on proven leak, play or assist-failure testing, and the form must match the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698,28899,29095,29305]);
+], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698,28899,29095,29305,29456]);
 RPF_REGISTER("g|2113", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -838,5 +858,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuses and relays ARE fitted; their ratings and numbers by position were not verified in this build - a fuse or relay is replaced only after the cause of its failure is found, and the removed part is matched by rating and type before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fuses & Relays - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays are consumables chosen by the rating and form printed on the removed part and the fuse-box chart for the car - there is no single part number for this part type; a fuse that blows again means the circuit fault is still present and is diagnosed, not re-fused repeatedly. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26623,26792,27061,27297,27507,27728,27940,28110,28311,28565,28808,28905,29101]);
+], [26623,26792,27061,27297,27507,27728,27940,28110,28311,28565,28808,28905,29101,29460]);

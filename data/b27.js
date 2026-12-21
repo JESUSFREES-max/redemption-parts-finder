@@ -681,5 +681,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> electrical connectors and housings ARE serviced; their numbers by application were not verified in this build - a connector is condemned on proven terminal damage, spread or corrosion, and the removed connector is matched pin-for-pin before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Electrical Connector / Housing - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connectors and housings are matched by pin count, keying and the number moulded on the removed housing - there is no single part number for this part type; a damaged housing is renewed with the correct terminals and seals for that connector. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25973,26624,26793,27062,27298,27508,27729,27971,28111,28312,28566,28705,28906,29102]);
+], [25973,26624,26793,27062,27298,27508,27729,27971,28111,28312,28566,28705,28906,29102,29461]);

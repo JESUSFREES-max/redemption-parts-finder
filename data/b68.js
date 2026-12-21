@@ -793,8 +793,18 @@ rows: [
 { brand: 'Hyundai', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ball joints ARE fitted (whether serviced separately or with the control arm was not verified in this build); no number is printed - confirm the service form on the car before ordering, and condemn on proven play, not age. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Ball Joint - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the multi-link front suspension uses ball joints, several of them integral to their control arms rather than serviced separately; their numbers/forms were not verified in this build - a joint is condemned on proven play measurement, and arm-vs-joint service form must match the position. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25878,26130,26390,26584,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28888,29084,29298]);
+], [25878,26130,26390,26584,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28888,29084,29298,29448]);
 RPF_REGISTER("g|1985", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -965,8 +975,18 @@ rows: [
 { brand: 'Hyundai', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the ignition/start switching arrangement (key vs push-button by trim) was not verified in this build, so no form or number is printed - confirm the trim arrangement on the actual car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Ignition Switch - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an ignition/start switch IS fitted (key-slot and push-button forms differ by equipment); its number was not verified in this build - a switch is condemned on proven power/ground/signal testing, and immobilizer-related faults are diagnosed before any switch is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28903,29099,29309]);
+], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28903,29099,29309,29458]);
 RPF_REGISTER("g|2078", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1097,5 +1117,15 @@ rows: [
 { brand: 'Hyundai', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upstream air/fuel sensor IS fitted ahead of the catalyst; its number was not verified in this build - a sensor fault is proven by response testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Oxygen Sensor - Upstream (Air/Fuel) - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a wideband upstream (pre-cat) oxygen/air-fuel sensor IS fitted; its number was not verified in this build - a sensor is condemned on proven heater-circuit and live-data testing, not on a slow-response code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26171,26815,27070,27275,27706,27918,28132,28333,28536,28731,28956,29143,29332]);
+], [26171,26815,27070,27275,27706,27918,28132,28333,28536,28731,28956,29143,29332,29474]);

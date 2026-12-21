@@ -1040,8 +1040,18 @@ rows: [
 { brand: 'Hyundai', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sway bar bushings ARE fitted; their size/numbers were not verified in this build - bushings are matched by bar diameter on the car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Sway Bar Bushing - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar bushings ARE fitted front and rear (bar diameters differ by suspension version); their numbers were not verified in this build - bushings are matched by bar diameter measured on the car, never by model name alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25881,26134,26393,26587,26778,27022,27239,27448,27655,27868,28096,28298,28498,28690,28891,29088,29299]);
+], [25881,26134,26393,26587,26778,27022,27239,27448,27655,27868,28096,28298,28498,28690,28891,29088,29299,29450]);
 RPF_REGISTER("g|2094", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

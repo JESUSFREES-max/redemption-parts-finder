@@ -2351,5 +2351,505 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hose connectors/clips ARE fitted at the heater core and coolant flange connections (quick-connect forms that go brittle with age - the same leak family as this car\'s coolant job); their numbers/forms were not verified in this build - connectors are matched on removal and renewed whenever a disturbed one shows heat brittleness. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Rear Brake Shoes - 2009-2016 Audi A4 (2.0T) (NOT EQUIPPED)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Rear Brake Shoes - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Rear Brake Shoes - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Rear Brake Shoes - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has rear DISC brakes with an electric parking brake acting on the rear calipers - there are no rear brake shoes and no drum-in-hat shoe set to buy. Rear braking is covered in the rear-brake-pads and rear-brake-rotors entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Brake Caliper - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted (front and rear forms differ, and the rear calipers carry the electric parking brake motors); their numbers were not verified in this build - a caliper is condemned on proven leak, seizure or piston-boot evidence, and position/side must match the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Brake Hose - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted at each corner; their numbers were not verified in this build - hoses are renewed on proven cracking, chafe or ballooning evidence and matched by corner and length on removal. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Brake Master Cylinder - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted (left-hand-drive form on US cars); its number was not verified in this build - a master cylinder is condemned on proven internal bypass or external leak evidence, never on pedal feel alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Brake Booster - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted; its number was not verified in this build - a booster is condemned on proven vacuum-hold and pedal-assist testing before it is ordered. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'ABS Wheel Speed Sensor - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at each corner (front/rear forms differ); their numbers were not verified in this build - a sensor is condemned on proven signal testing and harness checks, not on an ABS light alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Electric Parking Brake Actuator - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the electric parking brake motors ARE fitted, integrated onto the rear calipers on this car rather than as a separate cable actuator; their numbers were not verified in this build - a motor is condemned on proven power/ground/command testing, and caliper-vs-motor service forms must match the car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Ball Joint - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the multi-link front suspension uses ball joints, several of them integral to their control arms rather than serviced separately; their numbers/forms were not verified in this build - a joint is condemned on proven play measurement, and arm-vs-joint service form must match the position. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Inner Tie Rod - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Inner Tie Rod - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inner tie rods ARE fitted between the steering rack and the outer tie rod ends; their numbers were not verified in this build - an inner rod is condemned on proven play at the joint with the boot removed for inspection. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Sway Bar Bushing - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar bushings ARE fitted front and rear (bar diameters differ by suspension version); their numbers were not verified in this build - bushings are matched by bar diameter measured on the car, never by model name alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Front Control Arm - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the front suspension is a multi-link layout with upper and lower control arms covered in the control-arm entry - order by position (upper/lower, front/rear leg) from that entry after matching the arm on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Front Suspension Strut - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the front damper is covered in the strut-assembly entry - order from that entry after matching the damper version (standard vs sport suspension) on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Rear Shock Absorber - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the rear damper is covered in the shock-absorber entry - order from that entry after matching the damper version (standard vs sport suspension) on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Rear Shock Mount - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock mounts ARE fitted at the top of the rear dampers; their numbers were not verified in this build - mounts are renewed with the dampers when they show cracking, separation or noise on proven testing. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Power Steering Pump - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Power Steering Pump - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Power Steering Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Power Steering Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DESIGN SPLIT caution: earlier B8 cars use a hydraulic rack with an engine-driven pump, while later B8.5 cars use an electromechanical rack with NO pump at all. Which form a given car takes is decided by its year and build - check the actual car before ordering anything for this part type. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Rack & Pinion Steering Gear - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a steering rack IS fitted (hydraulic on earlier B8 cars, electromechanical on later B8.5 cars - the forms are not interchangeable); its number was not verified in this build - a rack is condemned on proven leak, play or assist-failure testing, and the form must match the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Battery Cables - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables ARE fitted (the battery lives in the trunk on this car, with long cable runs and a pyrotechnic disconnect on the positive side); their numbers/forms were not verified in this build - cables are condemned on proven voltage-drop testing, never on appearance alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Ignition Switch - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an ignition/start switch IS fitted (key-slot and push-button forms differ by equipment); its number was not verified in this build - a switch is condemned on proven power/ground/signal testing, and immobilizer-related faults are diagnosed before any switch is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Door Lock Actuator - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door lock actuators ARE fitted in each door (integrated into the latch units); their numbers were not verified in this build - an actuator/latch is condemned on proven power/ground testing at that door, and side/door position must match. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fuses & Relays - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays are consumables chosen by the rating and form printed on the removed part and the fuse-box chart for the car - there is no single part number for this part type; a fuse that blows again means the circuit fault is still present and is diagnosed, not re-fused repeatedly. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Electrical Connector / Housing - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connectors and housings are matched by pin count, keying and the number moulded on the removed housing - there is no single part number for this part type; a damaged housing is renewed with the correct terminals and seals for that connector. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Ground Strap - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine and body ground straps ARE fitted; their numbers were not verified in this build - a strap is condemned on proven voltage-drop testing under load, and every disturbed ground is cleaned and protected when refitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Spark Plug Wire Set - 2009-2016 Audi A4 (2.0T) (NOT EQUIPPED)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Spark Plug Wire Set - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Spark Plug Wire Set - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this engine is COIL-ON-PLUG - each spark plug has its own ignition coil (see the ignition-coils entry) and there are no spark plug wires to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Distributor Cap & Rotor - 2009-2016 Audi A4 (2.0T) (NOT EQUIPPED)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this engine has no distributor at all - ignition timing is electronic and the coils fire individually (see the ignition-coils and spark-plugs entries), so there is no cap or rotor to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Ignition Control Module - 2009-2016 Audi A4 (2.0T) (NOT EQUIPPED)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Ignition Control Module - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Ignition Control Module - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Ignition Control Module - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate ignition control module on this car - the coil drivers are integrated into the ignition coils and engine control unit, so there is no standalone module to buy. Coil faults are covered in the ignition-coils entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-pump', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fuel Pump - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the in-tank low-pressure fuel pump/module IS fitted (the engine-driven high-pressure pump is covered in its own entry); its number was not verified in this build - a pump is condemned on proven pressure, volume and current-draw testing, never on a no-start alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fuel Injector - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> direct fuel injectors ARE fitted (one per cylinder, in the head); their numbers were not verified in this build - an injector is condemned on proven electrical and flow evidence, and disturbed injectors are renewed with their seal kits using the correct puller/installer method. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fuel Pressure Regulator - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel pressure on this direct-injection engine is controlled electronically (rail pressure sensor + pump control) rather than by a classic standalone vacuum regulator; a separate regulator number was not verified in this build - pressure faults are proven with live rail-pressure data before any part is ordered. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Throttle Body - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted; its number was not verified in this build - a throttle body is condemned on proven adaptation, wiring and live-data testing after the intake is proven sealed, never cleaned-and-condemned on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Mass Air Flow (MAF) Sensor - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: this is the same sensor covered in the mass-air-flow-sensor entry - order from that entry. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fuel Level Sending Unit - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sender IS fitted (integrated with the in-tank pump module area; quattro cars use a saddle tank with additional level sensing); its number/form was not verified in this build - a sender is condemned on proven sweep/resistance testing against the gauge reading. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Catalytic Converter - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a catalytic converter IS fitted, close-coupled at the turbocharger downpipe; its number was not verified in this build - a converter is condemned only on proven restriction or efficiency testing after the engine faults that kill converters (misfire, oil burning) are fixed first. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Oxygen (O2) Sensor - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: oxygen sensors are covered in position in the upstream and downstream entries - order by position from those entries, never from this general view. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Oxygen Sensor - Upstream (Air/Fuel) - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a wideband upstream (pre-cat) oxygen/air-fuel sensor IS fitted; its number was not verified in this build - a sensor is condemned on proven heater-circuit and live-data testing, not on a slow-response code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Oxygen Sensor - Downstream - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Oxygen Sensor - Downstream - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a downstream (post-cat) oxygen sensor IS fitted; its number was not verified in this build - a sensor is condemned on proven heater-circuit and live-data testing; a downstream efficiency code is evidence about the converter and engine, not automatic proof the sensor is bad. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Muffler - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear muffler(s) ARE fitted (sedan and Avant exhaust layouts differ); their numbers were not verified in this build - a muffler is renewed on proven perforation, internal baffle failure or hanger damage, matched by body style and the markings/form of the removed part. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Exhaust Manifold - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this EA888 engine the exhaust manifold is INTEGRATED into the cylinder head and the turbocharger mounts directly to the head - there is no separate bolt-on manifold casting of the classic form; no separate manifold number is printed. Turbo and gasket faults are covered in the turbocharger and exhaust-manifold-gasket entries. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Exhaust Pipe / Resonator - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust pipe and resonator sections ARE fitted between the downpipe and the rear muffler (sedan/Avant layouts differ); their numbers were not verified in this build - sections are matched by shape, flange form and body style on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'EGR Valve - 2009-2016 Audi A4 (2.0T) (NOT EQUIPPED)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'EGR Valve - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'EGR Valve - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'EGR Valve - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this engine has no standalone external EGR valve of the classic form - exhaust-gas recirculation effect is achieved through valve-timing strategy, so there is no EGR valve to buy. Carbon-related intake faults on this engine are handled through the intake/valve cleaning route, not an EGR part. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Oil Drain Plug Gasket - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: this sealing washer is covered in the drain-plug-gasket and oil-drain-plug entries - renew it at every oil change and order from those entries. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Rear Cabin Air Filter - 2009-2016 Audi A4 (2.0T) (NOT EQUIPPED)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has a single cabin air filter in the front HVAC case (see the cabin-air-filter entry) - there is no separate rear cabin air filter to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'EV System Coolant - 2009-2016 Audi A4 (2.0T) (NOT EQUIPPED)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'EV System Coolant - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'EV System Coolant - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'EV System Coolant - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline car with no electric-drive cooling circuit - there is no EV system coolant to buy. Engine coolant is covered in the coolant-antifreeze entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Manual Transmission Fluid - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Manual Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> manual-gearbox fluid on this car is specified by the exact gearbox fitted (manual, S tronic and multitronic/CVT versions take different fluids that are NOT interchangeable); no spec or number is printed here - the gearbox code on the car decides it, and the wrong fluid damages the box. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Reduction Gear Fluid - 2009-2016 Audi A4 (2.0T) (NOT EQUIPPED)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2009-2016 Audi A4 (2.0T)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline car with no EV reduction gearbox - there is no reduction gear fluid to buy. Gear/differential fluids for this car are covered in the differential-fluid entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Clutch Fluid - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Clutch Fluid - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Clutch Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Clutch Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on manual-gearbox cars the hydraulic clutch shares the brake fluid reservoir and fluid (see the brake-fluid entry) - there is no separate clutch fluid product for this car; automatic/S tronic cars have no clutch pedal hydraulics at all. Fluid condition is judged with the brake fluid. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Chassis Lubrication (Spec) - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car\'s suspension joints are sealed for life with no grease fittings - there is no chassis grease product or schedule item to buy for it; a joint with a split boot or proven play is renewed as a part (see the suspension entries), not greased back to life. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Washer Reservoir - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted (versions with and without headlamp washers differ); its number was not verified in this build - a reservoir is renewed on proven cracking or pump-grommet leak evidence, matched by the equipment on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fuel Filler Cap - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filler cap IS fitted (tethered form); its number was not verified in this build - a cap is condemned on proven seal/ratchet failure or an EVAP leak test that isolates the cap, and it is the cheapest first check on a gross-leak code. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Liftgate Support Strut - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> BODY SPLIT caution: the Avant (wagon) has a liftgate on gas struts, while the sedan has a trunk lid on its own struts - the forms are not interchangeable; strut numbers were not verified in this build - order by body style, and renew struts in pairs. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Drive Belt - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the accessory drive belt is covered in the serpentine-belt entry - order from that entry, and judge the tensioner and idlers with it (see the belt-tensioner and idler-pulley entries). Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [1059,1060,1061,1062,1063,1064,1065,1066,1067,1068,1069,1070,1071,1072,1073,1074,1075,1076,1077,1078,1079,1080,1081,1082,1083,1084,1085,1086,1087,1088,1089,1090,1091,1092,1093,1094,1095,1096,1097,1098,1099,1100,1101,1102,1103,1104,1105,1106,1107,1108,1109,1110,1111,1112,1113,1114,1115,1116,1117,1118,1119,1120,1121,1122,1123,1124,1125,1126,1127,1128,1129,1130,1131,1132,1133,1134,1135,1136,1137,1138,1139,1140,1141,1142,1143,1144,1145,1146,1147,1148,1149,1150,1151,1152,1153,1154,1155,1156,15317,15318,15319,15320,15321,15322,15323,15324,15325,15326,15327,15328,15329,15330,15331,15332,15333,15334,15335,15336,15337,15338,15339,15340,15341,15342,15343,15344,15345,15346,15347,15348,15349,15350,15351,15352,15353,29393,29394,29395,29396,29397,29398,29399,29400,29401,29402,29403,29404,29405,29406,29407,29408,29409,29410,29411,29412,29413,29414,29415,29416,29417,29418,29419,29420,29421,29422,29423,29424,29425,29426,29427,29428,29429,29430,29431,29432,29433,29434,29435,29436,29437,29438,29439,29440]);
+], [1059,1060,1061,1062,1063,1064,1065,1066,1067,1068,1069,1070,1071,1072,1073,1074,1075,1076,1077,1078,1079,1080,1081,1082,1083,1084,1085,1086,1087,1088,1089,1090,1091,1092,1093,1094,1095,1096,1097,1098,1099,1100,1101,1102,1103,1104,1105,1106,1107,1108,1109,1110,1111,1112,1113,1114,1115,1116,1117,1118,1119,1120,1121,1122,1123,1124,1125,1126,1127,1128,1129,1130,1131,1132,1133,1134,1135,1136,1137,1138,1139,1140,1141,1142,1143,1144,1145,1146,1147,1148,1149,1150,1151,1152,1153,1154,1155,1156,15317,15318,15319,15320,15321,15322,15323,15324,15325,15326,15327,15328,15329,15330,15331,15332,15333,15334,15335,15336,15337,15338,15339,15340,15341,15342,15343,15344,15345,15346,15347,15348,15349,15350,15351,15352,15353,29393,29394,29395,29396,29397,29398,29399,29400,29401,29402,29403,29404,29405,29406,29407,29408,29409,29410,29411,29412,29413,29414,29415,29416,29417,29418,29419,29420,29421,29422,29423,29424,29425,29426,29427,29428,29429,29430,29431,29432,29433,29434,29435,29436,29437,29438,29439,29440,29441,29442,29443,29444,29445,29446,29447,29448,29449,29450,29451,29452,29453,29454,29455,29456,29457,29458,29459,29460,29461,29462,29463,29464,29465,29466,29467,29468,29469,29470,29471,29472,29473,29474,29475,29476,29477,29478,29479,29480,29481,29482,29483,29484,29485,29486,29487,29488,29489,29490]);

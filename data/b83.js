@@ -1134,5 +1134,15 @@ rows: [
 { brand: 'Hyundai', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an exhaust manifold IS fitted (whether the catalyst is integrated with it was not verified in this build); its number is not printed - a manifold is condemned on proven crack/leak evidence. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Exhaust Manifold - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this EA888 engine the exhaust manifold is INTEGRATED into the cylinder head and the turbocharger mounts directly to the head - there is no separate bolt-on manifold casting of the classic form; no separate manifold number is printed. Turbo and gasket faults are covered in the turbocharger and exhaust-manifold-gasket entries. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26174,26632,26818,27073,27278,27487,27709,27921,28135,28336,28539,28734,28959,29146,29335]);
+], [26174,26632,26818,27073,27278,27487,27709,27921,28135,28336,28539,28734,28959,29146,29335,29477]);

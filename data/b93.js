@@ -1456,8 +1456,18 @@ rows: [
 { brand: 'Hyundai', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted (positions differ); their numbers by position were not verified in this build - a hose is condemned on cracking/leak evidence and ordered by position and VIN. Quality floor matters on brake hydraulics - no house-brand hose. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Brake Hose - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted at each corner; their numbers were not verified in this build - hoses are renewed on proven cracking, chafe or ballooning evidence and matched by corner and length on removal. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25884,26115,26386,26505,26766,27051,27268,27477,27699,27911,28081,28286,28555,28678,28880,29076,29290]);
+], [25884,26115,26386,26505,26766,27051,27268,27477,27699,27911,28081,28286,28555,28678,28880,29076,29290,29443]);
 RPF_REGISTER("g|2130", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

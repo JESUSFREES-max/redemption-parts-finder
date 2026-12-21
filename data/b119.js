@@ -843,8 +843,18 @@ rows: [
 { brand: 'Infiniti', part: 'Power Steering Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the power steering arrangement on this car was not verified in this build, so this entry is HELD rather than called not equipped - whether the specific car uses a pump or a fully electric rack is confirmed on the car before ordering, and a pump fault would be proven by pressure and flow testing first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Power Steering Pump - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Power Steering Pump - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Power Steering Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Power Steering Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DESIGN SPLIT caution: earlier B8 cars use a hydraulic rack with an engine-driven pump, while later B8.5 cars use an electromechanical rack with NO pump at all. Which form a given car takes is decided by its year and build - check the actual car before ordering anything for this part type. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25917,27662,27875,28103,28305,28697,28898]);
+], [25917,27662,27875,28103,28305,28697,28898,29455]);
 RPF_REGISTER("g|2093", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

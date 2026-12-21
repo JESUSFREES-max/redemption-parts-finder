@@ -872,5 +872,15 @@ rows: [
 { brand: 'Hyundai', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> direct (GDI) fuel injectors ARE fitted (one per cylinder); their number was not verified in this build - an injector fault is proven by balance/leak testing before ordering, and injector seals are renewed on refit. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fuel Injector - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> direct fuel injectors ARE fitted (one per cylinder, in the head); their numbers were not verified in this build - an injector is condemned on proven electrical and flow evidence, and disturbed injectors are renewed with their seal kits using the correct puller/installer method. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26158,26404,26515,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28911,29109,29319]);
+], [26158,26404,26515,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28911,29109,29319,29467]);

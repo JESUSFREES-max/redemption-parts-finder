@@ -1054,5 +1054,15 @@ rows: [
 { brand: 'Hyundai', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a downstream oxygen sensor IS fitted behind the catalyst; its number was not verified in this build - a sensor fault is proven by response testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Oxygen Sensor - Downstream - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Oxygen Sensor - Downstream - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a downstream (post-cat) oxygen sensor IS fitted; its number was not verified in this build - a sensor is condemned on proven heater-circuit and live-data testing; a downstream efficiency code is evidence about the converter and engine, not automatic proof the sensor is bad. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26172,26418,26816,27071,27276,27485,27707,27919,28133,28334,28537,28732,28957,29144,29333]);
+], [26172,26418,26816,27071,27276,27485,27707,27919,28133,28334,28537,28732,28957,29144,29333,29475]);

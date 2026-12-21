@@ -890,5 +890,15 @@ rows: [
 { brand: 'Hyundai', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this car has no manual transmission - it uses a dual-clutch automatic transaxle whose service fluid is covered in the transmission fluid entry; no manual-transmission fluid product applies, and no number is printed here. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Manual Transmission Fluid - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Manual Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> manual-gearbox fluid on this car is specified by the exact gearbox fitted (manual, S tronic and multitronic/CVT versions take different fluids that are NOT interchangeable); no spec or number is printed here - the gearbox code on the car decides it, and the wrong fluid damages the box. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26018,26851,27005,27222,27431,28142,29344]);
+], [26018,26851,27005,27222,27431,28142,29344,29483]);

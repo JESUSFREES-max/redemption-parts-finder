@@ -670,5 +670,15 @@ rows: [
 { brand: 'Hyundai', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an in-tank low-pressure fuel pump/module IS fitted; its number was not verified in this build - a pump is condemned on proven pressure/volume testing, never on a code alone. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fuel Pump - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the in-tank low-pressure fuel pump/module IS fitted (the engine-driven high-pressure pump is covered in its own entry); its number was not verified in this build - a pump is condemned on proven pressure, volume and current-draw testing, never on a no-start alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26156,26800,27032,27249,27458,27681,27892,28117,28318,28508,28675,28909,29107,29317]);
+], [26156,26800,27032,27249,27458,27681,27892,28117,28318,28508,28675,28909,29107,29317,29466]);

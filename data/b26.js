@@ -1571,8 +1571,18 @@ rows: [
 { brand: 'Hyundai', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is a specification record, not a buyable part: chassis lubrication points and grease spec for this car were not verified in a primary Hyundai source in this build, so no spec is printed - most joints on a car of this era are sealed for life; confirm on the actual car. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Chassis Lubrication (Spec) - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car\'s suspension joints are sealed for life with no grease fittings - there is no chassis grease product or schedule item to buy for it; a joint with a split boot or proven play is renewed as a part (see the suspension entries), not greased back to life. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28948,29156,29346]);
+], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28948,29156,29346,29486]);
 RPF_REGISTER("g|2095", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1693,8 +1703,18 @@ rows: [
 { brand: 'Hyundai', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> liftgate support struts ARE fitted (job takes 2, replaced in pairs); their number was not verified in this build - a strut is condemned on proven sag evidence and ordered by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Liftgate Support Strut - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> BODY SPLIT caution: the Avant (wagon) has a liftgate on gas struts, while the sedan has a trunk lid on its own struts - the forms are not interchangeable; strut numbers were not verified in this build - order by body style, and renew struts in pairs. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26451,26655,26860,27014,27231,27679,27970,28150,28533,28749,29194,29351]);
+], [26451,26655,26860,27014,27231,27679,27970,28150,28533,28749,29194,29351,29489]);
 RPF_REGISTER("g|2105", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

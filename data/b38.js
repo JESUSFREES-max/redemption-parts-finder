@@ -1137,5 +1137,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> inner tie rods ARE fitted; their numbers by side were not verified in this build - a rod is condemned on proven play after the rack boot is opened and the outer end is ruled out first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Inner Tie Rod - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Inner Tie Rod - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inner tie rods ARE fitted between the steering rack and the outer tie rod ends; their numbers were not verified in this build - an inner rod is condemned on proven play at the joint with the boot removed for inspection. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26391,26586,26776,27020,27237,27446,27653,27866,28094,28296,28496,28688,29086]);
+], [26391,26586,26776,27020,27237,27446,27653,27866,28094,28296,28496,28688,29086,29449]);

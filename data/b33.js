@@ -1276,5 +1276,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front control arms ARE fitted; their numbers by side were not verified in this build - an arm is condemned on proven bushing or ball-joint failure, and the removed arm is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Front Control Arm - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the front suspension is a multi-link layout with upper and lower control arms covered in the control-arm entry - order by position (upper/lower, front/rear leg) from that entry after matching the arm on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28894,29090]);
+], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28894,29090,29451]);

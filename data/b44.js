@@ -1049,5 +1049,15 @@ rows: [
 { brand: 'Hyundai', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this model year range uses an electric parking brake actuator or a cable/foot parking brake was not verified in this build, so no form or number is printed - confirm the parking brake arrangement on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Electric Parking Brake Actuator - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the electric parking brake motors ARE fitted, integrated onto the rear calipers on this car rather than as a separate cable actuator; their numbers were not verified in this build - a motor is condemned on proven power/ground/command testing, and caliper-vs-motor service forms must match the car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26770,27055,27272,27481,27703,27915,28559,28884,29294]);
+], [26770,27055,27272,27481,27703,27915,28559,28884,29294,29447]);

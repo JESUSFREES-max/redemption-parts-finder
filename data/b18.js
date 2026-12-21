@@ -684,5 +684,15 @@ rows: [
 { brand: 'Hyundai', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine/body ground straps ARE fitted; their forms were not verified in this build - a strap is condemned on proven voltage-drop evidence, and every ground connection is cleaned and protected on refit. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Ground Strap - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine and body ground straps ARE fitted; their numbers were not verified in this build - a strap is condemned on proven voltage-drop testing under load, and every disturbed ground is cleaned and protected when refitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25925,26150,26402,26625,26794,27063,27299,27509,27730,27972,28112,28313,28567,28706,28907,29103,29311]);
+], [25925,26150,26402,26625,26794,27063,27299,27509,27730,27972,28112,28313,28567,28706,28907,29103,29311,29462]);

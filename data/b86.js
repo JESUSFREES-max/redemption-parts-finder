@@ -818,5 +818,15 @@ rows: [
 { brand: 'Toyota', part: 'Clutch Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a clutch fluid form was not verified in this build - it applies only to manual-transmission cars with a hydraulic clutch; the fluid type is read from the reservoir cap or owner manual for this car before buying. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-fluid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Clutch Fluid - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Clutch Fluid - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Clutch Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Clutch Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on manual-gearbox cars the hydraulic clutch shares the brake fluid reservoir and fluid (see the brake-fluid entry) - there is no separate clutch fluid product for this car; automatic/S tronic cars have no clutch pedal hydraulics at all. Fluid condition is judged with the brake fluid. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26019,26854,27008,27225,27434,28144]);
+], [26019,26854,27008,27225,27434,28144,29485]);
