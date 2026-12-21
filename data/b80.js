@@ -1129,7 +1129,7 @@ rows: [
 companion: '<b>Held honestly:</b> a timing chain IS fitted (all engines in this generation are chain-driven); the chain-only number was not verified in this build - chains are renewed on proven stretch/guide-wear evidence, normally as a kit with guides and tensioner (see the timing-chain-kit entry). (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609,28810,29011,29205,29394,29540]);
-RPF_REGISTER("g|2139", [
+RPF_REGISTER("g|2140", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1179,9 +1179,19 @@ rows: [
 { brand: 'Chevrolet', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the coolant specification for this car was not verified in this build - this is the Filters & Fluids view; see also the Cooling coolant entries for this car. The coolant type is confirmed from the owner documentation before any coolant claim is printed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Coolant / Antifreeze - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coolant / Antifreeze - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant IS a service item (the factory fill is a long-life pink coolant of the Toyota Super Long Life type; the Hybrid adds a separate inverter loop using the same coolant family); no product number is printed in this build because the coolant entry\'s verified rows were not re-verified here - never mix coolant colors/types, and each loop is filled and bled separately. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26848,27002,27219,27428,28346]);
-RPF_REGISTER("g|2144", [
+], [26848,27002,27219,27428,28346,29687]);
+RPF_REGISTER("g|2145", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',

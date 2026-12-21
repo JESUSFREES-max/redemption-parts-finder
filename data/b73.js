@@ -1130,7 +1130,7 @@ rows: [
 companion: '<b>Held honestly:</b> a turbo outlet pipe O-ring IS fitted; its size was not verified in this build - the O-ring removed is sized before buying, and it is renewed whenever the pipe is opened. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25992,28445,28846]);
-RPF_REGISTER("g|2101", [
+RPF_REGISTER("g|2102", [
 {
 partId: 'front-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1270,5 +1270,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is a specification record: on this car the front differential is housed with the transmission on most versions, so whether a separate front-differential fluid applies - and its spec - was not verified in this build; no fluid or spec is printed - take it from VW/Audi service data for the actual transmission code. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Front Differential Fluid - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this car the front differential is integral with the transaxle and is lubricated by the transmission fluid itself - there is no separate front differential fluid to buy or change apart from the transaxle service. See the transmission-fluid entry for the service that covers it. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26534,26831,26985,27202,27411,27635,27848,28062,28253,28478,28716,28929,29254,29417]);
+], [26534,26831,26985,27202,27411,27635,27848,28062,28253,28478,28716,28929,29254,29417,29646]);

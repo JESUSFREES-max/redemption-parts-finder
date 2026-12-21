@@ -680,5 +680,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the in-tank low-pressure fuel pump/module IS fitted (the engine-driven high-pressure pump is covered in its own entry); its number was not verified in this build - a pump is condemned on proven pressure, volume and current-draw testing, never on a no-start alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Fuel Pump - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an in-tank electric fuel pump module IS fitted (gas models; the Hybrid uses its own tank/module arrangement in detail); its number was not verified in this build - a pump is condemned on proven pressure, volume and power/ground testing, never on a no-start complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26156,26800,27032,27249,27458,27681,27892,28117,28318,28508,28675,28909,29107,29317,29466]);
+], [26156,26800,27032,27249,27458,27681,27892,28117,28318,28508,28675,28909,29107,29317,29466,29660]);

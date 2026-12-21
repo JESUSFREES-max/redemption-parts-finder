@@ -1074,5 +1074,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a downstream (post-cat) oxygen sensor IS fitted; its number was not verified in this build - a sensor is condemned on proven heater-circuit and live-data testing; a downstream efficiency code is evidence about the converter and engine, not automatic proof the sensor is bad. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oxygen Sensor - Downstream - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oxygen Sensor - Downstream - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a downstream oxygen sensor IS fitted behind the catalyst (count differs by engine); its number was not verified in this build - a sensor is condemned on proven signal testing, and its wiring and connector are proven before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26172,26418,26816,27071,27276,27485,27707,27919,28133,28334,28537,28732,28957,29144,29333,29475]);
+], [26172,26418,26816,27071,27276,27485,27707,27919,28133,28334,28537,28732,28957,29144,29333,29475,29676]);

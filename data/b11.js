@@ -1672,5 +1672,15 @@ rows: [
 { brand: 'Hyundai', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transaxle output seal arrangement IS fitted; its form and number were not verified in this build - a leak there is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Transmission Output Shaft Seal - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transmission output seals ARE fitted in detail that differs by transmission form; their numbers were not verified in this build - a seal is condemned on proven leak evidence at the seal lip, and the sealing surface is inspected before the new seal goes in. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26015,26198,26538,26842,26996,27213,27422,27646,27859,28073,28264,28489,28727,28940,29129,29265]);
+], [26015,26198,26538,26842,26996,27213,27422,27646,27859,28073,28264,28489,28727,28940,29129,29265,29657]);

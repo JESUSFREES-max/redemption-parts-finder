@@ -1147,5 +1147,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a wideband upstream (pre-cat) oxygen/air-fuel sensor IS fitted; its number was not verified in this build - a sensor is condemned on proven heater-circuit and live-data testing, not on a slow-response code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oxygen Sensor - Upstream (Air/Fuel) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upstream air/fuel ratio sensor IS fitted ahead of the catalyst (count differs by engine - the V6 carries one per bank); its number was not verified in this build - a sensor is condemned on proven response and heater testing, never on an efficiency code alone, which usually indicts the catalyst or an exhaust leak first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26171,26815,27070,27275,27706,27918,28132,28333,28536,28731,28956,29143,29332,29474]);
+], [26171,26815,27070,27275,27706,27918,28132,28333,28536,28731,28956,29143,29332,29474,29675]);

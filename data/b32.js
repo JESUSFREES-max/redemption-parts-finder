@@ -1243,5 +1243,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust pipe and resonator sections ARE fitted between the downpipe and the rear muffler (sedan/Avant layouts differ); their numbers were not verified in this build - sections are matched by shape, flange form and body style on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Exhaust Pipe / Resonator - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust front/center pipes with resonators ARE fitted (routing differs by engine and trim); their numbers were not verified in this build - a pipe section is renewed on proven corrosion or leak evidence, by section, and joints are sealed with new gaskets. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26175,26633,26819,27074,27279,27710,27922,28136,28337,28540,28735,28960,29147,29336,29478]);
+], [26175,26633,26819,27074,27279,27710,27922,28136,28337,28540,28735,28960,29147,29336,29478,29679]);

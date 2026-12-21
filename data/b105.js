@@ -758,7 +758,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed — no dimension is borrowed from the 2026 layer, the Silverado, or any other year. <b>Carried, labelled:</b> the live 2026 layer records that its manual prints no rear rotor diameter, thickness or part number, that rear rotors differ SRW vs DRW, and the related wheel-nut torque of <b>140 lb ft</b> with a warning that uneven wheel-nut torque causes pulsation and rotor damage; the live 2025 layer\'s brake-fluid entry records the system fluid as <b>GM approved DOT 4 only</b>. Both carried as context only, never as a 2025 rotor source. Rotors are replaced in axle pairs with pads as a set; confirm by axle, SRW/DRW and VIN, and measure the rotor coming off. Grey rows are placeholders only.'
 }
 ], [21046,21218,25791,25809]);
-RPF_REGISTER("g|2120", [
+RPF_REGISTER("g|2121", [
 {
 partId: 'engine-oil', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Oil - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -848,5 +848,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine oil is a specification item, not a numbered part: the oil must meet the VW spec printed for this engine in the owner\'s manual and on the oil information for the actual car - that spec figure was not re-read in this build, so no spec number is printed here. Capacity and viscosity come from the manual for the car; oil is judged by the manual\'s consumption and condition guidance, not by colour alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Engine Oil - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Engine Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> SPEC entry: engine oil IS a service item on every form of this car (viscosity and specification differ by engine - the oil filler cap and owner\'s manual on the actual car carry the grade); no viscosity figure is printed as this car\'s verified spec in this build because the manual wording was not verified first-hand here - never guess a viscosity, match the cap and manual, and the filter and drain washer are renewed with the oil. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26643,26846,27000,27217,27426,27666,27879,28344,29529]);
+], [26643,26846,27000,27217,27426,27666,27879,28344,29529,29685]);

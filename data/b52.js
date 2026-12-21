@@ -1437,9 +1437,19 @@ rows: [
 { brand: 'Hyundai', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an exhaust manifold gasket IS fitted; its number/material was not verified in this build - the gasket is renewed whenever the manifold is removed and matched on removal before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Exhaust Manifold Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold gasket IS fitted (form differs by engine); its number was not verified in this build - the gasket is renewed whenever the manifold comes off, never reused, and flange faces are checked for flatness before it goes on. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25931,26177,26635,26821,27076,27281,27490,27712,27924,28138,28339,28542,28737,28962,29148,29338]);
-RPF_REGISTER("g|2117", [
+], [25931,26177,26635,26821,27076,27281,27490,27712,27924,28138,28339,28542,28737,28962,29148,29338,29681]);
+RPF_REGISTER("g|2118", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1579,5 +1589,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: front-axle lubrication on this car is covered in the front-differential-fluid entry - order/spec once, from that entry. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-axle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Front Axle Fluid - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this front-wheel-drive-based car the front axle is driven through the transaxle and shares the transmission fluid - there is no separate front axle fluid service. See the transmission-fluid entry. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26638,26834,26988,27205,27414,27638,27851,28065,28256,28481,28719,28932,29257,29420]);
+], [26638,26834,26988,27205,27414,27638,27851,28065,28256,28481,28719,28932,29257,29420,29649]);

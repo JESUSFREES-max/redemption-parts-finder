@@ -1253,8 +1253,18 @@ rows: [
 { brand: 'Hyundai', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the transmission filter arrangement in this dual-clutch transaxle was not verified in this build, so no form or number is printed - confirm whether the filter is serviceable on the actual unit before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Transmission Filter - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter/strainer IS fitted inside the 8-speed automatic (Hybrid eCVT arrangement differs); its number was not verified in this build - the strainer is renewed with the pan off on proven fluid-condition evidence, never as a cure for a shifting fault that has not been diagnosed. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25897,26182,26334,26526,26826,26980,27197,27406,27631,27845,28057,28248,28474,28711,28925,29113,29249]);
+], [25897,26182,26334,26526,26826,26980,27197,27406,27631,27845,28057,28248,28474,28711,28925,29113,29249,29641]);
 RPF_REGISTER("g|1988", [
 {
 partId: 'fuel-pressure-regulator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1426,8 +1436,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel pressure on this direct-injection engine is controlled electronically (rail pressure sensor + pump control) rather than by a classic standalone vacuum regulator; a separate regulator number was not verified in this build - pressure faults are proven with live rail-pressure data before any part is ordered. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Fuel Pressure Regulator - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel pressure regulation on this generation is handled inside the tank module (low-pressure side) and at the high-pressure pump/rail arrangement (direct-injection side) rather than by a separate vacuum-referenced regulator on the rail; no separate regulator number was verified in this build - pressure faults are proven by gauge testing on the side that is actually at fault. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511,28699,28912,29131,29320,29468]);
+], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511,28699,28912,29131,29320,29468,29663]);
 RPF_REGISTER("g|2086", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1530,7 +1550,7 @@ rows: [
 companion: '<b>Held honestly:</b> front and rear wiper blades are covered in their own entries in this batch run (front-wiper-blades and rear-wiper-blade); this general view exists so the wiper-blades slot is answered - order from those position entries, by length and connector on the car. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26227,26462,26877,27094,27316,27526,28167,28404,29168,29360]);
-RPF_REGISTER("g|2140", [
+RPF_REGISTER("g|2141", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1600,5 +1620,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the automatic transmission fluid specification for this car was not verified in this build - the fluid type is confirmed from the dipstick / owner documentation for this exact transaxle before any fluid claim is printed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Transmission Fluid - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transmission fluid IS a service item (the 8-speed automatic and the Hybrid eCVT take different fluids/procedures); the exact fluid specification was not verified in this build - never guess a fluid spec or substitute a universal ATF, the transmission type on the actual car is the referee, and fluid level on the 8-speed is set at a specified temperature. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26850,27004,27221,27430,27669,27882,28348]);
+], [26850,27004,27221,27430,27669,27882,28348,29688]);

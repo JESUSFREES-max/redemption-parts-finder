@@ -657,8 +657,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: this is the same sensor covered in the mass-air-flow-sensor entry - order from that entry. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Mass Air Flow (MAF) Sensor - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted in the intake tract (form differs by engine); its number was not verified in this build - a MAF is condemned on proven signal testing against calculated load, never on a fuel-trim code alone, and a contaminated element is cleaned before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26006,26595,26805,27037,27254,27463,27686,27897,28122,28323,28513,28914,29133,29322,29470]);
+], [26006,26595,26805,27037,27254,27463,27686,27897,28122,28323,28513,28914,29133,29322,29470,29665]);
 RPF_REGISTER("g|2070", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

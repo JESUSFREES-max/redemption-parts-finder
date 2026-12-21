@@ -869,5 +869,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear muffler(s) ARE fitted (sedan and Avant exhaust layouts differ); their numbers were not verified in this build - a muffler is renewed on proven perforation, internal baffle failure or hanger damage, matched by body style and the markings/form of the removed part. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Muffler - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler IS fitted (single/dual outlet forms differ by trim and engine); its number was not verified in this build - a muffler is renewed on proven corrosion or internal-baffle evidence, and the form is matched to the actual car by VIN. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25888,26173,26419,26631,26817,27072,27277,27486,27708,27920,28134,28335,28538,28733,28958,29145,29334,29476]);
+], [25888,26173,26419,26631,26817,27072,27277,27486,27708,27920,28134,28335,28538,28733,28958,29145,29334,29476,29677]);

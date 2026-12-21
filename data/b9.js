@@ -423,7 +423,7 @@ rows: [
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: this is the general view of the radiator hoses covered in the upper-radiator-hose and lower-radiator-hose entries - order by position, from those entries. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826,28038,28230,28455,28658,28857,29058,29273,29435]);
-RPF_REGISTER("g|2103", [
+RPF_REGISTER("g|2104", [
 {
 partId: 'rear-transaxle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Transaxle / e-Motor Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -443,5 +443,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> NOT APPLICABLE as an e-motor fluid on this gasoline car, and the rear transaxle function is the quattro rear differential covered in the rear-differential entries - order from those entries; no separate fluid is printed here. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Transaxle / e-Motor Fluid - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Transaxle / e-Motor Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> HYBRID/AWD note: this part type covers the rear e-motor transaxle fluid found on AWD hybrid Toyotas - the Camry Hybrid of this generation is front-wheel drive only, and Camry AWD is a gas model with a conventional rear differential (see rear-differential-fluid). No rear e-motor unit is fitted to this car, so there is no rear transaxle fluid service here. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26537,29419]);
+], [26537,29419,29648]);

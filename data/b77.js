@@ -882,5 +882,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> direct fuel injectors ARE fitted (one per cylinder, in the head); their numbers were not verified in this build - an injector is condemned on proven electrical and flow evidence, and disturbed injectors are renewed with their seal kits using the correct puller/installer method. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Fuel Injector - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted - this generation\'s engines use BOTH port and direct injection on the 2.5L (D-4S), port injection details differing on the V6; their numbers were not verified in this build - an injector is condemned on proven balance, spray and electrical testing, by cylinder, and injector seals are renewed whenever an injector comes out. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26158,26404,26515,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28911,29109,29319,29467]);
+], [26158,26404,26515,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28911,29109,29319,29467,29662]);

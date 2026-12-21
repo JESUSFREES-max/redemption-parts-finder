@@ -1389,8 +1389,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel filter IS fitted on this car (in-tank form integrated with the pump module area on US gasoline cars); its number/form was not verified in this build - filter service form is matched by what is fitted to the car, and a filter is renewed on proven restriction evidence or the maker\'s schedule, not on a guess. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Fuel Filter - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel filter on this generation is part of the in-tank pump module assembly rather than a separate inline service filter; no separate filter number was verified in this build - there is no routine inline filter change on this car, and a restriction concern is proven by pressure/volume testing at the module. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28910,29108,29318,29534]);
+], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28910,29108,29318,29534,29661]);
 RPF_REGISTER("g|1984", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

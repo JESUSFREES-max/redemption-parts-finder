@@ -1134,9 +1134,41 @@ rows: [
 { brand: 'Hyundai', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an HPFP cam follower/tappet arrangement IS fitted under the high-pressure pump; its form and number were not verified in this build - the follower is inspected for wear whenever the pump is removed and renewed on scoring evidence. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'HPFP Cam Follower - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the high-pressure fuel pump on this generation\'s engines is cam-driven through a tappet/roller arrangement that is not serviced as the separate wear follower familiar from some European engines; no separate follower number was verified in this build - wear concerns are proven by inspecting the pump drive at pump service, and the pump entry (high-pressure-fuel-pump) is the service route. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26008,27258,27467,27690,27901,28517,28918,29326]);
-RPF_REGISTER("g|2136", [
+], [26008,27258,27467,27690,27901,28517,28918,29326,29669]);
+RPF_REGISTER("g|2095", [
+{
+partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Transmission Axle Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Axle Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Axle Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Axle Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> axle (drive shaft) seals ARE fitted - one where each front half-shaft enters the CVT case, sealing HCF-2 fluid in around the shafts. Left and right seals are not assumed to be the same part, secondary sources mix this CVT\'s seals with the 2012-2014 5-speed automatic\'s, and no Honda dealer catalog page confirming an axle seal number for the 2016 car was read in this build - confirm side and VIN before ordering anything, and renew the seal whenever a half-shaft comes out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Transmission Axle Seal - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Axle Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Transmission Axle Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Transmission Axle Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transmission axle (differential side) seals ARE fitted where the CV axles enter the transaxle (left/right forms may differ); their numbers were not verified in this build - a seal is condemned on proven leak evidence at the axle entry, by side, and is renewed whenever the axle is out on a high-mileage car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26437,29656]);
+RPF_REGISTER("g|2137", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

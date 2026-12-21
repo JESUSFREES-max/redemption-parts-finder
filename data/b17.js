@@ -889,7 +889,7 @@ rows: [
 companion: '<b>Held honestly:</b> an alternator IS fitted on gas models (Hybrid models have no alternator - the hybrid system charges the 12V battery through a DC-DC converter); its number was not verified in this build - an alternator is condemned on proven charging-output and diode testing, never on a battery light alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28900,29306,29624]);
-RPF_REGISTER("g|2134", [
+RPF_REGISTER("g|2135", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -1079,7 +1079,7 @@ rows: [
 companion: '<b>Held honestly:</b> A/C compressor oil is a specification item, not a numbered part: the oil type and quantity are decided by the compressor fitted and the underhood label of the actual car, neither of which was read in this build - no oil spec is printed here. The system total and the amount replaced with a renewed component come from the label and the compressor maker. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394,28551,28774,28978,29191,29380,29506]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Brake Shoes - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

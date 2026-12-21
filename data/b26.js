@@ -1593,7 +1593,7 @@ rows: [
 companion: '<b>Held honestly:</b> this car\'s suspension joints are sealed for life with no grease fittings - there is no chassis grease product or schedule item to buy for it; a joint with a split boot or proven play is renewed as a part (see the suspension entries), not greased back to life. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28948,29156,29346,29486]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2097", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1725,7 +1725,7 @@ rows: [
 companion: '<b>Held honestly:</b> BODY SPLIT caution: the Avant (wagon) has a liftgate on gas struts, while the sedan has a trunk lid on its own struts - the forms are not interchangeable; strut numbers were not verified in this build - order by body style, and renew struts in pairs. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26451,26655,26860,27014,27231,27679,27970,28150,28533,28749,29194,29351,29489]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2107", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

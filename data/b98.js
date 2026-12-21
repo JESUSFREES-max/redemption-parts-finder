@@ -877,7 +877,7 @@ rows: [
 companion: '<b>Held honestly:</b> a clutch kit applies ONLY to the 6-speed manual version of this car (automatics and the CVT have no clutch kit in this form); the manual car\'s kit number was not verified in this build - confirm the transmission type on the actual car first; a clutch is condemned on proven slip/release evidence, and the flywheel is inspected at the same time. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26181,26825,26979,27196,27405,28056,29248,29413]);
-RPF_REGISTER("g|2105", [
+RPF_REGISTER("g|2106", [
 {
 partId: 'inverter-coolant-hoses', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Coolant Hoses - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -909,7 +909,7 @@ rows: [
 companion: '<b>Held honestly:</b> HYBRID ONLY: inverter coolant hoses ARE fitted on Hybrid models only - gas models have no inverter cooling circuit. Their numbers were not verified in this build - hoses are matched by shape on removal and the inverter loop is bled separately after service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26567,29061,29592]);
-RPF_REGISTER("g|2124", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -989,5 +989,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the brake fluid specification for this car was not verified in this build - the DOT grade is taken from the master cylinder cap / owner documentation for this exact car before any fluid claim is printed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Brake Fluid - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake fluid IS a service item on this car. HOUSE PICK RULE (De, 2026-12-20): DOT 4 is the preferred fill on cars that call for DOT 3 - the one-way rule, never DOT 3 where DOT 4 is specified. No product number is printed in this build because the brake-fluid entry\'s verified rows were not re-verified here - fluid is condemned on proven moisture/streak testing, and the system is bled in the maker\'s sequence after hydraulic work. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26648,26853,27007,27224,27433,27672,27885,28351]);
+], [26648,26853,27007,27224,27433,27672,27885,28351,29689]);

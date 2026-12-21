@@ -796,8 +796,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a torque converter IS fitted on the 8-speed automatic (quattro) version; the front-wheel-drive CVT and the manual have different drive arrangements - the converter number was not verified in this build; confirm the transmission type on the actual car first, and a converter is condemned only on proven transmission diagnosis. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Torque Converter - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted on the 8-speed automatic gas models (Hybrid models use the eCVT power-split device instead - no converter); its number was not verified in this build - a converter is condemned on proven shudder/lockup evidence after fluid condition is proven, never on mileage alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28926,29414]);
+], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28926,29414,29642]);
 RPF_REGISTER("g|2074", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -968,5 +978,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electronic throttle body IS fitted; its number was not verified in this build - a throttle body is condemned on proven adaptation, wiring and live-data testing after the intake is proven sealed, never cleaned-and-condemned on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Throttle Body - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted (drive-by-wire, form differs by engine); its number was not verified in this build - a throttle body is condemned on proven motor/sensor testing after cleaning and relearn, never on an idle complaint alone, and the idle relearn is performed after service. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26160,26406,26516,26804,27036,27253,27462,27685,27896,28121,28322,28512,28704,28913,29132,29321,29469]);
+], [26160,26406,26516,26804,27036,27253,27462,27685,27896,28121,28322,28512,28704,28913,29132,29321,29469,29664]);

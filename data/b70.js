@@ -816,5 +816,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front CV axles ARE fitted (left/right differ; automatic vs manual and quattro vs front-wheel-drive forms differ); their numbers were not verified in this build - an axle is ordered by side, transmission and drivetrain from the actual car, and condemned on proven boot/joint evidence. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'CV Axle - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> CV axles ARE fitted at the front (left/right lengths differ, and forms differ by engine and by FWD/AWD); their numbers were not verified in this build - an axle is condemned on proven boot, joint-play or vibration evidence, by side, and the axle nut is renewed and staked on refitting. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054,28245,28471,28708,28922,29110,29246,29411]);
+], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054,28245,28471,28708,28922,29110,29246,29411,29638]);

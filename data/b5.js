@@ -1196,7 +1196,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant pipe(s) ARE fitted; their forms/numbers were not verified in this build - a pipe is matched by its shape/routing on the car and ordered by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239,28464,28667,28864,29067,29278]);
-RPF_REGISTER("g|2137", [
+RPF_REGISTER("g|2138", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',

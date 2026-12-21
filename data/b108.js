@@ -580,7 +580,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts with bearings ARE fitted; their numbers were not verified in this build - a mount is condemned on proven bearing roughness or cracking evidence, and mounts are normally renewed with the struts. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26136,26395,29617]);
-RPF_REGISTER("g|2129", [
+RPF_REGISTER("g|2130", [
 {
 partId: 'battery-charger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Charger / Maintainer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

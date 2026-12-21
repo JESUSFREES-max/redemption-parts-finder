@@ -798,7 +798,7 @@ rows: [
 companion: '<b>Held honestly:</b> oil pan sealant is a specification item, not a numbered part: these engines seal the pan with the maker\'s formed-in-place gasket sealant - the spec named for the engine fitted was not re-read in this build, so none is printed here. Sealant is applied to a clean, dry joint per the maker\'s bead and timing instructions. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25987,26614,26748,26945,27162,27379,27596,27810,28022,28277,28440,28643,28841,29045,29239,29573]);
-RPF_REGISTER("g|2148", [
+RPF_REGISTER("g|2149", [
 {
 partId: 'crank-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Crankshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -820,7 +820,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: this is the same part covered in the crankshaft-position-sensor entry - order from that entry; this general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29408,29562]);
-RPF_REGISTER("g|2149", [
+RPF_REGISTER("g|2150", [
 {
 partId: 'cam-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Camshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',
