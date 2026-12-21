@@ -506,11 +506,11 @@ title: 'Engine Air Filter — 2011–2017 Lexus CT 200h (1.8L Hybrid)',
 oemBrand: 'Lexus (OEM)', oemPart: '17801-37021',
 rows: [
 { brand: 'Lexus (OEM)', part: '17801-37021', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: '17801-37021', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'DENSO', part: '143-3021 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FLexus%2FCT200h%2FDenso%2FAir_Filter%2F2015%2FBase%2F4_Cyl_1-dot-8L%2FNP1433021.html' }, { brand: 'Lexus (OEM)', part: '17801-37021', price: '—', where: 'eBay', nolisting: true },
 { brand: 'FRAM', part: 'CA10741', price: '—', where: 'eBay', nolisting: true },
 { brand: 'WIX', part: '49320', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: 'The same element as the Gen3 Prius / Prius v, verified for the CT 200h by name. No verified listing yet — grey rows.'
+companion: 'The same element as the Gen3 Prius / Prius v, verified for the CT 200h by name. Stocked 2026-12-20: DENSO 143-3021 Guaranteed to Fit the 2015 CT200h 1.8L on CarParts.'
 },
 {
 partId: 'engine-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius Plug-In', motor: 'Plug-In Hybrid', y0: 2012, y1: 2015,

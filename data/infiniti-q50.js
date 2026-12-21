@@ -369,9 +369,9 @@ title: 'Engine Air Filter — 2016–2022 Infiniti Q50 3.0L VR30DDTT (JS A202J)'
 oemBrand: 'JS Filters', oemPart: 'A202J (maker cross-reference includes Nissan 16546-30P00)',
 rows: [
 { brand: 'JS Filters', part: 'A202J', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'JS Filters', part: 'A202J', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Mahle', part: 'LX 2565 (each - sold individually; check both air boxes, may need 2)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FInfiniti%2FQ50%2FMahle%2FAir_Filter%2F2019%2FLuxe%2F6_Cyl_3-dot-0L%2FMAHLX2565.html' }, { brand: 'JS Filters', part: 'A202J', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: 'JS Filters maker catalog: Q50 <b>01.16-05.17 and 05.17-01.25 US, 3000 VR30DDTT V37, A202J</b>; cross list includes Nissan 16546-30P00 (maker cross, not EPC-confirmed). EPC-mirror LH diagram proves 1 element LH, VR30/HI + VR30/LO. <b>Total quantity HELD</b> — RH/qty-2 line not obtained, so check both air boxes before ordering count. Not 2.0T/hybrid filters (16546-ED000/1MG0A traps). No verified specific listing yet — grey rows.'
+companion: 'JS Filters maker catalog: Q50 <b>01.16-05.17 and 05.17-01.25 US, 3000 VR30DDTT V37, A202J</b>; cross list includes Nissan 16546-30P00 (maker cross, not EPC-confirmed). EPC-mirror LH diagram proves 1 element LH, VR30/HI + VR30/LO. <b>Total quantity HELD</b> — RH/qty-2 line not obtained, so check both air boxes before ordering count. Not 2.0T/hybrid filters (16546-ED000/1MG0A traps). Stocked 2026-12-20: Mahle LX 2565 (page states it replaces OE 16546-30P00) Guaranteed to Fit the 2019 Q50 3.0L on CarParts, sold individually — check both air boxes before ordering count.'
 },
 {
 partId: 'drive-belt', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2017,

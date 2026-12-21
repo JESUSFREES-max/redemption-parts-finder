@@ -341,9 +341,9 @@ title: 'Radiator — 2011-2020 Dodge Grand Caravan 3.6L (Spectra Premium CU13063
 oemBrand: 'Spectra Premium', oemPart: 'CU13063 — aluminum core 24.0625 x 20.6875 x 1.25 in, cross-flow, plastic tanks, no internal coolers',
 rows: [
 { brand: 'Spectra Premium', part: 'CU13063', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Spectra Premium', part: 'CU13063', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'DENSO', part: '221-9099 (each - interchange includes Spectra CU13063)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FDodge%2FGrand_Caravan%2FDenso%2FRadiator%2F2013%2FSE%2F6_Cyl_3-dot-6L%2FNP2219099.html' }, { brand: 'Spectra Premium', part: 'CU13063', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: 'Manufacturer-verified: Spectra Premium own e-catalog lists <b>CU13063</b> for Grand Caravan 3.6L ERB VIN G continuously 2011-2020 (SXT all years plus SE/SE Plus applications read; confirm trim in catalog if yours is unusual). <b>Aluminum 1-row cross-flow core, plastic tanks, 1.5625 in inlet top-left / outlet bottom-right, NO internal engine/transmission oil cooler, no frame</b>. <b>Trap:</b> marketplace pages conflate CU13062/CU13063; Mopar number not primary-verified, none printed. New cap/hoses/coolant by year (HOAT 2011-12 vs OAT 2013+ in catalog). No verified specific listing yet — grey rows.'
+companion: 'Manufacturer-verified: Spectra Premium own e-catalog lists <b>CU13063</b> for Grand Caravan 3.6L ERB VIN G continuously 2011-2020 (SXT all years plus SE/SE Plus applications read; confirm trim in catalog if yours is unusual). <b>Aluminum 1-row cross-flow core, plastic tanks, 1.5625 in inlet top-left / outlet bottom-right, NO internal engine/transmission oil cooler, no frame</b>. <b>Trap:</b> marketplace pages conflate CU13062/CU13063; Mopar number not primary-verified, none printed. New cap/hoses/coolant by year (HOAT 2011-12 vs OAT 2013+ in catalog). Stocked 2026-12-20: DENSO 221-9099 (interchange list includes CU13063) Guaranteed to Fit the 2013 Grand Caravan 3.6L on CarParts.'
 },
 {
 partId: 'front-brake-rotors', make: 'Dodge', model: 'Grand Caravan', y0: 2015, y1: 2015,
