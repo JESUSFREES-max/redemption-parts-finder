@@ -1,0 +1,44 @@
+[
+ {
+  "brand_base": "NGK",
+  "mpn": "94956",
+  "part_key": "NGK|94956",
+  "route": "bare-repeat",
+  "query_override": "NGK 94956 SILZKGR8B8S"
+ },
+ {
+  "brand_base": "NGK",
+  "mpn": "94956",
+  "part_key": "NGK|94956",
+  "route": "stock-number",
+  "query_override": "NGK SILZKGR8B8S Laser Iridium spark plug"
+ },
+ {
+  "brand_base": "NGK",
+  "mpn": "94956",
+  "part_key": "NGK|94956",
+  "route": "application",
+  "query_override": "NGK SILZKGR8B8S BMW spark plug"
+ },
+ {
+  "brand_base": "NGK",
+  "mpn": "4469",
+  "part_key": "NGK|4469",
+  "route": "bare-repeat",
+  "query_override": "NGK 4469 LFR5AIX-11"
+ },
+ {
+  "brand_base": "NGK",
+  "mpn": "4469",
+  "part_key": "NGK|4469",
+  "route": "stock+description",
+  "query_override": "NGK LFR5AIX-11 Iridium IX spark plug"
+ },
+ {
+  "brand_base": "NGK",
+  "mpn": "4469",
+  "part_key": "NGK|4469",
+  "route": "application",
+  "query_override": "NGK LFR5AIX-11 spark plug Toyota Nissan"
+ }
+]
