@@ -2443,7 +2443,7 @@ title: 'Upper Radiator Hose (Radiator Hose No.1) — 2010–2015 Toyota Prius (1
 oemBrand: 'Toyota (OEM)', oemPart: '16571-37140',
 rows: [
 { brand: 'Toyota (OEM)', part: '16571-37140', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Gates', part: '23766 (each - front upper)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FGates%2FRadiator_Hose%2F2012%2FGAT23766.html' }, { brand: 'Toyota (OEM)', part: '16571-37140', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Dayco', part: '72527 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FDayco%2FRadiator_Hose%2F2012%2FDY72527.html' }, { brand: 'Gates', part: '23766 (each - front upper)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FGates%2FRadiator_Hose%2F2012%2FGAT23766.html' }, { brand: 'Toyota (OEM)', part: '16571-37140', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Toyota names hoses by number, not upper/lower: this is <b>Hose, Radiator No.1, 16571-37140</b>, quantity <b>1</b>, read on the PartSouq ZVW30 Radiator & Water Outlet diagram. Follow the hose routing on the car before ordering — No.1 and No.2 take different paths, and sellers who label them upper/lower do not all agree. Clips are <b>96136-43901</b> and <b>96136-44301</b>. Source: PartSouq diagram 1603.',
 },
