@@ -1,0 +1,168 @@
+[
+ {
+  "old_url": "https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-123+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+  "occurrences": 2,
+  "brand": "ACDelco",
+  "brand_base": "ACDelco",
+  "part": "41-123",
+  "mpn": "41-123",
+  "noun": "spark plug",
+  "entries": [
+   "2016-2022 Chevrolet Malibu \u2014 Cabin Air Filter",
+   "2013-2022 Buick Encore \u2014 Cabin Air Filter"
+  ],
+  "query_override": "ACDelco 41-123 iridium spark plug"
+ },
+ {
+  "old_url": "https://www.ebay.com/sch/i.html?_nkw=DENSO+SXU22HCR11S+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+  "occurrences": 2,
+  "brand": "DENSO",
+  "brand_base": "DENSO",
+  "part": "SXU22HCR11S",
+  "mpn": "SXU22HCR11S",
+  "noun": "spark plug",
+  "entries": [
+   "2017-2020 Hyundai Elantra \u2014 Spark Plugs",
+   "2019-2024 Kia Forte \u2014 Spark Plugs"
+  ],
+  "query_override": "SXU22HCR11S 3461 spark plug"
+ },
+ {
+  "old_url": "https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11811+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+  "occurrences": 2,
+  "brand": "FRAM",
+  "brand_base": "FRAM",
+  "part": "CF11811",
+  "mpn": "CF11811",
+  "noun": "cabin air filter",
+  "entries": [
+   "2014-2018 Mazda Mazda3 \u2014 Cabin Air Filter",
+   "2014-2018 Mazda Mazda6 \u2014 Cabin Air Filter"
+  ],
+  "query_override": "FRAM CF11811 Fresh Breeze cabin"
+ },
+ {
+  "old_url": "https://www.ebay.com/sch/i.html?_nkw=Honda+17220-5J6-A10+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+  "occurrences": 2,
+  "brand": "Honda (OEM)",
+  "brand_base": "Honda",
+  "part": "17220-5J6-A10",
+  "mpn": "17220-5J6-A10",
+  "noun": "air filter",
+  "entries": [
+   "2017-2023 Honda Ridgeline \u2014 Engine Air Filter",
+   "2019-2025 Honda Passport \u2014 Engine Air Filter"
+  ],
+  "query_override": "Honda 17220-5J6-A10 genuine element air filter"
+ },
+ {
+  "old_url": "https://www.ebay.com/sch/i.html?_nkw=Mazda+KR9P-61-J6X+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+  "occurrences": 2,
+  "brand": "Mazda (OEM)",
+  "brand_base": "Mazda",
+  "part": "KR9P-61-J6X",
+  "mpn": "KR9P-61-J6X",
+  "noun": "cabin filter",
+  "entries": [
+   "2024-2025 Mazda CX-90 \u2014 Cabin Air Filter",
+   "2025-2025 Mazda CX-70 \u2014 Cabin Air Filter"
+  ],
+  "query_override": "Mazda KR9P-61-J6X cabin filter genuine"
+ },
+ {
+  "old_url": "https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+  "occurrences": 2,
+  "brand": "DENSO",
+  "brand_base": "DENSO",
+  "part": "IXEH22TT",
+  "mpn": "IXEH22TT",
+  "noun": "spark plug",
+  "entries": [
+   "2022-2025 Nissan Frontier \u2014 Spark Plugs",
+   "2022-2025 Nissan Pathfinder \u2014 Spark Plugs"
+  ],
+  "query_override": "DENSO IXEH22TT 4712 iridium"
+ },
+ {
+  "old_url": "https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12066+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+  "occurrences": 2,
+  "brand": "FRAM",
+  "brand_base": "FRAM",
+  "part": "CA12066",
+  "mpn": "CA12066",
+  "noun": "air filter",
+  "entries": [
+   "2017-2022 Jeep Compass \u2014 Engine Air Filter",
+   "2015-2021 Jeep Renegade \u2014 Engine Air Filter"
+  ],
+  "query_override": "FRAM CA12066 Extra Guard air filter"
+ },
+ {
+  "old_url": "https://www.ebay.com/sch/i.html?_nkw=Kia+98360-2S000+wiper+blade&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+  "occurrences": 1,
+  "brand": "Kia (OEM)",
+  "brand_base": "Kia",
+  "part": "98360-2S000 (passenger, 16 in)",
+  "mpn": "98360-2S000",
+  "noun": "wiper blade",
+  "entries": [
+   "2018-2020 Kia Sorento \u2014 Wiper Blades"
+  ],
+  "query_override": "Kia 98360-2S000 wiper blade"
+ },
+ {
+  "old_url": "https://www.ebay.com/sch/i.html?_nkw=WIX+WP2160+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+  "occurrences": 1,
+  "brand": "WIX",
+  "brand_base": "WIX",
+  "part": "WP2160",
+  "mpn": "WP2160",
+  "noun": "cabin air filter",
+  "entries": [
+   "2018-2020 Kia Sorento \u2014 Cabin Air Filter"
+  ],
+  "query_override": "WIX WP2160 cabin air filter"
+ },
+ {
+  "old_url": "https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+12707246+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+  "occurrences": 2,
+  "brand": "GM (OEM)",
+  "brand_base": "GM",
+  "part": "12707246",
+  "mpn": "12707246",
+  "noun": "oil filter",
+  "entries": [
+   "2023-2024 Chevrolet Express \u2014 Oil Filter",
+   "2023-2024 GMC Savana \u2014 Oil Filter"
+  ],
+  "query_override": "GM 12707246 oil filter PF63F"
+ },
+ {
+  "old_url": "https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+  "occurrences": 2,
+  "brand": "GM (OEM)",
+  "brand_base": "GM",
+  "part": "84065602",
+  "mpn": "84065602",
+  "noun": "air filter",
+  "entries": [
+   "2023-2024 Chevrolet Express \u2014 Oil Filter",
+   "2023-2024 GMC Savana \u2014 Oil Filter"
+  ],
+  "query_override": "GM 84065602 air filter element"
+ },
+ {
+  "old_url": "https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+  "occurrences": 2,
+  "brand": "GM (OEM)",
+  "brand_base": "GM",
+  "part": "84000015",
+  "mpn": "84000015",
+  "noun": "air filter",
+  "entries": [
+   "2023-2024 Chevrolet Express \u2014 Oil Filter",
+   "2023-2024 GMC Savana \u2014 Oil Filter"
+  ],
+  "query_override": "GM 84000015 air filter element"
+ }
+]

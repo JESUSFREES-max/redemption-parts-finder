@@ -104,11 +104,11 @@ async function main() {
     console.error("Missing EBAY_CLIENT_ID / EBAY_CERT_ID env vars.");
     process.exit(2);
   }
-  const input = JSON.parse(readFileSync(join(HERE, "hunt-input.json"), "utf8"));
+  const input = JSON.parse(readFileSync(join(HERE, process.env.HUNT_INPUT || "hunt-input.json"), "utf8"));
   const token = await getAppToken();
   const results = [];
   for (const part of input) {
-    const q = `${part.brand_base} ${part.mpn}`;
+    const q = part.query_override || `${part.brand_base} ${part.mpn}`;
     const rec = { ...part, query: q, search_total: null, candidates: [], error: null };
     try {
       const resp = await search(token, q);
@@ -162,7 +162,7 @@ async function main() {
     await sleep(GAP_MS);
   }
   const out = { generatedAt: new Date().toISOString(), source: "ebay-browse-api", campaignId: CAMPAIGN_ID, results };
-  writeFileSync(join(HERE, "hunt-output.json"), JSON.stringify(out, null, 1) + "\n");
+  writeFileSync(join(HERE, process.env.HUNT_OUTPUT || "hunt-output.json"), JSON.stringify(out, null, 1) + "\n");
   console.log(`Wrote hunt-output.json (${results.length} parts)`);
 }
 

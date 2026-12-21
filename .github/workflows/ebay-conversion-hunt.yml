@@ -9,7 +9,16 @@
 name: ebay-conversion-hunt
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      hunt_input:
+        description: "Input JSON filename under conversion-hunt/"
+        required: false
+        default: "hunt-input.json"
+      hunt_output:
+        description: "Output JSON filename under conversion-hunt/"
+        required: false
+        default: "hunt-output.json"
 
 permissions:
   contents: write
@@ -24,6 +33,8 @@ jobs:
           node-version: "20"
       - name: Hunt conversion candidates via Browse API
         env:
+          HUNT_INPUT: ${{ inputs.hunt_input }}
+          HUNT_OUTPUT: ${{ inputs.hunt_output }}
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_DEV_ID: ${{ secrets.EBAY_DEV_ID }}
           EBAY_CERT_ID: ${{ secrets.EBAY_CERT_ID }}
@@ -33,6 +44,6 @@ jobs:
         run: |
           git config user.name "redemption-pricing-bot"
           git config user.email "pricing@redemption.invalid"
-          git add conversion-hunt/hunt-output.json
+          git add conversion-hunt/${{ inputs.hunt_output }}
           git commit -m "eBay conversion hunt output $(date -u +%FT%TZ)" || echo "no changes"
           git push
