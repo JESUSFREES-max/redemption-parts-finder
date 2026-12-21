@@ -712,8 +712,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sway bar links ARE fitted; their numbers by position were not verified in this build - a link is condemned on proven play or boot failure traced to the knock or looseness first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Sway Bar Link - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar (stabilizer) links ARE fitted front and rear (forms differ by end of car); their numbers were not verified in this build - a link is condemned on proven play or torn-boot evidence, by position. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25880,26133,26392,26512,26777,27021,27238,27447,27654,27867,28095,28297,28497,28689,28890,29087]);
+], [25880,26133,26392,26512,26777,27021,27238,27447,27654,27867,28095,28297,28497,28689,28890,29087,29614]);
 RPF_REGISTER("g|1967", [
 {
 partId: 'ac-compressor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

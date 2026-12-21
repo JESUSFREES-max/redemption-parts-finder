@@ -1196,7 +1196,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant pipe(s) ARE fitted; their forms/numbers were not verified in this build - a pipe is matched by its shape/routing on the car and ordered by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239,28464,28667,28864,29067,29278]);
-RPF_REGISTER("g|2136", [
+RPF_REGISTER("g|2137", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1266,5 +1266,15 @@ rows: [
 { brand: 'Toyota', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front brake pads ARE fitted; their number was not verified in this build - pads are replaced on measured thickness, and rotors, hardware and fluid are counted with the job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Front Brake Pads - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted (forms differ by trim and brake package within the generation); their numbers were not verified in this build - pads are condemned on measured thickness and proven noise/pulsation evidence, renewed by axle set with hardware, and the pad shape on the actual car is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26760,27045,27262,27471,27694,27905,28075]);
+], [26760,27045,27262,27471,27694,27905,28075,29597]);

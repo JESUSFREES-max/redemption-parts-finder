@@ -1050,9 +1050,19 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sway bar bushings ARE fitted front and rear (bar diameters differ by suspension version); their numbers were not verified in this build - bushings are matched by bar diameter measured on the car, never by model name alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Sway Bar Bushing - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar (stabilizer) bushings ARE fitted front and rear (bar diameters differ); their numbers were not verified in this build - bushings are matched by measured bar diameter on the actual car, never by model name alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25881,26134,26393,26587,26778,27022,27239,27448,27655,27868,28096,28298,28498,28690,28891,29088,29299,29450]);
-RPF_REGISTER("g|2094", [
+], [25881,26134,26393,26587,26778,27022,27239,27448,27655,27868,28096,28298,28498,28690,28891,29088,29299,29450,29615]);
+RPF_REGISTER("g|2095", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Fluid - 2016 Honda CR-V 2.4L K24W9 (HELD)',

@@ -696,8 +696,18 @@ rows: [
 { brand: 'Hyundai', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number, diameter and thickness were not verified in this build - rotors are measured and ordered by VIN, per axle pair. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Brake Rotors - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake rotors ARE fitted (with the electric parking brake acting on the rear calipers); their numbers were not verified in this build - a rotor is condemned on measured thickness/runout evidence and renewed in pairs. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25848,26113,26322,26503,26764,27049,27266,27475,27697,27909,28805,28877,29288]);
+], [25848,26113,26322,26503,26764,27049,27266,27475,27697,27909,28805,28877,29288,29601]);
 RPF_REGISTER("g|1955", [
 {
 partId: 'heater-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

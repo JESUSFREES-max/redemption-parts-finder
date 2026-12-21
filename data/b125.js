@@ -942,9 +942,19 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a lower radiator hose IS fitted (the coolant temperature sensor lives in this hose path on this engine - see the coolant-temperature-sensor entry); its number was not verified in this build - match by shape and connector form on removal. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Lower Radiator Hose - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted (molded form differs by engine); its number was not verified in this build - hoses are matched by shape on removal and renewed on proven cracking, swelling or collapse evidence. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25870,26063,26315,26500,26733,26962,27179,27396,27613,27827,28039,28231,28456,28659,28858,29059,29436]);
-RPF_REGISTER("g|2127", [
+], [25870,26063,26315,26500,26733,26962,27179,27396,27613,27827,28039,28231,28456,28659,28858,29059,29436,29590]);
+RPF_REGISTER("g|2128", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Fan Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -779,8 +779,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upper radiator hose IS fitted (quick-connect form at the radiator); its number was not verified in this build - hoses are matched by shape and connector form on removal, and the O-ring in a disturbed quick-connect is renewed (see the radiator-hose-seal entry already in the catalog). Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Upper Radiator Hose - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted (molded form differs by engine); its number was not verified in this build - hoses are matched by shape on removal and renewed on proven cracking, swelling or collapse evidence. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25869,26062,26314,26499,26731,26960,27177,27394,27611,27825,28034,28229,28454,28657,28856,29057,29434]);
+], [25869,26062,26314,26499,26731,26960,27177,27394,27611,27825,28034,28229,28454,28657,28856,29057,29434,29588]);
 RPF_REGISTER("g|1973", [
 {
 partId: 'shift-cable', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -963,7 +973,7 @@ rows: [
 companion: '<b>Held honestly:</b> a shift cable applies to the manual version; the automatic versions use an electronic/mechanical selector arrangement whose form was not verified in this build - no form or number is printed; confirm the transmission type and selector form on the actual car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487,28725,28938,29127,29263,29426]);
-RPF_REGISTER("g|2070", [
+RPF_REGISTER("g|2071", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -983,5 +993,15 @@ rows: [
 { brand: 'Honda', part: 'Electrical Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> electrical connectors ARE fitted all over this car, but there is no single Honda part called an \'electrical connector\' for it - in Honda terminology each connector is part of a named WIRE HARNESS (engine wire harness, floor wire harness, and so on), and a connector is serviced with its harness, not as one universal part. American Honda Service Bulletin 16-011 is the standing example on this very car: corrosion between the engine wire harness and the CKP sensor connector is corrected by replacing the engine wire harness and the sensor together. Which connector, on which harness, must be identified before anything is ordered. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Electrical Connector - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Electrical Connector - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Electrical Connector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Electrical Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> repair connectors and pigtails ARE service items across this car; no universal number exists or was verified in this build - a connector is matched by terminal count, keying and wire gauge from the removed connector, and splices are sealed against moisture. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26149,26401]);
+], [26149,26401,29630]);

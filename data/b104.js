@@ -901,7 +901,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant flange/outlet arrangement IS fitted; its form and number were not verified in this build - a leak there is proven by cleaning, pressure test and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25996,26108,26377,26569,26739,26968,27185,27402,27619,27833,28045,28237,28462,28665,28862,29065,29276]);
-RPF_REGISTER("g|2141", [
+RPF_REGISTER("g|2142", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',

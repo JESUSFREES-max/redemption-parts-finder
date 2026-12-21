@@ -2065,5 +2065,515 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Inverter Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> HYBRID ONLY: an electric inverter water pump IS fitted on Hybrid models only - gas models have no inverter cooling circuit. Its number was not verified in this build - a pump is condemned on proven power/ground and flow testing, and the inverter loop is bled separately after service. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Thermostat - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted (the 2.5L uses an electronically controlled thermostat arrangement in detail, the V6 a conventional wax thermostat); its number and opening temperature were not verified in this build - never guess a temperature rating, and a thermostat is condemned on proven temperature-control evidence, not on a temperature code alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Upper Radiator Hose - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted (molded form differs by engine); its number was not verified in this build - hoses are matched by shape on removal and renewed on proven cracking, swelling or collapse evidence. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Radiator Hoses (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Radiator Hoses (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Radiator Hoses (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Radiator Hoses (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: radiator hoses are covered individually in the upper-radiator-hose and lower-radiator-hose entries - order from those entries; this general view exists so the set is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Lower Radiator Hose - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted (molded form differs by engine); its number was not verified in this build - hoses are matched by shape on removal and renewed on proven cracking, swelling or collapse evidence. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Cooling Fan - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electric cooling fan(s) with shroud ARE fitted (form differs by engine and Hybrid layout); their numbers were not verified in this build - a fan is condemned on proven power/ground and motor testing, never on an overheat complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Inverter Coolant Hoses - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Inverter Coolant Hoses - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> HYBRID ONLY: inverter coolant hoses ARE fitted on Hybrid models only - gas models have no inverter cooling circuit. Their numbers were not verified in this build - hoses are matched by shape on removal and the inverter loop is bled separately after service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-core-support', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Radiator Core Support - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted; its number was not verified in this build - a support is renewed on proven collision or corrosion damage, and panel form differs by model year within the generation, so the removed panel is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Radiator Cap - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a pressure cap IS fitted on the coolant reservoir (this generation pressurizes at the reservoir, not on the radiator neck); its number and pressure rating were not verified in this build - never guess a pressure rating, and a cap is condemned on proven pressure-hold testing. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Coolant Reservoir - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir (surge tank) IS fitted - and a separate inverter reservoir on Hybrid models; their numbers were not verified in this build - a reservoir is renewed on proven cracking or cap-seal evidence, and engine vs inverter tanks are not interchangeable. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Coolant Flange / Outlet - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coolant Flange / Outlet - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Coolant Flange / Outlet - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Coolant Flange / Outlet - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant outlet / water inlet housings ARE fitted (forms differ sharply by engine - plastic housings on some forms); their numbers were not verified in this build - metal-over-plastic applies where a verified metal version exists, and a housing is renewed on proven leak evidence at its joint. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Front Brake Pads - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted (forms differ by trim and brake package within the generation); their numbers were not verified in this build - pads are condemned on measured thickness and proven noise/pulsation evidence, renewed by axle set with hardware, and the pad shape on the actual car is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Brake Pads - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake pads ARE fitted (rear discs with electric parking brake); their numbers were not verified in this build - pads are condemned on measured thickness, renewed by axle set, and the electric parking brake must be put in service mode before the pistons are retracted. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Brake Shoes - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Brake Shoes - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Brake Shoes - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this Camry generation stops at the rear with DISC brakes and an electric parking brake - there are no rear brake shoes and no drum to buy. Rear pads are covered in the rear-brake-pads entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Front Brake Rotors - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Brake Rotors - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake rotors ARE fitted (diameter differs by trim/brake package); their numbers were not verified in this build - a rotor is condemned on measured thickness/runout evidence, renewed in pairs, and diameter is measured on the actual car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Brake Rotors - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake rotors ARE fitted (with the electric parking brake acting on the rear calipers); their numbers were not verified in this build - a rotor is condemned on measured thickness/runout evidence and renewed in pairs. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Brake Caliper - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted at all four corners (front/rear and left/right forms differ, and rear calipers carry the parking brake motors); their numbers were not verified in this build - a caliper is condemned on proven leak, seizure or motor evidence, by corner. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Brake Hose - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted at each corner (forms differ by corner); their numbers were not verified in this build - a hose is renewed on proven cracking, swelling or leak evidence, by corner, and the system is bled after service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Brake Master Cylinder - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted (Hybrid models use a brake booster / actuator arrangement that differs in detail); its number was not verified in this build - a master cylinder is condemned on proven pressure and pedal evidence after the rest of the hydraulic system is proven sealed. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Brake Booster - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake booster IS fitted (vacuum form on gas models, an electronically controlled booster/actuator arrangement on Hybrid models); its number was not verified in this build - a booster is condemned on proven assist testing, and the form on the actual car is the referee. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'ABS Wheel Speed Sensor - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at each corner (forms differ by corner); their numbers were not verified in this build - a sensor is condemned on proven signal and wiring testing, not on an ABS code alone, by corner. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Electric Parking Brake Actuator - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electric parking brake actuators ARE fitted on both rear calipers; their numbers were not verified in this build - an actuator is condemned on proven power/ground and actuation testing, by side, and the system is put in service mode before pad work. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Shock Absorber (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Shock Absorber (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Shock Absorber (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Shock Absorber (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: this car uses front struts and rear shock absorbers - the rear units are covered in the rear-shock-absorber entry and the front units in the strut entries; order from those entries. This general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Strut Assembly (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Strut Assembly (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Strut Assembly (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Strut Assembly (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: front strut assemblies are covered in the front-suspension-strut entry - order from that entry; this general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Control Arm (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Control Arm (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Control Arm (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Control Arm (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front lower control arms are covered in the front-control-arm entry - order from that entry; rear links differ in form and are matched on removal. This general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Ball Joint - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ball joints ARE fitted (the front lower ball joints are serviceable separately from the arms on this generation in detail that differs by year); their numbers were not verified in this build - a joint is condemned on proven play measurement, by side. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Tie Rod End (Outer) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tie Rod End (Outer) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tie Rod End (Outer) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tie Rod End (Outer) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted (left/right forms may differ); their numbers were not verified in this build - an end is condemned on proven play evidence, by side, and an alignment follows replacement. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Tie Rod End (Inner) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tie Rod End (Inner) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tie Rod End (Inner) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tie Rod End (Inner) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inner tie rod ends ARE fitted at the steering rack; their numbers were not verified in this build - an inner end is condemned on proven play evidence with the boot removed, by side, and an alignment follows replacement. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Sway Bar Link - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar (stabilizer) links ARE fitted front and rear (forms differ by end of car); their numbers were not verified in this build - a link is condemned on proven play or torn-boot evidence, by position. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Sway Bar Bushing - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar (stabilizer) bushings ARE fitted front and rear (bar diameters differ); their numbers were not verified in this build - bushings are matched by measured bar diameter on the actual car, never by model name alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Wheel Hub Assembly - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Wheel Hub Assembly - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Wheel Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Wheel Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel hub/bearing assemblies ARE fitted at each corner (front and rear forms differ); their numbers were not verified in this build - a hub is condemned on proven play and noise evidence under load, by corner. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Strut Mount - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Strut Mount - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Strut Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Strut Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut mounts with bearings ARE fitted; their numbers were not verified in this build - a mount is condemned on proven bearing roughness or cracking evidence, and mounts are normally renewed with the struts. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Front Control Arm - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front lower control arms ARE fitted (left/right forms differ, with pressed bushings and the ball joint arrangement differing in detail by year); their numbers were not verified in this build - an arm is condemned on proven bushing or ball-joint evidence, by side, and an alignment follows replacement. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Front Suspension Strut - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front MacPherson struts ARE fitted (left/right forms may differ, and forms differ by trim/suspension tune); their numbers were not verified in this build - a strut is condemned on proven leak, damping or damage evidence, renewed in pairs where condition matches. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Shock Absorber - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted (the rear suspension is a multi-link design with separate shocks and springs); their numbers were not verified in this build - a shock is condemned on proven leak or damping evidence, renewed in pairs where condition matches. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Shock Mount - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock mounts ARE fitted at the top of each rear shock; their numbers were not verified in this build - a mount is condemned on proven cracking or separation evidence and is normally renewed with the shock. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Power Steering Pump - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Power Steering Pump - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Power Steering Pump - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Power Steering Pump - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this Camry generation uses ELECTRIC power steering - there is no hydraulic power steering pump, no belt-driven pump and no power steering fluid to buy. Steering assist faults are diagnosed at the electric rack and its power/ground feeds. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'steering-rack', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Steering Rack (Electric) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Steering Rack (Electric) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Steering Rack (Electric) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Steering Rack (Electric) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric power steering rack IS fitted; its number was not verified in this build - a rack is condemned on proven mechanical play or assist evidence after power, ground and steering-angle calibration are proven, and an alignment follows replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Alternator - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator IS fitted on gas models (Hybrid models have no alternator - the hybrid system charges the 12V battery through a DC-DC converter); its number was not verified in this build - an alternator is condemned on proven charging-output and diode testing, never on a battery light alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Starter - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Starter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Starter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Starter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a starter motor IS fitted on gas models (Hybrid models are started by the hybrid motor-generator through the transaxle - there is no conventional starter to buy on a Hybrid); its number was not verified in this build - a starter is condemned on proven power/ground and draw testing. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Battery Cable Set - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Battery Cable Set - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Battery Cable Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Battery Cable Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> 12V battery cables ARE fitted (positive and negative forms differ, and Hybrid 12V battery location differs by model); their numbers were not verified in this build - cables are condemned on proven voltage-drop testing, and corroded ends are not hidden by cleaning alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Ignition Switch - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> these models use a push-button start switch with a smart key system rather than a keyed ignition switch on most trims; the switch/system number was not verified in this build - a no-start complaint is diagnosed at the smart key, brake switch and power feeds before any switch is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Door Lock Actuator - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door lock actuators ARE fitted in each door (forms differ by door); their numbers were not verified in this build - an actuator is condemned on proven power/ground testing at the latch, by door. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Fuses & Relays - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted in engine-bay and cabin fuse blocks; no assortment number was verified in this build - a fuse or relay is matched by rating and form from the fuse-block lid chart on the actual car, and a repeatedly blown fuse means the circuit fault is found, never a bigger fuse fitted. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Electrical Connector - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Electrical Connector - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Electrical Connector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Electrical Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> repair connectors and pigtails ARE service items across this car; no universal number exists or was verified in this build - a connector is matched by terminal count, keying and wire gauge from the removed connector, and splices are sealed against moisture. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Ground Strap - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine and body ground straps ARE fitted; their numbers were not verified in this build - a strap is condemned on proven voltage-drop testing under load, and its mounting faces are cleaned to bright metal on refitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Ignition Coils - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted, one per cylinder (count and form differ by engine - 4 on the 2.5L, 6 on the V6); their numbers were not verified in this build - a coil is condemned on proven swap/signal testing, never on a misfire code alone, and coils are counted per cylinder before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Spark Plug Wires - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Spark Plug Wires - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Spark Plug Wires - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Spark Plug Wires - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this Camry generation uses coil-on-plug ignition - each plug has its own coil sitting directly on it, so there are no spark plug wires / leads to buy. Coils are covered in the ignition-coils entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Distributor Cap & Rotor - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this Camry generation has no distributor - ignition is coil-on-plug, electronically timed, so there is no cap or rotor to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Ignition Control Module - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ignition Control Module - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ignition Control Module - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ignition Control Module - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate ignition control module on this Camry generation - the coil drivers are integrated (in the coils / engine computer arrangement), so there is no standalone module to buy. A proven driver fault is diagnosed at the coil and the engine computer, in that order. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oil Drain Plug Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug gasket (crush washer) IS fitted and is renewed at every oil change; its number was not verified in this build - the washer is matched by plug diameter on removal, never reused once crushed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oil Drain Plug Gasket (Filters view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Drain Plug Gasket (Filters view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Drain Plug Gasket (Filters view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Drain Plug Gasket (Filters view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: this is the same washer covered in the drain-plug-gasket entry - order from that entry; this view exists so the washer is findable from the Filters & Fluids category as well. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [1,2,18,19,55,56,57,58,128,129,130,1840,2319,2320,2321,2322,2323,2324,2325,2326,2327,2328,4610,4611,4612,4613,4614,4615,4616,4617,4618,4619,4620,4621,4622,4623,4624,7650,7651,7652,7653,7654,7655,7656,7657,7658,7659,7660,7661,7662,7663,7664,7665,7666,7667,7668,7669,8228,8229,8230,8231,8232,8233,8234,8235,8236,8237,8238,8239,8240,8241,8242,8243,8244,8245,8246,8247,12160,12161,12162,12163,12164,12165,12166,12167,12168,12169,12170,12171,12172,12173,12174,12175,12176,12177,12178,12179,12180,12181,12182,12183,12184,12185,12186,12187,12188,12189,14058,14059,14060,14061,14062,14063,14064,14065,14066,14067,14068,14069,14070,14071,14072,14073,14074,14075,14076,14077,14078,14079,14080,14081,14082,14083,14084,14085,14086,14087,14088,14089,14090,14091,25171,25206,25207,25208,25209,25210,25236,25237,25238,25239,25240,29539,29540,29541,29542,29543,29544,29545,29546,29547,29548,29549,29550,29551,29552,29553,29554,29555,29556,29557,29558,29559,29560,29561,29562,29563,29564,29565,29566,29567,29568,29569,29570,29571,29572,29573,29574,29575,29576,29577,29578,29579,29580,29581,29582,29583,29584,29585,29586]);
+], [1,2,18,19,55,56,57,58,128,129,130,1840,2319,2320,2321,2322,2323,2324,2325,2326,2327,2328,4610,4611,4612,4613,4614,4615,4616,4617,4618,4619,4620,4621,4622,4623,4624,7650,7651,7652,7653,7654,7655,7656,7657,7658,7659,7660,7661,7662,7663,7664,7665,7666,7667,7668,7669,8228,8229,8230,8231,8232,8233,8234,8235,8236,8237,8238,8239,8240,8241,8242,8243,8244,8245,8246,8247,12160,12161,12162,12163,12164,12165,12166,12167,12168,12169,12170,12171,12172,12173,12174,12175,12176,12177,12178,12179,12180,12181,12182,12183,12184,12185,12186,12187,12188,12189,14058,14059,14060,14061,14062,14063,14064,14065,14066,14067,14068,14069,14070,14071,14072,14073,14074,14075,14076,14077,14078,14079,14080,14081,14082,14083,14084,14085,14086,14087,14088,14089,14090,14091,25171,25206,25207,25208,25209,25210,25236,25237,25238,25239,25240,29539,29540,29541,29542,29543,29544,29545,29546,29547,29548,29549,29550,29551,29552,29553,29554,29555,29556,29557,29558,29559,29560,29561,29562,29563,29564,29565,29566,29567,29568,29569,29570,29571,29572,29573,29574,29575,29576,29577,29578,29579,29580,29581,29582,29583,29584,29585,29586,29587,29588,29589,29590,29591,29592,29593,29594,29595,29596,29597,29598,29599,29600,29601,29602,29603,29604,29605,29606,29607,29608,29609,29610,29611,29612,29613,29614,29615,29616,29617,29618,29619,29620,29621,29622,29623,29624,29625,29626,29627,29628,29629,29630,29631,29632,29633,29634,29635,29636,29637]);

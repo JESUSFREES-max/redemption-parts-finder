@@ -1154,9 +1154,19 @@ rows: [
 { brand: 'Hyundai', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the coolant pressure cap arrangement (radiator vs reservoir cap and its pressure rating) was not verified in this build, so no cap or rating is printed - never substitute a generic cap; match the rating on the removed cap and order by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Radiator Cap - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a pressure cap IS fitted on the coolant reservoir (this generation pressurizes at the reservoir, not on the radiator neck); its number and pressure rating were not verified in this build - never guess a pressure rating, and a cap is condemned on proven pressure-hold testing. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26065,26312,26496,26737,26966,27183,27400,27617,27831,28043,28235,28460,28663,28860,29063,29274]);
-RPF_REGISTER("g|2107", [
+], [26065,26312,26496,26737,26966,27183,27400,27617,27831,28043,28235,28460,28663,28860,29063,29274,29594]);
+RPF_REGISTER("g|2108", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Control Arm - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1296,5 +1306,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the front suspension is a multi-link layout with upper and lower control arms covered in the control-arm entry - order by position (upper/lower, front/rear leg) from that entry after matching the arm on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Front Control Arm - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front lower control arms ARE fitted (left/right forms differ, with pressed bushings and the ball joint arrangement differing in detail by year); their numbers were not verified in this build - an arm is condemned on proven bushing or ball-joint evidence, by side, and an alignment follows replacement. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28894,29090,29451]);
+], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28894,29090,29451,29618]);

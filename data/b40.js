@@ -1016,8 +1016,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted; its number was not verified in this build - a booster is condemned on proven vacuum-hold and pedal-assist testing before it is ordered. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Brake Booster - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake booster IS fitted (vacuum form on gas models, an electronically controlled booster/actuator arrangement on Hybrid models); its number was not verified in this build - a booster is condemned on proven assist testing, and the form on the actual car is the referee. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25886,26117,26387,26507,26768,27053,27270,27479,27701,27913,28083,28288,28557,28680,28882,29078,29292,29445]);
+], [25886,26117,26387,26507,26768,27053,27270,27479,27701,27913,28083,28288,28557,28680,28882,29078,29292,29445,29605]);
 RPF_REGISTER("g|2013", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1142,7 +1152,29 @@ rows: [
 companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on this GDI engine; its number was not verified in this build - a pump fault is proven by rail-pressure testing against spec before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26007,26410,27257,27466,27689,27900,28516,28917,29325]);
-RPF_REGISTER("g|2075", [
+RPF_REGISTER("g|2069", [
+{
+partId: 'starter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Starter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Starter — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Starter — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Starter — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a 12V starter motor IS fitted — the MD service manual\'s Engine Electrical System general information gives full starter test procedures and results for this car (cranking-voltage normal/low diagnosis, with a poor result directing the technician to check wiring, battery cable connection and the starter), and the Owner\'s Manual fuse tables show its control side: an instrument-panel START fuse at 7.5A (feeding, without Smart Key, the ICM Relay Box burglar alarm relay, and with Smart Key the transaxle range switch / ECM and the E/R Fuse & Relay Box Start 1 Relay) and engine-compartment IG 1 / IG 2 circuits at 40A each feeding the Start 1 Relay. But no source read in this build prints a part number for the starter, and automatic- vs manual-transaxle starter differences were not primary-verified, so no number is printed rather than guessed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) — Electric Power Steering / MDPS, Ignition Switch, Battery and Fuses sections including both fuse-panel tables — the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and tightening torques, Electric Power Steering (EPS) Description and Operation, and Engine Electrical System general information — and Hyundai TSB 19-ST-001H on column-mounted MDPS, cited on the face of each entry where it applies) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Starter - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Starter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Starter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Starter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a starter motor IS fitted on gas models (Hybrid models are started by the hybrid motor-generator through the transaxle - there is no conventional starter to buy on a Hybrid); its number was not verified in this build - a starter is condemned on proven power/ground and draw testing. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26144,29625]);
+RPF_REGISTER("g|2076", [
 {
 partId: 'injector-seal-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector Seal Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

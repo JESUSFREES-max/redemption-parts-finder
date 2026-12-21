@@ -474,8 +474,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> door lock actuators ARE fitted in each door (integrated into the latch units); their numbers were not verified in this build - an actuator/latch is condemned on proven power/ground testing at that door, and side/door position must match. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Door Lock Actuator - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door lock actuators ARE fitted in each door (forms differ by door); their numbers were not verified in this build - an actuator is condemned on proven power/ground testing at the latch, by door. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109,28564,28703,28904,29100,29310,29459]);
+], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109,28564,28703,28904,29100,29310,29459,29628]);
 RPF_REGISTER("g|1991", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

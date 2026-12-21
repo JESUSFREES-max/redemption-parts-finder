@@ -855,7 +855,7 @@ rows: [
 companion: '<b>Held honestly:</b> DESIGN SPLIT caution: earlier B8 cars use a hydraulic rack with an engine-driven pump, while later B8.5 cars use an electromechanical rack with NO pump at all. Which form a given car takes is decided by its year and build - check the actual car before ordering anything for this part type. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25917,27662,27875,28103,28305,28697,28898,29455]);
-RPF_REGISTER("g|2093", [
+RPF_REGISTER("g|2094", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -937,7 +937,7 @@ rows: [
 companion: '<b>Held honestly:</b> the quattro propshaft on this car uses joints/flex couplings whose service form (separate joint vs whole-shaft) was not verified in this build - no form or number is printed; the shaft is proven for play/vibration by section before anything is ordered. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26426,26829,26983,27633,27846,28477,28928,29416]);
-RPF_REGISTER("g|2134", [
+RPF_REGISTER("g|2135", [
 {
 partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Light Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

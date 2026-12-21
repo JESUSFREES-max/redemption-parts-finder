@@ -1007,7 +1007,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo oil feed O-rings ARE fitted; their sizes were not verified in this build - each O-ring removed is sized before buying, and feed seals are renewed whenever a turbo line is opened. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25988,28441,28842]);
-RPF_REGISTER("g|2089", [
+RPF_REGISTER("g|2090", [
 {
 partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Inner Tie Rod - 2016 Honda CR-V 2.4L K24W9 (HELD)',

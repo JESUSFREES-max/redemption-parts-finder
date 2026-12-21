@@ -642,7 +642,7 @@ rows: [
 companion: '<b>Held honestly:</b> radiator hoses ARE fitted (upper and lower, verified as part types in batch 1374) and in Honda practice they seal on the radiator and engine outlet/inlet necks with clamps - no separate radiator hose seal for this car was read in a primary Honda source in this build, and a separate seal is not assumed to be a Honda part for this car. No seal number is printed rather than inventing one for a clamped hose joint. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26124,26384]);
-RPF_REGISTER("g|2125", [
+RPF_REGISTER("g|2126", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

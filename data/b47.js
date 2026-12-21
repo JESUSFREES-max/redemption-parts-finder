@@ -798,7 +798,7 @@ rows: [
 companion: '<b>Held honestly:</b> a torque converter IS fitted on the 8-speed automatic (quattro) version; the front-wheel-drive CVT and the manual have different drive arrangements - the converter number was not verified in this build; confirm the transmission type on the actual car first, and a converter is condemned only on proven transmission diagnosis. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28926,29414]);
-RPF_REGISTER("g|2073", [
+RPF_REGISTER("g|2074", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

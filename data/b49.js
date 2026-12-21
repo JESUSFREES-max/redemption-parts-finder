@@ -1076,9 +1076,19 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the rear damper is covered in the shock-absorber entry - order from that entry after matching the damper version (standard vs sport suspension) on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Shock Absorber - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted (the rear suspension is a multi-link design with separate shocks and springs); their numbers were not verified in this build - a shock is condemned on proven leak or damping evidence, renewed in pairs where condition matches. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25919,26139,26328,26592,26783,27027,27244,27453,27660,27873,28101,28303,28503,28695,28896,29092,29302,29453]);
-RPF_REGISTER("g|2092", [
+], [25919,26139,26328,26592,26783,27027,27244,27453,27660,27873,28101,28303,28503,28695,28896,29092,29302,29453,29620]);
+RPF_REGISTER("g|2093", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {
 partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

@@ -839,5 +839,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the thermostat on this engine lives INSIDE the water pump & thermostat module (see the water-pump entry already in the catalog, 06H121026ED family) - it is not serviced as a cheap standalone thermostat in the usual way; a separate thermostat number was not verified in this build, so none is printed - diagnose the module as a unit on proven temperature evidence. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Thermostat - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted (the 2.5L uses an electronically controlled thermostat arrangement in detail, the V6 a conventional wax thermostat); its number and opening temperature were not verified in this build - never guess a temperature rating, and a thermostat is condemned on proven temperature-control evidence, not on a temperature code alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20680,25852,26061,26293,26495,26730,26959,27176,27393,27610,27824,28033,28228,28453,28656,28855,29272,29433]);
+], [20680,25852,26061,26293,26495,26730,26959,27176,27393,27610,27824,28033,28228,28453,28656,28855,29272,29433,29587]);

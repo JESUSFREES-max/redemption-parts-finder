@@ -803,8 +803,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the multi-link front suspension uses ball joints, several of them integral to their control arms rather than serviced separately; their numbers/forms were not verified in this build - a joint is condemned on proven play measurement, and arm-vs-joint service form must match the position. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Ball Joint - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ball joints ARE fitted (the front lower ball joints are serviceable separately from the arms on this generation in detail that differs by year); their numbers were not verified in this build - a joint is condemned on proven play measurement, by side. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25878,26130,26390,26584,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28888,29084,29298,29448]);
+], [25878,26130,26390,26584,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28888,29084,29298,29448,29611]);
 RPF_REGISTER("g|1985", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -985,9 +995,19 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an ignition/start switch IS fitted (key-slot and push-button forms differ by equipment); its number was not verified in this build - a switch is condemned on proven power/ground/signal testing, and immobilizer-related faults are diagnosed before any switch is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Ignition Switch - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> these models use a push-button start switch with a smart key system rather than a keyed ignition switch on most trims; the switch/system number was not verified in this build - a no-start complaint is diagnosed at the smart key, brake switch and power feeds before any switch is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28903,29099,29309,29458]);
-RPF_REGISTER("g|2078", [
+], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28903,29099,29309,29458,29627]);
+RPF_REGISTER("g|2079", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Upstream (Air/Fuel) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

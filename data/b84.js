@@ -1242,9 +1242,19 @@ rows: [
 { brand: 'Hyundai', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a coolant reservoir IS fitted; its number was not verified in this build - a reservoir is ordered by VIN and matched to the car (engine and inverter reservoirs differ on a hybrid). Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Coolant Reservoir - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir (surge tank) IS fitted - and a separate inverter reservoir on Hybrid models; their numbers were not verified in this build - a reservoir is renewed on proven cracking or cap-seal evidence, and engine vs inverter tanks are not interchangeable. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25868,26066,26313,26497,26738,26967,27184,27401,27618,27832,28044,28236,28461,28664,28861,29064,29275]);
-RPF_REGISTER("g|2088", [
+], [25868,26066,26313,26497,26738,26967,27184,27401,27618,27832,28044,28236,28461,28664,28861,29064,29275,29595]);
+RPF_REGISTER("g|2089", [
 {
 partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Crankshaft Front Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',

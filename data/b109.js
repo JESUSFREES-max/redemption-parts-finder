@@ -1380,5 +1380,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the front damper is covered in the strut-assembly entry - order from that entry after matching the damper version (standard vs sport suspension) on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Front Suspension Strut - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front MacPherson struts ARE fitted (left/right forms may differ, and forms differ by trim/suspension tune); their numbers were not verified in this build - a strut is condemned on proven leak, damping or damage evidence, renewed in pairs where condition matches. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26138,26327,26591,26782,27026,27243,27452,27659,27872,28100,28302,28502,28694,28895,29091,29301,29452]);
+], [26138,26327,26591,26782,27026,27243,27452,27659,27872,28100,28302,28502,28694,28895,29091,29301,29452,29619]);

@@ -1060,7 +1060,7 @@ rows: [
 companion: '<b>Held honestly:</b> heater hose connectors/clips ARE fitted at the heater core and coolant flange connections (quick-connect forms that go brittle with age - the same leak family as this car\'s coolant job); their numbers/forms were not verified in this build - connectors are matched on removal and renewed whenever a disturbed one shows heat brittleness. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28470,28673,28870,29073,29284,29440]);
-RPF_REGISTER("g|2077", [
+RPF_REGISTER("g|2078", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

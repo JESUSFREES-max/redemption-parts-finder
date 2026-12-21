@@ -1081,9 +1081,19 @@ rows: [
 { brand: 'Hyundai', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake pads ARE fitted (rear disc brakes); their number/shape was not verified in this build - pads are ordered by VIN after measuring rotor and pad wear, per axle set. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Brake Pads - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake pads ARE fitted (rear discs with electric parking brake); their numbers were not verified in this build - pads are condemned on measured thickness, renewed by axle set, and the electric parking brake must be put in service mode before the pistons are retracted. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26068,26761,27046,27263,27472,27695,27906,28076,28876,29285]);
-RPF_REGISTER("g|2081", [
+], [26068,26761,27046,27263,27472,27695,27906,28076,28876,29285,29598]);
+RPF_REGISTER("g|2082", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Exhaust Pipe / Resonator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

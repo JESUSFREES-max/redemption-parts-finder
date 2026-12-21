@@ -741,7 +741,7 @@ rows: [
 companion: '<b>Held honestly:</b> a fuel pump module flange seal IS fitted; its number was not verified in this build - the seal is renewed whenever the module is removed and matched on removal before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26010,26168,26414,26602,26812,27044,27261,27470,27693,27904,28129,28330,28520,28766,28921,29140,29329]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2118", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -823,7 +823,7 @@ rows: [
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: rear-axle lubrication on this car is the quattro rear differential, covered in the rear-differential-fluid entries - order/spec once, from those entries. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26639,26835,26989,27639,27852,28482,28933,29421]);
-RPF_REGISTER("g|2144", [
+RPF_REGISTER("g|2145", [
 {
 partId: 'intercooler-coolant', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Coolant - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
