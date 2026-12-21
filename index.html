@@ -2655,7 +2655,15 @@ selectPart(id, btn);
 // expiry. Saves are hooked into syncVehicleLabel / renderResult /
 // renderPnResults, which every state-changing path passes through.
 var RPF_KEY = 'rpf-state-v1';
+var RPF_RESTORING = false;
 function saveRpfState() {
+// While a session restore is being applied, intermediate renders
+// (the vehicle reset inside setVehicle, above all) must not save:
+// they would overwrite the stored part with a blank selection
+// before the restore has finished putting the part back — one
+// interrupted restore would erase the visitor's place for good
+// (De, 2026-12-21).
+if (RPF_RESTORING) return;
 try {
 var st = {
 t: Date.now(),
@@ -2686,6 +2694,13 @@ function restoreRpfStateNow() {
 if (/[?&]norestore=1(?:&|$)/.test(location.search)) return;
 var st = loadRpfState();
 if (!st) return;
+// Apply the restore under the RPF_RESTORING flag so the renders it
+// triggers cannot overwrite the saved state mid-restore (see
+// saveRpfState). The flag clears when this synchronous pass ends;
+// the restored part's own render saves the full state again as
+// before.
+RPF_RESTORING = true;
+try {
 if (st.vehicle && st.vehicle.make && st.vehicle.model) {
 var mkVal = findMake(st.vehicle.make) || st.vehicle.make;
 if (st.vehicle.year) setSelectValue('selYear', st.vehicle.year);
@@ -2717,6 +2732,7 @@ searchPartNumber();
 if (st.qualifierPick !== null && st.qualifierPick !== undefined) { qualifierPick = st.qualifierPick; renderPnResults(false); }
 }
 } finally { EP.scrollIntoView = origSIV; }
+} finally { RPF_RESTORING = false; }
 }
 
 function restoreRpfState() {
@@ -2730,7 +2746,15 @@ if (st.mode === 'pn' && st.pn && normPn(st.pn).length >= 3) {
 (function (q) { steps.push(function (next) { rpfPreparePn(q, next); }); })(normPn(st.pn));
 }
 var i = 0;
-(function next() { if (i >= steps.length) { restoreRpfStateNow(); return; } steps[i++](next); })();
+// A hung data-file request (flaky phone connection) must not block
+// the restore forever: race each preload step against a timer and
+// restore with whatever has loaded when it fires (De, 2026-12-21).
+(function next() {
+if (i >= steps.length) { restoreRpfStateNow(); return; }
+var step = steps[i++], done = false;
+var timer = setTimeout(function () { if (!done) { done = true; next(); } }, 6000);
+step(function () { if (!done) { done = true; clearTimeout(timer); next(); } });
+})();
 }
 
 // ================= INIT =================
