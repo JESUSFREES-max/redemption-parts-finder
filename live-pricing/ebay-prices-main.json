@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T17:32:18.683Z",
+ "generatedAt": "2026-12-21T22:02:20.677Z",
  "source": "ebay-browse-api",
  "dryRun": false,
  "marketplace": "EBAY_US",
@@ -89,15 +89,15 @@
   }
  },
  "missing": {
-  "16pt business cards 200 full color both sides": "no new Buy-It-Now listing with known shipping returned",
-  "TOPDON BT200 battery tester alternator": "search returned 50 listing(s) but none passed the product-title guard — no product-true price",
-  "Fluke 87V industrial multimeter": "search returned 50 listing(s) but none passed the product-title guard — no product-true price",
-  "NOCO Boost X GBX155 4250A jump starter": "search returned 50 listing(s) but none passed the product-title guard — no product-true price",
-  "Hercules 20V cordless inflator Harbor Freight": "no new Buy-It-Now listing with known shipping returned",
-  "Hercules 20V LED work light Harbor Freight": "search returned 21 listing(s) but none passed the product-title guard — no product-true price",
-  "Hercules 20V brushless high torque impact wrench 1/2 inch Harbor Freight": "no new Buy-It-Now listing with known shipping returned",
-  "Daytona 3 ton low profile super duty floor jack": "search returned 3 listing(s) but none passed the product-title guard — no product-true price",
-  "GearWrench 80944 master mechanics tool set": "search returned 1 listing(s) but none passed the product-title guard — no product-true price",
-  "itm:176617318970": "Browse API returns 404 at both getItem and getItemByLegacyId — API cannot see this listing, so no price is shown"
+  "16pt business cards 200 full color both sides": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
+  "TOPDON BT200 battery tester alternator": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
+  "Fluke 87V industrial multimeter": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
+  "NOCO Boost X GBX155 4250A jump starter": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
+  "Hercules 20V cordless inflator Harbor Freight": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
+  "Hercules 20V LED work light Harbor Freight": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
+  "Hercules 20V brushless high torque impact wrench 1/2 inch Harbor Freight": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
+  "Daytona 3 ton low profile super duty floor jack": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
+  "GearWrench 80944 master mechanics tool set": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
+  "itm:176617318970": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
  }
 }
