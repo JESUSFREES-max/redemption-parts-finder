@@ -1,0 +1,718 @@
+{
+ "generatedAt": "2026-12-21T21:20:08.081Z",
+ "source": "ebay-browse-api",
+ "campaignId": "5339257663",
+ "results": [
+  {
+   "brand_base": "Honda",
+   "mpn": "17220-5J6-A10",
+   "part_key": "Honda (OEM)|17220-5J6-A10",
+   "query_override": "Honda 17220-5J6-A10 engine air filter",
+   "route": "run92-reverify-run87-candidate-itm377659077268-teal-oldurl-fix",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Honda+17220-5J6-A10+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 2,
+   "brand": "Honda (OEM)",
+   "part": "17220-5J6-A10",
+   "noun": "engine air filter",
+   "entries": [
+    "2017-2023 Honda Ridgeline — Engine Air Filter",
+    "2019-2025 Honda Passport — Engine Air Filter"
+   ],
+   "query": "Honda 17220-5J6-A10 engine air filter",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "WIX",
+   "mpn": "WA9938",
+   "part_key": "WIX|WA9938",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=WIX+WA9938+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "WIX",
+   "part": "WA9938",
+   "noun": "spark plug",
+   "entries": [
+    "2021-2025 Jeep Grand Cherokee — Spark Plugs"
+   ],
+   "query": "WIX WA9938",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=NGK+95749+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "NGK",
+   "brand_base": "NGK",
+   "part": "95749 (ILFER7B8EG)",
+   "mpn": "95749",
+   "noun": "spark plug",
+   "entries": [
+    "2021-2025 Jeep Grand Cherokee — Spark Plugs"
+   ],
+   "query": "NGK 95749",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Motorcraft",
+   "mpn": "SP-578",
+   "part_key": "Motorcraft|SP-578",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 4,
+   "brand": "Motorcraft",
+   "part": "SP-578",
+   "noun": "oil filter",
+   "entries": [
+    "2017-2020 Nissan Pathfinder — Oil Filter",
+    "2020-2025 Ford Escape — Cabin Air Filter",
+    "2023-2024 Ford Bronco Sport — Cabin Air Filter",
+    "2020-2021 Ford Expedition — Spark Plugs"
+   ],
+   "query": "Motorcraft SP-578",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Motorcraft",
+   "mpn": "FA-1939",
+   "part_key": "Motorcraft|FA-1939",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1939+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 3,
+   "brand": "Motorcraft",
+   "part": "FA-1939",
+   "noun": "engine air filter",
+   "entries": [
+    "2020-2022 Ford Escape — Engine Air Filter",
+    "2021-2024 Ford Bronco Sport — Engine Air Filter",
+    "2023-2024 Ford Bronco Sport — Cabin Air Filter"
+   ],
+   "query": "Motorcraft FA-1939",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "FRAM",
+   "mpn": "CA12260",
+   "part_key": "FRAM|CA12260",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 4,
+   "brand": "FRAM",
+   "part": "CA12260",
+   "noun": "engine air filter",
+   "entries": [
+    "2018-2020 GMC Terrain — Engine Air Filter",
+    "2021-2024 GMC Terrain — Engine Air Filter",
+    "2023-2024 Chevrolet Equinox — Engine Air Filter",
+    "2025-2026 Chevrolet Equinox — Engine Air Filter"
+   ],
+   "query": "FRAM CA12260",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "GM",
+   "mpn": "12683541",
+   "part_key": "GM|12683541",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=GM+12683541+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 3,
+   "brand": "GM",
+   "part": "12683541",
+   "noun": "cabin air filter",
+   "entries": [
+    "2016-2022 Chevrolet Malibu — Cabin Air Filter",
+    "2023-2024 Chevrolet Equinox — Cabin Air Filter",
+    "2025-2026 Chevrolet Equinox — Cabin Air Filter"
+   ],
+   "query": "GM 12683541",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "GM",
+   "mpn": "84848112",
+   "part_key": "GM (OEM)|84848112",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=GM+84848112+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 2,
+   "brand": "GM (OEM)",
+   "part": "84848112",
+   "noun": "cabin air filter",
+   "entries": [
+    "2025-2026 Chevrolet Equinox — Cabin Air Filter",
+    "2025-2026 Chevrolet Equinox — Cabin Air Filter"
+   ],
+   "query": "GM 84848112",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "GM",
+   "mpn": "12688094",
+   "part_key": "GM (OEM)|12688094",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=GM+12688094+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 2,
+   "brand": "GM (OEM)",
+   "part": "12688094",
+   "noun": "cabin air filter",
+   "entries": [
+    "2025-2026 Chevrolet Equinox — Cabin Air Filter",
+    "2025-2026 Chevrolet Equinox — Cabin Air Filter"
+   ],
+   "query": "GM 12688094",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "ACDelco",
+   "mpn": "47G",
+   "part_key": "ACDelco (OEM)|47G",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=ACDelco+47G+12V+Car+Battery&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "ACDelco (OEM)",
+   "part": "47G",
+   "noun": "12v battery",
+   "entries": [
+    "2010-2017 Chevrolet Equinox — 12V Battery"
+   ],
+   "query": "ACDelco 47G",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "GM",
+   "mpn": "12637199",
+   "part_key": "GM|12637199",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=GM+12637199+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "GM",
+   "part": "12637199",
+   "noun": "cabin air filter",
+   "entries": [
+    "2016-2022 Chevrolet Malibu — Cabin Air Filter"
+   ],
+   "query": "GM 12637199",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "GM",
+   "mpn": "12647827",
+   "part_key": "GM|12647827",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=GM+12647827+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "GM",
+   "part": "12647827",
+   "noun": "cabin air filter",
+   "entries": [
+    "2016-2022 Chevrolet Malibu — Cabin Air Filter"
+   ],
+   "query": "GM 12647827",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "FRAM",
+   "mpn": "CA6900",
+   "part_key": "FRAM|CA6900",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=FRAM+CA6900+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "FRAM",
+   "part": "CA6900",
+   "noun": "engine air filter",
+   "entries": [
+    "2013-2019 Nissan Sentra — Engine Air Filter"
+   ],
+   "query": "FRAM CA6900",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Nissan",
+   "mpn": "16546-6RA0A",
+   "part_key": "Nissan (OEM)|16546-6RA0A",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6RA0A+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Nissan (OEM)",
+   "part": "16546-6RA0A",
+   "noun": "engine air filter",
+   "entries": [
+    "2021-2021 Nissan Rogue — Engine Air Filter"
+   ],
+   "query": "Nissan 16546-6RA0A",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Nissan",
+   "mpn": "16546-6RC1A",
+   "part_key": "Nissan (OEM)|16546-6RC1A",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6RC1A+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Nissan (OEM)",
+   "part": "16546-6RC1A",
+   "noun": "engine air filter",
+   "entries": [
+    "2022-2025 Nissan Rogue — Engine Air Filter"
+   ],
+   "query": "Nissan 16546-6RC1A",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "FRAM",
+   "mpn": "CF12552",
+   "part_key": "FRAM|CF12552",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12552+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "FRAM",
+   "part": "CF12552",
+   "noun": "cabin air filter",
+   "entries": [
+    "2021-2025 Nissan Rogue — Cabin Air Filter"
+   ],
+   "query": "FRAM CF12552",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "NGK",
+   "mpn": "ILMAR8G8GS",
+   "part_key": "NGK|ILMAR8G8GS",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=NGK+ILMAR8G8GS+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "NGK",
+   "part": "ILMAR8G8GS",
+   "noun": "spark plug",
+   "entries": [
+    "2022-2025 Nissan Rogue — Spark Plugs"
+   ],
+   "query": "NGK ILMAR8G8GS",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "MANN-FILTER",
+   "mpn": "W 6018",
+   "part_key": "MANN-FILTER|W 6018",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+W+6018+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 3,
+   "brand": "MANN-FILTER",
+   "part": "W 6018",
+   "noun": "oil filter",
+   "entries": [
+    "2017-2022 Mazda CX-5 — Oil Filter",
+    "2014-2018 Mazda Mazda3 — Oil Filter",
+    "2014-2018 Mazda Mazda6 — Oil Filter"
+   ],
+   "query": "MANN-FILTER W 6018",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Mazda",
+   "mpn": "KD45-61-J6X",
+   "part_key": "Mazda (OEM)|KD45-61-J6X",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Mazda+KD45-61-J6X+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 3,
+   "brand": "Mazda (OEM)",
+   "part": "KD45-61-J6X",
+   "noun": "cabin air filter",
+   "entries": [
+    "2017-2022 Mazda CX-5 — Cabin Air Filter",
+    "2014-2018 Mazda Mazda3 — Cabin Air Filter",
+    "2014-2018 Mazda Mazda6 — Cabin Air Filter"
+   ],
+   "query": "Mazda KD45-61-J6X",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Mazda",
+   "mpn": "PE01-14-302A",
+   "part_key": "Mazda (OEM)|PE01-14-302A",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Mazda+PE01-14-302A+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 3,
+   "brand": "Mazda (OEM)",
+   "part": "PE01-14-302A",
+   "noun": "oil filter",
+   "entries": [
+    "2014-2018 Mazda Mazda3 — Oil Filter",
+    "2014-2018 Mazda Mazda6 — Oil Filter",
+    "2023-2024 Mazda CX-50 — Oil Filter"
+   ],
+   "query": "Mazda PE01-14-302A",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Mazda",
+   "mpn": "PE5R-18-110-A",
+   "part_key": "Mazda (OEM)|PE5R-18-110-A",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 3,
+   "brand": "Mazda (OEM)",
+   "part": "PE5R-18-110-A",
+   "noun": "spark plug",
+   "entries": [
+    "2023-2024 Mazda CX-30 — Spark Plugs",
+    "2024-2025 Hyundai Santa Fe — Cabin Air Filter",
+    "2024-2025 Mazda CX-90 — Cabin Air Filter"
+   ],
+   "query": "Mazda PE5R-18-110-A",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Hyundai",
+   "mpn": "97133-F2000",
+   "part_key": "Hyundai (OEM)|97133-F2000",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-F2000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Hyundai (OEM)",
+   "part": "97133-F2000",
+   "noun": "cabin air filter",
+   "entries": [
+    "2017-2020 Hyundai Elantra — Cabin Air Filter"
+   ],
+   "query": "Hyundai 97133-F2000",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=NGK+95077+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 2,
+   "brand": "NGK",
+   "brand_base": "NGK",
+   "part": "95077 (SILZKR8J8GS)",
+   "mpn": "95077",
+   "noun": "cabin air filter",
+   "entries": [
+    "2020-2023 Hyundai Sonata — Cabin Air Filter",
+    "2021-2024 Kia K5 — Cabin Air Filter"
+   ],
+   "query": "NGK 95077",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Kia",
+   "mpn": "97133-C1000",
+   "part_key": "Kia (OEM)|97133-C1000",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-C1000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Hyundai (OEM)",
+   "part": "97133-C1000",
+   "noun": "cabin air filter",
+   "entries": [
+    "2015-2019 Hyundai Sonata — Cabin Air Filter"
+   ],
+   "query": "Kia 97133-C1000",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Kia",
+   "mpn": "97133-C1000",
+   "part_key": "Kia (OEM)|97133-C1000",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Kia+97133-C1000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Kia (OEM)",
+   "part": "97133-C1000",
+   "noun": "cabin air filter",
+   "entries": [
+    "2016-2020 Kia Optima — Cabin Air Filter"
+   ],
+   "query": "Kia 97133-C1000",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "WIX",
+   "mpn": "WA9834",
+   "part_key": "WIX|WA9834",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=WIX+WA9834+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "WIX",
+   "part": "WA9834",
+   "noun": "engine air filter",
+   "entries": [
+    "2017-2022 Kia Sportage — Engine Air Filter"
+   ],
+   "query": "WIX WA9834",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Kia",
+   "mpn": "18849-11070",
+   "part_key": "Kia (OEM)|18849-11070",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Kia+18849-11070+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Kia (OEM)",
+   "part": "18849-11070",
+   "noun": "cabin air filter",
+   "entries": [
+    "2017-2022 Kia Sportage — Cabin Air Filter"
+   ],
+   "query": "Kia 18849-11070",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "NGK",
+   "mpn": "SILZKR8H9G",
+   "part_key": "NGK|SILZKR8H9G",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=NGK+SILZKR8H9G+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "NGK",
+   "part": "SILZKR8H9G",
+   "noun": "cabin air filter",
+   "entries": [
+    "2017-2022 Kia Sportage — Cabin Air Filter"
+   ],
+   "query": "NGK SILZKR8H9G",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Mopar",
+   "mpn": "68350346AA",
+   "part_key": "Mopar|68350346AA",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Mopar+68350346AA+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Mopar",
+   "part": "68350346AA",
+   "noun": "cabin air filter",
+   "entries": [
+    "2017-2022 Jeep Compass — Cabin Air Filter"
+   ],
+   "query": "Mopar 68350346AA",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Hyundai",
+   "mpn": "28113-G2700",
+   "part_key": "Hyundai (OEM)|28113-G2700",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-G2700+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Hyundai (OEM)",
+   "part": "28113-G2700",
+   "noun": "spark plug",
+   "entries": [
+    "2017-2018 Jeep Compass — Spark Plugs"
+   ],
+   "query": "Hyundai 28113-G2700",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "K&N",
+   "mpn": "33-3077",
+   "part_key": "K&N|33-3077",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=K%26N+33-3077+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "K&N",
+   "part": "33-3077",
+   "noun": "spark plug",
+   "entries": [
+    "2017-2018 Jeep Compass — Spark Plugs"
+   ],
+   "query": "K&N 33-3077",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "MANN-FILTER",
+   "mpn": "CU 24 004",
+   "part_key": "MANN-FILTER|CU 24 004",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+24+004+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "MANN-FILTER",
+   "part": "CU 24 004",
+   "noun": "spark plug",
+   "entries": [
+    "2017-2018 Jeep Compass — Spark Plugs"
+   ],
+   "query": "MANN-FILTER CU 24 004",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "ACDelco",
+   "mpn": "A3212C",
+   "part_key": "ACDelco|A3212C",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 4,
+   "brand": "ACDelco",
+   "part": "A3212C",
+   "noun": "engine air filter",
+   "entries": [
+    "2019-2023 Chevrolet Traverse — Engine Air Filter",
+    "2017-2023 GMC Acadia — Engine Air Filter",
+    "2019-2024 Chevrolet Blazer — Engine Air Filter",
+    "2018-2024 Buick Enclave — Engine Air Filter"
+   ],
+   "query": "ACDelco A3212C",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "FRAM",
+   "mpn": "CH8765",
+   "part_key": "FRAM|CH8765",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=FRAM+CH8765+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "FRAM",
+   "part": "CH8765",
+   "noun": "spark plug",
+   "entries": [
+    "2019-2023 Chevrolet Traverse — Spark Plugs"
+   ],
+   "query": "FRAM CH8765",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Toyota",
+   "mpn": "90919-01295",
+   "part_key": "Toyota (OEM)|90919-01295",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01295+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Toyota (OEM)",
+   "part": "90919-01295",
+   "noun": "spark plug",
+   "entries": [
+    "2022-2024 Toyota Tundra — Spark Plugs"
+   ],
+   "query": "Toyota 90919-01295",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "DENSO",
+   "mpn": "EC22HPR-D7",
+   "part_key": "DENSO|EC22HPR-D7",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=DENSO+EC22HPR-D7+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "DENSO",
+   "part": "EC22HPR-D7",
+   "noun": "spark plug",
+   "entries": [
+    "2022-2024 Toyota Tundra — Spark Plugs"
+   ],
+   "query": "DENSO EC22HPR-D7",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Toyota",
+   "mpn": "87139-0C010",
+   "part_key": "Toyota (OEM)|87139-0C010",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-0C010+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Toyota (OEM)",
+   "part": "87139-0C010",
+   "noun": "cabin air filter",
+   "entries": [
+    "2022-2024 Toyota Tundra — Cabin Air Filter"
+   ],
+   "query": "Toyota 87139-0C010",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Nissan",
+   "mpn": "15208-65F1B",
+   "part_key": "Nissan (OEM)|15208-65F1B",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 3,
+   "brand": "Nissan (OEM)",
+   "part": "15208-65F1B",
+   "noun": "oil filter",
+   "entries": [
+    "2023-2025 Nissan Z — Oil Filter",
+    "2016-2023 Nissan Maxima — Oil Filter",
+    "2025-2026 Toyota 4Runner — Spark Plugs"
+   ],
+   "query": "Nissan 15208-65F1B",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "Toyota",
+   "mpn": "87139-YZZ10",
+   "part_key": "Toyota (OEM)|87139-YZZ10",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-YZZ10+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Toyota (OEM)",
+   "part": "87139-YZZ10",
+   "noun": "cabin air filter",
+   "entries": [
+    "2011-2020 Toyota Sienna — Cabin Air Filter"
+   ],
+   "query": "Toyota 87139-YZZ10",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  },
+  {
+   "brand_base": "WIX",
+   "mpn": "WL10024",
+   "part_key": "WIX|WL10024",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 5,
+   "brand": "WIX",
+   "part": "WL10024",
+   "noun": "oil filter (cartridge)",
+   "entries": [
+    "2015-2018 Volkswagen Golf GTI — Oil Filter (Cartridge)",
+    "2019-2021 Volkswagen Golf GTI — Oil Filter (Cartridge)",
+    "2015-2020 Honda Fit — Spark Plugs",
+    "2015-2020 Honda Fit — Spark Plugs",
+    "2019-2019 Chevrolet Cruze — Spark Plugs"
+   ],
+   "query": "WIX WL10024",
+   "search_total": null,
+   "candidates": [],
+   "error": "HTTP 429 HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  }
+ ]
+}
