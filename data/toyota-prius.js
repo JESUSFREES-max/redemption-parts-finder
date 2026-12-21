@@ -2423,7 +2423,7 @@ title: 'Inverter Radiator — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: 'G9010-47032',
 rows: [
 { brand: 'Toyota (OEM)', part: 'G9010-47032', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'G9010-47032', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'CSF', part: '3774 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FCSF%2FRadiator%2F2012%2FCSF3774.html' }, { brand: 'Toyota (OEM)', part: 'G9010-47032', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Small heat exchanger for the separate inverter/transaxle coolant loop — not the engine radiator. Quantity <b>1</b>. There IS a production split, read on the EPC inverter-cooling diagram: <b>G9010-47030</b> early (04/2009–01/2010), <b>G9010-47031</b> (03/2010–11/2011), and <b>G9010-47032</b> on later PartSouq listings — match by production date and VIN, do not assume one number covers all years. Cushions are <b>16716-37010</b>, quantity 2. Sources: PartSouq inverter-cooling diagram 8432 and PartSouq product pages for G9010-47030 / G9010-47032.',
 },
