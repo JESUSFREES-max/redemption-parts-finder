@@ -3538,7 +3538,8 @@ partId: 'oil-drain-plug-gasket', make: 'Toyota', model: 'Prius', submodel: 'Priu
 title: 'Oil Drain Plug Gasket — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota', oemPart: '90430-12031',
 rows: [
-{ brand: 'Toyota', part: '90430-12031', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '90430-12031 (10-pack)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B007OW6MD6?tag=redemptionm06-20' },
 { brand: 'Toyota', part: '90430-12031', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'PartSouq factory catalog for ZVW30, cylinder block diagram, read first-hand this run: <b>gasket 90430-12031, drain plug 90341-12012</b>, quantity 1, listed for both production periods 2009-04 to 2011-12 and 2011-12 onward — <b>no year split</b>. Single-use crush gasket: fit a new one at every oil change. Grey rows.'
@@ -4059,7 +4060,8 @@ partId: 'drain-plug-gasket', make: 'Toyota', model: 'Prius', submodel: 'Prius', 
 title: 'Oil Drain Plug Gasket — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota', oemPart: '90430-12031',
 rows: [
-{ brand: 'Toyota', part: '90430-12031', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '90430-12031 (10-pack)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B007OW6MD6?tag=redemptionm06-20' },
 { brand: 'Toyota', part: '90430-12031', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'PartSouq factory catalog for ZVW30, cylinder block diagram, read first-hand: <b>gasket 90430-12031, drain plug 90341-12012</b>, quantity 1, listed for both production periods 2009-04 to 2011-12 and 2011-12 onward — <b>no year split</b>. Single-use crush gasket: fit a new one at every oil change. This is the same gasket carried in the Filters & Fluids entry for this car. Grey rows.'
