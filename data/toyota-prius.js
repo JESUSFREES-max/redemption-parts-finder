@@ -2221,6 +2221,7 @@ title: 'Throttle Body Gasket — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '22271-37010',
 rows: [
 { brand: 'Toyota (OEM)', part: '22271-37010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Fel-Pro', part: '61711 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FFelpro%2FThrottle_Body_Gasket%2F2012%2FFP61711.html' },
 { brand: 'Toyota (OEM)', part: '22271-37010', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Gasket, throttle body, quantity <b>1</b>: <b>22271-37010</b>, read from a Toyota EPC item list generated for a 2010 Prius VIN (JTDKN3DU1A0048195, 2ZRFXE) which lists this number alongside the intake manifold gasket for that car. Renew it when the throttle body comes off for intake / EGR cleaning. Verify by VIN before ordering, as the source is a single-VIN EPC list rather than a full-range diagram. Source: Toyota EPC item list for 2010 Prius VIN via ToyotaPartsDeal.',
