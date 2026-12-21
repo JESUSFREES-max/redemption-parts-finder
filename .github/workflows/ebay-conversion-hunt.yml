@@ -1,0 +1,38 @@
+# eBay Browse API hunt for the Parts Finder search-link conversion
+# job (one-off dispatch route, added 2026-12-21): the browser hunt
+# route has been bot-walled since run58, so candidate hunting and
+# item-specifics verification run through the same Browse API and
+# repo secrets as the ebay-prices feed. Commits ONLY the raw hunt
+# output JSON under conversion-hunt/ — never index.html — so it can
+# never collide with the hourly growth job. Verification and batch
+# adjudication happen in the conversion coordinator pass.
+name: ebay-conversion-hunt
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Hunt conversion candidates via Browse API
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_DEV_ID: ${{ secrets.EBAY_DEV_ID }}
+          EBAY_CERT_ID: ${{ secrets.EBAY_CERT_ID }}
+          EBAY_CAMPAIGN_ID: "5339257663"
+        run: node conversion-hunt/hunt-conversion.mjs
+      - name: Publish hunt output
+        run: |
+          git config user.name "redemption-pricing-bot"
+          git config user.email "pricing@redemption.invalid"
+          git add conversion-hunt/hunt-output.json
+          git commit -m "eBay conversion hunt output $(date -u +%FT%TZ)" || echo "no changes"
+          git push
