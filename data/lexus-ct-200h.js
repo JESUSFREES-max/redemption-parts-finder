@@ -121,9 +121,9 @@ title: 'Brake Fluid — 2011–2017 Lexus CT 200h (DOT 3 / SAE J1703)',
 oemBrand: 'Lexus spec', oemPart: 'FMVSS No. 116 DOT 3 or SAE J1703',
 rows: [
 { brand: 'Lexus spec', part: 'DOT 3 / SAE J1703', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus spec', part: 'DOT 3 / SAE J1703', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'ESI6-32N (DOT 4-class, exceeds DOT 3 - 1 qt / 32 oz, each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FLexus%2FCT200h%2FBosch%2FBrake_Fluid%2F2015%2FBase%2F4_Cyl_1-dot-8L%2FBSESI632N.html' }, { brand: 'Lexus spec', part: 'DOT 3 / SAE J1703', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '2011 OM76004U p.660, 2014 p.628, 2017 p.583. No capacity is printed. Same pages: brake pad wear limit 0.04 in (1.0 mm), parking brake lining limit 0.04 in, pedal free play 0.04-0.24 in. <b>DOT 3 is what Lexus prints — this entry does not upgrade it to DOT 4.</b> No verified specific listing yet — grey rows.'
+companion: '2011 OM76004U p.660, 2014 p.628, 2017 p.583. No capacity is printed. Same pages: brake pad wear limit 0.04 in (1.0 mm), parking brake lining limit 0.04 in, pedal free play 0.04-0.24 in. <b>House pick (De, 2026-12-20): DOT 4 exceeds the DOT 3 spec and is the preferred fill on DOT 3 cars</b> — one-way rule, never DOT 3 where DOT 4 is specified; this car specifies DOT 3, so the DOT 4-class Bosch ESI6-32N row is the live pick. Stocked 2026-12-20: Bosch ESI6-32N (CarParts page fitnotes print DOT 3, DOT 4, DOT 5.1; Guaranteed to Fit 2015 CT200h).'
 },
 {
 partId: 'tire', make: 'Lexus', model: 'CT 200h', y0: 2011, y1: 2017,
@@ -276,7 +276,7 @@ title: 'Inverter Water Pump — 2011–2017 Lexus CT 200h (Production Split — 
 oemBrand: 'Lexus (OEM)', oemPart: 'G9040-48020 early / G9040-47090 / G9040-52010 from 08/2012 production',
 rows: [
 { brand: 'Lexus (OEM)', part: 'G9040-52010 (later) — check VIN', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'G9040-52010 (later) — check VIN', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'AISIN', part: 'WQT-001 (later G9040-52010 application - check production/VIN)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B01D0JZBSS?tag=redemptionm06-20' }, { brand: 'Dorman', part: '902-5812 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FLexus%2FCT200h%2FDorman%2FAuxiliary_Water_Pump%2F2015%2FBase%2F4_Cyl_1-dot-8L%2FRB9025812.html' }, { brand: 'Lexus (OEM)', part: 'G9040-52010 (later) — check VIN', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CT200H ZWA10 EPC production split: G9040-48020 12/2010-04/2011, G9040-47090 04/2011-08/2012, G9040-52010 08/2012 onward; US dealer-page summaries overlap 47090 and 52010 across 2012-2013, so <b>early cars need a VIN/production check and this is not flattened to one all-year number</b>. AISIN WQT-001 ties to the 52010 application, not automatically to every early CT. This is the inverter/PCU pump — the electric ENGINE water pump already catalogued (161A0-29015 / AISIN WPT-190) is a different part. No verified specific listing yet — grey rows.'
 },
@@ -309,7 +309,7 @@ title: 'EGR Valve — 2011–2017 Lexus CT 200h (Split 37110/37120; Early Cars N
 oemBrand: 'Lexus (OEM)', oemPart: '25620-37110 to 06/2012 production / 25620-37120 after; kit 04004-58137 early',
 rows: [
 { brand: 'Lexus (OEM)', part: '25620-37120 (see split)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: '25620-37120 (see split)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Delphi', part: 'EG10535 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FLexus%2FCT200h%2FDelphi%2FEGR_Valve%2F2015%2FBase%2F4_Cyl_1-dot-8L%2FDELEG10535.html' }, { brand: 'Lexus (OEM)', part: '25620-37120 (see split)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'ZWA10 EPC split plus Lexus Warranty Policy Bulletin POL16-02 (06/16/2016), Warranty Enhancement ZLF for certain 2011-2012 CT 200h with sticking EGR / P0401: kit 04004-58137 including 25620-37120 valve, inlet gasket 25628-28010, pipe gasket 25634-37010, valve gasket 25627-37010, cooler gasket 25685-37010 separately — <b>and wire-harness modification plus engine ECU reprogramming on covered early cars, so early replacement is not necessarily valve-only</b>. Prius 25620-37130 references are not transferred without a CT source. No maker cross verified. No verified specific listing yet — grey rows.'
 },

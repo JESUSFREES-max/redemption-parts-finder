@@ -619,9 +619,9 @@ title: 'Brake Fluid — 2011–2017 Lexus CT 200h (DOT 3 / SAE J1703)',
 oemBrand: 'Lexus spec', oemPart: 'FMVSS No. 116 DOT 3 or SAE J1703',
 rows: [
 { brand: 'Lexus spec', part: 'DOT 3 / SAE J1703', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus spec', part: 'DOT 3 / SAE J1703', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'ESI6-32N (DOT 4-class, exceeds DOT 3 - 1 qt / 32 oz, each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FLexus%2FCT200h%2FBosch%2FBrake_Fluid%2F2015%2FBase%2F4_Cyl_1-dot-8L%2FBSESI632N.html' }, { brand: 'Lexus spec', part: 'DOT 3 / SAE J1703', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '2011 OM76004U p.660, 2014 p.628, 2017 p.583. No capacity is printed. Same pages: brake pad wear limit 0.04 in (1.0 mm), parking brake lining limit 0.04 in, pedal free play 0.04-0.24 in. <b>DOT 3 is what Lexus prints — this entry does not upgrade it to DOT 4.</b> No verified specific listing yet — grey rows.'
+companion: '2011 OM76004U p.660, 2014 p.628, 2017 p.583. No capacity is printed. Same pages: brake pad wear limit 0.04 in (1.0 mm), parking brake lining limit 0.04 in, pedal free play 0.04-0.24 in. <b>House pick (De, 2026-12-20): DOT 4 exceeds the DOT 3 spec and is the preferred fill on DOT 3 cars</b> — one-way rule, never DOT 3 where DOT 4 is specified; this car specifies DOT 3, so the DOT 4-class Bosch ESI6-32N row is the live pick. Stocked 2026-12-20: Bosch ESI6-32N (CarParts page fitnotes print DOT 3, DOT 4, DOT 5.1; Guaranteed to Fit 2015 CT200h).'
 }
 ], [4038,4612,7296,10064]);
 RPF_REGISTER("g|774", [

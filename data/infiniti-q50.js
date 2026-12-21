@@ -391,7 +391,7 @@ title: 'Inner Tie Rod End, Front — 2017–2019 Infiniti Q50 3.0L (Moog EV80132
 oemBrand: 'Moog', oemPart: 'EV801325 — front inner, qty 2',
 rows: [
 { brand: 'Moog', part: 'EV801325', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Moog', part: 'EV801325', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Beck Arnley', part: '101-8524 (each; job takes 2)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FInfiniti%2FQ50%2FBeck_Arnley%2FTie_Rod_End%2F2019%2FLuxe%2F6_Cyl_3-dot-0L%2FBEC1018524.html' }, { brand: 'Moog', part: 'EV801325', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'DRiV/Moog maker line verbatim: <b>INFINITI Q50 2017-2019 Steering Tie Rod End Front Inner, qty 2, 3.0L V6 2997cc</b> (separate lines for hybrid and earlier cars). Inner only — no outer line found. Indexed table gives no RWD/AWD or Direct Adaptive Steering qualifier, so none claimed and years not extended. No verified specific listing yet — grey rows.'
 },
