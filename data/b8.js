@@ -891,8 +891,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a water pump union O-ring IS fitted at the pump coolant union; its number was not verified in this build - the O-ring is matched by measured size and renewed whenever the union is opened, never reused once compressed. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Water Pump Union O-Ring - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump union O-ring IS fitted at the pump coolant union where carried (form differs by engine); its number was not verified in this build - the O-ring is matched by measured size and renewed whenever its joint is opened, never reused once compressed. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26001,26574,26756,26973,27190,27498,27624,27838,28050,28242,28467,28670,28867,29070,29281,29693]);
+], [26001,26574,26756,26973,27190,27498,27624,27838,28050,28242,28467,28670,28867,29070,29281,29693,29819]);
 RPF_REGISTER("g|2106", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

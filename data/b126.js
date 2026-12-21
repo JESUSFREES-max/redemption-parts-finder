@@ -748,8 +748,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Front Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front brake rotors ARE fitted (diameter differs by trim/brake package); their numbers were not verified in this build - a rotor is condemned on measured thickness/runout evidence, renewed in pairs, and diameter is measured on the actual car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-rotors', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Front Brake Rotors - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Brake Rotors - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake rotors ARE fitted (rotor sizes differ by trim and engine - the Type R front rotors are larger than the standard cars); no rotor number was verified in this build - a rotor is condemned on measured thickness and runout against the service limits stamped on the rotor, by axle pair, never on appearance alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25847,26112,26321,26763,27048,27265,27474,27908,28078,28804,29287,29600]);
+], [25847,26112,26321,26763,27048,27265,27474,27908,28078,28804,29287,29600,29825]);
 RPF_REGISTER("g|2050", [
 {
 partId: 'wheel-rim', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

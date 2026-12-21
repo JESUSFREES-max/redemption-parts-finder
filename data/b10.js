@@ -722,8 +722,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sway bar (stabilizer) links ARE fitted front and rear (forms differ by end of car); their numbers were not verified in this build - a link is condemned on proven play or torn-boot evidence, by position. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Sway Bar Link - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar (stabilizer) links ARE fitted front and rear; their numbers were not verified in this build - a link is condemned on proven joint play or rattle-over-bumps evidence, by position. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25880,26133,26392,26512,26777,27021,27238,27447,27654,27867,28095,28297,28497,28689,28890,29087,29614]);
+], [25880,26133,26392,26512,26777,27021,27238,27447,27654,27867,28095,28297,28497,28689,28890,29087,29614,29839]);
 RPF_REGISTER("g|1967", [
 {
 partId: 'ac-compressor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

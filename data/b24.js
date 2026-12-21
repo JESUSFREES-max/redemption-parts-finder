@@ -864,8 +864,18 @@ rows: [
 { brand: 'Hyundai', part: 'Tie Rod Inner — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an inner tie rod (rack end) IS fitted, left and right — this car steers through a rack-and-pinion steering gear box, which the MD service manual\'s front tightening-torque list covers directly ("Steering gear box to sub frame" 58.8 ~ 78.8 Nm, 43.4 ~ 57.9 lb-ft, alongside the "Tie rod end castle nut"), and the inner tie rod is the rod that runs from that rack, under the steering bellows, out to the outer tie rod end; a secondary repair video read in this build shows that inner rod, its jam nut and its bellows on a 2013 Elantra specifically. But the manual pages read in this build do not name the inner tie rod as its own line item and print no part number for it. A secondary aftermarket catalog offered a rack-end number for the MD, but secondary numbers alone do not settle an OE number and it is not printed here. This entry is the INNER tie rod; the outer end at the knuckle is covered separately under tie-rod-end in this same batch — two different parts, not duplicates. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and front/rear tightening torques, read in full in this build) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Tie Rod (Inner) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Tie Rod (Inner) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Tie Rod (Inner) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Tie Rod (Inner) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inner tie rods ARE fitted inside the steering rack boots; their numbers were not verified in this build - an inner rod is condemned on proven play measurement with the outer end disconnected, by side, and the boot is renewed if it is split. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25918,26132]);
+], [25918,26132,29838]);
 RPF_REGISTER("g|2138", [
 {
 partId: 'spare-tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

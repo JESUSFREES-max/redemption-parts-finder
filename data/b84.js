@@ -1262,8 +1262,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a coolant reservoir (surge tank) IS fitted - and a separate inverter reservoir on Hybrid models; their numbers were not verified in this build - a reservoir is renewed on proven cracking or cap-seal evidence, and engine vs inverter tanks are not interchangeable. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Coolant Reservoir - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir (expansion tank) IS fitted; its number was not verified in this build - a reservoir is condemned on proven cracking or leak evidence, and its cap seal is checked with it. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25868,26066,26313,26497,26738,26967,27184,27401,27618,27832,28044,28236,28461,28664,28861,29064,29275,29595]);
+], [25868,26066,26313,26497,26738,26967,27184,27401,27618,27832,28044,28236,28461,28664,28861,29064,29275,29595,29805]);
 RPF_REGISTER("g|2094", [
 {
 partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

@@ -743,5 +743,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> electric cooling fan(s) with shroud ARE fitted (form differs by engine and Hybrid layout); their numbers were not verified in this build - a fan is condemned on proven power/ground and motor testing, never on an overheat complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Cooling Fan - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electric cooling fans ARE fitted (fan and shroud forms differ by engine); their numbers were not verified in this build - a fan is condemned on proven command-versus-run testing after its relay, fuse and coolant-temperature signal are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25871,26064,26375,26498,26734,26963,27180,27397,27614,27828,28040,28232,28457,28660,28859,29060,29437,29591]);
+], [25871,26064,26375,26498,26734,26963,27180,27397,27614,27828,28040,28232,28457,28660,28859,29060,29437,29591,29803]);

@@ -849,5 +849,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a thermostat IS fitted (the 2.5L uses an electronically controlled thermostat arrangement in detail, the V6 a conventional wax thermostat); its number and opening temperature were not verified in this build - never guess a temperature rating, and a thermostat is condemned on proven temperature-control evidence, not on a temperature code alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Thermostat - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted; its number and opening temperature were not verified in this build, so no temperature figure is printed - a thermostat is condemned on proven opening-temperature testing in heated water against the service chart, never on a temperature complaint alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20680,25852,26061,26293,26495,26730,26959,27176,27393,27610,27824,28033,28228,28453,28656,28855,29272,29433,29587]);
+], [20680,25852,26061,26293,26495,26730,26959,27176,27393,27610,27824,28033,28228,28453,28656,28855,29272,29433,29587,29799]);

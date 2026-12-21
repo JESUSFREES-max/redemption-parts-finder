@@ -643,5 +643,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear shock mounts ARE fitted at the top of each rear shock; their numbers were not verified in this build - a mount is condemned on proven cracking or separation evidence and is normally renewed with the shock. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Rear Shock Mount - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on proven rubber cracking or separation evidence, and it is checked whenever the shock is out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25970,26140,26396,26619,26784,27028,27245,27454,27661,27874,28102,28304,28504,28696,28897,29093,29303,29454,29621]);
+], [25970,26140,26396,26619,26784,27028,27245,27454,27661,27874,28102,28304,28504,28696,28897,29093,29303,29454,29621,29846]);

@@ -1232,3 +1232,25 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: oxygen sensors are covered in position in the upstream and downstream entries - order by position from those entries, never from this general view. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26170,26630,26814,27069,27274,27705,27917,28131,28332,28535,28730,28955,29142,29331,29473]);
+RPF_REGISTER("g|2156", [
+{
+partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Radiator Hoses (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Radiator Hoses (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Radiator Hoses (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Radiator Hoses (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: radiator hoses are covered individually in the upper-radiator-hose and lower-radiator-hose entries - order from those entries; this general view exists so the set is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Radiator Hoses (general view) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Radiator Hoses (general view) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Radiator Hoses (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Radiator Hoses (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the radiator hoses on this car are covered in the upper-radiator-hose and lower-radiator-hose entries - order from those entries. This general view exists so the hoses are findable under either name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29589,29802]);

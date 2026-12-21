@@ -1174,8 +1174,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a pressure cap IS fitted on the coolant reservoir (this generation pressurizes at the reservoir, not on the radiator neck); its number and pressure rating were not verified in this build - never guess a pressure rating, and a cap is condemned on proven pressure-hold testing. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Radiator Cap - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a pressure cap IS fitted at the reservoir/radiator neck on this generation (the system is pressurized at the reservoir on most forms); its number and pressure rating were not verified in this build, so no pressure figure is printed - a cap is condemned on proven pressure-hold testing, never guessed by rating. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26065,26312,26496,26737,26966,27183,27400,27617,27831,28043,28235,28460,28663,28860,29063,29274,29594]);
+], [26065,26312,26496,26737,26966,27183,27400,27617,27831,28043,28235,28460,28663,28860,29063,29274,29594,29804]);
 RPF_REGISTER("g|2062", [
 {
 partId: 'cam-adjuster-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1348,5 +1358,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front lower control arms ARE fitted (left/right forms differ, with pressed bushings and the ball joint arrangement differing in detail by year); their numbers were not verified in this build - an arm is condemned on proven bushing or ball-joint evidence, by side, and an alignment follows replacement. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Front Control Arm - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front lower control arms ARE fitted (forms differ by body - the Type R arms differ from the standard cars); their numbers were not verified in this build - an arm is condemned on proven bushing or ball-joint evidence, by side, and the alignment is set after renewal. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28894,29090,29451,29618]);
+], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28894,29090,29451,29618,29843]);

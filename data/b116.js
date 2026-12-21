@@ -1270,3 +1270,25 @@ rows: [
 companion: '<b>Held honestly:</b> BODY SPLIT caution: the Avant (wagon) has a rear wiper; the sedan has NO rear wiper and no blade to buy. On an Avant, the blade length is measured off the removed blade - no length was verified in this build, so none is printed here. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26687,26879,27096,27764,27963,28588,28786,29170,29362,29523]);
+RPF_REGISTER("g|2158", [
+{
+partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Shock Absorber (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Shock Absorber (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Shock Absorber (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Shock Absorber (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: this car uses front struts and rear shock absorbers - the rear units are covered in the rear-shock-absorber entry and the front units in the strut entries; order from those entries. This general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Shock Absorber (general view) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Shock Absorber (general view) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Shock Absorber (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Shock Absorber (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: this car uses front struts and rear shock absorbers - the service forms are covered in the front-suspension-strut and rear-shock-absorber entries. This general view exists so the dampers are findable under either name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29608,29833]);

@@ -861,5 +861,37 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake calipers ARE fitted at all four corners (front/rear and left/right forms differ, and rear calipers carry the parking brake motors); their numbers were not verified in this build - a caliper is condemned on proven leak, seizure or motor evidence, by corner. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Brake Caliper - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted front and rear (the rear calipers carry the electric parking brake actuators); their numbers were not verified in this build - a caliper is condemned on proven seized-piston, slide or leak evidence, by position, after the hose and slides are proven. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25883,26114,26323,26504,26765,27050,27267,27476,27698,27910,28080,28285,28554,28806,28879,29075,29289,29442,29602]);
+], [25883,26114,26323,26504,26765,27050,27267,27476,27698,27910,28080,28285,28554,28806,28879,29075,29289,29442,29602,29827]);
+RPF_REGISTER("g|2159", [
+{
+partId: 'strut-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Strut Assembly (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Strut Assembly (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Strut Assembly (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Strut Assembly (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: front strut assemblies are covered in the front-suspension-strut entry - order from that entry; this general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Strut Assembly (general view) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Strut Assembly (general view) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Strut Assembly (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Strut Assembly (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front strut assembly on this car is covered in the front-suspension-strut entry - order from that entry. This general view exists so the assembly is findable under either name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29609,29834]);

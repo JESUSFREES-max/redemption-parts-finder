@@ -1091,8 +1091,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake pads ARE fitted (rear discs with electric parking brake); their numbers were not verified in this build - pads are condemned on measured thickness, renewed by axle set, and the electric parking brake must be put in service mode before the pistons are retracted. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Rear Brake Pads - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake pads ARE fitted (every trim of this generation uses rear disc brakes); their number was not verified in this build - pads are condemned on measured remaining thickness against the service limit, by axle set, and the electric parking brake is put in service mode before the caliper pistons are retracted. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26068,26761,27046,27263,27472,27695,27906,28076,28876,29285,29598]);
+], [26068,26761,27046,27263,27472,27695,27906,28076,28876,29285,29598,29823]);
 RPF_REGISTER("g|2087", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

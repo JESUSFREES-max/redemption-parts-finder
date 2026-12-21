@@ -497,8 +497,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Wheel Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheel hub/bearing assemblies ARE fitted at each corner (front and rear forms differ); their numbers were not verified in this build - a hub is condemned on proven play and noise evidence under load, by corner. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Wheel Hub Assembly - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Wheel Hub Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Wheel Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Wheel Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel hub/bearing assemblies ARE fitted (front and rear forms differ); their numbers were not verified in this build - a hub is condemned on proven play or roughness evidence by corner, after tire and brake causes are proven out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25882,26135,26394,29616]);
+], [25882,26135,26394,29616,29841]);
 RPF_REGISTER("g|2080", [
 {
 partId: 'fuel-tank', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

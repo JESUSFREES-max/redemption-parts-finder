@@ -912,5 +912,15 @@ rows: [
 { brand: 'Honda', part: 'Heater Hose Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hoses ARE fitted - coolant runs from the engine/water passage to the heater core and back, and the Owners Manual heating/ventilation system serves every 2016 trim. Honda catalogues those runs as heater hoses/pipes in Honda terminology; no separate heater hose CONNECTOR (union/fitting) number for the US 2016 K24W9 was read on a Honda dealer catalog page in this build, so none is printed under this name - confirm by VIN whether the fitting you need is part of a hose assembly before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Heater Hose Connector - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Heater Hose Connector - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Heater Hose Connector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Heater Hose Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hose connectors/junctions ARE fitted in the heater hose runs; their numbers were not verified in this build - a connector is condemned on proven leak or embrittlement evidence at its joint, by position. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26125,26385]);
+], [26125,26385,29806]);

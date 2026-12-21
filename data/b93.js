@@ -1476,8 +1476,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted at each corner (forms differ by corner); their numbers were not verified in this build - a hose is renewed on proven cracking, swelling or leak evidence, by corner, and the system is bled after service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Brake Hose - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted at each corner; their numbers were not verified in this build - a hose is condemned on proven cracking, swelling or internal-restriction evidence (a restricted hose imitates a seized caliper), by position. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25884,26115,26386,26505,26766,27051,27268,27477,27699,27911,28081,28286,28555,28678,28880,29076,29290,29443,29603]);
+], [25884,26115,26386,26505,26766,27051,27268,27477,27699,27911,28081,28286,28555,28678,28880,29076,29290,29443,29603,29828]);
 RPF_REGISTER("g|2137", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

@@ -1184,3 +1184,25 @@ rows: [
 companion: '<b>Held honestly:</b> the timing cover on these engines is sealed with formed-in-place gasket (FIPG) sealant plus O-rings rather than a single cut gasket on most forms; no gasket number was verified in this build - what the cover fitted actually takes is decided on removal, and disturbed O-rings are renewed. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25910,26344,26541,26705,26922,27139,27356,27573,27786,28001,28211,28417,28620,28820,29022,29216,29551]);
+RPF_REGISTER("g|2160", [
+{
+partId: 'control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Control Arm (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Control Arm (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Control Arm (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Control Arm (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front lower control arms are covered in the front-control-arm entry - order from that entry; rear links differ in form and are matched on removal. This general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Control Arm (general view) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Control Arm (general view) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Control Arm (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Control Arm (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the control arms on this car are covered in the front-control-arm entry and the rear suspension entries - order from those entries. This general view exists so the arms are findable under either name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29610,29835]);

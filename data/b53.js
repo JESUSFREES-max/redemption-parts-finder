@@ -892,3 +892,25 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification record: the quattro rear differential fluid spec (and whether an LSD additive form applies) was not verified in this build - no fluid or spec is printed; the wrong fluid in a rear differential is a wear hazard - take the spec from VW/Audi service data for the VIN. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26013,27636,27849,28479,28930,29418]);
+RPF_REGISTER("g|2157", [
+{
+partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Coolant Flange / Outlet - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coolant Flange / Outlet - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Coolant Flange / Outlet - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Coolant Flange / Outlet - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant outlet / water inlet housings ARE fitted (forms differ sharply by engine - plastic housings on some forms); their numbers were not verified in this build - metal-over-plastic applies where a verified metal version exists, and a housing is renewed on proven leak evidence at its joint. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Coolant Flange / Outlet - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Coolant Flange / Outlet - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Coolant Flange / Outlet - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Coolant Flange / Outlet - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant outlet/flange IS fitted at the cylinder-head coolant joint (form differs by engine); its number was not verified in this build - a flange is condemned on proven leak evidence at its joint after its seal is proven, and a plastic flange that has heat-cycled is renewed with its seal, never resealed alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29596,29814]);
