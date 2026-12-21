@@ -882,7 +882,7 @@ rows: [
 companion: '<b>Held honestly:</b> a manual transmission fluid specification was not verified in this build - it applies only to manual-transaxle cars; the grade and capacity are read from the owner manual for this car before any fluid is bought, and automatic cars use the transmission fluid entry instead. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 },
 {
-partId: 'manual-transmission-fluid', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+partId: 'transmission-fluid-manual', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
 title: 'Manual Transmission Fluid - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
 oemBrand: 'Hyundai', oemPart: 'Manual Transmission Fluid - number HELD',
 rows: [

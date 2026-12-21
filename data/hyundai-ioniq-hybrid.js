@@ -1742,7 +1742,7 @@ rows: [
 companion: '<b>Held honestly:</b> an exhaust manifold gasket IS fitted; its number/material was not verified in this build - the gasket is renewed whenever the manifold is removed and matched on removal before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 },
 {
-partId: 'turbo-to-catalyst-gasket', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+partId: 'turbo-outlet-gasket', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
 title: 'Turbo-to-Catalyst Gasket - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (NOT EQUIPPED)',
 oemBrand: 'Hyundai', oemPart: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED on the 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid',
 rows: [
@@ -1792,7 +1792,7 @@ rows: [
 companion: '<b>Held honestly:</b> the hybrid/inverter cooling circuit coolant spec for this car was not verified in this build, so no product or spec is printed - use only the coolant the Hyundai service data names for this VIN; never mix coolant families. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 },
 {
-partId: 'manual-transmission-fluid', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+partId: 'transmission-fluid-manual', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
 title: 'Manual Transmission Fluid - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
 oemBrand: 'Hyundai', oemPart: 'Manual Transmission Fluid - number HELD',
 rows: [
