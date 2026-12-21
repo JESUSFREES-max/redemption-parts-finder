@@ -2222,7 +2222,7 @@ oemBrand: 'Toyota (OEM)', oemPart: '22271-37010',
 rows: [
 { brand: 'Toyota (OEM)', part: '22271-37010', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Fel-Pro', part: '61711 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FFelpro%2FThrottle_Body_Gasket%2F2012%2FFP61711.html' },
-{ brand: 'Toyota (OEM)', part: '22271-37010', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Fel-Pro', part: '61711 (each)', price: 'See today\'s price', where: 'eBay', url: 'https://www.ebay.com/itm/406901512086?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Gasket, throttle body, quantity <b>1</b>: <b>22271-37010</b>, read from a Toyota EPC item list generated for a 2010 Prius VIN (JTDKN3DU1A0048195, 2ZRFXE) which lists this number alongside the intake manifold gasket for that car. Renew it when the throttle body comes off for intake / EGR cleaning. Verify by VIN before ordering, as the source is a single-VIN EPC list rather than a full-range diagram. Source: Toyota EPC item list for 2010 Prius VIN via ToyotaPartsDeal.',
 },
@@ -2252,7 +2252,7 @@ title: 'Rear Main Seal — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '90311-76002',
 rows: [
 { brand: 'Toyota (OEM)', part: '90311-76002', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '90311-76002', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Fel-Pro', part: 'BS 40732 (rear main seal set, qty 1)', price: 'See today\'s price', where: 'eBay', url: 'https://www.ebay.com/itm/285317985716?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Rear engine oil seal, PNC 11401L, quantity <b>1</b>: <b>90311-76002</b> (Type A, per the diagram illustration note). The transaxle and input damper come out to reach it. Factory manual tap-in depth for the rear seal: <b>-1.0 to 1.0 mm</b>. Sources: ToyoDIY US diagram 11-05 Cylinder Block (2012 Prius), Toyota 2ZR-FXE rear crankshaft oil seal repair manual section (mytoyo).',
 },
@@ -3327,7 +3327,7 @@ partId: 'oxygen-sensor', make: 'Toyota', model: 'Prius', submodel: 'Prius', moto
 title: 'Oxygen Sensor (Two-Sensor System — Read Before Ordering) — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '89465-47080',
 rows: [
-{ brand: 'Toyota (OEM)', part: '89465-47080', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: '18039 (each - downstream, Bank 1 Sensor 2)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B00EZQJ3Z8?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '89465-47080', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'GENERAL ENTRY — this car has exactly <b>two</b> exhaust sensors and they are <b>not interchangeable</b>: <b>Bank 1 Sensor 1 (upstream, in the exhaust manifold)</b> is a wideband <b>air/fuel ratio sensor, 89467-52060</b>; <b>Bank 1 Sensor 2 (downstream, in the front exhaust pipe after the converter)</b> is the heated oxygen sensor Toyota literally names <b>SENSOR, OXYGEN — 89465-47080</b> (PartSouq compatibility: ZVW30 US production 08/2009–11/2015, read first-hand this run). Order by position — see the oxygen-sensor-upstream and oxygen-sensor-downstream entries. A “universal” sensor with spliced wires is not a factory repair on either position. Grey rows.'
@@ -3347,7 +3347,7 @@ partId: 'oxygen-sensor-downstream', make: 'Toyota', model: 'Prius', submodel: 'P
 title: 'Oxygen Sensor, Downstream (Heated Oxygen Sensor, Bank 1 Sensor 2) — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '89465-47080',
 rows: [
-{ brand: 'Toyota (OEM)', part: '89465-47080', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: '18039 (each - downstream, Bank 1 Sensor 2)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B00EZQJ3Z8?tag=redemptionm06-20' },
 { brand: 'Denso', part: '234-4400 (each - downstream, after catalytic converter)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FDenso%2FOxygen_Sensor%2F2012%2FNP2344400.html' }, { brand: 'Toyota (OEM)', part: '89465-47080', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Toyota name: <b>SENSOR, OXYGEN (PNC 89465)</b> — the heated oxygen sensor in the front exhaust pipe, downstream of the converter, monitoring catalyst efficiency (its lazy or dead signal is what sets P0420-family and P0136–P0138 codes). Number <b>89465-47080</b> read first-hand from the PartSouq factory-catalog compatibility page: ZVW30, US destination, production 08/2009–11/2015 — the full run. Factory manual: connector passes through a floor grommet into the cabin; heater resistance <b>11–16 ohms at 20 °C</b>; install torque 44 N·m without SST. Quantity: <b>1</b>. Grey rows.'
@@ -3398,7 +3398,7 @@ title: 'Exhaust Manifold Gasket — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '17173-37010',
 rows: [
 { brand: 'Toyota (OEM)', part: '17173-37010', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '17173-37010', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Elring', part: '295.510 (each)', price: 'See today\'s price', where: 'eBay', url: 'https://www.ebay.com/itm/407299208385?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Toyota name: <b>GASKET, EXHAUST MANIFOLD TO HEAD (PNC 17173)</b>, quantity <b>1</b>. <b>SPLIT by engine build plant, shown on the 04/2012 EPC manifold diagram (read first-hand this run): 17173-37010</b> for the Japan-built 2ZR-FXE (mark J — US-market ZVW30 cars are Japan-built, so this is the US number) and <b>17173-0T020</b> for the UK-built engine (mark L, European cars). Identify by the engine-origin mark / VIN, not by year. Single-use: the factory procedure installs a new gasket with new nuts at <b>26 N·m</b>. Grey rows.'
 },
