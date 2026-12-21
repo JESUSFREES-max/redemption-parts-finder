@@ -1192,5 +1192,15 @@ rows: [
 { brand: 'Hyundai', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> windshield washer fluid is a generic consumable; no Hyundai number applies and none is printed - any standard washer fluid serves, with a freeze-rated mix for winter. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Windshield Washer Fluid - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> windshield washer fluid is a consumable specification item, not a numbered part: a freeze-protected washer fluid suited to the season is used and the reservoir is kept topped up - there is no vehicle part number for it. A system that will not spray is diagnosed at the pump, hoses and jets (see those entries), not by fluid choice. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28950,29158,29348]);
+], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28950,29158,29348,29532]);

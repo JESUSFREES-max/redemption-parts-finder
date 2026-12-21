@@ -1497,5 +1497,15 @@ rows: [
 { brand: 'Hyundai', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> vacuum hoses are fitted in standard sizes; no Hyundai number applies to bulk vacuum hose and none is printed - hose is matched by inside diameter on removal, and every disturbed connection is proven sealed on refit. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Vacuum Hose - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum hoses are matched by internal diameter, wall form and the routing on the actual car - there is no single part number for this part type; a hose is condemned on proven cracking, collapse or leak testing (smoke/vacuum), and emissions-related vacuum faults are proven before hoses are replaced on suspicion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948,28158,28364,28578,28757,28971,29167,29359]);
+], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948,28158,28364,28578,28757,28971,29167,29359,29538]);

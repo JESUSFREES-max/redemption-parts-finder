@@ -1113,5 +1113,15 @@ rows: [
 { brand: 'Hyundai', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: this is the drive-belt view of the tensioner covered in the belt-tensioner entry - order once, from that entry. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Drive Belt Tensioner - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a drive belt tensioner IS fitted for the accessory belt; its number was not verified in this build - a tensioner is condemned on proven pulley-bearing, spring-tension and belt-tracking evidence with the belt off, and is judged together with the belt and idlers (see those entries). Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26023,26216,26455,26675,26865,27082,27304,27514,27735,27945,28155,28361,28575,28754,28968,29356]);
+], [26023,26216,26455,26675,26865,27082,27304,27514,27735,27945,28155,28361,28575,28754,28968,29356,29536]);

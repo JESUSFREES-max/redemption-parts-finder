@@ -957,8 +957,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a key fob battery IS fitted; its size was not verified in this build - the removed battery is read for its size marking and matched exactly before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-battery', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Key Fob Battery - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Key Fob Battery - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Key Fob Battery - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a key fob battery IS fitted; the cell type is decided by the fob fitted to the car and is printed on the removed cell - match the removed cell exactly rather than ordering by model name. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26656,26885,27102,27324,27534,27747,27973,28176,28379,29176]);
+], [26656,26885,27102,27324,27534,27747,27973,28176,28379,29176,29491]);
 RPF_REGISTER("g|2137", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

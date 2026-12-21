@@ -1226,5 +1226,15 @@ rows: [
 { brand: 'Hyundai', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rear wiper blade IS fitted on this hatchback; its length/number was not verified in this build - match by measured length and arm connector on the car. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Rear Wiper Blade - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> BODY SPLIT caution: the Avant (wagon) has a rear wiper; the sedan has NO rear wiper and no blade to buy. On an Avant, the blade length is measured off the removed blade - no length was verified in this build, so none is printed here. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26687,26879,27096,27764,27963,28588,28786,29170,29362]);
+], [26687,26879,27096,27764,27963,28588,28786,29170,29362,29523]);

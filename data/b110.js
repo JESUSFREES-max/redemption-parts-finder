@@ -1290,5 +1290,15 @@ rows: [
 { brand: 'Hyundai', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C desiccant/receiver-drier element IS fitted (in-condenser or separate form not verified in this build); its number was not verified - the desiccant is renewed whenever the system is opened, and matched on removal before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'A/C Desiccant / Receiver-Drier - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C desiccant element IS fitted (cartridge form in the condenser/receiver area on this car); its number was not verified in this build - the desiccant is renewed whenever the refrigerant circuit is opened for repair, matched by the form fitted. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26031,26244,26340,26555,26895,27112,27285,27550,27716,27928,28186,28389,28546,28770,28974,29186,29376]);
+], [26031,26244,26340,26555,26895,27112,27285,27550,27716,27928,28186,28389,28546,28770,28974,29186,29376,29501]);

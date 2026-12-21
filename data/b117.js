@@ -964,5 +964,15 @@ rows: [
 { brand: 'Hyundai', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is a specification record, not a buyable part: capacities, plug gap, torque and fluid specs for this engine are taken from the underhood labels and the Hyundai service data for the exact VIN - no spec is printed here because none was verified in a primary Hyundai source in this build. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Engine Specifications - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine specifications are reference data, not a buyable part: the figures that decide parts on this car (engine code, displacement, oil and coolant capacities, torque figures) come from the owner\'s manual and workshop data for the actual car\'s engine code - those pages were not re-read in this build, so no figures are printed here. The engine code on the car is the referee for every engine part in this catalog. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28943,29342]);
+], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28943,29342,29530]);

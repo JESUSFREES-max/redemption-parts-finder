@@ -1379,8 +1379,18 @@ rows: [
 { brand: 'Hyundai', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the fuel filter arrangement on this car (in-tank serviceable vs lifetime module filter) was not verified in this build, so no form or number is printed - confirm the service form before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fuel Filter - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filter IS fitted on this car (in-tank form integrated with the pump module area on US gasoline cars); its number/form was not verified in this build - filter service form is matched by what is fitted to the car, and a filter is renewed on proven restriction evidence or the maker\'s schedule, not on a guess. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28910,29108,29318]);
+], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28910,29108,29318,29534]);
 RPF_REGISTER("g|1984", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

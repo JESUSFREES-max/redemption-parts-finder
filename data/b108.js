@@ -536,8 +536,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is replaced on proven leakage or restriction traced to it, and the removed condenser is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'A/C Condenser - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator; its number was not verified in this build - a condenser is renewed on proven leak or restriction evidence, and the desiccant is renewed with it whenever the system is opened. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545,28769,28973,29185]);
+], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545,28769,28973,29185,29500]);
 RPF_REGISTER("g|2065", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -700,5 +710,15 @@ rows: [
 { brand: 'Hyundai', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is a generic accessory slot, not a Hyundai part: no Hyundai number applies and none is printed - use only a charger/maintainer whose maker rates it for this car\'s integrated 12V lithium arrangement and follow the car\'s jump/charge procedure in the owner\'s manual; a conventional lead-acid-only charger is not assumed safe here. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-charger', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Battery Charger / Maintainer - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a battery charger/maintainer is a shop accessory, not a part fitted to this car - there is no vehicle part number for it; the 12V battery itself is covered in the battery-12v entry, and charging faults are proven with battery and alternator testing before anything is ordered. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26663,26892,27109,27331,27541,27754,27980,28183,28386,28600,28798,29001,29183,29374]);
+], [26663,26892,27109,27331,27541,27754,27980,28183,28386,28600,28798,29001,29183,29374,29498]);

@@ -1388,5 +1388,15 @@ rows: [
 { brand: 'Lexus', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the tire size for this car is read off the tire sidewall and the driver-door placard for this car before buying - sizes differ by wheel option, and all four are matched; see also the tires entry for this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Tire - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tires are a size/spec item, not a single part number: the size, load index and speed rating are read from the tire placard on the driver\'s door jamb of the actual car (sizes differ by wheel option) - that placard was not read in this build, so no size is printed here. Tires are matched as a set by placard size and renewed in axle pairs at minimum. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26664,26902,27119,27332,27542,27755,27981,28193,28396,28601]);
+], [26664,26902,27119,27332,27542,27755,27981,28193,28396,28601,29507]);

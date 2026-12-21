@@ -649,5 +649,15 @@ rows: [
 { brand: 'Hyundai', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel tank IS fitted; its number was not verified in this build - a tank is ordered by VIN and only condemned on proven leak/damage evidence. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fuel Tank - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted (quattro cars use a saddle form over the propshaft, front-wheel-drive cars a different form - NOT interchangeable); its number was not verified in this build - a tank is condemned only on proven leak or damage evidence, and the drivetrain form must match the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26163,26409,26597,26807,27039,27256,27465,27688,27899,28124,28325,28515,28761,28916,29135,29324]);
+], [26163,26409,26597,26807,27039,27256,27465,27688,27899,28124,28325,28515,28761,28916,29135,29324,29535]);

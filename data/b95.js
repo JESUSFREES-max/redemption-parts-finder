@@ -937,5 +937,15 @@ rows: [
 { brand: 'Hyundai', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a heater core IS fitted; its number was not verified in this build - a core is condemned on proven leak/restriction evidence, and coolant is renewed on refit. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Heater Core - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater core IS fitted in the HVAC case; its number was not verified in this build - a core is condemned on proven leak or flow evidence (coolant loss, sweet smell, fogged glass, one-side heat loss proven by hose temperatures), never on a no-heat complaint alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25449,25895,26246,26480,26557,26897,27114,27287,27552,27718,27930,28188,28391,28548,28772,28976,29188,29378]);
+], [25449,25895,26246,26480,26557,26897,27114,27287,27552,27718,27930,28188,28391,28548,28772,28976,29188,29378,29503]);

@@ -1077,5 +1077,15 @@ rows: [
 { brand: 'Hyundai', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake/tail bulbs are fitted where the lamp form is bulb-type (LED forms have no serviceable bulb); the bulb size by position/year was not verified in this build - match by the number printed on the removed bulb. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Brake Light Bulb - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Brake Light Bulb - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake light bulbs are a bulb-type item: the bulb type is read from the removed bulb or the bulb chart in the owner\'s manual for the actual car - that chart was not read in this build, so no bulb type is printed here. LED-equipped cars have no replaceable bulb for this position. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26682,26873,27090,27312,27522,27743,27958,28163,28367,28583,28782,28984,29198,29385]);
+], [26682,26873,27090,27312,27522,27743,27958,28163,28367,28583,28782,28984,29198,29385,29518]);

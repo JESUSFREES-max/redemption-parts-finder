@@ -1067,8 +1067,18 @@ rows: [
 { brand: 'Hyundai', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is a specification/consumable record: the A/C compressor oil type for this hybrid\'s electric compressor was not verified in a primary Hyundai source in this build, so no oil type is printed - using the wrong oil in a high-voltage electric compressor is an insulation hazard; take the oil spec from Hyundai service data for the VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'A/C Compressor Oil - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C compressor oil is a specification item, not a numbered part: the oil type and quantity are decided by the compressor fitted and the underhood label of the actual car, neither of which was read in this build - no oil spec is printed here. The system total and the amount replaced with a renewed component come from the label and the compressor maker. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394,28551,28774,28978,29191,29380]);
+], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394,28551,28774,28978,29191,29380,29506]);
 RPF_REGISTER("g|2110", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

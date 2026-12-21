@@ -976,8 +976,18 @@ rows: [
 { brand: 'Dodge', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a spare tire form for this van was not verified in this build - the spare size is read from the spare fitted, where equipped, before buying. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Spare Tire - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a space-saver spare tire IS fitted on most US cars; its size/number were not verified in this build - the spare size is read from the sidewall of the spare actually in the trunk, and a spare is condemned on age and cracking as well as tread. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801]);
+], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29512]);
 RPF_REGISTER("g|2140", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

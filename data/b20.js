@@ -716,8 +716,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> A/C refrigerant is used on this car; its type and charge were not verified in this build - the refrigerant type is read from the underhood label on the specific car before buying or charging, never guessed, so this part type is held rather than printed unverified. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'A/C Refrigerant - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C refrigerant is a specification item, not a numbered part: this car predates the R-1234yf changeover in the US fleet and the system is charged by weight to the figure on the underhood label of the actual car - that label figure was not read in this build, so no charge weight is printed here. Refrigerant is handled only with recovery equipment by a certified technician. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26559,26899,27116,27289,27554,27720,27932,28190,28393,28550,29190]);
+], [26559,26899,27116,27289,27554,27720,27932,28190,28393,28550,29190,29505]);
 RPF_REGISTER("g|2108", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -808,5 +818,15 @@ rows: [
 { brand: 'Dodge', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the fuel specification for this van (regular unleaded gasoline; flex-fuel E85 capability varies by build) was not verified in a primary Mopar/FCA source in this build - the fuel requirement is read from the fuel door label and the owner documentation for the specific van before fueling advice is given. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fuel (Spec) - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fuel (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel is a specification item, not a buyable part: this turbo engine\'s required octane is the figure printed on the fuel filler flap and in the owner\'s manual for the actual car - that figure was not re-read in this build, so none is printed here. The flap label on the car is the referee. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26593,26799,27031,27248,27680,27891,28317,28507,28758]);
+], [26593,26799,27031,27248,27680,27891,28317,28507,28758,29533]);

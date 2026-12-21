@@ -1092,5 +1092,15 @@ rows: [
 { brand: 'Hyundai', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fog lamps are fitted on equipped trims only (assembly and bulb forms differ); their numbers were not verified in this build - confirm the car is equipped and order by side/form from the actual car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Fog Light - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front fog lights ARE fitted on most trims (lamp and bulb forms differ); their numbers were not verified in this build - a fog light is matched by side and form on the car, and a bulb-only fault is proven before an assembly is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28985,29386]);
+], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28985,29386,29519]);

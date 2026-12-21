@@ -947,5 +947,15 @@ rows: [
 { brand: 'Lexus', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the exterior bulb chart for this car was not verified in this build - each bulb type is read off the bulb removed at that position before buying, and LED positions are serviced as their assembly entries describe. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Exterior Light Bulbs - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: exterior bulbs are covered by position in the headlight, turn-signal, brake-light, fog-light and license-plate entries - order by position from those entries, never from this general view; the bulb chart in the owner\'s manual for the actual car is the referee for every bulb type. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26461,26685,26876,27093,27315,27525,27746,27961,28166,28370,28586]);
+], [26461,26685,26876,27093,27315,27525,27746,27961,28166,28370,28586,29521]);

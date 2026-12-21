@@ -725,8 +725,18 @@ rows: [
 { brand: 'Hyundai', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> blend/mode door actuators ARE fitted (positions differ); their numbers were not verified in this build - an actuator is condemned on proven scan/command testing by position. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Blend Door Actuator - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> blend/mode door actuators ARE fitted (several flap motors, positions differ); their numbers were not verified in this build - an actuator is condemned on proven adaptation, live-data and power/ground testing at that flap motor, and position must match. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26032,26247,26481,26558,26898,27115,27288,27553,27719,27931,28189,28392,28549,28773,28977,29189,29379]);
+], [26032,26247,26481,26558,26898,27115,27288,27553,27719,27931,28189,28392,28549,28773,28977,29189,29379,29504]);
 RPF_REGISTER("g|2068", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1009,5 +1019,15 @@ rows: [
 { brand: 'Hyundai', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> turn signal bulbs are fitted where the lamp form is bulb-type (LED forms have no serviceable bulb); the bulb size by position/year was not verified in this build - match the bulb by the number printed on the removed bulb. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turn-signal-bulb', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Turn Signal Bulb - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Turn Signal Bulb - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turn signal bulbs are a bulb-type item: the bulb type is read from the removed bulb or the bulb chart in the owner\'s manual for the actual car - that chart was not read in this build, so no bulb type is printed here. LED-equipped cars have no replaceable bulb for this position. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26681,26872,27089,27311,27521,27742,27957,28162,28366,28582,28781,28983,29197,29384]);
+], [26681,26872,27089,27311,27521,27742,27957,28162,28366,28582,28781,28983,29197,29384,29517]);

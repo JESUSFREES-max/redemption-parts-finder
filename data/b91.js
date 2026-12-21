@@ -1282,5 +1282,15 @@ rows: [
 { brand: 'Hyundai', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: spare equipment on this car is covered in the spare-tire entry (compact spare if equipped, otherwise the Tire Mobility Kit) - this kit view is answered from that entry; order once. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Spare Tire & Jack Kit - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire and jack kit IS fitted on most US cars (space-saver form under the trunk floor); its contents/number were not verified in this build - kit contents are matched against what is actually in the trunk of the car, and a missing jack or tool is replaced by form, not by a guessed kit number. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26036,26668,26906,27123,27336,27546,27759,27985,28197,28400,28604,28800,29004,29201,29390]);
+], [26036,26668,26906,27123,27336,27546,27759,27985,28197,28400,28604,28800,29004,29201,29390,29511]);

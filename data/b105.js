@@ -838,5 +838,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the engine oil specification for this car was not verified in this build - the viscosity grade and specification are taken from the owner documentation / oil filler cap for this exact car before any oil claim is printed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Engine Oil - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Engine Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine oil is a specification item, not a numbered part: the oil must meet the VW spec printed for this engine in the owner\'s manual and on the oil information for the actual car - that spec figure was not re-read in this build, so no spec number is printed here. Capacity and viscosity come from the manual for the car; oil is judged by the manual\'s consumption and condition guidance, not by colour alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26643,26846,27000,27217,27426,27666,27879,28344]);
+], [26643,26846,27000,27217,27426,27666,27879,28344,29529]);

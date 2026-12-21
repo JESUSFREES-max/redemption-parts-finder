@@ -1128,5 +1128,15 @@ rows: [
 { brand: 'Hyundai', part: 'Power Steering Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this car uses electric (motor-driven) power steering with no hydraulic fluid circuit - there is no power steering fluid to service; this record exists so the spec slot is answered honestly, and no product is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Power Steering Fluid - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Power Steering Fluid - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Power Steering Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Power Steering Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DESIGN SPLIT caution: earlier B8 cars use a hydraulic rack filled from the power steering reservoir, while later B8.5 cars use an electromechanical rack with NO power steering fluid at all. On a hydraulic car the fluid spec is the one printed for the car in its manual - that spec was not re-read in this build, so none is printed here; on an electromechanical car there is nothing to fill. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27675,27888,28146,28354,28949,29347]);
+], [27675,27888,28146,28354,28949,29347,29531]);

@@ -798,8 +798,18 @@ rows: [
 { brand: 'Hyundai', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> TPMS sensors ARE fitted (one per road wheel); their number/frequency was not verified in this build - a sensor is matched by frequency and form off the removed sensor, and relearned after replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'TPMS Sensor - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DESIGN SPLIT caution: earlier B8 cars use direct TPMS with a sensor in each wheel, while later B8.5 cars use indirect (ABS-based) TPMS with NO wheel sensors at all. Which system a given car takes is decided by its year and equipment - check the actual car before ordering any sensor. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29003,29389]);
+], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29003,29389,29510]);
 RPF_REGISTER("g|1495", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,

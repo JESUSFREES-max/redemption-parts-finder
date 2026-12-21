@@ -1558,5 +1558,15 @@ rows: [
 { brand: 'Chevrolet', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> lug nuts ARE fitted; their thread and seat form were not verified in this build - the thread and seat are matched to the nut and wheel removed from this car before ordering, and torque is set from the owner manual for this car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lug-nuts', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Lug Nuts - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Lug Nuts - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Lug Nuts - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car uses lug BOLTS rather than lug nuts (the tree\'s lug-nut type is covered here as the wheel-fastener entry); their number and thread spec were not verified in this build - fasteners are matched by thread, seat form and length measured on a removed bolt, and torqued to the figure in the owner\'s manual for the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26666,26904,27121,27334,27544,27757,27983,28195,28398]);
+], [26666,26904,27121,27334,27544,27757,27983,28195,28398,29509]);

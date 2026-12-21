@@ -956,8 +956,18 @@ rows: [
 { brand: 'Hyundai', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the Tire Mobility Kit is the same equipment covered in the tire-repair-kit entry on cars without a compact spare - order once, from that entry. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Tire Mobility Kit - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a tire mobility kit (sealant + inflator) is fitted on cars built without a spare; whether this car carries a spare or a mobility kit is decided by what is in its trunk - the sealant bottle has an expiry date and is renewed on date or after use, matched by the bottle form in the kit. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29006,29203,29392]);
+], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29006,29203,29392,29514]);
 RPF_REGISTER("g|2112", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

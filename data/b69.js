@@ -598,5 +598,15 @@ rows: [
 { brand: 'Hyundai', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tail light assemblies ARE fitted (bulb vs LED forms by trim/year differ, left/right differ); their numbers were not verified in this build - an assembly is ordered by side and lamp form from the actual car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Tail Light Assembly - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Tail Light Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tail light assemblies ARE fitted (bulb and LED forms differ by year/equipment, and sedan vs Avant forms differ); their numbers were not verified in this build - an assembly is matched by body style, lamp form and side on the car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25933,26221,26460,26680,26871,27088,27310,27520,27741,27956,28161,28581,28780,28982,29196,29383]);
+], [25933,26221,26460,26680,26871,27088,27310,27520,27741,27956,28161,28581,28780,28982,29196,29383,29516]);
