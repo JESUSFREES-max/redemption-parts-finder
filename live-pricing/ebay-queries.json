@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21T09:39:27.602920+00:00",
+ "generatedAt": "2026-12-21T13:45:19.995538+00:00",
  "source": "index.html + data/*.js ebay.com/sch/i.html _nkw values (510 files scanned)",
- "uniqueQueries": 251,
- "totalEbaySearchRowOccurrences": 674,
+ "uniqueQueries": 245,
+ "totalEbaySearchRowOccurrences": 649,
  "queries": [
   {
    "query": "FRAM CF12157 cabin air filter",
@@ -94,10 +94,6 @@
   },
   {
    "query": "FRAM CA10755 air filter",
-   "rows": 6
-  },
-  {
-   "query": "GM 23281440 cabin air filter",
    "rows": 6
   },
   {
@@ -205,10 +201,6 @@
    "rows": 4
   },
   {
-   "query": "NGK 1501 DFH6B-11A spark plug",
-   "rows": 4
-  },
-  {
    "query": "Lexus 90919-01249 spark plug",
    "rows": 4
   },
@@ -257,10 +249,6 @@
    "rows": 4
   },
   {
-   "query": "Honda 17220-6MA-J01 air filter",
-   "rows": 4
-  },
-  {
    "query": "ACDelco PF48E oil filter",
    "rows": 4
   },
@@ -285,10 +273,6 @@
    "rows": 4
   },
   {
-   "query": "Lexus 04152-YZZA1 oil filter",
-   "rows": 4
-  },
-  {
    "query": "Toyota 90919-01263 spark plug",
    "rows": 4
   },
@@ -309,10 +293,6 @@
    "rows": 4
   },
   {
-   "query": "NGK 94956 ILNFR9B7G spark plug",
-   "rows": 4
-  },
-  {
    "query": "GM 12688094 spark plug",
    "rows": 4
   },
@@ -327,10 +307,6 @@
   {
    "query": "Toyota 90919-01191 spark plug",
    "rows": 4
-  },
-  {
-   "query": "FRAM CF11966 cabin filter",
-   "rows": 3
   },
   {
    "query": "DENSO DXE22H11C spark plug",
