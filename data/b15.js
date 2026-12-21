@@ -1067,8 +1067,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil pan on this engine is sealed in two sections (upper/lower) and the sealing form (gasket vs sealant by section) was not verified in this build - no form or number is printed; see the oil-pan-sealant entry already in the catalog, and match the sealing method to the section being resealed. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oil Pan Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan on these engines is sealed with formed-in-place gasket (FIPG) sealant rather than a cut gasket on most forms; no gasket number was verified in this build - a pan is resealed on proven leak evidence at the joint after the drain plug and filter joints are proven dry first. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28821,29023,29217,29402]);
+], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28821,29023,29217,29402,29552]);
 RPF_REGISTER("g|2063", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

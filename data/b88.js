@@ -1531,8 +1531,18 @@ rows: [
 { brand: 'Hyundai', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an engine water pump IS fitted; its number was not verified in this build - a pump is condemned on bearing/play/leak evidence, not on mileage alone. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Water Pump - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump IS fitted (the 2.5L uses an electric pump, the V6 a belt-driven pump in detail); its number was not verified in this build - a pump is condemned on proven bearing, leak or flow evidence, and the drive form on the actual car is the referee. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20681,21358,25851,26060,26563,26725,26954,27171,27388,27605,27819,28031,28223,28651,28849,29267]);
+], [20681,21358,25851,26060,26563,26725,26954,27171,27388,27605,27819,28031,28223,28651,28849,29267,29582]);
 RPF_REGISTER("g|1739", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,

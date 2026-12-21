@@ -1054,8 +1054,18 @@ rows: [
 { brand: 'Hyundai', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> intake manifold gaskets ARE fitted; their numbers were not verified in this build - a vacuum leak is proven by smoke/propane testing before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Intake Manifold Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an intake manifold gasket IS fitted (form differs by engine); its number was not verified in this build - a gasket is renewed whenever the manifold is removed, matched to the manifold fitted. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213,28420,28623,28823,29025,29219]);
+], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213,28420,28623,28823,29025,29219,29554]);
 RPF_REGISTER("g|2042", [
 {
 partId: 'wiper-blades-front', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

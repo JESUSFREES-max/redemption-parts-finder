@@ -550,8 +550,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine mounts ARE fitted (left/right, hydraulic form); their numbers were not verified in this build - a mount is condemned on proven collapse/fluid-leak/vibration evidence, and mounts are renewed in pairs where the design calls for it. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Engine Mount - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted (positions and forms differ by engine and drivetrain); their numbers were not verified in this build - a mount is condemned on proven collapse, cracking or vibration evidence, and position must match the car. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25859,26043,26304,26486,26697,26914,27131,27348,27565,27779,27993,28409,28612,28812,29014,29208,29395]);
+], [25859,26043,26304,26486,26697,26914,27131,27348,27565,27779,27993,28409,28612,28812,29014,29208,29395,29543]);
 RPF_REGISTER("g|2052", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -712,5 +722,15 @@ rows: [
 { brand: 'Hyundai', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a PCV valve IS fitted; its number was not verified in this build - a PCV fault is proven by vacuum/flow testing and oil-consumption evidence before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'PCV Valve - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted (form and location differ by engine); its number was not verified in this build - a valve is renewed on proven rattle/flow testing or as scheduled maintenance, never guessed by thread size alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26057,26309,26492,26711,26928,27145,27362,27579,27790,28007,28216,28423,28626,28826,29028,29222]);
+], [26057,26309,26492,26711,26928,27145,27362,27579,27790,28007,28216,28423,28626,28826,29028,29222,29557]);

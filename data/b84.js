@@ -1394,5 +1394,15 @@ rows: [
 { brand: 'Hyundai', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted; its number was not verified in this build - a front-seal leak is proven by cleaning and re-inspection (and ruling out the cover/pan) before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Crankshaft Front Seal - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted behind the crank pulley; its number was not verified in this build - a seal is renewed on proven leak evidence at the front cover after the pulley bolt and washer are counted as one-time-use hardware where the manual calls for it. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26355,26607,26721,26938,27155,27372,27589,27803,28015,28270,28433,28636,28834,29038,29232]);
+], [26355,26607,26721,26938,27155,27372,27589,27803,28015,28270,28433,28636,28834,29038,29232,29567]);

@@ -655,8 +655,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a main engine radiator IS fitted (automatic versions add transmission-cooling connections - forms differ); its number was not verified in this build - a radiator is ordered by transmission/drivetrain form from the actual car, and condemned on proven leak/restriction evidence. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Radiator - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted (forms differ by engine and by Hybrid vs gas cooling layout); its number was not verified in this build - a radiator is condemned on proven leak or restriction evidence, and the transmission-cooler connections are counted where fitted. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11086,12146,12180,25853,26059,26311,26493,26723,26952,27169,27386,27603,27817,28029,28221,28447,28848,29052,29427]);
+], [11086,12146,12180,25853,26059,26311,26493,26723,26952,27169,27386,27603,27817,28029,28221,28447,28848,29052,29427,29580]);
 RPF_REGISTER("g|1187", [
 {
 partId: 'transmission-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,

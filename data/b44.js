@@ -855,8 +855,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the hybrid inverter cooling radiator / sub-radiator arrangement for this car was not verified in this build - which core the specific car carries for the inverter loop is confirmed by VIN before ordering; the inverter loop is bled and filled to the hybrid procedure after any opening. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Hybrid Inverter Radiator - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hybrid Inverter Radiator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> HYBRID ONLY: an inverter radiator IS fitted on Hybrid models only - gas models have no inverter cooling circuit and nothing to buy here. Its number was not verified in this build - a radiator is condemned on proven leak evidence in the inverter loop, which is bled separately from the engine loop. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26494,29053]);
+], [26494,29053,29581]);
 RPF_REGISTER("g|2124", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

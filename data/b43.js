@@ -773,8 +773,18 @@ rows: [
 { brand: 'Hyundai', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a valve cover gasket IS fitted; its number was not verified in this build - an oil leak at the cover is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Valve Cover Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a valve cover gasket IS fitted (form differs by engine - the V6 carries two); its number was not verified in this build - a gasket is renewed on proven weep/leak evidence at the cover joint, and the spark plug tube seals are counted with it where the design carries them. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25860,26044,26305,26487,26698,26915,27132,27349,27566,27780,27994,28204,28410,28613,28813,29015,29209]);
+], [25860,26044,26305,26487,26698,26915,27132,27349,27566,27780,27994,28204,28410,28613,28813,29015,29209,29544]);
 RPF_REGISTER("g|2067", [
 {
 partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

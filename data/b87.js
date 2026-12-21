@@ -606,5 +606,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a mass air flow sensor (G70) IS fitted in the intake tract on this 2.0T; its number was not verified in this build - a MAF is condemned on proven live-data evidence after the intake is proven sealed, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Mass Air Flow Sensor - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted on the intake tract of the gas engines (the Hybrid meters air differently in detail); its number was not verified in this build - a sensor is condemned on proven signal testing after the intake tract is proven sealed and the filter renewed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26343,26517,26704,26921,27138,27355,27572,27785,28000,28210,28416,28819,29021,29215,29401]);
+], [26343,26517,26704,26921,27138,27355,27572,27785,28000,28210,28416,28819,29021,29215,29401,29550]);

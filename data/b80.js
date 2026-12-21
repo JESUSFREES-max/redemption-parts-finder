@@ -1107,8 +1107,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain IS fitted (the 2.0T is chain-driven); the chain-only number was not verified in this build - chains are renewed on proven stretch/guide-wear evidence, normally as a kit with guides and tensioner (see the timing-chain-kit entry, which is already in the catalog). Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Timing Chain - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain IS fitted (all engines in this generation are chain-driven); the chain-only number was not verified in this build - chains are renewed on proven stretch/guide-wear evidence, normally as a kit with guides and tensioner (see the timing-chain-kit entry). (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609,28810,29011,29205,29394]);
+], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609,28810,29011,29205,29394,29540]);
 RPF_REGISTER("g|2138", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

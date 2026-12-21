@@ -367,5 +367,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a head gasket set IS used on a head job on this engine; its number was not verified in this build - a set is counted against buying the head gasket, intake/exhaust gaskets and seals separately before ordering (one-box vs separate-parts total), and head bolts on this engine are one-time-use torque-to-yield. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Head Gasket Set - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket set IS fitted (contents differ sharply by engine - the V6 set covers two heads); its number was not verified in this build - head work starts with proven leak evidence (pressure, leak-down, combustion-gas testing) and the set contents are counted against the job before ordering. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622,28822,29024,29218,29403]);
+], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622,28822,29024,29218,29403,29553]);

@@ -786,5 +786,59 @@ rows: [
 { brand: 'Hyundai', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether the oil pan on this engine is sealed with formed gasket, sealant, or both was not verified in this build, so no sealant product is printed - confirm the pan-sealing arrangement before ordering (see the oil pan gasket entry). Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oil Pan Sealant - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil pan sealant is a specification item, not a numbered part: these engines seal the pan with the maker\'s formed-in-place gasket sealant - the spec named for the engine fitted was not re-read in this build, so none is printed here. Sealant is applied to a clean, dry joint per the maker\'s bead and timing instructions. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25987,26614,26748,26945,27162,27379,27596,27810,28022,28277,28440,28643,28841,29045,29239]);
+], [25987,26614,26748,26945,27162,27379,27596,27810,28022,28277,28440,28643,28841,29045,29239,29573]);
+RPF_REGISTER("g|2147", [
+{
+partId: 'crank-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Crankshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Crankshaft Position Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Crankshaft Position Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Crankshaft Position Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: this is the general crank-position view of the sensor covered in the crankshaft-position-sensor entry - order once, from that entry. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Crankshaft Position Sensor (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Crankshaft Position Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Position Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Position Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: this is the same part covered in the crankshaft-position-sensor entry - order from that entry; this general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29408,29562]);
+RPF_REGISTER("g|2148", [
+{
+partId: 'cam-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Camshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Camshaft Position Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Camshaft Position Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Camshaft Position Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: this is the general cam-position view of the sensor covered in the camshaft-position-sensor entry - order once, from that entry. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Camshaft Position Sensor (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Camshaft Position Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Camshaft Position Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Camshaft Position Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: this is the same part covered in the camshaft-position-sensor entry - order from that entry; this general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29409,29563]);

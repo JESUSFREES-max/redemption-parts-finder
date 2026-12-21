@@ -1271,16 +1271,6 @@ rows: [
 companion: '<b>Held honestly:</b> the dual-battery diesel cable arrangement was context-verified in batches 1332-1335 (battery cables held there too), but no terminal-end number was verified in a primary Ford source, so none is printed. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 },
 {
-partId: 'battery-terminal-ends', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Battery Terminal Ends — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Battery Terminal Ends — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Battery Terminal Ends — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Battery Terminal Ends — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery cable terminal ends ARE fitted at the 12V battery posts (the battery itself was covered in the Batteries batches). The sources read in this build print no part number for the terminal ends and do not settle whether they are serviced separately from the cables (covered as battery cables in the Electrical batches), so none is printed. Corroded/loose ends are a first check on this car’s booked complaint pattern — a crank/no-start starts at the terminals before any part is condemned. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
 partId: 'battery-terminal-ends', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Battery Terminal Ends - 2016 Honda CR-V 2.4L K24W9 (HELD)',
 oemBrand: 'Honda', oemPart: 'Battery Terminal Ends - number HELD',
@@ -1440,7 +1430,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> battery terminal ends ARE fitted (the battery lives in the trunk on this car, with a pyrotechnic disconnect on the positive side); their numbers/forms were not verified in this build - terminals are condemned on proven voltage-drop and clamp-integrity testing, never on appearance alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25962,26237,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28997,29179,29370,29494]);
+], [25962,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28997,29179,29370,29494]);
 RPF_REGISTER("g|2038", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

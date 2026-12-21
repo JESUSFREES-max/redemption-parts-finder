@@ -3168,13 +3168,22 @@ companion: '<b>Not equipped:</b> there is no ICCU on this car. The Integrated Ch
 },
 {
 partId: 'battery-terminal-ends', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Battery Terminal Ends — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Battery Terminal Ends — number HELD',
+title: 'Battery Terminal Ends — 2013 Hyundai Elantra Sedan 1.8L Nu MPI',
+oemBrand: 'Hyundai', oemPart: '91980-3X010',
 rows: [
-{ brand: 'Hyundai', part: 'Battery Terminal Ends — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Battery Terminal Ends — number HELD', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Hyundai', part: '91982-C7010', dePick: true, price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '91982-C7010', dePick: true, price: '—', where: 'CarParts.com', nolisting: true },
+{ brand: 'Hyundai', part: '91982-C7010', dePick: true, price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Hyundai', part: '91980-3X010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '91980-3X010', price: '—', where: 'CarParts.com', nolisting: true },
+{ brand: 'Hyundai', part: '91980-3X010', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/166032767544?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Dorman', part: '926-840', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0GCBFDPM1?tag=redemptionm06-20' },
+{ brand: 'Dorman', part: '926-840', price: '—', where: 'CarParts.com', nolisting: true },
+{ brand: 'Dorman', part: '926-840', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: '<b>Held honestly:</b> battery cable terminal ends ARE fitted at the 12V battery posts (the battery itself was covered in the Batteries batches). The sources read in this build print no part number for the terminal ends and do not settle whether they are serviced separately from the cables (covered as battery cables in the Electrical batches), so none is printed. Corroded/loose ends are a first check on this car’s booked complaint pattern — a crank/no-start starts at the terminals before any part is condemned. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+companion: 'The positive terminal end on this car is Hyundai <b>91980-3X010</b>. <b>De\'s Pick — the upgrade:</b> Hyundai <b>91982-C7010</b>, the later-design positive terminal De specs for this job — it is the terminal on Redemption quote QT-0000395 for this car — and the rows marked De\'s Pick above are that terminal. The aftermarket route is the <b>Dorman 926-840</b>: copper, positive, pressure-contact; Dorman crosses it to 919803X010 (the same number as 91980-3X010) and catalogs it for the 2011–2013 Elantra. Why this entry matters on THIS car: the crank/no-start this Elantra came in with in December 2026 traced to the positive terminal itself — a clamp that would not tighten down — together with a lost idle learn after the battery had been off the car. The connection was reseated, the idle relearned, and the car restarted clean; the terminal replacement is the permanent fix and is quoted on QT-0000395. Fitting notes from that job: battery posts are tapered, wider at the base — back the clamp bolt off a couple of turns, push the clamp all the way down to the base of the post, hold it low, and tighten snug; a clamp riding high feels loose no matter how hard the bolt is cranked. Tug test after: it must not rotate by hand. A clamp still loose fully tight and seated low is stretched — a battery post shim cap is the field fix, a new terminal is the permanent one. <b>Workmanship standard:</b> coat the post and the inside of the clamp with dielectric grease as the connection is assembled — it keeps corrosion out of the joint, and corrosion and looseness at this joint are what start the whole crank/no-start hunt. Rows at stores with no verified listing yet are teal searches carrying the exact part number — a search, never dressed as a listing.'
 },
 {
 partId: 'hybrid-battery-pack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

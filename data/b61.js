@@ -810,8 +810,18 @@ rows: [
 { brand: 'Hyundai', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - a rear-main leak is proven only after the transaxle-side inspection rules out valve-cover and pan leaks running down. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Main Seal - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main seal IS fitted at the back of the crankshaft; its number was not verified in this build - a seal is renewed on proven leak evidence with the transmission removed, and the leak is proven to be the seal (not the pan or cover joint) before the box comes out. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25913,26088,26356,26608,26722,26939,27156,27373,27590,27804,28016,28271,28434,28637,28835,29039,29233]);
+], [25913,26088,26356,26608,26722,26939,27156,27373,27590,27804,28016,28271,28434,28637,28835,29039,29233,29568]);
 RPF_REGISTER("g|2043", [
 {
 partId: 'wiper-linkage', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

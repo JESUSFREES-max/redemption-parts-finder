@@ -1585,5 +1585,485 @@ rows: [
 { brand: 'Toyota spec', part: 'Electronic key (each, by VIN) — number and frequency HELD for 2025', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Held honestly at the exact 2025 scope (the live exact-scope key-fob-battery entry is a different partId and does not cover the key itself): <b>no Toyota primary source read this run pins an electronic-key number, frequency or FCC ID to the 2025 Camry Hybrid</b> (autoparts.toyota.com read this run returned only its model landing page, no numbers), so none is printed rather than borrowed. CARRIED CONTEXT (labelled, no number carried): this catalog’s live 2026 Camry Hybrid layer records that the immobilizer code must match or ignition/fuel is disabled, that the car is supplied with <b>two master keys and an aluminum key-code tag</b>, and that codes are restricted to a Toyota dealer or certain bonded/registered locksmiths — a replacement key is a programming job, not just a shell, and the key battery type is held there too (read the old cell). Order and program by VIN through a dealer or qualified locksmith. Grey rows are placeholders only.',
+},
+{
+partId: 'timing-belt-kit', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Timing Belt Kit - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Timing Belt Kit - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Timing Belt Kit - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Timing Belt Kit - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> every engine fitted to this Camry generation (2.5L A25A, 3.5L 2GR V6, 2.5L Hybrid A25A-FXS) is TIMING-CHAIN driven - there is no timing belt and no belt kit to buy. The chain drive is covered in the timing-chain and timing-chain-kit entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Timing Chain - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain IS fitted (all engines in this generation are chain-driven); the chain-only number was not verified in this build - chains are renewed on proven stretch/guide-wear evidence, normally as a kit with guides and tensioner (see the timing-chain-kit entry). (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Timing Chain Kit - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain kit IS fitted; its number was not verified in this build - a kit is condemned on proven chain stretch, guide wear or tensioner evidence, and the kit contents (chains, guides, tensioners, sprockets) are counted against what the engine fitted actually needs before ordering. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Timing Chain Tensioner - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing chain tensioner(s) ARE fitted (forms differ by engine and by chain); their numbers were not verified in this build - a tensioner is condemned on proven bleed-down/rattle evidence at cold start, proven with the cover off, never on a noise alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Engine Mount - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted (positions and forms differ by engine and drivetrain); their numbers were not verified in this build - a mount is condemned on proven collapse, cracking or vibration evidence, and position must match the car. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Valve Cover Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a valve cover gasket IS fitted (form differs by engine - the V6 carries two); its number was not verified in this build - a gasket is renewed on proven weep/leak evidence at the cover joint, and the spark plug tube seals are counted with it where the design carries them. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Engine Valve Springs - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve springs ARE fitted (intake/exhaust forms may differ); their numbers were not verified in this build - springs are renewed on proven breakage or measured-height evidence during head work, matched to the removed springs. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Camshaft Position Sensor - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> camshaft position sensor(s) ARE fitted (intake/exhaust positions differ and are not interchangeable); their numbers were not verified in this build - a sensor is condemned on proven signal testing, not on a code alone, and position must match. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Crankshaft Position Sensor - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor is condemned on proven signal testing, not on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Coolant Temperature Sensor - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant temperature sensor(s) ARE fitted (positions differ by engine); their numbers were not verified in this build - order by position on the actual car. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Knock Sensor - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> knock sensor(s) ARE fitted on the block (count and form differ by engine - the V6 carries two); their numbers were not verified in this build - a sensor is condemned on proven signal and wiring testing, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Mass Air Flow Sensor - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted on the intake tract of the gas engines (the Hybrid meters air differently in detail); its number was not verified in this build - a sensor is condemned on proven signal testing after the intake tract is proven sealed and the filter renewed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Timing Cover Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the timing cover on these engines is sealed with formed-in-place gasket (FIPG) sealant plus O-rings rather than a single cut gasket on most forms; no gasket number was verified in this build - what the cover fitted actually takes is decided on removal, and disturbed O-rings are renewed. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oil Pan Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan on these engines is sealed with formed-in-place gasket (FIPG) sealant rather than a cut gasket on most forms; no gasket number was verified in this build - a pan is resealed on proven leak evidence at the joint after the drain plug and filter joints are proven dry first. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Head Gasket Set - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket set IS fitted (contents differ sharply by engine - the V6 set covers two heads); its number was not verified in this build - head work starts with proven leak evidence (pressure, leak-down, combustion-gas testing) and the set contents are counted against the job before ordering. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Intake Manifold Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an intake manifold gasket IS fitted (form differs by engine); its number was not verified in this build - a gasket is renewed whenever the manifold is removed, matched to the manifold fitted. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Turbocharger - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Turbocharger - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Turbocharger - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Turbocharger - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no turbocharged engine was offered in this Camry generation in the US market - the 2.5L, 3.5L V6 and Hybrid are all naturally aspirated, so there is no turbocharger to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Diverter Valve (Turbo Bypass) - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this Camry generation has no turbocharger, so no diverter / bypass valve exists. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-valve', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'PCV Valve - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted (form and location differ by engine); its number was not verified in this build - a valve is renewed on proven rattle/flow testing or as scheduled maintenance, never guessed by thread size alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Purge Control Valve - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP purge control valve IS fitted on the intake side; its number was not verified in this build - a valve is condemned on proven click/flow and wiring testing, not on an EVAP code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'EVAP Canister - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP canister IS fitted at the fuel tank; its number was not verified in this build - a canister is condemned on proven saturation, damage or valve evidence after the purge and vent valves are proven, never on a code alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Canister Close Valve - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close (vent) valve IS fitted at the canister; its number was not verified in this build - a valve is condemned on proven actuation and wiring testing. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'PCV Hose - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> PCV hose(s) ARE fitted (molded forms differ by engine and position); their numbers were not verified in this build - hoses are matched by shape and connector form on removal and renewed on proven cracking or collapse evidence. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Crankshaft Position Sensor (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Crankshaft Position Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Position Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Position Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: this is the same part covered in the crankshaft-position-sensor entry - order from that entry; this general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Camshaft Position Sensor (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Camshaft Position Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Camshaft Position Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Camshaft Position Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: this is the same part covered in the camshaft-position-sensor entry - order from that entry; this general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Throttle Body Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket IS fitted (form differs by engine); its number was not verified in this build - the gasket is renewed whenever the throttle body is removed. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oil Filter Bracket Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil filter housing/bracket seals ARE fitted (the 2.5L uses a cartridge housing, the V6 a spin-on/cooler arrangement in detail); their numbers were not verified in this build - seals are renewed on proven leak evidence at the housing joint. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oil Cooler Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> where an engine oil cooler is fitted its gasket/seals ARE service items; fitment and form differ by engine, and no number was verified in this build - seals are matched on removal and renewed whenever the cooler is disturbed. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Crankshaft Front Seal - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted behind the crank pulley; its number was not verified in this build - a seal is renewed on proven leak evidence at the front cover after the pulley bolt and washer are counted as one-time-use hardware where the manual calls for it. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Main Seal - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main seal IS fitted at the back of the crankshaft; its number was not verified in this build - a seal is renewed on proven leak evidence with the transmission removed, and the leak is proven to be the seal (not the pan or cover joint) before the box comes out. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Cam Adjuster Magnet Seal - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> VVT oil control valve / cam adjuster seals ARE fitted at the timing cover (positions differ by engine); their numbers were not verified in this build - seals are renewed on proven weep evidence at the valve joint. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Vacuum Pump Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> where a vacuum pump is fitted (form differs by engine - some engines drive the brake booster from a cam-driven pump, others use an electric pump or intake vacuum), its gasket is a service item; no number was verified in this build - the pump form on the actual car is the referee. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Dipstick Tube O-Ring - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted where the tube meets the block/pan (the V6 and 2.5L differ in detail); its number was not verified in this build - the O-ring is renewed whenever the tube is disturbed. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oil Drain Plug & Washer - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug and washer ARE fitted; their numbers were not verified in this build - the washer is renewed at every oil change and the plug is matched by thread on removal, never by model name alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oil Pan Sealant - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil pan sealant is a specification item, not a numbered part: these engines seal the pan with the maker\'s formed-in-place gasket sealant - the spec named for the engine fitted was not re-read in this build, so none is printed here. Sealant is applied to a clean, dry joint per the maker\'s bead and timing instructions. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Turbo Oil Feed O-Ring - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this Camry generation has no turbocharger and no turbo oil feed line, so no such O-ring exists. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Turbo Banjo Washer (12 mm) - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this Camry generation has no turbocharger and no turbo feed banjo, so no such washer exists. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Turbo Coolant Banjo Washer (14 mm) - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this Camry generation has no turbocharger and no turbo coolant line, so no such washer exists. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Turbo Oil Return Gasket - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this Camry generation has no turbocharger and no turbo oil return line, so no such gasket exists. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Turbo Outlet Pipe O-Ring - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this Camry generation has no turbocharger and no turbo outlet pipe, so no such O-ring exists. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Breather Tube Flange Gasket - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> crankcase breather plumbing on these engines uses molded hoses and a ventilation case arrangement in detail that differs by engine; no separate flange gasket number was verified in this build - the plumbing fitted to the actual car is matched on removal. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Radiator - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted (forms differ by engine and by Hybrid vs gas cooling layout); its number was not verified in this build - a radiator is condemned on proven leak or restriction evidence, and the transmission-cooler connections are counted where fitted. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Hybrid Inverter Radiator - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hybrid Inverter Radiator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> HYBRID ONLY: an inverter radiator IS fitted on Hybrid models only - gas models have no inverter cooling circuit and nothing to buy here. Its number was not verified in this build - a radiator is condemned on proven leak evidence in the inverter loop, which is bled separately from the engine loop. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Water Pump - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump IS fitted (the 2.5L uses an electric pump, the V6 a belt-driven pump in detail); its number was not verified in this build - a pump is condemned on proven bearing, leak or flow evidence, and the drive form on the actual car is the referee. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Auxiliary Water Pump - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an auxiliary electric water pump IS fitted on Hybrid models (and for heater support in detail that differs by model); its number was not verified in this build - a pump is condemned on proven power/ground and flow testing. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Intercooler Water Pump - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this Camry generation has no intercooler (no turbocharged engine was offered), so there is no intercooler water pump to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Intercooler Coolant - 2018-2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Intercooler Coolant - NOT EQUIPPED on the 2018-2024 Toyota Camry',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Intercooler Coolant - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Intercooler Coolant - NOT EQUIPPED on the 2018-2024 Toyota Camry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this Camry generation has no intercooler circuit (no turbocharged engine was offered), so there is no intercooler coolant to buy. Engine and Hybrid inverter coolant are covered in their own entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Inverter Water Pump - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Inverter Water Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Inverter Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Inverter Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> HYBRID ONLY: an electric inverter water pump IS fitted on Hybrid models only - gas models have no inverter cooling circuit. Its number was not verified in this build - a pump is condemned on proven power/ground and flow testing, and the inverter loop is bled separately after service. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [1,2,18,19,55,56,57,58,128,129,130,1840,2319,2320,2321,2322,2323,2324,2325,2326,2327,2328,4610,4611,4612,4613,4614,4615,4616,4617,4618,4619,4620,4621,4622,4623,4624,7650,7651,7652,7653,7654,7655,7656,7657,7658,7659,7660,7661,7662,7663,7664,7665,7666,7667,7668,7669,8228,8229,8230,8231,8232,8233,8234,8235,8236,8237,8238,8239,8240,8241,8242,8243,8244,8245,8246,8247,12160,12161,12162,12163,12164,12165,12166,12167,12168,12169,12170,12171,12172,12173,12174,12175,12176,12177,12178,12179,12180,12181,12182,12183,12184,12185,12186,12187,12188,12189,14058,14059,14060,14061,14062,14063,14064,14065,14066,14067,14068,14069,14070,14071,14072,14073,14074,14075,14076,14077,14078,14079,14080,14081,14082,14083,14084,14085,14086,14087,14088,14089,14090,14091,25171,25206,25207,25208,25209,25210,25236,25237,25238,25239,25240]);
+], [1,2,18,19,55,56,57,58,128,129,130,1840,2319,2320,2321,2322,2323,2324,2325,2326,2327,2328,4610,4611,4612,4613,4614,4615,4616,4617,4618,4619,4620,4621,4622,4623,4624,7650,7651,7652,7653,7654,7655,7656,7657,7658,7659,7660,7661,7662,7663,7664,7665,7666,7667,7668,7669,8228,8229,8230,8231,8232,8233,8234,8235,8236,8237,8238,8239,8240,8241,8242,8243,8244,8245,8246,8247,12160,12161,12162,12163,12164,12165,12166,12167,12168,12169,12170,12171,12172,12173,12174,12175,12176,12177,12178,12179,12180,12181,12182,12183,12184,12185,12186,12187,12188,12189,14058,14059,14060,14061,14062,14063,14064,14065,14066,14067,14068,14069,14070,14071,14072,14073,14074,14075,14076,14077,14078,14079,14080,14081,14082,14083,14084,14085,14086,14087,14088,14089,14090,14091,25171,25206,25207,25208,25209,25210,25236,25237,25238,25239,25240,29539,29540,29541,29542,29543,29544,29545,29546,29547,29548,29549,29550,29551,29552,29553,29554,29555,29556,29557,29558,29559,29560,29561,29562,29563,29564,29565,29566,29567,29568,29569,29570,29571,29572,29573,29574,29575,29576,29577,29578,29579,29580,29581,29582,29583,29584,29585,29586]);
