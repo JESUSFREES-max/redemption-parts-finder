@@ -57,6 +57,7 @@ oemBrand: 'Mopar (OEM)', oemPart: '68079744AD',
 rows: [
 { brand: 'Mopar (OEM)', part: '68079744AD', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00B0ZZ3Q0?tag=redemptionm06-20' },
+{ brand: 'Mopar (OEM)', part: '68079744AD (cartridge, each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FDodge%2FGrand_Caravan%2FMopar%2FOil_Filter%2F2013%2FSE%2F6_Cyl_3-dot-6L%2FMOP68079744AD.html' },
 { brand: 'WIX', part: '57526', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147300928603?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH10955', price: 'See today\'s price', where: 'eBay',

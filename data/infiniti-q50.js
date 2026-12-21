@@ -379,9 +379,11 @@ title: 'Accessory Drive Belt — 2016–2017 Infiniti Q50 3.0L VR30DDTT (11720-5
 oemBrand: 'Nissan (OEM)', oemPart: '11720-5CA0A',
 rows: [
 { brand: 'Nissan (OEM)', part: '11720-5CA0A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dayco', part: 'A060767 (each - 6PK1951A, 6 ribs)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FInfiniti%2FQ50%2FDayco%2FSerpentine_Belt%2F2016%2FPremium%2F6_Cyl_3-dot-0L%2FDYA060767.html' },
+{ brand: 'Gates', part: 'K060766A (each - Micro-V, 6 ribs)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FInfiniti%2FQ50%2FGates%2FSerpentine_Belt%2F2016%2FPremium%2F6_Cyl_3-dot-0L%2FGATK060766A.html' },
 { brand: 'Nissan (OEM)', part: '11720-5CA0A', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: 'Infiniti TSB <b>EM16-006b / ITB17-004b</b> (Aug 7 2019, NHTSA MC-10164638): applied 2016-2017 Q50 V37, engine VR30DDTT, not hybrid, <b>Accessory Drive Belt 11720-5CA0A qty 1 if needed</b>. <b>Source-backed context:</b> bulletin is belt noisy or come OFF the idler pulley; remedy checks alignment and re-aligns A/C compressor — it does <b>not</b> establish a tensioner-failure flag or tensioner number. 2018-2022 not verified by this TSB; check bulletin VIN applicability. No verified specific listing yet — grey rows.'
+companion: 'Infiniti TSB <b>EM16-006b / ITB17-004b</b> (Aug 7 2019, NHTSA MC-10164638): applied 2016-2017 Q50 V37, engine VR30DDTT, not hybrid, <b>Accessory Drive Belt 11720-5CA0A qty 1 if needed</b>. <b>Source-backed context:</b> bulletin is belt noisy or come OFF the idler pulley; remedy checks alignment and re-aligns A/C compressor — it does <b>not</b> establish a tensioner-failure flag or tensioner number. 2018-2022 not verified by this TSB; check bulletin VIN applicability. <b>Stocked 2026-12-20:</b> Dayco A060767 and Gates K060766A are both Guaranteed to Fit the 2016 and 2017 Q50 3.0L on CarParts (interchange 6PK1951A printed on both pages; the OE number itself is not printed there, so the fit guarantee + interchange chain carry these rows).'
 },
 {
 partId: 'tie-rod-inner', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2017, y1: 2019,

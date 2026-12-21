@@ -6,6 +6,7 @@ oemBrand: 'Mopar (OEM)', oemPart: '68079744AD',
 rows: [
 { brand: 'Mopar (OEM)', part: '68079744AD', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00B0ZZ3Q0?tag=redemptionm06-20' },
+{ brand: 'Mopar (OEM)', part: '68079744AD (cartridge, each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FDodge%2FGrand_Caravan%2FMopar%2FOil_Filter%2F2013%2FSE%2F6_Cyl_3-dot-6L%2FMOP68079744AD.html' },
 { brand: 'WIX', part: '57526', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147300928603?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH10955', price: 'See today\'s price', where: 'eBay',
@@ -128,9 +129,10 @@ title: 'Brake Fluid — 2011–2020 Dodge Grand Caravan (DOT 3, MS.90039)',
 oemBrand: 'Mopar spec', oemPart: 'MOPAR DOT 3 meeting FCA MS.90039',
 rows: [
 { brand: 'Mopar', part: 'DOT 3 brake fluid (MS.90039)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'ESI6-32N (DOT 4-class, exceeds DOT 3 - 1 qt / 32 oz, each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FDodge%2FGrand_Caravan%2FBosch%2FBrake_Fluid%2F2013%2FSE%2F6_Cyl_3-dot-6L%2FBSESI632N.html' },
 { brand: 'Mopar', part: 'DOT 3 brake fluid (MS.90039)', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: 'Spec entry — the chassis fluids tables (2012 book; 2018 book, Technical Specifications) specify <b>MOPAR DOT 3</b> for the brake master cylinder, the 2018 book adding <b>FCA Material Standard MS.90039</b>; the earlier books add the SAE J1703 wording and allow <b>DOT 4 only if DOT 3 is not available</b> — DOT 3 is the fill to buy. Use only fluid from a tightly sealed container, and never any petroleum-based fluid in the brake hydraulics. No verified specific listing yet — grey rows.'
+companion: 'Spec entry — the chassis fluids tables (2012 book; 2018 book, Technical Specifications) specify <b>MOPAR DOT 3</b> for the brake master cylinder, the 2018 book adding <b>FCA Material Standard MS.90039</b>; the earlier books add the SAE J1703 wording and allow DOT 4 if DOT 3 is not available. <b>House pick (De, 2026-12-20): DOT 4 exceeds the DOT 3 spec and is the preferred fill on DOT 3 cars</b> — one-way rule, never DOT 3 where DOT 4 is specified; this van specifies DOT 3, so the DOT 4-class Bosch ESI6-32N row is the live pick. Use only fluid from a tightly sealed container, and never any petroleum-based fluid in the brake hydraulics. Stocked 2026-12-20: Bosch ESI6-32N (compatible with DOT 3, 4 and 5.1 systems) Guaranteed to Fit the 2013 Grand Caravan 3.6L on CarParts.'
 },
 {
 partId: 'power-steering-fluid', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
