@@ -1096,7 +1096,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints the 2026 wheel-bolt torque or bolt number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer reports <b>160 Nm (118 ft-lbf)</b> from handbook-based torque tables — labelled carried; if your car\'s manual prints a different figure, the manual wins. The Macan uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Grey rows are placeholders only.'
 }
 ], [22981,23024,23102]);
-RPF_REGISTER("g|2014", [
+RPF_REGISTER("g|2015", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Outlet Pipe O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1130,7 +1130,7 @@ rows: [
 companion: '<b>Held honestly:</b> a turbo outlet pipe O-ring IS fitted; its size was not verified in this build - the O-ring removed is sized before buying, and it is renewed whenever the pipe is opened. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25992,28445,28846]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2107", [
 {
 partId: 'front-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

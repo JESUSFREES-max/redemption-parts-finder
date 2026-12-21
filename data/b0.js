@@ -1064,9 +1064,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an intake manifold gasket IS fitted (form differs by engine); its number was not verified in this build - a gasket is renewed whenever the manifold is removed, matched to the manifold fitted. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Intake Manifold Gasket - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an intake manifold gasket IS fitted; its number was not verified in this build - the gasket is renewed whenever the manifold comes off, never reused, and the mating faces are cleaned before it goes on. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213,28420,28623,28823,29025,29219,29554]);
-RPF_REGISTER("g|2042", [
+], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213,28420,28623,28823,29025,29219,29554,29754]);
+RPF_REGISTER("g|2043", [
 {
 partId: 'wiper-blades-front', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Wiper Blades — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1248,7 +1258,7 @@ rows: [
 companion: '<b>Held honestly:</b> front wiper blades ARE fitted; their lengths were not verified in this build - no length figure is printed because none was verified against the factory information here, and a blade is matched by measuring the blade on the actual car, driver and passenger sides separately. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26025,26078,26686,26878,27095,27317,27527,27763,27962,28168,28371,28587,28785,28987,29169,29361,29522,29720]);
-RPF_REGISTER("g|2120", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

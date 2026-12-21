@@ -1277,7 +1277,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a rear shock number for the 2026 car. Buy by VIN; trim and wheel package (19-in. LT vs 21-in. RS) may split the tuning. A Blazer EV shock on the shared Ultium platform is <b>NEEDS CONFIRMATION</b>, never an assumption. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
 }
 ], [22178,22295,22418]);
-RPF_REGISTER("g|1990", [
+RPF_REGISTER("g|1991", [
 {
 partId: 'exhaust-manifold-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Exhaust Manifold Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1447,9 +1447,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an exhaust manifold gasket IS fitted (form differs by engine); its number was not verified in this build - the gasket is renewed whenever the manifold comes off, never reused, and flange faces are checked for flatness before it goes on. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Exhaust Manifold Gasket - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold gasket IS fitted on the naturally aspirated cars; on the turbo cars the manifold is integrated with the cylinder head and the joint that services is the turbo/head joint - no gasket number was verified in this build, and the form on the actual car is the referee. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25931,26177,26635,26821,27076,27281,27490,27712,27924,28138,28339,28542,28737,28962,29148,29338,29681]);
-RPF_REGISTER("g|2118", [
+], [25931,26177,26635,26821,27076,27281,27490,27712,27924,28138,28339,28542,28737,28962,29148,29338,29681,29755]);
+RPF_REGISTER("g|2123", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

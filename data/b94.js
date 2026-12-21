@@ -983,7 +983,7 @@ rows: [
 companion: '<b>Held honestly:</b> a shift cable IS fitted between the selector and the transaxle on automatic models; its number was not verified in this build - a cable is condemned on proven stretch, binding or broken-end evidence after adjustment is checked, never on a hard-shift complaint alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487,28725,28938,29127,29263,29426,29655]);
-RPF_REGISTER("g|2071", [
+RPF_REGISTER("g|2076", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

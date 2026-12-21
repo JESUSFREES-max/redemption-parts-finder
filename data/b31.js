@@ -732,7 +732,7 @@ rows: [
 companion: '<b>Held honestly:</b> no starter motor part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer records that its manual lists only the starter switch among inspection checks, and that the Duramax supplement adds a <b>wait-to-start / glow-plug system the gas L8T does not have, so cranking parts are not interchangeable between L8T and L5P</b>; the live 2025 layer\'s engine-specs entry identifies the gas engine as the <b>6.6L V8 (L8T), VIN code 7</b>, and holds the diesel details to the Duramax supplement. Both carried as context only, never as a 2025 starter source. Confirm by VIN and engine before ordering; test the battery, cables and grounds before condemning the starter. Grey rows are placeholders only.'
 }
 ], [25796,25812]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'radiator-core-support', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Core Support — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -914,7 +914,7 @@ rows: [
 companion: '<b>Held honestly:</b> a radiator core support IS fitted; its number was not verified in this build - a support is renewed on proven collision or corrosion damage, and panel form differs by model year within the generation, so the removed panel is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25995,26107,26376,26568,26736,26965,27182,27399,27616,27830,28042,28234,28459,28662,28871,29062,29439,29593]);
-RPF_REGISTER("g|2080", [
+RPF_REGISTER("g|2085", [
 {
 partId: 'oxygen-sensor-downstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Downstream — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

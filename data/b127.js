@@ -1458,7 +1458,7 @@ rows: [
 companion: '<b>Held honestly:</b> fuel pressure regulation on this generation is handled inside the tank module (low-pressure side) and at the high-pressure pump/rail arrangement (direct-injection side) rather than by a separate vacuum-referenced regulator on the rail; no separate regulator number was verified in this build - pressure faults are proven by gauge testing on the side that is actually at fault. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511,28699,28912,29131,29320,29468,29663]);
-RPF_REGISTER("g|2086", [
+RPF_REGISTER("g|2091", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1560,7 +1560,7 @@ rows: [
 companion: '<b>Held honestly:</b> front and rear wiper blades are covered in their own entries in this batch run (front-wiper-blades and rear-wiper-blade); this general view exists so the wiper-blades slot is answered - order from those position entries, by length and connector on the car. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26227,26462,26877,27094,27316,27526,28167,28404,29168,29360]);
-RPF_REGISTER("g|2141", [
+RPF_REGISTER("g|2146", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',

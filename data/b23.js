@@ -641,7 +641,7 @@ rows: [
 companion: '<b>Held honestly:</b> washer pump(s) ARE fitted - this car washes both the windshield and the rear window (Honda Newsroom 2016 CR-V Specifications & Features lists a Reverse-Linked Intermittent Rear Window Wiper/Washer on every trim, and the 2016 CR-V Owners Manual covers refilling window washer fluid and the washer controls). Trap, stated so it is not misread: the one Honda dealer catalog washer pump page read in full in this build via AutoNation Parts catalogues its pump generically as CR-V/Civic with no model-year tie at all - that pump belongs to earlier cars and does NOT verify a 2016 CR-V number, so it is not printed here. No Honda dealer catalog page tying a washer pump number to the US 2016 CR-V was read. Confirm front vs rear feed and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25437,26465]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2054", [
 {
 partId: 'purge-control-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Purge Control Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -823,3 +823,25 @@ rows: [
 companion: '<b>Held honestly:</b> an EVAP purge control valve IS fitted on the intake side; its number was not verified in this build - a valve is condemned on proven click/flow and wiring testing, not on an EVAP code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26058,26348,26547,26712,26929,27146,27363,27580,27794,28008,28217,28424,28627,28827,29029,29223,29404,29558]);
+RPF_REGISTER("g|2061", [
+{
+partId: 'oil-filter-housing-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Oil Filter Housing Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Oil Filter Housing Gasket — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Oil Filter Housing Gasket — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Oil Filter Housing Gasket — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this engine takes a spin-on canister oil filter — Hyundai 26300-35505, verified in batch 1348 — which screws on directly and seals with the rubber gasket built into the filter can itself, and no source read in this build shows a separate oil filter HOUSING with its own replaceable housing gasket on the 1.8L Nu. That is stated as far as the evidence goes and no further: a separate housing gasket is neither primary-verified as fitted with a number, nor proven not to exist, so this entry is HELD rather than called a verified negative — if a Hyundai catalog page later shows a housing/adapter gasket for this engine, this entry gets its number then. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) emission-control section, the 2013 Elantra (MD) Hyundai service manual — Evaporative Emission Control System schematic diagrams, Fuel System specifications, Timing System and Cylinder Block repair procedures — and Hyundai TSB 13-FL-002 coverage cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Oil Filter Housing Gasket - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Oil Filter Housing Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oil Filter Housing Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oil Filter Housing Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil filter housing/adapter gasket IS fitted (form differs by engine); its number was not verified in this build - the gasket is renewed whenever the housing comes off, never reused once compressed. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26085,29790]);

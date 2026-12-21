@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Genesis/Hyundai primary source read this run prints a 2026 2.5T filter number, so none is headlined. This is not a new gap — the live layer\'s Batch 213 research already held the 2.5T filter for 2024, the only earlier 2.5T year, so there is no verified 2.5T number at ANY year in this catalog to carry. <b>Warnings:</b> do NOT order the 2.0T car\'s spin-on can (Hyundai 26300-35505, live 2019-2023) for this engine — the 2.0L is a different, discontinued engine — and do NOT order the 3.3T cartridge (own entry) either; the two 2026 engines do not share a filter. Match the filter removed or confirm by VIN at a Genesis parts counter. Grey rows are placeholders only.'
 }
 ], [23408,23418,23448,23458,23518,24323]);
-RPF_REGISTER("g|1995", [
+RPF_REGISTER("g|1996", [
 {
 partId: 'timing-chain-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Chain Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1438,9 +1438,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain kit IS fitted; its number was not verified in this build - a kit is condemned on proven chain stretch, guide wear or tensioner evidence, and the kit contents (chains, guides, tensioners, sprockets) are counted against what the engine fitted actually needs before ordering. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Timing Chain Kit - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain kit (chain, guides, tensioner and sprockets as a set) IS the service form for a chain job on this generation; no kit number was verified in this build - price the complete kit against the chain plus the worn pieces separately before ordering, and never reuse a stretched chain\'s guides. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25944,26041,26302,26484,26695,26912,27129,27346,27563,27777,27991,28407,28610,29012,29206,29541]);
-RPF_REGISTER("g|2024", [
+], [25944,26041,26302,26484,26695,26912,27129,27346,27563,27777,27991,28407,28610,29012,29206,29541,29748]);
+RPF_REGISTER("g|2025", [
 {
 partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Water Pump Mounting Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1602,7 +1612,7 @@ rows: [
 companion: '<b>Held honestly:</b> a water pump mounting seal/gasket IS fitted at the pump-to-engine joint (form differs by engine - the Hybrid pump arrangement differs in detail); its number was not verified in this build - the seal is renewed whenever the pump comes off, never reused. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,28868,29071,29282,29694]);
-RPF_REGISTER("g|2057", [
+RPF_REGISTER("g|2058", [
 {
 partId: 'canister-close-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Canister Close Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1782,5 +1792,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a canister close (vent) valve IS fitted at the canister; its number was not verified in this build - a valve is condemned on proven actuation and wiring testing. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Canister Close Valve - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close (vent) valve IS fitted; its number was not verified in this build - a valve is condemned on proven command testing after its filter and lines are proven clear. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26080,26349,26549,26714,26931,27148,27365,27582,27796,28010,28219,28426,28629,28829,29031,29225,29406,29560]);
+], [26080,26349,26549,26714,26931,27148,27365,27582,27796,28010,28219,28426,28629,28829,29031,29225,29406,29560,29771]);

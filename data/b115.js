@@ -695,3 +695,25 @@ rows: [
 companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted as part of the in-tank module arrangement; its number was not verified in this build - a sender is condemned on proven sweep/resistance testing after the cluster and wiring are proven, and a gauge complaint alone never condemns it. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25928,26162,26408,26596,26806,27038,27255,27464,27687,27898,28123,28324,28514,28760,28915,29134,29323,29471,29666]);
+RPF_REGISTER("g|2063", [
+{
+partId: 'dipstick-o-ring', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Dipstick O-Ring — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Dipstick O-Ring — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Dipstick O-Ring — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Dipstick O-Ring — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine oil dipstick IS fitted — the 2013 Owner\'s Manual (§7, Engine Oil) gives the dipstick level-check procedure (level between F and L) — but the manual prints no dipstick O-ring number or size, and whether the O-ring is sold separately from the dipstick/guide assembly was not primary-verified. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Dipstick O-Ring - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Dipstick O-Ring - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Dipstick O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Dipstick O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted; its number was not verified in this build - the O-ring is matched by measured size and renewed whenever the tube comes out, never reused once compressed. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26091,29792]);

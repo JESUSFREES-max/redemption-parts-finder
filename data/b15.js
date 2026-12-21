@@ -1077,9 +1077,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil pan on these engines is sealed with formed-in-place gasket (FIPG) sealant rather than a cut gasket on most forms; no gasket number was verified in this build - a pan is resealed on proven leak evidence at the joint after the drain plug and filter joints are proven dry first. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Oil Pan Gasket - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan joint on this generation is sealed - the pan is condemned on proven leak evidence at the joint after the drain plug and filter joints are proven dry first; no seal number or sealant specification was verified in this build, so none is printed. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28821,29023,29217,29402,29552]);
-RPF_REGISTER("g|2063", [
+], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28821,29023,29217,29402,29552,29756]);
+RPF_REGISTER("g|2068", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

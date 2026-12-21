@@ -262,8 +262,18 @@ rows: [
 { brand: 'Infiniti', part: 'Turbocharger - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> twin turbochargers ARE fitted (one per bank); their numbers by side were not verified in this build - a turbo is condemned only on proven boost, shaft-play, oil and actuator testing first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Turbocharger - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Turbocharger - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Turbocharger - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a turbocharger IS fitted on the 1.5L Turbo and Type R 2.0L Turbo models only (the two turbos are different units); no turbo number was verified in this build - a turbo is condemned on proven shaft-play, oil-feed and boost testing, never on a noise complaint alone. TURBO ONLY: this part exists only on the turbocharged models of this generation (1.5L Turbo and Type R 2.0L Turbo) - the 2.0L naturally aspirated models do not carry it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11475,12131,25513,25850,28421,28824]);
+], [11475,12131,25513,25850,28421,28824,29779]);
 RPF_REGISTER("g|1160", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2025, y1: 2025,
@@ -458,7 +468,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
 }
 ], [25780,25798]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2036", [
 {
 partId: 'transmission-pump-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Front Pump Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -630,7 +640,7 @@ rows: [
 companion: '<b>Held honestly:</b> a transmission front pump (converter) seal IS fitted on the 8-speed automatic; its number was not verified in this build - the seal is accessible only with the transmission removed, is condemned on proven leak evidence at the converter housing, and is renewed whenever the converter is out. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341,28490,28728,28941,29130,29266,29658]);
-RPF_REGISTER("g|2061", [
+RPF_REGISTER("g|2066", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',
@@ -652,7 +662,7 @@ rows: [
 companion: '<b>Held honestly:</b> radiator hoses ARE fitted (upper and lower, verified as part types in batch 1374) and in Honda practice they seal on the radiator and engine outlet/inlet necks with clamps - no separate radiator hose seal for this car was read in a primary Honda source in this build, and a separate seal is not assumed to be a Honda part for this car. No seal number is printed rather than inventing one for a clamped hose joint. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26124,26384]);
-RPF_REGISTER("g|2127", [
+RPF_REGISTER("g|2132", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

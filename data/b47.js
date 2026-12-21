@@ -808,7 +808,7 @@ rows: [
 companion: '<b>Held honestly:</b> a torque converter IS fitted on the 8-speed automatic gas models (Hybrid models use the eCVT power-split device instead - no converter); its number was not verified in this build - a converter is condemned on proven shudder/lockup evidence after fluid condition is proven, never on mileage alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28926,29414,29642]);
-RPF_REGISTER("g|2074", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

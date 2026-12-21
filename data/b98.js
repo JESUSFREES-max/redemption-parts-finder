@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 air-filter number, so none is printed. The 2026 Getting Started Guide (Subaru of America, read first-hand this run) shows the air cleaner element in the engine-compartment layout but prints no number. This catalog headlines <b>Subaru 16546AA170</b> at the <b>2025</b> scope, carried there from the live 2022-2024 BRZ entry — that scope is pointed at, not stretched: confirm the 2026 number by VIN or by matching the element removed. <b>Traps, carried as warnings:</b> 16546AA16A is the Outback / Forester / Ascent element — NOT the BRZ — and 15208AA170 is this car oil filter, not its air filter. Grey rows are placeholders only.'
 }
 ], [22641,22762]);
-RPF_REGISTER("g|2005", [
+RPF_REGISTER("g|2006", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Filter Bracket Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -795,7 +795,29 @@ rows: [
 companion: '<b>Held honestly:</b> oil filter housing/bracket seals ARE fitted (the 2.5L uses a cartridge housing, the V6 a spin-on/cooler arrangement in detail); their numbers were not verified in this build - seals are renewed on proven leak evidence at the housing joint. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25983,26353,26605,26719,26936,27153,27370,27587,27801,28013,28268,28431,28634,28832,29036,29230,29565]);
-RPF_REGISTER("g|2085", [
+RPF_REGISTER("g|2064", [
+{
+partId: 'breather-flange-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Breather Flange Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Breather Flange Gasket — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Breather Flange Gasket — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Breather Flange Gasket — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no primary Hyundai source read in this build defines a separate breather flange gasket as a service part for this engine, and no Hyundai catalog page tied a number to it for the 2013 sedan 1.8L — the crankcase-ventilation (PCV/breather) hardware on the Nu engine was not shown to carry its own flange gasket distinct from the valve-cover sealing already held in this build. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Breather Flange Gasket - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Breather Flange Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Breather Flange Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Breather Flange Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a breather flange gasket IS fitted at the crankcase breather joint (form differs by engine); its number was not verified in this build - the gasket is renewed whenever the flange comes off, never reused once compressed. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26099,29787]);
+RPF_REGISTER("g|2090", [
 {
 partId: 'clutch-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Clutch Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -877,7 +899,7 @@ rows: [
 companion: '<b>Held honestly:</b> a clutch kit applies ONLY to the 6-speed manual version of this car (automatics and the CVT have no clutch kit in this form); the manual car\'s kit number was not verified in this build - confirm the transmission type on the actual car first; a clutch is condemned on proven slip/release evidence, and the flywheel is inspected at the same time. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26181,26825,26979,27196,27405,28056,29248,29413]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2111", [
 {
 partId: 'inverter-coolant-hoses', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Coolant Hoses - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -909,7 +931,7 @@ rows: [
 companion: '<b>Held honestly:</b> HYBRID ONLY: inverter coolant hoses ARE fitted on Hybrid models only - gas models have no inverter cooling circuit. Their numbers were not verified in this build - hoses are matched by shape on removal and the inverter loop is bled separately after service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26567,29061,29592]);
-RPF_REGISTER("g|2125", [
+RPF_REGISTER("g|2130", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

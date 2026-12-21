@@ -1054,7 +1054,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Audi primary source read this run prints the 2026 oil standard, viscosity or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 layer charts the earlier 3.0L V6 at <b>7.6 L with filter</b>, with Audi\'s table listing VW 508 00 / 504 00 / 511 00 for the family and <b>the standard on the car\'s engine-compartment label governing</b> — the 2026 car is a new generation, so confirm standard and fill on the actual car\'s label/book before buying. An oil meeting the wrong VW standard is the wrong oil even at the right viscosity. Grey rows are placeholders only.'
 }
 ], [22839,23177,23250]);
-RPF_REGISTER("g|2029", [
+RPF_REGISTER("g|2030", [
 {
 partId: 'cam-follower', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Cam Follower — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1146,7 +1146,7 @@ rows: [
 companion: '<b>Held honestly:</b> the high-pressure fuel pump on this generation\'s engines is cam-driven through a tappet/roller arrangement that is not serviced as the separate wear follower familiar from some European engines; no separate follower number was verified in this build - wear concerns are proven by inspecting the pump drive at pump service, and the pump entry (high-pressure-fuel-pump) is the service route. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26008,27258,27467,27690,27901,28517,28918,29326,29669]);
-RPF_REGISTER("g|2095", [
+RPF_REGISTER("g|2100", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Axle Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1168,7 +1168,7 @@ rows: [
 companion: '<b>Held honestly:</b> transmission axle (differential side) seals ARE fitted where the CV axles enter the transaxle (left/right forms may differ); their numbers were not verified in this build - a seal is condemned on proven leak evidence at the axle entry, by side, and is renewed whenever the axle is out on a high-mileage car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26437,29656]);
-RPF_REGISTER("g|2137", [
+RPF_REGISTER("g|2142", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

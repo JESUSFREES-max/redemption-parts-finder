@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22867,23187]);
-RPF_REGISTER("g|2056", [
+RPF_REGISTER("g|2057", [
 // Batches 1352-1355: 2013 Hyundai Elantra sedan 1.8L Nu MPI whole-car layer x40 — built 2026-12-17.
 {
 partId: 'evap-canister', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -978,5 +978,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an EVAP canister IS fitted at the fuel tank; its number was not verified in this build - a canister is condemned on proven saturation, damage or valve evidence after the purge and vent valves are proven, never on a code alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'EVAP Canister - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP charcoal canister IS fitted; its number was not verified in this build - a canister is condemned only on proven saturation or damage evidence after the valves and lines are proven, because a flooded canister comes from overfilling, not age. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26079,26300,26548,26713,26930,27147,27364,27581,27795,28009,28218,28425,28628,28828,29030,29224,29405,29559]);
+], [26079,26300,26548,26713,26930,27147,27364,27581,27795,28009,28218,28425,28628,28828,29030,29224,29405,29559,29770]);

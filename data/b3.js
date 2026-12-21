@@ -499,7 +499,7 @@ rows: [
 companion: '<b>Held honestly:</b> wheel hub/bearing assemblies ARE fitted at each corner (front and rear forms differ); their numbers were not verified in this build - a hub is condemned on proven play and noise evidence under load, by corner. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25882,26135,26394,29616]);
-RPF_REGISTER("g|2075", [
+RPF_REGISTER("g|2080", [
 {
 partId: 'fuel-tank', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Tank — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

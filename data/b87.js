@@ -454,9 +454,19 @@ rows: [
 { brand: 'Hyundai', part: 'Oil Drain Plug — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an oil drain plug IS fitted in the oil pan, but no Hyundai source read in this build states its part number or its thread/size — the drain-plug torque figures found in this build were for the automatic transaxle or from secondary sources, not the engine oil pan plug in a primary Hyundai source — so no thread, size, or number is printed rather than guessed from retailer listings. Measure the fitted plug / confirm by VIN in the Hyundai catalog before ordering, and renew the plug washer/gasket at every oil change. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Oil Drain Plug - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Oil Drain Plug - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oil Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oil Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug IS fitted; its thread size was not verified in this build, so no size is printed - the plug on the actual car is the referee, and a plug with damaged threads is renewed with its gasket, never forced. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25915,26092]);
-RPF_REGISTER("g|2088", [
+], [25915,26092,29772]);
+RPF_REGISTER("g|2093", [
 {
 partId: 'mass-air-flow-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Mass Air Flow Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -616,5 +626,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted on the intake tract of the gas engines (the Hybrid meters air differently in detail); its number was not verified in this build - a sensor is condemned on proven signal testing after the intake tract is proven sealed and the filter renewed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Mass Air Flow Sensor - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted in the intake tract; its number was not verified in this build - a sensor is condemned on proven airflow data against engine speed and load, after intake leaks are proven out, never on a code alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26343,26517,26704,26921,27138,27355,27572,27785,28000,28210,28416,28819,29021,29215,29401,29550]);
+], [26343,26517,26704,26921,27138,27355,27572,27785,28000,28210,28416,28819,29021,29215,29401,29550,29765]);

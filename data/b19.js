@@ -392,7 +392,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a front pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its front pad number the same way and records the 2025 book’s brake limits — <b>pad wear limit 0.04 in (1 mm)</b>, pedal free play 1-6 mm — which are vehicle-level figures for the 2025 car. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records front pad kit 04465-02530 on Toyota’s FMPC joint AXUH/GSU row (hybrid and gas shared front brakes in that layer, with shim kit 04945-02311 and fit kit 04947-0E010); whether that number carries to 2025 is <b>NEEDS CONFIRMATION by VIN</b> — it is not printed here as the 2025 number. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [25204,25242]);
-RPF_REGISTER("g|1999", [
+RPF_REGISTER("g|2000", [
 {
 partId: 'key-fob', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Key Fob / Smart Key — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -574,7 +574,7 @@ rows: [
 companion: '<b>Held honestly:</b> a smart key fob IS fitted (this generation uses keyless entry and push-button start); its number and frequency form were not verified in this build - a fob is condemned on proven battery and signal testing first (the fob battery is renewed before the fob is condemned), and a replacement fob requires programming to the car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25961,26235,26657,26886,27103,27325,27535,27748,27974,28177,28380,28594,28792,28995,29177,29368,29492,29727]);
-RPF_REGISTER("g|2019", [
+RPF_REGISTER("g|2020", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Flange O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

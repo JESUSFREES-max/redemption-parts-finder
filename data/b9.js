@@ -241,7 +241,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that front shocks differ by drive (2WD/4WD), cab and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, drive and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25795,25811]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2017", [
 {
 partId: 'radiator-hoses', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Hoses — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -423,7 +423,7 @@ rows: [
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: this is the general view of the radiator hoses covered in the upper-radiator-hose and lower-radiator-hose entries - order by position, from those entries. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826,28038,28230,28455,28658,28857,29058,29273,29435]);
-RPF_REGISTER("g|2104", [
+RPF_REGISTER("g|2109", [
 {
 partId: 'rear-transaxle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Transaxle / e-Motor Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

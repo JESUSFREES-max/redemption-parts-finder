@@ -377,5 +377,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a head gasket set IS fitted (contents differ sharply by engine - the V6 set covers two heads); its number was not verified in this build - head work starts with proven leak evidence (pressure, leak-down, combustion-gas testing) and the set contents are counted against the job before ordering. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Head Gasket Set - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket set IS fitted (set contents differ by engine); no set number was verified in this build - price one complete set against the head gasket plus the separate seals the job actually needs, counting waste, before ordering. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622,28822,29024,29218,29403,29553]);
+], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622,28822,29024,29218,29403,29553,29753]);

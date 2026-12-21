@@ -1269,7 +1269,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
 ], [22909,23174]);
-RPF_REGISTER("g|2000", [
+RPF_REGISTER("g|2001", [
 {
 partId: 'battery-terminal-ends', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Battery Terminal Ends — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1451,7 +1451,7 @@ rows: [
 companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V battery cables; their numbers were not verified in this build - a terminal end is condemned on proven corrosion, cracking or looseness evidence (the terminal must clamp tight and stay tight), and the connection is cleaned and protected when it goes back together. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25962,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28997,29179,29370,29494,29729]);
-RPF_REGISTER("g|2038", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Chassis Lubrication (Spec) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1623,7 +1623,7 @@ rows: [
 companion: '<b>Held honestly:</b> SPEC entry: chassis lubrication points on this car are limited (sealed joints predominate on this generation); no specification figure is printed here because none was verified against the factory service information in this build - a figure that cannot be verified is left blank rather than guessed, and any joint that takes grease is served at inspection on proven dryness evidence. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28948,29156,29346,29486,29701]);
-RPF_REGISTER("g|2097", [
+RPF_REGISTER("g|2102", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1755,7 +1755,7 @@ rows: [
 companion: '<b>Held honestly:</b> BODY SPLIT caution: the Avant (wagon) has a liftgate on gas struts, while the sedan has a trunk lid on its own struts - the forms are not interchangeable; strut numbers were not verified in this build - order by body style, and renew struts in pairs. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26451,26655,26860,27014,27231,27679,27970,28150,28533,28749,29194,29351,29489]);
-RPF_REGISTER("g|2107", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

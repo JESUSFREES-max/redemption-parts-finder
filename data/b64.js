@@ -918,7 +918,7 @@ rows: [
 companion: '<b>Held honestly:</b> complete transmissions ARE service items (8-speed automatic on gas models, hybrid transaxle on Hybrid models - the two are entirely different units); their assembly numbers were not verified in this build - confirm the exact unit by VIN before ordering, and a transmission is condemned on proven internal-failure evidence, not on a shift complaint alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713,28927,29115,29251,29415,29643]);
-RPF_REGISTER("g|2026", [
+RPF_REGISTER("g|2027", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose Connector & Clip — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1080,7 +1080,7 @@ rows: [
 companion: '<b>Held honestly:</b> heater hose connectors and clips ARE fitted in the heater circuit; their numbers were not verified in this build - a connector is condemned on proven brittleness or leak evidence, and plastic connectors on a high-mileage car are renewed with the hose rather than trusted. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28470,28673,28870,29073,29284,29440,29696]);
-RPF_REGISTER("g|2078", [
+RPF_REGISTER("g|2083", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

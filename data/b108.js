@@ -558,7 +558,7 @@ rows: [
 companion: '<b>Held honestly:</b> an A/C condenser IS fitted (the receiver/drier arrangement is integrated in detail on this generation); its number was not verified in this build - a condenser is condemned on proven leak or restriction evidence, and its seals are renewed whenever a joint is opened. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545,28769,28973,29185,29500,29735]);
-RPF_REGISTER("g|2065", [
+RPF_REGISTER("g|2070", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -590,7 +590,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts with bearings ARE fitted; their numbers were not verified in this build - a mount is condemned on proven bearing roughness or cracking evidence, and mounts are normally renewed with the struts. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26136,26395,29617]);
-RPF_REGISTER("g|2130", [
+RPF_REGISTER("g|2135", [
 {
 partId: 'battery-charger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Charger / Maintainer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

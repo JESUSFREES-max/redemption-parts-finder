@@ -820,9 +820,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rear main seal IS fitted at the back of the crankshaft; its number was not verified in this build - a seal is renewed on proven leak evidence with the transmission removed, and the leak is proven to be the seal (not the pan or cover joint) before the box comes out. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Rear Main Seal - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main (crankshaft rear) seal IS fitted; its number was not verified in this build - a seal is condemned only on proven leak evidence at the bellhousing after the PCV system is proven, because a clogged PCV imitates a rear main leak. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25913,26088,26356,26608,26722,26939,27156,27373,27590,27804,28016,28271,28434,28637,28835,29039,29233,29568]);
-RPF_REGISTER("g|2043", [
+], [25913,26088,26356,26608,26722,26939,27156,27373,27590,27804,28016,28271,28434,28637,28835,29039,29233,29568,29757]);
+RPF_REGISTER("g|2044", [
 {
 partId: 'wiper-linkage', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wiper Linkage — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1014,7 +1024,7 @@ rows: [
 companion: '<b>Held honestly:</b> a wiper linkage (transmission) IS fitted between the motor and the wiper pivots; its number was not verified in this build - a linkage is condemned on proven binding or worn-pivot evidence after the motor is proven, and pivot seals are checked whenever it is out. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26027,26230,26464,26689,26881,27098,27320,27530,27766,27965,28171,28374,28590,28788,28990,29172,29364,29525,29723]);
-RPF_REGISTER("g|2091", [
+RPF_REGISTER("g|2096", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',

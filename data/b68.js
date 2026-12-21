@@ -1007,7 +1007,7 @@ rows: [
 companion: '<b>Held honestly:</b> these models use a push-button start switch with a smart key system rather than a keyed ignition switch on most trims; the switch/system number was not verified in this build - a no-start complaint is diagnosed at the smart key, brake switch and power feeds before any switch is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28903,29099,29309,29458,29627]);
-RPF_REGISTER("g|2079", [
+RPF_REGISTER("g|2084", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Upstream (Air/Fuel) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

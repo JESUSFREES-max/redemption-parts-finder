@@ -507,7 +507,7 @@ rows: [
 companion: '<b>Held honestly:</b> the front crankshaft seal IS fitted — the MD service manual\'s Timing System procedure installs it as its own step, "Using the SST (09455-21200), reassemble the timing chain cover oil seal" — the seal pressed into the timing chain cover, around the front of the crankshaft behind the crankshaft pulley. That procedure prints the special-tool number but no seal part number, and no Hyundai catalog number was verified for the 2013 sedan 1.8L in this build. This entry is the front (timing-cover) crankshaft seal; the rear seal is covered separately under rear-main-seal in this same batch. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) emission-control section, the 2013 Elantra (MD) Hyundai service manual — Evaporative Emission Control System schematic diagrams, Fuel System specifications, Timing System and Cylinder Block repair procedures — and Hyundai TSB 13-FL-002 coverage cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25912,26087]);
-RPF_REGISTER("g|2027", [
+RPF_REGISTER("g|2028", [
 {
 partId: 'maf-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Mass Air Flow (MAF) Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -669,7 +669,7 @@ rows: [
 companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted in the intake tract (form differs by engine); its number was not verified in this build - a MAF is condemned on proven signal testing against calculated load, never on a fuel-trim code alone, and a contaminated element is cleaned before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26006,26595,26805,27037,27254,27463,27686,27897,28122,28323,28513,28914,29133,29322,29470,29665]);
-RPF_REGISTER("g|2070", [
+RPF_REGISTER("g|2075", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
