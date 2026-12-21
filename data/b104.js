@@ -889,9 +889,19 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a coolant flange / outlet housing IS fitted; its number was not verified in this build - a flange leak is proven at the seal line after hose and cap causes are ruled out first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Coolant Flange - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant flange/outlet arrangement IS fitted; its form and number were not verified in this build - a leak there is proven by cleaning, pressure test and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25996,26108,26377,26569,26739,26968,27185,27402,27619,27833,28045,28237,28462,28665,28862,29065]);
-RPF_REGISTER("g|2139", [
+], [25996,26108,26377,26569,26739,26968,27185,27402,27619,27833,28045,28237,28462,28665,28862,29065,29276]);
+RPF_REGISTER("g|2140", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',

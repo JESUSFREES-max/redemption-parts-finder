@@ -556,7 +556,7 @@ rows: [
 companion: '<b>Held honestly:</b> a catalytic converter IS fitted; its number was not verified in this build - a converter is condemned only on proven restriction or efficiency failure after engine, sensor and exhaust-leak causes are ruled out first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141]);
-RPF_REGISTER("g|2109", [
+RPF_REGISTER("g|2110", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rack & Pinion Steering Gear - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -688,7 +688,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric rack and pinion steering gear IS fitted; its number was not verified in this build - a rack is condemned on proven internal play, assist failure or leakage after the tie rods, column and power supply are proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698,28899,29095]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuses & Relays - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -1521,8 +1521,18 @@ rows: [
 { brand: 'Infiniti', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a water pump IS fitted; its number was not verified in this build - a pump is condemned on proven leakage, bearing or flow testing after the thermostat and charge of air in the system are proven first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Water Pump - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine water pump IS fitted; its number was not verified in this build - a pump is condemned on bearing/play/leak evidence, not on mileage alone. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20681,21358,25851,26060,26563,26725,26954,27171,27388,27605,27819,28031,28223,28651,28849]);
+], [20681,21358,25851,26060,26563,26725,26954,27171,27388,27605,27819,28031,28223,28651,28849,29267]);
 RPF_REGISTER("g|1739", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,

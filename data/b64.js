@@ -1028,8 +1028,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hose connectors and clips ARE fitted; their numbers were not verified in this build - a connector is replaced on proven cracking or leakage, and the removed connector is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Heater Hose Connector & Clip - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hose connector/clip arrangements ARE fitted; their forms were not verified in this build - a brittle connector is matched on the car and ordered by VIN before it is disturbed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28470,28673,28870,29073]);
+], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28470,28673,28870,29073,29284]);
 RPF_REGISTER("g|2077", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

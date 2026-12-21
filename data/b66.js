@@ -883,5 +883,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> control arms ARE fitted; their numbers by position were not verified in this build - an arm is condemned on proven bushing or ball-joint failure, and the removed arm is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Control Arm - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> control arms ARE fitted; their numbers by position/side were not verified in this build - an arm is condemned on proven bushing/ball-joint play and ordered by side and VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26129,26511,26773,27017,27234,27443,27650,27863,28091,28293,28493,28685,28887,29083]);
+], [26129,26511,26773,27017,27234,27443,27650,27863,28091,28293,28493,28685,28887,29083,29297]);

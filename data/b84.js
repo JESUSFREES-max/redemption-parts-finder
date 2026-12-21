@@ -1212,8 +1212,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant reservoirs ARE fitted (engine and inverter circuits); their numbers by circuit were not verified in this build - a reservoir is replaced on proven cracking or leakage, and the removed reservoir is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Coolant Reservoir - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir IS fitted; its number was not verified in this build - a reservoir is ordered by VIN and matched to the car (engine and inverter reservoirs differ on a hybrid). Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25868,26066,26313,26497,26738,26967,27184,27401,27618,27832,28044,28236,28461,28664,28861,29064]);
+], [25868,26066,26313,26497,26738,26967,27184,27401,27618,27832,28044,28236,28461,28664,28861,29064,29275]);
 RPF_REGISTER("g|2088", [
 {
 partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

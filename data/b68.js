@@ -783,8 +783,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ball joints ARE fitted; their numbers were not verified in this build - whether the joint is serviced separately or only with its arm on the specific car is confirmed before ordering; a joint is condemned on proven play measured to specification. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Ball Joint - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ball joints ARE fitted (whether serviced separately or with the control arm was not verified in this build); no number is printed - confirm the service form on the car before ordering, and condemn on proven play, not age. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25878,26130,26390,26584,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28888,29084]);
+], [25878,26130,26390,26584,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28888,29084,29298]);
 RPF_REGISTER("g|1985", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

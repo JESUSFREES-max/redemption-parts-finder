@@ -822,7 +822,29 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a radiator part number to the 2026 BRZ — the 2026 Getting Started Guide (read first-hand this run) shows the radiator cap in the engine-compartment layout but prints no radiator number. None is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
 }
 ], [22748,22797]);
-RPF_REGISTER("g|2118", [
+RPF_REGISTER("g|2098", [
+{
+partId: 'inverter-water-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Inverter Water Pump - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Inverter Water Pump - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Inverter Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Inverter Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric inverter water pump assembly IS fitted - it circulates coolant in the INVERTER cooling loop only, which is independent of the engine cooling system. The 2011 RX 450h Service Manual (Operation CHARM, DTC P0A93-346, for this exact car - 2011 RX 450h AWD V6-3.5L 2GR-FXE Hybrid) states this directly: the inverter is cooled by a special cooling system consisting of an electric inverter water pump assembly, the cooling fan, and a radiator, independent of the engine cooling system, and the power management control ECU monitors that pump (its failure is the P0A93 inverter cooling performance fault). The Toyota EPC carries this pump in the dedicated Inverter Cooling group (8432) for this car. It is NOT the engine water pump (a separate part type, in EPC group 1601) and must never be ordered in its place. Several different pump numbers and supersessions circulate in secondary/aftermarket and used-parts sources for the 2010-2015 hybrids, and they disagree with each other; none was read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-water-pump', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Inverter Water Pump - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Inverter Water Pump - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Inverter Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Inverter Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric inverter coolant pump IS fitted for the hybrid power electronics cooling circuit; its number was not verified in this build - a pump fault is proven by flow/temperature testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26501,29271]);
+RPF_REGISTER("g|2119", [
 {
 partId: 'engine-specs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Specifications - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -1141,5 +1141,15 @@ rows: [
 { brand: 'Infiniti', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> strut and shock mounts ARE fitted; their numbers by position were not verified in this build - a mount is condemned on proven separation, cracking or bearing failure. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Strut / Shock Mount - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Strut / Shock Mount - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> strut/shock mounts ARE fitted; their numbers by position were not verified in this build - a mount is condemned on proven bearing/noise/collapse evidence and ordered by position. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25969,26589,26780,27024,27241,27450,27657,27870,28098,28300,28500,28692,28893]);
+], [25969,26589,26780,27024,27241,27450,27657,27870,28098,28300,28500,28692,28893,29300]);

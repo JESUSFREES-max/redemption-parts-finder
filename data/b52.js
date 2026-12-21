@@ -1429,7 +1429,7 @@ rows: [
 companion: '<b>Held honestly:</b> an exhaust manifold gasket IS fitted; its number was not verified in this build - the gasket is renewed whenever the manifold is removed, and the removed gasket is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25931,26177,26635,26821,27076,27281,27490,27712,27924,28138,28339,28542,28737,28962,29148]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2115", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1549,5 +1549,15 @@ rows: [
 { brand: 'Infiniti', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front axle fluid specification for AWD cars was not verified in a primary source in this build - the specification is taken from the owner documentation for the specific car before the unit is serviced. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-axle-fluid', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Front Axle Fluid - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front axle/differential lives inside the dual-clutch transaxle and shares its fluid - service fluid is ordered from the transmission fluid entry, never from a generic gear-oil listing. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26638,26834,26988,27205,27414,27638,27851,28065,28256,28481,28719,28932]);
+], [26638,26834,26988,27205,27414,27638,27851,28065,28256,28481,28719,28932,29257]);

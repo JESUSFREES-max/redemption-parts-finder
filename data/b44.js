@@ -857,7 +857,7 @@ rows: [
 companion: '<b>Held honestly:</b> the hybrid inverter cooling radiator / sub-radiator arrangement for this car was not verified in this build - which core the specific car carries for the inverter loop is confirmed by VIN before ordering; the inverter loop is bled and filled to the hybrid procedure after any opening. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26494,29053]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2123", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Key Fob Battery - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -959,7 +959,7 @@ rows: [
 companion: '<b>Held honestly:</b> a key fob battery IS fitted; its size was not verified in this build - the removed battery is read for its size marking and matched exactly before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26656,26885,27102,27324,27534,27747,27973,28176,28379,29176]);
-RPF_REGISTER("g|2135", [
+RPF_REGISTER("g|2136", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Electric Parking Brake Actuator - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1039,5 +1039,15 @@ rows: [
 { brand: 'Infiniti', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electric parking brake actuator form IS used on this car where fitted; whether the specific car carries a separate actuator and its number were not verified in this build - the arrangement on the car is confirmed before ordering, and a fault is proven by power, ground and command testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Electric Parking Brake Actuator - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this model year range uses an electric parking brake actuator or a cable/foot parking brake was not verified in this build, so no form or number is printed - confirm the parking brake arrangement on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26770,27055,27272,27481,27703,27915,28559,28884]);
+], [26770,27055,27272,27481,27703,27915,28559,28884,29294]);

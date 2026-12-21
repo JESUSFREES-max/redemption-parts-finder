@@ -1208,7 +1208,7 @@ rows: [
 companion: '<b>Held honestly:</b> front wiper blades ARE fitted; their sizes and numbers were not verified in this build - the removed blades are measured and matched by length and fitting before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26025,26078,26686,26878,27095,27317,27527,27763,27962,28168,28371,28587,28785,28987,29169]);
-RPF_REGISTER("g|2116", [
+RPF_REGISTER("g|2117", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
