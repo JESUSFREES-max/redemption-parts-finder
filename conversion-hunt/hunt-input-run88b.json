@@ -1,0 +1,170 @@
+[
+ {
+  "part_key": "GM|12673527",
+  "brand_base": "GM",
+  "mpn": "12673527",
+  "query_override": "GM 12673527 spark plug",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "GM|12673527",
+  "brand_base": "GM",
+  "mpn": "12673527",
+  "query_override": "12673527 iridium spark plug",
+  "route": "description"
+ },
+ {
+  "part_key": "GM|12673527",
+  "brand_base": "GM",
+  "mpn": "12673527",
+  "query_override": "12673527 Cruze Malibu Encore spark plug",
+  "route": "application"
+ },
+ {
+  "part_key": "GM|12673527",
+  "brand_base": "GM",
+  "mpn": "12673527",
+  "query_override": "ACDelco 12673527 spark plug",
+  "route": "description"
+ },
+ {
+  "part_key": "DENSO|DXE22H11C",
+  "brand_base": "DENSO",
+  "mpn": "DXE22H11C",
+  "query_override": "DENSO DXE22H11C",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "DENSO|DXE22H11C",
+  "brand_base": "DENSO",
+  "mpn": "DXE22H11C",
+  "query_override": "DENSO 3529 spark plug",
+  "route": "stock-number"
+ },
+ {
+  "part_key": "DENSO|DXE22H11C",
+  "brand_base": "DENSO",
+  "mpn": "DXE22H11C",
+  "query_override": "Denso 3529 DXE22H11C",
+  "route": "stock-number"
+ },
+ {
+  "part_key": "DENSO|DXE22H11C",
+  "brand_base": "DENSO",
+  "mpn": "DXE22H11C",
+  "query_override": "DXE22H11C Nissan Rogue spark plug",
+  "route": "application"
+ },
+ {
+  "part_key": "Toyota|90919-01191",
+  "brand_base": "Toyota",
+  "mpn": "90919-01191",
+  "query_override": "Toyota 90919-01191 spark plug",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "Toyota|90919-01191",
+  "brand_base": "Toyota",
+  "mpn": "90919-01191",
+  "query_override": "90919-01191 iridium spark plug",
+  "route": "description"
+ },
+ {
+  "part_key": "Toyota|90919-01191",
+  "brand_base": "Toyota",
+  "mpn": "90919-01191",
+  "query_override": "Toyota 90919-01191 Tundra Sequoia",
+  "route": "application"
+ },
+ {
+  "part_key": "Toyota|90919-01191",
+  "brand_base": "Toyota",
+  "mpn": "90919-01191",
+  "query_override": "90919-01191",
+  "route": "bare-number"
+ },
+ {
+  "part_key": "NGK|DF7H-11B",
+  "brand_base": "NGK",
+  "mpn": "DF7H-11B",
+  "query_override": "NGK DF7H-11B",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "NGK|DF7H-11B",
+  "brand_base": "NGK",
+  "mpn": "DF7H-11B",
+  "query_override": "NGK 1317 spark plug",
+  "route": "stock-number"
+ },
+ {
+  "part_key": "NGK|DF7H-11B",
+  "brand_base": "NGK",
+  "mpn": "DF7H-11B",
+  "query_override": "NGK 1317 DF7H-11B",
+  "route": "stock-number"
+ },
+ {
+  "part_key": "NGK|DF7H-11B",
+  "brand_base": "NGK",
+  "mpn": "DF7H-11B",
+  "query_override": "DF7H-11B Nissan spark plug",
+  "route": "application"
+ },
+ {
+  "part_key": "Motorcraft|SP-580",
+  "brand_base": "Motorcraft",
+  "mpn": "SP-580",
+  "query_override": "Motorcraft SP-580",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "Motorcraft|SP-580",
+  "brand_base": "Motorcraft",
+  "mpn": "SP-580",
+  "query_override": "Motorcraft SP-580 spark plug set of 6",
+  "route": "job-quantity"
+ },
+ {
+  "part_key": "Motorcraft|SP-580",
+  "brand_base": "Motorcraft",
+  "mpn": "SP-580",
+  "query_override": "SP-580 EcoBoost spark plug",
+  "route": "application"
+ },
+ {
+  "part_key": "Motorcraft|SP-580",
+  "brand_base": "Motorcraft",
+  "mpn": "SP-580",
+  "query_override": "Motorcraft SP580",
+  "route": "variant-nohyphen"
+ },
+ {
+  "part_key": "GM|12622441",
+  "brand_base": "GM",
+  "mpn": "12622441",
+  "query_override": "GM 12622441 spark plug",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "GM|12622441",
+  "brand_base": "GM",
+  "mpn": "12622441",
+  "query_override": "12622441 iridium spark plug",
+  "route": "description"
+ },
+ {
+  "part_key": "GM|12622441",
+  "brand_base": "GM",
+  "mpn": "12622441",
+  "query_override": "12622441 Express Savana spark plug",
+  "route": "application"
+ },
+ {
+  "part_key": "GM|12622441",
+  "brand_base": "GM",
+  "mpn": "12622441",
+  "query_override": "ACDelco 41-114 spark plug",
+  "route": "market-cross (evidence only)"
+ }
+]
