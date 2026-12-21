@@ -1,0 +1,177 @@
+[
+ {
+  "part_key": "FRAM|CF12159",
+  "brand_base": "FRAM",
+  "mpn": "CF12159",
+  "query_override": "FRAM CF12159",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "FRAM|CF12159",
+  "brand_base": "FRAM",
+  "mpn": "CF12159",
+  "query_override": "FRAM CF12159 TrueAir cabin filter",
+  "route": "description"
+ },
+ {
+  "part_key": "FRAM|CF12159",
+  "brand_base": "FRAM",
+  "mpn": "CF12159",
+  "query_override": "CF12159 Sonata Optima cabin filter",
+  "route": "application"
+ },
+ {
+  "part_key": "FRAM|CF12159",
+  "brand_base": "FRAM",
+  "mpn": "CF12159",
+  "query_override": "FRAM CF12159 Hyundai Kia",
+  "route": "application"
+ },
+ {
+  "part_key": "ACDelco|PF48E",
+  "brand_base": "ACDelco",
+  "mpn": "PF48E",
+  "query_override": "ACDelco PF48E oil filter",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "ACDelco|PF48E",
+  "brand_base": "ACDelco",
+  "mpn": "PF48E",
+  "query_override": "ACDelco PF48E",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "ACDelco|PF48E",
+  "brand_base": "ACDelco",
+  "mpn": "PF48E",
+  "query_override": "PF48E oil filter",
+  "route": "description"
+ },
+ {
+  "part_key": "GM|19303975",
+  "brand_base": "GM",
+  "mpn": "19303975",
+  "query_override": "GM 19303975 oil filter",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "GM|19303975",
+  "brand_base": "GM",
+  "mpn": "19303975",
+  "query_override": "19303975 oil filter",
+  "route": "description"
+ },
+ {
+  "part_key": "GM|19303975",
+  "brand_base": "GM",
+  "mpn": "19303975",
+  "query_override": "19303975 PF48E",
+  "route": "oe-cross"
+ },
+ {
+  "part_key": "GM|84612001",
+  "brand_base": "GM",
+  "mpn": "84612001",
+  "query_override": "GM 84612001 air filter",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "GM|84612001",
+  "brand_base": "GM",
+  "mpn": "84612001",
+  "query_override": "84612001 Express Savana air filter",
+  "route": "application"
+ },
+ {
+  "part_key": "GM|84612001",
+  "brand_base": "GM",
+  "mpn": "84612001",
+  "query_override": "84612001",
+  "route": "bare-number"
+ },
+ {
+  "part_key": "Mazda|KR9P-61-J6X",
+  "brand_base": "Mazda",
+  "mpn": "KR9P-61-J6X",
+  "query_override": "Mazda KR9P-61-J6X cabin filter",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "Mazda|KR9P-61-J6X",
+  "brand_base": "Mazda",
+  "mpn": "KR9P-61-J6X",
+  "query_override": "KR9P61J6X cabin filter",
+  "route": "variant-nohyphen"
+ },
+ {
+  "part_key": "Mazda|KR9P-61-J6X",
+  "brand_base": "Mazda",
+  "mpn": "KR9P-61-J6X",
+  "query_override": "KR9P-61-J6X CX-90",
+  "route": "application"
+ },
+ {
+  "part_key": "Kia|97133-C5000",
+  "brand_base": "Kia",
+  "mpn": "97133-C5000",
+  "query_override": "Kia 97133-C5000 cabin filter",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "Kia|97133-C5000",
+  "brand_base": "Kia",
+  "mpn": "97133-C5000",
+  "query_override": "97133-C5000 cabin filter",
+  "route": "description"
+ },
+ {
+  "part_key": "Kia|97133-C5000",
+  "brand_base": "Kia",
+  "mpn": "97133-C5000",
+  "query_override": "97133C5000 Sorento cabin filter",
+  "route": "variant-nohyphen+application"
+ },
+ {
+  "part_key": "FRAM|CF12214",
+  "brand_base": "FRAM",
+  "mpn": "CF12214",
+  "query_override": "FRAM CF12214",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "FRAM|CF12214",
+  "brand_base": "FRAM",
+  "mpn": "CF12214",
+  "query_override": "FRAM CF12214 Fresh Breeze cabin filter",
+  "route": "description"
+ },
+ {
+  "part_key": "FRAM|CF12214",
+  "brand_base": "FRAM",
+  "mpn": "CF12214",
+  "query_override": "CF12214 Sorento C-HR cabin filter",
+  "route": "application"
+ },
+ {
+  "part_key": "Kia|UM040 CH012",
+  "brand_base": "Kia",
+  "mpn": "UM040 CH012",
+  "query_override": "Kia UM040 CH012 coolant",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "Kia|UM040 CH012",
+  "brand_base": "Kia",
+  "mpn": "UM040 CH012",
+  "query_override": "UM040CH012 coolant",
+  "route": "variant-nospace"
+ },
+ {
+  "part_key": "Kia|UM040 CH012",
+  "brand_base": "Kia",
+  "mpn": "UM040 CH012",
+  "query_override": "Kia UM040 CH012 antifreeze gallon",
+  "route": "description"
+ }
+]
