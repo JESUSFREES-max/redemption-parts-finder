@@ -1,0 +1,275 @@
+[
+ {
+  "part_key": "ACDelco|41-123",
+  "brand_base": "ACDelco",
+  "mpn": "41-123",
+  "query_override": "ACDelco 41-123",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "ACDelco|41-123",
+  "brand_base": "ACDelco",
+  "mpn": "41-123",
+  "query_override": "ACDelco 41-123 spark plugs",
+  "route": "description"
+ },
+ {
+  "part_key": "ACDelco|41-123",
+  "brand_base": "ACDelco",
+  "mpn": "41-123",
+  "query_override": "AC Delco 41123 platinum spark plug",
+  "route": "variant-nodespace"
+ },
+ {
+  "part_key": "ACDelco|41-123",
+  "brand_base": "ACDelco",
+  "mpn": "41-123",
+  "query_override": "ACDelco Professional Platinum 41-123 spark plug",
+  "route": "description"
+ },
+ {
+  "part_key": "DENSO|SXU22HCR11S",
+  "brand_base": "DENSO",
+  "mpn": "SXU22HCR11S",
+  "query_override": "DENSO SXU22HCR11S",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "DENSO|SXU22HCR11S",
+  "brand_base": "DENSO",
+  "mpn": "SXU22HCR11S",
+  "query_override": "DENSO 3461 spark plug",
+  "route": "stock-number"
+ },
+ {
+  "part_key": "DENSO|SXU22HCR11S",
+  "brand_base": "DENSO",
+  "mpn": "SXU22HCR11S",
+  "query_override": "Denso 3461 iridium long life spark plug",
+  "route": "stock-number+description"
+ },
+ {
+  "part_key": "DENSO|SXU22HCR11S",
+  "brand_base": "DENSO",
+  "mpn": "SXU22HCR11S",
+  "query_override": "SXU22HCR11S 3461",
+  "route": "stock-number"
+ },
+ {
+  "part_key": "FRAM|CA12066",
+  "brand_base": "FRAM",
+  "mpn": "CA12066",
+  "query_override": "FRAM CA12066",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "FRAM|CA12066",
+  "brand_base": "FRAM",
+  "mpn": "CA12066",
+  "query_override": "FRAM CA12066 Extra Guard air filter",
+  "route": "description"
+ },
+ {
+  "part_key": "FRAM|CA12066",
+  "brand_base": "FRAM",
+  "mpn": "CA12066",
+  "query_override": "CA12066 FRAM Jeep Compass air filter",
+  "route": "application"
+ },
+ {
+  "part_key": "FRAM|CA12066",
+  "brand_base": "FRAM",
+  "mpn": "CA12066",
+  "query_override": "FRAM CA12066 Jeep Renegade",
+  "route": "application"
+ },
+ {
+  "part_key": "FRAM|CF11811",
+  "brand_base": "FRAM",
+  "mpn": "CF11811",
+  "query_override": "FRAM CF11811",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "FRAM|CF11811",
+  "brand_base": "FRAM",
+  "mpn": "CF11811",
+  "query_override": "FRAM CF11811 Fresh Breeze cabin filter",
+  "route": "description"
+ },
+ {
+  "part_key": "FRAM|CF11811",
+  "brand_base": "FRAM",
+  "mpn": "CF11811",
+  "query_override": "CF11811 FRAM Mazda cabin filter",
+  "route": "application"
+ },
+ {
+  "part_key": "FRAM|CF11811",
+  "brand_base": "FRAM",
+  "mpn": "CF11811",
+  "query_override": "FRAM CF11811 Mazda3 Mazda6",
+  "route": "application"
+ },
+ {
+  "part_key": "DENSO|IXEH22TT",
+  "brand_base": "DENSO",
+  "mpn": "IXEH22TT",
+  "query_override": "DENSO IXEH22TT",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "DENSO|IXEH22TT",
+  "brand_base": "DENSO",
+  "mpn": "IXEH22TT",
+  "query_override": "DENSO 4712 iridium TT spark plug",
+  "route": "stock-number"
+ },
+ {
+  "part_key": "DENSO|IXEH22TT",
+  "brand_base": "DENSO",
+  "mpn": "IXEH22TT",
+  "query_override": "Denso 4712 IXEH22TT",
+  "route": "stock-number"
+ },
+ {
+  "part_key": "DENSO|IXEH22TT",
+  "brand_base": "DENSO",
+  "mpn": "IXEH22TT",
+  "query_override": "IXEH22TT Nissan Frontier spark plug",
+  "route": "application"
+ },
+ {
+  "part_key": "GM|84065602",
+  "brand_base": "GM",
+  "mpn": "84065602",
+  "query_override": "GM 84065602 air filter",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "GM|84065602",
+  "brand_base": "GM",
+  "mpn": "84065602",
+  "query_override": "84065602 Express Savana air filter",
+  "route": "application"
+ },
+ {
+  "part_key": "GM|84065602",
+  "brand_base": "GM",
+  "mpn": "84065602",
+  "query_override": "84065602",
+  "route": "bare-number"
+ },
+ {
+  "part_key": "GM|84065602",
+  "brand_base": "GM",
+  "mpn": "84065602",
+  "query_override": "GM 84065602",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "GM|84000015",
+  "brand_base": "GM",
+  "mpn": "84000015",
+  "query_override": "GM 84000015 air filter",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "GM|84000015",
+  "brand_base": "GM",
+  "mpn": "84000015",
+  "query_override": "84000015 Express Savana air filter",
+  "route": "application"
+ },
+ {
+  "part_key": "GM|84000015",
+  "brand_base": "GM",
+  "mpn": "84000015",
+  "query_override": "84000015 A3221C air filter",
+  "route": "oe-cross (ACDelco A3221C per BMC catalog)"
+ },
+ {
+  "part_key": "GM|84000015",
+  "brand_base": "GM",
+  "mpn": "84000015",
+  "query_override": "GM 84000015",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "GM|12707246",
+  "brand_base": "GM",
+  "mpn": "12707246",
+  "query_override": "GM 12707246 oil filter",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "GM|12707246",
+  "brand_base": "GM",
+  "mpn": "12707246",
+  "query_override": "12707246 oil filter",
+  "route": "description"
+ },
+ {
+  "part_key": "GM|12707246",
+  "brand_base": "GM",
+  "mpn": "12707246",
+  "query_override": "ACDelco 12707246",
+  "route": "description"
+ },
+ {
+  "part_key": "WIX|WP2160",
+  "brand_base": "WIX",
+  "mpn": "WP2160",
+  "query_override": "WIX WP2160 cabin filter",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "WIX|WP2160",
+  "brand_base": "WIX",
+  "mpn": "WP2160",
+  "query_override": "WP2160 cabin air filter",
+  "route": "description"
+ },
+ {
+  "part_key": "WIX|WP2160",
+  "brand_base": "WIX",
+  "mpn": "WP2160",
+  "query_override": "WIX WP10369 cabin filter",
+  "route": "us-cross-number (WIX US number, same filter per WIX catalog data)"
+ },
+ {
+  "part_key": "WIX|WP2160",
+  "brand_base": "WIX",
+  "mpn": "WP2160",
+  "query_override": "WP10369 cabin filter Sorento C-HR",
+  "route": "us-cross-number+application"
+ },
+ {
+  "part_key": "Kia|98360-2S000",
+  "brand_base": "Kia",
+  "mpn": "98360-2S000",
+  "query_override": "98360-2S000",
+  "route": "bare-number"
+ },
+ {
+  "part_key": "Kia|98360-2S000",
+  "brand_base": "Kia",
+  "mpn": "98360-2S000",
+  "query_override": "Kia 98360-2S000 wiper blade",
+  "route": "bare-repeat"
+ },
+ {
+  "part_key": "Kia|98360-2S000",
+  "brand_base": "Kia",
+  "mpn": "98360-2S000",
+  "query_override": "983602S000 wiper",
+  "route": "variant-nohyphen"
+ },
+ {
+  "part_key": "Kia|98360-2S000",
+  "brand_base": "Kia",
+  "mpn": "98360-2S000",
+  "query_override": "Kia Sorento 98360-2S000 passenger wiper",
+  "route": "application"
+ }
+]
