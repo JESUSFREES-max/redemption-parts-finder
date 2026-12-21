@@ -20,7 +20,7 @@ rows: [
 url: 'https://www.ebay.com/itm/158112321512?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Zerex', part: '910234', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/sch/i.html?_nkw=Zerex+910234+Asian+Vehicle+Red&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Zerex', part: 'Asian Vehicle Red', price: '—', where: 'Amazon', nolisting: true }
+{ brand: 'Zerex', part: 'Asian Vehicle Red', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0033QO022?tag=redemptionm06-20' }
 ],
 companion: 'Toyota <b>Super Long Life Coolant (pink)</b>, 00272-SLLC2, 1 gallon 50/50. Per the owner\'s manual this car runs SLLC in <b>both</b> loops: the engine loop (about 8.6 L total) and the separate inverter/converter loop (about 2.7 L). The two systems share the coolant type but never mix with other colors, and the inverter loop must be bled with its pump running (scan tool) after service.'
 },

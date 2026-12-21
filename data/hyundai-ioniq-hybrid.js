@@ -160,7 +160,7 @@ title: 'Fuse Assortment (Micro2 / ATR, Long-Leg) — 2018 Hyundai Ioniq Hybrid (
 oemBrand: 'Hyundai (OEM reference)', oemPart: 'Micro2 (ATR) long-leg blade fuses — Hyundai 18790-05260 family',
 rows: [
 { brand: 'Road&Lord', part: '100-pc Micro2 Fuse Kit A05M2CF20ARL', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0D5HB924Q?tag=redemptionm06-20' },
-{ brand: 'Road&Lord', part: '100-pc Micro2 Fuse Kit A05M2CF20ARL', price: 'See today\'s price', where: 'eBay', url: 'https://www.ebay.com/itm/168822200410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+{ brand: 'Road&Lord', part: '100-pc Micro2 Fuse Kit A05M2CF20ARL', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'This car\'s fuse boxes take <b>Micro2 (ATR) LONG-LEG blade fuses</b> — the Hyundai <b>18790-05260</b> fuse family. The verified assortment is the <b>Road&Lord 100-pc Micro2 kit (A05M2CF20ARL)</b> — the kit De bought himself on 2026-12-08, so both rows carry his Personal Pick badge. <b>WARNING — the trap that bites on this car:</b> cheap mixed fuse kits (the <b>JOREST</b> mixed kit is the known example) are <b>SHORT-leg</b> and contain <b>no true long-leg Micro2 at all</b> — they do not seat or fit this car\'s fuse boxes, whatever the kit\'s cover claims. Check the photo before you buy any assortment: the legs must be the long Micro2 legs, visibly longer than a mini/ATM fuse\'s. Match each fuse\'s amp rating to the fuse-box lid diagram — never fit a higher-rated fuse. Both rows are the same verified Road&Lord kit — Amazon first, then eBay.'
 },
