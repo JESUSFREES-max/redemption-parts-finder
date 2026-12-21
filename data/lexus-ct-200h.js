@@ -253,9 +253,10 @@ title: 'Front Strut Mount — 2011–2017 Lexus CT 200h (TSB Revised 48609-76011
 oemBrand: 'Lexus (OEM)', oemPart: '48609-76011 (replaces 48609-12570) — quantity 2',
 rows: [
 { brand: 'Lexus (OEM)', part: '48609-76011', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'KYB', part: 'SM5639 (kit - one side only; job takes 2)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FLexus%2FCT200h%2FKYB%2FShock_and_Strut_Mount%2F2015%2FBase%2F4_Cyl_1-dot-8L%2FKYSM5639.html' },
 { brand: 'Lexus (OEM)', part: '48609-76011', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: 'Lexus TSB L-SB-0040-14 Rev1, USA, 2011-2017 CT200H abnormal noise from front strut mount: previous 48609-12570, new 48609-76011. KYB SM5639 is recommended with its CT200h strut and cross-references the earlier OE number — <b>do not claim the aftermarket mount incorporates the Lexus TSB revision unless KYB states it</b>, and check bearing/support contents before treating it as a complete kit. No verified specific listing yet — grey rows.'
+companion: 'Lexus TSB L-SB-0040-14 Rev1, USA, 2011-2017 CT200H abnormal noise from front strut mount: previous 48609-12570, new 48609-76011. KYB SM5639 is recommended with its CT200h strut and cross-references the earlier OE number — <b>do not claim the aftermarket mount incorporates the Lexus TSB revision unless KYB states it</b>, and check bearing/support contents before treating it as a complete kit. Stocked 2026-12-20: KYB SM5639 Guaranteed to Fit the 2015 CT200h on CarParts — CarParts Q&A confirms one kit is ONE side only (mount plus bolts and washers; buy 2 for both sides); KYB cross-references the earlier OE number, not the TSB revision.'
 },
 {
 partId: 'tpms-sensor', make: 'Lexus', model: 'CT 200h', y0: 2011, y1: 2016,
