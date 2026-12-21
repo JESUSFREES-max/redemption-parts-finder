@@ -790,8 +790,18 @@ rows: [
 { brand: 'Infiniti', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a serpentine drive belt IS fitted; its number was not verified in this build - a belt is condemned on proven cracking, glazing, noise or stretch measurement, and the tensioner and pulleys are proven at the same time. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Serpentine Belt - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the accessory drive belt arrangement on this hybrid (which components it drives, including the hybrid starter-generator belt where separate) was not verified in this build - belts are matched by length/rib count on removal and ordered by VIN; a belt is renewed on proven cracking/glazing evidence, and tension is checked at the same time. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25854,26212,26861,27078,27300,27510,27731,27941,28151,28750,28964]);
+], [25854,26212,26861,27078,27300,27510,27731,27941,28151,28750,28964,29352]);
 RPF_REGISTER("g|1948", [
 {
 partId: 'coolant-temperature-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

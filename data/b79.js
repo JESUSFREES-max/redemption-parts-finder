@@ -547,8 +547,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a motor fault is proven by power, ground and speed-control testing after a blocked cabin filter is ruled out first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Blower Motor - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cabin blower motor IS fitted; its number was not verified in this build - a motor is condemned on proven power/ground and resistor/control testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25448,25894,26245,26479,26556,26896,27113,27286,27551,27717,27929,28187,28390,28547,28771,28975,29187]);
+], [25448,25894,26245,26479,26556,26896,27113,27286,27551,27717,27929,28187,28390,28547,28771,28975,29187,29377]);
 RPF_REGISTER("g|2031", [
 {
 partId: 'fuel-pump-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

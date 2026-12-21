@@ -1149,8 +1149,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a tire repair kit arrangement for this car was not verified in this build - whether the specific car carries one and what it contains is confirmed in the car before ordering, so this part type is held rather than guessed. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Tire Repair Kit - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a tire repair kit (sealant/inflator) is supplied on cars without a compact spare (see the spare-tire entry); the kit\'s Hyundai number was not verified in this build - sealant has an expiry date, which is checked and the canister renewed when expired. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29005,29202]);
+], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29005,29202,29391]);
 RPF_REGISTER("g|1535", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
@@ -1399,8 +1409,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> 12V battery terminal ends ARE fitted; their numbers were not verified in this build - a terminal end is replaced on proven corrosion-through, cracking or looseness that cleaning cannot fix, and the removed end is matched before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Battery Terminal Ends - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this hybrid\'s 12V battery is integrated into the high-voltage battery pack (see the car-battery-12v entry), so conventional serviceable 12V terminal ends in the usual form were not verified in this build - no terminal form or number is printed; connections that are serviced are cleaned, proven tight, and protected on refit. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25962,26237,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28997,29179]);
+], [25962,26237,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28997,29179,29370]);
 RPF_REGISTER("g|2038", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

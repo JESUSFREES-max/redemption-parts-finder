@@ -836,5 +836,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> side mirrors ARE fitted; their numbers by side and option (signal, heat, memory) were not verified in this build - the removed mirror is matched by side and option before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Side Mirror - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Side Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> side mirrors ARE fitted (fold/heat/signal variants by trim differ, left/right differ); their numbers were not verified in this build - a mirror is ordered by side, trim features and paint code from the actual car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26030,26233,26467,26692,26884,27101,27323,27533,27769,27968,28174,28377,28593,28791,28993,29175]);
+], [26030,26233,26467,26692,26884,27101,27323,27533,27769,27968,28174,28377,28593,28791,28993,29175,29367]);

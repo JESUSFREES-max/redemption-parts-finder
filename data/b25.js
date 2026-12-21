@@ -461,5 +461,15 @@ rows: [
 { brand: 'Infiniti', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the water pump drive arrangement for this engine was not verified in this build - whether the pump is driven by the main serpentine belt or a separate drive is confirmed on the car before ordering, so this part type is held rather than called not equipped. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Water Pump Drive Belt - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Water Pump Drive Belt - number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether the engine water pump on this car is belt-driven by a separate belt, driven by the main drive belt, or electric was not verified in this build, so no belt form or number is printed - confirm the pump drive arrangement on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26673,26863,27080,27302,27512,27733,27943,28153,28573,28966]);
+], [26673,26863,27080,27302,27512,27733,27943,28153,28573,28966,29354]);

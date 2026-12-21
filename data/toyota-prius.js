@@ -2110,6 +2110,7 @@ partId: 'mass-air-flow-sensor', make: 'Toyota', model: 'Prius', submodel: 'Prius
 title: 'Mass Air Flow Sensor — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '22204-37010',
 rows: [
+{ brand: 'DENSO', part: '197-6160 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FDenso%2FMass_Air_Flow_Sensor%2F2012%2FBase%2F4_Cyl_1-dot-8L%2FNP1976160.html' }, 
 { brand: 'Toyota (OEM)', part: '22204-37010', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota (OEM)', part: '22204-37010', price: '—', where: 'eBay', nolisting: true },
 ],
@@ -2473,6 +2474,7 @@ partId: 'cooling-fan', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor:
 title: 'Cooling Fan — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '16363-37010',
 rows: [
+{ brand: 'Replacement', part: 'REPT160925 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FReplacement%2FCooling_Fan_Assembly%2F2012%2FBase%2F4_Cyl_1-dot-8L%2FREPT160925.html' }, 
 { brand: 'Toyota (OEM)', part: '16363-37010', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota (OEM)', part: '16363-37010', price: '—', where: 'eBay', nolisting: true },
 ],
@@ -2493,6 +2495,7 @@ partId: 'radiator-core-support', make: 'Toyota', model: 'Prius', submodel: 'Priu
 title: 'Radiator Core Support (Support Sub-Assembly, Radiator) — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '53201-47903',
 rows: [
+{ brand: 'Replacement', part: 'RT25010008 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FReplacement%2FRadiator_Support%2F2012%2FBase%2F4_Cyl_1-dot-8L%2FRT25010008.html' }, 
 { brand: 'Toyota (OEM)', part: '53201-47903', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota (OEM)', part: '53201-47903', price: '—', where: 'eBay', nolisting: true },
 ],
@@ -2695,6 +2698,7 @@ partId: 'abs-wheel-speed-sensor', make: 'Toyota', model: 'Prius', submodel: 'Pri
 title: 'ABS Wheel Speed Sensor (Front Handed; Rear via Hub and Harness) — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '89542-47030',
 rows: [
+{ brand: 'Replacement', part: 'REPT310831 (front passenger side, each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FReplacement%2FABS_Speed_Sensor%2F2012%2FBase%2F4_Cyl_1-dot-8L%2FREPT310831.html' }, 
 { brand: 'Toyota (OEM)', part: '89542-47030', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota (OEM)', part: '89542-47030', price: '—', where: 'eBay', nolisting: true },
 ],
@@ -3217,6 +3221,7 @@ partId: 'maf-sensor', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 
 title: 'Mass Air Flow (MAF) Sensor — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '22204-37010',
 rows: [
+{ brand: 'DENSO', part: '197-6160 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FDenso%2FMass_Air_Flow_Sensor%2F2012%2FBase%2F4_Cyl_1-dot-8L%2FNP1976160.html' }, 
 { brand: 'Toyota (OEM)', part: '22204-37010', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota (OEM)', part: '22204-37010', price: '—', where: 'eBay', nolisting: true },
 ],
