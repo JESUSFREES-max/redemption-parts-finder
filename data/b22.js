@@ -951,5 +951,15 @@ rows: [
 { brand: 'Hyundai', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the half-shaft listing for the same front drive axles covered in the CV axle entry in this batch - order once, by side and VIN; no second number is printed here. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Half Shaft / Drive Axle - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: this is the drive-axle view of the same front axles covered in the cv-axle entry - order once, from that entry, by side and drivetrain. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26180,26424,26524,26824,26978,27195,27404,27629,27843,28055,28246,28472,28709,28923,29111,29247]);
+], [26180,26424,26524,26824,26978,27195,27404,27629,27843,28055,28246,28472,28709,28923,29111,29247,29412]);

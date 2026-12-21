@@ -540,8 +540,18 @@ rows: [
 { brand: 'Hyundai', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine mounts ARE fitted (positions differ); their numbers by position were not verified in this build - a mount is ordered by position and VIN, condemned on collapse/leak/vibration evidence. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Engine Mount - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted (left/right, hydraulic form); their numbers were not verified in this build - a mount is condemned on proven collapse/fluid-leak/vibration evidence, and mounts are renewed in pairs where the design calls for it. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25859,26043,26304,26486,26697,26914,27131,27348,27565,27779,27993,28409,28612,28812,29014,29208]);
+], [25859,26043,26304,26486,26697,26914,27131,27348,27565,27779,27993,28409,28612,28812,29014,29208,29395]);
 RPF_REGISTER("g|2052", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

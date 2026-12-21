@@ -806,5 +806,15 @@ rows: [
 { brand: 'Hyundai', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> CV axles ARE fitted (front, left and right differ); their numbers by side were not verified in this build - an axle is condemned on proven boot/joint failure and ordered by side and VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'CV Axle - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front CV axles ARE fitted (left/right differ; automatic vs manual and quattro vs front-wheel-drive forms differ); their numbers were not verified in this build - an axle is ordered by side, transmission and drivetrain from the actual car, and condemned on proven boot/joint evidence. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054,28245,28471,28708,28922,29110,29246]);
+], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054,28245,28471,28708,28922,29110,29246,29411]);

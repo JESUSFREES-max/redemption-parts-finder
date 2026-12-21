@@ -932,9 +932,19 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a lower radiator hose IS fitted; its number was not verified in this build - a hose is replaced on proven softening, swelling, cracking or leakage, and the removed hose is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Lower Radiator Hose - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted (the coolant temperature sensor lives in this hose path on this engine - see the coolant-temperature-sensor entry); its number was not verified in this build - match by shape and connector form on removal. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25870,26063,26315,26500,26733,26962,27179,27396,27613,27827,28039,28231,28456,28659,28858,29059]);
-RPF_REGISTER("g|2126", [
+], [25870,26063,26315,26500,26733,26962,27179,27396,27613,27827,28039,28231,28456,28659,28858,29059,29436]);
+RPF_REGISTER("g|2127", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Fan Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

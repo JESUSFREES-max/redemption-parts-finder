@@ -1038,8 +1038,18 @@ rows: [
 { brand: 'Hyundai', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> valve springs ARE fitted; their number was not verified in this build - springs are normally replaced only during head work, matched by position. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Engine Valve Springs - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve springs ARE fitted (intake/exhaust forms may differ); their numbers were not verified in this build - springs are renewed on proven breakage/height evidence during head work, matched to the removed springs. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25946,26045,26341,26552,26699,26916,27133,27350,27567,27791,27995,28205,28411,28614,28814,29016,29210]);
+], [25946,26045,26341,26552,26699,26916,27133,27350,27567,27791,27995,28205,28411,28614,28814,29016,29210,29396]);
 RPF_REGISTER("g|2030", [
 {
 partId: 'hpfp-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

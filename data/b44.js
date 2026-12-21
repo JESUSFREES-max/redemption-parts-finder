@@ -857,7 +857,7 @@ rows: [
 companion: '<b>Held honestly:</b> the hybrid inverter cooling radiator / sub-radiator arrangement for this car was not verified in this build - which core the specific car carries for the inverter loop is confirmed by VIN before ordering; the inverter loop is bled and filled to the hybrid procedure after any opening. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26494,29053]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2124", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Key Fob Battery - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -959,7 +959,7 @@ rows: [
 companion: '<b>Held honestly:</b> a key fob battery IS fitted; its size was not verified in this build - the removed battery is read for its size marking and matched exactly before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26656,26885,27102,27324,27534,27747,27973,28176,28379,29176]);
-RPF_REGISTER("g|2136", [
+RPF_REGISTER("g|2137", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Electric Parking Brake Actuator - 2017 Subaru Forester 2.5L FB25 (HELD)',

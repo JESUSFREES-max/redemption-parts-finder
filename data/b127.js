@@ -1510,7 +1510,7 @@ rows: [
 companion: '<b>Held honestly:</b> front and rear wiper blades are covered in their own entries in this batch run (front-wiper-blades and rear-wiper-blade); this general view exists so the wiper-blades slot is answered - order from those position entries, by length and connector on the car. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26227,26462,26877,27094,27316,27526,28167,28404,29168,29360]);
-RPF_REGISTER("g|2138", [
+RPF_REGISTER("g|2139", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',

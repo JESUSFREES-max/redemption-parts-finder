@@ -1136,7 +1136,7 @@ rows: [
 companion: '<b>Held honestly:</b> an HPFP cam follower/tappet arrangement IS fitted under the high-pressure pump; its form and number were not verified in this build - the follower is inspected for wear whenever the pump is removed and renewed on scoring evidence. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26008,27258,27467,27690,27901,28517,28918,29326]);
-RPF_REGISTER("g|2134", [
+RPF_REGISTER("g|2135", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

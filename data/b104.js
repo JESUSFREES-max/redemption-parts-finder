@@ -901,7 +901,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant flange/outlet arrangement IS fitted; its form and number were not verified in this build - a leak there is proven by cleaning, pressure test and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25996,26108,26377,26569,26739,26968,27185,27402,27619,27833,28045,28237,28462,28665,28862,29065,29276]);
-RPF_REGISTER("g|2140", [
+RPF_REGISTER("g|2141", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -941,5 +941,15 @@ rows: [
 { brand: 'Infiniti', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the transfer case fluid specification for AWD cars was not verified in a primary source in this build - the specification is taken from the owner documentation for the specific car before the unit is serviced. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Transfer Case Fluid - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Transfer Case Fluid - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car has no separate transfer case in the SUV sense - quattro drive is through the centre differential housed with the transmission; whether a separate centre-differential fluid service applies by transmission code was not verified in this build, so no fluid is printed. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27641,27854,28484,28935]);
+], [27641,27854,28484,28935,29423]);

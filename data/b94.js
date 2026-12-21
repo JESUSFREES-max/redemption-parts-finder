@@ -769,8 +769,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - a hose is replaced on proven softening, swelling, cracking or leakage, and the removed hose is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Upper Radiator Hose - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted (quick-connect form at the radiator); its number was not verified in this build - hoses are matched by shape and connector form on removal, and the O-ring in a disturbed quick-connect is renewed (see the radiator-hose-seal entry already in the catalog). Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25869,26062,26314,26499,26731,26960,27177,27394,27611,27825,28034,28229,28454,28657,28856,29057]);
+], [25869,26062,26314,26499,26731,26960,27177,27394,27611,27825,28034,28229,28454,28657,28856,29057,29434]);
 RPF_REGISTER("g|1973", [
 {
 partId: 'shift-cable', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -941,8 +951,18 @@ rows: [
 { brand: 'Hyundai', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the shift linkage/cable arrangement on this dual-clutch car was not verified in this build, so no form or number is printed - confirm the arrangement on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Shift Cable - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift cable applies to the manual version; the automatic versions use an electronic/mechanical selector arrangement whose form was not verified in this build - no form or number is printed; confirm the transmission type and selector form on the actual car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487,28725,28938,29127,29263]);
+], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487,28725,28938,29127,29263,29426]);
 RPF_REGISTER("g|2070", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

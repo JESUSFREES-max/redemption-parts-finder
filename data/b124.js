@@ -948,7 +948,7 @@ rows: [
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the Tire Mobility Kit is the same equipment covered in the tire-repair-kit entry on cars without a compact spare - order once, from that entry. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29006,29203,29392]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Cables - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

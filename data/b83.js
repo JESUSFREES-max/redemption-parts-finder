@@ -972,8 +972,18 @@ rows: [
 { brand: 'Hyundai', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a coolant temperature sensor IS fitted; its number was not verified in this build - sensor readings are verified against actual temperature before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Coolant Temperature Sensor - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant temperature sensor(s) ARE fitted (positions differ - radiator outlet and engine outlet forms are not interchangeable); their numbers were not verified in this build - order by position on the actual car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25863,26048,26342,26490,26702,26919,27136,27353,27570,27783,27998,28208,28414,28617,28817,29019,29213]);
+], [25863,26048,26342,26490,26702,26919,27136,27353,27570,27783,27998,28208,28414,28617,28817,29019,29213,29399]);
 RPF_REGISTER("g|2080", [
 {
 partId: 'exhaust-manifold', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

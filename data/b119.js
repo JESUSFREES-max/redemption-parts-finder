@@ -915,9 +915,19 @@ rows: [
 { brand: 'Infiniti', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the propeller shaft joint arrangement for this car was not verified in this build - whether the specific shaft carries serviceable U-joints or is serviced as an assembly is confirmed on the car before ordering. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Universal Joint (U-Joint) - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the quattro propshaft on this car uses joints/flex couplings whose service form (separate joint vs whole-shaft) was not verified in this build - no form or number is printed; the shaft is proven for play/vibration by section before anything is ordered. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26426,26829,26983,27633,27846,28477,28928]);
-RPF_REGISTER("g|2133", [
+], [26426,26829,26983,27633,27846,28477,28928,29416]);
+RPF_REGISTER("g|2134", [
 {
 partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Light Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

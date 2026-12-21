@@ -1742,5 +1742,15 @@ rows: [
 { brand: 'Hyundai', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a canister close valve IS fitted in the EVAP vent path; its number was not verified in this build - a vent fault is proven by command/flow testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Canister Close Valve - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close/vent valve function IS fitted as part of the EVAP vent path on this car (separate-valve vs in-canister form by market not verified in this build) - no form or number is printed; the vent path is proven clear before any EVAP part is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26080,26349,26549,26714,26931,27148,27365,27582,27796,28010,28219,28426,28629,28829,29031,29225]);
+], [26080,26349,26549,26714,26931,27148,27365,27582,27796,28010,28219,28426,28629,28829,29031,29225,29406]);

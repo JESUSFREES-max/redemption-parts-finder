@@ -1057,8 +1057,18 @@ rows: [
 { brand: 'Hyundai', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an oil pan seal arrangement IS fitted; its form (gasket vs sealant) and number were not verified in this build - a pan leak is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Oil Pan Gasket - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan on this engine is sealed in two sections (upper/lower) and the sealing form (gasket vs sealant by section) was not verified in this build - no form or number is printed; see the oil-pan-sealant entry already in the catalog, and match the sealing method to the section being resealed. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28821,29023,29217]);
+], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28821,29023,29217,29402]);
 RPF_REGISTER("g|2063", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

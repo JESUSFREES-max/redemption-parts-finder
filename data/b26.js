@@ -1695,7 +1695,7 @@ rows: [
 companion: '<b>Held honestly:</b> liftgate support struts ARE fitted (job takes 2, replaced in pairs); their number was not verified in this build - a strut is condemned on proven sag evidence and ordered by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26451,26655,26860,27014,27231,27679,27970,28150,28533,28749,29194,29351]);
-RPF_REGISTER("g|2104", [
+RPF_REGISTER("g|2105", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

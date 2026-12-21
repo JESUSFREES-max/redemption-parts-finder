@@ -980,8 +980,18 @@ rows: [
 { brand: 'Hyundai', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a knock sensor IS fitted; its number was not verified in this build - a knock-sensor fault is proven by signal testing and by ruling out actual detonation/mechanical noise first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Knock Sensor - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> knock sensor(s) ARE fitted on the block; their number(s) were not verified in this build - a sensor is condemned on proven signal/torque evidence; mounting torque matters to how it reads. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25907,26049,26310,26491,26703,26920,27137,27354,27571,27784,27999,28209,28415,28618,28818,29020,29214]);
+], [25907,26049,26310,26491,26703,26920,27137,27354,27571,27784,27999,28209,28415,28618,28818,29020,29214,29400]);
 RPF_REGISTER("g|1975", [
 {
 partId: 'timing-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

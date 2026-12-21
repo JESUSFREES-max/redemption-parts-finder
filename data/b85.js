@@ -1309,9 +1309,19 @@ rows: [
 { brand: 'Hyundai', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> PCV hose(s) ARE fitted; their molded forms/numbers were not verified in this build - a cracked hose is matched by its shape on the car and ordered by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'PCV Hose - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> PCV/breather hoses ARE fitted around the PCV valve and oil separator (see the pcv-valve entry already in the catalog); their numbers/forms were not verified in this build - hoses are matched by shape on removal, and a split hose mimics a failed PCV valve. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26081,26350,26550,26715,26932,27149,27366,27583,27797,28011,28220,28427,28630,28830,29032,29226]);
-RPF_REGISTER("g|2113", [
+], [26081,26350,26550,26715,26932,27149,27366,27583,27797,28011,28220,28427,28630,28830,29032,29226,29407]);
+RPF_REGISTER("g|2114", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -830,5 +830,15 @@ rows: [
 { brand: 'Infiniti', part: 'Rear Differential Fluid — LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear differential fluid specification, including any limited-slip requirement, was not verified in a primary source in this build - the specification and the differential type fitted are confirmed for the specific car before the unit is serviced. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Rear Differential Fluid - LSD - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Rear Differential Fluid - LSD - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification record: the quattro rear differential fluid spec (and whether an LSD additive form applies) was not verified in this build - no fluid or spec is printed; the wrong fluid in a rear differential is a wear hazard - take the spec from VW/Audi service data for the VIN. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26013,27636,27849,28479,28930]);
+], [26013,27636,27849,28479,28930,29418]);

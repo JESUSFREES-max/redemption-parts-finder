@@ -896,8 +896,18 @@ rows: [
 { brand: 'Hyundai', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the complete transaxle IS a fitted assembly (6-speed dual-clutch hybrid transaxle); its assembly number was not verified in this build and a unit is never ordered from a general listing - internal faults are diagnosed first, and a replacement unit is ordered by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Complete Transmission - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> complete transmissions for this car differ by type (8-speed automatic quattro, CVT front-wheel-drive, 6-speed manual) and by code; no transmission code or assembly number was verified in this build - a complete unit is sourced by the transmission code off the actual car\'s data sticker/VIN, never by model name alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713,28927,29115,29251]);
+], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713,28927,29115,29251,29415]);
 RPF_REGISTER("g|2026", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1038,8 +1048,18 @@ rows: [
 { brand: 'Hyundai', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hose connector/clip arrangements ARE fitted; their forms were not verified in this build - a brittle connector is matched on the car and ordered by VIN before it is disturbed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Heater Hose Connector & Clip - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hose connectors/clips ARE fitted at the heater core and coolant flange connections (quick-connect forms that go brittle with age - the same leak family as this car\'s coolant job); their numbers/forms were not verified in this build - connectors are matched on removal and renewed whenever a disturbed one shows heat brittleness. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28470,28673,28870,29073,29284]);
+], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28470,28673,28870,29073,29284,29440]);
 RPF_REGISTER("g|2077", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

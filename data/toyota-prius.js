@@ -2009,6 +2009,7 @@ partId: 'timing-chain', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor
 title: 'Timing Chain — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '13506-37010',
 rows: [
+{ brand: 'Cloyes', part: '9-4220 (chain only, each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FCloyes%2FTiming_Chain%2F2012%2FBase%2F4_Cyl_1-dot-8L%2FCLO94220.html' },
 { brand: 'Toyota (OEM)', part: '13506-37010', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota (OEM)', part: '13506-37010', price: '—', where: 'eBay', nolisting: true },
 ],

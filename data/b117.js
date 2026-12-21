@@ -844,7 +844,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric inverter coolant pump IS fitted for the hybrid power electronics cooling circuit; its number was not verified in this build - a pump fault is proven by flow/temperature testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26501,29271]);
-RPF_REGISTER("g|2119", [
+RPF_REGISTER("g|2120", [
 {
 partId: 'engine-specs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Specifications - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

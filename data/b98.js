@@ -855,9 +855,19 @@ rows: [
 { brand: 'Hyundai', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this hybrid uses a 6-speed dual-clutch transaxle - a dual-clutch pack IS fitted (it is not a conventional manual clutch kit); its number was not verified in this build - clutch work is scoped from adaptation/slip diagnosis first, and is a specialist transaxle job. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Clutch Kit - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Clutch Kit - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Clutch Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a clutch kit applies ONLY to the 6-speed manual version of this car (automatics and the CVT have no clutch kit in this form); the manual car\'s kit number was not verified in this build - confirm the transmission type on the actual car first; a clutch is condemned on proven slip/release evidence, and the flywheel is inspected at the same time. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26181,26825,26979,27196,27405,28056,29248]);
-RPF_REGISTER("g|2103", [
+], [26181,26825,26979,27196,27405,28056,29248,29413]);
+RPF_REGISTER("g|2104", [
 {
 partId: 'inverter-coolant-hoses', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Coolant Hoses - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -879,7 +889,7 @@ rows: [
 companion: '<b>Held honestly:</b> inverter coolant hoses ARE fitted on this hybrid; their numbers by position were not verified in this build - each hose is replaced on proven softening, swelling, cracking or leakage, and the removed hose is matched before buying; the inverter loop is bled to the hybrid procedure after any opening. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26567,29061]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2123", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

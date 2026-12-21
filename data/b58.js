@@ -829,5 +829,15 @@ rows: [
 { brand: 'Hyundai', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a thermostat IS fitted; its number and opening temperature were not verified in this build - overheating/overcooling is proven by temperature data before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Thermostat - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the thermostat on this engine lives INSIDE the water pump & thermostat module (see the water-pump entry already in the catalog, 06H121026ED family) - it is not serviced as a cheap standalone thermostat in the usual way; a separate thermostat number was not verified in this build, so none is printed - diagnose the module as a unit on proven temperature evidence. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20680,25852,26061,26293,26495,26730,26959,27176,27393,27610,27824,28033,28228,28453,28656,28855,29272]);
+], [20680,25852,26061,26293,26495,26730,26959,27176,27393,27610,27824,28033,28228,28453,28656,28855,29272,29433]);

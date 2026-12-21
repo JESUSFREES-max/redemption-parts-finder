@@ -1069,7 +1069,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification/consumable record: the A/C compressor oil type for this hybrid\'s electric compressor was not verified in a primary Hyundai source in this build, so no oil type is printed - using the wrong oil in a high-voltage electric compressor is an insulation hazard; take the oil spec from Hyundai service data for the VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394,28551,28774,28978,29191,29380]);
-RPF_REGISTER("g|2109", [
+RPF_REGISTER("g|2110", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Brake Shoes - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -786,8 +786,18 @@ rows: [
 { brand: 'Infiniti', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a torque converter IS fitted; its number was not verified in this build for the automatic transmission - a converter is condemned only on proven stall, lockup and contamination testing first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Torque Converter - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted on the 8-speed automatic (quattro) version; the front-wheel-drive CVT and the manual have different drive arrangements - the converter number was not verified in this build; confirm the transmission type on the actual car first, and a converter is condemned only on proven transmission diagnosis. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28926]);
+], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28926,29414]);
 RPF_REGISTER("g|2073", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

@@ -1260,5 +1260,15 @@ rows: [
 { brand: 'Hyundai', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front differential lives inside the dual-clutch transaxle and shares its fluid - there is no separate front differential fluid product; service fluid is ordered from the transmission fluid entry, never from a generic gear-oil listing. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Front Differential Fluid - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification record: on this car the front differential is housed with the transmission on most versions, so whether a separate front-differential fluid applies - and its spec - was not verified in this build; no fluid or spec is printed - take it from VW/Audi service data for the actual transmission code. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26534,26831,26985,27202,27411,27635,27848,28062,28253,28478,28716,28929,29254]);
+], [26534,26831,26985,27202,27411,27635,27848,28062,28253,28478,28716,28929,29254,29417]);

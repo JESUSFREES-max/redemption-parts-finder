@@ -949,5 +949,15 @@ rows: [
 { brand: 'Hyundai', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this car carries a separate auxiliary engine-coolant pump in this application was not verified in this build, so no form or number is printed - confirm the arrangement on the actual car before ordering (the hybrid inverter has its own electric pump, covered separately). Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Auxiliary Water Pump - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric auxiliary/after-run coolant pump arrangement IS fitted on this 2.0T (it circulates coolant for the turbo after shutdown); its number was not verified in this build - a pump is condemned on proven power/ground with no circulation. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25952,26101,28032,28449,28652,28850,29054,29268]);
+], [25952,26101,28032,28449,28652,28850,29054,29268,29429]);

@@ -596,5 +596,15 @@ rows: [
 { brand: 'Hyundai', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the air-metering form on this engine (MAF vs MAP-based metering) was not verified in a primary source read in this build, so no sensor form or number is printed - confirm the metering arrangement on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Mass Air Flow Sensor - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor (G70) IS fitted in the intake tract on this 2.0T; its number was not verified in this build - a MAF is condemned on proven live-data evidence after the intake is proven sealed, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26343,26517,26704,26921,27138,27355,27572,27785,28000,28210,28416,28819,29021,29215]);
+], [26343,26517,26704,26921,27138,27355,27572,27785,28000,28210,28416,28819,29021,29215,29401]);

@@ -869,7 +869,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether this hybrid carries a conventional belt-driven alternator or charges only through its hybrid starter-generator / DC-DC converter arrangement was not verified in this build, so no form or number is printed - confirm the charging arrangement on the actual car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28900,29306]);
-RPF_REGISTER("g|2132", [
+RPF_REGISTER("g|2133", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
