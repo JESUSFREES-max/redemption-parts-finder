@@ -1,15 +1,37 @@
 {
- "generatedAt": "2026-12-22T01:48:38.255Z",
+ "generatedAt": "2026-12-22T05:31:28.315Z",
  "source": "ebay-browse-api",
  "dryRun": false,
  "marketplace": "EBAY_US",
  "campaignId": "5339257663",
- "pricedCount": 618,
- "missingCount": 282,
+ "pricedCount": 620,
+ "missingCount": 280,
  "itemCoverageCount": 660,
  "itemPricedCount": 618,
  "itemMissingCount": 42,
  "prices": {
+  "MANN-FILTER CU 30 007 Cabin Air Filter": {
+   "fromPrice": 44.37,
+   "currency": "USD",
+   "itemPrice": 17.7,
+   "shipping": 26.67,
+   "itemId": "v1|206581879825|0",
+   "title": "For MANN FILTER CU 3340 CABIN AIR FILTER",
+   "itemUrl": "https://www.ebay.com/itm/206581879825?_skw=MANN-FILTER+CU+30+007+Cabin+Air+Filter&hash=item30193d5411%3Ag%3A4mkAAeSw-zpqtsQH&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
+   "listingsConsidered": 50,
+   "fetchedAt": "2026-12-22T05:31:28.315Z"
+  },
+  "Volkswagen 5C0-129-620 Engine Air Filter": {
+   "fromPrice": 12.67,
+   "currency": "USD",
+   "itemPrice": 12.67,
+   "shipping": 0,
+   "itemId": "v1|402171440837|0",
+   "title": "Engine Air Filter for VOLKSWAGEN BEETLE JETTA  L4 1.8L AUDI A3 Q3 TT",
+   "itemUrl": "https://www.ebay.com/itm/402171440837?fits=Make%3AVolkswagen&_skw=Volkswagen+5C0-129-620+Engine+Air+Filter&hash=item5da3492ec5%3Ag%3ADggAAOSwGg5iA4Gy&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
+   "listingsConsidered": 50,
+   "fetchedAt": "2026-12-22T05:31:28.315Z"
+  },
   "itm:306776942129": {
    "fromPrice": 12.52,
    "currency": "USD",
@@ -19,7 +41,7 @@
    "title": "FRAM Cabin Air Filter Fresh Breeze For Chevy Silverado GMC Sierra 1500 Enclave",
    "itemUrl": "https://www.ebay.com/itm/306776942129?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050",
    "condition": "New",
-   "fetchedAt": "2026-12-21T17:24:08.856Z"
+   "fetchedAt": "2026-12-22T05:31:28.315Z"
   },
   "itm:257815507585": {
    "fromPrice": 34.43,
@@ -2052,9 +2074,9 @@
    "shipping": 0,
    "itemId": "v1|402787283120|0",
    "title": "WIX 51356 Engine Oil Filter",
-   "itemUrl": "https://www.ebay.com/itm/402787283120?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FPkwmav37eeYwdaoCnrRbz47ga6ySlOKVAvvOlX6Hufu12GVYHLhHP8jAdRLBMJqzuwOPGdbsa7wjpSXBMpsoxzLzrAgvxBePKlpVtlZMuhacNPMbyqL07ooDbICqBaILPW0IiRMtdX98o1iwxxUUcOQj%2Fj%2FGD%2BmM4wTmyiTKwHIe2x165kJpwy0nxpOM9NLs%3D",
+   "itemUrl": "https://www.ebay.com/itm/402787283120?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FPkwmav37eeYwdaoCnrRbz47ga6ySlOKVAvvOlX6HufheHwg%2BE9QibTmuC%2Be6aYJ6a10l7rR9xfip28LTN8IwY9KsZuCY8yLC%2F0p4SeCwMC26aA0Z9sHKOlcD9gvz8myGhZtgQuIccbpM3RdhAdKGC%2BeiicQoofu%2BUwUJvnEvzznfdpzv%2F55eH3ZjCHxaxdb8%3D",
    "condition": "New",
-   "fetchedAt": "2026-12-21T17:24:08.856Z"
+   "fetchedAt": "2026-12-22T05:31:28.315Z"
   },
   "itm:198741121227": {
    "fromPrice": 28.16,
@@ -4241,9 +4263,9 @@
    "shipping": 0,
    "itemId": "v1|115469532525|0",
    "title": "Genuine OEM VW Oil Filter Jetta 1.4 2013-2022 Golf/SportWagen 2019-22 A3 2016-18",
-   "itemUrl": "https://www.ebay.com/itm/115469532525?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8WoFQdC65UjNJyy8ZjVHCXtxywbff2aayBJT78QiBkPVnd9Pj1I2FTpy6wAaeaJo3O7xC0wwFqHgmYDWz1%2BetiiRDJSjDAxzlmLW6fKWGxRA%2FdECeEPM0wCfDcW558UV%2ByBvO%2FV0jIyZ7z6jpXAP35ZbshHb07VI8igvfOippFhiaH8NTCjj8uFsq21VrvQgc%3D",
+   "itemUrl": "https://www.ebay.com/itm/115469532525?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8WoFQdC65UjNJyy8ZjVHCXtxywbff2aayBJT78QiBkPf3H0MLuZMPoKlL%2Bgm1QKQo38RUDUAGXHvn28M5X6ih4n9qg95O9gK1o0lkCFZesnulL03P0Rt392d%2Bxv9Vb3hc0la%2BrRczdgZ0NM%2FJnrFU1z9ivx3y8eg21WKLICV5vyKfO3MHma2%2FXsZSHHEDkh84%3D",
    "condition": "New",
-   "fetchedAt": "2026-12-21T17:24:08.856Z"
+   "fetchedAt": "2026-12-22T05:31:28.315Z"
   },
   "itm:404212017962": {
    "fromPrice": 28.92,
@@ -7027,7 +7049,6 @@
   "Subaru 22401AA801 Spark Plugs": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "Interstate MT-25 12V Car Battery": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "FRAM CH12059 Oil Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
-  "MANN-FILTER CU 30 007 Cabin Air Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "Toyota 87139-WAA01 Cabin Air Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "Toyota 90118-WA461 Spark Plugs": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "Toyota SU003-08412 Oil Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
@@ -7047,7 +7068,6 @@
   "FRAM CF12964 Cabin Air Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "NGK 95749 Spark Plugs": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "Volkswagen 06K-905-601-D Spark Plugs": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
-  "Volkswagen 5C0-129-620 Engine Air Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "FRAM CA9711 Engine Air Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "Volkswagen 5C0-129-620-B Engine Air Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "itm:298714161510": "Item fetch failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
