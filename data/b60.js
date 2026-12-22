@@ -1091,5 +1091,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a brake master cylinder IS fitted (form differs by booster type and form - hybrid / Lightning braking blends friction and regenerative braking through the same hydraulic system); no master cylinder number was verified in this build - a master is condemned on proven internal-bypass testing (pedal sink with no external leak), after the booster and ABS module are ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Brake Master Cylinder - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted on every form in this range; no number was verified in this build - a master cylinder is condemned on proven internal-bypass evidence (pedal sink with no external leak) after the booster and ABS modulator causes are ruled out. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25885,26116,26324,26506,26767,27052,27269,27478,27700,27912,28082,28287,28556,28679,28881,29077,29291,29444,29604,29829,30030,30250]);
+], [25885,26116,26324,26506,26767,27052,27269,27478,27700,27912,28082,28287,28556,28679,28881,29077,29291,29444,29604,29829,30030,30250,30472]);

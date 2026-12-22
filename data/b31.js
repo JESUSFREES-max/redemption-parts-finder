@@ -942,8 +942,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a radiator core support IS fitted (material and form differ by cab / form and model year in this range); no support number was verified in this build - a support is replaced on proven damage, and bent supports are checked whenever a truck has had front-end impact, because panel and cooler alignment ride on it. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-core-support', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Radiator Core Support - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted on every form in this range; no support number was verified in this build, so none is printed - the support is replaced on proven collision / corrosion damage, and panel alignment is checked against the undamaged side before ordering. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25995,26107,26376,26568,26736,26965,27182,27399,27616,27830,28042,28234,28459,28662,28871,29062,29439,29593,29813,30011,30231]);
+], [25995,26107,26376,26568,26736,26965,27182,27399,27616,27830,28042,28234,28459,28662,28871,29062,29439,29593,29813,30011,30231,30461]);
 RPF_REGISTER("g|2085", [
 {
 partId: 'oxygen-sensor-downstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

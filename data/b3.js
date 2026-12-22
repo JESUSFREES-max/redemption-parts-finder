@@ -719,5 +719,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel tank IS fitted on the gasoline/hybrid forms (capacity and form differ by cab, bed and form - the tank on the actual truck is the referee; the Lightning has no fuel tank); no tank number or capacity figure was verified in this build, so none is printed - a tank is replaced on proven damage or leak evidence only. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Fuel Tank - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted on every form in this range (capacity and form follow cab / bed configuration); no tank number was verified in this build, so none is printed - the configuration on the actual truck is the referee, and a tank is replaced on proven damage / leak evidence only. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26163,26409,26597,26807,27039,27256,27465,27688,27899,28124,28325,28515,28761,28916,29135,29324,29535,29667,29868,30070,30291]);
+], [26163,26409,26597,26807,27039,27256,27465,27688,27899,28124,28325,28515,28761,28916,29135,29324,29535,29667,29868,30070,30291,30505]);

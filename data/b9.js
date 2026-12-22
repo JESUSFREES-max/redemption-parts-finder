@@ -431,8 +431,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: the radiator hoses for this truck are covered in the upper-radiator-hose and lower-radiator-hose entries - order from those entries. This general view exists so the set is findable under either tree name; nothing separate is bought. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Radiator Hoses - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the radiator hoses for this truck are covered in the upper- and lower-radiator-hose entries - order from those entries. This general view exists so the hoses are findable under either tree name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826,28038,28230,28455,28658,28857,29058,29273,29435,30227]);
+], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826,28038,28230,28455,28658,28857,29058,29273,29435,30227,30457]);
 RPF_REGISTER("g|2109", [
 {
 partId: 'rear-transaxle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

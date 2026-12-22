@@ -1248,5 +1248,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery cables ARE fitted on every form in this range (routing and terminal form differ by form; hybrid / Lightning low-voltage cables follow their own layouts); no cable number was verified in this build - a cable is condemned on proven voltage-drop under load, never on surface corrosion alone, and terminals are cleaned and protected at assembly. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Battery Cables - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables ARE fitted on every form in this range (routing and terminal form follow the engine); no cable number was verified in this build, so none is printed - a cable is condemned on proven voltage-drop evidence under load, never on appearance alone, and terminals are cleaned and protected at assembly. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26620,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28902,29098,29308,29457,29851,30052,30272]);
+], [26620,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28902,29098,29308,29457,29851,30052,30272,30491]);

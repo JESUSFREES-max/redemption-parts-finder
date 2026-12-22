@@ -1259,5 +1259,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake shoes in the drum sense are not the service brake on this car - the rear service brake is disc with pads (see rear-brake-pads), and the parking brake is an electric actuator on the caliper (see electric-parking-brake-actuator); no shoe number was verified in this build, so none is printed and no shoes should be ordered off this entry. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Rear Brake Shoes - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Brake Shoes - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake form on this range is disc on the forms Redemption has verified, with parking-brake shoe hardware inside the rear rotor hat on applicable forms; no shoe number was verified in this build, so none is printed - the brake form on the actual truck is the referee, and shoes are condemned on proven lining / hardware evidence, never assumed from a disc-brake listing. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26616,26762,27047,27264,27473,27696,27907,28077,28284,28674,28878,29074,29286,30025]);
+], [26616,26762,27047,27264,27473,27696,27907,28077,28284,28674,28878,29074,29286,30025,30469]);
