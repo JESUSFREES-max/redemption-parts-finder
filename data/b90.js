@@ -417,5 +417,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> head gaskets ARE fitted on every engine in this range (set contents follow the engine); no set number was verified in this build, so none is printed - a head gasket is condemned on proven combustion-leak, pressure and coolant-evidence testing, and the set contents are counted before teardown because head bolts on these engines are torque-to-yield and are never reused. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Head Gasket Set - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> head gaskets ARE fitted on every engine in this range; no set number was verified in this build, so none is printed - a head gasket is condemned on proven combustion-leak / coolant-pressurization evidence, heads are checked for flatness, and new torque-to-yield bolts are counted in the whole job. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622,28822,29024,29218,29403,29553,29753,29970,30190,30423]);
+], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622,28822,29024,29218,29403,29553,29753,29970,30190,30423,30603]);

@@ -1197,8 +1197,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> timing chains ARE fitted on every engine in this range (chain count and layout follow the engine); no chain number was verified in this build - a chain is condemned on proven stretch / correlation-code and guide-wear evidence, and a chain job on these engines is planned with its guides, tensioners and seals as one job, never a chain alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Timing Chain - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing chains ARE fitted on every engine in this range; no chain number was verified in this build, so none is printed - a chain is condemned on proven stretch / guide-wear evidence (rattle, correlation codes proven at the sensors first), never on mileage alone. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609,28810,29011,29205,29394,29540,29747,29957,30177,30410]);
+], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609,28810,29011,29205,29394,29540,29747,29957,30177,30410,30590]);
 RPF_REGISTER("g|2145", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

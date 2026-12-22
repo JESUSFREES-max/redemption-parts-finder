@@ -860,8 +860,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rear main seal IS fitted on every engine in this range; no seal number was verified in this build - a rear main leak is proven by dye / trace evidence at the bellhousing after pan and cover leaks are ruled out, because this is a transmission-out job and is never guessed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Rear Main Seal - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main seal IS fitted on every engine in this range; no seal number was verified in this build, so none is printed - a rear-main leak is proven with the transmission out (dye / inspection) after oil-pan and sender sources are ruled out, because the labor is the job. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25913,26088,26356,26608,26722,26939,27156,27373,27590,27804,28016,28271,28434,28637,28835,29039,29233,29568,29757,29985,30204,30437]);
+], [25913,26088,26356,26608,26722,26939,27156,27373,27590,27804,28016,28271,28434,28637,28835,29039,29233,29568,29757,29985,30204,30437,30618]);
 RPF_REGISTER("g|2044", [
 {
 partId: 'wiper-linkage', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

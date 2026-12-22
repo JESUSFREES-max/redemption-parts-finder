@@ -600,8 +600,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine mounts ARE fitted on every form in this range (mount form follows the engine and cab form); no mount number was verified in this build - a mount is condemned on proven sag, separation or fluid-leak evidence (the V8 mounts on these trucks are hydraulic) plus a lift-and-settle test, never on vibration alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Engine Mount - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted on every form in this range (count and form follow the engine and 4x2/4x4 form); no mount number was verified in this build, so none is printed - a mount is condemned on proven separation, sag or fluid-leak (hydraulic forms) evidence, and the transmission mount is checked before one side is blamed. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25859,26043,26304,26486,26697,26914,27131,27348,27565,27779,27993,28409,28612,28812,29014,29208,29395,29543,29751,29960,30180,30413]);
+], [25859,26043,26304,26486,26697,26914,27131,27348,27565,27779,27993,28409,28612,28812,29014,29208,29395,29543,29751,29960,30180,30413,30593]);
 RPF_REGISTER("g|2053", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -812,5 +822,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> crankcase ventilation IS fitted on every engine in this range (on several forms the PCV function is built into the valve cover / oil separator assembly rather than a standalone screw-in valve - the forms are not interchangeable); no PCV number was verified in this build, so none is printed - the engine and cover on the actual truck are the referee, and a ventilation fault is proven by crankcase pressure / oil-consumption evidence before parts are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'PCV Valve - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> PCV / crankcase-ventilation valves apply on every engine in this range (form follows the engine - the Pentastar form differs from the HEMI); no valve number was verified in this build, so none is printed - a valve is condemned on proven rattle / flow and oil-consumption evidence, and the hoses are checked with it. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26057,26309,26492,26711,26928,27145,27362,27579,27790,28007,28216,28423,28626,28826,29028,29222,29557,29767,29974,30216,30405]);
+], [26057,26309,26492,26711,26928,27145,27362,27579,27790,28007,28216,28423,28626,28826,29028,29222,29557,29767,29974,30216,30405,30607]);

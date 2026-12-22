@@ -1183,5 +1183,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine oil cooler sealing IS fitted on the forms in this range equipped with an oil cooler (fitment follows the engine and cooling package); no gasket number was verified in this build, so none is printed - the equipment on the actual truck is the referee, and a cooler leak is proven by trace evidence before seals are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Oil Cooler Gasket - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine oil cooler sealing applies on the forms in this range so equipped (standard on the Pentastar housing and the EcoDiesel form); no gasket number was verified in this build, so none is printed - cooler seals are renewed whenever the cooler / housing is disturbed, never reused. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25914,26086,26606,26720,26937,27154,27371,27588,27802,28014,28269,28432,28635,28833,29037,29231,29566,29789,29983,30202,30435]);
+], [25914,26086,26606,26720,26937,27154,27371,27588,27802,28014,28269,28432,28635,28833,29037,29231,29566,29789,29983,30202,30435,30616]);

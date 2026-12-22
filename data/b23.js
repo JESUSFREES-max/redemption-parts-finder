@@ -851,8 +851,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an EVAP purge control valve IS fitted on the gasoline engines in this range; no valve number was verified in this build - a purge valve is condemned on proven stuck-open / stuck-closed evidence (vacuum hold test, commanded-seal test), never on an EVAP code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Purge Control Valve - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP purge valve IS fitted on the gasoline forms in this range; no valve number was verified in this build, so none is printed - a valve is condemned on proven stuck-open / stuck-closed evidence (scan + vacuum test), never on an EVAP code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26058,26348,26547,26712,26929,27146,27363,27580,27794,28008,28217,28424,28627,28827,29029,29223,29404,29558,29975,30194,30427]);
+], [26058,26348,26547,26712,26929,27146,27363,27580,27794,28008,28217,28424,28627,28827,29029,29223,29404,29558,29975,30194,30427,30608]);
 RPF_REGISTER("g|2061", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

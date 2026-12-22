@@ -816,8 +816,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oil pan sealant applies to the engines in this range whose pans are sealed with sealant rather than a formed gasket (form follows the engine); no sealant product number was verified in this build, so none is printed - the engine fitted is the referee, and sealant is applied to a clean, oil-free flange to the GM procedure, never over old sealant. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Oil Pan Sealant - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> formed-in-place oil pan / cover sealant applies on the engines in this range whose joints are sealed with RTV rather than a cut gasket (form follows the engine); no sealant product number was verified in this build, so none is printed - the sealant specified for the actual engine is the referee, and joint surfaces are cleaned to bare, dry metal before it is applied. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25987,26614,26748,26945,27162,27379,27596,27810,28022,28277,28440,28643,28841,29045,29239,29573,30210,30443]);
+], [25987,26614,26748,26945,27162,27379,27596,27810,28022,28277,28440,28643,28841,29045,29239,29573,30210,30443,30624]);
 RPF_REGISTER("g|2154", [
 {
 partId: 'crank-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
