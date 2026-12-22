@@ -1,26 +1,15 @@
 {
- "generatedAt": "2026-12-21T21:22:13.392Z",
+ "generatedAt": "2026-12-22T01:48:38.255Z",
  "source": "ebay-browse-api",
  "dryRun": false,
  "marketplace": "EBAY_US",
  "campaignId": "5339257663",
- "pricedCount": 619,
- "missingCount": 281,
+ "pricedCount": 618,
+ "missingCount": 282,
  "itemCoverageCount": 660,
  "itemPricedCount": 618,
  "itemMissingCount": 42,
  "prices": {
-  "Volkswagen 5QM-129-620-B Engine Air Filter": {
-   "fromPrice": 14.75,
-   "currency": "USD",
-   "itemPrice": 14.75,
-   "shipping": 0,
-   "itemId": "v1|375724609936|0",
-   "title": "Premium Engine Air FIlter For 2019+ Volkswagen Golf Jetta Taos 1.4 1.5 1.8 ",
-   "itemUrl": "https://www.ebay.com/itm/375724609936?fits=Make%3AVolkswagen&_skw=Volkswagen+5QM-129-620-B+Engine+Air+Filter&hash=item577aee9190%3Ag%3AHAAAAOSwZ6JnEvmL&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
-   "listingsConsidered": 11,
-   "fetchedAt": "2026-12-21T21:22:13.392Z"
-  },
   "itm:306776942129": {
    "fromPrice": 12.52,
    "currency": "USD",
@@ -6881,6 +6870,7 @@
   "Nissan 27277-3JC1A Cabin Air Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "FRAM CF11776 Cabin Air Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "Motorcraft SP-526 Spark Plugs": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
+  "Volkswagen 5QM-129-620-B Engine Air Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "ACDelco PF48E Oil Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "GM 19303975 Oil Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "GM 84612001 Engine Air Filter": "Search failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
