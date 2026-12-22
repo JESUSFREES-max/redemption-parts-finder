@@ -1144,8 +1144,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the high-pressure fuel pump on this generation\'s engines is cam-driven through a tappet/roller arrangement that is not serviced as the separate wear follower familiar from some European engines; no separate follower number was verified in this build - wear concerns are proven by inspecting the pump drive at pump service, and the pump entry (high-pressure-fuel-pump) is the service route. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'HPFP Cam Follower - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam follower / tappet IS fitted between the cam and the high-pressure fuel pump on this family; its number was not verified in this build - a follower is condemned on proven face-wear measurement whenever the pump comes off, and renewed with the pump work, never reused worn. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26008,27258,27467,27690,27901,28517,28918,29326,29669]);
+], [26008,27258,27467,27690,27901,28517,28918,29326,29669,30072]);
 RPF_REGISTER("g|2100", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

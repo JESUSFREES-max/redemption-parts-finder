@@ -720,5 +720,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an in-tank electric fuel pump module IS fitted (the turbo cars carry a different pump form from the naturally aspirated cars, and the Type R differs again); its number was not verified in this build - a pump is condemned on proven pressure and volume testing against the service chart after its fuse, relay and wiring are proven, never on a no-start alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Pump - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an in-tank electric fuel pump module IS fitted on the gasoline and Hybrid forms (the Prime form follows the same in-tank arrangement); its number was not verified in this build - a pump is condemned on proven pressure and volume testing after its fuse, relay/control and wiring are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26156,26800,27032,27249,27458,27681,27892,28117,28318,28508,28675,28909,29107,29317,29466,29660,29862]);
+], [26156,26800,27032,27249,27458,27681,27892,28117,28318,28508,28675,28909,29107,29317,29466,29660,29862,30063]);

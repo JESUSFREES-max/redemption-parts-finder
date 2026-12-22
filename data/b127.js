@@ -1283,8 +1283,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> transmission filtration IS fitted (the CVT carries an in-line/external filter element on most forms plus an internal strainer; the manual cars carry no service filter); no number was verified in this build - the filter form on the actual transmission is the referee, confirmed by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Transmission Filter - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter / strainer arrangement IS fitted inside the transmission (serviceability differs by transmission form - automatic versus eCVT, so the transmission on the actual car is the referee); no filter number was verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25897,26182,26334,26526,26826,26980,27197,27406,27631,27845,28057,28248,28474,28711,28925,29113,29249,29641,29881]);
+], [25897,26182,26334,26526,26826,26980,27197,27406,27631,27845,28057,28248,28474,28711,28925,29113,29249,29641,29881,30089]);
 RPF_REGISTER("g|1988", [
 {
 partId: 'fuel-pressure-regulator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1476,8 +1486,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel pressure regulation IS fitted (in-tank regulation on the port-injected forms, a high-pressure pump and rail control on the direct-injected turbo forms); no number was verified in this build - regulation is condemned on proven pressure testing against the service chart, by the system the actual car carries. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Pressure Regulator - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel pressure regulation IS fitted (the low-pressure side is regulated in the tank module and the high-pressure side by the high-pressure pump control on this D-4S family); no separate regulator number was verified in this build, so none is printed - a pressure fault is proven to its side of the system first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511,28699,28912,29131,29320,29468,29663,29865]);
+], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511,28699,28912,29131,29320,29468,29663,29865,30066]);
 RPF_REGISTER("g|2091", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

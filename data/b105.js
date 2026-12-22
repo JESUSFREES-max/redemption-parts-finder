@@ -870,7 +870,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry carries the oil specification only: the grade and approval for the actual engine are read from the oil filler cap and the owners manual for that car, which are the referee - no viscosity figure is printed in this build because it was not verified in a primary Honda source read here. Oil is condemned on level, condition and the maintenance minder, never on colour alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26643,26846,27000,27217,27426,27666,27879,28344,29529,29685,29900]);
-RPF_REGISTER("g|2165", [
+RPF_REGISTER("g|2167", [
 {
 partId: 'drain-plug-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Drain Plug Gasket (general view) - 2016-2021 Honda Civic (HELD)',

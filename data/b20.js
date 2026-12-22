@@ -848,5 +848,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this entry carries the fuel specification only: the standard engines are calibrated for regular unleaded gasoline and the Type R for premium unleaded - no octane figure is printed in this build because the exact requirement for the actual car is read from its fuel-door label and owners manual, which are the referee. No part is bought for this entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel (Spec) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry carries the fuel specification only: the gasoline forms take regular unleaded gasoline at the octane printed in the owner manual and on the fuel door for the actual car (the manual is the referee - no octane figure is printed here because none was verified in a primary Toyota source read in this build); the Hybrid and Prime forms follow the same manual. Nothing separate is bought from this entry. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26593,26799,27031,27248,27680,27891,28317,28507,28758,29533,29659,29861]);
+], [26593,26799,27031,27248,27680,27891,28317,28507,28758,29533,29659,29861,30062]);

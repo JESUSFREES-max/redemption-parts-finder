@@ -1409,8 +1409,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the fuel filter on this generation is part of the in-tank fuel pump module on the standard forms (not a separate inline service filter); no number was verified in this build - the filter is not condemned separately from proven pump pressure/volume evidence. Confirm the form on the actual car by VIN before ordering. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Filter - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel filter on this family is part of the in-tank pump module in the standard service route rather than a separate inline service filter; no separate filter number was verified in this build, so none is printed - a restriction is proven by pressure/volume testing before the module is condemned. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28910,29108,29318,29534,29661,29863]);
+], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28910,29108,29318,29534,29661,29863,30064]);
 RPF_REGISTER("g|1984", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

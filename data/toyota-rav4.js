@@ -3775,5 +3775,505 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electric rack-and-pinion steering gear IS fitted; its number was not verified in this build - a gear is condemned on proven play, noise or assist evidence after the tie rods, column and power supply are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Alternator - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator IS fitted on the gasoline forms (the Hybrid and Prime forms charge the 12V system from the hybrid system instead - the powertrain on the actual car is the referee); its number was not verified in this build - an alternator is condemned on proven output and ripple testing after the battery, cables and drive belt are proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Starter Motor - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a starter motor IS fitted on the gasoline forms (hybrid forms crank through the hybrid transaxle); its number was not verified in this build - a starter is condemned on proven voltage-drop and draw testing after the battery and cables are proven, never on a click alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Battery Cables - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> 12V battery cables ARE fitted (forms differ by powertrain and battery location); their numbers were not verified in this build - a cable is condemned on proven voltage-drop testing under load, by cable, and corrosion at a terminal is cleaned and protected before a cable is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Ignition Switch - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the start control on this car is a push-button power switch with a smart-key system rather than a key-turn ignition switch barrel in the standard form; no switch number was verified in this build, so none is printed - a no-crank is proven through the fob battery, brake switch and power supply before the switch is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Door Lock Actuator - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door lock actuators ARE fitted in each door latch assembly (forms differ by door); their numbers were not verified in this build - an actuator is condemned on proven command-versus-operation testing after its wiring is proven, by door. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuses & Relays - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the engine-room and cabin boxes (ratings and positions are printed on the box covers and in the owner manual for the actual car); no assortment number was verified in this build - a fuse is renewed like-for-like by rating only, and a repeatedly blown fuse is a circuit fault to prove, never a bigger fuse. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Electrical Connector / Housing - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connector housings and terminals ARE fitted throughout the harness (forms differ by circuit); no generic connector number was verified in this build - a connector is condemned on proven pin-fit, corrosion or water-entry evidence by circuit, and repaired with the correct terminal, never a wire twist. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Ground Strap - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine and body ground straps / cables ARE fitted (forms differ by position); their numbers were not verified in this build - a ground is condemned on proven voltage-drop testing under load, by strap, and its eyelets are cleaned to bright metal before it is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Ignition Coils - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted, one per cylinder; their numbers were not verified in this build - a coil is condemned on proven misfire testing (swap to another cylinder and watch the misfire follow) after its plug and wiring are proven, by cylinder. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Spark Plug Wire Set - 2019-2025 Toyota RAV4 (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED on the 2019-2025 Toyota RAV4',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED on the 2019-2025 Toyota RAV4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED on the 2019-2025 Toyota RAV4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car uses coil-on-plug ignition - each coil sits directly on its spark plug, so there are no spark plug wires or leads to buy. Coil faults are covered in the ignition-coils entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Distributor Cap & Rotor - 2019-2025 Toyota RAV4 (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2019-2025 Toyota RAV4',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2019-2025 Toyota RAV4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2019-2025 Toyota RAV4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car uses distributorless coil-on-plug ignition controlled by the ECM - there is no distributor, cap or rotor to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Ignition Control Module - 2019-2025 Toyota RAV4 (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ignition Control Module - NOT EQUIPPED on the 2019-2025 Toyota RAV4',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ignition Control Module - NOT EQUIPPED on the 2019-2025 Toyota RAV4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ignition Control Module - NOT EQUIPPED on the 2019-2025 Toyota RAV4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate ignition control module on this car - the igniter function is built into each coil-on-plug unit and controlled by the ECM, so there is no stand-alone module to buy. Ignition faults are covered in the ignition-coils entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel (Spec) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry carries the fuel specification only: the gasoline forms take regular unleaded gasoline at the octane printed in the owner manual and on the fuel door for the actual car (the manual is the referee - no octane figure is printed here because none was verified in a primary Toyota source read in this build); the Hybrid and Prime forms follow the same manual. Nothing separate is bought from this entry. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Pump - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an in-tank electric fuel pump module IS fitted on the gasoline and Hybrid forms (the Prime form follows the same in-tank arrangement); its number was not verified in this build - a pump is condemned on proven pressure and volume testing after its fuse, relay/control and wiring are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Filter - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel filter on this family is part of the in-tank pump module in the standard service route rather than a separate inline service filter; no separate filter number was verified in this build, so none is printed - a restriction is proven by pressure/volume testing before the module is condemned. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Injector - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted - this engine family uses direct AND port injectors (D-4S), and the two sets are different parts; no injector number was verified in this build - an injector is condemned on proven balance, leak or spray testing by set and cylinder, never on a misfire alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Pressure Regulator - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel pressure regulation IS fitted (the low-pressure side is regulated in the tank module and the high-pressure side by the high-pressure pump control on this D-4S family); no separate regulator number was verified in this build, so none is printed - a pressure fault is proven to its side of the system first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Throttle Body - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted; its number was not verified in this build - a throttle body is condemned on proven command-versus-plate testing after its wiring is proven, the bore is cleaned before it is blamed for an idle fault, and an idle relearn follows any renewal. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Mass Air Flow (MAF) Sensor (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Mass Air Flow (MAF) Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Mass Air Flow (MAF) Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the mass air flow sensor on this car is covered in the mass-air-flow-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Level Sending Unit - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sender IS fitted as part of / alongside the in-tank module; its number was not verified in this build - a sender is condemned on proven resistance-sweep testing after its wiring and ground are proven, and a gauge fault is proven to the sender before the cluster is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Tank - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted (its form and capacity differ by powertrain - the powertrain on the actual car is the referee); its number was not verified in this build - a tank is condemned on proven leak or damage evidence, and a filler-neck or vent fault is proven before a tank is blamed for a fill problem. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'High-Pressure Fuel Pump - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on this D-4S engine family for the direct-injection side; its number was not verified in this build - a pump is condemned on proven rail-pressure testing after the low-pressure supply is proven, and its follower is inspected with it. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'HPFP Cam Follower - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam follower / tappet IS fitted between the cam and the high-pressure fuel pump on this family; its number was not verified in this build - a follower is condemned on proven face-wear measurement whenever the pump comes off, and renewed with the pump work, never reused worn. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Injector Seal Kit - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> injector seals ARE fitted (the direct and port injector sets use different seals); no seal-kit number was verified in this build - seals are renewed whenever an injector comes out, never reused, by set. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'HPFP Mounting Seal - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a high-pressure fuel pump mounting seal IS fitted; its number was not verified in this build - the seal is renewed whenever the pump comes off, never reused. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Pump Flange Seal - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pump module flange / tank seal IS fitted; its number was not verified in this build - the seal is renewed whenever the module comes out, never reused, and a fuel smell after module work is proven to this seal first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Catalytic Converter - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted (forms and positions differ by powertrain); their numbers were not verified in this build - a converter is condemned on proven restriction or efficiency testing after the sensors, misfires and oil consumption are proven, never on an efficiency code alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Oxygen (O2) Sensor (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oxygen (O2) Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oxygen (O2) Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oxygen (O2) Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the oxygen / air-fuel sensors on this car are covered in the oxygen-sensor-upstream and oxygen-sensor-downstream entries - order from those entries. This general view exists so the sensors are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Oxygen Sensor - Upstream (Air/Fuel) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upstream air/fuel ratio sensor IS fitted ahead of the catalyst; its number was not verified in this build - a sensor is condemned on proven response testing with scan data after its heater circuit and wiring are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Oxygen Sensor - Downstream - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oxygen Sensor - Downstream - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a downstream heated oxygen sensor IS fitted behind the catalyst; its number was not verified in this build - a sensor is condemned on proven response testing after its heater circuit and wiring are proven, and it is never blamed for a catalyst code until its own signal is proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Muffler - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler / tail pipe assembly IS fitted (forms differ by powertrain and drivetrain); its number was not verified in this build - a muffler is condemned on proven rust-through, baffle-rattle or leak evidence, and hangers are proven with it. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Exhaust Manifold - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold IS fitted (on this family it is closely integrated with the cylinder head / catalyst arrangement by form); its number was not verified in this build - a manifold is condemned on proven crack or leak evidence at its joint, with its gasket proven first. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Exhaust Pipe / Resonator - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust front / centre pipes and a resonator ARE fitted (forms differ by powertrain); their numbers were not verified in this build - a pipe is condemned on proven rust-through or leak evidence by section, and a rattle is proven to its heat shields and hangers first. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'EGR Valve - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EGR arrangement IS fitted on forms of this engine family (fitment and form differ by powertrain, so the actual car is the referee); no valve number was verified in this build - a valve is condemned on proven command-versus-flow testing only where one is fitted, and carbon in the passages is cleaned before a valve is blamed. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Exhaust Manifold Gasket - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold gasket IS fitted; its number was not verified in this build - the gasket is renewed whenever the manifold comes off, never reused. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Turbo-to-Catalyst Gasket - 2019-2025 Toyota RAV4 (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED on the 2019-2025 Toyota RAV4',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED on the 2019-2025 Toyota RAV4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED on the 2019-2025 Toyota RAV4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbocharger on any US form of this generation, so there is no turbo-to-catalyst joint and no such gasket to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'cv-axle', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'CV Axle - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front CV axles ARE fitted (forms differ by side and drivetrain; all-wheel-drive forms also carry a rear drive arrangement - the drivetrain on the actual car is the referee); their numbers were not verified in this build - an axle is condemned on proven boot, joint-play or click-on-lock evidence by side. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Half Shaft / Drive Axle (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Half Shaft / Drive Axle (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Half Shaft / Drive Axle (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Half Shaft / Drive Axle (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive axles on this car are covered in the cv-axle entry - order from that entry. This general view exists so the axles are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Clutch Kit - 2019-2025 Toyota RAV4 (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Clutch Kit - NOT EQUIPPED on the 2019-2025 Toyota RAV4',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Clutch Kit - NOT EQUIPPED on the 2019-2025 Toyota RAV4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Clutch Kit - NOT EQUIPPED on the 2019-2025 Toyota RAV4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no US form of this generation is sold with a manual gearbox and friction clutch - the gasoline forms use an automatic transmission and the Hybrid / Prime forms an eCVT, so there is no clutch kit to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Transmission Filter - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter / strainer arrangement IS fitted inside the transmission (serviceability differs by transmission form - automatic versus eCVT, so the transmission on the actual car is the referee); no filter number was verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Torque Converter - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted on the gasoline automatic forms only (the Hybrid and Prime eCVT forms have no torque converter - the powertrain on the actual car is the referee); no converter number was verified in this build - a converter is condemned on proven shudder, lockup or stall testing after the fluid and its level are proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Complete Transmission - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> complete transmission / transaxle assemblies ARE the service route for a major internal failure (the form differs completely by powertrain - automatic versus hybrid eCVT); no assembly number was verified in this build, so none is printed - confirm by VIN, and an assembly is condemned only on proven internal-failure evidence after the fluid, control and wiring are proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Universal Joint (U-Joint) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> universal / cross joints ARE fitted in the propeller shaft on the ALL-WHEEL-DRIVE forms only (front-wheel-drive forms have no propeller shaft and nothing to buy for this part type - the drivetrain on the actual car is the referee); no joint number was verified in this build - a joint is condemned on proven play or stiffness evidence by position. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Differential Fluid (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Differential Fluid (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Differential Fluid (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Differential Fluid (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the differential fluids on this car are covered in the front-differential-fluid and rear-differential-fluid entries - order from those entries. This general view exists so the fluids are findable under either tree name; nothing separate is bought. The fluid specification for the actual drivetrain is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Front Differential Fluid - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front differential fluid IS a service item on this family (on many forms it shares / is serviced with the transmission or transfer arrangement, so the actual drivetrain is the referee); no fluid product number was verified in this build, so none is printed - the specification and capacity are read from the Toyota service information for the actual car. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Rear Differential Fluid - LSD - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Differential Fluid - LSD - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear differential IS fitted on the all-wheel-drive forms (a limited-slip function, where fitted, is by form - the actual car is the referee); no LSD-specific fluid number was verified in this build, so none is printed - the specification for the actual rear unit is read from the Toyota service information, never assumed from this entry. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Rear Transaxle / e-Motor Fluid - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Transaxle / e-Motor Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear e-motor / transaxle arrangement IS fitted on the all-wheel-drive HYBRID and Prime forms only (gasoline all-wheel drive uses a conventional rear differential instead - the powertrain on the actual car is the referee); no fluid number was verified in this build, so none is printed - the specification is read from the Toyota service information for the actual car. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-axle-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Front Axle Fluid (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Axle Fluid (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Axle Fluid (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Axle Fluid (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: front axle fluid on this car is covered in the front-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Rear Axle Fluid (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Axle Fluid (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Axle Fluid (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Axle Fluid (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: rear axle fluid on this car is covered in the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Rear Differential Fluid - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear differential fluid IS a service item on the all-wheel-drive forms (front-wheel-drive forms have no rear differential and nothing to buy for this part type); no fluid product number was verified in this build, so none is printed - the specification and capacity are read from the Toyota service information for the actual drivetrain. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27,28,43,45,133,438,439,440,1883,1928,1929,1930,1931,1932,1933,1934,1935,1936,1937,1938,1939,1945,1946,4315,4316,4317,4318,4319,4320,4321,4322,4323,4324,4325,4326,4327,4328,4329,4330,4331,4332,4333,5521,5522,5523,5524,5525,5526,5527,5528,5529,5530,5531,5532,5533,5534,5535,5536,5537,5538,5539,5540,6286,6287,6288,6289,6290,6291,6292,6293,6294,6295,6296,6297,6298,6299,6300,6301,6302,6303,6831,6832,6833,6834,6835,6836,6837,6838,6839,6840,6841,6842,6843,6844,6845,6846,6847,6848,6849,6850,7410,7411,7412,7413,7414,7415,7416,7417,7418,7419,7420,7421,7422,7423,7424,7425,7426,7427,7428,7429,7880,7881,7882,7883,7884,7885,7886,7887,7888,7889,7890,7891,7892,7893,7894,7895,7896,7897,7898,7899,13552,13553,13554,13555,13556,13557,13558,13559,13560,13561,13562,13563,13564,13565,13566,13567,13568,13569,13570,13571,13572,13573,13574,13575,13576,13577,13578,13579,13580,13581,13582,13583,13584,13585,16850,16851,16852,16853,16854,16855,16856,16857,16858,16859,16860,16861,16862,16863,16864,16865,16866,16867,16868,16869,16870,16871,16872,16873,16874,16875,16876,16877,16878,16879,16880,16881,16882,16883,16884,16885,16886,16887,16888,16889,17645,17646,17647,17648,17649,17650,17651,17652,17653,17654,17655,17656,17657,17658,17659,17660,17661,17662,17663,17664,17665,17666,17667,17668,17669,17670,17671,17672,17673,17674,17675,17676,17677,17678,17679,17680,17681,17682,17683,17684,17685,17686,29956,29957,29958,29959,29960,29961,29962,29963,29964,29965,29966,29967,29968,29969,29970,29971,29972,29973,29974,29975,29976,29977,29978,29979,29980,29981,29982,29983,29984,29985,29986,29987,29988,29989,29990,29991,29992,29993,29994,29995,29996,29997,29998,29999,30000,30001,30002,30003,30004,30005,30006,30007,30008,30009,30010,30011,30012,30013,30014,30015,30016,30017,30018,30019,30020,30021,30022,30023,30024,30025,30026,30027,30028,30029,30030,30031,30032,30033,30034,30035,30036,30037,30038,30039,30040,30041,30042,30043,30044,30045,30046,30047,30048,30049]);
+], [27,28,43,45,133,438,439,440,1883,1928,1929,1930,1931,1932,1933,1934,1935,1936,1937,1938,1939,1945,1946,4315,4316,4317,4318,4319,4320,4321,4322,4323,4324,4325,4326,4327,4328,4329,4330,4331,4332,4333,5521,5522,5523,5524,5525,5526,5527,5528,5529,5530,5531,5532,5533,5534,5535,5536,5537,5538,5539,5540,6286,6287,6288,6289,6290,6291,6292,6293,6294,6295,6296,6297,6298,6299,6300,6301,6302,6303,6831,6832,6833,6834,6835,6836,6837,6838,6839,6840,6841,6842,6843,6844,6845,6846,6847,6848,6849,6850,7410,7411,7412,7413,7414,7415,7416,7417,7418,7419,7420,7421,7422,7423,7424,7425,7426,7427,7428,7429,7880,7881,7882,7883,7884,7885,7886,7887,7888,7889,7890,7891,7892,7893,7894,7895,7896,7897,7898,7899,13552,13553,13554,13555,13556,13557,13558,13559,13560,13561,13562,13563,13564,13565,13566,13567,13568,13569,13570,13571,13572,13573,13574,13575,13576,13577,13578,13579,13580,13581,13582,13583,13584,13585,16850,16851,16852,16853,16854,16855,16856,16857,16858,16859,16860,16861,16862,16863,16864,16865,16866,16867,16868,16869,16870,16871,16872,16873,16874,16875,16876,16877,16878,16879,16880,16881,16882,16883,16884,16885,16886,16887,16888,16889,17645,17646,17647,17648,17649,17650,17651,17652,17653,17654,17655,17656,17657,17658,17659,17660,17661,17662,17663,17664,17665,17666,17667,17668,17669,17670,17671,17672,17673,17674,17675,17676,17677,17678,17679,17680,17681,17682,17683,17684,17685,17686,29956,29957,29958,29959,29960,29961,29962,29963,29964,29965,29966,29967,29968,29969,29970,29971,29972,29973,29974,29975,29976,29977,29978,29979,29980,29981,29982,29983,29984,29985,29986,29987,29988,29989,29990,29991,29992,29993,29994,29995,29996,29997,29998,29999,30000,30001,30002,30003,30004,30005,30006,30007,30008,30009,30010,30011,30012,30013,30014,30015,30016,30017,30018,30019,30020,30021,30022,30023,30024,30025,30026,30027,30028,30029,30030,30031,30032,30033,30034,30035,30036,30037,30038,30039,30040,30041,30042,30043,30044,30045,30046,30047,30048,30049,30050,30051,30052,30053,30054,30055,30056,30057,30058,30059,30060,30061,30062,30063,30064,30065,30066,30067,30068,30069,30070,30071,30072,30073,30074,30075,30076,30077,30078,30079,30080,30081,30082,30083,30084,30085,30086,30087,30088,30089,30090,30091,30092,30093,30094,30095,30096,30097,30098,30099]);

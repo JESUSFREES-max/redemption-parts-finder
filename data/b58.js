@@ -871,3 +871,25 @@ rows: [
 companion: '<b>Held honestly:</b> a thermostat IS fitted (on this family the thermostat and its housing/water inlet are serviced together in the standard route); its number was not verified in this build - a thermostat is condemned on proven open/close temperature testing in a water bath or by scan-data warm-up profile, never on a gauge complaint alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [20680,25852,26061,26293,26495,26730,26959,27176,27393,27610,27824,28033,28228,28453,28656,28855,29272,29433,29587,29799,30005]);
+RPF_REGISTER("g|2163", [
+{
+partId: 'rear-axle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Axle Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Axle Fluid (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Axle Fluid (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Axle Fluid (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: on AWD models the rear axle is the rear differential, covered in the rear-differential-fluid entry; front-wheel-drive models have no rear axle drive at all. This general view exists so the fluid is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Rear Axle Fluid (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Axle Fluid (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Axle Fluid (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Axle Fluid (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: rear axle fluid on this car is covered in the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29650,30098]);

@@ -1200,8 +1200,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'High Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted on the direct-injected turbo engines of this generation (the port-injected 2.0L naturally aspirated engine does not carry one); its number was not verified in this build - a pump is condemned on proven rail-pressure testing, never on a code alone. TURBO ONLY: this part exists only on the turbocharged models of this generation (1.5L Turbo and Type R 2.0L Turbo) - the 2.0L naturally aspirated models do not carry it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'High-Pressure Fuel Pump - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on this D-4S engine family for the direct-injection side; its number was not verified in this build - a pump is condemned on proven rail-pressure testing after the low-pressure supply is proven, and its follower is inspected with it. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26007,26410,27257,27466,27689,27900,28516,28917,29325,29668,29777]);
+], [26007,26410,27257,27466,27689,27900,28516,28917,29325,29668,29777,30071]);
 RPF_REGISTER("g|2074", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1394,5 +1404,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> injector seal kits ARE fitted - direct injectors use combustion seals that are one-time-use and port injectors use O-rings; their numbers were not verified in this build - seals are renewed every time an injector is removed, never reused, and the direct-injector seal is fitted with the correct sizing tool so it seals on first start. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Injector Seal Kit - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> injector seals ARE fitted (the direct and port injector sets use different seals); no seal-kit number was verified in this build - seals are renewed whenever an injector comes out, never reused, by set. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26166,26412,26600,26810,27042,27259,27468,27691,27902,28127,28328,28518,28764,28919,29138,29327,29670]);
+], [26166,26412,26600,26810,27042,27259,27468,27691,27902,28127,28328,28518,28764,28919,29138,29327,29670,30073]);

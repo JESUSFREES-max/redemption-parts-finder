@@ -699,5 +699,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel tank IS fitted (capacity and form differ by body - sedan, coupe and hatchback differ); no number or capacity figure was verified in this build - a tank is condemned on proven leak or damage evidence, and it is never repaired with sealant as a substitute for renewal on a proven leak. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Tank - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted (its form and capacity differ by powertrain - the powertrain on the actual car is the referee); its number was not verified in this build - a tank is condemned on proven leak or damage evidence, and a filler-neck or vent fault is proven before a tank is blamed for a fill problem. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26163,26409,26597,26807,27039,27256,27465,27688,27899,28124,28325,28515,28761,28916,29135,29324,29535,29667,29868]);
+], [26163,26409,26597,26807,27039,27256,27465,27688,27899,28124,28325,28515,28761,28916,29135,29324,29535,29667,29868,30070]);

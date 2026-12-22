@@ -935,8 +935,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the quattro propshaft on this car uses joints/flex couplings whose service form (separate joint vs whole-shaft) was not verified in this build - no form or number is printed; the shaft is proven for play/vibration by section before anything is ordered. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Universal Joint (U-Joint) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> universal / cross joints ARE fitted in the propeller shaft on the ALL-WHEEL-DRIVE forms only (front-wheel-drive forms have no propeller shaft and nothing to buy for this part type - the drivetrain on the actual car is the referee); no joint number was verified in this build - a joint is condemned on proven play or stiffness evidence by position. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26426,26829,26983,27633,27846,28477,28928,29416]);
+], [26426,26829,26983,27633,27846,28477,28928,29416,30092]);
 RPF_REGISTER("g|2141", [
 {
 partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

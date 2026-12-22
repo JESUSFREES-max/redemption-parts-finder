@@ -714,5 +714,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine and body ground straps ARE fitted; their numbers were not verified in this build - a strap is condemned on proven voltage-drop testing under load between the engine, body and battery negative, never on green colour alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Ground Strap - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine and body ground straps / cables ARE fitted (forms differ by position); their numbers were not verified in this build - a ground is condemned on proven voltage-drop testing under load, by strap, and its eyelets are cleaned to bright metal before it is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25925,26150,26402,26625,26794,27063,27299,27509,27730,27972,28112,28313,28567,28706,28907,29103,29311,29462,29631,29856]);
+], [25925,26150,26402,26625,26794,27063,27299,27509,27730,27972,28112,28313,28567,28706,28907,29103,29311,29462,29631,29856,30057]);

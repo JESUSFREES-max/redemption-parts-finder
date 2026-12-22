@@ -889,5 +889,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a muffler (rear silencer) IS fitted (single and dual-outlet forms differ by trim and body - the Type R carries a triple-outlet system); its number was not verified in this build - a muffler is condemned on proven corrosion, baffle-rattle or leak evidence, by the form on the actual car. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Muffler - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler / tail pipe assembly IS fitted (forms differ by powertrain and drivetrain); its number was not verified in this build - a muffler is condemned on proven rust-through, baffle-rattle or leak evidence, and hangers are proven with it. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25888,26173,26419,26631,26817,27072,27277,27486,27708,27920,28134,28335,28538,28733,28958,29145,29334,29476,29677,29874]);
+], [25888,26173,26419,26631,26817,27072,27277,27486,27708,27920,28134,28335,28538,28733,28958,29145,29334,29476,29677,29874,30080]);

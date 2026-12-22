@@ -997,5 +997,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust gas recirculation IS fitted on the standard engines of this generation (the form and its passages differ by engine, and the Type R form differs again); no number was verified in this build - the valve is condemned on proven command-versus-flow testing with scan data after its passages are proven clear, because a carbon-blocked passage imitates a bad valve. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'EGR Valve - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EGR arrangement IS fitted on forms of this engine family (fitment and form differ by powertrain, so the actual car is the referee); no valve number was verified in this build - a valve is condemned on proven command-versus-flow testing only where one is fitted, and carbon in the passages is cleaned before a valve is blamed. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26634,26820,27075,27280,27489,27711,27923,28137,28338,28541,28736,28961,29337,29680,29877]);
+], [26634,26820,27075,27280,27489,27711,27923,28137,28338,28541,28736,28961,29337,29680,29877,30083]);

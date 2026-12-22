@@ -1168,5 +1168,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery cables ARE fitted (the positive cable carries the battery sensor on this generation); their numbers were not verified in this build - a cable is condemned on proven voltage-drop testing under load, by cable, never on appearance alone, and a corroded terminal end is not proof the whole cable is bad. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Battery Cables - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> 12V battery cables ARE fitted (forms differ by powertrain and battery location); their numbers were not verified in this build - a cable is condemned on proven voltage-drop testing under load, by cable, and corrosion at a terminal is cleaned and protected before a cable is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26620,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28902,29098,29308,29457,29851]);
+], [26620,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28902,29098,29308,29457,29851,30052]);

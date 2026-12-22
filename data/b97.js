@@ -877,3 +877,25 @@ rows: [
 companion: '<b>Held honestly:</b> wheel bearing and hub assemblies ARE fitted at each corner (forms differ by driven / non-driven corner); their numbers were not verified in this build - a bearing is condemned on proven play, roughness or noise-that-changes-with-load evidence by corner, after the tyre is ruled out. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26588,26779,27023,27240,27449,27656,27869,28097,28299,28499,28691,28892,29089,30042]);
+RPF_REGISTER("g|2162", [
+{
+partId: 'differential-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Differential Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Differential Fluid (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Differential Fluid (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Differential Fluid (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: on this car the front differential is inside the transaxle and shares its fluid - see the transmission-fluid entry; AWD models add a rear differential covered in the rear-differential-fluid entry. This general view exists so the fluid is findable under either name - never add a separate differential fluid to the transaxle. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Differential Fluid (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Differential Fluid (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Differential Fluid (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Differential Fluid (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the differential fluids on this car are covered in the front-differential-fluid and rear-differential-fluid entries - order from those entries. This general view exists so the fluids are findable under either tree name; nothing separate is bought. The fluid specification for the actual drivetrain is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29645,30093]);

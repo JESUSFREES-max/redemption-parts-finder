@@ -594,8 +594,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> catalytic converters ARE fitted (the turbo cars carry a close-coupled converter at the turbo outlet and the naturally aspirated cars at the exhaust manifold, with an underfloor unit behind them on most forms); no number was verified in this build - a converter is condemned on proven efficiency/backpressure testing after misfire, fuel-trim and oxygen-sensor causes are proven out, never on a converter code alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Catalytic Converter - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted (forms and positions differ by powertrain); their numbers were not verified in this build - a converter is condemned on proven restriction or efficiency testing after the sensors, misfires and oil consumption are proven, never on an efficiency code alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141,29330,29472,29673,29870]);
+], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141,29330,29472,29673,29870,30076]);
 RPF_REGISTER("g|2118", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -928,5 +938,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the under-hood and cabin fuse boxes (ratings and positions differ by trim); no chart was verified in this build, so no rating or position figure is printed - a fuse is renewed only at the rating printed on the fuse-box lid chart for that position, and a fuse that blows again is a circuit fault to prove, never a reason to fit a bigger fuse. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuses & Relays - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the engine-room and cabin boxes (ratings and positions are printed on the box covers and in the owner manual for the actual car); no assortment number was verified in this build - a fuse is renewed like-for-like by rating only, and a repeatedly blown fuse is a circuit fault to prove, never a bigger fuse. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26623,26792,27061,27297,27507,27728,27940,28110,28311,28565,28808,28905,29101,29460,29629,29854]);
+], [26623,26792,27061,27297,27507,27728,27940,28110,28311,28565,28808,28905,29101,29460,29629,29854,30055]);

@@ -891,8 +891,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> AWD ONLY: a rear differential IS fitted on AWD gas models only (front-wheel-drive models have no rear differential); its fluid specification and fill quantity were not verified in this build - never guess a fluid spec, and the fluid is condemned on proven contamination or noise evidence after level is checked. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Rear Differential Fluid - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear differential fluid IS a service item on the all-wheel-drive forms (front-wheel-drive forms have no rear differential and nothing to buy for this part type); no fluid product number was verified in this build, so none is printed - the specification and capacity are read from the Toyota service information for the actual drivetrain. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26535,26836,26990,27640,27853,28483,28934,29422,29651]);
+], [26535,26836,26990,27640,27853,28483,28934,29422,29651,30099]);
 RPF_REGISTER("g|2133", [
 {
 partId: 'hybrid-battery-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

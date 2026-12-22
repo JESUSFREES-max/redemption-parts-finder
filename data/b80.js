@@ -923,8 +923,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted, one per cylinder (forms differ by engine); their numbers were not verified in this build - a coil is condemned on proven miss evidence moved cylinder-to-cylinder with the miss following the coil, after the plug and injector on that cylinder are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Ignition Coils - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted, one per cylinder; their numbers were not verified in this build - a coil is condemned on proven misfire testing (swap to another cylinder and watch the misfire follow) after its plug and wiring are proven, by cylinder. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [21359,26151,26320,26626,26795,27064,27340,27557,27771,27950,28113,28314,28568,28707,28908,29313,29632,29857]);
+], [21359,26151,26320,26626,26795,27064,27340,27557,27771,27950,28113,28314,28568,28707,28908,29313,29632,29857,30058]);
 RPF_REGISTER("g|1883", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,

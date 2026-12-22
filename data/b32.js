@@ -1283,5 +1283,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust front/mid pipes and a resonator ARE fitted (forms differ by engine and body); their numbers were not verified in this build - a pipe section is condemned on proven corrosion or leak evidence, by section, and its gaskets and hangers are checked with it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Exhaust Pipe / Resonator - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust front / centre pipes and a resonator ARE fitted (forms differ by powertrain); their numbers were not verified in this build - a pipe is condemned on proven rust-through or leak evidence by section, and a rattle is proven to its heat shields and hangers first. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26175,26633,26819,27074,27279,27710,27922,28136,28337,28540,28735,28960,29147,29336,29478,29679,29876]);
+], [26175,26633,26819,27074,27279,27710,27922,28136,28337,28540,28735,28960,29147,29336,29478,29679,29876,30082]);

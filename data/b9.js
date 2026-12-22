@@ -453,5 +453,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> HYBRID/AWD note: this part type covers the rear e-motor transaxle fluid found on AWD hybrid Toyotas - the Camry Hybrid of this generation is front-wheel drive only, and Camry AWD is a gas model with a conventional rear differential (see rear-differential-fluid). No rear e-motor unit is fitted to this car, so there is no rear transaxle fluid service here. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Rear Transaxle / e-Motor Fluid - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Transaxle / e-Motor Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear e-motor / transaxle arrangement IS fitted on the all-wheel-drive HYBRID and Prime forms only (gasoline all-wheel drive uses a conventional rear differential instead - the powertrain on the actual car is the referee); no fluid number was verified in this build, so none is printed - the specification is read from the Toyota service information for the actual car. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26537,29419,29648]);
+], [26537,29419,29648,30096]);

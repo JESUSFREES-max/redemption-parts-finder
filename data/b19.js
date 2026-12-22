@@ -796,5 +796,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Half Shaft / Drive Axle (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front drive axles on this car are covered in the cv-axle entry (some forms also carry an intermediate half shaft on one side, whose bearing is proven separately before the axle is condemned) - order from that entry. This general view exists so the shafts are findable under either name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Half Shaft / Drive Axle (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Half Shaft / Drive Axle (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Half Shaft / Drive Axle (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Half Shaft / Drive Axle (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive axles on this car are covered in the cv-axle entry - order from that entry. This general view exists so the axles are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29639,29879]);
+], [29639,29879,30087]);
