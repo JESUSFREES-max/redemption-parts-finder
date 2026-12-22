@@ -830,8 +830,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a serpentine accessory drive belt IS fitted on the gasoline forms (the Hybrid and Prime forms drive their accessories electrically and carry no engine serpentine belt in the same form - the powertrain on the actual car is the referee); no belt number was verified in this build - a belt is condemned on proven cracking, glazing or contamination evidence, and its routing is photographed before removal. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Serpentine Belt - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a serpentine drive belt IS fitted on every gasoline/hybrid form in this range (the Lightning is electric and has no engine drive belt; belt routing and length follow the engine and accessory package); no belt number or length was verified in this build, so none is printed - a belt is condemned on proven cracking, glazing, chunking or noise evidence tied to the belt after the tensioner and pulleys are ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25854,26212,26861,27078,27300,27510,27731,27941,28151,28750,28964,29352,29705,29911,30126]);
+], [25854,26212,26861,27078,27300,27510,27731,27941,28151,28750,28964,29352,29705,29911,30126,30347]);
 RPF_REGISTER("g|1948", [
 {
 partId: 'coolant-temperature-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

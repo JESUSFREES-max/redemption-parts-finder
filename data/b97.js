@@ -473,8 +473,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; no bulb number was verified in this build, so none is printed - the bulb type is read from the lamp and the owner manual, and both bulbs are renewed together so their brightness matches. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'License Plate Bulb - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'License Plate Bulb - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a license plate lamp IS fitted on every form in this range; no bulb type or number was verified in this build, so none is printed - the lamp on the actual truck (and its owner-manual bulb chart) is the referee, and a dead lamp is proven for power / ground before the bulb is condemned. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [10636,26684,26875,27092,27314,27524,27745,27960,28165,28369,28585,28784,28986,29199,29387,29520,29719,29925,30140]);
+], [10636,26684,26875,27092,27314,27524,27745,27960,28165,28369,28585,28784,28986,29199,29387,29520,29719,29925,30140,30361]);
 RPF_REGISTER("g|1072", [
 {
 partId: 'engine-air-filter', make: 'Ram', model: '2500', y0: 2025, y1: 2025,

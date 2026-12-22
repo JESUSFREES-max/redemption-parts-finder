@@ -671,8 +671,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the accessory drive belt is covered in the serpentine-belt entry - order from that entry, and judge the tensioner and idlers with it (see the belt-tensioner and idler-pulley entries). Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Drive Belt - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the engine drive belt for this truck is covered in the serpentine-belt entry - order from that entry. This general view exists so the belt is findable under either tree name; routing and length follow the engine actually fitted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11973,12005,21515,26213,26672,26862,27079,27301,27511,27732,27942,28152,28359,28572,28751,28965,29353,29490]);
+], [11973,12005,21515,26213,26672,26862,27079,27301,27511,27732,27942,28152,28359,28572,28751,28965,29353,29490,30348]);
 RPF_REGISTER("g|1145", [
 {
 partId: 'wiper-blades-front', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,

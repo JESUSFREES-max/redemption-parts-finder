@@ -569,8 +569,18 @@ rows: [
 { brand: 'Subaru spec', part: 'Oil filter (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Manual engine compartment p.495 locates <b>engine oil filter p.497</b>. No Subaru filter number in pages read, and the catalog 2019-2024 entry is <b>not carried into the redesign</b> — bypass/thread claims HELD until Subaru catalog by VIN. Drain gasket is a job item, held with it. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Oil Filter - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oil Filter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oil Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oil Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil filter IS fitted on every gasoline/hybrid form in this range (the Lightning is electric and has no engine oil filter; filter form follows the engine - cartridge and spin-on forms both appear in this family and are not interchangeable); no filter number was verified in this build, so none is printed - the engine fitted to the actual truck is the referee. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11840,11864,11892,11950,12002,12076]);
+], [11840,11864,11892,11950,12002,12076,30328]);
 RPF_REGISTER("g|1211", [
 {
 partId: 'liftgate-support-strut', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,

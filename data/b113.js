@@ -1537,5 +1537,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> vacuum and vent hoses ARE fitted in the engine and EVAP arrangements (forms differ by circuit); no hose number was verified in this build - a hose is condemned on proven cracking, collapse or leak evidence by circuit, and renewed in the correct material for its circuit, never generic line on a fuel-vapor run. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Vacuum Hose - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum / vapour hoses ARE fitted on the gasoline/hybrid forms in this range (the Lightning has no engine vacuum system); no hose number was verified in this build - a hose is condemned on proven crack, collapse or leak evidence, and an EVAP / vacuum fault is proven by test before hoses are replaced on suspicion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948,28158,28364,28578,28757,28971,29167,29359,29538,29712,29918,30133]);
+], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948,28158,28364,28578,28757,28971,29167,29359,29538,29712,29918,30133,30354]);

@@ -854,8 +854,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a washer reservoir IS fitted (its form differs where a rear washer is fitted); its number was not verified in this build - a reservoir is condemned on proven crack or leak evidence, and its pump seal is renewed with it. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Washer Reservoir - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted on every form in this range; no reservoir number was verified in this build - a reservoir is condemned on proven crack / leak evidence after the pump grommet and hose connections are ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26021,26209,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531,28747,28951,29159,29349,29487,29702,29908,30123]);
+], [26021,26209,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531,28747,28951,29159,29349,29487,29702,29908,30123,30344]);
 RPF_REGISTER("g|2052", [
 {
 partId: 'tire-mobility-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

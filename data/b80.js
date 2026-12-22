@@ -1269,8 +1269,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine coolant IS a service item on all forms of this family (the gasoline, Hybrid and Prime forms share the pink long-life coolant family, and the hybrid forms carry a separate inverter circuit covered in the ev-system-coolant entry); no product number was verified in this build, so none is printed - the coolant type is read from the reservoir cap and the owner manual for the actual car, and coolants are never mixed by color alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Coolant / Antifreeze - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Coolant / Antifreeze - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine coolant IS used on every form in this range (the gasoline/hybrid forms cool the engine; the PowerBoost and Lightning forms run additional electric-drive / battery cooling loops on the same Ford coolant family); no coolant product number, chemistry or capacity figure was verified in this build, so none is printed - never mix coolant chemistries, and the specification for the actual truck is the referee. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26848,27002,27219,27428,28346,29687,29902,30113]);
+], [26848,27002,27219,27428,28346,29687,29902,30113,30334]);
 RPF_REGISTER("g|2150", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,

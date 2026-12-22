@@ -493,3 +493,25 @@ rows: [
 companion: '<b>Held honestly:</b> the water pump drive arrangement differs by powertrain on this family (belt-driven on the gasoline form, electrically driven on the Hybrid and Prime forms, which have no water pump belt - the powertrain on the actual car is the referee); no separate belt number was verified in this build, so none is printed - order from the serpentine-belt entry where a belt is fitted. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26673,26863,27080,27302,27512,27733,27943,28153,28573,28966,29354,29913,30128]);
+RPF_REGISTER("g|2172", [
+{
+partId: 'engine-air-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Engine Air Filter - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Engine Air Filter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Engine Air Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Engine Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine air filter IS fitted (the gasoline and hybrid forms use different elements in this family - the powertrain on the actual car is the referee); no element number was verified in this build - a filter is condemned on proven restriction or condition evidence, and the housing seals are proven seated before the element is blamed for a whistle or dust trace. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Engine Air Filter - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Engine Air Filter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Engine Air Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Engine Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine air filter IS fitted on every gasoline/hybrid form in this range (the Lightning has no engine air filter); no filter number was verified in this build, so none is printed - the filter is condemned on proven restriction / contamination evidence, and the housing is checked for unfiltered-air leaks at every change. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [30108,30330]);

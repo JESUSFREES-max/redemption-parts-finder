@@ -1268,8 +1268,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a belt tensioner IS fitted on the gasoline forms (hybrid forms differ - the powertrain on the actual car is the referee); its number was not verified in this build - a tensioner is condemned on proven bearing, travel or belt-tracking evidence, and renewed with the belt where its pulley face is worn. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'belt-tensioner', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Belt Tensioner - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a belt tensioner IS fitted on every gasoline/hybrid form in this range (form follows the engine); no tensioner number was verified in this build - a tensioner is condemned on proven weak-spring, bearing or pulley evidence, and belt noise is proven to the tensioner before it is replaced. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25855,26215,26454,26674,26864,27081,27303,27513,27734,27944,28154,28574,28753,28967,29355,29708,29914,30129]);
+], [25855,26215,26454,26674,26864,27081,27303,27513,27734,27944,28154,28574,28753,28967,29355,29708,29914,30129,30350]);
 RPF_REGISTER("g|2071", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

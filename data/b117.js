@@ -1024,5 +1024,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this entry carries service specifications only (capacities, torque figures and clearances are read from the Toyota service information for the actual engine - nothing is printed here from memory); the engine fitted to the actual car is the referee. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Engine Specifications - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: this entry is the specification reference view for the engines in this range - power, torque, capacities and service specifications differ by engine (3.3L V6, 2.7L / 3.5L EcoBoost, 5.0L V8, PowerBoost hybrid, Raptor and Lightning forms) and no specification figure was verified in a primary Ford source read in this build, so none is printed here. Use the Ford owner / workshop documentation for the engine actually fitted; the per-fluid entries in this catalog carry each service item separately. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28943,29342,29530,29901,30112]);
+], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28943,29342,29530,29901,30112,30333]);

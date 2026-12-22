@@ -887,8 +887,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Reduction Gear Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> reduction gear fluid IS a service item inside the hybrid transaxle on the Hybrid and Prime forms (on those forms it is serviced with the transmission fluid arrangement - the powertrain on the actual car is the referee; gasoline forms have no separate reduction gear case); no separate fluid product number was verified in this build, so none is printed. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Reduction Gear Fluid - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Reduction Gear Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Reduction Gear Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Reduction Gear Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> reduction gear / e-motor fluid applies to the Lightning electric forms in this range (front and rear e-motors) and to no gasoline form; no fluid product number, specification or capacity figure was verified in this build, so none is printed - those drive units are serviced to the Ford procedure for the unit actually fitted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26647,29154,29345,29699,30117]);
+], [26647,29154,29345,29699,30117,30338]);
 RPF_REGISTER("g|2152", [
 {
 partId: 'e-lsd-fluid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,

@@ -1091,5 +1091,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake fluid IS a service item on all forms: Toyota specifies DOT 3 for this family, and DOT 4 is our preferred pick on a DOT 3 car (the one-way rule - DOT 4 goes into a DOT 3 system, never the reverse where DOT 4 is specified); no product number was verified in this build, so none is printed - fluid is renewed from a sealed container, and a spongy pedal is proven to air, hoses and the master cylinder before fluid alone is blamed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-fluid', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Brake Fluid - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Brake Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Brake Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake fluid IS used on every form in this range; the Ford specification for this truck is the DOT 4 LV class - and the Redemption standing rule is DOT 4 preferred wherever DOT 3 is called for, never DOT 3 where DOT 4 is specified. No fluid product number or capacity figure was verified in this build, so none is printed - fluid is condemned on proven moisture / contamination test evidence, not colour alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26648,26853,27007,27224,27433,27672,27885,28351,29689,30118]);
+], [26648,26853,27007,27224,27433,27672,27885,28351,29689,30118,30339]);

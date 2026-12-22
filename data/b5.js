@@ -648,8 +648,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel filler cap IS fitted (the Hybrid and Prime forms carry their own vapor-recovery arrangements - the powertrain on the actual car is the referee); its number was not verified in this build - a cap is condemned on proven seal or click-mechanism evidence after an EVAP leak is proven to the cap, never on a code alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuel Filler Cap - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the gasoline/hybrid forms in this range use a capless fuel filler - there is no separate screw-on gas cap to lose or replace (the Lightning has no fuel filler at all); a filler-neck / capless-door seal concern is diagnosed at the filler door and neck, and an EVAP leak is proven by test before parts are ordered. No filler part number was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12080,12287,25408,26210,26450,26654,26859,27013,27230,27439,27678,27969,28149,28357,28532,28748,28952,29193,29350,29488,29703,29909,30124]);
+], [12080,12287,25408,26210,26450,26654,26859,27013,27230,27439,27678,27969,28149,28357,28532,28748,28952,29193,29350,29488,29703,29909,30124,30345]);
 RPF_REGISTER("g|1132", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,

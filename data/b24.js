@@ -1168,5 +1168,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the headlamp arrangement differs by form and trim on this generation (bulb-serviceable and sealed LED forms both exist - the lamp fitted to the actual car is the referee); no bulb number was verified in this build, so none is printed - the bulb type is read from the lamp and the owner manual before anything is ordered, and a sealed LED lamp is serviced as an assembly (see headlight-assembly). When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Headlight Bulb - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight light sources differ across this range by trim - halogen, LED reflector and LED projector forms all appear, and many LED forms service the lamp as an assembly rather than a replaceable bulb (see the headlight-assembly entry); no bulb type or number was verified in this build, so none is printed - the lamp on the actual truck (and its owner-manual bulb chart) is the referee. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28980,29713,29919,30134]);
+], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28980,29713,29919,30134,30355]);

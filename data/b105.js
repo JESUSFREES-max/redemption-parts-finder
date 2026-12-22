@@ -878,8 +878,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this entry carries the engine oil specification only: the oil grade and specification for this engine family are printed in the owner manual for the actual car (the manual is the referee - no viscosity figure is printed here because none was verified in a primary Toyota source read in this build); capacity is read from the same manual with the filter change stated. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Engine Oil - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Engine Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine oil IS used on every gasoline/hybrid form in this range (the Lightning is electric and uses no engine oil); no viscosity grade, specification or capacity figure was verified in this build, so none is printed - grade, spec and fill are taken from the Ford specification for the engine actually fitted (the EcoBoost, V8 and PowerBoost forms differ), never guessed from the year alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26643,26846,27000,27217,27426,27666,27879,28344,29529,29685,29900,30111]);
+], [26643,26846,27000,27217,27426,27666,27879,28344,29529,29685,29900,30111,30332]);
 RPF_REGISTER("g|2167", [
 {
 partId: 'drain-plug-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,

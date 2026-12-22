@@ -1629,8 +1629,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> on this front-wheel-drive-based car the front axle is driven through the transaxle and shares the transmission fluid - there is no separate front axle fluid service. See the transmission-fluid entry. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-axle-fluid', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Front Axle Fluid - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: front axle fluid for this truck is covered in the front-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; the 4WD forms use a front differential (the 2WD forms have none), and the axle actually fitted is the referee for grade and capacity. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26638,26834,26988,27205,27414,27638,27851,28065,28256,28481,28719,28932,29257,29420,29649]);
+], [26638,26834,26988,27205,27414,27638,27851,28065,28256,28481,28719,28932,29257,29420,29649,30318]);
 RPF_REGISTER("g|2170", [
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,

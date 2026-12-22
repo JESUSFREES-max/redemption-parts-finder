@@ -668,8 +668,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a front pump / input seal IS fitted on the gasoline automatic forms (the Hybrid and Prime eCVT forms have no conventional front pump - the powertrain on the actual car is the referee); no seal number was verified in this build - the seal is renewed whenever the transmission and converter separate, never reused. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Transmission Front Pump Seal - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted inside the automatic transmission on the gasoline/hybrid forms in this range (the Lightning has no automatic transmission pump seal); no seal number was verified in this build - this seal is renewed when the transmission is out for converter or pump work, and a front leak is proven to the pump seal before the transmission comes out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341,28490,28728,28941,29130,29266,29658,29898,30106]);
+], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341,28490,28728,28941,29130,29266,29658,29898,30106,30327]);
 RPF_REGISTER("g|2066", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

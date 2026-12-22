@@ -1031,8 +1031,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the shift control on this family is electronic / shift-by-wire in the standard form rather than a mechanical shift cable run; no cable number was verified in this build, so none is printed - a shift complaint is proven through the switch, actuator and wiring before any part is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Shift Cable - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift linkage IS fitted on the gasoline/hybrid forms in this range (form follows the shifter type on the actual truck - column, console and rotary forms differ, and some forms are fully electronic shift-by-wire with no cable at all); no cable number was verified in this build, so none is printed - a no-shift / wrong-gear complaint is diagnosed at the linkage and the range sensor before any cable is condemned. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487,28725,28938,29127,29263,29426,29655,29895,30103]);
+], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487,28725,28938,29127,29263,29426,29655,29895,30103,30324]);
 RPF_REGISTER("g|2076", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

@@ -1762,5 +1762,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an output / transfer drive seal arrangement IS fitted on the all-wheel-drive forms (front-wheel-drive forms differ - the drivetrain on the actual car is the referee); no seal number was verified in this build - the seal is renewed whenever the joint comes apart, never reused. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Transmission Output Shaft Seal - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission output shaft seal IS fitted on the gasoline/hybrid forms in this range (form follows the transmission and drive - 2WD and 4WD outputs differ); no seal number was verified in this build - a seal is condemned on proven leak evidence at the seal after the breather, vent and fluid level are checked. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26015,26198,26538,26842,26996,27213,27422,27646,27859,28073,28264,28489,28727,28940,29129,29265,29657,29897,30105]);
+], [26015,26198,26538,26842,26996,27213,27422,27646,27859,28073,28264,28489,28727,28940,29129,29265,29657,29897,30105,30326]);

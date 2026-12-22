@@ -716,8 +716,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (forms differ by side, trim and lamp type - the lamp on the actual car is the referee); no assembly number was verified in this build - an assembly is condemned on proven lens, reflector, adjuster or internal LED evidence by side, and its aim is proven after any renewal. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Headlight Assembly - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a headlight assembly IS fitted on every form in this range (lamp design follows the trim - halogen, LED reflector and LED projector assemblies are not interchangeable); no assembly number was verified in this build - an assembly is condemned on proven lamp failure, lens or housing damage, or moisture evidence after power, ground and module causes are ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160,28580,28779,28981,29195,29382,29515,29714,29920,30135]);
+], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160,28580,28779,28981,29195,29382,29515,29714,29920,30135,30356]);
 RPF_REGISTER("g|2026", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -970,8 +980,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rear differential IS fitted on the all-wheel-drive forms (a limited-slip function, where fitted, is by form - the actual car is the referee); no LSD-specific fluid number was verified in this build, so none is printed - the specification for the actual rear unit is read from the Toyota service information, never assumed from this entry. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Rear Differential Fluid - LSD - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Rear Differential Fluid - LSD - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear differential fluid for a limited-slip / electronic-locking rear axle IS used on the forms so equipped in this range (friction-modifier need follows the axle actually fitted - the electronic locker is not a clutch-type LSD); no fluid grade, capacity or friction-modifier number was verified in this build, so none is printed - grade and fill are taken from the Ford specification for the axle on the actual truck. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26013,27636,27849,28479,28930,29418,30095]);
+], [26013,27636,27849,28479,28930,29418,30095,30316]);
 RPF_REGISTER("g|2157", [
 {
 partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,

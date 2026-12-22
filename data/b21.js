@@ -957,5 +957,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: exterior bulbs are covered by position in the headlight, turn-signal, brake-light, fog-light and license-plate entries - order by position from those entries, never from this general view; the bulb chart in the owner\'s manual for the actual car is the referee for every bulb type. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Exterior Light Bulbs - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the exterior bulbs for this truck are covered lamp-by-lamp in the headlight-bulb, turn-signal-bulb, brake-light-bulb, fog-light and license-plate-bulb entries - order from those entries. This general view exists so the bulbs are findable under either tree name; bulb types follow the lamp design on the actual truck (halogen and LED forms differ). (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26461,26685,26876,27093,27315,27525,27746,27961,28166,28370,28586,29521]);
+], [26461,26685,26876,27093,27315,27525,27746,27961,28166,28370,28586,29521,30362]);

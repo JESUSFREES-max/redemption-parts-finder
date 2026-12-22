@@ -1252,5 +1252,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> windshield washer fluid IS a service item on all forms; no product number was verified in this build - the reservoir is filled with washer fluid (never plain water where freezing is possible), and a no-spray complaint is proven to the pump, nozzles and hoses before fluid is blamed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Windshield Washer Fluid - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> windshield washer fluid IS used on every form in this range; no product number was verified in this build, so none is printed - any quality washer fluid meeting the freeze protection for the climate is the honest buy here, and a dead washer is diagnosed at the pump, nozzles and reservoir before fluid is suspected. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28950,29158,29348,29532,30122]);
+], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28950,29158,29348,29532,30122,30343]);

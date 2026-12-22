@@ -1163,5 +1163,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a drive belt tensioner IS fitted for the accessory belt; its number was not verified in this build - a tensioner is condemned on proven pulley-bearing, spring-tension and belt-tracking evidence with the belt off, and is judged together with the belt and idlers (see those entries). Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Drive Belt Tensioner - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the drive belt tensioner for this truck is covered in the belt-tensioner entry - order from that entry. This general view exists so the tensioner is findable under either tree name; the engine actually fitted is the referee. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26023,26216,26455,26675,26865,27082,27304,27514,27735,27945,28155,28361,28575,28754,28968,29356,29536]);
+], [26023,26216,26455,26675,26865,27082,27304,27514,27735,27945,28155,28361,28575,28754,28968,29356,29536,30351]);

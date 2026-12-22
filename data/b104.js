@@ -991,5 +991,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> transfer case fluid IS a service item on the all-wheel-drive gasoline forms (front-wheel-drive forms have no transfer case and nothing to buy for this part type; the Hybrid/Prime rear unit is covered in the rear-transaxle-fluid entry); no fluid product number was verified in this build, so none is printed - the specification and capacity are read from the Toyota service information for the actual drivetrain. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Transfer Case Fluid - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Transfer Case Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transfer case fluid IS used on the 4WD forms in this range (the 2WD forms have no transfer case); no fluid grade or capacity figure was verified in this build, so none is printed - the transfer case type fitted (part-time, automatic / TOD and Raptor forms differ) is the referee, and fluid is renewed to the Ford procedure for that case. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27641,27854,28484,28935,29423,29652,30100]);
+], [27641,27854,28484,28935,29423,29652,30100,30321]);

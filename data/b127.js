@@ -1628,8 +1628,18 @@ rows: [
 { brand: 'Hyundai', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front and rear wiper blades are covered in their own entries in this batch run (front-wiper-blades and rear-wiper-blade); this general view exists so the wiper-blades slot is answered - order from those position entries, by length and connector on the car. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Wiper Blades - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Wiper Blades - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the wiper blades for this truck are covered in the wiper-blades-front entry - order from that entry (this range has no rear wiper; see wiper-blades-rear, NOT EQUIPPED). This general view exists so the blades are findable under either tree name; blade length follows the windshield on the actual truck. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26227,26462,26877,27094,27316,27526,28167,28404,29168,29360]);
+], [26227,26462,26877,27094,27316,27526,28167,28404,29168,29360,30363]);
 RPF_REGISTER("g|2146", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
@@ -1720,5 +1730,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> transmission fluid IS a service item (the specification differs completely by transmission form - gasoline automatic versus hybrid eCVT - so the transmission on the actual car is the referee); no fluid product number was verified in this build, so none is printed - the specification and the temperature-checked level procedure are read from the Toyota service information, and fluid is never substituted across transmission forms. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Transmission Fluid - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> automatic transmission fluid IS used on every gasoline/hybrid form in this range (the Lightning is a single-speed electric drive with no automatic transmission fluid service of this kind); no fluid product number, specification or capacity figure was verified in this build, so none is printed - the 10-speed automatics in this family are specification-sensitive, and the fluid for the transmission actually fitted is taken from Ford specification, never a universal-fluid guess. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26850,27004,27221,27430,27669,27882,28348,29688,30115]);
+], [26850,27004,27221,27430,27669,27882,28348,29688,30115,30336]);

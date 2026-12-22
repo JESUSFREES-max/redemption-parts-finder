@@ -910,8 +910,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> idler / guide pulleys ARE fitted in the gasoline accessory drive (forms differ by position); no pulley number was verified in this build - a pulley is condemned on proven bearing roughness or wobble evidence by position, with the belt off, never by noise alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Idler Pulley - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Idler Pulley - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted on the gasoline/hybrid forms in this range (count and position follow the engine and accessory package; the Lightning has none); no pulley number was verified in this build - a pulley is condemned on proven bearing roughness, wobble or noise evidence at that pulley. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25856,26217,26676,26866,27083,27305,27515,27736,27946,28156,28362,28576,28755,28969,29357,29710,29916,30131]);
+], [25856,26217,26676,26866,27083,27305,27515,27736,27946,28156,28362,28576,28755,28969,29357,29710,29916,30131,30352]);
 RPF_REGISTER("g|2067", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

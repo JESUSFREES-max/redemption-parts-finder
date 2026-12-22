@@ -1076,8 +1076,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'EV System Coolant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a separate inverter / EV-system coolant circuit IS fitted on the Hybrid and Prime forms only (gasoline forms have no such circuit and nothing to buy for this part type); no product number was verified in this build, so none is printed - the circuit takes the coolant specified for it in the Toyota service information, and its level is proven before any overheating complaint is blamed on the inverter. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'EV System Coolant - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'EV System Coolant - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'EV System Coolant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'EV System Coolant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the electric-drive cooling loops on the PowerBoost hybrid and Lightning forms are covered in the coolant-antifreeze entry - order from that entry. This general view exists so the coolant is findable under either tree name; the loops use the same Ford coolant family as the engine circuit on those forms, and the actual truck specification is the referee. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26645,29152,29343,30114]);
+], [26645,29152,29343,30114,30335]);
 RPF_REGISTER("g|2149", [
 {
 partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
@@ -1148,5 +1158,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Power Steering Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> DESIGN SPLIT caution: earlier B8 cars use a hydraulic rack filled from the power steering reservoir, while later B8.5 cars use an electromechanical rack with NO power steering fluid at all. On a hydraulic car the fluid spec is the one printed for the car in its manual - that spec was not re-read in this build, so none is printed here; on an electromechanical car there is nothing to fill. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Power Steering Fluid - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Power Steering Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Power Steering Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Power Steering Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: these trucks steer with electric power assist (EPAS) - there is no hydraulic power steering pump and no power steering fluid service of the conventional kind (see the power-steering-pump entry, NOT EQUIPPED). This general view exists so the item is findable under either tree name; steering complaints on this range are diagnosed electrically and mechanically, never by topping up a reservoir that is not there. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27675,27888,28146,28354,28949,29347,29531]);
+], [27675,27888,28146,28354,28949,29347,29531,30342]);
