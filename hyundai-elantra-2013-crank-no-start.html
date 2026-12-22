@@ -1,0 +1,459 @@
+<!-- DRAFT for De's approval — built 2026-12-21 from Diagnosis Manual #001 (~/workspace/business-assets/diagnosis-procedures/001-elantra-2013-crank-no-start.md). NOT deployed, NOT linked from the live site. Staged outside the repo worktree; on approval it drops into the Finder repo alongside the other pick pages (assets/ paths already match). -->
+<!-- 2026-12-21, per De's review: page now OPENS with a picture of the vehicle (standing pattern for procedure/SEO pages — the customer is immediately reinforced it's the right procedure for the right car, before any text). Vehicle photo: 2012 Hyundai Elantra (MD) Active sedan, Wikimedia Commons (EurovisionNim) — representative of the 2011–2016 MD generation, captioned as such, NOT the customer's car. Part photos wired from De's own job file (~/workspace/your_files/isaac-elantra-terminal-package-2026-12-18/): 91982-C7010 upgrade at the De's Pick band, 91980-3X010 OE at the buy table. Local copies in assets/ alongside this draft. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="2013 Hyundai Elantra (1.8L Nu) crank / no-start diagnosis: the common causes ranked for this exact engine, the test order a working mechanic uses, and the loose positive battery terminal that was the real fault on the Elantra Redemption Mobile Service diagnosed — plus De's Personal Pick upgraded terminal, Hyundai 91982-C7010." />
+    <link rel="icon" href="data:," />
+    <title>2013 Hyundai Elantra Crank / No-Start — Causes, Test Order &amp; De's Pick Terminal 91982-C7010 | Redemption Parts Finder</title>
+    <style>
+      :root {
+        --navy: #0f2439;
+        --navy-deep: #0b1a2b;
+        --gold: #b48327;
+        --gold-dark: #966c1f;
+        --gold-soft: #f3e7cd;
+        --bg: #f1f5f9;
+        --card: #ffffff;
+        --border: #d3dce4;
+        --border-soft: #e2e8f0;
+        --text: #1c2b3a;
+        --muted: #4b5d6e;
+        --faint: #64748b;
+        --sky: #0277bd;
+        --pill-bg: #e8edf2;
+        --pill-text: #526272;
+        --radius: 10px;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.6;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      a { color: var(--navy); }
+      .site-header {
+        background: var(--navy);
+        border-bottom: 4px solid var(--gold);
+        padding: 20px 20px 18px;
+      }
+      .site-header-inner { max-width: 880px; margin: 0 auto; }
+      .brand {
+        margin: 0;
+        color: #ffffff;
+        font-weight: 800;
+        font-size: clamp(1.3rem, 5.2vw, 1.75rem);
+        letter-spacing: 0.04em;
+        line-height: 1.2;
+      }
+      .brand-sub {
+        margin: 5px 0 0;
+        color: #d9a94a;
+        font-weight: 700;
+        font-size: clamp(0.92rem, 3.6vw, 1.02rem);
+        letter-spacing: 0.02em;
+      }
+      .scripture {
+        background: var(--card);
+        border-bottom: 1px solid var(--border);
+        padding: 13px 20px;
+      }
+      .scripture p {
+        max-width: 880px;
+        margin: 0 auto;
+        font-size: 0.98rem;
+        line-height: 1.55;
+        color: var(--text);
+      }
+      .scripture .name { color: var(--sky); font-weight: 800; }
+      .scripture .ref { white-space: nowrap; font-weight: 600; }
+      main { max-width: 880px; margin: 0 auto; padding: 22px 16px 8px; }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 24px 22px;
+        margin-bottom: 18px;
+      }
+      h1 {
+        margin: 0 0 14px;
+        font-size: clamp(1.45rem, 5.6vw, 2rem);
+        line-height: 1.25;
+        color: var(--navy);
+        font-weight: 800;
+        letter-spacing: -0.01em;
+      }
+      h2 {
+        margin: 0 0 6px;
+        font-size: 1.28rem;
+        line-height: 1.3;
+        color: var(--navy);
+        font-weight: 800;
+      }
+      .h2-rule { width: 52px; height: 3px; background: var(--gold); border-radius: 2px; margin: 0 0 16px; }
+      p { margin: 0 0 12px; }
+      p:last-child { margin-bottom: 0; }
+      .intro { font-size: 1.03rem; }
+      .note { margin-top: 14px; font-size: 0.95rem; color: var(--muted); }
+      .note strong { color: var(--text); }
+      .pick-band {
+        background: #fff6d5;
+        border: 2px solid #5b21b6;
+        border-radius: var(--radius);
+        padding: 20px 22px;
+        margin-bottom: 18px;
+      }
+      .pick-band p { margin: 0 0 12px; }
+      .pick-band p:last-child { margin-bottom: 0; }
+      .pick-badge {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: #5b21b6;
+        color: #ffffff;
+        font-size: 0.82rem;
+        font-weight: 900;
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+        margin-bottom: 10px;
+      }
+      .table-wrap { width: 100%; }
+      table { width: 100%; border-collapse: collapse; font-size: 0.98rem; }
+      thead th {
+        background: var(--navy);
+        color: #ffffff;
+        text-align: left;
+        font-weight: 700;
+        padding: 10px 14px;
+        font-size: 0.92rem;
+        letter-spacing: 0.02em;
+      }
+      thead th:first-child { border-radius: 6px 0 0 0; }
+      thead th:last-child { border-radius: 0 6px 0 0; }
+      tbody td { padding: 13px 14px; border-bottom: 1px solid var(--border-soft); vertical-align: middle; }
+      tbody tr:last-child td { border-bottom: none; }
+      tbody tr:nth-child(even) td { background: #f8fafc; }
+      td.part-num, td .part-num { font-weight: 700; color: var(--navy); white-space: nowrap; }
+      .buy-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        background: #2e7d32;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 0.97rem;
+        text-decoration: none;
+        padding: 10px 18px;
+        border-radius: 7px;
+        border: 1px solid #1b5e20;
+        line-height: 1.3;
+        text-align: center;
+      }
+      .buy-btn:hover, .buy-btn:focus-visible { background: #1b5e20; }
+      .buy-btn:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+      .search-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        background: #0f766e;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 0.97rem;
+        text-decoration: none;
+        padding: 10px 18px;
+        border-radius: 7px;
+        border: 1px solid #115e59;
+        line-height: 1.3;
+        text-align: center;
+        margin: 0 8px 8px 0;
+      }
+      .search-btn:hover, .search-btn:focus-visible { background: #115e59; }
+      .affiliate-disclosure { font-size: 1rem; line-height: 1.55; color: var(--text); background: var(--gold-soft); border: 1px solid var(--gold); border-radius: var(--radius); padding: 0.75rem 1rem; margin: 0 0 1rem; }
+      .steps { margin: 0; padding-left: 1.35rem; }
+      .steps li { margin-bottom: 10px; }
+      .steps li:last-child { margin-bottom: 0; }
+      .fits-list { list-style: none; margin: 0; padding: 0; }
+      .fits-list li {
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+        padding: 10px 12px;
+        background: #f8fafc;
+        border: 1px solid var(--border-soft);
+        border-radius: 7px;
+        font-weight: 600;
+        color: var(--navy);
+        margin-bottom: 8px;
+      }
+      .fits-list li:last-child { margin-bottom: 0; }
+      .fits-list .check { color: var(--gold-dark); font-weight: 900; flex: none; }
+      .finder-line { padding: 2px 4px 20px; font-size: 1.02rem; }
+      .finder-line a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
+        font-weight: 700;
+        color: var(--navy);
+        text-decoration-color: var(--gold);
+        text-decoration-thickness: 2px;
+        text-underline-offset: 4px;
+      }
+      .finder-line a:hover { color: var(--gold-dark); }
+      .install {
+        background: var(--navy);
+        border-radius: var(--radius);
+        padding: 24px 22px;
+        margin-bottom: 18px;
+        color: #ffffff;
+      }
+      .install p { margin: 0; font-size: 1.05rem; line-height: 1.6; }
+      .install .lead { font-weight: 800; }
+      .install a {
+        color: #e9bc5f;
+        font-weight: 800;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        white-space: nowrap;
+        display: inline-block;
+        padding: 4px 2px;
+        margin: -4px -2px;
+      }
+      .install a:hover { color: #f3d489; }
+      .vehicle-fig { margin: 0 0 18px; }
+      .vehicle-fig img { display: block; width: 100%; height: auto; border-radius: 7px; border: 1px solid var(--border); }
+      .vehicle-fig figcaption { margin-top: 8px; font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
+      .pick-fig { margin: 0 0 14px; }
+      .pick-fig img { display: block; width: 100%; max-width: 480px; height: auto; border-radius: 7px; border: 1px solid var(--border); background: #ffffff; }
+      .pick-fig figcaption { margin-top: 8px; font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
+      .part-thumb { display: block; width: 150px; max-width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--border-soft); margin-bottom: 8px; background: #ffffff; }
+      footer { max-width: 880px; margin: 0 auto; padding: 4px 20px 34px; }
+      .disclosure { font-size: 0.85rem; line-height: 1.55; color: var(--faint); margin: 0; }
+      .faith-band {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        background: #0f2439;
+        border-radius: var(--radius);
+        padding: 22px;
+        margin-bottom: 14px;
+      }
+      .faith-band img { display: block; }
+      .faith-band .fb-crest { width: 168px; height: 168px; object-fit: contain; flex: none; }
+      .faith-band .fb-acts { width: 168px; height: 168px; object-fit: cover; border-radius: 6px; flex: none; }
+      .faith-band .fb-mid { flex: 1; min-width: 220px; text-align: center; }
+      .faith-band .fb-name { color: #38bdf8; font-weight: 800; margin: 0 0 6px; font-size: 1.05rem; }
+      .faith-band .fb-verse { color: #e2e8f0; margin: 0 0 10px; font-size: 0.98rem; line-height: 1.55; }
+      .faith-band .fb-back { color: #e8b64c; font-weight: 700; text-decoration: none; }
+      .faith-band .fb-back:hover { text-decoration: underline; }
+      @media (max-width: 640px) {
+        body { font-size: 16.5px; }
+        .card { padding: 20px 16px; }
+        .pick-band { padding: 18px 16px; }
+        .install { padding: 20px 16px; }
+        .install a { white-space: normal; overflow-wrap: anywhere; }
+        .faith-band { flex-direction: column; text-align: center; }
+        table, thead, tbody, tr, td { display: block; width: 100%; }
+        thead { display: none; }
+        tbody tr { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 12px; overflow: hidden; }
+        tbody tr:last-child { margin-bottom: 0; }
+        tbody td { border-bottom: 1px solid var(--border-soft); padding: 11px 14px; }
+        tbody tr td:last-child { border-bottom: none; }
+      }
+    </style>
+    <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9Z3N8G4D63"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-9Z3N8G4D63');
+  </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px;">
+        <a href="https://jesusfrees-max.github.io/?home=1"><img src="assets/acts-4-12-artwork.jpg" alt="Acts 4:12 artwork" style="width:72px;height:72px;object-fit:cover;border-radius:6px;"></a>
+        <a href="https://jesusfrees-max.github.io/?home=1"><img src="assets/crest.jpg" alt="Redemption Mobile Service crest" style="width:72px;height:72px;object-fit:contain;"></a>
+        <a href="https://jesusfrees-max.github.io/?home=1"><img src="assets/qr.png" alt="QR code to the Redemption website" style="width:72px;height:72px;background:#fff;border-radius:6px;padding:3px;"></a>
+      </div>
+      <div class="site-header-inner">
+        <p class="brand">REDEMPTION PARTS FINDER</p>
+        <p class="brand-sub">Redemption Mobile Service LLC — mobile mechanic, Clackamas, Oregon</p>
+      </div>
+    </header>
+    <div style="background:#4169E1;color:#ffffff;font-weight:700;text-align:center;padding:12px 16px;font-size:1.02rem;line-height:1.45;">📖 FULL RESEARCH PAGE — verified specs, interchange, diagrams, and the honest limits, all in one place.</div>
+    <div class="scripture">
+      <p><span class="name">Jesus Christ</span><br />&ldquo;Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.&rdquo; <span class="ref">— Acts 4:12 (KJV)</span></p>
+    </div>
+    <main>
+      <section class="card">
+        <figure class="vehicle-fig">
+          <a href="https://www.ebay.com/itm/166032767544?mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339257663&amp;toolid=10001&amp;mkevt=1"><img src="assets/hyundai-elantra-2011-2016-vehicle.jpg" alt="2011–2016 Hyundai Elantra sedan (MD generation), front three-quarter view" /></a>
+          <figcaption>The car this procedure covers: the <strong>2011–2016 Hyundai Elantra sedan with the 1.8L Nu MPI engine</strong> (MD generation). If your Elantra looks like this one, you are in the right place. Representative photo of the model — not the customer's car. Photo: EurovisionNim, via Wikimedia Commons.</figcaption>
+        </figure>
+        <h1>2013 Hyundai Elantra crank / no-start — the causes, the test order, and the terminal that was actually at fault on ours</h1>
+        <p class="intro">This page is a working diagnosis guide for the <strong>2011–2016 Hyundai Elantra with the 1.8L Nu MPI engine</strong>, built from a real crank/no-start diagnostic Redemption Mobile Service ran on a customer's 2013 Elantra in December 2026. It gives you the common causes <em>for this exact engine</em>, ranked, the test order that separates them without throwing parts at the car — and the ending that job actually had: the fault was not the famous crank sensor. It was the positive battery terminal.</p>
+        <p>The short version, before the detail: <strong>on this car, check the battery terminal clamps by hand — and ask whether the battery has been off the car — before the sensor hunt begins.</strong> A loose clamp and a lost idle learn wear the same disguise as a failed crank sensor, and they cost nothing to rule out.</p>
+      </section>
+
+      <section class="card" aria-labelledby="causes-h">
+        <h2 id="causes-h">Common causes, ranked for this car</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <ol class="steps">
+          <li><strong>Crankshaft position (CKP) sensor failure</strong> — the documented high-failure part on the Nu 1.8L; heat degrades it. Codes <strong>P0335 / P0336 / P0337 / P0320 / P0321</strong>. Classic history: stalls hot, restarts after a 15–30 minute cooldown.</li>
+          <li><strong>CKP wiring / connector damage</strong> — the harness runs low near the exhaust and oil filter; it melts, chafes and corrodes.</li>
+          <li><strong>Fuel pump circuit</strong> — the pump, and the relay <strong>integrated into the engine-room junction block</strong> (2011–2016: there is no swappable fuel-pump relay). Check the 15A F/PUMP fuse first, then power in and out at the block. Codes P0230 / P0627.</li>
+          <li><strong>Immobilizer antenna coil</strong> (95440-3X000, code P1625) — the SMARTRA ring around the ignition cylinder; the car cranks, the key light flashes, it won't start.</li>
+          <li><strong>Weak battery / grounds</strong> — a slow crank can corrupt sensor signals; a weak crank can fake a CKP signal loss.</li>
+          <li><strong>Cam-crank correlation (P0016) path, in this order:</strong> low or dirty oil → intake oil control valve (24355-2E100) → stretched chain / tensioner last. The Nu's CVVT is hydraulic and oil-sensitive.</li>
+          <li><strong>ECM main relay / engine control fuses</strong> — one failing relay feeds the CKP sensor, injectors and coils together, and mimics a dead sensor or a dead computer.</li>
+        </ol>
+      </section>
+
+      <section class="card" aria-labelledby="test-h">
+        <h2 id="test-h">The test order</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <ol class="steps" start="0">
+          <li><strong>Ask first</strong> (free, and it can close the case): Did it ever stall hot and restart after cooling down? That points at the CKP sensor, cause #1. Any recent work? How many times has it been cranked? Repeated cranking can flood it.</li>
+          <li><strong>Scan everything, clear nothing.</strong> Full scan, all modules; write down the codes and the freeze frame before touching anything. While you're there, glance at the immobilizer indicator — key on, and while cranking. A flashing key light sends you straight to step 7.</li>
+          <li><strong>Cranking RPM — the deciding test.</strong> Crank and watch live RPM. <strong>0 or erratic while the starter is clearly turning the engine</strong> → the ECM isn't seeing the crank sensor: check the CKP connector and wiring first (cause #2), then the sensor — published resistance is about <strong>800–1000 Ω</strong>. The sensor is one 10mm bolt at the front of the block by the bellhousing / oil filter area, reached from underneath after the splash shield. Listed Elantra number: <strong>39180-2B000</strong> (39180-2E000 also appears in print — <strong>verify by VIN before ordering, always</strong>). <strong>Steady RPM</strong> (roughly 150–300, tool-dependent) → the signal is alive; move on.</li>
+          <li><strong>Battery and cranking health.</strong> Cranking voltage of 9–11V is typical; below about 9V is suspect. Know the numbers apart: 9.6V is the carbon-pile <em>load-test</em> pass threshold at 70°F, not a cranking floor — modules can misbehave below 10.0–10.5V while cranking. Loaded voltage-drop test on both cables while cranking: under 0.5V per cable. Grounds: battery-to-body and the engine strap, tug test. <strong>If RPM was erratic AND voltage is low, fix the power side first and re-run step 2</strong> — a weak crank fakes a dead sensor.</li>
+          <li><strong>Power feeds.</strong> The ECM main relay and the fuses that feed the engine (ECM, ignition coil, 15A F/PUMP) — two minutes, before condemning any part.</li>
+          <li><strong>Spark.</strong> Spark tester, and test more than one cylinder — one dead coil hides behind a single-cylinder test. No spark anywhere + no RPM signal = back to step 2. No spark with good RPM = coil power feed (step 4), ECM driver, or immobilizer (step 7).</li>
+          <li><strong>Fuel.</strong> Listen for the prime, then measure pressure at the rail — key-on <em>and while cranking</em> (a dying pump can look fine standing still). Target is about <strong>50 psi</strong> (published guides cluster at 49–51 psi). A silent prime proves nothing either way — on this car the relay lives inside the junction block, so prove power in and power out at the block. Injector pulse with a noid light: no pulse + no RPM = step 2; no pulse + good RPM = ECM power/ground (step 4) or immobilizer (step 7). And if it has been cranked over and over, try clear-flood (throttle wide open while cranking) before deeper tests — washed-down cylinders read as low compression.</li>
+          <li><strong>Immobilizer deep-dive.</strong> Spare key first. Then the antenna coil (95440-3X000) and P1625. A lockout cuts spark and injector pulse while RPM reads normally — if steps 5–6 show both missing with good power feeds, you're here.</li>
+          <li><strong>Mechanical — last, on purpose.</strong> Only when the RPM signal, spark, fuel and pulse are all present: oil level and condition first (cause #6 order: oil → OCV → chain), then compression, then timing.</li>
+        </ol>
+      </section>
+
+      <section class="card" aria-labelledby="dies-h">
+        <h2 id="dies-h">If it starts, then dies</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <p>The Elantra we diagnosed did not stay a pure crank/no-start — on site it became <strong>starts, then dies</strong>. Sort that complaint by how it dies:</p>
+        <ul class="fits-list">
+          <li><span class="check" aria-hidden="true">✓</span><span><strong>Dies in 1–2 seconds, the same every time</strong> → immobilizer (step 7): watch the key light, try the spare key.</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span><strong>Runs a few seconds, sputters and fades</strong> → fuel pressure falling after the prime: put a gauge on it <em>while</em> it starts and dies.</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span><strong>Stays alive with the throttle held open, dies at idle</strong> → go to the idle-relearn branch first (below).</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span><strong>Air metering on this engine is by MAP sensor, not a MAF</strong> — there is no MAF in the intake tube to find. MAP sensor: Hyundai <strong>39300-2B000</strong>, on the intake manifold by the throttle body. MAP codes P0106/P0107/P0108; key-on/engine-off MAP should read about barometric (~100 kPa).</span></li>
+        </ul>
+        <p style="margin-top:14px;"><strong>The idle-relearn branch — the one that fit our car.</strong> History on the job: the battery had been removed before we arrived. Symptoms: starts then dies at idle; <strong>starts and stays running when the gas pedal is held down</strong> — the pedal opens the throttle plate the ECM no longer knows how to hold at idle. That pattern is a lost idle learn, not a failed part, until proven otherwise. Procedure: start it with the pedal held if needed, let it idle about 10 minutes — loads off first, then cycle the A/C on so it relearns idle under compressor load too. Test: key off, sit a minute, restart with <strong>no pedal</strong>. A clean catch-and-settle, confirmed on a second no-pedal restart, closes the branch. If it still needs pedal after a full relearn, clean the throttle plate edges carefully, then relearn again.</p>
+      </section>
+
+      <section class="card" aria-labelledby="found-h">
+        <h2 id="found-h">What it was on the Elantra we diagnosed</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <p>The actual failure was <strong>not</strong> the crank sensor this guide leads with — it was the unglamorous end of the list: a <strong>loose positive battery terminal clamp that would not tighten</strong>, plus a <strong>lost idle learn after the battery had been removed</strong>. The clamp was reseated down to the base of the post, the car started with the pedal held, relearned its idle over about 10 minutes, and then restarted clean with no pedal. The battery itself load-tested strong — strong enough that the car still starts despite the loose clamp, which is masking the connection problem, not fixing it. The permanent fix is a new positive terminal, and that is the part featured below.</p>
+        <p>That is the lesson the job teaches, and why the power-side checks sit early in the order above: check the clamp by hand, and ask whether the battery has been off the car, before the sensor hunt begins.</p>
+      </section>
+
+      <section class="pick-band" aria-labelledby="pick-h">
+        <span class="pick-badge">★ De's Personal Pick</span>
+        <h2 id="pick-h" style="margin-bottom:10px;">The fix: Hyundai 91982-C7010 positive battery terminal</h2>
+        <p>The factory terminal end on this car is Hyundai <strong>91980-3X010</strong>. When De replaces one, the terminal he specs is the genuine Hyundai <strong>91982-C7010</strong> — the later-design positive terminal end — and it is the terminal on Redemption's quote for the Elantra this page is built from. It is a genuine Hyundai part (dealer catalogs list it as &ldquo;Battery Cable Terminal End — conventional, positive terminal&rdquo;), and it is the one we would put on your car for this job.</p>
+        <figure class="pick-fig">
+          <img src="assets/hyundai-91982-c7010-terminal.jpg" alt="Hyundai 91982-C7010 genuine positive battery terminal end — stamped-steel post clamp with clamp bolt and cable stud nut" />
+          <figcaption><strong>Hyundai 91982-C7010</strong> — the genuine positive battery terminal end De specs for this job: stamped-steel post clamp (the + mark sits beside the post ring), clamp bolt at one end, cable stud and nut at the other. Photo from Redemption's own job file for this car.</figcaption>
+        </figure>
+        <p><a href="https://jesusfrees-max.github.io/redemption-parts-finder/"><strong>See this terminal in the Redemption Parts Finder →</strong></a> (pick 2013 Hyundai Elantra → Battery Terminal Ends — the 91982-C7010 rows carry the purple ★ De's Pick badge there.)</p>
+        <p>No verified listing for the genuine 91982-C7010 is pinned at Amazon, eBay or CarParts.com yet — so these buttons are honest <strong>searches</strong>, opening each store with the exact part number already entered. A search, never dressed as a listing:</p>
+        <p>
+          <a class="search-btn" href="https://www.amazon.com/s?k=Hyundai%2091982-C7010%20Battery%20Terminal%20Ends&amp;tag=redemptionm06-20" target="_blank" rel="noopener sponsored">Search Amazon for 91982-C7010 →</a>
+          <a class="search-btn" href="https://www.ebay.com/sch/i.html?_nkw=Hyundai+91982-C7010+Battery+Terminal+Ends&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339257663&amp;toolid=10001&amp;mkevt=1" target="_blank" rel="noopener sponsored">Search eBay for 91982-C7010 →</a>
+          <a class="search-btn" href="https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&amp;mid=53571&amp;murl=https%3A%2F%2Fwww.carparts.com%2Fsearch%3Fq%3DHyundai%252091982-C7010%2520Battery%2520Terminal%2520Ends" target="_blank" rel="noopener sponsored">Search CarParts.com for 91982-C7010 →</a>
+        </p>
+      </section>
+
+      <section class="card" aria-labelledby="buy-h">
+        <h2 id="buy-h">The other two ways to buy this terminal</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <p class="affiliate-disclosure"><strong>Affiliate disclosure:</strong> The buy links below are affiliate links to Amazon and eBay. If you buy through one, De and Redemption Mobile Service may earn a commission on the qualifying purchase — at no extra cost to you. The price you pay is the same either way.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Terminal</th>
+                <th scope="col">Store</th>
+                <th scope="col">Order</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Terminal"><img class="part-thumb" src="assets/hyundai-91980-3x010-terminal.jpg" alt="Hyundai 91980-3X010 genuine positive battery terminal end" /><span class="part-num">Hyundai 91980-3X010</span><br />The genuine factory terminal end — the exact part this car was built with. Photo from Redemption's own job file for this car.</td>
+                <td data-label="Store">eBay</td>
+                <td data-label="Order"><a class="buy-btn" href="https://www.ebay.com/itm/166032767544?mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339257663&amp;toolid=10001&amp;mkevt=1">See today's price on eBay →</a></td>
+              </tr>
+              <tr>
+                <td data-label="Terminal"><span class="part-num">Dorman 926-840</span><br />The aftermarket route: copper, positive, pressure-contact. Dorman crosses it to 919803X010 — the same number as 91980-3X010 — and catalogs it for the 2011–2013 Elantra.</td>
+                <td data-label="Store">Amazon</td>
+                <td data-label="Order"><a class="buy-btn" href="https://www.amazon.com/dp/B0GCBFDPM1?tag=redemptionm06-20">See today's price on Amazon →</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Every buy button above lands on a verified listing for that exact part — never a search page. Prices move, so no price is printed here: the buttons show each store's current price. Listings verified December 21, 2026.</p>
+      </section>
+
+      <section class="card" aria-labelledby="swap-h">
+        <h2 id="swap-h">Replacing the positive terminal — and seating the clamp right</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <ol class="steps">
+          <li><strong>Safety first:</strong> engine off, key out. Disconnect the <strong>negative</strong> cable first and reconnect it last.</li>
+          <li><strong>Seat it before you condemn it.</strong> Battery posts are tapered — wider at the bottom. A clamp riding high feels loose no matter how hard the bolt is cranked. Back the clamp bolt off a couple of turns (don't remove it), push the clamp all the way <strong>down to the base of the post</strong>, hold it low, and tighten snug — short wrench, firm hand-tight; the band is thin and the bolt head rounds or the band cracks if you lean on it.</li>
+          <li><strong>Tug test:</strong> the clamp must not rotate by hand. Still loose fully tight and seated low = a stretched clamp or a worn post. A battery post shim cap over the post is the field fix; <strong>a new terminal is the permanent fix</strong>.</li>
+          <li><strong>While you're there:</strong> snug-check the cable-to-clamp nut and the nuts on the 150A fusible link below the clamp — any of them loose gives the same intermittent-power symptoms.</li>
+          <li><strong>Dielectric grease, every time:</strong> coat the post and the inside of the new clamp with dielectric grease as the connection is assembled. It keeps corrosion out of the joint — and corrosion at this joint is what starts the whole crank/no-start hunt. That is Redemption's standing workmanship standard on every electrical connection we assemble.</li>
+          <li><strong>If the battery was off the car,</strong> expect the idle relearn: idle about 10 minutes (loads off, then A/C on), then confirm two clean restarts with no pedal before calling it done.</li>
+        </ol>
+      </section>
+
+      <section class="card" aria-labelledby="dont-h">
+        <h2 id="dont-h">What NOT to do</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <ul class="fits-list">
+          <li><span class="check" aria-hidden="true">✓</span><span>Don't clear codes before recording them and the freeze frame.</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span>Don't redo parts already replaced with no change (on our job: the plugs).</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span>Don't order a crank sensor by a number from memory — VIN-verify it.</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span>Don't condemn the fuel pump on a silent prime, and don't look for a fuel-pump relay to swap — there isn't one on this car.</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span>Don't condemn the timing chain before oil level and the oil control valve.</span></li>
+        </ul>
+      </section>
+
+      <section class="card" aria-labelledby="parts-h">
+        <h2 id="parts-h">Parts at each diagnosis branch</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <p>Crankshaft position sensor (<strong>39180-2B000</strong>, VIN-verify) · CKP connector/pigtail · immobilizer antenna coil (<strong>95440-3X000</strong>) · intake oil control valve (<strong>24355-2E100</strong>) · MAP sensor (<strong>39300-2B000</strong>) · fuel pump assembly · engine-room junction block · ECM main relay · 12V battery · ignition coils · camshaft position sensor · timing chain kit · battery post shim caps · and the positive battery terminal featured above (<strong>91982-C7010</strong> / 91980-3X010 / Dorman 926-840).</p>
+        <p class="finder-line" style="padding:0;">Every one of them lives in the Finder for this car:<br /><a href="https://jesusfrees-max.github.io/redemption-parts-finder/">Search the full Redemption Parts Finder →</a></p>
+      </section>
+
+      <section class="install">
+        <p><span class="lead">Rather have a mechanic run the diagnosis?</span> Redemption Mobile Service — we come to you in Clackamas, Beaverton, Gresham, Vancouver and about 30 miles around. Call or text <a href="tel:+13607728205">360-772-8205</a>, or book on our main site: <a href="https://jesusfrees-max.github.io/?home=1">Redemption Mobile Service — mobile mechanic, we come to you</a></p>
+      </section>
+    </main>
+
+    <div id="rms-engage"></div>
+    <script src="assets/firebase-config.js"></script>
+    <script src="assets/engage.js" defer></script>
+    <footer>
+      <div class="faith-band">
+        <a href="https://jesusfrees-max.github.io/?home=1" aria-label="Redemption Mobile Service LLC — home"><img class="fb-crest" src="assets/crest.jpg" alt="Redemption Mobile Service crest" /></a>
+        <div class="fb-mid">
+          <p class="fb-name">Jesus Christ</p>
+          <p class="fb-verse">&ldquo;Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.&rdquo; — Acts 4:12 (KJV)</p>
+          <a class="fb-back" href="https://jesusfrees-max.github.io/?home=1">&#8592; Back to Home</a>
+        </div>
+        <a href="https://jesusfrees-max.github.io/?home=1" aria-label="Redemption Mobile Service LLC — home"><img class="fb-acts" src="assets/acts-4-12-artwork.jpg" alt="Acts 4:12 artwork" /></a>
+      </div>
+      <p class="disclosure">Disclosure: Some links in our posts are affiliate links. If you buy through one, Redemption Mobile Service may earn a small commission — at no extra cost to you. It helps keep Redemption Mobile Service on the road. Thank you for the support! 🙏</p>
+    </footer>
+  </body>
+</html>
