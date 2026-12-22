@@ -640,7 +640,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 4</b>; this is a four-cylinder engine, and a single plug is never the job) — the same hold the live 2026 GLB layer carries for this partId. The earlier-year pairing is named here only as do-not-carry context: <b>NGK SILZKFR8F7S (stock 97566), factory gap 0.7 mm preset — do not re-gap</b> — is the plug NGK\'s catalogue assigns to the M260.920 applications and the plug verified in this catalog for the GLB 250 at 2020-2024. It is not asserted for 2025. <b>Holds and traps carried from the live layer:</b> the Mercedes OE plug number is held there too (the only GLB-by-name source for A0001590500 is a secondary marketplace listing, so no Mercedes-box number is printed); NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24385,24437,24547]);
-RPF_REGISTER("g|1975", [
+RPF_REGISTER("g|1973", [
 {
 partId: 'rear-main-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Main Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -882,7 +882,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rear main seal IS fitted on every engine in this range; no seal number was verified in this build - a rear main leak is proven by dye / trace evidence at the bellhousing after pan and cover leaks are ruled out, because this is a transmission-out job and is never guessed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25913,26088,26356,26608,26722,26939,27156,27373,27590,27804,28016,28271,28434,28637,28836,29040,29234,29569,29758,29986,30205,30438,30619,30819]);
-RPF_REGISTER("g|2041", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'wiper-linkage', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wiper Linkage — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1134,7 +1134,7 @@ rows: [
 companion: '<b>Held honestly:</b> a wiper linkage (transmission) IS fitted on every form in this range; no linkage number was verified in this build, so none is printed - a linkage is condemned on proven seized-pivot or worn-joint evidence with the motor proven free, and pivots are freed and lubricated before a linkage is condemned on stiffness alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26027,26230,26464,26689,26881,27098,27320,27530,27766,27965,28171,28374,28590,28788,28991,29173,29365,29526,29724,29932,30147,30368,30567,30764,30950]);
-RPF_REGISTER("g|2093", [
+RPF_REGISTER("g|2091", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',

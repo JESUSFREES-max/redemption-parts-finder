@@ -628,7 +628,7 @@ rows: [
 companion: 'audiusa.com 2026 Audi Q3 inventory vehicle pages (Audi USA, read first-hand this run): the one 2026 engine is <b>Turbocharged</b> (I-4 DOHC / 16V / Direct Injection / Turbocharged) — the turbo exists on every 2026 US car. <b>HELD on the number:</b> no Audi primary source read this run pins a turbocharger unit number to the 2026 car, so none is printed and no prior-generation unit is carried forward. Confirm by VIN, and plan the oil/coolant feed seals the job disturbs once the number is confirmed. Grey rows are placeholders only.'
 }
 ], [22813,22877]);
-RPF_REGISTER("g|1938", [
+RPF_REGISTER("g|1936", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -790,7 +790,7 @@ rows: [
 companion: '<b>Held honestly:</b> front brake rotors ARE fitted on every form in this range (rotor size follows the brake package); no rotor number was verified in this build, so none is printed - a rotor is condemned on proven thickness, runout or scoring evidence measured at the rotor, never on a pulsation complaint alone. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25847,26112,26321,26763,27048,27265,27474,27908,28078,28804,29288,29601,29826,30027,30247,30652]);
-RPF_REGISTER("g|2047", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'wheel-rim', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wheel / Rim — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1030,5 +1030,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheels / rims ARE fitted in this range (diameter, width and offset follow the trim / package fitted); no number was verified in this build, so none is printed - the wheel fitted to the actual truck is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Wheel / Rim - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels ARE fitted on every form in this range (diameter, width and form follow the trim and package; left/right are the same, finishes differ); no wheel number was verified in this build, so none is printed - the package on the actual truck is the referee, and a wheel is condemned on proven bend, crack or bead-seat evidence, with runout measured before blame. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26034,26252,26473,26665,26903,27120,27333,27543,27756,27982,28194,28397,28602,28799,29003,29201,29389,29509,29743,29951,30170,30391,30586,30784]);
+], [26034,26252,26473,26665,26903,27120,27333,27543,27756,27982,28194,28397,28602,28799,29003,29201,29389,29509,29743,29951,30170,30391,30586,30784,30970]);

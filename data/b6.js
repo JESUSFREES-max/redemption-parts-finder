@@ -870,7 +870,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 cabin filter number, so none is headlined — the same hold the live 2026 GLB layer carries for this partId. The earlier-year number is named here only as do-not-carry context: <b>A2478300800</b> (later Mercedes numbers A2478301702 and A2478307203 are supersessions of the same filter) is the activated-charcoal element verified in this catalog for the GLB (247) at 2020-2024, with MANN CUK 28 013 / FP 28 013 and Hengst E5965LC recorded there as maker crosses. It is not asserted for 2025 until a 2025 Mercedes source is read. The element sits below the glove compartment. <b>Fence:</b> this filter family is shared across the MFA2 platform in the live layer (A-Class / GLA / EQB entries record the same OE family) — that sharing is live-layer context, not a 2025 verification, and no sibling model\'s entry is a substitute for confirming this car by VIN. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [24416,24546]);
-RPF_REGISTER("g|1957", [
+RPF_REGISTER("g|1955", [
 {
 partId: 'sway-bar-bushing', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Sway Bar Bushing — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1122,7 +1122,7 @@ rows: [
 companion: '<b>Held honestly:</b> sway bar bushings ARE fitted front and rear in this range (bar diameter follows the suspension package, so bushing size follows the bar); no bushing size or number was verified in this build, so none is printed - the bar diameter on the actual truck is measured before ordering, never guessed from the trim name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25881,26134,26393,26587,26778,27022,27239,27448,27655,27868,28096,28298,28498,28690,28892,29089,29300,29451,29616,29841,30042,30262,30483,30667,30867]);
-RPF_REGISTER("g|2098", [
+RPF_REGISTER("g|2096", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Fluid - 2016 Honda CR-V 2.4L K24W9 (HELD)',

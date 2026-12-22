@@ -404,7 +404,7 @@ rows: [
 companion: 'EPA FuelEconomy.gov 2026 BMW X1 listings (fueleconomy.gov, read first-hand this run): <b>every 2026 X1 runs Premium Gasoline</b> — xDrive28i <b>28 MPG combined (25 city / 34 hwy), 400-mile total range</b>; M35i <b>27 MPG combined (24 city / 32 hwy), 386-mile total range</b>. No tank capacity or octane number is printed in the EPA pages read this run, so neither is headlined here — do not borrow the F48 tank figure or another BMW model\'s octane line. <b>Trap:</b> the X2 and X3 EPA figures are different cars and never transfer. Grey rows.'
 }
 ], [23018,23175]);
-RPF_REGISTER("g|2079", [
+RPF_REGISTER("g|2077", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Catalytic Converter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -646,7 +646,7 @@ rows: [
 companion: '<b>Held honestly:</b> catalytic converters ARE fitted on every form in this range (gasoline forms carry close-coupled and underfloor converters; the diesel carries its oxidation catalyst / DPF assembly - different parts under one tree name); no converter number was verified in this build, so none is printed - a converter is condemned on proven efficiency / restriction evidence after misfire and fuel causes are fixed first, because a converter killed by a misfire dies the same way twice. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28955,29142,29331,29473,29674,29871,30077,30298,30517,30702,30894]);
-RPF_REGISTER("g|2115", [
+RPF_REGISTER("g|2114", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rack & Pinion Steering Gear - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -858,7 +858,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric rack-and-pinion steering gear IS fitted on every form in this range; no rack number was verified in this build, so none is printed - a rack is condemned on proven play, assist or scan evidence after tie rods and column causes are ruled out, and a rack replacement is followed by the GM-required programming / calibration and an alignment. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698,28900,29096,29306,29457,29849,30050,30270,30491,30675,30875]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2116", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuses & Relays - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

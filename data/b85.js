@@ -977,7 +977,7 @@ rows: [
 companion: 'BMW Canada (bmw.ca) BMW X7 (G07) technical data page, read first-hand this run: <b>gasoline 48 Volt mild-hybrid, 375 hp, 398 lb-ft, 8-speed automatic, all-wheel drive, 6 cylinders, 2,998 cm3 displacement, tank capacity 83 L</b>; length 5,172 mm, wheelbase 3,105 mm. bmwusa.com All BMW Models page, read first-hand this run lists the <b>2026 X7 xDrive40i, 3.0-liter BMW TwinPower Turbo inline 6-cylinder, xDrive, starting MSRP $87,500</b> — the 2026 car and this powertrain are confirmed by BMW itself. Same output tune as the 2025 LCI car in this catalog, but these figures were read on BMW pages this run, not carried. Grey rows, reference entry.'
 }
 ], [15465,15687,16562,22878]);
-RPF_REGISTER("g|1953", [
+RPF_REGISTER("g|1951", [
 {
 partId: 'shock-absorber', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Shock Absorber — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1189,7 +1189,7 @@ rows: [
 companion: '<b>Held honestly:</b> shock absorbers ARE fitted on every form in this range (front strut-form and rear shock forms differ, and premium trims carry adaptive / magnetic dampers that are NOT interchangeable with standard shocks); no shock number was verified in this build, so none is printed - the suspension package on the actual truck is the referee, and a shock is condemned on proven leak or damping-loss evidence, renewed in axle pairs. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25877,26127,26388,26583,26771,27015,27232,27441,27648,27861,28089,28291,28491,28683,28886,29082,29296,30255,30476,30660,30860]);
-RPF_REGISTER("g|2056", [
+RPF_REGISTER("g|2054", [
 {
 partId: 'pcv-hose', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Hose — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1431,7 +1431,7 @@ rows: [
 companion: '<b>Held honestly:</b> PCV / crankcase-ventilation hoses ARE fitted on every engine in this range (routing and form follow the engine); no hose number was verified in this build, so none is printed - a hose is condemned on proven collapse, cracking or oil-soak evidence, and a collapsed hose is a symptom to trace back to the ventilation valve, not just a hose to swap. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26081,26350,26550,26715,26932,27149,27366,27583,27797,28011,28220,28427,28630,28831,29033,29227,29408,29562,29769,29979,30198,30431,30612,30812]);
-RPF_REGISTER("g|2118", [
+RPF_REGISTER("g|2117", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -658,7 +658,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a heater-core number, and cabin heat on this EV involves separate coolant circuits including 3rd-row heating (live coolant entry context) — <b>do not sell a gas-car heater core for this car</b>. What the car carries is service data by VIN, HELD here. Grey rows.'
 }
 ], [22070,22342]);
-RPF_REGISTER("g|1928", [
+RPF_REGISTER("g|1926", [
 {
 partId: 'cooling-fan', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Engine Cooling Fan — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Fan and Clutch Follow Engine)',
@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cooling fan or fan clutch part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed; hold by VIN and engine (gas vs Duramax fitments are not assumed to share a fan or clutch). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records, from both 2026 books, that the truck has a <b>clutched engine cooling fan</b> whose clutch engages under heavy loading, towing or high outside temperatures — carried as corroboration of fan type only, never as a 2025 source or number, and not a basis for an electric-fan conversion. Grey rows are placeholders only.'
 }
 ], [25753,25772]);
-RPF_REGISTER("g|1940", [
+RPF_REGISTER("g|1938", [
 {
 partId: 'serpentine-belt', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Serpentine Belt — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -852,7 +852,7 @@ rows: [
 companion: '<b>Held honestly:</b> a serpentine drive belt IS fitted on every engine in this range (eTorque forms drive the belt starter-generator from it - belt form follows the engine); no belt number or length was verified in this build, so none is printed - condemned on proven cracking / glazing / noise evidence, and the tensioner is checked with it. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25854,26212,26861,27078,27300,27510,27731,27941,28151,28750,28965,29353,29706,29912,30127,30348,30745]);
-RPF_REGISTER("g|1945", [
+RPF_REGISTER("g|1943", [
 {
 partId: 'coolant-temperature-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Temperature Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1104,7 +1104,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant temperature sensing IS fitted on every engine in this range (sensor form and count follow the engine); no sensor number was verified in this build - a sensor is condemned on proven resistance / scan-plausibility evidence against actual coolant temperature, never on a gauge complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25863,26048,26342,26490,26702,26919,27136,27353,27570,27783,27998,28208,28414,28617,28817,29020,29214,29400,29549,29765,29966,30186,30419,30599,30799]);
-RPF_REGISTER("g|2083", [
+RPF_REGISTER("g|2081", [
 {
 partId: 'exhaust-manifold', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Exhaust Manifold — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

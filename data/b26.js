@@ -1219,8 +1219,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a tire repair kit is an accessory option for this truck (the range carries a spare as standard, so a repair kit is a supplement, not a substitute); no Mopar number was verified in this build, so none is printed. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Tire Repair Kit - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: roadside tire repair on this truck is by the fitted spare (see the spare-tire entry) - a plug / sealant kit is an owner-carried extra, not factory fitted equipment with a GM number. No kit product was verified in this build, so none is printed; a plug repair is a get-home measure only, and the tire is inspected inside at the first shop visit. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29006,29203,29392,29514,29746,30175,30396,30588,30788]);
+], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29006,29203,29392,29514,29746,30175,30396,30588,30788,30974]);
 RPF_REGISTER("g|1533", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
@@ -1309,7 +1319,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
 ], [22909,23174]);
-RPF_REGISTER("g|1998", [
+RPF_REGISTER("g|1996", [
 {
 partId: 'battery-terminal-ends', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Battery Terminal Ends — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1539,9 +1549,19 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery terminal ends ARE fitted in this range (eTorque forms carry additional 48V cabling - the form fitted is the referee); no number was verified in this build, so none is printed - condemned on proven corrosion / looseness evidence that cleaning and tightening cannot cure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-terminal-ends', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Battery Terminal Ends - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cable terminal ends ARE fitted on every form in this range (the 12V battery cables terminate at the battery posts; end form follows the cable and battery fitted); no terminal number was verified in this build, so none is printed - a terminal is condemned on proven voltage-drop evidence under load after cleaning and torque are proven, never on surface corrosion alone, and a cable with corrosion wicked under the insulation is renewed as a cable, not an end. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25962,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28998,29180,29371,29495,29730,29938,30155,30376,30573,30770]);
-RPF_REGISTER("g|2036", [
+], [25962,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28998,29180,29371,29495,29730,29938,30155,30376,30573,30770,30957]);
+RPF_REGISTER("g|2034", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Chassis Lubrication (Spec) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1763,7 +1783,7 @@ rows: [
 companion: '<b>Held honestly:</b> chassis lubrication specification for this range is largely sealed-for-life joints with service points following the form fitted; no figure was verified in this build, so none is printed as settled - the owner manual is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28949,29157,29347,29487,29702,29908,30121,30342,30547,30739]);
-RPF_REGISTER("g|2099", [
+RPF_REGISTER("g|2097", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1915,7 +1935,7 @@ rows: [
 companion: '<b>Held honestly:</b> liftgate support struts ARE fitted (powered-liftgate forms use a different spindle drive arrangement - the tailgate form on the actual car is the referee); no strut number was verified in this build - struts are renewed in pairs on proven holding evidence, and a liftgate is never propped as a repair. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26451,26655,26860,27014,27231,27679,27970,28150,28533,28749,29195,29352,29490,29911,30126]);
-RPF_REGISTER("g|2109", [
+RPF_REGISTER("g|2108", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

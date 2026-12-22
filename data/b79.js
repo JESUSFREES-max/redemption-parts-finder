@@ -377,259 +377,7 @@ rows: [
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no oil filter part number</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. The Toyota cartridge/spin-on numbers carried in this catalog for the sibling NX 350h and RX 350h hybrids are <b>not extended to the UX 300h</b> here, however likely they look — the M20A-FXS installation has not been verified against a primary catalog. Confirm by VIN before ordering. Grey rows.'
 }
 ], [21733,23738]);
-RPF_REGISTER("g|1923", [
-{
-partId: 'blower-motor', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
-title: 'Blower Motor — 2010–2015 Toyota Prius (Number HELD)',
-oemBrand: 'Toyota', oemPart: 'Blower motor — number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Blower motor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Blower motor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>HELD honestly:</b> the HVAC blower motor exists (passenger-side HVAC case), but no Toyota-tier number was read first-hand this run, so none is printed. A noisy or intermittent blower is checked for leaf debris in the intake and voltage at the motor before replacement. Grey rows.'
-},
-{
-partId: 'blower-motor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Blower Motor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Blower Motor — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Blower Motor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Blower Motor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no blower motor number was verified in a primary Ford source read this run; the Owner Guide verifies only that the fan speed control sets the volume of air circulated, for both the heater-only and A/C climate systems. Retailer cross-references for the 1999-2007 Super Duty blower are in the research file and are NOT printed as verified — and the F-150 / light-duty blower family is a different part, so do not order by that cross. Confirm by VIN in the Ford catalog. Grey rows are placeholders only.'
-},
-{
-partId: 'blower-motor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Blower Motor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Blower Motor — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Blower Motor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Blower Motor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an HVAC blower motor IS fitted under the dash, moving air for heat and A/C. The sources read in this build print no part number for it, so none is printed. A dead blower is checked at the fuses and the blower resistor/control module before the motor is condemned. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Blower Motor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted - it drives cabin airflow for the heating and air conditioning fitted to every 2016 CR-V trim (Honda Newsroom 2016 CR-V Specifications & Features: air conditioning on every trim, Rear-Seat Heater Ducts on every trim). Blower motor numbers circulating in secondary/aftermarket sources for the 2012-2016 cars were not read on a Honda dealer catalog page tying them to the US 2016 CR-V 2.4L in this build - the AutoNation Parts blower pages surfaced in this build were for other Honda models (e.g. HR-V) - and no Honda source read in this build names a blower motor number for this car, so no number is printed. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Blower Motor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted (dual-zone automatic climate control); its number and whether the blower control module is integral were not verified in this build, so none is printed - a blower-speed complaint is diagnosed between motor, resistor/control module and power supply before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Blower Motor - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a blower fault is proven by power/ground and resistor/control checks at the motor before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1437: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Blower Motor - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a blower fault is proven by power/ground and resistor/control checks at the motor before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Blower Motor - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a motor fault is proven by power/ground and speed-signal testing and by ruling out the resistor/control module first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Blower Motor - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a motor fault is proven by power/ground and speed-signal testing and by ruling out the resistor/control module first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Blower Motor - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a blower fault is proven by power, ground and resistor/control-module testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Blower Motor - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a blower fault is proven to be the motor and not the resistor/control or a blocked intake first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Blower Motor - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a motor fault is proven by power, ground and resistor/control testing before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Blower Motor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a motor fault is proven by power, ground and resistor/control testing before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Blower Motor - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a motor is condemned only after power, ground, resistor/control and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Blower Motor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build (front, and rear where fitted) - a blower fault is proven by power, ground and resistor/module testing before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Blower Motor - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a blower fault is proven by power, ground and control-signal testing before a motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Blower Motor — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted; its number was not verified in this build - a motor fault is proven by power, ground and speed-control testing after a blocked cabin filter is ruled out first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Blower Motor - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cabin blower motor IS fitted; its number was not verified in this build - a motor is condemned on proven power/ground and resistor/control testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Blower Motor - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted in the HVAC case; its number was not verified in this build - a motor is condemned on proven power, ground and control-signal testing, with the resistor/regulator proven before the motor is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Blower Motor - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted in the HVAC case; its number was not verified in this build - a motor is condemned on proven power, ground and resistor/control testing, never on a dead-fan complaint alone, because the control side imitates a dead motor. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Blower Motor - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cabin blower motor IS fitted under the dash (its resistor/control module differs by climate-system form - manual and automatic climate cars differ); its number was not verified in this build - a blower is condemned on proven command-versus-speed testing after its fuse, control module and cabin filter are proven, and a clogged cabin filter imitates a weak blower. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Blower Motor - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted in the HVAC case; its number was not verified in this build - a blower is condemned on proven command-versus-operation testing after its fuse, resistor / controller and cabin filter are proven, by speed complaint. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Blower Motor - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted on every form in this range (speed control is electronic on these trucks - there is no old-style resistor pack assumption); no blower number was verified in this build - a blower is condemned on proven power, ground and control-signal testing, and a noisy blower is checked for cabin-filter debris in the housing before it is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Blower Motor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted on every form in this range; no motor number was verified in this build, so none is printed - a motor is condemned on proven power, ground and resistor / module evidence at every speed before the motor is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'blower-motor', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Blower Motor - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Blower Motor - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a blower motor IS fitted on every form in this range; no number was verified in this build, so none is printed - condemned on proven motor evidence with resistor / control and power / ground causes ruled out first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25448,25894,26245,26479,26556,26896,27113,27286,27551,27717,27929,28187,28390,28547,28771,28976,29188,29378,29503,29738,29946,30163,30384,30581,30778]);
-RPF_REGISTER("g|2029", [
+RPF_REGISTER("g|2027", [
 {
 partId: 'fuel-pump-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fuel Pump Flange Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -871,7 +619,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: the fuel pump module flange seal for this truck rides with the fuel-pump entry - order from that entry. This general view exists so the seal is findable under either tree name; a disturbed module always gets a new flange seal. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26010,26168,26414,26602,26812,27044,27261,27470,27693,27904,28129,28330,28520,28766,28922,29141,29330,29673,29870,30076,30297,30516,30701,30893]);
-RPF_REGISTER("g|2121", [
+RPF_REGISTER("g|2120", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -993,7 +741,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: rear axle fluid for this truck rides with the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26639,26835,26989,27639,27852,28482,28934,29422,30320,30399,30723,30916]);
-RPF_REGISTER("g|2148", [
+RPF_REGISTER("g|2147", [
 {
 partId: 'intercooler-coolant', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Coolant - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -1035,7 +783,7 @@ rows: [
 companion: '<b>Held honestly:</b> intercooler coolant applies only to forms with a liquid charge-air cooling circuit in this range; no specification was verified in this build, so none is printed - the circuit on the actual truck is the referee. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28451,28853,30455,30835]);
-RPF_REGISTER("g|2174", [
+RPF_REGISTER("g|2173", [
 {
 partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Coolant Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',

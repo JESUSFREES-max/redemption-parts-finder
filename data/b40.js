@@ -836,7 +836,7 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read this run prints a 2023 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2022, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24634,24654]);
-RPF_REGISTER("g|1962", [
+RPF_REGISTER("g|1960", [
 {
 partId: 'brake-booster', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Brake Booster — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1088,7 +1088,7 @@ rows: [
 companion: '<b>Held honestly:</b> brake boost on this range is provided by an integrated electric boost / master-cylinder unit on most forms rather than a standalone vacuum booster (the form follows the build); no booster number was verified in this build, so none is printed - the equipment on the actual truck is the referee, and a boost fault is proven by pedal-effort and scan evidence before the unit is condemned. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25886,26117,26387,26507,26768,27053,27270,27479,27701,27913,28083,28288,28557,28680,28883,29079,29293,29446,29606,29831,30032,30252,30474,30657,30858]);
-RPF_REGISTER("g|2011", [
+RPF_REGISTER("g|2009", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Oil Return Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1170,7 +1170,7 @@ rows: [
 companion: '<b>Held honestly:</b> a turbo oil return (drain) gasket applies to the turbocharged engines in this range (2.7L Turbo and 3.0L Duramax); no gasket number was verified in this build, so none is printed - a return leak is proven by trace evidence, and a restricted return line is ruled out before a turbo is condemned for oil passing its seals. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25991,28444,28846,29785,30215,30448,30629,30829]);
-RPF_REGISTER("g|2026", [
+RPF_REGISTER("g|2024", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'High-Pressure Fuel Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1332,7 +1332,7 @@ rows: [
 companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on the direct-injected gasoline engines and the Duramax diesel in this range; no pump number was verified in this build, so none is printed - a pump is condemned on proven commanded-vs-actual rail-pressure evidence after the low-pressure supply is proven, and its follower / lifter is inspected at the same job. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26007,26410,27257,27466,27689,27900,28516,28918,29326,29669,29778,30072,30293,30507,30697,30889]);
-RPF_REGISTER("g|2071", [
+RPF_REGISTER("g|2069", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Starter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1354,7 +1354,7 @@ rows: [
 companion: '<b>Held honestly:</b> a starter motor IS fitted on gas models (Hybrid models are started by the hybrid motor-generator through the transaxle - there is no conventional starter to buy on a Hybrid); its number was not verified in this build - a starter is condemned on proven power/ground and draw testing. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26144,29626]);
-RPF_REGISTER("g|2078", [
+RPF_REGISTER("g|2076", [
 {
 partId: 'injector-seal-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector Seal Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

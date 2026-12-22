@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
 ], [22371,22413]);
-RPF_REGISTER("g|1954", [
+RPF_REGISTER("g|1952", [
 {
 partId: 'ball-joint', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Ball Joint — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -875,7 +875,7 @@ rows: [
 companion: '<b>Held honestly:</b> ball joints ARE fitted on every form in this range (upper and lower front; on several forms a joint is serviced only with its control arm); no joint number was verified in this build, so none is printed - the service form on the actual truck is the referee, and a joint is condemned on proven play measured with the suspension loaded the way GM specifies, never on a visual guess. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25878,26130,26390,26584,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28889,29085,29299,29449,29612,29837,30038,30258,30479,30663,30863]);
-RPF_REGISTER("g|1982", [
+RPF_REGISTER("g|1980", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Ignition Switch — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1127,7 +1127,7 @@ rows: [
 companion: '<b>Held honestly:</b> starting on this range is by push-button on most forms (key-cylinder forms exist on base trims), with the switch / button feeding the body and engine modules rather than switching starter current directly; no switch number was verified in this build, so none is printed - the trim form on the actual truck is the referee, and a switch fault is proven by scan and circuit evidence before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28904,29100,29310,29459,29628,29853,30054,30274,30493,30679,30877]);
-RPF_REGISTER("g|2081", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Upstream (Air/Fuel) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

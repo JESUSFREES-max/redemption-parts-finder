@@ -704,7 +704,7 @@ rows: [
 companion: 'Deferral <b>verified for 2026</b>: the 2026 manual\'s Capacities (p.296) state, for the air conditioning refrigerant type and charge amount, <b>see the refrigerant label under the hood — see your dealer</b>. Neither figure is claimed from siblings or aggregators. This is weighed, licensed recover-and-charge work; seals, oil and the desiccant (own entry, seven-year service) are separate lines. Grey rows are placeholders only.'
 }
 ], [20554,20639]);
-RPF_REGISTER("g|1925", [
+RPF_REGISTER("g|1923", [
 {
 partId: 'ac-refrigerant', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Toyota bZ4X (Electric — Type and Charge HELD, Hood Label Governs)',
@@ -736,7 +736,7 @@ rows: [
 companion: '<b>Held honestly:</b> no refrigerant type or charge weight naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed, and no R-1234yf/R-134a name or gram figure is borrowed from secondary guides or another model year. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records that the 2026 manual\'s Capacities table defers refrigerant type and charge to <b>the refrigerant label under the hood</b> — carried as corroboration of the label-governs rule only, never as a 2025 source. Read the label on YOUR truck before any A/C service; do not top up from a generic chart. Grey rows are placeholders only.'
 }
 ], [25700,25740,25760]);
-RPF_REGISTER("g|1968", [
+RPF_REGISTER("g|1966", [
 {
 partId: 'complete-transmission', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Complete Transmission — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -968,7 +968,7 @@ rows: [
 companion: '<b>Held honestly:</b> complete 8-speed automatic assemblies apply in this range (unit follows the engine - 8HP forms differ); no assembly number was verified in this build, so none is printed - confirm by VIN before ordering. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713,28928,29116,29252,29416,29644,29884,30092,30313,30529,30717]);
-RPF_REGISTER("g|2024", [
+RPF_REGISTER("g|2022", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose Connector & Clip — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1160,7 +1160,7 @@ rows: [
 companion: '<b>Held honestly:</b> heater hose connectors and clips ARE fitted in this range (quick-connect forms are a known age-failure point on GM trucks); no connector number was verified in this build, so none is printed - a connector is condemned on proven brittleness / leak evidence, and both ends are inspected whenever a hose is disturbed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28470,28673,28871,29074,29285,29441,29697,30023,30243,30511]);
-RPF_REGISTER("g|2080", [
+RPF_REGISTER("g|2078", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1352,7 +1352,7 @@ rows: [
 companion: '<b>Held honestly:</b> oxygen sensors ARE fitted on the gasoline forms in this range (upstream air/fuel and downstream forms differ and are NOT interchangeable); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven response evidence after exhaust leaks and wiring are ruled out, never on an efficiency code alone, which condemns the converter, not the sensor. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26170,26630,26814,27069,27274,27705,27917,28131,28332,28535,28730,28956,29143,29332,29474,30299,30518,30703,30895]);
-RPF_REGISTER("g|2153", [
+RPF_REGISTER("g|2152", [
 {
 partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Radiator Hoses (general view) - 2018-2024 Toyota Camry (HELD)',

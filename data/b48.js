@@ -380,7 +380,7 @@ rows: [
 companion: 'HELD honestly for 2026 — blade lengths and part numbers are held, exactly as the live prior-year layer holds them. Carried context, labelled: the live 2022–2025 BMW i4 entry records the replacement procedure the i4 Owner\'s Manual verifies: bring the wipers into the <b>fold-out position</b>, fold out and hold the arm firmly, <b>squeeze the retaining spring and fold up the wiper blade</b>, remove it forward from the detent, and insert the new blade in reverse order until it locks in place — never fold in or switch on a wiper with no blade installed, and make sure folded-out wipers are back on the windshield before opening the hood. No BMW source behind the live layer publishes the blade lengths, and no 2026 primary source read this run does either, so wiper-size aggregator figures are NOT printed here as fact — measure the blades coming off the car before ordering. Grey rows are placeholders only.'
 }
 ], [23633,23968]);
-RPF_REGISTER("g|1943", [
+RPF_REGISTER("g|1941", [
 {
 partId: 'engine-mount', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Engine Mount — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -622,7 +622,7 @@ rows: [
 companion: '<b>Held honestly:</b> engine mounts ARE fitted on every form in this range (mount form follows the engine and cab form); no mount number was verified in this build - a mount is condemned on proven sag, separation or fluid-leak evidence (the V8 mounts on these trucks are hydraulic) plus a lift-and-settle test, never on vibration alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25859,26043,26304,26486,26697,26914,27131,27348,27565,27779,27993,28409,28612,28812,29015,29209,29396,29544,29752,29961,30181,30414,30594,30794]);
-RPF_REGISTER("g|2050", [
+RPF_REGISTER("g|2048", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

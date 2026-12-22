@@ -710,7 +710,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 cabin filter number. The existing catalog verifies <b>1EA819669</b> for <b>2021-2024</b> cars (with a separate 2025 entry) — neither scope is stretched to 2026 here, and the standing traps from those entries still apply: Chinese-market ID.4 X / Crozz filter numbers are not the US-car filter, and two-filter kits pair the element with a pre-filter. There is NO engine air filter on this car. Grey rows.'
 }
 ], [22530,22570]);
-RPF_REGISTER("g|1937", [
+RPF_REGISTER("g|1935", [
 {
 partId: 'starter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Starter Motor — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -732,7 +732,7 @@ rows: [
 companion: '<b>Held honestly:</b> no starter motor part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer records that its manual lists only the starter switch among inspection checks, and that the Duramax supplement adds a <b>wait-to-start / glow-plug system the gas L8T does not have, so cranking parts are not interchangeable between L8T and L5P</b>; the live 2025 layer\'s engine-specs entry identifies the gas engine as the <b>6.6L V8 (L8T), VIN code 7</b>, and holds the diesel details to the Duramax supplement. Both carried as context only, never as a 2025 starter source. Confirm by VIN and engine before ordering; test the battery, cables and grounds before condemning the starter. Grey rows are placeholders only.'
 }
 ], [25796,25812]);
-RPF_REGISTER("g|2015", [
+RPF_REGISTER("g|2013", [
 {
 partId: 'radiator-core-support', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Core Support — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -974,7 +974,7 @@ rows: [
 companion: '<b>Held honestly:</b> a radiator core support IS fitted on every form in this range; no support number was verified in this build, so none is printed - the support is replaced on proven collision / corrosion damage, and panel alignment is checked against the undamaged side before ordering. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25995,26107,26376,26568,26736,26965,27182,27399,27616,27830,28042,28234,28459,28662,28872,29063,29440,29594,29814,30012,30232,30462,30645,30842]);
-RPF_REGISTER("g|2082", [
+RPF_REGISTER("g|2080", [
 {
 partId: 'oxygen-sensor-downstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Downstream — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

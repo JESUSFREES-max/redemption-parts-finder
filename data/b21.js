@@ -836,7 +836,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared wiper entry — no 2026 sizes or numbers were primary-verified this run, and the entry was HELD at the 2024–2025 scope as well. Secondary size guides spanning earlier years are not verification and are not printed. Measure the fitted blades (length per side, connector type, and the rear blade on this hatch) before ordering. Grey rows are placeholders only.'
 }
 ], [22873,22936,22956]);
-RPF_REGISTER("g|2100", [
+RPF_REGISTER("g|2098", [
 // Batches 1389-1391: 2016 Honda CR-V 2.4L K24W9 whole-car layer x22 (final) - built 2026-12-17.
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

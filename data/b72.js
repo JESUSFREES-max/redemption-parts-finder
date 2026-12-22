@@ -874,7 +874,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined — and the quantity is not headlined either, because the new-generation HVAC case is unverified this run. The earlier-year number is named here only as do-not-carry context: <b>64116835404</b> is verified in this catalog for the 2014-2024 F56 Cooper Hardtop, where it is <b>sold as a PAIR</b> (MANN CUK 23 015-2 carbon pair / MAHLE LA 1156/S crosses; a single-element listing is the wrong product for that car). The F66/F65 is a new body with a new HVAC case, so neither the number nor the pair quantity is asserted for 2026. Match the element removed or confirm by VIN at a MINI parts counter. Grey rows are placeholders only.'
 }
 ], [23603,24296]);
-RPF_REGISTER("g|1933", [
+RPF_REGISTER("g|1931", [
 {
 partId: 'power-steering-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Power Steering Pump — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -896,7 +896,7 @@ rows: [
 companion: '<b>Held honestly:</b> no power steering pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (system data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>Steering, Recirculating Ball with smart flow power steering system</b> for this truck — a hydraulic system, not electric-only. <b>Carried, labelled:</b> the live 2025 layer\'s power-steering-fluid entry records <b>GM Power Steering Fluid, 2.0 L / 2.1 qt system capacity</b> from the 2025 manual, and the live 2026 layer repeats that same fluid and capacity in both its books, for the diesel as well as the gas truck — both carried as system context only, never as a 2025 pump source. Pump fitment follows steering and brake-assist configuration; confirm by VIN, and do not assume an electric-steering part by car habit. Grey rows are placeholders only.'
 }
 ], [25787,25805]);
-RPF_REGISTER("g|2042", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'washer-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Windshield Washer Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

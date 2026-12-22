@@ -3269,5 +3269,215 @@ rows: [
 { brand: 'GM (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a remote key fob IS fitted on every form in this range (fob form follows the trim - remote-start and passive-entry forms differ; the fob battery is covered in the key-fob-battery entry); no fob number was verified in this build, so none is printed - a fob is condemned on proven battery and signal evidence first, and a replacement fob needs programming to the truck, planned into the same job. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Oil Gallery Gasket - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil gallery gaskets ARE fitted on the engines in this range (the gallery / front-cover oil feed joints are sealed with formed gaskets whose form follows the engine); no gasket number was verified in this build, so none is printed - a disturbed gallery joint always gets a new gasket, and an oil-pressure or gallery-leak fault is proven to the joint before teardown, because these gaskets are reached only with major front-engine work already open. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'iccu', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'ICCU (Integrated Charging Control Unit) - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the ICCU is a Hyundai/Kia electric-vehicle charging unit - no form in this range is an EV or plug-in hybrid, and no GM form in this range carries an integrated charging control unit. There is no ICCU to buy for this truck. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-terminal-ends', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Battery Terminal Ends - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cable terminal ends ARE fitted on every form in this range (the 12V battery cables terminate at the battery posts; end form follows the cable and battery fitted); no terminal number was verified in this build, so none is printed - a terminal is condemned on proven voltage-drop evidence under load after cleaning and torque are proven, never on surface corrosion alone, and a cable with corrosion wicked under the insulation is renewed as a cable, not an end. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Hybrid Battery Pack - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Hybrid Battery Pack - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Hybrid Battery Pack - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no form in this range is a hybrid - every engine in this range is a gasoline or diesel combustion engine with a conventional 12V system, and there is no high-voltage traction battery pack fitted to any 2019-2024 Sierra 1500 in this catalog range. The 12V battery is covered in the car-battery-12v entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Hybrid Battery Fan - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Hybrid Battery Fan - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Hybrid Battery Fan - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Hybrid Battery Fan - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no hybrid battery on this truck (see the hybrid-battery-pack entry), so there is no hybrid battery cooling fan fitted on any form in this range. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Hybrid Battery Fan Filter - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no hybrid battery and no hybrid battery fan on this truck (see the hybrid-battery-pack and hybrid-battery-fan entries), so there is no hybrid battery fan filter fitted on any form in this range. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-charger', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Battery Charger / Maintainer - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: a battery charger / maintainer is a shop tool used on this truck, not a fitted part - any quality smart charger / maintainer rated for the 12V battery chemistry fitted to the actual truck is the honest buy. No charger product was verified in this build, so none is printed; the fitted battery entry (car-battery-12v) is the referee for chemistry. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'A/C Compressor - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted on every form in this range (compressor form follows the engine and the refrigerant system fitted); no compressor number was verified in this build, so none is printed - a compressor is condemned on proven clutch, electrical and pressure evidence after charge level, condenser airflow and control causes are ruled out, never on a warm-air complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'A/C Condenser - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted on every form in this range; no condenser number was verified in this build, so none is printed - a condenser is condemned on proven leak or restriction evidence (dye / electronic leak trace, temperature split across the core), and bent fins alone are straightened, not condemned. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Blower Motor - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an HVAC blower motor IS fitted on every form in this range; no motor number was verified in this build, so none is printed - a blower is condemned on proven power, ground and command evidence at the motor after the resistor / control module and cabin filter causes are ruled out, because a plugged cabin filter impersonates a weak motor. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Heater Core - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater core IS fitted on every form in this range; no core number was verified in this build, so none is printed - a core is condemned on proven leak or restriction evidence (sweet coolant smell / film at the vents, inlet-vs-outlet hose temperature split) after hose and connector causes at the firewall are ruled out, because the dash-out labour makes a wrong call expensive. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Blend Door Actuator - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> blend door actuators ARE fitted on every form in this range (count and position follow the HVAC form - single vs dual zone differ); no actuator number was verified in this build, so none is printed - an actuator is condemned on proven command-vs-position evidence and a recalibration attempt first, and the door itself is proven free before the actuator is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'A/C Compressor Oil - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C compressor oil IS used in the refrigerant system on every form in this range (oil type follows the refrigerant and compressor fitted - the system label on the actual truck is the referee); no oil spec or bottle number was verified in this build, so none is printed - oil is added only in the measured amount the compressor / component replacement calls for, never topped up blind, because over-oiling kills cooling performance. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'A/C O-Ring - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'A/C O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'A/C O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'A/C O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C line O-rings ARE fitted at every refrigerant joint on every form in this range (sizes follow the joint - a disturbed joint always gets a new O-ring of the exact size and refrigerant-compatible material); no O-ring size or number was verified in this build, so none is printed - O-rings are renewed, lightly oiled with the system oil, every time a joint is opened, and a joint is proven the leak point by dye / trace evidence before it is opened. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Tire - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tires ARE fitted on every form in this range (size and load rating follow the trim, wheel and package fitted - the door-jamb placard on the actual truck is the referee, never a catalogue guess); no tire size or product was verified in this build, so none is printed - a tire is condemned on proven tread, age, damage or leak evidence, and replacements match the placard size and at least the placard load rating. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Wheel / Rim - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels ARE fitted on every form in this range (diameter, width and form follow the trim and package; left/right are the same, finishes differ); no wheel number was verified in this build, so none is printed - the package on the actual truck is the referee, and a wheel is condemned on proven bend, crack or bead-seat evidence, with runout measured before blame. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'TPMS Sensor - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tire pressure monitoring sensors ARE fitted in every road wheel on every form in this range; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven no-transmit or battery-dead evidence with a TPMS tool after a relearn attempt, and valve-stem service parts are renewed whenever a tire is dismounted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Spare Tire Kit (Jack & Tools) - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Spare Tire Kit (Jack & Tools) - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Spare Tire Kit (Jack & Tools) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Spare Tire Kit (Jack & Tools) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a jack and tool kit for the spare IS carried on every form in this range (stowed with the spare under / in the bed area by form); no kit number was verified in this build, so none is printed - the kit on the actual truck is the referee, and missing pieces are proven against the stowage diagram before anything is ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Spare Tire - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire IS carried on every form in this range (full-size spare on most forms, stowed under the bed; size follows the form fitted); no spare size or number was verified in this build, so none is printed - the spare on the actual truck and the door placard are the referees, and the spare is condemned on the same tread, age and damage evidence as a road tire, checked at every rotation because an aged-out spare is no spare at all. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Tire Repair Kit - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: roadside tire repair on this truck is by the fitted spare (see the spare-tire entry) - a plug / sealant kit is an owner-carried extra, not factory fitted equipment with a GM number. No kit product was verified in this build, so none is printed; a plug repair is a get-home measure only, and the tire is inspected inside at the first shop visit. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Tire Mobility Kit - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Tire Mobility Kit - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Tire Mobility Kit - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Tire Mobility Kit - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this truck carries a fitted spare tire and jack kit (see the spare-tire and spare-tire-kit entries) - no factory sealant-and-inflator tire mobility kit is fitted in place of a spare on any form in this range. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
 }
-], [174,175,176,177,1186,1187,1188,1189,1190,1191,1192,1193,1194,1195,1199,1200,1201,7192,7193,7194,7195,7196,7197,7198,7199,7200,7201,7202,7203,7204,7205,7206,7207,7208,7209,7210,7211,9434,9435,9436,9437,9438,9439,9440,9441,9442,9443,9444,9445,9446,9447,9448,9449,9450,9451,9452,9453,12190,12191,12192,12193,12194,12195,12196,12197,12198,12199,12200,12201,12202,12203,12204,12205,12206,12207,12208,12209,12210,12211,12212,12213,12214,12215,12216,12217,12218,12219,12220,18193,18194,18195,18196,18197,18198,18199,18200,18201,18202,18203,18204,18205,18206,18207,18208,18209,18210,18211,18212,18213,18214,18215,18216,18217,18218,18219,18220,18221,18222,18223,18224,18225,18226,18227,18228,18229,18230,18231,18232,18233,18234,24972,24973,24974,24975,24976,24977,24978,24979,24980,24981,24982,24983,24984,24985,24986,24987,24988,24989,24990,24991,24992,24993,24994,24995,24996,24997,30790,30791,30792,30793,30794,30795,30796,30797,30798,30799,30800,30801,30802,30803,30804,30805,30806,30807,30808,30809,30810,30811,30812,30813,30814,30815,30816,30817,30818,30819,30820,30821,30822,30823,30824,30825,30826,30827,30828,30829,30830,30831,30832,30833,30834,30835,30836,30837,30838,30839,30840,30841,30842,30843,30844,30845,30846,30847,30848,30849,30850,30851,30852,30853,30854,30855,30856,30857,30858,30859,30860,30861,30862,30863,30864,30865,30866,30867,30868,30869,30870,30871,30872,30873,30874,30875,30876,30877,30878,30879,30880,30881,30882,30883,30884,30885,30886,30887,30888,30889,30890,30891,30892,30893,30894,30895,30896,30897,30898,30899,30900,30901,30902,30903,30904,30905,30906,30907,30908,30909,30910,30911,30912,30913,30914,30915,30916,30917,30918,30919,30920,30921,30922,30923,30924,30925,30926,30927,30928,30929,30930,30931,30932,30933,30934,30935,30936,30937,30938,30939,30940,30941,30942,30943,30944,30945,30946,30947,30948,30949,30950,30951,30952,30953,30954]);
+], [174,175,176,177,1186,1187,1188,1189,1190,1191,1192,1193,1194,1195,1199,1200,1201,7192,7193,7194,7195,7196,7197,7198,7199,7200,7201,7202,7203,7204,7205,7206,7207,7208,7209,7210,7211,9434,9435,9436,9437,9438,9439,9440,9441,9442,9443,9444,9445,9446,9447,9448,9449,9450,9451,9452,9453,12190,12191,12192,12193,12194,12195,12196,12197,12198,12199,12200,12201,12202,12203,12204,12205,12206,12207,12208,12209,12210,12211,12212,12213,12214,12215,12216,12217,12218,12219,12220,18193,18194,18195,18196,18197,18198,18199,18200,18201,18202,18203,18204,18205,18206,18207,18208,18209,18210,18211,18212,18213,18214,18215,18216,18217,18218,18219,18220,18221,18222,18223,18224,18225,18226,18227,18228,18229,18230,18231,18232,18233,18234,24972,24973,24974,24975,24976,24977,24978,24979,24980,24981,24982,24983,24984,24985,24986,24987,24988,24989,24990,24991,24992,24993,24994,24995,24996,24997,30790,30791,30792,30793,30794,30795,30796,30797,30798,30799,30800,30801,30802,30803,30804,30805,30806,30807,30808,30809,30810,30811,30812,30813,30814,30815,30816,30817,30818,30819,30820,30821,30822,30823,30824,30825,30826,30827,30828,30829,30830,30831,30832,30833,30834,30835,30836,30837,30838,30839,30840,30841,30842,30843,30844,30845,30846,30847,30848,30849,30850,30851,30852,30853,30854,30855,30856,30857,30858,30859,30860,30861,30862,30863,30864,30865,30866,30867,30868,30869,30870,30871,30872,30873,30874,30875,30876,30877,30878,30879,30880,30881,30882,30883,30884,30885,30886,30887,30888,30889,30890,30891,30892,30893,30894,30895,30896,30897,30898,30899,30900,30901,30902,30903,30904,30905,30906,30907,30908,30909,30910,30911,30912,30913,30914,30915,30916,30917,30918,30919,30920,30921,30922,30923,30924,30925,30926,30927,30928,30929,30930,30931,30932,30933,30934,30935,30936,30937,30938,30939,30940,30941,30942,30943,30944,30945,30946,30947,30948,30949,30950,30951,30952,30953,30954,30955,30956,30957,30958,30959,30960,30961,30962,30963,30964,30965,30966,30967,30968,30969,30970,30971,30972,30973,30974,30975]);

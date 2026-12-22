@@ -552,7 +552,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual Capacities table (p.398) prints <b>short wheelbase 90.8 L / 24.0 gal, long wheelbase 106.0 L / 28.0 gal</b> — this one book covers Escalade and Escalade ESV, and wheelbase decides capacity, so tank, pump, sender and seals are by VIN and HELD. <b>Disclosed:</b> Cadillac Pressroom Arabia prints the ESV tank as 28.3 gal — the Escalade own manual 28.0 gal governs here and the pressroom figure is not scoped. Short/long and L87/LT4 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12622,13294,13659,14302,19402]);
-RPF_REGISTER("g|1956", [
+RPF_REGISTER("g|1954", [
 {
 partId: 'sway-bar-link', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Sway Bar Link — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -784,7 +784,7 @@ rows: [
 companion: '<b>Held honestly:</b> sway bar (stabilizer) links ARE fitted front and rear in this range; no link number was verified in this build, so none is printed - a link is condemned on proven play / rattle evidence over bumps with the bar loaded, and links are renewed in axle pairs. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25880,26133,26392,26512,26777,27021,27238,27447,27654,27867,28095,28297,28497,28689,28891,29088,29615,29840,30041,30261,30482,30666,30866]);
-RPF_REGISTER("g|1964", [
+RPF_REGISTER("g|1962", [
 {
 partId: 'ac-compressor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'A/C Compressor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1024,9 +1024,19 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C compressor IS fitted on every form in this range (form follows the engine); no number was verified in this build, so none is printed - condemned on proven clutch / internal evidence with electrical and refrigerant-charge causes ruled out first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'A/C Compressor - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted on every form in this range (compressor form follows the engine and the refrigerant system fitted); no compressor number was verified in this build, so none is printed - a compressor is condemned on proven clutch, electrical and pressure evidence after charge level, condenser airflow and control causes are ruled out, never on a warm-air complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25892,26242,26477,26553,26893,27110,27283,27492,27714,27926,28184,28387,28544,28768,28973,29185,29376,29500,29735,29943,30160,30381,30578,30775]);
-RPF_REGISTER("g|2171", [
+], [25892,26242,26477,26553,26893,27110,27283,27492,27714,27926,28184,28387,28544,28768,28973,29185,29376,29500,29735,29943,30160,30381,30578,30775,30962]);
+RPF_REGISTER("g|2170", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Wiper Blades (general view) - 2016-2021 Honda Civic (HELD)',

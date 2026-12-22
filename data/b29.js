@@ -562,7 +562,7 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read first-hand this run prints an air element number for either 2023 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2023; how many elements a 2023 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24635,24806]);
-RPF_REGISTER("g|1951", [
+RPF_REGISTER("g|1949", [
 {
 partId: 'cooling-fan', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Cooling Fan — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

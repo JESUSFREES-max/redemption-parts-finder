@@ -219,7 +219,7 @@ rows: [
 companion: 'Mazda\'s 2025 CX-50 Specification Deck names the gearbox a <b>SKYACTIV-Drive 6-speed automatic</b>; the owner book gives the turbo transaxle its own fluid and fill — <b>Mazda Genuine ATF FZ, 8.0 L (8.5 US qt)</b> at pp.10-64/10-65 (see the scoped transmission-fluid entry). <b>No assembly or converter number is printed</b> — no assembly number is published, and turbo/non-turbo assemblies are never assumed interchangeable: the 2025 non-turbo car takes a different fluid (ATF A7) and Mazda sells separate converters across that split. An assembly sale is a failure diagnosis by VIN. <b>Fence:</b> the Hybrid\'s e-CVT is a different powertrain. Grey rows.'
 }
 ], [14096,14113,14231,14249]);
-RPF_REGISTER("g|1936", [
+RPF_REGISTER("g|1934", [
 {
 partId: 'shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Front Shock Absorber — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -241,7 +241,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that front shocks differ by drive (2WD/4WD), cab and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, drive and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25795,25811]);
-RPF_REGISTER("g|2014", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'radiator-hoses', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Hoses — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -463,7 +463,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: the radiator hoses for this truck are covered in the upper- and lower-radiator-hose entries - order from those entries. This general view exists so the hoses are findable under either tree name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826,28038,28230,28455,28658,28858,29059,29274,29436,30228,30458,30641,30838]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2105", [
 {
 partId: 'rear-transaxle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Transaxle / e-Motor Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

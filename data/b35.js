@@ -705,7 +705,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 element number, so none is headlined — the same hold the live 2026 GLB layer carries for this partId. The earlier-year number is named here only as do-not-carry context: <b>A2600940300</b> is the panel element (277 x 188 x 47 mm, chassis 247.646 / 247.647, engine M260.920) verified in this catalog for the GLB 250 at 2020-2024, with MANN C 28 034, MAHLE LX 4783 and Bosch F 026 400 721 recorded there as maker crosses of that OE number. It is not asserted for 2025. <b>Trap carried from the live layer:</b> A2820940004 is the 1.3L M282 filter (GLB 180 / 200 / 250e) and does NOT fit the 2.0L GLB 250. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [24415,24435,24545]);
-RPF_REGISTER("g|1926", [
+RPF_REGISTER("g|1924", [
 {
 partId: 'belt-tensioner', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Drive Belt Tensioner — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Tensioner Follows Engine and Belt Routing)',
@@ -727,7 +727,7 @@ rows: [
 companion: '<b>Held honestly:</b> no belt tensioner part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. The tensioner follows the belt routing: gas vs Duramax diesel and single- vs dual-generator fitments are separate applications. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 books print belt routings only, with no tensioner specification — carried as corroboration only, never as a 2025 source. Confirm by engine, generator fitment and VIN. Grey rows are placeholders only.'
 }
 ], [25743,25763]);
-RPF_REGISTER("g|2113", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'oil-drain-plug', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Oil Drain Plug & Washer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

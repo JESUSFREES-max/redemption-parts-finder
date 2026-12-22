@@ -1327,7 +1327,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the <b>3.0L Duramax Turbo-Diesel, late availability, available on all trims</b>, at <b>305 hp / 495 lb-ft, bore x stroke 3.30 x 3.54 in (84 x 90 mm), cast aluminum block and head, DOHC, common-rail direct injection</b>. <b>Diesel deferral, disclosed:</b> the base 2026 owner\'s manual defers all diesel capacities and fluids to the separate Duramax supplement, which was not read this run — no diesel fluid or capacity figure is claimed as 2026-manual-verified anywhere in this batch. Grey rows are placeholders only.'
 }
 ], [19132,21237]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2037", [
 {
 partId: 'vacuum-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Vacuum Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

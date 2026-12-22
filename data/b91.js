@@ -868,7 +868,7 @@ rows: [
 companion: '<b>Carried, charge held:</b> the refrigerant TYPE is carried from this catalog\'s verified 2024 Super Duty layer — the 2024 book printed R-134a (YN-19) for this truck line, and no 2026 primary source read this run prints a refrigerant change: the genuine 2026 owner\'s manual\'s climate chapter states only that an under-hood label identifies the refrigerant fitted and that only qualified personnel should service the system. <b>Charge quantity HELD:</b> no 2026 source read this run prints a charge weight (the 2024 figure is NOT carried across generations of the book) — charge by the under-hood label on the individual truck. Never assume the F-150\'s refrigerant or charge applies to a Super Duty. Grey rows.'
 }
 ], [19716,19758,19924]);
-RPF_REGISTER("g|1995", [
+RPF_REGISTER("g|1993", [
 {
 partId: 'engine-valve-springs', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Engine Valve Springs — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1120,7 +1120,7 @@ rows: [
 companion: '<b>Held honestly:</b> valve springs ARE fitted on every engine in this range (spring form follows the engine and, on the V8s, the cylinder-deactivation hardware fitted); no spring number was verified in this build, so none is printed - a spring is condemned on proven breakage or pressure-test evidence, and a dropped-valve event is inspected for piston and guide damage before springs alone are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25946,26045,26341,26552,26699,26916,27133,27350,27567,27791,27995,28205,28411,28614,28814,29017,29211,29397,29546,29776,29963,30183,30416,30596,30796]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2026", [
 {
 partId: 'hpfp-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Mounting Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1272,7 +1272,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: high-pressure fuel pump mounting sealing for this truck rides with the high-pressure-fuel-pump entry - order from that entry. This general view exists so the seal is findable under either tree name; a disturbed pump always gets a new mounting seal. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26009,27260,27469,27692,27903,28519,28921,29329,29672,29779,30075,30296,30515,30700,30892]);
-RPF_REGISTER("g|2048", [
+RPF_REGISTER("g|2046", [
 {
 partId: 'spare-tire-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Spare Tire & Jack Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

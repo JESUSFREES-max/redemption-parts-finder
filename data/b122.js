@@ -671,7 +671,7 @@ rows: [
 companion: '<b>Held honestly:</b> no idler pulley number or count for the 2026 Atlas was verified in a primary source this run. Confirm the pulley layout on the car and order by VIN. Grey rows are placeholders only.'
 }
 ], [20864,20904,20992]);
-RPF_REGISTER("g|1959", [
+RPF_REGISTER("g|1957", [
 {
 partId: 'brake-caliper', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Brake Caliper — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -923,7 +923,7 @@ rows: [
 companion: '<b>Held honestly:</b> brake calipers ARE fitted on every form in this range (front and rear forms differ, and the rear calipers carry the electric parking brake motors); no caliper number was verified in this build, so none is printed - a caliper is condemned on proven piston-seizure, leak or uneven-wear evidence after slides and hoses are proven free, never on a pull complaint alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25883,26114,26323,26504,26765,27050,27267,27476,27698,27910,28080,28285,28554,28806,28880,29076,29290,29443,29603,29828,30029,30249,30471,30654,30855]);
-RPF_REGISTER("g|2156", [
+RPF_REGISTER("g|2155", [
 {
 partId: 'strut-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Strut Assembly (general view) - 2018-2024 Toyota Camry (HELD)',
