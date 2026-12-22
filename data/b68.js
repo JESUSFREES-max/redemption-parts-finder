@@ -833,8 +833,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ball joints ARE fitted (on this family the front lower joint is serviced with its control arm in the standard route - see front-control-arm); no separate joint number was verified in this build, so none is printed - a joint is condemned on proven play measurement against the service limit, by position. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Ball Joint - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ball joints ARE fitted (upper joints and lower joints differ, and on many forms a joint is serviced with its control arm rather than separately - the arrangement on the actual truck is the referee); no joint number was verified in this build - a joint is condemned on proven play measured with the suspension loaded the way the Ford procedure specifies, never on a boot tear alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25878,26130,26390,26584,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28888,29084,29298,29448,29611,29836,30037]);
+], [25878,26130,26390,26584,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28888,29084,29298,29448,29611,29836,30037,30257]);
 RPF_REGISTER("g|1985", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

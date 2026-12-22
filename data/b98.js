@@ -979,8 +979,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> inverter coolant hoses ARE fitted on the HYBRID and Prime forms only (the gasoline forms have no inverter circuit - the powertrain on the actual car is the referee); no numbers were verified in this build - a hose is condemned on proven swelling or cracking evidence in the inverter circuit. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Inverter Coolant Hoses - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Inverter Coolant Hoses - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inverter coolant hoses ARE fitted on the electrified forms only (PowerBoost hybrid and Lightning low-temperature circuit; gasoline-only forms have none); no hose number was verified in this build - a hose is condemned on proven leak / deterioration evidence traced to the hose itself. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26567,29061,29592,30010]);
+], [26567,29061,29592,30010,30230]);
 RPF_REGISTER("g|2130", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

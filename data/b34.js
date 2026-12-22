@@ -1650,8 +1650,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a water pump mounting seal IS fitted; no separate gasket number was verified in this build - the seal is renewed whenever the pump comes off, never reused, and a leak is proven to the joint before the pump is blamed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Water Pump Mounting Gasket - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: water pump mounting sealing on this truck follows the pump on the actual engine (gasket, O-ring or formed sealant by engine) - no mounting gasket form or number was verified in this build, so none is printed; mounting seals are renewed whenever the pump is lifted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,28868,29071,29282,29694,29820,30020]);
+], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,28868,29071,29282,29694,29820,30020,30240]);
 RPF_REGISTER("g|2058", [
 {
 partId: 'canister-close-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

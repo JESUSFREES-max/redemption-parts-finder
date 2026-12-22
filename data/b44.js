@@ -865,8 +865,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> HYBRID ONLY: an inverter radiator IS fitted on Hybrid models only - gas models have no inverter cooling circuit and nothing to buy here. Its number was not verified in this build - a radiator is condemned on proven leak evidence in the inverter loop, which is bled separately from the engine loop. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Hybrid Inverter Radiator - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Hybrid Inverter Radiator - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power-electronics cooling IS fitted on the electrified forms only - the PowerBoost hybrid and the Lightning carry a separate low-temperature cooling circuit for the inverter / power electronics (the gasoline-only forms have no inverter and nothing to buy here); no radiator number was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26494,29053,29581]);
+], [26494,29053,29581,30219]);
 RPF_REGISTER("g|2131", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1119,5 +1129,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> electric parking brake actuators ARE fitted on the rear calipers; their numbers were not verified in this build - an actuator is condemned on proven command-versus-operation testing after its wiring is proven, and service mode is used before any rear brake work. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Electric Parking Brake Actuator - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electric parking brake actuators ARE fitted on the rear calipers of every form in this range; no actuator number was verified in this build - an actuator is condemned on proven command, power, ground and current testing, and the system is put in service mode before rear brake work, never forced. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26770,27055,27272,27481,27703,27915,28559,28884,29294,29447,29607,29832,30033]);
+], [26770,27055,27272,27481,27703,27915,28559,28884,29294,29447,29607,29832,30033,30253]);

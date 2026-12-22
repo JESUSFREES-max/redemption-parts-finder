@@ -932,8 +932,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a radiator core support IS fitted; its number was not verified in this build - a support is condemned on proven bending or cracking evidence (usually collision), and panel alignment is proven before it is blamed for a bonnet or lamp gap. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-core-support', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Radiator Core Support - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted (material and form differ by cab / form and model year in this range); no support number was verified in this build - a support is replaced on proven damage, and bent supports are checked whenever a truck has had front-end impact, because panel and cooler alignment ride on it. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25995,26107,26376,26568,26736,26965,27182,27399,27616,27830,28042,28234,28459,28662,28871,29062,29439,29593,29813,30011]);
+], [25995,26107,26376,26568,26736,26965,27182,27399,27616,27830,28042,28234,28459,28662,28871,29062,29439,29593,29813,30011,30231]);
 RPF_REGISTER("g|2085", [
 {
 partId: 'oxygen-sensor-downstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

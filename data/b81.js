@@ -1621,5 +1621,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at each wheel (forms differ by position); their numbers were not verified in this build - a sensor is condemned on proven signal testing with scan data or a scope after its wiring and the tone ring / bearing are proven, by position. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'ABS Wheel Speed Sensor - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at every wheel (form and harness routing differ by corner and drive); no sensor number was verified in this build - a sensor is condemned on proven signal testing against the tone ring / bearing encoder, and a damaged encoder on the hub is ruled out before a second sensor is fitted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25921,26118,26508,26769,27054,27271,27480,27702,27914,28084,28289,28558,28681,28883,29079,29293,29446,29606,29831,30032]);
+], [25921,26118,26508,26769,27054,27271,27480,27702,27914,28084,28289,28558,28681,28883,29079,29293,29446,29606,29831,30032,30252]);

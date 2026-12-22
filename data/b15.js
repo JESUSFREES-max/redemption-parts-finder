@@ -1269,5 +1269,15 @@ rows: [
 { brand: 'Hyundai', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front strut assemblies ARE fitted; their numbers by side were not verified in this build - a strut is condemned on proven leak/damping/bearing evidence and ordered by side, in pairs. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Strut Assembly - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the front suspension on this truck is a coil-over shock / strut arrangement covered in the front-suspension-strut entry - order from that entry. This general view exists so the assembly is findable under either tree name; nothing separate is bought. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26128,26389,26510,26772,27016,27233,27442,27649,27862,28090,28292,28492,28684,28886,29082,29296]);
+], [26128,26389,26510,26772,27016,27233,27442,27649,27862,28090,28292,28492,28684,28886,29082,29296,30255]);

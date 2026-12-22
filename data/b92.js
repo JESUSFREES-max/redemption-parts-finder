@@ -989,5 +989,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> auxiliary electric water pumps ARE fitted on some forms of this family (heater and inverter circuits on the hybrid forms - the powertrain on the actual car is the referee); no number was verified in this build - a pump is condemned on proven command-versus-flow testing by circuit. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Auxiliary Water Pump - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> auxiliary electric coolant pumps ARE fitted on many forms in this range (hybrid / Lightning thermal circuits and heater support by form - the equipment on the actual truck is the referee, and a form without one has nothing to buy here); no pump number was verified in this build - a pump is condemned on proven command, power, ground and flow testing. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25952,26101,28032,28449,28652,28850,29054,29268,29429,29583,30001]);
+], [25952,26101,28032,28449,28652,28850,29054,29268,29429,29583,30001,30221]);

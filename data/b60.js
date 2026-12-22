@@ -1081,5 +1081,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a brake master cylinder IS fitted; its number was not verified in this build - a cylinder is condemned on proven pressure / pedal-sink testing after the booster and external leaks are proven, never on a soft pedal alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Brake Master Cylinder - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted (form differs by booster type and form - hybrid / Lightning braking blends friction and regenerative braking through the same hydraulic system); no master cylinder number was verified in this build - a master is condemned on proven internal-bypass testing (pedal sink with no external leak), after the booster and ABS module are ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25885,26116,26324,26506,26767,27052,27269,27478,27700,27912,28082,28287,28556,28679,28881,29077,29291,29444,29604,29829,30030]);
+], [25885,26116,26324,26506,26767,27052,27269,27478,27700,27912,28082,28287,28556,28679,28881,29077,29291,29444,29604,29829,30030,30250]);

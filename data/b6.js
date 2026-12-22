@@ -1080,8 +1080,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sway bar bushings ARE fitted front and rear (sizes differ by bar diameter); their numbers were not verified in this build - a bushing is condemned on proven cracking or play evidence, sized off the bar diameter measured on the car, never guessed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Sway Bar Bushing - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar bushings ARE fitted (bar diameter differs by form, so bushings are sized from the bar on the actual truck, never from the year alone); no bushing number or bar diameter was verified in this build, so none is printed - a bushing is condemned on proven wear / clearance measured at the bar. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25881,26134,26393,26587,26778,27022,27239,27448,27655,27868,28096,28298,28498,28690,28891,29088,29299,29450,29615,29840,30041]);
+], [25881,26134,26393,26587,26778,27022,27239,27448,27655,27868,28096,28298,28498,28690,28891,29088,29299,29450,29615,29840,30041,30261]);
 RPF_REGISTER("g|2101", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

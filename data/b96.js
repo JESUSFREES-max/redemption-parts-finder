@@ -1161,5 +1161,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> strut and shock mounts ARE fitted (front mounts carry the steering pivot bearing); their numbers were not verified in this build - a mount is condemned on proven cracking, separation or bearing-notchiness evidence by position, and renewed with its damper. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Strut / Shock Mount - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Strut / Shock Mount - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: front coil-over top mounts and rear shock mounts for this truck are covered in the front-suspension-strut and rear-shock-mount entries - order from those entries. This general view exists so the mounts are findable under either tree name. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25969,26589,26780,27024,27241,27450,27657,27870,28098,28300,28500,28692,28893,29300,30043]);
+], [25969,26589,26780,27024,27241,27450,27657,27870,28098,28300,28500,28692,28893,29300,30043,30263]);

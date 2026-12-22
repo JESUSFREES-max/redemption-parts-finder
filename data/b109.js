@@ -1470,5 +1470,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front suspension struts ARE fitted; their numbers were not verified in this build - a strut is condemned on proven damping-loss, leak or bent evidence by side, renewed in pairs, with the mount and bearing inspected at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Front Suspension Strut - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front suspension on this truck is a coil-over shock / strut unit (standard, and electronically controlled / continuously controlled forms on the trims so equipped - the units fitted to the actual truck are the referee and are never mixed side to side); no strut number was verified in this build - a unit is condemned on proven damping, leak or control evidence, replaced in axle pairs. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26138,26327,26591,26782,27026,27243,27452,27659,27872,28100,28302,28502,28694,28895,29091,29301,29452,29619,29844,30045]);
+], [26138,26327,26591,26782,27026,27243,27452,27659,27872,28100,28302,28502,28694,28895,29091,29301,29452,29619,29844,30045,30265]);

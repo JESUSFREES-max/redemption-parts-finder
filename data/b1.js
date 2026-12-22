@@ -548,8 +548,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a thermostat seal / O-ring IS fitted at the thermostat joint (on this family the thermostat is serviced with its housing in the standard route - see the thermostat entry); no separate seal number was verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Thermostat O-Ring - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: thermostat sealing on this truck follows the thermostat / housing arrangement in the thermostat entry - no separate O-ring size or number was verified in this build, so none is printed; the seal is renewed whenever the housing is opened and is never reused after a leak. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26000,26121,26381,26573,26755,26972,27189,27497,27623,27837,28049,28241,28466,28669,28866,29069,29280,29692,30018]);
+], [26000,26121,26381,26573,26755,26972,27189,27497,27623,27837,28049,28241,28466,28669,28866,29069,29280,29692,30018,30238]);
 RPF_REGISTER("g|2077", [
 {
 partId: 'fuel-pump', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

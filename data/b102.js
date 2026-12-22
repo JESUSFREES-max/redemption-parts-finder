@@ -1490,5 +1490,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> crankcase breather plumbing on these engines uses molded hoses and a ventilation case arrangement in detail that differs by engine; no separate flange gasket number was verified in this build - the plumbing fitted to the actual car is matched on removal. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Breather Tube Flange Gasket - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: crankcase breather sealing on this truck follows the breather / PCV tubes and covers on the actual engine - no separate flange gasket form or number was verified for this truck in this build, so none is printed; seals are sized and sourced from the joint actually opened. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25993,26369,26615,26754,26951,27168,27385,27602,27816,28028,28283,28446,28649,28847,29051,29245,29579]);
+], [25993,26369,26615,26754,26951,27168,27385,27602,27816,28028,28283,28446,28649,28847,29051,29245,29579,30217]);

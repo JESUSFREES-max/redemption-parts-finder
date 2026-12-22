@@ -885,8 +885,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheel bearing and hub assemblies ARE fitted at each corner (forms differ by driven / non-driven corner); their numbers were not verified in this build - a bearing is condemned on proven play, roughness or noise-that-changes-with-load evidence by corner, after the tyre is ruled out. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Wheel Bearing & Hub Assembly - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel hub / bearing assemblies ARE fitted at the front (driven-hub form differs 2WD vs 4WD; rear bearings follow the axle form); no hub number was verified in this build - a bearing is condemned on proven noise / play testing that separates it from tire noise (the noise changes with load transfer), and the ABS encoder on the hub is part of the same decision. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26588,26779,27023,27240,27449,27656,27869,28097,28299,28499,28691,28892,29089,30042]);
+], [26588,26779,27023,27240,27449,27656,27869,28097,28299,28499,28691,28892,29089,30042,30262]);
 RPF_REGISTER("g|2162", [
 {
 partId: 'differential-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,

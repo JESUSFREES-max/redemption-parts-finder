@@ -782,5 +782,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a PCV valve IS fitted in the valve cover circuit; its number was not verified in this build - a valve is condemned on proven rattle/flow testing and oil-consumption evidence, and it is cheap enough that it is renewed on suspicion only after the test, never guessed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'PCV Valve - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted on the gasoline/hybrid engines in this range (its form and location differ by engine - some are serviced with the valve cover; the Lightning EV form has no PCV system); no valve number was verified in this build - a PCV fault is proven by rattle / flow and oil-consumption evidence, never assumed from mileage. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26057,26309,26492,26711,26928,27145,27362,27579,27790,28007,28216,28423,28626,28826,29028,29222,29557,29767,29974]);
+], [26057,26309,26492,26711,26928,27145,27362,27579,27790,28007,28216,28423,28626,28826,29028,29222,29557,29767,29974,30216]);

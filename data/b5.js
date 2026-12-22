@@ -1254,8 +1254,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant pipes / bypass passages ARE fitted on this engine family (forms differ by position); no number was verified in this build - a pipe is condemned on proven leak or corrosion evidence at its joint, with its O-rings renewed at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Coolant Pipe - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant pipes / tubes ARE fitted (heater and crossover plumbing differs by engine - metal and formed-plastic sections both exist in this family); no pipe number was verified in this build - a pipe leak is proven by cleaned-down tracing, and a plastic section that has gone brittle is renewed as a section, not patched. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239,28464,28667,28864,29067,29278,29690,29816,30016]);
+], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239,28464,28667,28864,29067,29278,29690,29816,30016,30236]);
 RPF_REGISTER("g|2143", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
@@ -1356,5 +1366,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front brake pads ARE fitted; their number was not verified in this build - pads are condemned on proven remaining-thickness measurement against the service limit, renewed as an axle set with the rotors measured at the same time, and the wear sensor / hardware state is proven with them. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Front Brake Pads - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted on every form in this range (pad and rotor size differ by form, payload / tow package and brake option - the brakes fitted to the actual truck are the referee, and heavy-duty forms are never assumed to take the standard pad); no pad number was verified in this build - pads are condemned on measured thickness and condition, and rotors, slide pins and hardware are assessed with them. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26760,27045,27262,27471,27694,27905,28075,29597,29822,30023]);
+], [26760,27045,27262,27471,27694,27905,28075,29597,29822,30023,30243]);
