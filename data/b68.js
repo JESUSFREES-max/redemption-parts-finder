@@ -853,8 +853,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ball joints ARE fitted in the front suspension in this range (some forms service the joint only with the control arm); no joint number was verified in this build, so none is printed - the arm form on the actual truck is the referee, and a joint is condemned on proven play measured to the GM procedure. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Ball Joint - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ball joints ARE fitted on the front suspension in this range (some forms are serviced with the control arm); no joint number was verified in this build, so none is printed - a joint is condemned on proven play measured with the suspension loaded correctly for its design. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25878,26130,26390,26584,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28888,29084,29298,29448,29611,29836,30037,30257,30478]);
+], [25878,26130,26390,26584,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28888,29084,29298,29448,29611,29836,30037,30257,30478,30662]);
 RPF_REGISTER("g|1985", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1085,8 +1095,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ignition / start switching IS fitted on every form in this range (key and push-button forms differ); no switch number was verified in this build, so none is printed - the form on the actual truck is the referee, and a switch is condemned on proven circuit evidence after key / fob causes are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Ignition Switch - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> starting in this range is by push-button / keyless ignition - the switch / module form follows the trim; no number was verified in this build, so none is printed - a start fault is proven at the switch / fob / module evidence before any part is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28903,29099,29309,29458,29627,29852,30053,30273,30492]);
+], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28903,29099,29309,29458,29627,29852,30053,30273,30492,30678]);
 RPF_REGISTER("g|2084", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

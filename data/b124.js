@@ -1278,5 +1278,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery cables ARE fitted on every form in this range (routing and terminal form follow the engine); no cable number was verified in this build, so none is printed - a cable is condemned on proven voltage-drop evidence under load, never on appearance alone, and terminals are cleaned and protected at assembly. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Battery Cables - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables ARE fitted on every form in this range; no cable number was verified in this build, so none is printed - a cable is condemned on proven voltage-drop evidence under load, and terminal condition is checked before the cable is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26620,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28902,29098,29308,29457,29851,30052,30272,30491]);
+], [26620,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28902,29098,29308,29457,29851,30052,30272,30491,30677]);

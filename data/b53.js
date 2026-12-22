@@ -524,8 +524,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> power door lock actuators ARE fitted in the doors in this range (actuator is integrated with the latch on applicable forms); no actuator number was verified in this build, so none is printed - an actuator is condemned on proven power / ground at the latch with no movement, after wiring in the door jamb is proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Door Lock Actuator - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door lock actuators ARE fitted in the doors in this range (actuator is serviced with the latch on many forms); no number was verified in this build, so none is printed - an actuator is condemned on proven power, ground and motor evidence at the door. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109,28564,28703,28904,29100,29310,29459,29628,29853,30054,30274,30493]);
+], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109,28564,28703,28904,29100,29310,29459,29628,29853,30054,30274,30493,30679]);
 RPF_REGISTER("g|1992", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

@@ -754,8 +754,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a starter motor IS fitted on every gasoline/hybrid form in this range (the Lightning EV form has no starter); no starter number was verified in this build - a no-crank is proven through battery, cable voltage-drop and command testing before the starter itself is condemned. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Starter Motor - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a starter motor IS fitted on the forms in this range so equipped (eTorque forms use the belt starter-generator for restart - the conventional starter form follows the engine); no starter number was verified in this build, so none is printed - a starter is condemned on proven draw / voltage-drop evidence at the starter, never on a no-crank complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12154,20683,25535,25843,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28700,28901,29307,29850,30051,30271]);
+], [12154,20683,25535,25843,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28700,28901,29307,29850,30051,30271,30676]);
 RPF_REGISTER("g|1261", [
 {
 partId: 'valve-cover-gasket', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,

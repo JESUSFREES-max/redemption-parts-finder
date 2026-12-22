@@ -687,8 +687,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: the mass air flow sensor for this truck is covered in the mass-air-flow-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; the diagnostic standard is the same - proven scan-plausibility evidence, never a lean code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Mass Air Flow (MAF) Sensor - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: airflow sensing for this truck is also covered in the mass-air-flow-sensor entry - the gasoline engines are speed-density (MAP-based) and the EcoDiesel form differs, so the engine fitted is the referee. This view exists so the sensor is findable under either tree name. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26006,26595,26805,27037,27254,27463,27686,27897,28122,28323,28513,28914,29133,29322,29470,29665,30289,30503]);
+], [26006,26595,26805,27037,27254,27463,27686,27897,28122,28323,28513,28914,29133,29322,29470,29665,30289,30503,30693]);
 RPF_REGISTER("g|2075", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

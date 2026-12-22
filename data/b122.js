@@ -901,8 +901,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake calipers ARE fitted on every form in this range (front and rear forms differ, and rear calipers integrate the parking-brake mechanism on applicable forms); no caliper number was verified in this build - a caliper is condemned on proven piston, slide or leak evidence, and pads / rotors are measured in the same job. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Brake Caliper - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted on every form in this range (front and rear forms differ; rear calipers carry the electric parking brake motors); no caliper number was verified in this build, so none is printed - a caliper is condemned on proven piston-seizure, leak or uneven-wear evidence pinpointed to it. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25883,26114,26323,26504,26765,27050,27267,27476,27698,27910,28080,28285,28554,28806,28879,29075,29289,29442,29602,29827,30028,30248,30470]);
+], [25883,26114,26323,26504,26765,27050,27267,27476,27698,27910,28080,28285,28554,28806,28879,29075,29289,29442,29602,29827,30028,30248,30470,30653]);
 RPF_REGISTER("g|2159", [
 {
 partId: 'strut-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,

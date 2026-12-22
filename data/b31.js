@@ -952,8 +952,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a radiator core support IS fitted on every form in this range; no support number was verified in this build, so none is printed - the support is replaced on proven collision / corrosion damage, and panel alignment is checked against the undamaged side before ordering. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-core-support', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Radiator Core Support - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted on every form in this range; no number was verified in this build, so none is printed - a support is condemned on proven collision / corrosion damage, and panel alignment is proven before it is replaced. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25995,26107,26376,26568,26736,26965,27182,27399,27616,27830,28042,28234,28459,28662,28871,29062,29439,29593,29813,30011,30231,30461]);
+], [25995,26107,26376,26568,26736,26965,27182,27399,27616,27830,28042,28234,28459,28662,28871,29062,29439,29593,29813,30011,30231,30461,30644]);
 RPF_REGISTER("g|2085", [
 {
 partId: 'oxygen-sensor-downstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

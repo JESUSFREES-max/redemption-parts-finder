@@ -1520,5 +1520,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: the front suspension strut for this truck is covered in the strut-assembly entry - order from that entry. This general view exists so the strut is findable under either tree name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Front Suspension Strut - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the front suspension unit for this truck is a coil-over shock, covered in the shock-absorber entry - there is no separate MacPherson strut form. This view exists so the part is findable under either tree name. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26138,26327,26591,26782,27026,27243,27452,27659,27872,28100,28302,28502,28694,28895,29091,29301,29452,29619,29844,30045,30265,30486]);
+], [26138,26327,26591,26782,27026,27243,27452,27659,27872,28100,28302,28502,28694,28895,29091,29301,29452,29619,29844,30045,30265,30486,30670]);

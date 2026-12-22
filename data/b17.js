@@ -967,8 +967,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an alternator IS fitted on every gasoline/hybrid form in this range (output rating and control differ by engine and electrical load package; the Lightning EV form has no alternator - it uses a DC-DC converter); no alternator number or rating was verified in this build, so none is printed - a charging fault is proven by voltage-drop and output testing before the alternator is condemned. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Alternator - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator / generator IS fitted on every engine in this range (output and form follow the engine and eTorque form - eTorque trucks carry a belt starter-generator in place of a conventional alternator on those forms, so the form fitted is the referee); no number was verified in this build, so none is printed - a charging unit is condemned on proven output evidence with battery and cable causes ruled out first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28900,29306,29624,29849,30050,30270]);
+], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28900,29306,29624,29849,30050,30270,30675]);
 RPF_REGISTER("g|2140", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

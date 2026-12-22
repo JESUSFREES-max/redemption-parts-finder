@@ -1309,5 +1309,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front strut assemblies ARE fitted on the forms in this range with that suspension form; no assembly number was verified in this build, so none is printed - the suspension form on the actual truck is the referee, and an assembly is condemned on proven leak / damage / damping evidence. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Strut Assembly - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: this truck uses front coil-over shock assemblies, not MacPherson struts - the front unit is covered in the shock-absorber and front-suspension entries. This view exists so the part is findable under either tree name; form follows the suspension fitted (coil or air). (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26128,26389,26510,26772,27016,27233,27442,27649,27862,28090,28292,28492,28684,28886,29082,29296,30255,30476]);
+], [26128,26389,26510,26772,27016,27233,27442,27649,27862,28090,28292,28492,28684,28886,29082,29296,30255,30476,30660]);

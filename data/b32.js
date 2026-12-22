@@ -1121,8 +1121,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake pads ARE fitted on every form in this range (the rear axle runs disc brakes with an electric parking brake - see the rear-brake-shoes entry); no pad number was verified in this build - pads are condemned on measured thickness, the electric parking brake is put in service mode before the calipers are wound back, and a forced piston destroys the actuator. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Rear Brake Pads - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake pads ARE fitted on every form in this range (rear disc brakes); no pad number was verified in this build, so none is printed - pads are condemned on proven thickness evidence, and the electric parking brake is placed in service mode before the caliper pistons are retracted. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26068,26761,27046,27263,27472,27695,27906,28076,28876,29285,29598,29823,30024,30244]);
+], [26068,26761,27046,27263,27472,27695,27906,28076,28876,29285,29598,29823,30024,30244,30649]);
 RPF_REGISTER("g|2087", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

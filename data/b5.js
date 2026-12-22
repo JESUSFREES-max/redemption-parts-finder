@@ -1406,5 +1406,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front brake pads ARE fitted on every form in this range (pad and rotor size differ by form, payload / tow package and brake option - the brakes fitted to the actual truck are the referee, and heavy-duty forms are never assumed to take the standard pad); no pad number was verified in this build - pads are condemned on measured thickness and condition, and rotors, slide pins and hardware are assessed with them. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Front Brake Pads - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted on every form in this range (pad form follows the brake package / tow form); no pad number was verified in this build, so none is printed - pads are condemned on proven thickness / wear evidence measured at the pad, and rotors are measured with them. DOT 4 is the preferred brake fluid on this truck where a fluid choice is made. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26760,27045,27262,27471,27694,27905,28075,29597,29822,30023,30243]);
+], [26760,27045,27262,27471,27694,27905,28075,29597,29822,30023,30243,30648]);

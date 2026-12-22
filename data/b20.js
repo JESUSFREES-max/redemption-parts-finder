@@ -888,5 +888,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this entry is the fuel specification view: the gasoline/hybrid forms in this range run on regular unleaded gasoline (the EcoBoost forms deliver their rated output on premium, per Ford guidance), and the Lightning is electric - no octane figure is printed here because no Ford specification page for this exact range was read first-hand in this build; the fuel door label and owners manual for the actual truck are the referee. Flex-fuel capability differs by engine and year in this range and is never assumed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Fuel (Spec) - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel specification for this range follows the engine fitted (regular gasoline for Pentastar/HEMI forms, premium recommended for TRX, diesel for EcoDiesel) - no specification figure was verified in a primary Mopar source read in this build, so none is printed as settled; the owner manual for the actual truck is the referee. Confirm before relying on any figure. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26593,26799,27031,27248,27680,27891,28317,28507,28758,29533,29659,29861,30062,30283]);
+], [26593,26799,27031,27248,27680,27891,28317,28507,28758,29533,29659,29861,30062,30283,30687]);
