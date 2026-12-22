@@ -556,8 +556,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C condenser IS fitted (the receiver/drier arrangement is integrated in detail on this generation); its number was not verified in this build - a condenser is condemned on proven leak or restriction evidence, and its seals are renewed whenever a joint is opened. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'A/C Condenser - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator (on many forms the receiver-drier is integrated with the condenser); its number was not verified in this build - a condenser is condemned on proven leak or blockage evidence with dye/electronic leak testing, and bent fins alone are straightened, not condemned. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545,28769,28973,29185,29500,29735]);
+], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545,28769,28973,29185,29500,29735,29943]);
 RPF_REGISTER("g|2070", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -760,5 +770,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> SHOP ACCESSORY note: a battery charger/maintainer is shop equipment used on this car, not a part fitted to it - there is no vehicle part number to verify. The 12V battery itself is covered in the 12v-battery entry, and charging follows the battery maker\'s procedure for the battery type fitted. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-charger', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Battery Charger / Maintainer - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry carries the charger specification only: a charger/maintainer for this car must be rated for a 12V flooded automotive battery of this size class - no charger model or amperage figure is printed in this build because none was verified for this entry. A battery is condemned on proven load/conductance testing after a full charge, never on a slow crank alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26663,26892,27109,27331,27541,27754,27980,28183,28386,28600,28798,29001,29183,29374,29498,29733]);
+], [26663,26892,27109,27331,27541,27754,27980,28183,28386,28600,28798,29001,29183,29374,29498,29733,29941]);

@@ -900,5 +900,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> manual-gearbox fluid on this car is specified by the exact gearbox fitted (manual, S tronic and multitronic/CVT versions take different fluids that are NOT interchangeable); no spec or number is printed here - the gearbox code on the car decides it, and the wrong fluid damages the box. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Manual Transmission Fluid - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Manual Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> manual transmission fluid IS specified for the 6-speed cars (the standard cars and the Type R take their own specified fluid); no product number or capacity was verified in this build, so none is printed - the fluid for the actual transmission is the referee, confirmed by VIN, and fluid is renewed at the service interval or on proven shift-quality evidence after the clutch hydraulics are proven. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26018,26851,27005,27222,27431,28142,29344,29483]);
+], [26018,26851,27005,27222,27431,28142,29344,29483,29904]);

@@ -858,5 +858,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> SPEC entry: engine oil IS a service item on every form of this car (viscosity and specification differ by engine - the oil filler cap and owner\'s manual on the actual car carry the grade); no viscosity figure is printed as this car\'s verified spec in this build because the manual wording was not verified first-hand here - never guess a viscosity, match the cap and manual, and the filter and drain washer are renewed with the oil. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Engine Oil - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Engine Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry carries the oil specification only: the grade and approval for the actual engine are read from the oil filler cap and the owners manual for that car, which are the referee - no viscosity figure is printed in this build because it was not verified in a primary Honda source read here. Oil is condemned on level, condition and the maintenance minder, never on colour alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26643,26846,27000,27217,27426,27666,27879,28344,29529,29685]);
+], [26643,26846,27000,27217,27426,27666,27879,28344,29529,29685,29900]);

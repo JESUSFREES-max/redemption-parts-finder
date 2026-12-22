@@ -453,8 +453,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> license plate bulbs ARE fitted (bulb-type on this generation); no bulb form is printed here because it was not verified in this build - the bulb on the actual car is the referee, and both bulbs are renewed together. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'License Plate Bulb - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'License Plate Bulb - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> license plate bulbs ARE fitted (count and form differ by body); no bulb type was verified in this build, so none is printed - the lamp on the actual car is the referee, and both bulbs are checked before wiring is blamed for a plate-light fault. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [10636,26684,26875,27092,27314,27524,27745,27960,28165,28369,28585,28784,28986,29199,29387,29520,29719]);
+], [10636,26684,26875,27092,27314,27524,27745,27960,28165,28369,28585,28784,28986,29199,29387,29520,29719,29925]);
 RPF_REGISTER("g|1072", [
 {
 partId: 'engine-air-filter', make: 'Ram', model: '2500', y0: 2025, y1: 2025,

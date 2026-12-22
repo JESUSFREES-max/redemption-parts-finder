@@ -1517,5 +1517,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> vacuum hoses ARE fitted in small runs on this generation (much of the vacuum plumbing of older cars is replaced by electric actuators here); their numbers were not verified in this build - vacuum hose is matched by measured inside diameter and renewed on proven cracking or collapse evidence, by run. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Vacuum Hose - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum and breather hoses ARE fitted (sizes and molded forms differ by circuit and engine); no size or number was verified in this build - a hose is condemned on proven cracking, collapse or leak evidence with a smoke or vacuum test, by circuit, and one split hose end is cut back only where length honestly allows. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948,28158,28364,28578,28757,28971,29167,29359,29538,29712]);
+], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948,28158,28364,28578,28757,28971,29167,29359,29538,29712,29918]);

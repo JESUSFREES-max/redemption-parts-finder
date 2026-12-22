@@ -1006,8 +1006,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a spare tire IS fitted on most forms of this generation (a temporary spare under the trunk floor - some forms substitute a repair kit, so the trunk floor of the actual car is the referee); no spare size is printed here because it was not verified in this build - the placard on the actual car carries the spare size. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Spare Tire - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a temporary spare tire IS fitted on the sedan and coupe forms (the hatchback/Type R forms carry the mobility kit instead - see the tire-mobility-kit entry); no size figure or number was verified in this build, so none is printed - the size on the spare and the placard are the referee, and the spare pressure is checked at every service because a flat spare is found only when it is needed. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29512,29744]);
+], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29512,29744,29953]);
 RPF_REGISTER("g|2147", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
@@ -1128,5 +1138,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight bulbs ARE fitted (lamp form differs by trim and year within this generation - LED-equipped trims service the lamp as an assembly rather than a bulb); no bulb form is printed here because the trim split was not verified in this build - the bulb or lamp on the actual car is the referee, and bulbs are handled without touching the glass. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Headlight Bulb - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> BOTH DESIGNS: this generation was sold with halogen projector headlights on most trims and full LED headlights on the higher trims - the LED forms have no replaceable bulb (the assembly is the service part), while the halogen forms take a replaceable bulb whose type was not verified in this build, so no bulb type is printed. The lamp on the actual car is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28980,29713]);
+], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28980,29713,29919]);

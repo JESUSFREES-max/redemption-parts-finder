@@ -962,8 +962,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield IS fitted (glass forms differ by the camera/options fitted at the glass - the sensor/camera bracket arrangement differs by trim); its number was not verified in this build - glass is matched to the actual car by VIN and options, and camera calibration follows a glass change where the car carries one. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Windshield - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield IS fitted (the glass form differs on cars with the camera-based driver-assist system - the camera bracket and frit differ, so the VIN and the camera fitment are the referee); no glass number was verified in this build - after any windshield renewal the driver-assist camera is aimed/calibrated per Honda procedure before the car is returned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11091,26029,26232,26466,26691,26883,27100,27322,27532,27768,27967,28173,28376,28592,28790,28992,29174,29366,29527,29725]);
+], [11091,26029,26232,26466,26691,26883,27100,27322,27532,27768,27967,28173,28376,28592,28790,28992,29174,29366,29527,29725,29933]);
 RPF_REGISTER("g|1030", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,

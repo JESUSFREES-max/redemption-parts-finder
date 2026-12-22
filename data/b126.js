@@ -950,5 +950,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheels ARE fitted (diameters and widths differ by trim within this generation); no wheel size or number is printed here because the trim split was not verified in this build - the tire placard and the wheel on the actual car are the referees, and a replacement wheel is matched on diameter, width, offset and bolt pattern together. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Wheel / Rim - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels ARE fitted (diameter, width, offset and finish differ by trim and body - steel and alloy forms both exist on this generation); no size figure or number was verified in this build, so none is printed - the size stamped on the wheel and the tire placard on the actual car are the referee, and a wheel is condemned on proven bend, crack or bead-seat evidence, by position. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26034,26252,26473,26665,26903,27120,27333,27543,27756,27982,28194,28397,28602,28799,29002,29200,29388,29508,29742]);
+], [26034,26252,26473,26665,26903,27120,27333,27543,27756,27982,28194,28397,28602,28799,29002,29200,29388,29508,29742,29950]);

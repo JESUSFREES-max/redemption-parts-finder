@@ -984,5 +984,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine specifications are reference data, not a buyable part: the figures that decide parts on this car (engine code, displacement, oil and coolant capacities, torque figures) come from the owner\'s manual and workshop data for the actual car\'s engine code - those pages were not re-read in this build, so no figures are printed here. The engine code on the car is the referee for every engine part in this catalog. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Engine Specifications - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry carries specifications only - capacities, torque figures and clearances for the actual engine are read from the Honda service information for that VIN, which is the referee; no figure is printed in this build because none was verified in a primary Honda source read here. No part is bought for this entry. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28943,29342,29530]);
+], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28943,29342,29530,29901]);

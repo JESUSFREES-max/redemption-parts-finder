@@ -638,8 +638,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission front pump (converter) seal IS fitted on the 8-speed automatic; its number was not verified in this build - the seal is accessible only with the transmission removed, is condemned on proven leak evidence at the converter housing, and is renewed whenever the converter is out. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Transmission Front Pump Seal - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front pump / input seal arrangement IS fitted on the CVT forms (the manual cars carry an input shaft seal instead); no number was verified in this build - the seal form on the actual transmission is the referee, confirmed by VIN, and a seal is condemned on proven leak evidence at its joint, never on mileage alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341,28490,28728,28941,29130,29266,29658]);
+], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341,28490,28728,28941,29130,29266,29658,29898]);
 RPF_REGISTER("g|2066", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

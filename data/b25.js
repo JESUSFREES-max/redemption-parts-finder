@@ -471,5 +471,15 @@ rows: [
 { brand: 'Hyundai', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether the engine water pump on this car is belt-driven by a separate belt, driven by the main drive belt, or electric was not verified in this build, so no belt form or number is printed - confirm the pump drive arrangement on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Water Pump Drive Belt - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Water Pump Drive Belt - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> there is no separate water-pump drive belt service part verified for this generation in this build - the water pump drive arrangement follows the engine fitted (accessory-belt or internal drive by engine form), so the engine on the actual car is the referee and no belt number is printed. A coolant-pump fault is proven at the pump in the water-pump entry. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26673,26863,27080,27302,27512,27733,27943,28153,28573,28966,29354]);
+], [26673,26863,27080,27302,27512,27733,27943,28153,28573,28966,29354,29913]);
