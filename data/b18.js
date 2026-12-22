@@ -165,7 +165,7 @@ rows: [
 companion: 'Held-spec entry — <b>no front-rotor diameter is printed as verified for this car yet:</b> Brembo\'s own catalog is a script-driven widget that returned no product table this pass, so the strong lead — a Brembo 340 mm vented disc (30 mm thick, 27 mm discard) carried in retailer-held Brembo data for the 2018–2024 Tiguan — is reported as a lead only. US Mk2 cars appear to run the large brake only, but <b>check the PR-code sticker or measure the disc before ordering</b>, because sibling MQB cars run 288 mm and 312 mm brakes that look similar. <b>Trap:</b> pad listings crossing to VW 5Q0 698 151 E/H (the 312 mm small-brake pad family, e.g. Akebono ACT2216) do NOT fit the Tiguan\'s large front brake despite appearing in Tiguan searches; the front and rear pad numbers and the rear-rotor split (300 mm solid vs 310 mm vented, drive/trim mapping unverified) are all held this pass rather than guessed. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
 }
 ], [3799,3811,3813,3835,3844]);
-RPF_REGISTER("g|1285", [
+RPF_REGISTER("g|1284", [
 {
 partId: 'belt-tensioner', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Drive Belt Tensioner — 2025 Toyota Tacoma 2.4L Turbo (Automatic Tension)',
@@ -277,7 +277,7 @@ rows: [
 companion: '<b>Held honestly:</b> no belt tensioner part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the live 2025 drive-belt entry records the 2025 book\'s two-belt routing (p.407) this tensioner serves; confirm which belt circuit and by VIN before ordering. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13591,14347,14382,14482,14516,14545,14546,17849,18185,20991,25660]);
-RPF_REGISTER("g|1312", [
+RPF_REGISTER("g|1311", [
 {
 partId: 'steering-rack', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Steering Gearbox / Rack — 2025 Honda Pilot (Electric EPS, 80 A)',
@@ -299,7 +299,7 @@ rows: [
 companion: 'Minder item 9 inspects <b>tie rod ends, steering gearbox and boots</b> (p.653); fuse table p.750 lists <b>EPS 70 A</b> and no steering fluid appears anywhere in the p.763 fluid tables — electric steering, never a hydraulic rack or pump. Motor/ECU integration, ratio and trim splits not printed, HELD by VIN. Alignment and Honda Sensing calibration with the job. Grey rows. Grey rows.'
 }
 ], [13758,13978]);
-RPF_REGISTER("g|1569", [
+RPF_REGISTER("g|1568", [
 {
 partId: 'rear-brake-pads', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'Rear Brake Pads — 2026 Honda Accord (Axle Set, Electric Parking Brake — Number HELD)',
@@ -351,7 +351,7 @@ rows: [
 companion: '<b>Held honestly:</b> same basis as the front entry — brake-package split, no 2026-verified Mopar number, none printed. Pads are an <b>axle set</b>. The rear calipers work with the electric parking brake — follow the service procedure before compressing a rear piston. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17805,17934,17975,18019,18105]);
-RPF_REGISTER("g|1691", [
+RPF_REGISTER("g|1690", [
 {
 partId: 'ac-refrigerant', make: 'Buick', model: 'Enclave', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Buick Enclave (Type and Charge Held to the Under-Hood Label, Per the 2026 Owner\'s Manual)',
@@ -373,7 +373,7 @@ rows: [
 companion: 'Verified instruction, stated so a lookup answers instead of guessing a gas: the genuine 2026 Canyon manual (Capacities and Specifications, p.323) says for <b>Air Conditioning Refrigerant: for the refrigerant type and charge amount, see the refrigerant label under the hood — see your dealer for more information</b>. <b>No refrigerant name or charge weight is printed here</b>, because the manual itself defers to that label and no primary source read this run named it for the 2026 Canyon. Grey rows.'
 }
 ], [20114,20303]);
-RPF_REGISTER("g|1696", [
+RPF_REGISTER("g|1695", [
 {
 partId: 'coolant-reservoir', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Coolant Surge Tank — 2026 GMC Sierra 3500HD (Surge Tank and Pressure Cap Verified in the 2026 Owner\'s Manual; Number HELD)',
@@ -395,7 +395,7 @@ rows: [
 companion: 'Part and location <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) lists the <b>coolant surge tank and pressure cap in the engine compartment overview</b>, places the surge tank <b>on the driver side of the engine compartment</b>, and sets the level at or above the indicated mark, filled to the full cold mark (Cooling System, pp.286-288). For Duramax trucks the supplement carries its own fill procedure — <b>do not use the gas fill procedure on an L5P</b>. Tank number is not printed — held by VIN. Grey rows.'
 }
 ], [20196,20231]);
-RPF_REGISTER("g|1762", [
+RPF_REGISTER("g|1761", [
 {
 partId: 'ball-joint', make: 'Nissan', model: 'Pathfinder', y0: 2026, y1: 2026,
 title: 'Ball Joints — 2026 Nissan Pathfinder (HELD — No Nissan Catalog Number Verified)',
@@ -417,7 +417,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a ball-joint number for the 2026 car, and whether the joint is serviced separately or only with the control arm is a GM catalog question by VIN — do not sell a press-in joint until that line is read. This heavy EV loads its joints harder than the gas car; a gas-Equinox joint never applies. Grey rows are placeholders only.'
 }
 ], [21942,22421]);
-RPF_REGISTER("g|1783", [
+RPF_REGISTER("g|1782", [
 {
 partId: 'wiper-motor', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Motor — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -459,7 +459,7 @@ rows: [
 companion: '<b>Held honestly:</b> no wiper motor part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> diagnose the motor against the switch, fuse/relay and linkage before ordering — a dead wiper is not automatically a dead motor. <b>Carried, labelled:</b> the live 2026 wiper-motor entry holds this same part on this same basis and notes front and any rear motors are separate parts, both HELD by VIN; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22066,22228,22346,25736]);
-RPF_REGISTER("g|1855", [
+RPF_REGISTER("g|1854", [
 {
 partId: 'cabin-air-filter', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 BMW 5 Series (Interior Filter — Number HELD, Order by VIN)',
@@ -481,7 +481,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 U11 microfilter number, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines the two-piece set <b>64116835404</b> (from Feb 2016 production) — carried only; confirm the U11 set by VIN. Grey rows are placeholders only.'
 }
 ], [23007,23162]);
-RPF_REGISTER("g|1918", [
+RPF_REGISTER("g|1917", [
 {
 partId: 'front-brake-rotors', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Front Brake Rotors — 2025 Toyota Camry Hybrid (Pair — Diameter, Thickness And Number HELD, Confirm By VIN)',
@@ -514,7 +514,7 @@ rows: [
 companion: 'Held honestly: the live 2025 Gas layer records that the 2025 owner book prints pedal and pad data only (<b>pad wear limit 0.04 in (1 mm)</b>) — <b>no rotor diameter, thickness, minimum-thickness limit or part number</b> — and no Toyota primary source read this run pins any of them to the 2025 Hybrid, so none is printed rather than borrowed. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records front rotor 43512-0E060; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle; wheel nut torque on refit is 76 ft·lbf per the live 2025 layer. Order by VIN and match the rotors removed. Grey rows are placeholders only.'
 }
 ], [25171,25231,25244]);
-RPF_REGISTER("g|1987", [
+RPF_REGISTER("g|1986", [
 {
 partId: 'ground-strap', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Ground Strap — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

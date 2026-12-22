@@ -562,7 +562,7 @@ rows: [
 companion: '2026 Nissan Murano Owner\'s Manual OM26EA 0Z53U0 (©2025 Nissan North America; official book read via disclosed mirror — Nissan USA manuals selector is dynamic) p.463: <b>wheel nut tightening torque 83 ft-lb (113 N·m)</b> — verified in the 2026 book itself, not assumed from the V6 car (which happens to match). Retighten after 621 mi (1,000 km); no oil or grease on studs or nuts. Thread, seat and number HELD; 20/21-inch alloy fitment by VIN. Grey rows.'
 }
 ], [12070,12216,12237,12274,12358,12389,12419,12454,12567,12662,12688,12720,12749,12785,12818,12883,20457,21860]);
-RPF_REGISTER("g|1123", [
+RPF_REGISTER("g|1122", [
 {
 partId: 'wiper-blades', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
 title: 'Front Wiper Blades — 2025 GMC Terrain (Pair, J-Hook; Lengths HELD)',
@@ -604,7 +604,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026, lengths held</b>: the genuine 2026 manual (pp.231-232) states replacement blades come in different types and are removed in different ways — <b>for proper type and length, see your dealer</b> — so no lengths are claimed here from 2018-2024 data. The front procedure shown is a latch in the middle of the blade on a <b>J-hooked arm</b>; never let the bare arm touch the windshield. Job quantity is a <b>pair</b> (driver plus passenger, lengths to be verified separately). Numbers HELD. Grey rows.'
 }
 ], [12244,12919,13273,20464]);
-RPF_REGISTER("g|1265", [
+RPF_REGISTER("g|1264", [
 {
 partId: 'cv-axle', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'CV Axles / Drive Shafts and Boots — 2025 Nissan Rogue',
@@ -656,7 +656,7 @@ rows: [
 companion: 'Spec entry — <b>the driveline inspection facts are verified for 2024:</b> Kia\'s own 2024 Sportage owner\'s manual (ownersmanual.kia.com, 24MY en_US), read first-hand this run, lists in its Explanation of scheduled maintenance items: <b>Drive shafts and boots</b> — check the drive shafts, boots and clamps for cracks, deterioration or damage, replace damaged parts and repack grease if necessary; and <b>Propeller shaft</b> — check the propeller shaft, boots, clamps, rubber coupling and center bearing rubber the same way (AWD cars). <b>Carried, labelled:</b> the live 2025 Sportage entry\'s interval line — drive shaft inspected every 16,000 mi on the normal table, more frequently severe (2025 book ch.8) — is carried across and labelled; the 2024 schedule table itself was not read this run, so the interval is NOT promoted to verified-2024. <b>Held honestly:</b> corners, FWD/AWD splits, axle seals and every shaft number stay HELD by VIN. Grey rows are placeholders only.'
 }
 ], [13499,13707,13743,13874,25567]);
-RPF_REGISTER("g|1400", [
+RPF_REGISTER("g|1399", [
 {
 partId: 'cabin-air-filter', make: 'Lincoln', model: 'Corsair', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Lincoln Corsair (FP-90, Both Engines)',
@@ -678,7 +678,7 @@ rows: [
 companion: 'Verified first-hand this run, and it is a CHANGE: the 2025 manual Motorcraft Parts table prints <b>cabin air filter FP-90</b>. This catalog live entries run FP-89 for 2020–2022 and FP-103 for 2023–2024 — <b>do not carry FP-103 forward to 2025</b>; batch 631 research had already flagged FP-90 as the 2025 number, and the 2025 book confirms it. No aftermarket cross was verified by Aviator name for FP-90 this run, so none is published. Confirm by VIN if the car shows a different filter on removal. Grey rows.'
 }
 ], [14725,16225]);
-RPF_REGISTER("g|1657", [
+RPF_REGISTER("g|1656", [
 {
 partId: 'washer-fluid', make: 'GMC', model: 'Sierra 2500HD', y0: 2026, y1: 2026,
 title: 'Windshield Washer Fluid — 2026 GMC Sierra 2500HD (Washer Solvent Meeting Regional Freeze Protection — Capacity HELD)',
@@ -720,7 +720,7 @@ rows: [
 companion: '<b>Held honestly:</b> the 2026 sources read first-hand this run (Hyundai USA specifications; the 2026 book\'s lubricants and tire tables) print no washer-fluid specification or reservoir capacity for this car, so none is claimed. Use automotive windshield washer fluid meeting your region\'s freeze protection; never engine coolant, never plain water where it can freeze. Grey rows are placeholders only.'
 }
 ], [19672,19838,20501,20722]);
-RPF_REGISTER("g|1675", [
+RPF_REGISTER("g|1674", [
 {
 partId: 'engine-air-filter', make: 'Ford', model: 'F-250 Super Duty', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Ford F-250 Super Duty 6.7L Diesel (Motorcraft FA-2031 + Foam Pre-Filter FA-1952, Verified for 2026 in the 2026 Owner\'s Manual Motorcraft Table)',
@@ -752,7 +752,7 @@ rows: [
 companion: 'Numbers <b>verified for 2026</b> in the 6.7L Diesel Motorcraft Parts table of the genuine 2026 owner\'s manual: <b>air filter FA-2031 and foam pre-filter FA-1952</b> — the diesel takes BOTH pieces; the book\'s change procedure adds that on diesel applications the arrow on the new element points toward the front of the vehicle, and the foam block in the air-cleaner tray is not to be removed. The gasoline FA-1950 belongs to gas Super Duty trucks — no F-450 pickup takes it. Grey rows.'
 }
 ], [19707,19749,19915]);
-RPF_REGISTER("g|1694", [
+RPF_REGISTER("g|1693", [
 {
 partId: 'water-pump', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Water Pump — 2026 GMC Sierra 3500HD (Cooling Capacities Verified Split by Engine in the 2026 Manuals; Pump Number HELD)',
@@ -774,7 +774,7 @@ rows: [
 companion: 'System <b>verified for 2026, pump number held</b>: gas cooling capacity is <b>14.6 L / 15.4 qt</b> in the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Capacities, p.372), while the 6.6L Duramax supplement (86595977 C, read first-hand this run) (Capacities, p.64) gives the diesel a completely different <b>27.5 L / 29.0 qt engine cooling system plus a separate 1.9 L / 2.0 qt low-temperature cooling circuit</b>. <b>L8T and L5P cooling hardware is not interchangeable, and no pump number is printed in either book — held by VIN and engine.</b> Coolant in both is 50/50 DEX-COOL meeting GMW3420. Grey rows.'
 }
 ], [20193,20229]);
-RPF_REGISTER("g|1703", [
+RPF_REGISTER("g|1702", [
 {
 partId: 'ignition-coils', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 GMC Sierra 3500HD Gas 6.6L V8 (L8T) Only (Spark Plug Service Verified in the 2026 Owner\'s Manual; Coil Number HELD)',
@@ -796,7 +796,7 @@ rows: [
 companion: 'Gas-only, stated plainly: ignition coils exist on the <b>gas 6.6L V8 (L8T)</b> — the Duramax L5P diesel has <b>no ignition coils and no spark plugs</b> (it uses glow plugs / wait-to-start, supplement p.4), so do not order this partId for a diesel. For the gas truck, the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) verifies the ignition service around the coils: <b>replace spark plugs and inspect plug wires and/or boots every 97,500 mi</b> (Maintenance Schedule, p.365) with plug gap <b>0.95-1.10 mm (0.037-0.043 in), preset, do not re-gap</b> (Engine Specifications, p.373). Coil number is not printed — held by VIN. Grey rows.'
 }
 ], [20221,20238]);
-RPF_REGISTER("g|1781", [
+RPF_REGISTER("g|1780", [
 {
 partId: 'cv-axle', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Shafts / Half Shafts — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -848,7 +848,7 @@ rows: [
 companion: '<b>Verified for 2025:</b> EPA FuelEconomy.gov\'s spec data for the 2025 bZ4X AWD lists <b>80 kW AC Synchronous</b> motors (the dual-motor AWD car; the FWD car is single-motor), and the Toyota USA Newsroom 2026 release presents the <b>silicon carbide (SiC) eAxle upgrade as a 2026 change</b> — so the 2025 car\'s drive units are the pre-SiC generation. Shaft part numbers are not printed in either source: HELD. Buy by position (front / rear AWD only) and VIN; a 2026 SiC-era shaft or a Solterra shaft is <b>NEEDS CONFIRMATION</b> for a 2025 car, never assumed interchangeable in either direction. <b>Carried, labelled:</b> the live 2026 layer\'s SiC/338 hp facts are carried here as contrast only, never as 2025 specifications. Grey rows are placeholders only.'
 }
 ], [22060,22219,22302,22336,25706]);
-RPF_REGISTER("g|1904", [
+RPF_REGISTER("g|1903", [
 {
 partId: 'cabin-air-filter', make: 'Porsche', model: 'Panamera', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Porsche Panamera (Number HELD For 2025, Order By VIN)',
@@ -870,7 +870,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 cabin filter number, so none is headlined — the same hold the live 2026 GLB layer carries for this partId. The earlier-year number is named here only as do-not-carry context: <b>A2478300800</b> (later Mercedes numbers A2478301702 and A2478307203 are supersessions of the same filter) is the activated-charcoal element verified in this catalog for the GLB (247) at 2020-2024, with MANN CUK 28 013 / FP 28 013 and Hengst E5965LC recorded there as maker crosses. It is not asserted for 2025 until a 2025 Mercedes source is read. The element sits below the glove compartment. <b>Fence:</b> this filter family is shared across the MFA2 platform in the live layer (A-Class / GLA / EQB entries record the same OE family) — that sharing is live-layer context, not a 2025 verification, and no sibling model\'s entry is a substitute for confirming this car by VIN. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [24416,24546]);
-RPF_REGISTER("g|1960", [
+RPF_REGISTER("g|1959", [
 {
 partId: 'sway-bar-bushing', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Sway Bar Bushing — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1112,7 +1112,7 @@ rows: [
 companion: '<b>Held honestly:</b> sway bar bushings ARE fitted in this range (size follows the bar diameter on the actual truck); no bushing number or bar size was verified in this build, so none is printed - the bar diameter on the actual truck is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25881,26134,26393,26587,26778,27022,27239,27448,27655,27868,28096,28298,28498,28690,28891,29088,29299,29450,29615,29840,30041,30261,30482,30666]);
-RPF_REGISTER("g|2101", [
+RPF_REGISTER("g|2100", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Fluid - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1282,5 +1282,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> windshield washer fluid IS used on every form in this range; no product number was verified in this build, so none is printed - any quality washer fluid meeting the freeze protection for the climate is the honest buy here, and a dead washer is diagnosed at the pump, nozzles and reservoir before fluid is suspected. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Windshield Washer Fluid - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> windshield washer fluid is a universal consumable for this truck; no Mopar number was verified in this build, so none is printed - freeze protection follows the season. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28950,29158,29348,29532,30122,30343]);
+], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28950,29158,29348,29532,30122,30343,30740]);

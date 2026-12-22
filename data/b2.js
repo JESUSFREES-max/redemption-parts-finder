@@ -898,7 +898,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fuel (6.2L V8 Engine) section (pp.304-305) prints <b>premium unleaded gasoline meeting ASTM D4814, posted octane (R+M)/2 of 91 or greater, recommended</b>; 87 may be used if premium is unavailable, with reduced performance and driveability; <b>do not use any fuel labeled E85 or FlexFuel, and no gasoline over 15% ethanol</b>. TOP TIER recommended. <b>EPA disclosure:</b> the EPA\'s 2024 2WD class page read this run lists no 6.2L 2WD Sierra (the 6.2L is a 4WD application in this line), so no EPA MPG is headlined for this engine rather than borrowed from a 4WD page not read or from another engine. Tank (manual): <b>24.0 gal standard/short, 28.3 gal long box</b>. Nothing to order. Grey rows by design.'
 }
 ], [12059,12205,12649,12900,18204,24994]);
-RPF_REGISTER("g|1226", [
+RPF_REGISTER("g|1225", [
 {
 partId: 'engine-specs', make: 'Ford', model: 'Bronco Sport', engine: '2.0L EcoBoost', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Ford Bronco Sport 2.0L EcoBoost I4 (Badlands)',
@@ -921,7 +921,7 @@ rows: [
 companion: '2025 Ford Maverick Owner Manual (Ford, Edition date: 202410) p.368: <b>2.0L EcoBoost, displacement 1,995 cm3 (121.7 in3), compression ratio 10.8:1, firing order 1-3-4-2, coil-on-plug ignition, spark plug gap 0.65-0.75 mm (0.026-0.030 in)</b>. The 2025 book is a facelift-year book (Maverick CFE, Edition date: 202410) and its figures are scoped to 2025 only; 2022-2024 EcoBoost figures in the earlier entries are not assumed to carry over. Grey rows.'
 }
 ], [13150,14398]);
-RPF_REGISTER("g|1720", [
+RPF_REGISTER("g|1719", [
 {
 partId: 'sway-bar-link', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Sway Bar Links — 2026 Chevrolet Trax — HELD (No Number Verified for 2026)',
@@ -973,7 +973,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a sway (stabilizer) bar link number for the 2026 car, or separates link part numbers by axle. Verified architecture only: double-joint spring strut front / five-link rear (press release) — links are bought by axle and VIN, and M50 chassis tuning is not assumed to share the 30 link. Grey rows are placeholders only.'
 }
 ], [20604,22503,22543,22583,22626]);
-RPF_REGISTER("g|1979", [
+RPF_REGISTER("g|1978", [
 {
 partId: 'oil-cooler-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Cooler Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

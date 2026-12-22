@@ -228,7 +228,7 @@ rows: [
 companion: 'Manual Motorcraft Parts tables pp.523-525, engine-stated: <b>6.8L transmission fluid filter FT-202</b>; <b>7.3L and 6.7L diesel ten-speed 10R140 filter FT-221</b>. Engine decides — never order FT-221 for every F-250. Pan gasket, bolts, fluid quantity HELD; fluid MERCON ULV. Grey rows.'
 }
 ], [11703,11751]);
-RPF_REGISTER("g|1326", [
+RPF_REGISTER("g|1325", [
 {
 partId: 'fuses-relays', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Fuses — 2025 Subaru Crosstrek 2.5L',
@@ -260,7 +260,7 @@ rows: [
 companion: 'Fuse ratings are read from the exact-year panels and covers on the car, never guessed or uprated, and never copied from the Hybrid book (separate 540-page book) or the Elantra N book. Panel locations follow the 2025 CN7_PE book for this car only. Grey rows.'
 }
 ], [13919,13953,14009]);
-RPF_REGISTER("g|1605", [
+RPF_REGISTER("g|1604", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Yukon', engine: '6.2L V8', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Yukon (6.2L V8 L87 — DEX-COOL 50/50, 15.1 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -282,7 +282,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual prints <b>6.2L V8 cooling system 15.1 US qt (14.3 L)</b> of <b>DEX-COOL 50/50</b> — the 6.2L holds about half a quart LESS than the 5.3L, a split that is easy to get backwards, so check which engine your XL carries before filling. Grey rows are placeholders only.'
 }
 ], [19129,21241]);
-RPF_REGISTER("g|1803", [
+RPF_REGISTER("g|1802", [
 {
 partId: 'steering-rack', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Steering Rack — 2026 Genesis GV70 (Number HELD)',
@@ -304,7 +304,7 @@ rows: [
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
 ], [22390,22456]);
-RPF_REGISTER("g|1986", [
+RPF_REGISTER("g|1985", [
 {
 partId: 'door-lock-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Door Lock Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -536,7 +536,7 @@ rows: [
 companion: '<b>Held honestly:</b> door lock actuators ARE fitted in the doors in this range (actuator is serviced with the latch on many forms); no number was verified in this build, so none is printed - an actuator is condemned on proven power, ground and motor evidence at the door. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109,28564,28703,28904,29100,29310,29459,29628,29853,30054,30274,30493,30679]);
-RPF_REGISTER("g|1992", [
+RPF_REGISTER("g|1991", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Headlight Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -756,9 +756,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted on every form in this range (form follows trim and model-year facelift); no assembly number was verified in this build, so none is printed - an assembly is condemned on proven damage, moisture or internal lamp failure evidence after circuit causes are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Headlight Assembly - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight assemblies ARE fitted in this range (form follows trim / lamp technology); no number was verified in this build, so none is printed - condemned on proven lens / internal / adjuster evidence, and aim is set after replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160,28580,28779,28981,29195,29382,29515,29714,29920,30135,30356,30557]);
-RPF_REGISTER("g|2026", [
+], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160,28580,28779,28981,29195,29382,29515,29714,29920,30135,30356,30557,30753]);
+RPF_REGISTER("g|2025", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Hose O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -950,7 +960,7 @@ rows: [
 companion: '<b>Held honestly:</b> radiator hose sealing applies in this range (quick-connect / O-ring forms follow the hose end); no seal size or number was verified in this build, so none is printed - every disturbed connection gets a new seal, seated clean, and is pressure-checked after assembly. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469,28672,28869,29072,29283,29695,30021,30241,30509]);
-RPF_REGISTER("g|2033", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Differential Fluid — LSD — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1040,9 +1050,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: rear differential fluid for this truck is covered in the rear-differential-fluid entry - order from that entry. This LSD view exists so the fluid is findable under either tree name; limited-slip / locking forms follow the specification for the axle fitted, verified against the GM owner manual for the actual truck. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Rear Differential Fluid — LSD - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Rear Differential Fluid — LSD - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Rear Differential Fluid — LSD - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Rear Differential Fluid — LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear differential fluid for limited-slip / eLocker forms differs from open-diff specification in additive needs; no specification figure was verified in this build, so none is printed as settled - the axle fitted and the owner manual are the referees. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26013,27636,27849,28479,28930,29418,30095,30316,30531]);
-RPF_REGISTER("g|2157", [
+], [26013,27636,27849,28479,28930,29418,30095,30316,30531,30719]);
+RPF_REGISTER("g|2156", [
 {
 partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Coolant Flange / Outlet - 2018-2024 Toyota Camry (HELD)',
@@ -1064,7 +1084,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant outlet/flange IS fitted at the cylinder-head coolant joint (form differs by engine); its number was not verified in this build - a flange is condemned on proven leak evidence at its joint after its seal is proven, and a plastic flange that has heat-cycled is renewed with its seal, never resealed alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29596,29814]);
-RPF_REGISTER("g|2170", [
+RPF_REGISTER("g|2169", [
 {
 partId: 'front-axle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Front Axle Fluid (general view) - 2016-2021 Honda Civic (HELD)',

@@ -431,7 +431,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> p.349 prints <b>full synthetic dexos1, SAE 5W-30 for the 2.7L L4</b> (SAE 0W-30 may be used below -29 C / -20 F), and its Capacities table (p.436) prints <b>6.0 qt (5.7 L) with filter</b>. <b>Not the V8s\' 0W-20.</b> Oil-life system: change within 600 mi of the message and at least yearly; no additives or flushes (p.349). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [12048,12194,12370,12579,12642,12671,12864,18196,22801,24976]);
-RPF_REGISTER("g|1403", [
+RPF_REGISTER("g|1402", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Hybrid Battery (Traction Battery) — 2025 Lexus UX 300h (Lithium-Ion, 60 Cells, 222 V Nominal)',
@@ -514,7 +514,7 @@ rows: [
 companion: 'A dealer-published 2026 Pacifica Plug-in Hybrid specification summary read first-hand this run (Johnsons of Kingfisher, summarizing the 2026 hybrid book) gives the pack as <b>16 kWh, 96-cell lithium-ion, 360 V nominal</b>, and the 2026 owner\'s manual read this run (p.311) verifies the pack has its own OAT coolant loop (4.5 qt, p.314). Pack, module and service numbers are NOT printed in any source read — HELD. High-voltage work is certified-technician territory. <b>Context:</b> the plug-in hybrid was discontinued during the 2026 model year (multiple 2026 buyer guides read this run) — the 2026 vans built are real, but availability/support planning belongs in the conversation before any pack money moves. Grey rows.'
 }
 ], [14765,14813,17326,17452,17534,17585,22012,22163]);
-RPF_REGISTER("g|1578", [
+RPF_REGISTER("g|1577", [
 {
 partId: 'oil-filter', make: 'Jeep', model: 'Grand Cherokee', engine: '3.6L', y0: 2026, y1: 2026,
 title: 'Oil Filter (Cartridge) — 2026 Jeep Grand Cherokee (3.6L Pentastar V6 — Mopar 68191349AC, CARRIED From the Live WL Entry)',
@@ -536,7 +536,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> cartridge element <b>68191349AC</b>, carried from this catalog\'s live 2019–2024 JL 3.6L entries — labelled carried for 2026, confirm by VIN. Note the live 2025 Wrangler entry HELD this number for that year; the number itself is the verified JL Pentastar cartridge from the earlier entries, and the engine is unchanged. <b>Trap:</b> the 2.0L takes a spin-on, not this cartridge. Changed with the oil (5 qt 0W-20, own entry). Grey rows.'
 }
 ], [18042,18086]);
-RPF_REGISTER("g|1634", [
+RPF_REGISTER("g|1633", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
 title: 'Fuel — 2026 Chevrolet Silverado 2500HD 6.6L Gas (87 Octane, E15 Max Unless Yellow FlexFuel Sticker, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -558,7 +558,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fuel (p.267) recommends <b>regular unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 87 or greater</b>, TOP TIER Approved Gasoline highly recommended (ACDelco Fuel System Cleaner at every oil change or 7,500 miles where TOP TIER is unavailable). <b>Only a truck with a yellow sticker on the fuel door may use E85/FlexFuel</b> (p.268); all other trucks are capped at 15 percent ethanol, and E85 is unsuitable below -18 degrees C. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19601,19769]);
-RPF_REGISTER("g|1829", [
+RPF_REGISTER("g|1828", [
 {
 partId: 'tpms-sensor', make: 'Subaru', model: 'BRZ', y0: 2026, y1: 2026,
 title: 'TPMS Sensor — 2026 Subaru BRZ (System Verified for 2026 With Individual Pressure Display; Sensor Number HELD)',
@@ -580,7 +580,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no 2026 sensor number is printed — held at the 2025 scope in this catalog as well, where the system is a direct Tire Pressure Monitor. Confirm the sensor by VIN before selling one, and reset / relearn the system after a sensor or rotation service per the car\'s manual. A persistent warning with correct placard pressures is a system diagnosis first. Grey rows are placeholders only.'
 }
 ], [22791,22906]);
-RPF_REGISTER("g|1877", [
+RPF_REGISTER("g|1876", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Aviator', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Lincoln Aviator (Number HELD For 2026 — Set Of 6, Order By VIN)',
@@ -612,7 +612,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; this is a V6, and a single plug is never the job). The earlier-year pairing is named here only as do-not-carry context: <b>18852-09070 (NGK stock 97976, dealer-only)</b> is verified in this catalog for the G70 3.3T at 2019-2022 ONLY — the live entry itself holds 2023-2024, so it is not asserted for 2026 either. The live entry also records the Genesis schedule interval of <b>42,000 miles</b> for the turbo cars, carried here as schedule context, not 2026 verification. <b>Warnings:</b> do not substitute the 2.0T or 2.5T plugs. Order by VIN and match the number on a plug removed from the car; buy genuine — counterfeit risk is judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
 }
 ], [23395,24317,24326]);
-RPF_REGISTER("g|2005", [
+RPF_REGISTER("g|2004", [
 {
 partId: 'diverter-valve', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Diverter Valve (Turbo Bypass) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -674,7 +674,7 @@ rows: [
 companion: '<b>Held honestly:</b> boost-bypass control applies only to the forced-induction forms in this range (EcoDiesel turbo, TRX supercharger bypass) and its form follows the engine; no valve number was verified in this build, so none is printed - the valve is condemned on proven control / diaphragm evidence with vacuum and wiring proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25982,28422,28825,30193,30426,30606]);
-RPF_REGISTER("g|2040", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'washer-reservoir', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Washer Reservoir — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -894,9 +894,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted on every form in this range; no reservoir number was verified in this build, so none is printed - a reservoir is condemned on proven cracking / leak evidence, and the pump and level sensor are proven before the tank is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Washer Reservoir - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a washer reservoir IS fitted on every form in this range; no number was verified in this build, so none is printed - condemned on proven cracking / leak evidence. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26021,26209,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531,28747,28951,29159,29349,29487,29702,29908,30123,30344,30547]);
-RPF_REGISTER("g|2052", [
+], [26021,26209,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531,28747,28951,29159,29349,29487,29702,29908,30123,30344,30547,30741]);
+RPF_REGISTER("g|2051", [
 {
 partId: 'tire-mobility-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tire Mobility Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1088,7 +1098,7 @@ rows: [
 companion: '<b>Held honestly:</b> a tire mobility kit (compressor / sealant kit in place of a spare) applies only to any form in this range factory-fitted without a spare - most forms carry the under-bed spare covered in the spare-tire entry, so the equipment on the actual truck is the referee; no kit number was verified in this build, so none is printed, and sealant use is a get-home measure only, with the TPMS sensor and tire inspected afterward. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29006,29203,29392,29514,29746,29955,30175,30396]);
-RPF_REGISTER("g|2119", [
+RPF_REGISTER("g|2118", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Cables - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -705,7 +705,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Engine Specifications table (Technical Data p.438) prints <b>6.2L V8 (L87), VIN code L</b>, spark plug gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, gaps preset — re-gapping not recommended; the eighth VIN character is the engine code. <b>Output HELD:</b> the manual prints no horsepower or torque, so none is headlined. Other engines are different designs; interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12046,12192,12609,18195,24974]);
-RPF_REGISTER("g|1397", [
+RPF_REGISTER("g|1396", [
 {
 partId: 'ac-compressor', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'A/C Compressor — 2025 Mercedes-Benz GLC (By Variant/VIN) — HELD',
@@ -747,7 +747,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 compressor number, so none is printed — the same hold as the 2025 layer. What is verified for any compressor job on this car: refrigerant is R-1234yf only, charges split 21.2 oz vs 22.2 oz by variant and PAG oil splits 2.8 oz vs the AMG case (live 2026 ac-refrigerant and ac-compressor-oil entries), and the system should only be serviced by trained technicians certified to SAE Standard J2845. Compressor, clutch and seal numbers stay HELD. Grey rows are placeholders only.'
 }
 ], [14696,15875,22992,23062]);
-RPF_REGISTER("g|1413", [
+RPF_REGISTER("g|1412", [
 {
 partId: 'radiator', make: 'Acura', model: 'RDX', engine: '2.0L Turbo (K20C4)', y0: 2025, y1: 2025,
 title: 'Radiator — 2025 Acura RDX — Number HELD; Cap/Level Procedure In Companion',
@@ -779,7 +779,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a radiator number to the 2025 Hybrid</b>, so none is printed rather than borrowed. The live 2025 Gas layer holds its radiator number the same way, and the only other Highlander radiator entry is a held 2020-2022 gas record — neither scopes onto the Hybrid. <b>Trap:</b> the Hybrid’s cooling system has two circuits (engine circuit 10.5 US qt and power control unit circuit 2.0 US qt, both verified live at this scope) — confirm the radiator’s circuit and its fan/shroud fitment by VIN before ordering, and never substitute the gas car’s radiator on a part-number guess. Grey rows are placeholders only.'
 }
 ], [14952,25237,25248]);
-RPF_REGISTER("g|1488", [
+RPF_REGISTER("g|1487", [
 {
 partId: 'key-fob-battery', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Key Fob (Smart Key) Battery — 2025 Land Rover Defender (CR2032, Positive Side UP)',
@@ -800,7 +800,7 @@ rows: [
 companion: 'Verified in Land Rover own handbook text (JLR Topix, read first-hand this run — the same smart-key battery procedure carried in the live 2025 Defender entry from its handbook): when the <b>SMART KEY BATTERY LOW</b> message shows, fit a <b>new and unused CR2032 battery with the positive (+) side upward</b>; use the emergency key blade to separate the smart key body, avoid touching the new battery (finger moisture and oil reduce life and corrode contacts), and if the low-battery warning does not clear, the replacement battery was not new. No verified specific listing yet — grey rows.'
 }
 ], [15675,16508]);
-RPF_REGISTER("g|1610", [
+RPF_REGISTER("g|1609", [
 {
 partId: 'engine-specs', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 Ram 2500 (6.7L Cummins High-Output Turbo Diesel — 430 hp / 1,075 lb-ft, TorqueFlite HD 8-Speed, Verified for 2026 in Ram Primary Sources)',
@@ -822,7 +822,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Ram\'s own 2026 Ram 3500 Capability material (ramtrucks.com, read first-hand this run) rates the <b>available High-Output 6.7L Cummins Turbo Diesel at 430 maximum horsepower and 1,075 lb-ft</b>, with <b>maximum diesel towing 36,610 lb and maximum diesel payload 6,050 lb, properly equipped</b> — the towing figure no other Ram reaches. The genuine 2026 Owner\'s Manual (E5) carries full 6.7L diesel sections — fuel and biodiesel rules (pp.347-348), fluids (pp.350-351), capacities (p.354) and its own diesel Maintenance Plan (pp.291-293) — <b>the HD book integrates the diesel; no separate Cummins supplement was needed or used</b>. The HO is the only diesel in the 2026 3500 material read — the lower-output chassis-cab diesel tune is a different truck and is never scoped here. Grey rows.'
 }
 ], [19514,19556]);
-RPF_REGISTER("g|1920", [
+RPF_REGISTER("g|1919", [
 {
 partId: 'rear-brake-pads', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Volkswagen Golf R (Axle Set — Number HELD, Confirm By VIN)',
@@ -844,7 +844,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its rear pad number the same way and records that the 2025 car’s parking brake is <b>electric</b> — the caliper service mode must come from Toyota service information before rear calipers are touched, never forced. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records rear pad kit 04466-02430 on the same FMPC joint row (shim kit 04946-02160, fit kit 04948-02180); its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only.'
 }
 ], [25205,25243]);
-RPF_REGISTER("g|1982", [
+RPF_REGISTER("g|1981", [
 {
 partId: 'tie-rod-inner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod Inner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -876,7 +876,7 @@ rows: [
 companion: '<b>Held honestly:</b> inner tie rods ARE fitted inside the steering rack boots; their numbers were not verified in this build - an inner rod is condemned on proven play measurement with the outer end disconnected, by side, and the boot is renewed if it is split. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25918,26132,29838]);
-RPF_REGISTER("g|2138", [
+RPF_REGISTER("g|2137", [
 {
 partId: 'spare-tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Spare Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1048,7 +1048,7 @@ rows: [
 companion: '<b>Held honestly:</b> a spare tire IS fitted on the forms in this range so equipped (size follows the truck form - full-size and temporary forms both appear); no spare size or number was verified in this build, so none is printed - the spare and door-jamb label on the actual truck are the referee, and a spare is condemned on proven age, tread or damage evidence and kept inflated to its label pressure. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29512,29744,29953,30173,30394,30586]);
-RPF_REGISTER("g|2147", [
+RPF_REGISTER("g|2146", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Headlight Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1208,5 +1208,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight light sources ARE fitted on every form in this range (replaceable-bulb and sealed LED forms differ by trim and are not interchangeable); no bulb number was verified in this build, so none is printed - the lamp form on the actual truck is the referee, and an outage is proven at power, ground and the lamp before a bulb is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Headlight Bulb - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight bulb form follows the lamp fitted (halogen / LED forms differ by trim - LED forms are serviced as assemblies); no bulb number was verified in this build, so none is printed - the lamp on the actual truck is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28980,29713,29919,30134,30355,30556]);
+], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28980,29713,29919,30134,30355,30556,30752]);

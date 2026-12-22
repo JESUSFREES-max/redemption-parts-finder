@@ -844,7 +844,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 companion: 'DRiV/FEL-PRO: <b>BS 40739 rear, Terrain 2018-2020 2.0L, qty 1</b> (same page lists 2010-17 2.4L separately — not merged). Transmission-out job; diagnose PCV crankcase pressure first. 1.5L rear seal held unverified. No verified specific listing yet — grey rows.'
 }
 ], [9558,9660]);
-RPF_REGISTER("g|1114", [
+RPF_REGISTER("g|1113", [
 {
 partId: 'spare-tire', make: 'Ram', model: '1500', y0: 2025, y1: 2025,
 title: 'Spare Tire — 2025 Ram 1500 (Collapsible, Compact or Full Size by Equipment)',
@@ -866,7 +866,7 @@ rows: [
 companion: 'Manual spare location/removal p.233; pp.285-286 list <b>matching original, compact, full size and limited use, each if equipped</b>. Do not assume matching full size; size/pressure per placard, equipment <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12128,12304]);
-RPF_REGISTER("g|1395", [
+RPF_REGISTER("g|1394", [
 {
 partId: 'rear-brake-pads', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Mercedes-Benz GLC (By Variant/VIN) — HELD',
@@ -928,7 +928,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a pad set number to the 2026 U11, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines rear pad set <b>34216860403</b> from BMW NA\'s F48 bulletin — carried only; confirm by VIN and match the shape against your old pads. Pads are replaced as an <b>axle set</b>. <b>Service note (carried):</b> the rear calipers carry the electric parking brake — put them in service mode with a scan tool before pushing pistons back, never force them. Grey rows are placeholders only.'
 }
 ], [14687,15870,22987,23015,23053,23169]);
-RPF_REGISTER("g|1508", [
+RPF_REGISTER("g|1507", [
 {
 partId: 'washer-fluid', make: 'Mazda', model: 'MX-5 Miata', y0: 2025, y1: 2025,
 title: 'Washer Fluid — 2025 Mazda MX-5 Miata (Windshield Washer Only — Book Prints No Reservoir Capacity)',
@@ -950,7 +950,7 @@ rows: [
 companion: 'Spec entry: the 2025 books cover the windshield washer in the DIY maintenance items but print <b>no reservoir capacity and no fluid specification</b> beyond ordinary windshield washer fluid (with antifreeze protection where winters require it) — so no litre figure is asserted here rather than borrowed from another Lexus. One reservoir serves the windshield only: this coupe has <b>no rear wiper and no rear washer</b>. Fill to the neck. Grey rows.'
 }
 ], [15961,16006]);
-RPF_REGISTER("g|1886", [
+RPF_REGISTER("g|1885", [
 {
 partId: 'transmission-fluid', make: 'MINI', model: 'Countryman', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 MINI Countryman Gas (Automatic AM-S7 Gearbox Verified For 2026 — Fluid HELD, As In The Live 2025 U25 Layer)',
@@ -972,7 +972,7 @@ rows: [
 companion: 'Verified for 2026: the gearbox assignment — EPA FuelEconomy.gov lists every 2026 Cooper Hardtop configuration read this run as <b>Automatic (AM-S7)</b>; there is no manual 2026 car in the EPA list, and the live manual-transmission entry ends at 2022, so no manual entry is built for 2026. HELD honestly: the fluid itself — no 2026 primary source read this run prints a fluid name, number or capacity, and the live Cooper Hardtop layer already HELD the dedicated dual-clutch fluid number for its 2019-on DCT cars. <b>Critical trap carried from the live layer:</b> the F56 Aisin Steptronic ATF 6 bottle (83222355599) in the live automatic entry is for those Aisin cars only and must never be poured into a dual-clutch car on a shared listing — resolve by the transmission code on the car, never by model name. Identify by VIN/unit at a MINI counter. Grey rows are placeholders only.'
 }
 ], [23601,24300]);
-RPF_REGISTER("g|2065", [
+RPF_REGISTER("g|2064", [
 {
 partId: 'pump-union-o-ring', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Pump Union O-Ring — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — pump pipe-union sealing not proven either way)',
@@ -994,7 +994,7 @@ rows: [
 companion: '<b>Held honestly:</b> a water pump O-ring IS fitted on this car - American Honda TSB 17-063 for the 2013-16 CR-V directs installing the water pump (verified 19200-5A2-A01 for 2015-16, batch 1369) with a new O-ring and torquing the bolts to 12 N·m (9 lb-ft). The TSB names the pump and the drive belt but gives NO O-ring part number, and no Honda dealer catalog page confirming a separate pump union O-ring number for the 2016 car was read in this build, so no number is printed - the O-ring may be supplied with the pump or as the verified mounting gasket in this batch (19222-5LA-A01); confirm by VIN before ordering a separate O-ring. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26122,26382]);
-RPF_REGISTER("g|2165", [
+RPF_REGISTER("g|2164", [
 {
 partId: 'drive-belt', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt (general view) - 2018-2024 Toyota Camry (HELD)',

@@ -607,7 +607,7 @@ rows: [
 companion: 'Spec entry — OM10634U p.383 (2020) and OM10684U p.397 (2021): <b>lithium battery CR2032</b>, including the vehicles-without-smart-key procedure, plus terminal facing up. <b>Trap:</b> a 2018 non-smart key takes CR1620 per its own book — year matters. 2019 and 2022 key pages were not read this pass, so they are not claimed. No verified specific listing yet — grey rows.'
 }
 ], [8237,9092]);
-RPF_REGISTER("g|1432", [
+RPF_REGISTER("g|1431", [
 {
 partId: 'rear-brake-pads', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Honda Passport (FMSI D1724)',
@@ -629,7 +629,7 @@ rows: [
 companion: 'Rear pads to <b>FMSI D1724</b> — the fitment already verified for the 2017-2025 Ridgeline in this catalog\'s depth build (Honda 43022-TG7-A00 / 43022-TZ5-A00 family). Service trigger from the 2025 book: inspect front and rear brakes and check parking brake adjustment at every <b>B service</b> (read first-hand); the book prints no pad number (disclosed). This truck has an electric parking brake — follow the service procedure for the rear calipers rather than forcing the pistons back. Grey rows.'
 }
 ], [15161,15194]);
-RPF_REGISTER("g|1609", [
+RPF_REGISTER("g|1608", [
 // Batch 929: Ram 2500 2026 first layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
@@ -653,7 +653,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Ram\'s own 2026 Ram 3500 Capability material (ramtrucks.com, read first-hand this run) rates the <b>6.4L HEMI V8 at 405 maximum horsepower and 429 lb-ft</b>, with <b>maximum gas towing 18,150 lb and maximum gas payload 7,590 lb, properly equipped</b>. The genuine 2026 Owner\'s Manual (E5, vehicleinfo.mopar.com, read first-hand this run) carries full 6.4L gasoline sections — fuel (p.345), fluids (pp.348-349), capacities (p.353) and its own Maintenance Plan (p.288). <b>Two engines only for 2026</b> — this HEMI and the High-Output 6.7L Cummins (own entry). <b>2500 fence:</b> the Ram 2500\'s maximum gas payload is 3,930 lb — that is the smaller truck\'s figure, never this one-ton\'s. <b>Trap:</b> Ram 1500 HEMI figures (395 hp) and Ram 3500 Chassis Cab figures are different trucks and are NOT used here. Grey rows.'
 }
 ], [19513,19555]);
-RPF_REGISTER("g|1655", [
+RPF_REGISTER("g|1654", [
 {
 partId: 'serpentine-belt', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Drive Belts — 2026 GMC Sierra 2500HD Duramax (Engine Belt Routing Single/Dual Generator Plus Separate Fan Drive Belt, Verified for 2026 — Belt Numbers HELD)',
@@ -675,7 +675,7 @@ rows: [
 companion: '<b>Routing verified for 2026, numbers held:</b> the genuine 2026 Duramax supplement\'s Engine Drive Belt Routing page (p.65) prints <b>single-generator and dual-generator routings plus a separate Fan Drive Belt Routing</b> — this diesel runs TWO belts, and which engine belt a truck takes depends on its generator fitment. No belt part number is printed in the supplement or the owner\'s manual, so none is headlined. Match generator count and belt length off YOUR truck and confirm by VIN. Grey rows.'
 }
 ], [19655,19828]);
-RPF_REGISTER("g|1746", [
+RPF_REGISTER("g|1745", [
 {
 partId: 'front-brake-rotors', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Kia EV9 (14.2 in Vented Disc — Rotor Number HELD)',
@@ -717,7 +717,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (spec data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>4-wheel antilock, 4-wheel disc brakes with DURALIFE rotors</b> for this truck. <b>Carried, labelled:</b> the live 2026 layer prints no rotor diameter, thickness or number either — it warns that improperly torqued wheel nuts can lead to brake pulsation and rotor damage and sets wheel nut torque at <b>140 lb ft (190 Nm)</b> — and the live 2025 layer\'s front-brake-pads entry records pads replaced as complete axle sets under a Brake Pad Life system; both carried as context only, never as a 2025 rotor source. Rotor fitment splits by SRW vs DRW and front axle rating; confirm by VIN, and never borrow a Silverado 3500HD rotor figure for this GMC. Grey rows are placeholders only.'
 }
 ], [21045,21217,25778,25797]);
-RPF_REGISTER("g|1972", [
+RPF_REGISTER("g|1971", [
 {
 partId: 'transmission-mount', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Mount — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -947,5 +947,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission / transfer-case mount IS fitted on every form in this range (form follows drivetrain); no mount number was verified in this build, so none is printed - a mount is condemned on proven separation, sag or fluid-soak evidence, inspected with the drivetrain supported. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-mount', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Transmission Mount - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted in this range; no number was verified in this build, so none is printed - condemned on proven separation / collapse evidence. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25901,26195,26435,26530,26839,26993,27210,27419,27643,27856,28070,28261,28486,28724,28937,29126,29262,29425,29654,29894,30102,30323,30535]);
+], [25901,26195,26435,26530,26839,26993,27210,27419,27643,27856,28070,28261,28486,28724,28937,29126,29262,29425,29654,29894,30102,30323,30535,30725]);

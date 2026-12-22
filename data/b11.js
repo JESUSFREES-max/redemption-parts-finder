@@ -1062,7 +1062,7 @@ rows: [
 companion: '<b>Held honestly:</b> spark plugs ARE fitted on every gasoline/hybrid engine in this range (the Lightning EV form has none); per-engine numbers are covered in the engine-scoped entries for this truck family (for example SP-578 for the 3.5L EcoBoost in its scoped entry) - no additional blanket 2021-2024 number was verified in this build, so none is printed here; the engine fitted to the actual truck and its scoped entry are the referee, and a plug is condemned on proven wear / fouling evidence, gapped and torqued to the scoped specification. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [11893,27770,27949,29312,30278]);
-RPF_REGISTER("g|1320", [
+RPF_REGISTER("g|1319", [
 {
 partId: 'transmission-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Toyota Corolla CVT (Serviceability Not Printed)',
@@ -1084,7 +1084,7 @@ rows: [
 companion: 'The 2025 book covers CVT fluid at pp.511 and 454 and inspects CVT fluid in the schedule (pp.495-507) but <b>names no owner-serviceable CVT filter, strainer, pan or gasket</b> — internal and external filter serviceability is <b>NEEDS CONFIRMATION</b> from Nissan service information before any filter kit is sold for this car. Do not confuse this with the in-tank fuel filter, which the book calls maintenance-free at p.492. Grey rows.'
 }
 ], [13793,14129]);
-RPF_REGISTER("g|1371", [
+RPF_REGISTER("g|1370", [
 {
 partId: 'coolant-reservoir', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Coolant Reservoir — 2025 Toyota Highlander 2.4L Turbo (FULL / LOW Lines)',
@@ -1186,7 +1186,7 @@ rows: [
 companion: '<b>Held honestly:</b> no coolant reservoir part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the genuine 2025 Owner Manual (p.405-406, read first-hand in the batch 1311 run) gives the system this reservoir serves — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b>, Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14368,14454,14487,14520,14575,14647,14815,17620,22189,25668]);
-RPF_REGISTER("g|1997", [
+RPF_REGISTER("g|1996", [
 {
 partId: 'timing-chain-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Chain Tensioner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1418,7 +1418,7 @@ rows: [
 companion: '<b>Held honestly:</b> timing chain tensioners ARE fitted on every engine in this range; no tensioner number was verified in this build, so none is printed - a tensioner is condemned on proven bleed-down / rattle evidence pinpointed to it, with oil level and pressure proven first. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25945,26042,26303,26485,26696,26913,27130,27347,27564,27778,27992,28203,28408,28611,28811,29013,29207,29542,29749,29959,30179,30412,30592]);
-RPF_REGISTER("g|2007", [
+RPF_REGISTER("g|2006", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Cam Adjuster Magnet Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1612,7 +1612,7 @@ rows: [
 companion: '<b>Held honestly:</b> cam-phaser / adjuster sealing applies on the VVT engines in this range (Pentastar and HEMI forms differ); no seal number was verified in this build, so none is printed - a leak is proven at the adjuster / phaser joint on the actual engine before a seal is ordered. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25984,26609,26743,26940,27157,27374,27591,27805,28017,28435,28638,28836,29040,29234,29569,29986,30205,30438,30619]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2034", [
 {
 partId: 'transmission-output-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Output Shaft Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1822,5 +1822,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission / transfer-case output shaft seal IS fitted in this range (form follows drivetrain); no seal number was verified in this build, so none is printed - a seal is condemned on proven leak evidence at the yoke, and the yoke surface is inspected before the new seal seats. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Transmission Output Shaft Seal - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission / transfer-case output seal applies in this range (form follows 2WD vs 4WD); no number was verified in this build, so none is printed. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26015,26198,26538,26842,26996,27213,27422,27646,27859,28073,28264,28489,28727,28940,29129,29265,29657,29897,30105,30326,30538]);
+], [26015,26198,26538,26842,26996,27213,27422,27646,27859,28073,28264,28489,28727,28940,29129,29265,29657,29897,30105,30326,30538,30728]);

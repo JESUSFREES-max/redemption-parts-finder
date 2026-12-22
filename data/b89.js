@@ -316,7 +316,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Fuel Requirements (pp.281-282) and Fluids table (p.283) state the 3.6L is designed for <b>high-quality unleaded regular gasoline, 87 octane (R+M)/2, 0-15% ethanol</b>; <b>premium provides no benefit</b> in this engine; <b>do NOT use E-85, gasoline containing methanol, or blends over 15% ethanol</b>; TOP TIER Detergent Gasoline is recommended and MMT is not recommended. Heavy knock means a dealer visit immediately. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [9200,19067,19349]);
-RPF_REGISTER("g|1414", [
+RPF_REGISTER("g|1413", [
 {
 partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Kia Sorento 2.5L (Replace Every 96,000 Miles) — Number HELD From The Book',
@@ -358,7 +358,7 @@ rows: [
 companion: 'Set of 4 — the quantity the job needs. Schedule reporting of the 2027 books (read this run) puts Hybrid plug replacement at the same <b>48,000 mi</b> as the gas car. <b>Held honestly:</b> no plug number or gap for the G2.5 T-GDi HEV was verified from a Kia primary source this run, so none is printed, and the gas car\'s held status is not borrowed as a number. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [14999,15000,17429,17446]);
-RPF_REGISTER("g|1436", [
+RPF_REGISTER("g|1435", [
 {
 partId: 'washer-fluid', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Windshield Washer Fluid — 2025 Toyota Grand Highlander Hybrid (Washer Fluid Only — Capacity HELD)',
@@ -400,7 +400,7 @@ rows: [
 companion: 'Washer fluid only in the washer reservoir (under the hood, item 6 in the 2025 manual\'s engine-compartment overview) — never engine coolant additive or antifreeze. The manual covers the windshield washer system and its heated jets but prints no tank capacity for the 2025 car in the sections read this run, so the capacity stays HELD rather than borrowed from secondary web figures. Fill to the neck and check whenever the oil level is checked. Grey rows.'
 }
 ], [15274,15348,15608,15761]);
-RPF_REGISTER("g|1477", [
+RPF_REGISTER("g|1476", [
 {
 partId: 'headlight-bulb', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Headlights / Exterior Lights — 2025 BMW X7 (All LED, Book p.392 — No Replaceable Bulb)',
@@ -442,7 +442,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X7 Owner\'s Manual (part no. 01405A7B198 - II/23), Lights and bulbs, p.381</b> — <b>all headlights and other lights use at least LED technology</b>, and in the event of a fault the manufacturer recommends having the work performed by an authorized or qualified service partner — there is <b>no replaceable bulb</b> to order for this car. The same section covers the headlight glass: the inside can fog in cool or humid weather and clears with the lights on; persistent water droplets mean the headlight needs checking, not a bulb. Do not order a halogen or HID capsule for this car on the strength of a generic bulb guide. Assembly numbers stay held (see the headlight-assembly entry), order by VIN. Grey rows are placeholders only.'
 }
 ], [15499,15720,16598,25115]);
-RPF_REGISTER("g|1562", [
+RPF_REGISTER("g|1561", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Pilot', y0: 2026, y1: 2026,
 title: 'TPMS Sensor — 2026 Honda Pilot (Number HELD)',
@@ -464,7 +464,7 @@ rows: [
 companion: 'Held honestly: the live 2025 CX-5 entry held the TPMS sensor number and this run verified none for the 2026 car, so none is printed. One sensor per wheel; stems, seals and nuts are serviced with the sensor, and a sensor swap is finished with the car\'s relearn procedure. A light that flashes at start-up before staying on is a system/sensor fault, not low pressure. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17719,17898]);
-RPF_REGISTER("g|1763", [
+RPF_REGISTER("g|1762", [
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Brake Hoses — 2026 Toyota Tacoma 2.4L Turbo (DOT 3 / DOT 4 System — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
@@ -566,7 +566,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake hose part number, routing or length naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Hoses are position-specific (front/rear, left/right) — confirm by position and VIN. <b>Carried, labelled:</b> the existing 2025 brake-fluid entry records <b>GM approved DOT 4</b> fluid from the 2025 manual — the fluid this hose carries — and the live 2026 Sierra 3500HD layer holds hoses on this same held basis; both carried as labelled context only, never as a 2025 hose number. Grey rows are placeholders only.'
 }
 ], [22003,22049,22087,22131,22174,22249,22293,22320,25747,25767]);
-RPF_REGISTER("g|1942", [
+RPF_REGISTER("g|1941", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -748,7 +748,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear brake rotors ARE fitted on every form in this range; no rotor number was verified in this build, so none is printed - a rotor is condemned on proven thickness / runout evidence measured at the rotor. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25848,26113,26322,26503,26764,27049,27266,27475,27697,27909,28805,28877,29288,29601,29826,30027,30247,30652]);
-RPF_REGISTER("g|1955", [
+RPF_REGISTER("g|1954", [
 {
 partId: 'heater-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -978,5 +978,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hoses ARE fitted on every form in this range (routing follows the engine); no hose number was verified in this build, so none is printed - a hose is condemned on proven swelling, cracking or leak evidence, and its quick-connect ends are inspected at the same time (see heater-hose-connector). (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Heater Hose - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Heater Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted on every form in this range; no hose number was verified in this build, so none is printed - condemned on proven swelling / cracking / leak evidence at the hose. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25875,26218,26457,26677,26867,27084,27306,27516,27737,27947,28157,28363,28577,28756,28970,29166,29358,29537,29711,29917,30132,30353,30554]);
+], [25875,26218,26457,26677,26867,27084,27306,27516,27737,27947,28157,28363,28577,28756,28970,29166,29358,29537,29711,29917,30132,30353,30554,30750]);

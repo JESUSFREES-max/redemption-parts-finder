@@ -747,7 +747,7 @@ rows: [
 companion: 'Verified for 2024 from primary sources read first-hand this run. The <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fuel section (p.304) prints, for the <b>2.7L L4 and 5.3L V8: regular unleaded gasoline meeting ASTM D4814, posted octane (R+M)/2 of 87 or greater</b>; TOP TIER Detergent Gasoline recommended; no yellow-sticker E85 route exists for the 2.7L — <b>no E85, max 15% ethanol</b> on a non-FlexFuel truck (pp.304-305). <b>EPA gate:</b> EPA FuelEconomy.gov\'s 2024 Standard Pickup Trucks 2WD class page lists the 2024 GMC Sierra 2WD 2.7L 8-spd at <b>20 MPG combined (18 city / 22 hwy)</b> and a second 2.7L configuration at 19 combined (17/21) — configuration splits exist, so no single MPG is headlined as universal. Tank (manual pp.436-437): <b>24.0 gal standard/short box, 28.3 gal long box</b>. This entry exists so the spec is on the record — there is nothing to order. Grey rows by design.'
 }
 ], [12057,12203,12343,12375,12407,12548,12617,12650,12673,12706,12735,12872,12959,17902,18202,20483,22810,24992]);
-RPF_REGISTER("g|1388", [
+RPF_REGISTER("g|1387", [
 {
 partId: 'wiper-blades-front', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Front Wiper Blades — 2025 Volkswagen ID.4 (Same Length And Design Only) — Sizes HELD',
@@ -769,7 +769,7 @@ rows: [
 companion: 'The 2025 UX 300h Owner Manual pages read in this run print <b>no front wiper blade lengths or numbers</b> — HELD for 2025 (the wiper replacement pages were not among the pages verified first-hand before the read window closed; see the research notes). No length is borrowed from the UX 200/250h books or from retailer fitment charts — measure both blades on the exact car. Grey rows.'
 }
 ], [14619,14771]);
-RPF_REGISTER("g|1662", [
+RPF_REGISTER("g|1661", [
 {
 partId: 'fuel-tank', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Ford F-250 Super Duty (Gas 34 gal / 48 gal at 176-in Wheelbase; Diesel 29 / 34 / 48 gal by Wheelbase, Verified for 2026 in the 2026 Owner\'s Manual and Ford Media Specifications)',
@@ -791,7 +791,7 @@ rows: [
 companion: 'Capacities <b>verified for 2026 for the F-350</b>: the genuine 2026 owner\'s manual (Fuel Tank Capacity - Gasoline / - Diesel, printed pp.216-217), complete-vehicle lines only: <b>gas 34.0 gal for every wheelbase except 176-in, which takes 48.0 gal; diesel 29.0 gal (142/148-in wheelbase), 34.0 gal (160/164-in), 48.0 gal (176-in)</b>. Ford Media\'s 2026 Technical Specifications print the same ladder by cab and do NOT split it by model — the F-350 (SRW or DRW) takes these same complete-vehicle tanks; that sameness was read in both sources this run, not assumed from the F-250 layer. The incomplete-vehicle and aft-axle tank lines in the shared Super Duty book are chassis-cab figures and are NOT claimed for an F-350 pickup. Confirm your wheelbase before ordering; tank, pump module and sender numbers HELD by VIN. Grey rows.'
 }
 ], [19684,19726]);
-RPF_REGISTER("g|2089", [
+RPF_REGISTER("g|2088", [
 {
 partId: 'half-shaft-drive-axle', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Half Shaft / Drive Axle — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -981,5 +981,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: the front drive axles for this truck are covered in the cv-axle entry - order from that entry. This general view exists so the axle is findable under either tree name; the diagnostic standard is the same - proven boot / joint evidence pinpointed to the side. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Half Shaft / Drive Axle - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: half shafts / drive axles for this truck are also covered in the cv-axle entry for 4WD front forms, and the rear is a solid axle with shafts - order from the verified entry where one exists. This view exists so the part is findable under either tree name. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26180,26424,26524,26824,26978,27195,27404,27629,27843,28055,28246,28472,28709,28923,29111,29247,29412,30308,30525]);
+], [26180,26424,26524,26824,26978,27195,27404,27629,27843,28055,28246,28472,28709,28923,29111,29247,29412,30308,30525,30712]);

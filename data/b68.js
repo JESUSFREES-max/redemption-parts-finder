@@ -470,7 +470,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Toyota-tier glass number was verified first-hand this run, so none is printed. Windshield replacement on this car is <b>professional-install work</b>: the glass is bonded, carries the rain-sensor / antenna equipment where fitted, and a poor bond is a structural and leak problem. Order by VIN and equipment, never by model name alone. Grey rows.'
 }
 ], [11497,25438]);
-RPF_REGISTER("g|1192", [
+RPF_REGISTER("g|1191", [
 {
 partId: 'cabin-air-filter', make: 'Nissan', model: 'Murano', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Nissan Murano (In-Cabin Microfilter, 11,250-mi Steps)',
@@ -502,7 +502,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.488: in-cabin microfilter within the instrument panel, dealer service recommended, replace early if airflow drops or windows fog; the schedule replaces it at <b>11,250-mi steps</b>. Number HELD rather than carried from the V6 car\'s 27277-3JC1A; <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12807,20963,21849]);
-RPF_REGISTER("g|1279", [
+RPF_REGISTER("g|1278", [
 {
 partId: 'coolant-reservoir', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'Engine Coolant Reservoir and Pressurized Cap — 2025 Toyota RAV4 Gas',
@@ -534,7 +534,7 @@ rows: [
 companion: '<b>Held honestly:</b> no reservoir or cap number for the 2026 truck was verified this run — the same hold as the live 2025 entry. Never remove the cap with the engine hot. The coolant level is checked between the FULL and LOW lines on the reservoir. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13557,13590,17848]);
-RPF_REGISTER("g|1601", [
+RPF_REGISTER("g|1600", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 GMC Yukon (5.3L V8 L84 — 355 hp / 383 lb-ft, Verified for 2026 in GMC Pressroom Specifications)',
@@ -557,7 +557,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet (read first-hand this run) lists the <b>5.3L V8 standard on Elevation and AT4</b> at <b>355 hp / 383 lb-ft, bore x stroke 3.78 x 3.62 in (96 x 92 mm), cast aluminum block and head, direct injection with Dynamic Fuel Management</b> — the sheet covers the XL by name, so this is XL verification, not a short-Yukon figure borrowed across. The 2026 owner\'s manual (combined Yukon/Yukon XL book) names this engine <b>L84, VIN code D</b>. XL wheelbase is <b>134.1 in (3,407 mm)</b> against the short truck\'s 120.9 in — the engine is shared, the body is not. Grey rows are placeholders only.'
 }
 ], [19122,21235]);
-RPF_REGISTER("g|1698", [
+RPF_REGISTER("g|1697", [
 {
 partId: 'cooling-fan', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Engine Cooling Fan — 2026 GMC Sierra 3500HD (Clutched Fan Verified in Both 2026 Manuals; Number HELD)',
@@ -579,7 +579,7 @@ rows: [
 companion: 'Type <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Fan) states <b>the vehicle has a clutched engine cooling fan</b> — read first-hand this run at the Engine Fan section (the book\'s line: \'The vehicle has a clutched engine cooling fan\'). The 6.6L Duramax supplement (86595977 C, read first-hand this run) carries its own Engine Fan section for the diesel. Fan and clutch numbers are not printed — held by VIN and engine (L8T vs L5P). Grey rows.'
 }
 ], [20200,20233]);
-RPF_REGISTER("g|1700", [
+RPF_REGISTER("g|1699", [
 {
 partId: 'u-joint', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Universal Joint — 2026 GMC Sierra 3500HD (Driveshaft U-Joints Verified as an Inspection Item in the 2026 Owner\'s Manual; Number HELD)',
@@ -601,7 +601,7 @@ rows: [
 companion: 'Item <b>verified as fitted for 2026, size held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Multi-Point Vehicle Inspection, p.367) lists <b>axle boots or driveshaft and u-joints</b> among the systems a trained technician inspects — confirming this HD truck\'s driveshaft u-joints are a service item, while printing <b>no u-joint size, series or part number</b>. Size differs by shaft position, drive and wheelbase — held by VIN and position, measured on the shaft in hand. Grey rows.'
 }
 ], [20216,20235]);
-RPF_REGISTER("g|1797", [
+RPF_REGISTER("g|1796", [
 {
 partId: 'brake-master-cylinder', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Brake Master Cylinder — 2026 Genesis GV70 (Number HELD)',
@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
 ], [22371,22413]);
-RPF_REGISTER("g|1957", [
+RPF_REGISTER("g|1956", [
 {
 partId: 'ball-joint', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Ball Joint — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -865,7 +865,7 @@ rows: [
 companion: '<b>Held honestly:</b> ball joints ARE fitted on the front suspension in this range (some forms are serviced with the control arm); no joint number was verified in this build, so none is printed - a joint is condemned on proven play measured with the suspension loaded correctly for its design. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25878,26130,26390,26584,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28888,29084,29298,29448,29611,29836,30037,30257,30478,30662]);
-RPF_REGISTER("g|1985", [
+RPF_REGISTER("g|1984", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Ignition Switch — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1107,7 +1107,7 @@ rows: [
 companion: '<b>Held honestly:</b> starting in this range is by push-button / keyless ignition - the switch / module form follows the trim; no number was verified in this build, so none is printed - a start fault is proven at the switch / fob / module evidence before any part is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25923,26146,26399,26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28903,29099,29309,29458,29627,29852,30053,30273,30492,30678]);
-RPF_REGISTER("g|2084", [
+RPF_REGISTER("g|2083", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Upstream (Air/Fuel) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1287,5 +1287,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> upstream air/fuel ratio sensors ARE fitted ahead of the converters on every gasoline/hybrid engine in this range (one per bank); no sensor number was verified in this build - a sensor is condemned on proven response and heater-circuit testing, and an upstream sensor fault is proven before a converter is blamed for its codes. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Oxygen Sensor — Upstream (Air/Fuel) - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> upstream (air/fuel) oxygen sensors ARE fitted in this range; no number was verified in this build, so none is printed - proven on signal and heater evidence pinpointed to the bank. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26171,26815,27070,27275,27706,27918,28132,28333,28536,28731,28956,29143,29332,29474,29675,29872,30078,30299]);
+], [26171,26815,27070,27275,27706,27918,28132,28333,28536,28731,28956,29143,29332,29474,29675,29872,30078,30299,30703]);

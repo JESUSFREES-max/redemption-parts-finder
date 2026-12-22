@@ -586,7 +586,7 @@ rows: [
 companion: 'Manual Cooling System sections by stated engine: all <b>Motorcraft Yellow Prediluted VC-13DL-G, WSS-M97B57-A2</b>. Gas 6.8/7.3 <b>22.5 qt (21.3 L), variant All</b>. Diesel primary <b>31.7 qt, 33.3 with auxiliary radiator</b>; secondary <b>8.2 qt urea-injector cooling, 10.0 with cooled compressor</b> — two systems, do not quote one total blindly. Grey rows.'
 }
 ], [11701,11749]);
-RPF_REGISTER("g|1134", [
+RPF_REGISTER("g|1133", [
 {
 partId: 'transmission-filter', make: 'Chevrolet', model: 'Trailblazer', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Chevrolet Trailblazer (CVT Filter At Severe Service; 9-Speed Fluid Only)',
@@ -618,7 +618,7 @@ rows: [
 companion: 'Service split <b>verified for 2026, number held</b>: the 2026 schedule\'s Severe Service table (p.290) orders, every 45,000 mi, <b>CVT transmission (MRG) — change transmission fluid and filter</b>, while <b>9-Speed Automatic (M3F) — change fluid only</b>. Do not sell a routine 9-speed filter job off this book. Filter, gasket and seal numbers and fluid capacity are HELD for GM catalog/service data — a seal audit is owed with the job. Grey rows are placeholders only.'
 }
 ], [12267,20537,20622]);
-RPF_REGISTER("g|1250", [
+RPF_REGISTER("g|1249", [
 {
 partId: 'complete-transmission', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Transmission — 2025 Hyundai Palisade (8-Speed Automatic, Button Shift, 2WD/AWD)',
@@ -690,7 +690,7 @@ rows: [
 companion: 'Spec entry — <b>the transmission type and fluid are verified for 2024:</b> EPA FuelEconomy.gov lists every 2024 gas Sportage as <b>Automatic (S8)</b> — 8 speeds — and the 2024 Owner Manual lubricants table read first-hand this run specifies <b>ATF 6.87 US qt (6.5 L), SK ATF SP4-M1, MICHANG ATF SP4-M1, S-OIL ATF SP4-M1 or Kia Genuine ATF SP4-M1</b> (the 2024 book prints the name with a hyphen, SP4-M1), genuine fluid only. <b>Carried details, labelled:</b> the live 2025 Sportage entry records the 2025 book for this same-generation car — shift lever with manual gate and paddle shifters if equipped (p.5-11/5-14), and the schedule (ch.8): normal use no service required, severe use replace ATF every 56,000 mi, submerged = change — carried across to the 2024 car and labelled carried; <b>no 2024-book schedule page was read first-hand this run</b>. The hybrid 6-speed never applies. <b>Held honestly:</b> the transmission assembly part number stays HELD — no Kia catalog line pinning one to the 2024 car was verified this run. FWD/AWD by VIN; interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13387,13688,13722,13756,13823,18350,25545]);
-RPF_REGISTER("g|1281", [
+RPF_REGISTER("g|1280", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'Control Arms — 2025 Toyota RAV4 Gas (By Corner)',
@@ -712,7 +712,7 @@ rows: [
 companion: '<b>Held honestly:</b> no control-arm, bushing or ball-joint part number for the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed. Arms are corner- and suspension-system-specific: confirm by corner, suspension system and VIN, and align after replacement. <b>VERIFIED for 2025 context:</b> the genuine 2025 Owner Manual (GMNA-17942154, p.411), read first-hand this run, gives the wheel-off figure this work ends with — <b>wheel nut torque 140 lb ft</b>. The book prints no suspension design specification, so none is claimed for 2025 here. <b>Carried, labelled:</b> the live 2026 Yukon layer verifies independent suspension front and rear for 2026 from GMC Pressroom 2026 specifications and holds these same arm numbers on that basis — that design verification is a 2026 fact, carried as corroboration only and NOT asserted for the 2025 truck on this entry. Grey rows are placeholders only.'
 }
 ], [13575,25628]);
-RPF_REGISTER("g|1441", [
+RPF_REGISTER("g|1440", [
 {
 partId: 'transmission-fluid', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Volvo XC90 8-Speed Geartronic (SPLIT: B5/B6 AW-2 vs T8 AW-1)',
@@ -734,7 +734,7 @@ rows: [
 companion: 'The two 2025 books SPLIT the fluid, each read first-hand this run: mild hybrid book printed p.386 — <b>prescribed transmission fluid AW-2</b>; plug-in hybrid book printed p.409 — <b>prescribed transmission fluid AW-1</b>. Both books add that under normal driving conditions the fluid does not need to be changed during the service life of the transmission, though adverse conditions may require it. <b>Both fluids shown on purpose:</b> AW-1 and AW-2 are not interchangeable on a guess — the powertrain on the badge decides, matching the gearbox split already carried in the live 2018-2024 transmission entry (TG-81SC / AW-1 vs AWF8G45 / AW-2). No capacity or bottle number is printed in either 2025 book, so both stay held. Grey rows.'
 }
 ], [15362,15541]);
-RPF_REGISTER("g|1447", [
+RPF_REGISTER("g|1446", [
 {
 partId: 'ac-desiccant', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'A/C Desiccant Bag — 2025 Tesla Model 3 (Heat Pump Car — Bag Number HELD)',
@@ -756,7 +756,7 @@ rows: [
 companion: 'Held honestly: no Tesla page read this run prints the desiccant bag\'s own part number for the Model Y, in any year. <b>Verified 2025 service context (Tesla Model Y Service Manual procedures, read first-hand):</b> the bag lives in the <b>accumulator</b>, is removed and replaced as its own Desiccant (Remove and Replace) procedure, and a <b>new desiccant is installed as part of compressor replacement and of an A/C system flush for unknown oil quantity</b> — treat a compressor failure or an opened/contaminated system as a bag job too, not a compressor-only job. Weigh the old bag per Tesla procedure to account for trapped oil. No replacement interval is headlined here: no 2025 Model Y primary page read this run prints one, and the Model 3 interval is not imported across models. Order by VIN. Grey rows.'
 }
 ], [15424,25478]);
-RPF_REGISTER("g|1626", [
+RPF_REGISTER("g|1625", [
 {
 partId: 'cabin-air-filter', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Ram 2500 (Replace Every 12,000 Miles, Behind the Glove Box — Number HELD, Interval Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -778,7 +778,7 @@ rows: [
 companion: 'Service fact <b>verified for 2026, number held</b>: BOTH Maintenance Plans of the genuine 2026 manual (gas p.289, diesel p.293 area) carry <b>\'Replace the cabin air filter — to be replaced every 12,000 miles (19,000 km)\'</b>, and the replacement procedure (pp.302-303) places it <b>behind the glove compartment</b>, arrow pointing toward the floor, never removed with the blower running. The 2026 book prints <b>no cabin-filter part number</b>, so the 2019-2024 number in this catalog (68406048AA) is NOT carried into 2026 scope — confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19537,19580]);
-RPF_REGISTER("g|1653", [
+RPF_REGISTER("g|1652", [
 {
 partId: 'fuel-filler-cap', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Fuel and DEF Fillers — 2026 GMC Sierra 2500HD Duramax (Capped Diesel Filler, Blue DEF Cap Behind the Fuel/DEF Door — Verified for 2026 in the 2026 Duramax Supplement)',
@@ -800,7 +800,7 @@ rows: [
 companion: '<b>Verified for 2026</b>: the genuine 2026 Duramax supplement\'s DEF section (p.15) states <b>the blue DEF cap is behind the fuel/DEF door</b> and warns <b>do not remove the fuel and DEF caps at the same time</b> — the diesel truck HAS caps, and putting DEF in the fuel tank or diesel in the DEF tank is a costly error the shared door invites. <b>Split against the gasoline truck:</b> the L8T pickup is capless (own entry); chassis-cab and box-delete diesel trucks follow the supplement together with the manual\'s chassis-cab filling section. Cap numbers HELD by VIN. Grey rows.'
 }
 ], [19652,19826]);
-RPF_REGISTER("g|1827", [
+RPF_REGISTER("g|1826", [
 {
 partId: 'radiator', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
 title: 'Radiator — 2026 Volvo XC40 B4 / B5 — HELD (No Primary Number Verified)',
@@ -822,7 +822,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a radiator part number to the 2026 BRZ — the 2026 Getting Started Guide (read first-hand this run) shows the radiator cap in the engine-compartment layout but prints no radiator number. None is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
 }
 ], [22748,22797]);
-RPF_REGISTER("g|2105", [
+RPF_REGISTER("g|2104", [
 {
 partId: 'inverter-water-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Water Pump - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -874,7 +874,7 @@ rows: [
 companion: '<b>Held honestly:</b> an inverter / power-electronics coolant pump IS fitted on the electrified forms only (PowerBoost hybrid and Lightning; gasoline-only forms have no inverter circuit); no pump number was verified in this build - the pump is condemned on proven command, power, ground and flow testing, and air-lock after coolant work is ruled out first. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26501,29271,29586,30004,30224]);
-RPF_REGISTER("g|2127", [
+RPF_REGISTER("g|2126", [
 {
 partId: 'engine-specs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Specifications - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1034,5 +1034,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: this entry is the specification reference view for the engines in this range - power, torque, capacities and service specifications differ by engine (3.3L V6, 2.7L / 3.5L EcoBoost, 5.0L V8, PowerBoost hybrid, Raptor and Lightning forms) and no specification figure was verified in a primary Ford source read in this build, so none is printed here. Use the Ford owner / workshop documentation for the engine actually fitted; the per-fluid entries in this catalog carry each service item separately. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Engine Specifications - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine specifications for this range follow the engine fitted; no figure was verified in a primary Mopar source read in this build, so none is printed as settled - the factory service information for the actual engine is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28943,29342,29530,29901,30112,30333]);
+], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28943,29342,29530,29901,30112,30333,30733]);

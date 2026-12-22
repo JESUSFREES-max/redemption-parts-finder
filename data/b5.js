@@ -418,259 +418,7 @@ rows: [
 companion: 'Held entry: the 2026 manual carries a <b>Wheel Nuts</b> section, but it was <b>not directly read this run</b>. Secondary pages quote M14 x 1.5 at 150 lb-ft for this generation, but that stays <b>NEEDS CONFIRMATION</b> in the Ford book before it is published here as a torque spec — safety figures do not ride on blogs, exactly as this catalog treated the 2025 entry. Grey rows are placeholders only.'
 }
 ], [11913,12039,21516]);
-RPF_REGISTER("g|1111", [
-{
-partId: 'fuel-filler-cap', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
-title: 'Fuel Filler Cap — 2025 Subaru Forester 2.5L (Cap Fitted; Emergency Lid Release in Cargo Area)',
-oemBrand: 'Subaru spec', oemPart: 'Fuel filler cap — number HELD',
-rows: [
-{ brand: 'Subaru spec', part: 'Fuel filler cap (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru spec', part: 'Fuel filler cap (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
-],
-companion: 'Manual index: fuel filler lid and cap p.325 — this car <b>has a cap</b>, do not sell capless parts. P.476: if lid cannot open (malfunction/dead battery), access cover at <b>right side of cargo area trim</b>, pull clip to unlock. Cap/gasket/tether numbers HELD; Hybrid cap-gasket recall material is Hybrid-book scope, not applied here. Grey rows.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Jeep', model: 'Gladiator', y0: 2025, y1: 2025,
-title: 'Fuel Filler Cap — 2025 Jeep Gladiator (Screw Cap, Not Capless; Number HELD)',
-oemBrand: 'Mopar spec', oemPart: 'Fuel filler cap — number HELD',
-rows: [
-{ brand: 'Mopar spec', part: 'Fuel filler cap (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar spec', part: 'Fuel filler cap (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
-],
-companion: 'Manual pp.142-143 <b>Fuel Filler Cap and Loose Fuel Filler Cap Message</b> — this truck has a cap, unlike capless Ram 1500. Emergency refueling p.239 if equipped. Cap/tether number HELD. Grey rows.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
-title: 'Fuel Filler Cap — 2010–2015 Toyota Prius (Number HELD)',
-oemBrand: 'Toyota', oemPart: 'Fuel filler cap — number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Fuel filler cap — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Fuel filler cap — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>HELD honestly:</b> the cap exists (tethered filler cap behind the fuel door; a loose cap sets an evaporative emissions warning) but no Toyota-tier number was read first-hand this run, so none is printed. Confirm by VIN; do not borrow a number from the Prius c or Prius v. Grey rows.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Fuel Filler Cap — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Fuel Filler Cap — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Fuel Filler Cap — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Fuel Filler Cap — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted — the Owner’s Manual’s fuel requirements and refuelling sections describe the tethered cap (turn until it clicks, one click, or the check-engine light may come on — a loose cap sets an EVAP leak code on this car). The sources read in this build print no part number for the cap, so none is printed; a cap that no longer clicks/seals is the first suspect for a small EVAP leak code before any parts are thrown at the system. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Fuel Filler Cap - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted, and it is a conventional removable cap - NOT the capless filler that arrived on the next-generation 2017 CR-V. The 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 read in this build gives the refueling sequence directly: pull the fuel fill door release handle, turn the fuel fill cap slowly to remove the cap, place the cap in the holder on the fuel fill door, and after refueling screw the cap back on until it clicks at least once; the manual also warns on a loose or missing fuel fill cap message. Honda Newsroom 2016 CR-V Specifications & Features lists the Remote Fuel Filler Door Release and the 15.3-gallon fuel tank behind that door. What was NOT read in this build is a Honda dealer catalog page tying a specific cap part number to the 2016 CR-V - AutoNation Parts was searched and the fuel-cap pages surfaced tied their numbers to other Honda applications - so no cap number is printed rather than guessed; confirm by VIN, and a replacement must be the clicking screw-on type for this car, never a capless insert. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Fuel Filler Cap - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted and its seal is part of the EVAP system - a loose or failed cap is the classic cause of an EVAP leak code on this car; the cap\'s number was not verified in this build, so confirm the cap and its tether form by VIN before ordering rather than buying a universal cap that may not seal the system. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Fuel Filler Cap - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault (EVAP small-leak code) is proven by cap seal inspection and a known-good cap test before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Fuel Filler Cap - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by EVAP leak testing / cap seal inspection before ordering, and the cap is matched by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Fuel Filler Cap - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by EVAP leak testing / cap seal inspection before ordering, and the cap is matched by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Fuel Filler Cap - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by EVAP seal testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Fuel Filler Cap - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by EVAP leak testing and seal inspection before ordering, not by a loose-cap code alone. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Fuel Filler Cap - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - an evaporative code is proven to be the cap seal and not a system leak before the cap is condemned. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Fuel Filler Cap - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by EVAP testing and seal inspection before the cap is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Fuel Filler Cap - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by seal inspection and EVAP testing, ruling out the filler neck seal surface, before the cap is condemned. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Fuel Filler Cap - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap is condemned on a failed seal or click test, and an EVAP code alone does not prove the cap before smoke and seal testing. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Fuel Filler Cap - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap is replaced on a proven seal or EVAP leak test, not on a code alone. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Fuel Filler Cap - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by seal and EVAP pressure testing before a cap is condemned. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Fuel Filler Cap — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap is replaced on proven seal failure after it is reseated until it clicks and the evaporative fault is rechecked first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Fuel Filler Cap - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by EVAP sealing test, and the cap is matched on removal before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Fuel Filler Cap - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted (tethered form); its number was not verified in this build - a cap is condemned on proven seal/ratchet failure or an EVAP leak test that isolates the cap, and it is the cheapest first check on a gross-leak code. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Fuel Filler Cap - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted (this generation uses a conventional threaded cap - a loose or failed cap sets an EVAP code); its number was not verified in this build - a cap is condemned on proven seal or click-mechanism testing after the EVAP system itself is proven tight, never on a code alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Fuel Filler Cap - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> BOTH DESIGNS: most forms of this generation use a capless fuel filler (no separate cap to buy - the filler door and its seal are the service parts), while the form on the actual car is the referee - check the filler neck before ordering anything. No cap number was verified in this build, and an evaporative code is proven at the filler seal and canister before any cap is blamed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Fuel Filler Cap - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fuel filler cap IS fitted (the Hybrid and Prime forms carry their own vapor-recovery arrangements - the powertrain on the actual car is the referee); its number was not verified in this build - a cap is condemned on proven seal or click-mechanism evidence after an EVAP leak is proven to the cap, never on a code alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Fuel Filler Cap - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the gasoline/hybrid forms in this range use a capless fuel filler - there is no separate screw-on gas cap to lose or replace (the Lightning has no fuel filler at all); a filler-neck / capless-door seal concern is diagnosed at the filler door and neck, and an EVAP leak is proven by test before parts are ordered. No filler part number was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fuel-filler-cap', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Fuel Filler Cap - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Fuel Filler Cap - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fuel filler sealing in this range is capless on the forms so equipped (a filler cap applies only where the truck was built with one); no cap number was verified in this build, so none is printed - the filler form on the actual truck is the referee, and an EVAP leak is proven by smoke / pressure evidence pinpointed to the filler before parts are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [12080,12287,25408,26210,26450,26654,26859,27013,27230,27439,27678,27969,28149,28357,28532,28748,28952,29193,29350,29488,29703,29909,30124,30345,30548]);
-RPF_REGISTER("g|1132", [
+RPF_REGISTER("g|1131", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Chevrolet Trailblazer (1.2L Turbo, Set of 3, Gap 0.6-0.7 mm)',
@@ -752,7 +500,7 @@ rows: [
 companion: 'Gap and interval <b>verified for 2026</b>: 2026 manual p.297 prints gap <b>0.65-0.75 mm (0.025-0.030 in), preset — do not re-gap</b> (a DIFFERENT gap window from the 1.2L — do not merge the two engines\' plug jobs), and p.289 sets replacement at <b>60,000 mi</b>. Job quantity <b>set of 3</b>. <b>Held:</b> the plug number — none is printed in the 2026 book and none is carried from 2020-2024. Order by VIN and match a plug removed. Grey rows.'
 }
 ], [12257,12258,12403,12404,20527,20528,20611,20612]);
-RPF_REGISTER("g|1248", [
+RPF_REGISTER("g|1247", [
 {
 partId: 'transmission-filter', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Jeep Grand Cherokee (Contamination/Teardown Only Per Book)',
@@ -774,7 +522,7 @@ rows: [
 companion: 'Book names ZF 8 and 9 Speed ATF p.266 but <b>no transmission filter, pan, gasket or ATF interval</b> in pp.216-218. Serviceability and pan integration <b>NEEDS CONFIRMATION</b> from FCA service info before selling a kit. Seals and one-time hardware audited with any job. Grey rows.'
 }
 ], [13370,13865]);
-RPF_REGISTER("g|1305", [
+RPF_REGISTER("g|1304", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Catalytic Converter — 2025 Hyundai Tucson 2.5L Gas',
@@ -956,7 +704,7 @@ rows: [
 companion: '<b>Held honestly:</b> no catalyst part number for the 2025 Yukon was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual (GMNA-17942154) prints no catalyst data — so none is printed. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov, read first-hand this run, lists the 2025 Yukon\'s gasoline configurations as the 5.3L (Regular Gasoline) and 6.2L (Premium Gasoline) V8s with the 10-speed automatic — the exhaust/emissions hardware in this entry serves those two engines only; the EPA-listed 3.0L diesel Yukon is fenced out (its aftertreatment belongs to a diesel entry built from the Duramax supplement, not this book). <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same catalyst on this same basis and records the caution carried here — converters are emissions-label parts, confirmed by VIN and the underhood emissions label (federal vs California), never by engine size alone. Grey rows are placeholders only.'
 }
 ], [13704,13740,13804,13873,13907,13941,13974,13999,14040,14149,14180,20588,20746,20836,20878,20917,25564,25627]);
-RPF_REGISTER("g|1529", [
+RPF_REGISTER("g|1528", [
 {
 partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Kia Sorento Hybrid & Plug-In Hybrid (6-Speed Automatic — ATF SP4M-1, 6.0 L, Verified in the (P)HEV Manual)',
@@ -978,7 +726,7 @@ rows: [
 companion: '<b>Verified in the genuine US 2026 Sportage Hybrid owner’s manual: the hybrid 6-speed automatic takes 6.34 US qt (6.0 L) total of SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1</b> — a conventional stepped automatic with the traction motor integrated, NOT a CVT or dual-clutch; never substitute CVT or DCT fluid. The book warns a non-specified fluid can cause shift deterioration and transmission failure. The printed figure is a total fill, not a drain amount. Grey rows.'
 }
 ], [16946,17030]);
-RPF_REGISTER("g|1758", [
+RPF_REGISTER("g|1757", [
 {
 partId: 'engine-air-filter', make: 'Lexus', model: 'ES', engine: 'ES 350h Hybrid', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Lexus ES 350h — Number HELD',
@@ -1010,7 +758,7 @@ rows: [
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no engine air filter number or change interval</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. Do not borrow the air filter number from the UX 200 gas car, the Corolla M20A applications, or the NX/RX hybrid entries in this catalog: none was verified for the MXGH15 hybrid installation. Grey rows.'
 }
 ], [21734,23084,23744]);
-RPF_REGISTER("g|1793", [
+RPF_REGISTER("g|1792", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Tire Mobility Kit — 2026 Toyota bZ4X (Verified on Toyota sources)',
@@ -1032,7 +780,7 @@ rows: [
 companion: '<b>HELD honestly:</b> companion to the mobility-kit entry — the factory fitment is <b>self-sealing tires (285/45R21 / 295/40R22 / 305/35R23)</b> per US specs read this run, and no GM source read this run prints a repair-kit number. Plug/patch repair on a self-sealing/noise-foam tire follows the tire maker and GM guidance for the actual tire, HELD here. Grey rows.'
 }
 ], [22231,22351]);
-RPF_REGISTER("g|1840", [
+RPF_REGISTER("g|1839", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Audi Q3 (2026 Number HELD)',
@@ -1074,7 +822,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22842,22920,22942,23180]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2020", [
 {
 partId: 'coolant-pipe', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Pipe — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1296,7 +1044,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant pipes / crossover tubes ARE fitted in this range (routing and material follow the engine); no pipe number was verified in this build, so none is printed - a pipe is condemned on proven corrosion or leak evidence pinpointed by pressure test. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239,28464,28667,28864,29067,29278,29690,29816,30016,30236,30508]);
-RPF_REGISTER("g|2143", [
+RPF_REGISTER("g|2142", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',

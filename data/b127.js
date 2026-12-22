@@ -442,7 +442,7 @@ rows: [
 companion: '2026 manual Maintenance Schedule p.334: <b>every 161,000 km (100,000 mi) replace the hood and/or body lift support gas struts, or every 10 years, whichever comes first</b> (Gas Strut(s) p.290). Scheduled, not failure-only. Hood vs body struts not assumed identical; force/length/numbers HELD. Grey rows.'
 }
 ], [10878,10910,10931]);
-RPF_REGISTER("g|1174", [
+RPF_REGISTER("g|1173", [
 {
 partId: 'key-fob-battery', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
 title: 'Key Fob Battery — 2025 Mazda3 (CR2032)',
@@ -524,7 +524,7 @@ rows: [
 companion: '2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) pp.12-13 (Remote Key Operation, Battery Replacement): <b>replace with a CR2032 or equivalent battery</b>, positive side facing the back cover, pushed down until held in place; replace the battery when the DIC displays REPLACE BATTERY IN REMOTE KEY, and replace it as soon as possible when range drops. Do not touch the remote key circuitry when changing it, and the battery is not rechargeable. No reprogramming is needed after a battery change. Grey rows — this is a spec entry, hunts owed before any live row.'
 }
 ], [12516,14099,14116,14235,14253,16716,18131,22831]);
-RPF_REGISTER("g|1179", [
+RPF_REGISTER("g|1178", [
 {
 partId: 'windshield', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'Windshield — 2025 Buick Envista (GM Glass + Alignment With Front Camera)',
@@ -586,7 +586,7 @@ rows: [
 companion: 'This book prints no windshield part number or glass variant list. The MX5 carries a front camera for its driver assistance systems behind the glass, so the fitted variant is confirmed by VIN and equipment before ordering, and camera aim/calibration after glass work follows HYUNDAI service information — none of that is printed in this book, so the glass number is HELD rather than guessed from a trim name. Grey rows.'
 }
 ], [12563,13418,13451,14325,14396,14465]);
-RPF_REGISTER("g|1188", [
+RPF_REGISTER("g|1187", [
 {
 partId: 'complete-transmission', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Transmission — 2025 Chevrolet Malibu (CVT, ERS Manual Mode)',
@@ -678,7 +678,7 @@ rows: [
 companion: '<b>Held honestly:</b> no CVT assembly number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 gas entry — so none is printed. <b>Verified context:</b> Toyota Newsroom\'s 2026 release confirms the gas car is a <b>2.0L with a Dynamic-Shift CVT</b> (launch gear plus pulley system) and its fluid is CVT Fluid FE (own entry, verified for 2026). A complete-transmission purchase is a VIN-and-core-charge decision at a Toyota counter, never a year-range listing. Grey rows are placeholders only.'
 }
 ], [12714,13257,13462,13463,13623,13958,17809,17978,18023]);
-RPF_REGISTER("g|1417", [
+RPF_REGISTER("g|1416", [
 {
 partId: 'tpms-sensor', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'TPMS Sensor — 2025 Lexus GX 550 — HELD (Two-Wheel-Set System Verified, Sensor Number Held)',
@@ -850,7 +850,7 @@ rows: [
 companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in every road wheel on every form in this range (direct system - the sensor is part of the valve assembly); no sensor number or frequency was verified in this build, so none is printed - a sensor is condemned on proven scan / trigger-tool evidence after tire pressure is set to the door-jamb label, and sensors are relearned to the truck after replacement or rotation per the GM procedure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29003,29389,29510,29743,30171,30392,30408]);
-RPF_REGISTER("g|1495", [
+RPF_REGISTER("g|1494", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Audi SQ8 / RS Q8 (MANN HU 7049 z, Audi 06M115561H Family)',
@@ -882,7 +882,7 @@ url: 'https://www.amazon.com/dp/B09X37ZCDQ?tag=redemptionm06-20' },
 companion: 'CARTRIDGE element — the V8 cars use the SAME element as the V6 car. Disclosure: carried forward from this catalog\'s live SQ8 and RS Q8 entries, verified for those cars by name there (MAHLE data for the <b>OX 1184D</b> names the SQ8 quattro and the Q8 (4MN) RS Mild Hybrid quattro, OE refs 06M115561E / H, kit 06M198405F, MANN <b>HU 7049 z</b> cross). <b>Conflicts already disclosed in the live entries and kept:</b> MAHLE North America\'s OX1348 listing and the FRAM cross conflict with the TecDoc-verified OX 1184D, so neither is printed. <b>Traps:</b> 079-prefix numbers are the old 4.2 V8, 06E is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge. Grey rows.'
 }
 ], [15731,15732]);
-RPF_REGISTER("g|1542", [
+RPF_REGISTER("g|1541", [
 {
 partId: 'engine-air-filter', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Subaru Outback 2.5L (Number HELD — New Generation)',
@@ -914,7 +914,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Honda primary source read this run and no live catalog entry pins an engine air filter number to the Civic Hybrid\'s airbox, so none is printed. The gas car\'s element (17220-5BA-A00, own entry) is NOT extended to the hybrid — the hybrid airbox is a different part until a Honda catalog line proves otherwise. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17140,17151,17971]);
-RPF_REGISTER("g|1564", [
+RPF_REGISTER("g|1563", [
 {
 partId: 'steering-rack', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
 title: 'Steering Gear / Rack (Electric) — 2026 Nissan Rogue (Number HELD — No Hydraulic Rack or Pump on This Car)',
@@ -1016,7 +1016,7 @@ rows: [
 companion: '<b>Held honestly:</b> no steering gear / rack part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Verified context for 2025:</b> the 2025 Owner Manual specifications, read first-hand this run, give steering <b>free play of less than 1.2 in. (30 mm)</b>, and Toyota USA\'s 2025 release verifies the assist context — <b>Toyota Safety Sense 3.0 Lane Departure Alert with Steering Assist and Lane Tracing Assist act through the steering system</b>, with Lane Change Assist and Traffic Jam Assist added on Limited — so the rack is an electric-assist, driver-support-integrated unit, never a gasoline-Toyota hydraulic rack, and the live 2024 power-steering-fluid entry already records that this car takes no steering fluid (EPS). <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17760,21999,22051,22085,22156,22176,22218,22257,22301,25723]);
-RPF_REGISTER("g|1740", [
+RPF_REGISTER("g|1739", [
 {
 partId: 'sway-bar-bushing', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Sway Bar Bushings — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -1078,7 +1078,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Tesla catalog line pinning a stabilizer-bushing number — and no Tesla page printing a stabilizer-bar diameter — for the Model Y was verified in any year, and none for 2025 this run — the same hold the live 2026 layer carries. <b>Verified 2025 service context (Tesla\'s 2025 Model Y Service Manual, read first-hand):</b> the front suspension specification names a <b>stabilizer bar</b> (the rear bar and its links are likewise serviced in the manual — rear bar-to-subframe bolts are check-torqued in its rear-suspension procedure), and the manual\'s general <b>bushing service limits</b> govern these rubber parts: a bushing demonstrating a <b>20% or greater decay in stiffness</b> versus a new part should be replaced, and bushing <b>play is 0 mm</b> (elastic play allowed, no contact with other surfaces) — while rubber folds and non-detrimental cracks alone are NOT a replacement reason. <b>Trap:</b> bushings are sized to the bar, and bar diameters published in secondary/Juniper-era coverage were seen this run but are NOT printed here because no primary Tesla source read this run states one — and the pre-refresh and Juniper 2025 cars cannot be assumed to share a bar. Measure the bar on the car with a caliper and confirm by position and VIN before ordering. Grey rows are placeholders only.'
 }
 ], [20895,20934,21061,21189,21232,25102]);
-RPF_REGISTER("g|1868", [
+RPF_REGISTER("g|1867", [
 {
 partId: 'transmission-fluid', make: 'BMW', model: '7 Series', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 BMW 7 Series (8-Speed Automatic (S8) Verified For 2026 — Fluid Spec And Capacity HELD)',
@@ -1100,7 +1100,7 @@ rows: [
 companion: 'Verified for 2026: every 2026 X6 in scope runs an <b>Automatic (S8)</b> — an 8-speed automatic (EPA FuelEconomy.gov 2026 listings, read first-hand this run: Automatic (S8) on both the xDrive40i and the M60i). <b>Held honestly:</b> no source read this run prints the 2026 ATF specification, bottle number or capacity, so none is printed — the live 2025 layer held this same scope on the same basis (the 2025 book prints no transmission fluid specification, bottle number or capacity). BMW treats this gearbox fill as a service-data item: fluid, fill quantity and procedure come from BMW service data by VIN. Never substitute a generic multi-vehicle ATF on the strength of a retailer fitment line. Grey rows are placeholders only.'
 }
 ], [23274,23351]);
-RPF_REGISTER("g|1898", [
+RPF_REGISTER("g|1897", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Audi SQ8 (4M, 4.0L V8 TFSI — MANN HU 7049 z — CARRIED From The Live 2025 Entry)',
@@ -1122,7 +1122,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: CARTRIDGE element <b>MANN HU 7049 z</b> (Audi <b>06M115561H</b> family, kit <b>06M198405F</b>), verified FOR THE RS Q8 BY NAME there — MAHLE application data for the <b>OX 1184D</b> names the Q8 (4MN) RS Mild Hybrid quattro, 3996, and gives OE refs 06M115561E / 06M115561H with the HU 7049 z as its cross. <b>Conflicts already disclosed in the live entries and kept:</b> MAHLE North America\'s OX1348 listing and the FRAM cross conflict with the TecDoc-verified OX 1184D, so neither is printed. <b>Traps:</b> 079-prefix numbers are the old 4.2 V8, 06E is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24134,24164]);
-RPF_REGISTER("g|1969", [
+RPF_REGISTER("g|1968", [
 // Batches 1336-1339: 2000 Ford F-250 Super Duty 7.3L Power Stroke whole-car layer x40 (third whole-car run) — built 2026-12-17.
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1343,9 +1343,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission filter IS fitted inside the automatic transmissions in this range (filter form follows the transmission - 8-speed and 10-speed forms differ); no filter number was verified in this build, so none is printed - the transmission fitted to the actual truck is the referee, and a filter is renewed with a fluid service, never as a fix for a shifting complaint on its own. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Transmission Filter - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter applies on the 8-speed automatic in this range (filter form is integrated with the pan on many forms); no number was verified in this build, so none is printed - the pan/filter form on the actual truck is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25897,26182,26334,26526,26826,26980,27197,27406,27631,27845,28057,28248,28474,28711,28925,29113,29249,29641,29881,30089,30310,30403]);
-RPF_REGISTER("g|1988", [
+], [25897,26182,26334,26526,26826,26980,27197,27406,27631,27845,28057,28248,28474,28711,28925,29113,29249,29641,29881,30089,30310,30403,30714]);
+RPF_REGISTER("g|1987", [
 {
 partId: 'fuel-pressure-regulator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fuel Pressure Regulator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1578,7 +1588,7 @@ rows: [
 companion: '<b>Held honestly:</b> fuel pressure regulation in this range is module / system integrated (form follows the engine and fuel system); no regulator number was verified in this build, so none is printed - a pressure fault is proven by measured pressure against the system actually fitted before any part is ordered. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511,28699,28912,29131,29320,29468,29663,29865,30066,30287,30502,30691]);
-RPF_REGISTER("g|2091", [
+RPF_REGISTER("g|2090", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1690,7 +1700,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: the wiper blades for this truck are covered in the wiper-blades-front entry - order from that entry (this range has no rear wiper; see wiper-blades-rear, NOT EQUIPPED). This general view exists so the blades are findable under either tree name; blade length follows the windshield on the actual truck. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26227,26462,26877,27094,27316,27526,28167,28404,29168,29360,30363]);
-RPF_REGISTER("g|2146", [
+RPF_REGISTER("g|2145", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',

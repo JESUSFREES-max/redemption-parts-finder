@@ -461,7 +461,7 @@ rows: [
 companion: 'Verified for 2024 from the trucks\' own books, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fluids table (p.431) prints <b>Automatic Transmission (8-Speed): DEXRON-HP; Automatic Transmission (10-Speed): DEXRON ULV</b> — two different fluids, not interchangeable, and the wrong fluid may damage the transmission. The <b>2024 Chevrolet/GMC 3.0L Duramax Diesel Engine Supplement (GMNA-Localizing-U.S./Canada/Central America-17382976) - 2024</b> (p.42) prints <b>DEXRON ULV only</b> for the diesel truck\'s automatic. The books read do <b>not</b> print an engine-to-gearbox pairing table, so gearbox-to-truck pairing <b>NEEDS CONFIRMATION</b> by VIN/RPO before ordering. No dipstick — special check/change procedure, dealer-level (main book p.350; supplement p.28). Severe service (p.429): <b>change fluid and filter every 45,000 mi</b>. Capacities and filter number HELD — neither book prints them in the pages read. Grey rows are placeholders only.'
 }
 ], [12063,12209,18205,24991]);
-RPF_REGISTER("g|1113", [
+RPF_REGISTER("g|1112", [
 {
 partId: 'rear-brake-pads', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Subaru Forester 2.5L (Axle Set; Parking-Brake Procedure HELD)',
@@ -503,7 +503,7 @@ rows: [
 companion: 'Ford 2026: <b>12.1 in outer / 7.9 in inner rear rotor, single caliper 2.13 in diameter, 133 sq in swept area, rear integrated-caliper parking brake</b> (Technical Specifications). The Order Guide sharpens the parking-brake split for 2026: <b>Electric on SRW configurations only; Mechanical on 9,950 lb DRW GVWR; Push Down Mechanical on 11,000 lb GVWR</b> — know which brake the van carries before ordering or servicing, and use service mode where the brake is electric, never force pistons back. Axle set, HELD by VIN and SRW/DRW. Grey rows, hunts owed.'
 }
 ], [12083,12168,12336,22714]);
-RPF_REGISTER("g|1333", [
+RPF_REGISTER("g|1332", [
 {
 partId: 'front-brake-pads', make: 'Hyundai', model: 'Elantra', motor: 'Gas', engine: '1.6L Turbo', y0: 2025, y1: 2025,
 title: 'Front Brake Pads — 2025 Hyundai Elantra N Line 1.6L Turbo (Number Held)',
@@ -535,7 +535,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Honda catalog or brake-maker (Brembo / Akebono / TRW) line pinning a front pad set number or FMSI shape to the Prologue was verified in any year. Regenerative braking does most of the slowing, so pads wear slowly — but wear is not a part number. Read the number off the old pads or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14020,21043,21215]);
-RPF_REGISTER("g|1483", [
+RPF_REGISTER("g|1482", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Audi SQ7 (VW 511 00, SAE 0W-40, 9.5 L With Filter)',
@@ -567,7 +567,7 @@ rows: [
 companion: 'V8 cars only. Disclosure: carried forward from this catalog\'s live SQ8 and RS Q8 entries, which verified for those cars by name: <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong. The same underhood-sticker rule from the 2025 manual applies: the sticker on your car is the final word. Grey rows.'
 }
 ], [15618,15728,15729]);
-RPF_REGISTER("g|1773", [
+RPF_REGISTER("g|1772", [
 {
 partId: 'wheel-hub-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Wheel Hub / Bearing Assemblies — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — No Toyota Catalog Line Verified)',
@@ -659,7 +659,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a hub or bearing number for the 2026 N car, which carries 400 mm front brakes and 275-section tires — loads no standard hub listing was verified against. Numbers HELD by corner and VIN. Grey rows are placeholders only.'
 }
 ], [22025,22058,22102,22182,22217,22256,22300,22335,22477]);
-RPF_REGISTER("g|1775", [
+RPF_REGISTER("g|1774", [
 {
 partId: 'side-mirror', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Side Mirrors — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — Feature Splits by Trim)',
@@ -781,7 +781,7 @@ rows: [
 companion: 'Volkswagen Newsroom 2026-lineup release (read this run): <b>S Plus models receive a factory-installed HomeLink mirror</b> — that is the INTERIOR rearview mirror, not a door mirror, and it is verified here only so the two are never confused on a parts order. <b>HELD:</b> no VW primary source read this run prints a 2026 door-mirror number; mirrors on this car can carry signal, camera and folding equipment, so they are bought by side, trim and VIN. Grey rows.'
 }
 ], [22036,22064,22115,22157,22277,22291,22319,22376,22406,22512,22552,22592]);
-RPF_REGISTER("g|1794", [
+RPF_REGISTER("g|1793", [
 {
 partId: 'key-fob', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Key Fob / Smart Key — 2026 Toyota Crown Signia (2.5L Hybrid)',
@@ -803,7 +803,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a smart-key or transmitter part number for the 2026 N car. Key numbers HELD by VIN; a new key is a programming job, not just a part sale. (The key-fob BATTERY is its own entry in this batch.) Grey rows are placeholders only.'
 }
 ], [22287,22465]);
-RPF_REGISTER("g|1860", [
+RPF_REGISTER("g|1859", [
 {
 partId: 'headlight-assembly', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Headlamp Assembly — 2026 BMW 5 Series (Each Side By VIN — Number HELD)',

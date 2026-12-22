@@ -286,7 +286,7 @@ rows: [
 companion: 'Pp.263-265: non-approved sealant can damage sensors and is not warranty — <b>GM approved tire sealant only</b>; malfunction light flashes about one minute then stays on. Each sensor has a unique ID matched after rotation/replacement with a <b>TPMS relearn tool</b>, order driver-front, passenger-front, passenger-rear, driver-rear; <b>two minutes for first position, five overall</b>. Tire Fill Alert if equipped: one honk at pressure, multiple honks if over by more than 35 kPa (5 psi). Number/frequency HELD. Grey rows.'
 }
 ], [11153,11201]);
-RPF_REGISTER("g|1568", [
+RPF_REGISTER("g|1567", [
 {
 partId: 'front-brake-pads', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'Front Brake Pads — 2026 Honda Accord (Axle Set, By VIN — Number HELD)',
@@ -338,7 +338,7 @@ rows: [
 companion: '<b>Held honestly:</b> JL front pads split by brake package (the live entries document a heavy-duty package number for 2019–2023 and hold the rest), and no Mopar line pinning a pad number to the 2026 car was verified this run — so none is printed. Pads are an <b>axle set</b>. Confirm package and number by VIN and compare the shape against the pads coming off. Grey rows are placeholders only.'
 }
 ], [17804,17933,17974,18018,18104]);
-RPF_REGISTER("g|1629", [
+RPF_REGISTER("g|1628", [
 {
 partId: 'fuel-filler-cap', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filler — 2026 Ram 2500 6.7L Cummins (Capless Diesel Filler, Separate DEF Cap — Carried From the Verified 2025 Layer, Numbers HELD)',
@@ -360,7 +360,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the capless diesel filler and separate DEF cap are carried from this catalog\'s verified 2025 Ram 3500 diesel layer. What IS 2026-verified in this batch: the DEF fluid standard (ISO 22241) and the 7.5 gal DEF tank (fuel and fuel-tank entries). The 2026 book\'s filler section was not read first-hand this run, so the hardware fact stays labelled carried. Never put the gasoline cap or a diesel nozzle guard from another Ram line on this filler by analogy. Grey rows.'
 }
 ], [19541,19585]);
-RPF_REGISTER("g|1665", [
+RPF_REGISTER("g|1664", [
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Transmission Filter — 2026 Ford F-250 Super Duty (FT-202 TorqShift-G 10R100 / FT-221 Heavy-Duty TorqShift 10R140, Verified for 2026 in the 2026 Owner\'s Manual Motorcraft Tables)',
@@ -382,7 +382,7 @@ rows: [
 companion: 'Numbers <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Motorcraft Parts tables (printed pp.491-493), engine-stated: <b>6.8L table: transmission fluid filter FT-202. Diesel table: ten-speed automatic transmission fluid filter (10R140) FT-221. 7.3L table lists BOTH — FT-221 for its 10R140 fitment and FT-202 for its 10R100 fitment</b> — because Ford Media\'s 2026 sheet pairs the 7.3L with either gearbox (TorqShift-G 10R100 or Heavy-Duty TorqShift 10R140) while the 6.8L takes the 10R100 and the diesels take the 10R140. <b>Identify the gearbox before ordering — never order FT-221 for every F-350.</b> Pan gasket and bolts HELD; fluid MERCON ULV. Grey rows.'
 }
 ], [19687,19729]);
-RPF_REGISTER("g|1858", [
+RPF_REGISTER("g|1857", [
 {
 partId: 'fuel', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Fuel — 2026 BMW 5 Series (Premium Gasoline — EPA 31 Combined 530i / 30 xDrive / 28 540i / 25 + 68 MPGe 550e)',
@@ -404,7 +404,7 @@ rows: [
 companion: 'EPA FuelEconomy.gov 2026 BMW X1 listings (fueleconomy.gov, read first-hand this run): <b>every 2026 X1 runs Premium Gasoline</b> — xDrive28i <b>28 MPG combined (25 city / 34 hwy), 400-mile total range</b>; M35i <b>27 MPG combined (24 city / 32 hwy), 386-mile total range</b>. No tank capacity or octane number is printed in the EPA pages read this run, so neither is headlined here — do not borrow the F48 tank figure or another BMW model\'s octane line. <b>Trap:</b> the X2 and X3 EPA figures are different cars and never transfer. Grey rows.'
 }
 ], [23018,23175]);
-RPF_REGISTER("g|2082", [
+RPF_REGISTER("g|2081", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Catalytic Converter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -624,9 +624,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> catalytic converters ARE fitted on every form in this range (gasoline and diesel aftertreatment forms differ completely); no converter number was verified in this build, so none is printed - a converter is condemned on proven restriction / efficiency evidence after sensor, misfire and exhaust-leak causes are ruled out, never on a P0420/P0430 code alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Catalytic Converter - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted on every engine in this range (count and form follow the engine); no converter number was verified in this build, so none is printed - a converter is condemned on proven restriction / efficiency evidence with upstream causes (misfire, oil/coolant consumption) ruled out first. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141,29330,29472,29673,29870,30076,30297,30516]);
-RPF_REGISTER("g|2118", [
+], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141,29330,29472,29673,29870,30076,30297,30516,30701]);
+RPF_REGISTER("g|2117", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rack & Pinion Steering Gear - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -828,7 +838,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric rack & pinion steering gear IS fitted on every form in this range; no rack number was verified in this build, so none is printed - a rack is condemned on proven play, assist or signal evidence with tie rods, power and ground ruled out first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698,28899,29095,29305,29456,29848,30049,30269,30490,30674]);
-RPF_REGISTER("g|2120", [
+RPF_REGISTER("g|2119", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuses & Relays - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
