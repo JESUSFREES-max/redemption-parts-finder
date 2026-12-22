@@ -964,8 +964,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C compressor IS fitted (the gasoline forms use an engine-driven compressor and the Hybrid and Prime forms an electric compressor - the powertrain on the actual car is the referee, and the two are never substituted); no compressor number was verified in this build - a compressor is condemned only on proven pressure, clutch / command and leak testing after the charge, condenser and wiring are proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'A/C Compressor - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted on every form in this range (engine-driven on the gasoline/hybrid forms, electric on the Lightning form - the two are not interchangeable); no compressor number was verified in this build - a compressor is condemned on proven clutch / control, pressure and leak evidence after charge level and electrical causes are ruled out, and the system is recovered and evacuated to procedure, never vented. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25892,26242,26477,26553,26893,27110,27283,27492,27714,27926,28184,28387,28544,28768,28972,29184,29375,29499,29734,29942,30159]);
+], [25892,26242,26477,26553,26893,27110,27283,27492,27714,27926,28184,28387,28544,28768,28972,29184,29375,29499,29734,29942,30159,30380]);
 RPF_REGISTER("g|2171", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,

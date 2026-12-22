@@ -966,5 +966,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> A/C O-rings ARE fitted at every refrigerant joint (sizes differ by joint); no O-ring number or size was verified in this build, so none is printed - an O-ring is renewed whenever its joint is opened, never reused, sized from the old ring and the joint, and lubricated with the system oil on fitting. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'A/C O-Ring (by Size) - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'A/C O-Ring (by Size) - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C O-rings ARE fitted at every refrigerant joint on every form in this range and are sized by the joint they seal - there is no single O-ring part for the whole truck; no size or kit number was verified in this build, so none is printed - every disturbed joint gets a new O-ring of the correct size and material, lubricated with the system oil at assembly, never a reused seal. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26033,26250,26561,26901,27118,27291,27556,27722,27934,28192,28395,28552,28775,28979,29192,29381,29741,29949,30167]);
+], [26033,26250,26561,26901,27118,27291,27556,27722,27934,28192,28395,28552,28775,28979,29192,29381,29741,29949,30167,30388]);

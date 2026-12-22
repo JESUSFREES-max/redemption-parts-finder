@@ -1062,8 +1062,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a wiper linkage / transmission IS fitted; its number was not verified in this build - a linkage is condemned on proven play, seizure or stripped-pivot evidence, and the pivots are proven free before a motor is blamed for slow wipers. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Wiper Linkage - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Wiper Linkage - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a wiper linkage / transmission IS fitted on every form in this range (it links the motor to both wiper arms); no linkage number was verified in this build - a linkage is condemned on proven binding, bushing or pivot-shaft wear evidence, and a seized pivot is never freed by forcing the arms. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26027,26230,26464,26689,26881,27098,27320,27530,27766,27965,28171,28374,28590,28788,28990,29172,29364,29525,29723,29931,30146]);
+], [26027,26230,26464,26689,26881,27098,27320,27530,27766,27965,28171,28374,28590,28788,28990,29172,29364,29525,29723,29931,30146,30367]);
 RPF_REGISTER("g|2096", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

@@ -1408,5 +1408,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tires ARE fitted (sizes differ by trim and wheel diameter - the size on the door-jamb placard and the tires fitted to the actual car are the referee); no tire product number was verified in this build, so none is printed and no size figure is printed from memory - a tire is condemned on proven tread, age, damage or uniformity evidence, and tires are matched by axle. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Tire - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tires ARE fitted on every form in this range (size, load rating and speed rating follow the trim, wheel and tow package - the door-jamb tire label on the actual truck is the referee); no tire size or product was verified in this build, so none is printed - a tire is condemned on proven tread, age, damage or uniformity evidence, and replacements match the label size and at least the label load rating. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26664,26902,27119,27332,27542,27755,27981,28193,28396,28601,29507,30168]);
+], [26664,26902,27119,27332,27542,27755,27981,28193,28396,28601,29507,30168,30389]);

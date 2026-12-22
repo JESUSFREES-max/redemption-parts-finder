@@ -1189,8 +1189,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a tire repair kit (sealant and inflator) IS the fitted roadside arrangement on forms that carry no spare (the equipment in the actual car is the referee - forms with a spare have no separate kit to buy); no kit number was verified in this build - sealant has an expiry date read from the bottle itself, and a sealed tire still needs a proper repair or renewal, never sealant as the final fix. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Tire Repair Kit - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: roadside tire repair for this truck starts from the fitted spare (see the spare-tire entry) - a plug / repair kit is an owner-carried consumable, not a fitted part, and a repaired tire is a temporary measure that gets a proper internal inspection and repair or replacement at the first shop visit. No kit product was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29005,29202,29391,29513,29745,30174]);
+], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29005,29202,29391,29513,29745,30174,30395]);
 RPF_REGISTER("g|1535", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
@@ -1479,8 +1489,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V battery cables (forms differ by powertrain and battery location); no terminal number was verified in this build - a terminal is condemned on proven corrosion, cracking or looseness evidence, renewed so the clamp tightens fully on the post, and protected after fitting. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Battery Terminal Ends - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery terminal ends / clamps ARE fitted on every form in this range (terminal form follows the battery management sensor arrangement on the actual truck - the negative terminal carries the BMS sensor on these trucks and is never replaced with a plain clamp); no terminal number was verified in this build - a terminal is condemned on proven voltage-drop under load or spread / cracked clamp evidence, cleaned and protected with dielectric grease at assembly. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25962,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28997,29179,29370,29494,29729,29937,30154]);
+], [25962,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28997,29179,29370,29494,29729,29937,30154,30375]);
 RPF_REGISTER("g|2039", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

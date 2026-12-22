@@ -963,5 +963,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a hybrid battery cooling fan IS fitted on the Hybrid and Prime forms only (gasoline forms have none); its number was not verified in this build - a fan is condemned on proven command-versus-operation testing, and its intake path and filter are proven clean before the fan itself is blamed. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Hybrid Battery Cooling Fan - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Hybrid Battery Cooling Fan - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hybrid battery cooling on the PowerBoost forms follows the pack cooling arrangement fitted to the actual truck (fan / liquid forms differ by form and are never assumed); no fan number or cooling arrangement was verified in this build, so none is printed - an overheating pack complaint is proven through cooling-path and scan evidence before any fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26661,29181,29372,29731,30156]);
+], [26661,29181,29372,29731,30156,30377]);

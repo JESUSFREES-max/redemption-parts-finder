@@ -990,5 +990,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheels ARE fitted (diameter, width and form differ by trim - the wheel on the actual car is the referee); no wheel number was verified in this build - a wheel is condemned on proven bend, crack or bead-seat evidence by position, and its lug torque is proven to the service specification after any refit. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Wheel / Rim - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels ARE fitted on every form in this range (diameter, width and form follow the trim and package - steel and alloy forms both appear and are not assumed interchangeable for load rating); no wheel number or size was verified in this build, so none is printed - the wheel and door-jamb label on the actual truck are the referee, and a wheel is condemned on proven bend, crack or bead-seat evidence. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26034,26252,26473,26665,26903,27120,27333,27543,27756,27982,28194,28397,28602,28799,29002,29200,29388,29508,29742,29950,30169]);
+], [26034,26252,26473,26665,26903,27120,27333,27543,27756,27982,28194,28397,28602,28799,29002,29200,29388,29508,29742,29950,30169,30390]);

@@ -576,8 +576,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator (forms differ by powertrain); no condenser number was verified in this build - a condenser is condemned on proven leak or restriction evidence, its receiver / desiccant arrangement is serviced as the service information directs for the actual unit, and airflow through the stack is proven before cooling complaints are blamed on the compressor. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'A/C Condenser - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted on every form in this range (form follows the form and cooling package on the actual truck); no condenser number was verified in this build - a condenser is condemned on proven leak or restriction / fin-damage evidence, and a system opened for a condenser gets its desiccant renewed with it. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545,28769,28973,29185,29500,29735,29943,30160]);
+], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545,28769,28973,29185,29500,29735,29943,30160,30381]);
 RPF_REGISTER("g|2070", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -800,5 +810,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this entry is the charger / maintainer accessory view: no Toyota charger number was verified in this build, so none is printed - a charger is chosen for the chemistry of the battery actually fitted to the car (conventional flooded versus AGM auxiliary forms differ), never by connector alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-charger', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Battery Charger / Maintainer - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: a battery charger / maintainer is a shop tool used on this truck, not a fitted part - any quality smart charger / maintainer rated for the 12V battery chemistry fitted to the actual truck is the honest buy. No charger product was verified in this build, so none is printed; the fitted battery entry (car-battery-12v) is the referee for chemistry. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26663,26892,27109,27331,27541,27754,27980,28183,28386,28600,28798,29001,29183,29374,29498,29733,29941,30158]);
+], [26663,26892,27109,27331,27541,27754,27980,28183,28386,28600,28798,29001,29183,29374,29498,29733,29941,30158,30379]);

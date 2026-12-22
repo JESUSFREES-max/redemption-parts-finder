@@ -1034,5 +1034,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Hybrid Battery Fan Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a hybrid battery fan / intake filter IS fitted on the Hybrid and Prime forms (its location and form follow the pack intake on the actual car); its number was not verified in this build - the filter is cleaned or renewed on proven clogging evidence, because a starved pack overheats and sets faults that mimic pack failure. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Hybrid Battery Fan Filter - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Hybrid Battery Fan Filter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Hybrid Battery Fan Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Hybrid Battery Fan Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: any hybrid battery cooling air filter on the PowerBoost forms is serviced with the cooling arrangement covered in the hybrid-battery-fan entry - order from that entry. This general view exists so the filter is findable under either tree name; whether the actual truck carries a serviceable fan filter follows its fitted cooling arrangement, and none was verified in this build. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26662,29182,29373,29732,30157]);
+], [26662,29182,29373,29732,30157,30378]);

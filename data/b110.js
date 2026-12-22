@@ -1340,5 +1340,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a desiccant element IS fitted in the A/C system (on this family it is serviced with the condenser receiver arrangement rather than as a standalone bottle on most forms - the arrangement on the actual car is the referee); no separate desiccant number was verified in this build, so none is printed - the desiccant is renewed whenever the system is opened for a major repair, never reused after exposure. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'A/C Desiccant / Receiver-Drier - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C desiccant IS fitted on every form in this range (form follows the condenser / drier arrangement on the actual truck); no desiccant part number was verified in this build, so none is printed - the desiccant is renewed any time the system is opened for a major repair, and a saturated bag is never reused. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26031,26244,26340,26555,26895,27112,27285,27550,27716,27928,28186,28389,28546,28770,28974,29186,29376,29501,29736,29944,30161]);
+], [26031,26244,26340,26555,26895,27112,27285,27550,27716,27928,28186,28389,28546,28770,28974,29186,29376,29501,29736,29944,30161,30382]);

@@ -886,5 +886,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> side mirrors ARE fitted (forms differ by side and by blind-spot / camera equipment - the equipment on the actual car is the referee); no mirror number was verified in this build - a mirror is condemned on proven glass, motor, fold or housing evidence by side and function. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Side Mirror - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> side mirrors ARE fitted on every form in this range (form follows the trim and tow package - standard, tow, power-fold, heated and camera forms differ and are not interchangeable side to side); no mirror number was verified in this build, so none is printed - the mirror on the actual truck is the referee, and a dead mirror function is proven for power / ground before the mirror is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26030,26233,26467,26692,26884,27101,27323,27533,27769,27968,28174,28377,28593,28791,28993,29175,29367,29528,29726,29934,30149]);
+], [26030,26233,26467,26692,26884,27101,27323,27533,27769,27968,28174,28377,28593,28791,28993,29175,29367,29528,29726,29934,30149,30370]);

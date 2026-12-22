@@ -762,5 +762,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a high-voltage hybrid battery pack IS fitted on the Hybrid and Prime forms only (gasoline forms have no traction pack and nothing to buy for this part type); no pack number was verified in this build, so none is printed - pack work is high-voltage specialist work, a pack is condemned only on proven diagnostic evidence for the actual car, and its cooling intake and fan are proven clean before a pack is blamed. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Hybrid Battery Pack - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Hybrid Battery Pack - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a hybrid battery pack IS fitted on the PowerBoost forms only in this range (the gasoline forms have no hybrid pack and the Lightning traction battery is a full EV pack, a different part family); no pack number, capacity or chemistry figure was verified in this build, so none is printed - a pack is condemned only on proven Ford hybrid diagnostic evidence, never on a single warning light. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26660,29180,29371,29730,30155]);
+], [26660,29180,29371,29730,30155,30376]);

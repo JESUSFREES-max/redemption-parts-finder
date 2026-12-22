@@ -1628,5 +1628,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> lug nuts ARE fitted (their seat form and thread follow the wheels fitted - steel versus alloy wheel forms can differ, so the wheels on the actual car are the referee); no lug nut number, thread or seat figure was verified in this build, so none is printed - a lug nut is condemned on proven thread, seat or swelling evidence, and the full set on a wheel is proven torqued after any wheel work. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lug-nuts', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Lug Nuts - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Lug Nuts - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> lug nuts ARE fitted on every form in this range (thread and seat form follow the wheel on the actual truck and are never mixed); no thread size, seat form or torque figure was verified in this build, so none is printed - the Ford specification for the actual truck is the referee, and nuts are condemned on proven thread, seat or swelling evidence (the two-piece nuts on these trucks are known to swell - a socket that no longer fits is the evidence). (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26666,26904,27121,27334,27544,27757,27983,28195,28398,29509,30170]);
+], [26666,26904,27121,27334,27544,27757,27983,28195,28398,29509,30170,30391]);

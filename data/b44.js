@@ -997,8 +997,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a key fob battery IS fitted inside the smart key; its cell type was not verified in this build, so none is printed - the cell type is read from the old cell when the fob is opened, and a fob that still fails on a fresh cell is proven for damage or a vehicle-side receiver fault before a second cell is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-battery', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Key Fob Battery - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Key Fob Battery - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Key Fob Battery - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the key fobs for this range take a coin-cell battery (cell type follows the fob on the actual truck); no cell type was verified in this build, so none is printed - the cell fitted in the actual fob is the referee, and a fob that still fails on a fresh cell is proven for damage / programming causes before a new fob is ordered. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26656,26885,27102,27324,27534,27747,27973,28176,28379,29176,29491,30151]);
+], [26656,26885,27102,27324,27534,27747,27973,28176,28379,29176,29491,30151,30372]);
 RPF_REGISTER("g|2144", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

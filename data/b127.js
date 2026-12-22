@@ -828,8 +828,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in the wheels; no sensor number or frequency figure was verified in this build, so none is printed - a sensor is condemned on proven scan-tool evidence by wheel position after tire pressures are proven correct, and a renewed sensor is relearned to the car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'TPMS Sensor - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in every road wheel on every form in this range (direct system - the sensor is part of the valve assembly); no sensor number or frequency was verified in this build, so none is printed - a sensor is condemned on proven scan / trigger-tool evidence after tire pressure is set to the door-jamb label, and sensors are relearned to the truck after replacement or rotation per the Ford procedure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29003,29389,29510,29743,30171]);
+], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29003,29389,29510,29743,30171,30392]);
 RPF_REGISTER("g|1495", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,

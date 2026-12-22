@@ -1392,5 +1392,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a spare tire and jack arrangement IS fitted on most forms of this family (some forms and markets carry a repair kit instead - the equipment in the actual car is the referee); no kit number was verified in this build - the spare, jack and tools are inventoried and the spare pressure proven as part of tire service, never assumed present. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Spare Tire & Jack Kit - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the spare tire and the jack / tool kit for this truck are covered in the spare-tire entry and this view together - the jack, lug wrench and spare winch tools are vehicle equipment fitted per form. No kit number was verified in this build, so none is printed; the equipment on the actual truck is the referee, and missing tools are replaced to match it. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26036,26668,26906,27123,27336,27546,27759,27985,28197,28400,28604,28800,29004,29201,29390,29511,29952,30172]);
+], [26036,26668,26906,27123,27336,27546,27759,27985,28197,28400,28604,28800,29004,29201,29390,29511,29952,30172,30393]);

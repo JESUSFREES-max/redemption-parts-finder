@@ -1026,8 +1026,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a spare tire IS fitted where the spare arrangement is carried (see the spare-tire-kit entry - the equipment in the actual car is the referee); no spare size figure was verified in this build, so none is printed - the spare is condemned on proven age, tread or sidewall evidence read from the tire itself, and its pressure is proven at every service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Spare Tire - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire IS fitted on most forms in this range (full-size spare under the bed on most forms; fitment and size follow the form - the equipment on the actual truck is the referee); no spare size or number was verified in this build, so none is printed - the spare is inspected for pressure, age and winch condition at every service, because a spare that cannot be lowered or holds no air is not a spare. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29512,29744,29953,30173]);
+], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29512,29744,29953,30173,30394]);
 RPF_REGISTER("g|2147", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

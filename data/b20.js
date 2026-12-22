@@ -736,8 +736,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> A/C refrigerant IS a service item on all forms; the refrigerant type and charge weight were not verified in a primary Toyota source read in this build, so neither is printed - the type and weight are read from the under-hood service label on the actual car, refrigerant types are never mixed, and a low charge is proven to a leak before gas alone is called the repair. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'A/C Refrigerant - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C refrigerant IS used on every form in this range; no refrigerant type, product number or charge weight was verified in a primary Ford source read in this build, so none is printed - the underhood A/C specification label on the actual truck is the referee, refrigerant types are never mixed, and charge is by weight to that label after leak repair. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26559,26899,27116,27289,27554,27720,27932,28190,28393,28550,29190,29505,30165]);
+], [26559,26899,27116,27289,27554,27720,27932,28190,28393,28550,29190,29505,30165,30386]);
 RPF_REGISTER("g|2115", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
