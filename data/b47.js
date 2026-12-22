@@ -836,8 +836,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a torque converter IS fitted on every gasoline/hybrid form in this range (form follows the transmission and engine - converters are not interchangeable across this family); no converter number was verified in this build - a converter is condemned on proven shudder / lockup evidence after fluid condition and calibration causes are ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Torque Converter - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted on every automatic form in this range (form follows the transmission - 6, 8 and 10-speed forms differ and are not interchangeable); no converter number was verified in this build, so none is printed - a converter is condemned on proven shudder / lockup evidence after fluid condition and calibration causes are ruled out, never on a slip code alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28926,29414,29642,29882,30090,30311]);
+], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28926,29414,29642,29882,30090,30311,30527]);
 RPF_REGISTER("g|2079", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

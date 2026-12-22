@@ -1142,5 +1142,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fog lights ARE fitted on many forms in this range (fitment and lamp design follow the trim - not every form has them); no lamp or bulb number was verified in this build, so none is printed - the bumper / lamp on the actual truck is the referee. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Fog Light - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front fog lamps ARE fitted on the forms in this range so equipped (trim-dependent); no lamp or bulb number was verified in this build, so none is printed - the trim on the actual truck is the referee, and an outage is proven at power, ground and switch before a lamp is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28985,29386,29519,29718,29924,30139,30360]);
+], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28985,29386,29519,29718,29924,30139,30360,30561]);

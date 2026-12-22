@@ -1701,8 +1701,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: this entry is the chassis-lubrication specification view for this range - most steering and suspension joints on these trucks are sealed for life with no grease fittings, and the points that do take grease follow the Ford specification for the actual truck. No lubricant product number or specification figure was verified in this build, so none is printed; a joint with no fitting is condemned on proven play, never drilled for one. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Chassis Lubrication (Spec) - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> chassis lubrication points in this range are largely sealed-for-life by design, with serviceable points following the form fitted; no lubricant specification was verified in this build, so none is printed - the GM owner manual for the actual truck is the referee. NOTE: this run prints no spec rather than risk a wrong one. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28948,29156,29346,29486,29701,29907,30120,30341]);
+], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28948,29156,29346,29486,29701,29907,30120,30341,30546]);
 RPF_REGISTER("g|2102", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

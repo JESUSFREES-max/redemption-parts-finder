@@ -1547,5 +1547,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> vacuum / vapour hoses ARE fitted on the gasoline/hybrid forms in this range (the Lightning has no engine vacuum system); no hose number was verified in this build - a hose is condemned on proven crack, collapse or leak evidence, and an EVAP / vacuum fault is proven by test before hoses are replaced on suspicion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Vacuum Hose - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum / emission hoses ARE fitted in this range (routing follows the engine; many forms use electronic actuation in place of vacuum); no hose size or number was verified in this build, so none is printed - a hose is condemned on proven collapse, cracking or leak evidence pinpointed by smoke / vacuum testing. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948,28158,28364,28578,28757,28971,29167,29359,29538,29712,29918,30133,30354]);
+], [26024,26219,26458,26678,26868,27085,27307,27517,27738,27948,28158,28364,28578,28757,28971,29167,29359,29538,29712,29918,30133,30354,30555]);

@@ -614,8 +614,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> catalytic converters ARE fitted on every gasoline/hybrid form in this range (count and position differ by engine - manifold-close and underfloor converters both exist in this family, and they are not interchangeable); no converter number was verified in this build - a converter is condemned on proven restriction / efficiency evidence after misfire, fuel-trim and sensor causes are ruled out, because converters are usually killed by an engine fault, not old age. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Catalytic Converter - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted on every form in this range (gasoline and diesel aftertreatment forms differ completely); no converter number was verified in this build, so none is printed - a converter is condemned on proven restriction / efficiency evidence after sensor, misfire and exhaust-leak causes are ruled out, never on a P0420/P0430 code alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141,29330,29472,29673,29870,30076,30297]);
+], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141,29330,29472,29673,29870,30076,30297,30516]);
 RPF_REGISTER("g|2118", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

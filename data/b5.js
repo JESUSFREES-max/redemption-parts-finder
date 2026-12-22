@@ -658,8 +658,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the gasoline/hybrid forms in this range use a capless fuel filler - there is no separate screw-on gas cap to lose or replace (the Lightning has no fuel filler at all); a filler-neck / capless-door seal concern is diagnosed at the filler door and neck, and an EVAP leak is proven by test before parts are ordered. No filler part number was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Fuel Filler Cap - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel filler sealing in this range is capless on the forms so equipped (a filler cap applies only where the truck was built with one); no cap number was verified in this build, so none is printed - the filler form on the actual truck is the referee, and an EVAP leak is proven by smoke / pressure evidence pinpointed to the filler before parts are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12080,12287,25408,26210,26450,26654,26859,27013,27230,27439,27678,27969,28149,28357,28532,28748,28952,29193,29350,29488,29703,29909,30124,30345]);
+], [12080,12287,25408,26210,26450,26654,26859,27013,27230,27439,27678,27969,28149,28357,28532,28748,28952,29193,29350,29488,29703,29909,30124,30345,30548]);
 RPF_REGISTER("g|1132", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
@@ -1274,8 +1284,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant pipes / tubes ARE fitted (heater and crossover plumbing differs by engine - metal and formed-plastic sections both exist in this family); no pipe number was verified in this build - a pipe leak is proven by cleaned-down tracing, and a plastic section that has gone brittle is renewed as a section, not patched. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Coolant Pipe - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant pipes / crossover tubes ARE fitted in this range (routing and material follow the engine); no pipe number was verified in this build, so none is printed - a pipe is condemned on proven corrosion or leak evidence pinpointed by pressure test. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239,28464,28667,28864,29067,29278,29690,29816,30016,30236]);
+], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239,28464,28667,28864,29067,29278,29690,29816,30016,30236,30508]);
 RPF_REGISTER("g|2143", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

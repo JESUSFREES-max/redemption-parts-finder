@@ -937,5 +937,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission mount IS fitted on every form in this range (form follows the transmission, cab and drive - mounts are not interchangeable across this family); no mount number was verified in this build - a mount is condemned on proven collapse, separation or fluid-soak evidence, and driveline vibration causes are ruled out first. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-mount', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Transmission Mount - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission / transfer-case mount IS fitted on every form in this range (form follows drivetrain); no mount number was verified in this build, so none is printed - a mount is condemned on proven separation, sag or fluid-soak evidence, inspected with the drivetrain supported. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25901,26195,26435,26530,26839,26993,27210,27419,27643,27856,28070,28261,28486,28724,28937,29126,29262,29425,29654,29894,30102,30323]);
+], [25901,26195,26435,26530,26839,26993,27210,27419,27643,27856,28070,28261,28486,28724,28937,29126,29262,29425,29654,29894,30102,30323,30535]);

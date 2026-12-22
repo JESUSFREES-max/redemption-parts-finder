@@ -1027,5 +1027,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust gas recirculation on the engines in this range is managed largely through variable valve timing rather than a traditional external EGR valve on most forms - whether a given engine carries a separate EGR valve or cooler follows the engine fitted to the actual truck, which is the referee; no EGR valve form or number was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'EGR Valve - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust gas recirculation applies in this range (the Duramax diesel carries the full EGR valve / cooler form; gasoline forms differ); no valve number was verified in this build, so none is printed - the engine fitted is the referee, and a valve is condemned on proven flow / position evidence after circuit causes are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26634,26820,27075,27280,27489,27711,27923,28137,28338,28541,28736,28961,29337,29680,29877,30083,30304]);
+], [26634,26820,27075,27280,27489,27711,27923,28137,28338,28541,28736,28961,29337,29680,29877,30083,30304,30521]);

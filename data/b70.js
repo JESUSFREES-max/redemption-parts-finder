@@ -856,5 +856,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front CV axles ARE fitted on the 4WD forms in this range (the 2WD forms have no front drive axles and nothing to buy here; form differs by side and drive package); no axle number was verified in this build - an axle is condemned on proven joint play, boot-and-grease-loss or vibration evidence tied to the axle, and the hub and differential causes are ruled out first. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'CV Axle - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front CV axles ARE fitted on the 4WD forms in this range (2WD forms have no front CV axles); no axle number was verified in this build, so none is printed - an axle is condemned on proven boot / joint evidence pinpointed to the side, and the differential-side seal is inspected at every axle removal. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054,28245,28471,28708,28922,29110,29246,29411,29638,29878,30086,30307]);
+], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054,28245,28471,28708,28922,29110,29246,29411,29638,29878,30086,30307,30524]);
