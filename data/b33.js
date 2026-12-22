@@ -1194,8 +1194,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a pressure cap IS fitted at the reservoir/radiator neck on this generation (the system is pressurized at the reservoir on most forms); its number and pressure rating were not verified in this build, so no pressure figure is printed - a cap is condemned on proven pressure-hold testing, never guessed by rating. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Radiator Cap - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a pressure cap / reservoir cap arrangement IS fitted on this family (the cap lives on the reservoir on most forms); no cap number or pressure rating was verified in this build, so neither is printed - a cap is condemned on proven pressure-hold testing against the rating stamped on the cap itself, never guessed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26065,26312,26496,26737,26966,27183,27400,27617,27831,28043,28235,28460,28663,28860,29063,29274,29594,29804]);
+], [26065,26312,26496,26737,26966,27183,27400,27617,27831,28043,28235,28460,28663,28860,29063,29274,29594,29804,30012]);
 RPF_REGISTER("g|2062", [
 {
 partId: 'cam-adjuster-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1378,5 +1388,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front lower control arms ARE fitted (forms differ by body - the Type R arms differ from the standard cars); their numbers were not verified in this build - an arm is condemned on proven bushing or ball-joint evidence, by side, and the alignment is set after renewal. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Front Control Arm - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front lower control arms ARE fitted (the lower ball joint is serviced with the arm on this family); their numbers were not verified in this build - an arm is condemned on proven bushing-tear, joint-play or bending evidence by side. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28894,29090,29451,29618,29843]);
+], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28894,29090,29451,29618,29843,30044]);

@@ -753,5 +753,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> electric cooling fans ARE fitted (fan and shroud forms differ by engine); their numbers were not verified in this build - a fan is condemned on proven command-versus-run testing after its relay, fuse and coolant-temperature signal are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Cooling Fan - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electric cooling fan(s) ARE fitted (count and form differ by powertrain); no number was verified in this build - a fan is condemned on proven command-versus-rotation testing after its fuse, relay/control and wiring are proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25871,26064,26375,26498,26734,26963,27180,27397,27614,27828,28040,28232,28457,28660,28859,29060,29437,29591,29803]);
+], [25871,26064,26375,26498,26734,26963,27180,27397,27614,27828,28040,28232,28457,28660,28859,29060,29437,29591,29803,30009]);

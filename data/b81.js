@@ -1601,5 +1601,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at each corner; their numbers were not verified in this build - a sensor is condemned on proven signal testing with scan data against the other corners, after its tone ring and wiring are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'ABS Wheel Speed Sensor - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at each wheel (forms differ by position); their numbers were not verified in this build - a sensor is condemned on proven signal testing with scan data or a scope after its wiring and the tone ring / bearing are proven, by position. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25921,26118,26508,26769,27054,27271,27480,27702,27914,28084,28289,28558,28681,28883,29079,29293,29446,29606,29831]);
+], [25921,26118,26508,26769,27054,27271,27480,27702,27914,28084,28289,28558,28681,28883,29079,29293,29446,29606,29831,30032]);

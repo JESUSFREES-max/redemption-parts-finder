@@ -1036,8 +1036,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted (the turbo cars draw vacuum assistance differently from the naturally aspirated cars, but the booster form on the actual car is the referee); its number was not verified in this build - a booster is condemned on proven vacuum-hold and pedal-assist testing after its check valve and hose are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Brake Booster - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake booster arrangement IS fitted (vacuum / electric assist form differs by powertrain - the powertrain on the actual car is the referee); no number was verified in this build - a booster is condemned on proven assist testing after its vacuum / power supply is proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25886,26117,26387,26507,26768,27053,27270,27479,27701,27913,28083,28288,28557,28680,28882,29078,29292,29445,29605,29830]);
+], [25886,26117,26387,26507,26768,27053,27270,27479,27701,27913,28083,28288,28557,28680,28882,29078,29292,29445,29605,29830,30031]);
 RPF_REGISTER("g|2014", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

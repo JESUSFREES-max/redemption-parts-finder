@@ -1440,5 +1440,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front MacPherson struts ARE fitted (forms differ by trim and body); their numbers were not verified in this build - a strut is condemned on proven leak, damping or damage evidence, renewed in axle pairs, and the alignment is set after renewal. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Front Suspension Strut - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front suspension struts ARE fitted; their numbers were not verified in this build - a strut is condemned on proven damping-loss, leak or bent evidence by side, renewed in pairs, with the mount and bearing inspected at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26138,26327,26591,26782,27026,27243,27452,27659,27872,28100,28302,28502,28694,28895,29091,29301,29452,29619,29844]);
+], [26138,26327,26591,26782,27026,27243,27452,27659,27872,28100,28302,28502,28694,28895,29091,29301,29452,29619,29844,30045]);

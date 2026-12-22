@@ -959,8 +959,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> HYBRID ONLY: inverter coolant hoses ARE fitted on Hybrid models only - gas models have no inverter cooling circuit. Their numbers were not verified in this build - hoses are matched by shape on removal and the inverter loop is bled separately after service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Inverter Coolant Hoses - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Inverter Coolant Hoses - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inverter coolant hoses ARE fitted on the HYBRID and Prime forms only (the gasoline forms have no inverter circuit - the powertrain on the actual car is the referee); no numbers were verified in this build - a hose is condemned on proven swelling or cracking evidence in the inverter circuit. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26567,29061,29592]);
+], [26567,29061,29592,30010]);
 RPF_REGISTER("g|2130", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

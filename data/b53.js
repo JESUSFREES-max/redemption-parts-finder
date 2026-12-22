@@ -848,8 +848,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> radiator hose joint seals/O-rings ARE fitted at the quick-connect hose joints of this generation; their numbers were not verified in this build - a seal is matched by measured size and renewed whenever its joint is opened, and a joint is leak-checked under pressure after service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Radiator Hose O-Ring - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hose joint seals ARE fitted where the hoses meet their outlets on forms that use sealed joints; no separate seal number was verified in this build - a seal is renewed whenever its joint is opened, never reused. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469,28672,28869,29072,29283,29695]);
+], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469,28672,28869,29072,29283,29695,30021]);
 RPF_REGISTER("g|2033", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

@@ -1229,5 +1229,15 @@ rows: [
 { brand: 'Hyundai', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this car carries separate parking-brake shoes inside the rear discs was not verified in this build, so no form or number is printed - inspect the parking brake arrangement on the car before ordering; the service brakes are rear pads, covered separately. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Rear Brake Shoes - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Brake Shoes - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake shoes in the drum sense are not the service brake on this car - the rear service brake is disc with pads (see rear-brake-pads), and the parking brake is an electric actuator on the caliper (see electric-parking-brake-actuator); no shoe number was verified in this build, so none is printed and no shoes should be ordered off this entry. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26616,26762,27047,27264,27473,27696,27907,28077,28284,28674,28878,29074,29286]);
+], [26616,26762,27047,27264,27473,27696,27907,28077,28284,28674,28878,29074,29286,30025]);
