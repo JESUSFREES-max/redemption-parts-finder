@@ -3250,5 +3250,275 @@ rows: [
 { brand: 'GM (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front fog lamps ARE fitted on the forms in this range so equipped (trim-dependent); no lamp or bulb number was verified in this build, so none is printed - the trim on the actual truck is the referee, and an outage is proven at power, ground and switch before a lamp is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'License Plate Bulb - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'License Plate Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> license plate light sources ARE fitted on every form in this range (replaceable-bulb and LED forms differ); no bulb number was verified in this build, so none is printed - the lamp form on the actual truck is the referee, and an outage is proven at power and ground before a bulb is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Front Wiper Blades - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Front Wiper Blades - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: front wiper blades for this truck are also covered in the wiper-blades entry - order from that entry where a verified row exists. This view exists so the blades are findable under either tree name; blade size follows the truck form and the size on the actual truck is the referee - a blade is condemned on proven streaking, chatter or torn rubber evidence. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Rear Wiper Blade - 2019-2024 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Wiper Blade - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Wiper Blade - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Wiper Blade - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a pickup with a solid rear cab window - no rear wiper is fitted on any form in this range. Front blades are covered in the wiper-blades entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-motor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Wiper Motor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Wiper Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield wiper motor IS fitted on every form in this range; no motor number was verified in this build, so none is printed - a motor is condemned on proven power, ground and switch evidence with linkage binding ruled out first, never on a dead-wiper symptom alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Wiper Linkage - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Wiper Linkage - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wiper linkage / transmission arms ARE fitted on every form in this range; no linkage number was verified in this build, so none is printed - linkage is condemned on proven play, binding or stripped-pivot evidence pinpointed to the arm or pivot before ordering. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Windshield Washer Pump - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Windshield Washer Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer pump IS fitted on every form in this range; no pump number was verified in this build, so none is printed - a pump is condemned on proven power and ground at the pump with a confirmed-full reservoir and clear nozzles first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Windshield - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield IS fitted on every form in this range (glass form follows trim options such as camera / sensor brackets and is not interchangeable across those forms); no glass number was verified in this build, so none is printed - the options on the actual truck are the referee, and glass is condemned on proven crack / delamination evidence in the driver view or a failed inspection. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Side Mirror - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> side mirrors ARE fitted on every form in this range (form, power / heat / signal and tow-mirror options follow trim and are not interchangeable); no mirror number was verified in this build, so none is printed - the side and options on the actual truck are the referee, and a mirror is condemned on proven damage or proven motor / heater circuit failure evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Key Fob / Smart Key - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> key fobs ARE fitted on every form in this range (button count and form follow trim and remote-start options); no fob number was verified in this build, so none is printed - the fob form on the actual truck is the referee, a fob battery is proven first, and a replacement fob requires programming to the truck. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'iccu', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'ICCU (Integrated Charging Control Unit) - 2019-2024 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> ICCU is a Hyundai/Kia EV term - no form in this range carries one. The 2019-2024 Silverado 1500 is not an EV (the Silverado EV is a separate model); charging-system parts are covered in the alternator and battery entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Battery Terminal Ends - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on every form in this range (top-post form with the factory cable ends); no terminal number was verified in this build, so none is printed - a terminal is condemned on proven corrosion, cracking or looseness evidence that cleaning and correct torque do not cure, and cable condition is proven before ends alone are blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Hybrid Battery Pack - 2019-2024 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Hybrid Battery Pack - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Hybrid Battery Pack - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no form in this range is a hybrid - every 2019-2024 Silverado 1500 here is gasoline or Duramax diesel (the earlier eAssist mild-hybrid ended before this range). There is no hybrid battery pack to buy for this truck. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Hybrid Battery Cooling Fan - 2019-2024 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no form in this range is a hybrid, so there is no hybrid battery cooling fan fitted. Cabin and engine cooling fans are covered in their own entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Hybrid Battery Fan Filter - 2019-2024 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no form in this range is a hybrid, so there is no hybrid battery fan filter fitted or to service. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-charger', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Battery Charger / Maintainer - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a battery charger / maintainer is shop equipment used on this truck, not a fitted part - the 12V battery form on the actual truck is the referee for charger mode (flooded / AGM forms differ); no charger product was verified in this build, so none is printed - a battery is proven by load / conductance testing before a charger or a battery is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'A/C Compressor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted on every form in this range (form follows the engine); no compressor number was verified in this build, so none is printed - a compressor is condemned on proven clutch / circuit, pressure and leak evidence after refrigerant charge level is proven, never on a warm-air symptom alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'A/C Condenser - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted on every form in this range; no condenser number was verified in this build, so none is printed - a condenser is condemned on proven leak or restriction / fin-damage evidence pinpointed by leak detection, and the cooling-stack airflow is proven first. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'A/C Desiccant / Receiver-Drier - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C desiccant applies in this range (the desiccant form follows the condenser / accumulator form fitted); no desiccant number was verified in this build, so none is printed - every opened system gets new desiccant, and it is never reused after the system has stood open. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Blower Motor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a blower motor IS fitted on every form in this range; no motor number was verified in this build, so none is printed - a motor is condemned on proven power, ground and resistor / module evidence at every speed before the motor is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Heater Core - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater core IS fitted on every form in this range; no core number was verified in this build, so none is printed - a core is condemned on proven leak or restriction evidence (coolant smell / film in the cabin, proven flow test) after hose and connection causes outside the dash are ruled out. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Blend Door Actuator - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> blend / mode door actuators ARE fitted in this range (count and position follow the HVAC form - single and dual zone differ); no actuator number was verified in this build, so none is printed - an actuator is condemned on proven scan / output-test evidence pinpointed to the door, and calibration is attempted before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'A/C Compressor Oil - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C compressor oil IS used on every form in this range (oil type follows the compressor form); no oil product number or specification was verified in this build, so none is printed - the compressor / system specification for the actual truck is the referee, and oil quantity is balanced whenever a component is replaced. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'A/C O-Ring (by Size) - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'A/C O-Ring (by Size) - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C O-rings ARE fitted at every refrigerant joint on every form in this range and are sized by the joint they seal - there is no single O-ring part for the whole truck; no size or kit number was verified in this build, so none is printed - every disturbed joint gets a new O-ring of the correct size and material, lubricated with the system oil at assembly, never a reused seal. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Wheel / Rim - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels ARE fitted on every form in this range (diameter, width and form follow trim and package - steel and alloy forms both appear and are not assumed interchangeable for load rating); no wheel number or size was verified in this build, so none is printed - the wheel and door-jamb label on the actual truck are the referee, and a wheel is condemned on proven bend, crack or bead-seat evidence. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Spare Tire - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire IS fitted on the forms in this range so equipped (size follows the truck form - full-size and temporary forms both appear); no spare size or number was verified in this build, so none is printed - the spare and door-jamb label on the actual truck are the referee, and a spare is condemned on proven age, tread or damage evidence and kept inflated to its label pressure. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Tire Repair Kit - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a tire repair kit is roadside equipment, not a fitted part on this truck - the forms in this range carry a spare tire (see spare-tire); no kit product was verified in this build, so none is printed - a plug repair is a temporary get-home measure on a tread puncture only, never a sidewall repair, and the tire is inspected inside at the first shop visit. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Tire Mobility Kit - 2019-2024 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Tire Mobility Kit - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Tire Mobility Kit - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Tire Mobility Kit - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no form in this range uses a tire mobility kit (compressor + sealant in place of a spare) - these trucks carry a spare tire, covered in the spare-tire entry. There is no mobility kit to buy for this truck. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
 }
-], [35,36,37,38,148,1176,1177,1178,1179,1180,1181,1182,1183,1184,1185,1196,1197,1198,7172,7173,7174,7175,7176,7177,7178,7179,7180,7181,7182,7183,7184,7185,7186,7187,7188,7189,7190,7191,8331,8332,8333,8334,8335,8336,8337,8338,8339,8340,8341,8342,8343,8344,8345,8346,8347,8348,8349,8350,8351,8352,8353,8354,8355,8356,8357,8358,8359,8360,8361,8362,8363,8364,8365,8366,8367,8368,8369,8370,12044,12045,12046,12047,12048,12049,12050,12051,12052,12053,12054,12055,12056,12057,12058,12059,12060,12061,12062,12063,12064,12065,12066,12067,12068,12069,12070,12071,12072,12073,12074,17470,17471,17472,17473,17474,17475,17476,17477,17478,17479,17480,17481,17482,17483,17484,17485,17486,17487,17488,17489,17490,17491,17492,17493,17494,17495,17496,17497,17498,17499,17500,17501,17502,17503,17504,17505,17506,17507,17508,17509,17510,17511,17512,30397,30398,30399,30400,30401,30402,30403,30404,30405,30406,30407,30408,30409,30410,30411,30412,30413,30414,30415,30416,30417,30418,30419,30420,30421,30422,30423,30424,30425,30426,30427,30428,30429,30430,30431,30432,30433,30434,30435,30436,30437,30438,30439,30440,30441,30442,30443,30444,30445,30446,30447,30448,30449,30450,30451,30452,30453,30454,30455,30456,30457,30458,30459,30460,30461,30462,30463,30464,30465,30466,30467,30468,30469,30470,30471,30472,30473,30474,30475,30476,30477,30478,30479,30480,30481,30482,30483,30484,30485,30486,30487,30488,30489,30490,30491,30492,30493,30494,30495,30496,30497,30498,30499,30500,30501,30502,30503,30504,30505,30506,30507,30508,30509,30510,30511,30512,30513,30514,30515,30516,30517,30518,30519,30520,30521,30522,30523,30524,30525,30526,30527,30528,30529,30530,30531,30532,30533,30534,30535,30536,30537,30538,30539,30540,30541,30542,30543,30544,30545,30546,30547,30548,30549,30550,30551,30552,30553,30554,30555,30556,30557,30558,30559,30560,30561]);
+], [35,36,37,38,148,1176,1177,1178,1179,1180,1181,1182,1183,1184,1185,1196,1197,1198,7172,7173,7174,7175,7176,7177,7178,7179,7180,7181,7182,7183,7184,7185,7186,7187,7188,7189,7190,7191,8331,8332,8333,8334,8335,8336,8337,8338,8339,8340,8341,8342,8343,8344,8345,8346,8347,8348,8349,8350,8351,8352,8353,8354,8355,8356,8357,8358,8359,8360,8361,8362,8363,8364,8365,8366,8367,8368,8369,8370,12044,12045,12046,12047,12048,12049,12050,12051,12052,12053,12054,12055,12056,12057,12058,12059,12060,12061,12062,12063,12064,12065,12066,12067,12068,12069,12070,12071,12072,12073,12074,17470,17471,17472,17473,17474,17475,17476,17477,17478,17479,17480,17481,17482,17483,17484,17485,17486,17487,17488,17489,17490,17491,17492,17493,17494,17495,17496,17497,17498,17499,17500,17501,17502,17503,17504,17505,17506,17507,17508,17509,17510,17511,17512,30397,30398,30399,30400,30401,30402,30403,30404,30405,30406,30407,30408,30409,30410,30411,30412,30413,30414,30415,30416,30417,30418,30419,30420,30421,30422,30423,30424,30425,30426,30427,30428,30429,30430,30431,30432,30433,30434,30435,30436,30437,30438,30439,30440,30441,30442,30443,30444,30445,30446,30447,30448,30449,30450,30451,30452,30453,30454,30455,30456,30457,30458,30459,30460,30461,30462,30463,30464,30465,30466,30467,30468,30469,30470,30471,30472,30473,30474,30475,30476,30477,30478,30479,30480,30481,30482,30483,30484,30485,30486,30487,30488,30489,30490,30491,30492,30493,30494,30495,30496,30497,30498,30499,30500,30501,30502,30503,30504,30505,30506,30507,30508,30509,30510,30511,30512,30513,30514,30515,30516,30517,30518,30519,30520,30521,30522,30523,30524,30525,30526,30527,30528,30529,30530,30531,30532,30533,30534,30535,30536,30537,30538,30539,30540,30541,30542,30543,30544,30545,30546,30547,30548,30549,30550,30551,30552,30553,30554,30555,30556,30557,30558,30559,30560,30561,30562,30563,30564,30565,30566,30567,30568,30569,30570,30571,30572,30573,30574,30575,30576,30577,30578,30579,30580,30581,30582,30583,30584,30585,30586,30587,30588]);

@@ -1360,5 +1360,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> A/C desiccant IS fitted on every form in this range (form follows the condenser / drier arrangement on the actual truck); no desiccant part number was verified in this build, so none is printed - the desiccant is renewed any time the system is opened for a major repair, and a saturated bag is never reused. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'A/C Desiccant / Receiver-Drier - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C desiccant applies in this range (the desiccant form follows the condenser / accumulator form fitted); no desiccant number was verified in this build, so none is printed - every opened system gets new desiccant, and it is never reused after the system has stood open. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26031,26244,26340,26555,26895,27112,27285,27550,27716,27928,28186,28389,28546,28770,28974,29186,29376,29501,29736,29944,30161,30382]);
+], [26031,26244,26340,26555,26895,27112,27285,27550,27716,27928,28186,28389,28546,28770,28974,29186,29376,29501,29736,29944,30161,30382,30579]);

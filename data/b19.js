@@ -602,8 +602,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> key fobs / smart keys ARE fitted on every form in this range (fob form follows the trim - keyed, push-button and phone-as-key forms differ); no fob number was verified in this build, so none is printed - a replacement fob is matched by the VIN and programmed to the truck, and a no-start with a good fob battery is proven through the backup start slot procedure before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Key Fob / Smart Key - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> key fobs ARE fitted on every form in this range (button count and form follow trim and remote-start options); no fob number was verified in this build, so none is printed - the fob form on the actual truck is the referee, a fob battery is proven first, and a replacement fob requires programming to the truck. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25961,26235,26657,26886,27103,27325,27535,27748,27974,28177,28380,28594,28792,28995,29177,29368,29492,29727,29935,30152,30373]);
+], [25961,26235,26657,26886,27103,27325,27535,27748,27974,28177,28380,28594,28792,28995,29177,29368,29492,29727,29935,30152,30373,30570]);
 RPF_REGISTER("g|2020", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

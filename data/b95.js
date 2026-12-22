@@ -987,5 +987,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a heater core IS fitted on every form in this range; no core number was verified in this build - a core is condemned on proven leak or restriction evidence (coolant smell / film in the cabin, flow test), and coolant condition is corrected with the job or the new core clogs the same way. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Heater Core - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater core IS fitted on every form in this range; no core number was verified in this build, so none is printed - a core is condemned on proven leak or restriction evidence (coolant smell / film in the cabin, proven flow test) after hose and connection causes outside the dash are ruled out. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25449,25895,26246,26480,26557,26897,27114,27287,27552,27718,27930,28188,28391,28548,28772,28976,29188,29378,29503,29738,29946,30163,30384]);
+], [25449,25895,26246,26480,26557,26897,27114,27287,27552,27718,27930,28188,28391,28548,28772,28976,29188,29378,29503,29738,29946,30163,30384,30581]);

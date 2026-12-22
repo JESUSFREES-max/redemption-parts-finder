@@ -1316,8 +1316,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front wiper blades ARE fitted on every form in this range; no blade length or number was verified in this build, so none is printed - blades are condemned on proven streaking, chatter or torn-rubber evidence, and the arm spring and windshield condition are checked before a second set is blamed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Front Wiper Blades - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Front Wiper Blades - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: front wiper blades for this truck are also covered in the wiper-blades entry - order from that entry where a verified row exists. This view exists so the blades are findable under either tree name; blade size follows the truck form and the size on the actual truck is the referee - a blade is condemned on proven streaking, chatter or torn rubber evidence. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26025,26078,26686,26878,27095,27317,27527,27763,27962,28168,28371,28587,28785,28987,29169,29361,29522,29720,29928,30143,30364]);
+], [26025,26078,26686,26878,27095,27317,27527,27763,27962,28168,28371,28587,28785,28987,29169,29361,29522,29720,29928,30143,30364,30563]);
 RPF_REGISTER("g|2125", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

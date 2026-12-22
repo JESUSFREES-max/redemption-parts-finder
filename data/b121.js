@@ -896,5 +896,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> side mirrors ARE fitted on every form in this range (form follows the trim and tow package - standard, tow, power-fold, heated and camera forms differ and are not interchangeable side to side); no mirror number was verified in this build, so none is printed - the mirror on the actual truck is the referee, and a dead mirror function is proven for power / ground before the mirror is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Side Mirror - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> side mirrors ARE fitted on every form in this range (form, power / heat / signal and tow-mirror options follow trim and are not interchangeable); no mirror number was verified in this build, so none is printed - the side and options on the actual truck are the referee, and a mirror is condemned on proven damage or proven motor / heater circuit failure evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26030,26233,26467,26692,26884,27101,27323,27533,27769,27968,28174,28377,28593,28791,28993,29175,29367,29528,29726,29934,30149,30370]);
+], [26030,26233,26467,26692,26884,27101,27323,27533,27769,27968,28174,28377,28593,28791,28993,29175,29367,29528,29726,29934,30149,30370,30569]);

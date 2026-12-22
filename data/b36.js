@@ -1117,8 +1117,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> A/C compressor oil IS used on every form in this range (oil type follows the compressor form - the Lightning electric compressor uses its own specified oil and it is never interchanged with engine-driven compressor oil); no oil product number or specification was verified in this build, so none is printed - the compressor / system specification for the actual truck is the referee, and oil quantity is balanced whenever a component is replaced. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'A/C Compressor Oil - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C compressor oil IS used on every form in this range (oil type follows the compressor form); no oil product number or specification was verified in this build, so none is printed - the compressor / system specification for the actual truck is the referee, and oil quantity is balanced whenever a component is replaced. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394,28551,28774,28978,29191,29380,29506,29740,29948,30166,30387]);
+], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394,28551,28774,28978,29191,29380,29506,29740,29948,30166,30387,30583]);
 RPF_REGISTER("g|2117", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

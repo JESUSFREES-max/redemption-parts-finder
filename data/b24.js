@@ -1036,8 +1036,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a spare tire IS fitted on most forms in this range (full-size spare under the bed on most forms; fitment and size follow the form - the equipment on the actual truck is the referee); no spare size or number was verified in this build, so none is printed - the spare is inspected for pressure, age and winch condition at every service, because a spare that cannot be lowered or holds no air is not a spare. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Spare Tire - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire IS fitted on the forms in this range so equipped (size follows the truck form - full-size and temporary forms both appear); no spare size or number was verified in this build, so none is printed - the spare and door-jamb label on the actual truck are the referee, and a spare is condemned on proven age, tread or damage evidence and kept inflated to its label pressure. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29512,29744,29953,30173,30394]);
+], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29512,29744,29953,30173,30394,30586]);
 RPF_REGISTER("g|2147", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
