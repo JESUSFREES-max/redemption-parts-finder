@@ -1114,8 +1114,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> intake manifold gaskets ARE fitted on every engine in this range; no gasket number was verified in this build, so none is printed - a leak is proven by smoke / propane / scan evidence pinpointed to the manifold joint before the intake comes off. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Intake Manifold Gasket - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> intake manifold gaskets ARE fitted on every engine in this range (form follows the engine); no gasket number was verified in this build - a gasket is condemned on proven vacuum-leak evidence (smoke test, fuel-trim data) pinpointed to the manifold seal, never on a lean code alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213,28420,28623,28823,29025,29219,29554,29754,29971,30191,30424,30604]);
+], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213,28420,28623,28823,29025,29219,29554,29754,29971,30191,30424,30604,30804]);
 RPF_REGISTER("g|2042", [
 {
 partId: 'wiper-blades-front', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

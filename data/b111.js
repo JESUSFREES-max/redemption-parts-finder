@@ -822,5 +822,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a dipstick tube O-ring applies on every engine in this range; no O-ring number or size was verified in this build, so none is printed - every disturbed tube gets a new O-ring of the correct size, and a leak at the tube base is proven before the pan is suspected. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Dipstick Tube O-Ring - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted on the engines in this range with a service dipstick tube; no O-ring size or number was verified in this build, so none is printed - a disturbed tube always gets a new O-ring, lubricated at assembly, and a tube-area leak is proven by trace evidence first. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25986,26359,26611,26745,26942,27159,27376,27593,27807,28019,28274,28437,28640,28838,29042,29236,29571,29988,30207,30440,30621]);
+], [25986,26359,26611,26745,26942,27159,27376,27593,27807,28019,28274,28437,28640,28838,29042,29236,29571,29988,30207,30440,30621,30821]);

@@ -1488,8 +1488,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain kit (chains, guides, tensioners, sprockets as a set) applies to every engine in this range; no kit number was verified in this build, so none is printed - the whole-job route is priced as one complete kit vs separate pieces before ordering, and guides/tensioners are never reused on a stretched chain. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Timing Chain Kit - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain kit (chains, guides, tensioners and sprockets as a set) applies to every engine in this range, with the kit contents following the engine; no kit number was verified in this build, so none is printed - kit contents are counted against the engine fitted before ordering, because a partial kit leaves worn guides driving a new chain. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25944,26041,26302,26484,26695,26912,27129,27346,27563,27777,27991,28407,28610,29012,29206,29541,29748,29958,30178,30411,30591]);
+], [25944,26041,26302,26484,26695,26912,27129,27346,27563,27777,27991,28407,28610,29012,29206,29541,29748,29958,30178,30411,30591,30791]);
 RPF_REGISTER("g|2024", [
 {
 partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1922,5 +1932,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a canister close / vent valve applies on the gasoline forms in this range (its form and location follow the model year); no valve number was verified in this build, so none is printed - the valve is condemned on proven seal / solenoid evidence with the vent path proven clear first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Canister Close Valve - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP canister vent / close valve IS fitted on the gasoline forms in this range; no valve number was verified in this build - the valve is condemned on proven command / seal testing after the filter and hoses on the valve are proven clear, because a dust-plugged vent path impersonates a failed valve. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26080,26349,26549,26714,26931,27148,27365,27582,27796,28010,28219,28426,28629,28829,29031,29225,29406,29560,29771,29977,30196,30429,30610]);
+], [26080,26349,26549,26714,26931,27148,27365,27582,27796,28010,28219,28426,28629,28829,29031,29225,29406,29560,29771,29977,30196,30429,30610,30810]);

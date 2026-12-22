@@ -839,8 +839,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upper radiator hose IS fitted on every form in this range (form follows the engine); no hose number was verified in this build, so none is printed - a hose is condemned on proven swelling, cracking or collapse evidence, and its clamps are renewed with it. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Upper Radiator Hose - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted on every form in this range (routing follows the engine); no hose number was verified in this build, so none is printed - a hose is condemned on proven swelling, cracking or leak evidence at the connections first. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25869,26062,26314,26499,26731,26960,27177,27394,27611,27825,28034,28229,28454,28657,28856,29057,29434,29588,29800,30006,30226,30456,30639]);
+], [25869,26062,26314,26499,26731,26960,27177,27394,27611,27825,28034,28229,28454,28657,28856,29057,29434,29588,29800,30006,30226,30456,30639,30836]);
 RPF_REGISTER("g|1972", [
 {
 partId: 'shift-cable', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

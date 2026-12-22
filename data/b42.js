@@ -1028,5 +1028,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an EVAP canister IS fitted on the gasoline forms in this range; no canister number was verified in this build, so none is printed - a canister is condemned on proven saturation / restriction evidence, and overfill and liquid-fuel causes are ruled out before it is replaced. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'EVAP Canister - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP charcoal canister IS fitted on the gasoline forms in this range; no canister number was verified in this build - a canister is condemned on proven contamination evidence (fuel-soaked from overfilling, or a failed vent / purge flow test pinpointed to the canister), never as a first guess for an EVAP code. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26079,26300,26548,26713,26930,27147,27364,27581,27795,28009,28218,28425,28628,28828,29030,29224,29405,29559,29770,29976,30195,30428,30609]);
+], [26079,26300,26548,26713,26930,27147,27364,27581,27795,28009,28218,28425,28628,28828,29030,29224,29405,29559,29770,29976,30195,30428,30609,30809]);

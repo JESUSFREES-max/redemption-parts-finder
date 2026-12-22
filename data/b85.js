@@ -1409,8 +1409,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> PCV / crankcase-ventilation hoses ARE fitted on every engine in this range; no hose number was verified in this build, so none is printed - a hose is condemned on proven collapse, cracking or oil-soak evidence, and the valve it serves is checked at the same time. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'PCV Hose - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> PCV / crankcase-ventilation hoses ARE fitted on every engine in this range (routing and form follow the engine); no hose number was verified in this build, so none is printed - a hose is condemned on proven collapse, cracking or oil-soak evidence, and a collapsed hose is a symptom to trace back to the ventilation valve, not just a hose to swap. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26081,26350,26550,26715,26932,27149,27366,27583,27797,28011,28220,28427,28630,28830,29032,29226,29407,29561,29768,29978,30197,30430,30611]);
+], [26081,26350,26550,26715,26932,27149,27366,27583,27797,28011,28220,28427,28630,28830,29032,29226,29407,29561,29768,29978,30197,30430,30611,30811]);
 RPF_REGISTER("g|2120", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
