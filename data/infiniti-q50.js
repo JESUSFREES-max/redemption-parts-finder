@@ -516,6 +516,16 @@ rows: [
 companion: '<b>Held honestly:</b> the timing cover sealing form for this engine (gasket and/or sealant, by joint) was not verified in this build - the cover is resealed to the factory procedure for the specific joint, and the form removed is matched before buying. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 },
 {
+partId: 'oil-gallery-gasket', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Oil Gallery Gasket — 2016–2022 Infiniti Q50 3.0L VR30DDTT (13533-5CA0A)',
+oemBrand: 'Nissan (OEM)', oemPart: '13533-5CA0A',
+rows: [
+{ brand: 'Nissan (OEM)', part: '13533-5CA0A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '13533-5CA0A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Nissan <b>13533-5CA0A</b> — the formed gasket under the oil gallery cover plate (<b>13531-5CA0A</b>) behind the front timing cover, confirmed in the Nissan/Infiniti factory catalog for this car. <b>Not</b> the front-cover seal: the VR30 front cover itself is sealed with liquid gasket (RTV) — there is no formed perimeter gasket — and several big catalogs mislabel this gallery gasket as a “timing cover gasket.” <b>OE only:</b> no aftermarket cross exists for this number (verified 2026-12-22); every seller listing it is selling the Nissan part. Z1 Motorsports stocks the OEM VR30 gallery gasket, and dealer online stores list it too. If it seeps, oil pressure drops — renew it while the front cover is off. Amazon and eBay show no verified listing yet, so those slots stay honest searches. Stocked 2026-12-22.'
+},
+{
 partId: 'oil-pan-gasket', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
 title: 'Oil Pan Gasket - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
 oemBrand: 'Infiniti', oemPart: 'Oil Pan Gasket - number HELD',
@@ -988,13 +998,13 @@ companion: '<b>Held honestly:</b> a water pump union O-ring IS fitted; its numbe
 },
 {
 partId: 'pump-mounting-gasket', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Water Pump Mounting Gasket - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Water Pump Mounting Gasket - number HELD',
+title: 'Water Pump Mounting Gasket — 2016–2022 Infiniti Q50 3.0L VR30DDTT (21014-4HK0A)',
+oemBrand: 'Nissan (OEM)', oemPart: '21014-4HK0A',
 rows: [
-{ brand: 'Infiniti', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '21014-4HK0A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '21014-4HK0A', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: '<b>Held honestly:</b> a water pump mounting gasket IS fitted; its number was not verified in this build - the gasket removed is matched before buying, and the gasket is renewed whenever the pump is removed. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: 'Nissan <b>21014-4HK0A</b> — the metal water pump gasket for the VR30, confirmed against the Nissan/Infiniti factory catalog for this car (water pump diagram; 2016–2024 Q50/Q60 VR30) and stocked as the OEM gasket by Z1 Motorsports, InfinitiPartsDeal and PartsGeek (as the “Genuine” W0133-2791027). Renew it whenever the pump comes off. <b>Redemption firsthand (2026-12-22, Q50 front-cover job):</b> the gasket that came off this engine had its coating flaking — look a new one over before it goes on. <b>Trap:</b> the Victor Reinz gasket some catalogs list for the Q60 (W0133-3702901) fits the 2.0L 4-cylinder car, NOT the VR30. Amazon and CarParts show no verified listing for this number yet, so those slots stay honest searches until one is verified. Stocked 2026-12-22.'
 },
 {
 partId: 'radiator-hose-seal', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
