@@ -102,6 +102,55 @@
       .intro { font-size: 1.03rem; }
       .note { margin-top: 14px; font-size: 0.95rem; color: var(--muted); }
       .note strong { color: var(--text); }
+      .warning {
+        margin-top: 16px;
+        background: #fef2f2;
+        border: 2px solid #b91c1c;
+        border-radius: 8px;
+        padding: 16px 18px;
+      }
+      .warning .warning-title {
+        margin: 0 0 6px;
+        color: #b91c1c;
+        font-weight: 900;
+        font-size: 1.02rem;
+        letter-spacing: 0.01em;
+      }
+      .warning p { margin: 0; color: #7f1d1d; }
+      .warning p strong { color: #991b1b; }
+      .inf-lineup {
+        margin-top: 16px;
+        background: #f8fafc;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 16px 18px;
+      }
+      .inf-lineup h3 {
+        margin: 0 0 8px;
+        font-size: 1.05rem;
+        color: var(--navy);
+        font-weight: 800;
+      }
+      .inf-lineup p { margin: 0 0 10px; }
+      .inf-lineup p:last-child { margin-bottom: 0; }
+      .inf-lineup a { font-weight: 700; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+      .inf-list { list-style: none; margin: 0 0 12px; padding: 0; }
+      .inf-list li { padding: 7px 0; border-bottom: 1px solid var(--border-soft); }
+      .inf-list li:last-child { border-bottom: none; }
+      .inf-tag {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        padding: 2px 8px;
+        border-radius: 4px;
+        margin-right: 8px;
+        vertical-align: middle;
+        white-space: nowrap;
+      }
+      .inf-yes { background: #15803d; color: #ffffff; }
+      .inf-no { background: #b91c1c; color: #ffffff; }
+      .inf-unknown { background: var(--pill-bg); color: var(--pill-text); border: 1px solid var(--border); }
       .product-photo { margin: 0 0 16px; text-align: center; }
       .product-photo img {
         max-width: 420px;
@@ -372,7 +421,7 @@
               </tr>
               <tr>
                 <td class="brand-name" data-label="Spec">Protocols</td>
-                <td data-label="XTOOL D7">CAN FD and DoIP built in, plus FCA AutoAuth access for 2018-up Chrysler, Jeep, Dodge and Fiat — no extra adapter needed for CAN FD</td>
+                <td data-label="XTOOL D7">CAN FD and DoIP built in — no extra adapter needed for CAN FD. <strong>2018-up Chrysler, Jeep, Dodge and Fiat are different:</strong> those vehicles sit behind FCA's Secure Gateway Module, and you still need a separate FCA security bypass cable (the 12+8 cable, sold separately — not included with the D7) to get past it. FCA AutoAuth access alone does not replace that cable.</td>
               </tr>
               <tr>
                 <td class="brand-name" data-label="Spec">Live data</td>
@@ -389,7 +438,25 @@
             </tbody>
           </table>
         </div>
-        <p class="note"><strong>The honest limit, in XTOOL's own words too:</strong> advanced functions are vehicle-specific. ECU coding, key programming and individual service functions do not work on every make, model and year — check your exact vehicle with XTOOL before counting on one specific function. That's true of every scanner in this class, and we'd rather say it plainly.</p>
+        <p class="note"><strong>The honest limit, in XTOOL's own words too:</strong> advanced functions are vehicle-specific. ECU coding, key programming and individual service functions do not work on every make, model and year — check your exact vehicle with XTOOL before counting on one specific function. That's true of every scanner in this class, and we'd rather say it plainly. One more, from the Protocols row above: on 2018-up Chrysler, Jeep, Dodge and Fiat, full access needs the separate FCA 12+8 security bypass cable — it is not in the D7 box.</p>
+        <div class="warning" role="alert">
+          <p class="warning-title">⚠ WARNING — On Toyota, the D7 shows the DTC and its freeze frame, but NOT the INF code inside that freeze frame</p>
+          <p>Be specific: on Toyota, a DTC is not the whole code. Toyota pairs the DTC with a 3-digit <strong>INF code — the Information code</strong> that accompanies the DTC and specifies exactly which detecting condition / trouble area that DTC refers to. It is written right after the DTC, like <strong>P0AA6-611</strong> or <strong>P3000-123</strong> — the number after the dash is the INF code. In Techstream, that INF code sits <strong>inside the DTC's freeze frame view</strong>, on the <strong>Information 1 to Information 5</strong> lines. The D7's freeze frame <strong>is visible</strong> — the DTC and its freeze frame data both come up. What the D7 does <strong>not</strong> show is the INF code inside that freeze frame. We saw that on a <strong>Prius hybrid battery</strong> job: the D7 displayed the DTC and the freeze frame, but the freeze frame view did <strong>not display the INF code</strong>, so without it you don't know which specific detecting condition the DTC is pointing to — that INF code had to be referenced elsewhere before treating the diagnosis as fact. If you work on Toyota / Prius hybrids, know that before you buy: on that front, you'll have to reference the INF code outside this tool.</p>
+        </div>
+        <div class="inf-lineup">
+          <h3>The fix for this gap: the cheap Autel</h3>
+          <p>The tool that covers this exact gap is the <a href="https://jesusfrees-max.github.io/redemption-parts-finder/autel-ap200-scanner.html">Autel MaxiAP AP200</a> — the little ~$60 Bluetooth dongle De also owns. De's own AP200 showed it on a Prius in his November 27, 2026 video: <strong>"Hybrid Control System P0A7A — Detail Code: 122"</strong> — the INF code, right on his phone. Prius owners report the same (one pulled "P3004 detail code 800" with an AP200). If you work on Toyota hybrids, the AP200 is the cheap second tool that reads what the D7 leaves out.</p>
+          <h3>Toyota INF codes — which of our scanners show them</h3>
+          <ul class="inf-list">
+            <li><span class="inf-tag inf-yes">HAS IT</span><strong>Autel MaxiAP AP200</strong> — shows the INF code (De's own Prius use, plus owner reports)</li>
+            <li><span class="inf-tag inf-no">DOESN'T</span><strong>XTOOL D7</strong> — DTC and freeze frame show; the INF code inside the freeze frame does not (De's Prius hybrid battery job)</li>
+            <li><span class="inf-tag inf-unknown">NOT YET VERIFIED</span><strong>Autel MaxiSys Ultra</strong> — manual confirms freeze frame retrieval only; INF display not verified</li>
+            <li><span class="inf-tag inf-unknown">NOT YET VERIFIED</span><strong>Autel MaxiIM IM608 PRO II</strong> — manual confirms freeze frame retrieval only; INF display not verified</li>
+            <li><span class="inf-tag inf-unknown">NOT YET VERIFIED</span><strong>Autel MS908CV II</strong> — manual confirms freeze frame retrieval only; INF display not verified</li>
+            <li><span class="inf-tag inf-unknown">NOT YET VERIFIED</span><strong>XTOOL InPlus IP919 MAX</strong> — spec lists "read freeze frame" only; nothing on Toyota INF codes, not verified</li>
+          </ul>
+          <p>Checked December 21, 2026. "Not yet verified" means exactly that — no reference we found confirms or denies the INF code on those tools, so we won't claim either way until it's checked on a real Toyota.</p>
+        </div>
       </section>
 
       <section class="card" aria-labelledby="deep-h"><h2 id="deep-h">Deep data — calibrations, programming, and the hard limits</h2><div class="h2-rule" aria-hidden="true"></div><p>This section goes past the spec sheet: the calibrations the tool actually offers, the programming it can do and — in red — the programming it cannot, what owners have reported about bricked computers, and the vehicles it does not cover. Maker documentation first; owner and forum reports are labeled as the third-party layer they are.</p><h3 style="margin:0 0 6px;font-size:1.08rem;color:var(--navy);font-weight:800;">Calibrations available</h3><p>XTOOL documents 36+ service functions for the D7 (its current V2.0 store listing says 39+). The calibration, relearn and learn functions in that list: <strong>steering angle sensor (SAS) calibration</strong>; <strong>throttle and idle relearn</strong>; <strong>gear learning</strong> (the crankshaft relearn needed after an engine ECU, crank sensor or flywheel change); <strong>clutch adaptation</strong>; <strong>EGR and VGT relearn</strong>; <strong>air-suspension level calibration</strong>; <strong>adaptive headlight initialization</strong>; <strong>zero-point calibration</strong>; <strong>TPMS sensor ID relearn</strong>; and <strong>gearbox match / transmission fast relearn</strong>. Around them sit the service jobs a working tech uses daily — EPB reset, DPF forced regeneration, injector coding, ABS bleeding, battery registration and oil reset. Every one is vehicle-specific: XTOOL&rsquo;s own listings repeat that service functions vary by vehicle and to check by VIN before counting on one.</p><h3 style="margin:20px 0 6px;font-size:1.08rem;color:var(--navy);font-weight:800;">Programming available</h3><p>XTOOL draws a bright line between coding and programming, and the D7 sits on the coding side of it. Documented for the D7: <strong>online ECU coding for Mercedes-Benz, BMW and Volkswagen</strong>, and <strong>offline coding for Mercedes-Benz, Mitsubishi, Volkswagen, Audi and Skoda</strong> — component matching, adaptive-value resets, and hidden-feature activation on those makes. Key work: PIN reading and calculation, add key, make dealer key, remote learning, IMMO ECU reset, and all-keys-lost on supported cars — with the honest qualifier carried in an XTOOL store listing that IMMO depth runs to &ldquo;some Asian and American cars with low-grade IMMO,&rdquo; not every car on the road.</p><h3 style="margin:20px 0 6px;font-size:1.08rem;color:var(--navy);font-weight:800;">Programming NOT available</h3><div style="color:#b91c1c"><p><strong>No ECU programming.</strong> XTOOL&rsquo;s own store says it plainly: &ldquo;D7 does not have ECU programming capabilities to perform the new/used ECUs Programming,&rdquo; and XTOOL&rsquo;s Amazon listing for this exact tool adds that it &ldquo;supports Advanced Coding but does not perform ECU Programming.&rdquo;</p><p><strong>No online programming and no offline programming (PMI)</strong> — XTOOL&rsquo;s D7-vs-D7S comparison table marks both &#10008; for the D7.</p><p><strong>No J2534 pass-thru</strong> — also &#10008; in that table — so there is no D7 route to running factory flash software (Ford FDRS, GM SPS2, VW ODIS) through it.</p><p><strong>No ADAS calibration</strong> — marked &#10008; in XTOOL&rsquo;s own comparison table. The SAS, headlight and sensor relearns above are service relearns, not camera/radar target calibrations.</p><p><strong>No KC100/KC501 adapter support</strong> (&#10008; in the same table), so bench EEPROM/transponder work through those adapters is not documented as supported — and coding itself is documented only for the makes named above, not universally.</p></div><h3 style="margin:20px 0 6px;font-size:1.08rem;color:var(--navy);font-weight:800;">Bricked-computer log — owner reports</h3><p><strong>Owner/forum layer — checked 2026-12-16. No credible reports found of an XTOOL D7 permanently bricking a vehicle computer.</strong> The closest item is a single unverified Facebook group report of a 2013 Mercedes-Benz C63 that would not start after D7 coding, with the engine ECU and gearbox missing from the scan list; no outcome was documented, so it is logged here as unverified, not as a brick. One story that circulates — a BMW EDC16 ECU bricked during programming — names an XTOOL D9S Pro, a different and higher tool, not the D7. The risk picture matches the design: the D7 codes rather than flashes, and bad coding is usually reversible; XTOOL&rsquo;s own programming guide reserves the &ldquo;failed flash can brick a module&rdquo; warning for programming-class tools.</p><h3 style="margin:20px 0 6px;font-size:1.08rem;color:var(--navy);font-weight:800;">Vehicles NOT supported</h3><p>From the owner of this very tool: <strong>the D7 has no medium-duty Isuzu coverage and no Hino coverage</strong> — and XTOOL&rsquo;s documentation backs that up structurally. XTOOL&rsquo;s Amazon listing for the D7 states it is &ldquo;dedicated to 12V passenger vehicles; it is not compatible with 24V heavy-duty trucks or semi-trucks.&rdquo; Isuzu appears in the D7&rsquo;s brand lists as a light-duty passenger brand only; Hino does not appear at all. XTOOL sells truck coverage as a different tool — the D9HD, whose truck list is where Hino and truck Isuzu live. Also not documented as supported: motorcycles, and Tesla. On the original (non-V2.0) D7, CAN FD and 2018-up FCA access were adapter add-ons rather than built in.</p></section>
@@ -410,19 +477,19 @@
               <tr class="gold-pick">
                 <td data-label="Tool"><span class="part-num">XTOOL D7 Bidirectional Scan Tool</span><span class="badge">FIRST PICK</span><br /><span class="gold-badge">★ De's Personal Pick — I buy this one myself</span></td>
                 <td data-label="Amazon"><a class="buy-btn" href="https://www.amazon.com/dp/B098LF38DS?tag=redemptionm06-20">See today's price on Amazon →</a><button type="button" class="save-btn" onclick="rmsSavePart('XTOOL D7 Bidirectional Scan Tool','Diagnostic tools','Amazon','https://www.amazon.com/dp/B098LF38DS?tag=redemptionm06-20',this)">Save to My Parts List</button></td>
-                <td data-label="eBay"><a class="buy-btn" href="https://www.ebay.com/itm/800729609914?mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339257663&amp;toolid=10001&amp;mkevt=1">See today's price on eBay →</a></td>
+                <td data-label="eBay"><a class="buy-btn" href="https://www.ebay.com/itm/800729609914?mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339257663&amp;toolid=10001&amp;mkevt=1">$349.00 on eBay →</a></td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p class="note">Every buy link in the Parts Finder lands on a verified listing for that exact tool — never a search page. Listings re-checked December 14, 2026 — both buy listings above were verified live on that date. Prices move, so no price is printed here: the buttons show each store's current price. The eBay listing carries a 60-day return window with seller-paid return shipping.</p>
+        <p class="note">Every buy link in the Parts Finder lands on a verified listing for that exact tool — never a search page. Prices checked <strong>December 21, 2026</strong>: the Amazon listing is sold by XTOOL Official and ships from Amazon — tap the Amazon button to see today's price on Amazon. <strong>$349.00 new on eBay</strong> with free delivery — that price is printed on the eBay button above. Prices move — tap through to confirm today's number before you buy. The eBay listing carries a 60-day return window with seller-paid return shipping.</p>
       </section>
 
       <section class="card" aria-labelledby="why-h">
         <h2 id="why-h">Why this scanner is De's pick</h2>
         <div class="h2-rule" aria-hidden="true"></div>
         <p>A mobile mechanic's scanner has to earn its keep in driveways, not on a bench. The D7 is the tool De reaches for daily: full-system scans when a car has more going on than an engine light, active tests that run a fan, a pump or a window motor on command instead of guessing, and the service resets — oil, EPB, steering angle, throttle — that finish a job without a second tool.</p>
-        <p>And it does key work. On a <strong>2012 Jeep Grand Cherokee</strong> job, De programmed the customer's key FOBIK with this D7. He'll tell you the honest part himself: on that job he forgot to add the <strong>proximity step</strong> — the part that makes the fob work hands-free for lock, unlock and push-button start. The tool had the function; the lesson was on the operator, and it's why the proximity programming gets finished and tested on every key job now. That's the kind of thing you only learn by using a tool for real — and it's why this page exists: this pick comes from jobs, not from a spec sheet.</p>
+        <p>And it does key work. On a <strong>2012 Jeep Grand Cherokee</strong> job for Charles, De programmed the customer's key FOBIK with this D7 — the full job, including the extra <strong>keyless proximity step</strong> that makes the fob work hands-free for lock, unlock and push-button start. De went back and completed that proximity programming with the push start button, so the fob does everything it's supposed to do, not just the basics. That's the kind of thing you only learn by using a tool for real — and it's why this page exists: this pick comes from jobs, not from a spec sheet.</p>
         <p>One more thing De insists on: no scanner does everything on every car. The D7 covers a lot for the money, and where a function isn't supported on a given vehicle, the honest move is to say so up front — which is exactly what the note under the spec table above does.</p>
       </section>
 
@@ -432,7 +499,7 @@
         <ul class="fits-list">
           <li><span class="check" aria-hidden="true">✓</span><span>Working mechanics and mobile techs who need full-system diagnostics, active tests and service resets in one tablet</span></li>
           <li><span class="check" aria-hidden="true">✓</span><span>Shops and serious DIYers doing key programming on supported vehicles — FOBIKs and fobs, not just code reading</span></li>
-          <li><span class="check" aria-hidden="true">✓</span><span>Anyone working on newer cars — CAN FD covers GM models from 2020-up, and FCA AutoAuth opens 2018-up Chrysler, Jeep, Dodge and Fiat</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span>Anyone working on newer cars — CAN FD covers GM models from 2020-up. On 2018-up Chrysler, Jeep, Dodge and Fiat, budget for the FCA 12+8 security bypass cable as well — the D7 needs it to get past the factory security gateway</span></li>
           <li><span class="check" aria-hidden="true">✓</span><span>Not sure a specific function works on your car? Send XTOOL your VIN before you buy — they check compatibility, and so do we before we run a function on a customer's car</span></li>
         </ul>
       </section>
@@ -441,7 +508,7 @@
 <tr><td class="brand-name" data-label="Best for">Best for</td><td data-label="IM608 PRO II">Key programming first — PIN/CS reading, all-keys-lost and bench transponder work — with OE-level diagnostics alongside</td><td data-label="MaxiSys Ultra">Flagship diagnostics for cars and light trucks — topology mapping plus a built-in scope and multimeter</td><td data-label="XTOOL IP919 MAX">XTOOL's flagship — real ECU programming (J2534 pass-thru plus built-in programming for five makes) with topology mapping</td><td data-label="MS908CV II">Medium- and heavy-duty truck work — the commercial-vehicle pick</td><td data-label="XTOOL D7" style="background:var(--gold-soft)">Everyday diagnostics for a working mechanic — the scanner Redemption Mobile Service runs daily</td></tr>
 <tr><td class="brand-name" data-label="Key programming">Key programming</td><td data-label="IM608 PRO II">Full key programming: read PIN/CS (all keys lost), key generation, key learning and remote learning; transponder and EEPROM/MCU read/write through the included XP400 Pro</td><td data-label="MaxiSys Ultra">Basic only — a 'Key Coding' immobilizer service function (disable a lost key, add a key on supported systems). Not full key programming</td><td data-label="XTOOL IP919 MAX">PIN reading and calculation, dealer-key generation, all-keys-lost on supported cars; the deep bench cases (Mercedes all-keys-lost, Toyota smart keys, chip-level work) need the separately sold KC501 / M822 / KS-1 adapters</td><td data-label="MS908CV II">None — this is a truck diagnostics tool; Autel documents no key programming for it (see its page for its full function list)</td><td data-label="XTOOL D7" style="background:var(--gold-soft)">IMMO functions — program replacement fobs, add keys, disable lost keys, PIN reading (support varies by vehicle). De programmed a 2012 Jeep Grand Cherokee FOBIK with his</td></tr>
 <tr><td class="brand-name" data-label="Diagnostics">Diagnostics</td><td data-label="IM608 PRO II">All-system OE-level diagnostics for 80+ US, Asian and European makes; bi-directional control; advanced ECU coding. No scope, multimeter or topology mapping</td><td data-label="MaxiSys Ultra">OE-level coverage for 80+ makes including supercar; bi-directional control; Topology Mapping 2.0; 36 service features; MaxiFlash VCMI 5-in-1 with a 4-channel oscilloscope and multimeter</td><td data-label="XTOOL IP919 MAX">All-system diagnostics with topology mapping and bi-directional control; CAN FD and DoIP built in; 51+ service functions. No scope or multimeter built in</td><td data-label="MS908CV II">All-system diagnostics with bi-directional active tests; forced DPF regen; injector cutout tests and coding; J1939/J1708 protocols. No scope, multimeter or topology mapping built in</td><td data-label="XTOOL D7" style="background:var(--gold-soft)">Full-system diagnostics — engine, transmission, ABS, airbag, body, chassis, HVAC; bidirectional active tests; ECU coding on supported models; 36+ service resets</td></tr>
-<tr><td class="brand-name" data-label="Vehicles it covers">Vehicles it covers</td><td data-label="IM608 PRO II">Cars — 10,000+ US, European and Asian models (Autel store)</td><td data-label="MaxiSys Ultra">Cars and light trucks — 80+ US Domestic, Asian and European makes, including supercar</td><td data-label="XTOOL IP919 MAX">Cars — 12-volt passenger vehicles; XTOOL claims 100,000+ models across US, European and Asian makes. No truck coverage</td><td data-label="MS908CV II">Light-, medium- and heavy-duty — Class 1–9 per Autel's store, heavy-duty charted Class 3–9; Deutsch 6- and 9-pin connectors included; off-highway, agricultural and trailer coverage</td><td data-label="XTOOL D7" style="background:var(--gold-soft)">Cars — OBD2 vehicles, with CAN FD and DoIP built in and FCA AutoAuth for 2018-up Chrysler, Jeep, Dodge and Fiat</td></tr>
+<tr><td class="brand-name" data-label="Vehicles it covers">Vehicles it covers</td><td data-label="IM608 PRO II">Cars — 10,000+ US, European and Asian models (Autel store)</td><td data-label="MaxiSys Ultra">Cars and light trucks — 80+ US Domestic, Asian and European makes, including supercar</td><td data-label="XTOOL IP919 MAX">Cars — 12-volt passenger vehicles; XTOOL claims 100,000+ models across US, European and Asian makes. No truck coverage</td><td data-label="MS908CV II">Light-, medium- and heavy-duty — Class 1–9 per Autel's store, heavy-duty charted Class 3–9; Deutsch 6- and 9-pin connectors included; off-highway, agricultural and trailer coverage</td><td data-label="XTOOL D7" style="background:var(--gold-soft)">Cars — OBD2 vehicles, with CAN FD and DoIP built in; 2018-up FCA vehicles need the separate 12+8 security bypass cable (not included)</td></tr>
 <tr><td class="brand-name" data-label="Price">Price</td><td data-label="IM608 PRO II">$3,895.00 at Autel's own store — Full Kit (was $4,195.00)</td><td data-label="MaxiSys Ultra">$5,695.00 at Autel's own store (was $5,999)</td><td data-label="XTOOL IP919 MAX">$2,199.00 at XTOOL's official store</td><td data-label="MS908CV II">$2,999.00 at Autel's own store</td><td data-label="XTOOL D7" style="background:var(--gold-soft)">Not printed — prices move; its page shows live Amazon and eBay prices side by side</td></tr>
 <tr><td class="brand-name" data-label="Yearly renewal">Yearly renewal</td><td data-label="IM608 PRO II">TCP renewal $895/year MSRP after the first included year — plus the NASTF SDRM subscription (see Limitation)</td><td data-label="MaxiSys Ultra">TCP renewal $1,695/year MSRP after the first included year</td><td data-label="XTOOL IP919 MAX">3 years of software updates included; renewal $488/year after that (XTOOL dealer-published figure)</td><td data-label="MS908CV II">TCP renewal $1,295/year MSRP after the first included year</td><td data-label="XTOOL D7" style="background:var(--gold-soft)">3 years of free software updates included (XTOOL's spec sheet)</td></tr>
 <tr><td class="brand-name" data-label="Limitation">Limitation</td><td data-label="IM608 PRO II" style="color:#b91c1c;font-weight:600">Some functions require a separate NASTF SDRM subscription for North American use — it is NOT included with the device, and it comes on top of the TCP renewal</td><td data-label="MaxiSys Ultra" style="color:#b91c1c;font-weight:600">Key work is basic only — it is NOT a key programmer: no PIN/CS reading, no all-keys-lost, no transponder or EEPROM work. For real key programming, Autel's own answer is the IM608 PRO II</td><td data-label="XTOOL IP919 MAX" style="color:#b91c1c;font-weight:600">Built-in ECU programming covers BMW, VW, Audi, Skoda and Benz only — no GM — and J2534 flashing runs on OEM software you buy separately. No built-in scope or multimeter</td><td data-label="MS908CV II" style="color:#b91c1c;font-weight:600">Built for medium/heavy-duty trucks — current-protocol light-duty car work (2018 and newer) requires the additional purchase of the MaxiSYS VCI200</td><td data-label="XTOOL D7" style="background:var(--gold-soft);color:#b91c1c;font-weight:600">Advanced functions are vehicle-specific — ECU coding, key programming and individual service functions do not work on every make, model and year (the honest limit stated on its own page)</td></tr></tbody></table></div></section>
@@ -473,7 +540,18 @@
     <script src="assets/firebase-config.js"></script>
     <script src="assets/engage.js" defer></script>
     <footer>
-      <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;margin-bottom:14px;"><a href="https://jesusfrees-max.github.io/?home=1" aria-label="Redemption Mobile Service LLC — home"><img src="assets/crest.jpg" alt="Redemption Mobile Service crest" style="width:96px;height:96px;object-fit:contain;"></a><div style="flex:1;min-width:240px;"><p style="margin:0 0 4px;font-weight:800;color:var(--navy);">Built on the Name Above Every Name</p><p style="margin:0 0 6px;"><span style="color:var(--sky);font-weight:800;">Jesus Christ</span></p><p style="margin:0 0 8px;font-size:.95rem;">"Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved." — Acts 4:12 (KJV)</p><a href="https://jesusfrees-max.github.io/?home=1" style="font-weight:700;">&#8592; Back to Home</a></div><a href="https://jesusfrees-max.github.io/?home=1" aria-label="Redemption Mobile Service LLC — home"><img src="assets/acts-4-12-artwork.jpg" alt="Acts 4:12 artwork" style="width:96px;height:96px;object-fit:cover;border-radius:6px;"></a></div>
+      <div style="background:#0f2439;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(15,36,57,.25);margin-bottom:14px;">
+        <div style="display:flex;gap:20px;align-items:center;justify-content:center;flex-wrap:wrap;padding:22px 20px;text-align:center;">
+          <a href="https://jesusfrees-max.github.io/?home=1" aria-label="Redemption Mobile Service \u2014 back to home"><img src="assets/crest.jpg" alt="Redemption Mobile Service crest" style="width:168px;height:168px;object-fit:cover;border-radius:8px;display:block;" /></a>
+          <div style="flex:1;min-width:240px;max-width:560px;">
+            <p style="margin:0 0 4px;font-weight:800;color:#38bdf8;font-size:1.15rem;">Jesus Christ</p>
+            <p style="margin:0 0 6px;font-weight:800;color:#ffffff;">Built on the Name Above Every Name</p>
+            <p style="margin:0 0 10px;font-size:.98rem;line-height:1.55;color:#e2e8f0;">&ldquo;Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.&rdquo; \u2014 Acts 4:12 (KJV)</p>
+            <a href="https://jesusfrees-max.github.io/?home=1" style="font-weight:700;color:#e8b64c;">&#8592; Back to Home</a>
+          </div>
+          <a href="https://jesusfrees-max.github.io/?home=1" aria-label="Acts 4:12 \u2014 back to home"><img src="assets/acts-4-12-artwork.jpg" alt="Acts 4:12 artwork" style="width:168px;height:168px;object-fit:cover;border-radius:8px;display:block;" /></a>
+        </div>
+      </div>
       <p class="disclosure">Disclosure: Some links in our posts are affiliate links. If you buy through one, Redemption Mobile Service may earn a small commission — at no extra cost to you. It helps keep Redemption Mobile Service on the road. Thank you for the support! 🙏</p>
     </footer>
   <script>
