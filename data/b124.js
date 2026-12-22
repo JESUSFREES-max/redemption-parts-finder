@@ -1016,8 +1016,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a tire mobility kit (compressor with sealant) IS fitted on the hatchback and Type R forms in place of a spare (the sedan/coupe forms carry a real spare instead); no kit number was verified in this build - the sealant has an expiry date printed on it, which is checked at service, and a sealant-repaired tire is a temporary repair that is proven and repaired properly at the first opportunity. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Tire Mobility Kit - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the tire mobility kit on this car is the same sealant-and-inflator arrangement covered in the tire-repair-kit entry - order from that entry. This general view exists so the kit is findable under either tree name; nothing separate is bought. Forms with a spare tire carry no mobility kit (see the spare-tire-kit entry). Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29006,29203,29392,29514,29746,29955]);
+], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29006,29203,29392,29514,29746,29955,30175]);
 RPF_REGISTER("g|2119", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

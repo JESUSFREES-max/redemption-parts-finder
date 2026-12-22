@@ -4775,5 +4775,265 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> side mirrors ARE fitted (forms differ by side and by blind-spot / camera equipment - the equipment on the actual car is the referee); no mirror number was verified in this build - a mirror is condemned on proven glass, motor, fold or housing evidence by side and function. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-battery-12v', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: '12V Car Battery - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: '12V Car Battery - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: '12V Car Battery - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '12V Car Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a 12V battery IS fitted on all forms (its size, chemistry and location differ by powertrain - gasoline forms carry a conventional engine-bay battery, Hybrid and Prime forms carry an auxiliary battery - the battery fitted to the actual car is the referee, and its label is read before anything is ordered); no battery number, group size or cranking figure was verified in this build, so none is printed - a battery is condemned on proven load / conductance testing, never on age alone, and its terminals and hold-down are proven on refit. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-battery', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Key Fob Battery - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Key Fob Battery - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Key Fob Battery - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a key fob battery IS fitted inside the smart key; its cell type was not verified in this build, so none is printed - the cell type is read from the old cell when the fob is opened, and a fob that still fails on a fresh cell is proven for damage or a vehicle-side receiver fault before a second cell is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Key Fob / Smart Key - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a smart key fob IS fitted (its button count and form differ by trim and by whether a power liftgate is fitted - the fob for the actual car is the referee); no fob number was verified in this build - a replacement fob needs programming to the car, and a dead fob is proven against its battery and the mechanical key before a new fob is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'iccu', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'ICCU (Integrated Charging Control Unit) - 2019-2025 Toyota RAV4 (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on the 2019-2025 Toyota RAV4',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on the 2019-2025 Toyota RAV4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on the 2019-2025 Toyota RAV4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> ICCU is Hyundai/Kia terminology for their integrated charging unit - no Toyota form of this car carries a part by that name or function as a separate unit. The Hybrid and Prime forms carry an inverter / converter assembly (covered in the hybrid-system entries); gasoline forms have no such unit at all. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Battery Terminal Ends - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V battery cables (forms differ by powertrain and battery location); no terminal number was verified in this build - a terminal is condemned on proven corrosion, cracking or looseness evidence, renewed so the clamp tightens fully on the post, and protected after fitting. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Hybrid Battery Pack - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hybrid Battery Pack - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a high-voltage hybrid battery pack IS fitted on the Hybrid and Prime forms only (gasoline forms have no traction pack and nothing to buy for this part type); no pack number was verified in this build, so none is printed - pack work is high-voltage specialist work, a pack is condemned only on proven diagnostic evidence for the actual car, and its cooling intake and fan are proven clean before a pack is blamed. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Hybrid Battery Cooling Fan - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hybrid Battery Cooling Fan - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a hybrid battery cooling fan IS fitted on the Hybrid and Prime forms only (gasoline forms have none); its number was not verified in this build - a fan is condemned on proven command-versus-operation testing, and its intake path and filter are proven clean before the fan itself is blamed. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Hybrid Battery Fan Filter - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hybrid Battery Fan Filter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Fan Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Fan Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a hybrid battery fan / intake filter IS fitted on the Hybrid and Prime forms (its location and form follow the pack intake on the actual car); its number was not verified in this build - the filter is cleaned or renewed on proven clogging evidence, because a starved pack overheats and sets faults that mimic pack failure. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-charger', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Battery Charger / Maintainer - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry is the charger / maintainer accessory view: no Toyota charger number was verified in this build, so none is printed - a charger is chosen for the chemistry of the battery actually fitted to the car (conventional flooded versus AGM auxiliary forms differ), never by connector alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'A/C Compressor - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted (the gasoline forms use an engine-driven compressor and the Hybrid and Prime forms an electric compressor - the powertrain on the actual car is the referee, and the two are never substituted); no compressor number was verified in this build - a compressor is condemned only on proven pressure, clutch / command and leak testing after the charge, condenser and wiring are proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'A/C Condenser - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator (forms differ by powertrain); no condenser number was verified in this build - a condenser is condemned on proven leak or restriction evidence, its receiver / desiccant arrangement is serviced as the service information directs for the actual unit, and airflow through the stack is proven before cooling complaints are blamed on the compressor. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'A/C Desiccant / Receiver-Drier - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a desiccant element IS fitted in the A/C system (on this family it is serviced with the condenser receiver arrangement rather than as a standalone bottle on most forms - the arrangement on the actual car is the referee); no separate desiccant number was verified in this build, so none is printed - the desiccant is renewed whenever the system is opened for a major repair, never reused after exposure. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Blower Motor - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a blower motor IS fitted in the HVAC case; its number was not verified in this build - a blower is condemned on proven command-versus-operation testing after its fuse, resistor / controller and cabin filter are proven, by speed complaint. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Heater Core - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater core IS fitted in the HVAC case; its number was not verified in this build - a core is condemned on proven leak or restriction evidence (coolant loss proven to the core, heat proven against coolant level, thermostat and blend control first), never on a heat complaint alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Blend Door Actuator - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> blend / mode door actuators ARE fitted in the HVAC case (forms differ by position and by single- versus dual-zone control - the failed position is the referee); no actuator number was verified in this build - an actuator is condemned on proven command-versus-travel testing by position, after calibration is attempted. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'A/C Refrigerant - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C refrigerant IS a service item on all forms; the refrigerant type and charge weight were not verified in a primary Toyota source read in this build, so neither is printed - the type and weight are read from the under-hood service label on the actual car, refrigerant types are never mixed, and a low charge is proven to a leak before gas alone is called the repair. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'A/C Compressor Oil - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C compressor oil IS a service item (the oil type differs completely between the engine-driven gasoline compressor and the electric Hybrid / Prime compressor, and the wrong oil damages an electric compressor - the powertrain on the actual car is the referee); no oil product number was verified in this build, so none is printed - the oil type is read from the Toyota service information for the compressor actually fitted. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'A/C O-Ring (by Size) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C O-Ring (by Size) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C O-rings ARE fitted at every refrigerant joint (sizes differ by joint); no O-ring number or size was verified in this build, so none is printed - an O-ring is renewed whenever its joint is opened, never reused, sized from the old ring and the joint, and lubricated with the system oil on fitting. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Tire - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tires ARE fitted (sizes differ by trim and wheel diameter - the size on the door-jamb placard and the tires fitted to the actual car are the referee); no tire product number was verified in this build, so none is printed and no size figure is printed from memory - a tire is condemned on proven tread, age, damage or uniformity evidence, and tires are matched by axle. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Wheel / Rim - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels ARE fitted (diameter, width and form differ by trim - the wheel on the actual car is the referee); no wheel number was verified in this build - a wheel is condemned on proven bend, crack or bead-seat evidence by position, and its lug torque is proven to the service specification after any refit. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lug-nuts', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Lug Nuts - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Lug Nuts - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> lug nuts ARE fitted (their seat form and thread follow the wheels fitted - steel versus alloy wheel forms can differ, so the wheels on the actual car are the referee); no lug nut number, thread or seat figure was verified in this build, so none is printed - a lug nut is condemned on proven thread, seat or swelling evidence, and the full set on a wheel is proven torqued after any wheel work. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'TPMS Sensor - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in the wheels; no sensor number or frequency figure was verified in this build, so none is printed - a sensor is condemned on proven scan-tool evidence by wheel position after tire pressures are proven correct, and a renewed sensor is relearned to the car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Spare Tire & Jack Kit - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire and jack arrangement IS fitted on most forms of this family (some forms and markets carry a repair kit instead - the equipment in the actual car is the referee); no kit number was verified in this build - the spare, jack and tools are inventoried and the spare pressure proven as part of tire service, never assumed present. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Spare Tire - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire IS fitted where the spare arrangement is carried (see the spare-tire-kit entry - the equipment in the actual car is the referee); no spare size figure was verified in this build, so none is printed - the spare is condemned on proven age, tread or sidewall evidence read from the tire itself, and its pressure is proven at every service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Tire Repair Kit - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a tire repair kit (sealant and inflator) IS the fitted roadside arrangement on forms that carry no spare (the equipment in the actual car is the referee - forms with a spare have no separate kit to buy); no kit number was verified in this build - sealant has an expiry date read from the bottle itself, and a sealed tire still needs a proper repair or renewal, never sealant as the final fix. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Tire Mobility Kit - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the tire mobility kit on this car is the same sealant-and-inflator arrangement covered in the tire-repair-kit entry - order from that entry. This general view exists so the kit is findable under either tree name; nothing separate is bought. Forms with a spare tire carry no mobility kit (see the spare-tire-kit entry). Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27,28,43,45,133,438,439,440,1883,1928,1929,1930,1931,1932,1933,1934,1935,1936,1937,1938,1939,1945,1946,4315,4316,4317,4318,4319,4320,4321,4322,4323,4324,4325,4326,4327,4328,4329,4330,4331,4332,4333,5521,5522,5523,5524,5525,5526,5527,5528,5529,5530,5531,5532,5533,5534,5535,5536,5537,5538,5539,5540,6286,6287,6288,6289,6290,6291,6292,6293,6294,6295,6296,6297,6298,6299,6300,6301,6302,6303,6831,6832,6833,6834,6835,6836,6837,6838,6839,6840,6841,6842,6843,6844,6845,6846,6847,6848,6849,6850,7410,7411,7412,7413,7414,7415,7416,7417,7418,7419,7420,7421,7422,7423,7424,7425,7426,7427,7428,7429,7880,7881,7882,7883,7884,7885,7886,7887,7888,7889,7890,7891,7892,7893,7894,7895,7896,7897,7898,7899,13552,13553,13554,13555,13556,13557,13558,13559,13560,13561,13562,13563,13564,13565,13566,13567,13568,13569,13570,13571,13572,13573,13574,13575,13576,13577,13578,13579,13580,13581,13582,13583,13584,13585,16850,16851,16852,16853,16854,16855,16856,16857,16858,16859,16860,16861,16862,16863,16864,16865,16866,16867,16868,16869,16870,16871,16872,16873,16874,16875,16876,16877,16878,16879,16880,16881,16882,16883,16884,16885,16886,16887,16888,16889,17645,17646,17647,17648,17649,17650,17651,17652,17653,17654,17655,17656,17657,17658,17659,17660,17661,17662,17663,17664,17665,17666,17667,17668,17669,17670,17671,17672,17673,17674,17675,17676,17677,17678,17679,17680,17681,17682,17683,17684,17685,17686,29956,29957,29958,29959,29960,29961,29962,29963,29964,29965,29966,29967,29968,29969,29970,29971,29972,29973,29974,29975,29976,29977,29978,29979,29980,29981,29982,29983,29984,29985,29986,29987,29988,29989,29990,29991,29992,29993,29994,29995,29996,29997,29998,29999,30000,30001,30002,30003,30004,30005,30006,30007,30008,30009,30010,30011,30012,30013,30014,30015,30016,30017,30018,30019,30020,30021,30022,30023,30024,30025,30026,30027,30028,30029,30030,30031,30032,30033,30034,30035,30036,30037,30038,30039,30040,30041,30042,30043,30044,30045,30046,30047,30048,30049,30050,30051,30052,30053,30054,30055,30056,30057,30058,30059,30060,30061,30062,30063,30064,30065,30066,30067,30068,30069,30070,30071,30072,30073,30074,30075,30076,30077,30078,30079,30080,30081,30082,30083,30084,30085,30086,30087,30088,30089,30090,30091,30092,30093,30094,30095,30096,30097,30098,30099,30100,30101,30102,30103,30104,30105,30106,30107,30108,30109,30110,30111,30112,30113,30114,30115,30116,30117,30118,30119,30120,30121,30122,30123,30124,30125,30126,30127,30128,30129,30130,30131,30132,30133,30134,30135,30136,30137,30138,30139,30140,30141,30142,30143,30144,30145,30146,30147,30148,30149]);
+], [27,28,43,45,133,438,439,440,1883,1928,1929,1930,1931,1932,1933,1934,1935,1936,1937,1938,1939,1945,1946,4315,4316,4317,4318,4319,4320,4321,4322,4323,4324,4325,4326,4327,4328,4329,4330,4331,4332,4333,5521,5522,5523,5524,5525,5526,5527,5528,5529,5530,5531,5532,5533,5534,5535,5536,5537,5538,5539,5540,6286,6287,6288,6289,6290,6291,6292,6293,6294,6295,6296,6297,6298,6299,6300,6301,6302,6303,6831,6832,6833,6834,6835,6836,6837,6838,6839,6840,6841,6842,6843,6844,6845,6846,6847,6848,6849,6850,7410,7411,7412,7413,7414,7415,7416,7417,7418,7419,7420,7421,7422,7423,7424,7425,7426,7427,7428,7429,7880,7881,7882,7883,7884,7885,7886,7887,7888,7889,7890,7891,7892,7893,7894,7895,7896,7897,7898,7899,13552,13553,13554,13555,13556,13557,13558,13559,13560,13561,13562,13563,13564,13565,13566,13567,13568,13569,13570,13571,13572,13573,13574,13575,13576,13577,13578,13579,13580,13581,13582,13583,13584,13585,16850,16851,16852,16853,16854,16855,16856,16857,16858,16859,16860,16861,16862,16863,16864,16865,16866,16867,16868,16869,16870,16871,16872,16873,16874,16875,16876,16877,16878,16879,16880,16881,16882,16883,16884,16885,16886,16887,16888,16889,17645,17646,17647,17648,17649,17650,17651,17652,17653,17654,17655,17656,17657,17658,17659,17660,17661,17662,17663,17664,17665,17666,17667,17668,17669,17670,17671,17672,17673,17674,17675,17676,17677,17678,17679,17680,17681,17682,17683,17684,17685,17686,29956,29957,29958,29959,29960,29961,29962,29963,29964,29965,29966,29967,29968,29969,29970,29971,29972,29973,29974,29975,29976,29977,29978,29979,29980,29981,29982,29983,29984,29985,29986,29987,29988,29989,29990,29991,29992,29993,29994,29995,29996,29997,29998,29999,30000,30001,30002,30003,30004,30005,30006,30007,30008,30009,30010,30011,30012,30013,30014,30015,30016,30017,30018,30019,30020,30021,30022,30023,30024,30025,30026,30027,30028,30029,30030,30031,30032,30033,30034,30035,30036,30037,30038,30039,30040,30041,30042,30043,30044,30045,30046,30047,30048,30049,30050,30051,30052,30053,30054,30055,30056,30057,30058,30059,30060,30061,30062,30063,30064,30065,30066,30067,30068,30069,30070,30071,30072,30073,30074,30075,30076,30077,30078,30079,30080,30081,30082,30083,30084,30085,30086,30087,30088,30089,30090,30091,30092,30093,30094,30095,30096,30097,30098,30099,30100,30101,30102,30103,30104,30105,30106,30107,30108,30109,30110,30111,30112,30113,30114,30115,30116,30117,30118,30119,30120,30121,30122,30123,30124,30125,30126,30127,30128,30129,30130,30131,30132,30133,30134,30135,30136,30137,30138,30139,30140,30141,30142,30143,30144,30145,30146,30147,30148,30149,30150,30151,30152,30153,30154,30155,30156,30157,30158,30159,30160,30161,30162,30163,30164,30165,30166,30167,30168,30169,30170,30171,30172,30173,30174,30175]);

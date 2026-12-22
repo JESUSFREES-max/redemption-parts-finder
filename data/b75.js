@@ -1398,5 +1398,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tires are a size/spec item, not a single part number: the size, load index and speed rating are read from the tire placard on the driver\'s door jamb of the actual car (sizes differ by wheel option) - that placard was not read in this build, so no size is printed here. Tires are matched as a set by placard size and renewed in axle pairs at minimum. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Tire - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tires ARE fitted (sizes differ by trim and wheel diameter - the size on the door-jamb placard and the tires fitted to the actual car are the referee); no tire product number was verified in this build, so none is printed and no size figure is printed from memory - a tire is condemned on proven tread, age, damage or uniformity evidence, and tires are matched by axle. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26664,26902,27119,27332,27542,27755,27981,28193,28396,28601,29507]);
+], [26664,26902,27119,27332,27542,27755,27981,28193,28396,28601,29507,30168]);

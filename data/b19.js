@@ -582,8 +582,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a smart key fob IS fitted on the push-button-start forms (the base keyed forms use a remote key instead - the start system on the actual car is the referee); no fob number or programming figure was verified in this build - a fob is condemned on proven signal testing after its battery is renewed and proven, and a replacement fob requires programming to the car before it will start it. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Key Fob / Smart Key - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a smart key fob IS fitted (its button count and form differ by trim and by whether a power liftgate is fitted - the fob for the actual car is the referee); no fob number was verified in this build - a replacement fob needs programming to the car, and a dead fob is proven against its battery and the mechanical key before a new fob is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25961,26235,26657,26886,27103,27325,27535,27748,27974,28177,28380,28594,28792,28995,29177,29368,29492,29727,29935]);
+], [25961,26235,26657,26886,27103,27325,27535,27748,27974,28177,28380,28594,28792,28995,29177,29368,29492,29727,29935,30152]);
 RPF_REGISTER("g|2020", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

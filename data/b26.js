@@ -1179,8 +1179,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a tire repair kit is fitted only on the forms of this generation that carry no spare tire - a Camry with a temporary spare has no factory repair kit to renew; where one is fitted, its sealant has an expiry date that is checked at service. No kit number was verified in this build. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Tire Repair Kit - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a tire repair kit (sealant and inflator) IS the fitted roadside arrangement on forms that carry no spare (the equipment in the actual car is the referee - forms with a spare have no separate kit to buy); no kit number was verified in this build - sealant has an expiry date read from the bottle itself, and a sealed tire still needs a proper repair or renewal, never sealant as the final fix. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29005,29202,29391,29513,29745]);
+], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29005,29202,29391,29513,29745,30174]);
 RPF_REGISTER("g|1535", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
@@ -1459,8 +1469,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V cables (the positive terminal carries the battery sensor arrangement on this generation); their numbers were not verified in this build - a terminal end is condemned on proven voltage-drop or looseness evidence after it is cleaned and correctly tightened, and a stretched clamp that will not tighten is renewed, never shimmed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Battery Terminal Ends - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V battery cables (forms differ by powertrain and battery location); no terminal number was verified in this build - a terminal is condemned on proven corrosion, cracking or looseness evidence, renewed so the clamp tightens fully on the post, and protected after fitting. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25962,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28997,29179,29370,29494,29729,29937]);
+], [25962,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28997,29179,29370,29494,29729,29937,30154]);
 RPF_REGISTER("g|2039", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

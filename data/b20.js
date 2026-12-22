@@ -726,8 +726,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> A/C refrigerant is a specification item, not a numbered part: this car predates the R-1234yf changeover in the US fleet and the system is charged by weight to the figure on the underhood label of the actual car - that label figure was not read in this build, so no charge weight is printed here. Refrigerant is handled only with recovery equipment by a certified technician. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'A/C Refrigerant - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C refrigerant IS a service item on all forms; the refrigerant type and charge weight were not verified in a primary Toyota source read in this build, so neither is printed - the type and weight are read from the under-hood service label on the actual car, refrigerant types are never mixed, and a low charge is proven to a leak before gas alone is called the repair. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26559,26899,27116,27289,27554,27720,27932,28190,28393,28550,29190,29505]);
+], [26559,26899,27116,27289,27554,27720,27932,28190,28393,28550,29190,29505,30165]);
 RPF_REGISTER("g|2115", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

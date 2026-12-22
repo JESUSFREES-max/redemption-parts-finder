@@ -818,8 +818,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in every road wheel on this generation (direct system); their numbers were not verified in this build - a sensor is condemned on proven scan-tool activation testing (a dead sensor battery is the usual failure), and sensor service kits are renewed whenever a tire comes off the rim. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'TPMS Sensor - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in the wheels; no sensor number or frequency figure was verified in this build, so none is printed - a sensor is condemned on proven scan-tool evidence by wheel position after tire pressures are proven correct, and a renewed sensor is relearned to the car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29003,29389,29510,29743]);
+], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29003,29389,29510,29743,30171]);
 RPF_REGISTER("g|1495", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,

@@ -944,8 +944,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an A/C compressor IS fitted (form differs by engine, and the refrigerant and oil specification follow the under-hood label, which is the referee); its number was not verified in this build, and no refrigerant type is printed because the label on the actual car governs - a compressor is condemned on proven clutch, pressure or seizure evidence after the charge level and its wiring are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'A/C Compressor - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted (the gasoline forms use an engine-driven compressor and the Hybrid and Prime forms an electric compressor - the powertrain on the actual car is the referee, and the two are never substituted); no compressor number was verified in this build - a compressor is condemned only on proven pressure, clutch / command and leak testing after the charge, condenser and wiring are proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25892,26242,26477,26553,26893,27110,27283,27492,27714,27926,28184,28387,28544,28768,28972,29184,29375,29499,29734,29942]);
+], [25892,26242,26477,26553,26893,27110,27283,27492,27714,27926,28184,28387,28544,28768,28972,29184,29375,29499,29734,29942,30159]);
 RPF_REGISTER("g|2171", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,

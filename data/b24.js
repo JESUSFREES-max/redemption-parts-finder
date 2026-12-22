@@ -1016,8 +1016,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a temporary spare tire IS fitted on the sedan and coupe forms (the hatchback/Type R forms carry the mobility kit instead - see the tire-mobility-kit entry); no size figure or number was verified in this build, so none is printed - the size on the spare and the placard are the referee, and the spare pressure is checked at every service because a flat spare is found only when it is needed. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Spare Tire - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire IS fitted where the spare arrangement is carried (see the spare-tire-kit entry - the equipment in the actual car is the referee); no spare size figure was verified in this build, so none is printed - the spare is condemned on proven age, tread or sidewall evidence read from the tire itself, and its pressure is proven at every service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29512,29744,29953]);
+], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29512,29744,29953,30173]);
 RPF_REGISTER("g|2147", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

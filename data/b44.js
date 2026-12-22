@@ -977,8 +977,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a key fob battery IS fitted; the cell type is decided by the fob fitted to the car and is printed on the removed cell - match the removed cell exactly rather than ordering by model name. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-battery', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Key Fob Battery - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Key Fob Battery - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Key Fob Battery - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a key fob battery IS fitted inside the smart key; its cell type was not verified in this build, so none is printed - the cell type is read from the old cell when the fob is opened, and a fob that still fails on a fresh cell is proven for damage or a vehicle-side receiver fault before a second cell is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26656,26885,27102,27324,27534,27747,27973,28176,28379,29176,29491]);
+], [26656,26885,27102,27324,27534,27747,27973,28176,28379,29176,29491,30151]);
 RPF_REGISTER("g|2144", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

@@ -732,5 +732,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a hybrid traction battery pack IS fitted on Hybrid models only (its chemistry and form changed within this generation, so the pack is matched to the actual car by VIN); its number was not verified in this build - a pack is condemned on proven block-voltage and capacity testing, never on an age or mileage figure alone. HYBRID ONLY: this part exists only on the Hybrid models of this generation - gas models do not carry it. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Hybrid Battery Pack - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hybrid Battery Pack - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a high-voltage hybrid battery pack IS fitted on the Hybrid and Prime forms only (gasoline forms have no traction pack and nothing to buy for this part type); no pack number was verified in this build, so none is printed - pack work is high-voltage specialist work, a pack is condemned only on proven diagnostic evidence for the actual car, and its cooling intake and fan are proven clean before a pack is blamed. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26660,29180,29371,29730]);
+], [26660,29180,29371,29730,30155]);

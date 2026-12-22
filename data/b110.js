@@ -1320,5 +1320,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the desiccant on most forms of this generation is integrated with the condenser (a desiccant bag/cartridge inside it) rather than a separate receiver-drier canister - the form on the actual car is the referee; no number was verified in this build, and the desiccant element is renewed whenever the system has stood open, with the condenser entry carrying the assembly. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'A/C Desiccant / Receiver-Drier - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a desiccant element IS fitted in the A/C system (on this family it is serviced with the condenser receiver arrangement rather than as a standalone bottle on most forms - the arrangement on the actual car is the referee); no separate desiccant number was verified in this build, so none is printed - the desiccant is renewed whenever the system is opened for a major repair, never reused after exposure. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26031,26244,26340,26555,26895,27112,27285,27550,27716,27928,28186,28389,28546,28770,28974,29186,29376,29501,29736,29944]);
+], [26031,26244,26340,26555,26895,27112,27285,27550,27716,27928,28186,28389,28546,28770,28974,29186,29376,29501,29736,29944,30161]);

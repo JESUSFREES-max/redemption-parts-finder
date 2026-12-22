@@ -1362,5 +1362,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> BOTH DESIGNS: the sedan and coupe forms carry a temporary spare tire with jack and tools under the trunk floor, while the hatchback and Type R forms carry a tire mobility (inflator/sealant) kit instead - the body on the actual car is the referee, and the kit entries below carry each design. No kit number was verified in this build. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Spare Tire & Jack Kit - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a spare tire and jack arrangement IS fitted on most forms of this family (some forms and markets carry a repair kit instead - the equipment in the actual car is the referee); no kit number was verified in this build - the spare, jack and tools are inventoried and the spare pressure proven as part of tire service, never assumed present. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26036,26668,26906,27123,27336,27546,27759,27985,28197,28400,28604,28800,29004,29201,29390,29511,29952]);
+], [26036,26668,26906,27123,27336,27546,27759,27985,28197,28400,28604,28800,29004,29201,29390,29511,29952,30172]);
