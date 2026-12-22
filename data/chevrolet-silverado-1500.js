@@ -1600,5 +1600,555 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held on the number:</b> no ACDelco or GM catalog line pinning an accessory drive belt number to the 2026 truck was verified this run — the same hold as the live entries. <b>Verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Technical Data (p.403) prints <b>two Engine Drive Belt Routing diagrams — one for the 5.3L (L84) and 6.2L (L87) engines, one for the 2.7L (L3B)</b> — photograph YOUR routing before removal regardless, release the tensioner rather than prying the belt off, and note the diesel routing lives in the unobtained supplement. Belts differ by engine: confirm by VIN and engine code. Grey rows are placeholders only.'
+},
+{
+partId: 'front-axle-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Front Axle Fluid (4WD) - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Front Axle Fluid (4WD) - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Front Axle Fluid (4WD) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Front Axle Fluid (4WD) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front axle (differential) fluid IS used on the 4WD forms in this range; no fluid specification or capacity was verified in this build, so none is printed - the GM specification for the actual truck is the referee, and fluid is condemned on proven leak, contamination or wear-metal evidence, never on mileage alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Rear Axle Fluid - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear axle (differential) fluid IS used on every form in this range (specification follows the axle and locker form fitted - the automatic locking differential forms take their own specified fluid); no specification was verified in this build, so none is printed - the axle fitted to the actual truck is the referee. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Power Steering Fluid - 2019-2024 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Power Steering Fluid - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Power Steering Fluid - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Power Steering Fluid - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> every form in this range uses electric power steering assist (EPAS) - there is no hydraulic pump, no reservoir and no power steering fluid to buy. A heavy or dead steering complaint on this truck is an electrical / rack diagnosis, not a fluid top-up. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Exterior Light Bulbs - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exterior bulbs ARE fitted on the forms in this range that use replaceable bulbs (many forms use sealed LED assemblies instead - bulb and assembly forms are not interchangeable); no bulb number was verified in this build, so none is printed - the lamp on the actual truck is the referee, and a dead lamp is proven for power / ground before a bulb or assembly is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Spare Tire & Jack Kit - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the spare tire and the jack / tool kit for this truck are covered in the spare-tire entry and this view together - the jack, lug wrench and spare winch tools are vehicle equipment fitted per form. No kit number was verified in this build, so none is printed; the equipment on the actual truck is the referee, and missing tools are replaced to match it. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Thermostat - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted on every engine in this range (form and opening temperature follow the engine); no thermostat number or temperature was verified in this build, so none is printed - a thermostat is condemned on proven temperature-control evidence (scan warm-up data, stuck open / closed testing), never on a gauge complaint alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Transmission Filter - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter IS fitted inside the automatic transmissions in this range (filter form follows the transmission - 8-speed and 10-speed forms differ); no filter number was verified in this build, so none is printed - the transmission fitted to the actual truck is the referee, and a filter is renewed with a fluid service, never as a fix for a shifting complaint on its own. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Throttle Body - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted on every engine in this range (form follows the engine); no throttle body number was verified in this build - a throttle body is condemned on proven actuator / position-sensor scan evidence after wiring and power / ground causes are ruled out, and an idle relearn follows replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'PCV Valve - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> crankcase ventilation IS fitted on every engine in this range (on several forms the PCV function is built into the valve cover / oil separator assembly rather than a standalone screw-in valve - the forms are not interchangeable); no PCV number was verified in this build, so none is printed - the engine and cover on the actual truck are the referee, and a ventilation fault is proven by crankcase pressure / oil-consumption evidence before parts are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Oxygen Sensor - Upstream (Pre-Cat) - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oxygen Sensor - Upstream (Pre-Cat) - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oxygen Sensor - Upstream (Pre-Cat) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oxygen Sensor - Upstream (Pre-Cat) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> upstream (pre-cat) oxygen sensors ARE fitted on every gasoline engine in this range (count and position follow the engine and bank); no sensor number was verified in this build - a sensor is condemned on proven heater-circuit and signal scan evidence after wiring causes are ruled out, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Oxygen Sensor - Downstream (Post-Cat) - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oxygen Sensor - Downstream (Post-Cat) - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oxygen Sensor - Downstream (Post-Cat) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oxygen Sensor - Downstream (Post-Cat) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> downstream (post-cat) oxygen sensors ARE fitted on every gasoline engine in this range (count and position follow the engine and bank); no sensor number was verified in this build - a sensor is condemned on proven signal scan evidence, and a catalyst-efficiency code is proven against the sensor before a converter is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'TPMS Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in every road wheel on every form in this range (direct system - the sensor is part of the valve assembly); no sensor number or frequency was verified in this build, so none is printed - a sensor is condemned on proven scan / trigger-tool evidence after tire pressure is set to the door-jamb label, and sensors are relearned to the truck after replacement or rotation per the GM procedure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-belt-kit', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Timing Belt Kit - 2019-2024 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Timing Belt Kit - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Timing Belt Kit - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Timing Belt Kit - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no engine in this range uses a timing belt - every engine here (2.7L Turbo, 4.3L V6, 5.3L / 6.2L V8 and the 3.0L Duramax diesel) is timing-CHAIN driven. There is no belt or belt kit to buy; chain parts are covered in the timing-chain entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Timing Chain - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing chains ARE fitted on every engine in this range (chain count and layout follow the engine); no chain number was verified in this build - a chain is condemned on proven stretch / correlation-code and guide-wear evidence, and a chain job on these engines is planned with its guides, tensioners and seals as one job, never a chain alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Timing Chain Kit - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain kit (chains, guides, tensioners and sprockets as a set) applies to every engine in this range, with the kit contents following the engine; no kit number was verified in this build, so none is printed - kit contents are counted against the engine fitted before ordering, because a partial kit leaves worn guides driving a new chain. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Timing Chain Tensioner - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing chain tensioners ARE fitted on every engine in this range (count and form follow the engine); no tensioner number was verified in this build - a tensioner is condemned on proven bleed-down / rattle evidence at start-up confirmed by inspection, never on a cold-start noise alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Engine Mount - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted on every form in this range (mount form follows the engine and cab form); no mount number was verified in this build - a mount is condemned on proven sag, separation or fluid-leak evidence (the V8 mounts on these trucks are hydraulic) plus a lift-and-settle test, never on vibration alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Valve Cover Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve cover gaskets ARE fitted on every engine in this range (form follows the engine - the V8 and V6 covers differ from the 2.7L and diesel covers); no gasket number was verified in this build - a gasket is condemned on proven external leak evidence after the PCV / ventilation system is proven healthy, because a plugged ventilation system pushes oil past a new gasket the same way. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Engine Valve Springs - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve springs ARE fitted on every engine in this range (spring form follows the engine and, on the V8s, the cylinder-deactivation hardware fitted); no spring number was verified in this build, so none is printed - a spring is condemned on proven breakage or pressure-test evidence, and a dropped-valve event is inspected for piston and guide damage before springs alone are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Camshaft Position Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted on every engine in this range (count and position follow the engine); no sensor number was verified in this build - a sensor is condemned on proven signal scan / scope evidence after wiring and reluctor causes are ruled out, never on a correlation code alone, because a stretched chain sets the same codes. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Crankshaft Position Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted on every engine in this range; no sensor number was verified in this build - a sensor is condemned on proven signal evidence during a crank / no-start test after power, ground and wiring are proven, and a crank relearn follows replacement where GM requires it. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Coolant Temperature Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant temperature sensing IS fitted on every engine in this range (sensor form and count follow the engine); no sensor number was verified in this build - a sensor is condemned on proven resistance / scan-plausibility evidence against actual coolant temperature, never on a gauge complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Knock Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> knock sensors ARE fitted on the gasoline engines in this range (count and position follow the engine); no sensor number was verified in this build - a sensor is condemned on proven signal evidence after wiring and mounting-torque causes are ruled out, and a sensor is never tightened past its specified torque, which changes what it hears. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Mass Air Flow Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted on every engine in this range; no sensor number was verified in this build - a MAF is condemned on proven scan-plausibility evidence (reported airflow against RPM and load) after air leaks and a dirty element are ruled out, never on a lean code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Timing Cover Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing cover sealing IS fitted on every engine in this range (several forms seal the cover with formed gaskets, others with sealant - the forms differ by engine); no gasket or sealant number was verified in this build, so none is printed - the engine fitted is the referee, and a cover reseal is planned with the front crank seal renewed in the same job. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Oil Pan Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil pan sealing IS fitted on every engine in this range (gasket vs sealant form follows the engine and pan material); no number was verified in this build, so none is printed - a pan leak is proven by cleaning and dye / trace evidence first, because rear-main and cover leaks run down and impersonate a pan leak. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Head Gasket Set - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> head gaskets ARE fitted on every engine in this range (set contents follow the engine); no set number was verified in this build, so none is printed - a head gasket is condemned on proven combustion-leak, pressure and coolant-evidence testing, and the set contents are counted before teardown because head bolts on these engines are torque-to-yield and are never reused. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Intake Manifold Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> intake manifold gaskets ARE fitted on every engine in this range (form follows the engine); no gasket number was verified in this build - a gasket is condemned on proven vacuum-leak evidence (smoke test, fuel-trim data) pinpointed to the manifold seal, never on a lean code alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Turbocharger - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Turbocharger - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Turbocharger - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a turbocharger IS fitted on the 2.7L Turbo gasoline engine and on the 3.0L Duramax diesel in this range (the V6 and V8 gasoline engines are naturally aspirated and have no turbocharger); no turbo number was verified in this build - a turbo is condemned on proven shaft-play, oil-feed / return and boost-control evidence after intake leaks are ruled out, never on a boost code alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'diverter-valve', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Diverter Valve (Turbo Bypass) - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Diverter Valve (Turbo Bypass) - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turbo bypass / diverter function IS fitted on the turbocharged engines in this range (2.7L Turbo and 3.0L Duramax - the form follows the turbocharger, and on some forms it is built into the turbo assembly rather than a separate valve); no valve number was verified in this build, so none is printed - the turbo on the actual truck is the referee, and a bypass fault is proven by boost-control scan evidence before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Purge Control Valve - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP purge control valve IS fitted on the gasoline engines in this range; no valve number was verified in this build - a purge valve is condemned on proven stuck-open / stuck-closed evidence (vacuum hold test, commanded-seal test), never on an EVAP code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'EVAP Canister - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP charcoal canister IS fitted on the gasoline forms in this range; no canister number was verified in this build - a canister is condemned on proven contamination evidence (fuel-soaked from overfilling, or a failed vent / purge flow test pinpointed to the canister), never as a first guess for an EVAP code. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Canister Close Valve - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP canister vent / close valve IS fitted on the gasoline forms in this range; no valve number was verified in this build - the valve is condemned on proven command / seal testing after the filter and hoses on the valve are proven clear, because a dust-plugged vent path impersonates a failed valve. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'PCV Hose - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> PCV / crankcase-ventilation hoses ARE fitted on every engine in this range (routing and form follow the engine); no hose number was verified in this build, so none is printed - a hose is condemned on proven collapse, cracking or oil-soak evidence, and a collapsed hose is a symptom to trace back to the ventilation valve, not just a hose to swap. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Crankshaft Position Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the crankshaft position sensor for this truck is covered in the crankshaft-position-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; the diagnostic standard is the same - proven signal evidence, never a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Camshaft Position Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the camshaft position sensor for this truck is covered in the camshaft-position-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; the diagnostic standard is the same - proven signal and correlation evidence, never a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Throttle Body Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket / seal IS fitted on every engine in this range; no gasket number was verified in this build, so none is printed - a disturbed throttle body always gets a new seal, and a vacuum leak at the flange is proven by smoke test before the gasket is blamed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Oil Filter Housing Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oil Filter Housing Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oil Filter Housing Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oil Filter Housing Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil filter housing / adapter sealing applies to the engines in this range that carry a housing or adapter (form follows the engine); no gasket number was verified in this build, so none is printed - a housing leak is proven by cleaning and trace evidence pinpointed to the seal, because oil cooler and sending-unit leaks impersonate it. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Oil Cooler Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine oil cooler sealing IS fitted on the forms in this range equipped with an oil cooler (fitment follows the engine and cooling package); no gasket number was verified in this build, so none is printed - the equipment on the actual truck is the referee, and a cooler leak is proven by trace evidence before seals are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Crankshaft Front Seal - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted on every engine in this range; no seal number was verified in this build - a front seal is condemned on proven leak evidence after the balancer and PCV / ventilation causes are ruled out, because excess crankcase pressure pushes oil past a new seal the same way. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Rear Main Seal - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main seal IS fitted on every engine in this range; no seal number was verified in this build - a rear main leak is proven by dye / trace evidence at the bellhousing after pan and cover leaks are ruled out, because this is a transmission-out job and is never guessed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Cam Adjuster Magnet Seal - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> camshaft adjuster (phaser) solenoid / magnet sealing applies to the engines in this range with variable valve timing hardware at the front cover (form follows the engine); no seal number was verified in this build, so none is printed - an adjuster-area leak is proven by trace evidence pinpointed to the seal before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Vacuum Pump Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a vacuum pump IS fitted on the turbocharged and diesel engines in this range (brake-booster vacuum supply; form follows the engine); no pump gasket number was verified in this build, so none is printed - a pump-area oil leak is proven by trace evidence, and a pump is condemned on proven vacuum-output evidence, never on noise alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Dipstick Tube O-Ring - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted on the engines in this range with a service dipstick tube; no O-ring size or number was verified in this build, so none is printed - a disturbed tube always gets a new O-ring, lubricated at assembly, and a tube-area leak is proven by trace evidence first. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Oil Drain Plug - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oil Drain Plug - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oil Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oil Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug IS fitted on every engine in this range (thread and form follow the engine and pan - the V8 pans differ from the 2.7L and diesel pans); no plug number or thread size was verified in this build, so none is printed - the pan on the actual truck is the referee, and a plug is condemned on proven thread or sealing-face damage, never reused with a crushed washer. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Oil Drain Plug Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the oil drain plug gasket / washer for this truck is covered in the oil-drain-plug entry - order from that entry. This general view exists so the gasket is findable under either tree name; a new washer rides with every oil change, never a reused crushed washer. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Oil Pan Sealant - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil pan sealant applies to the engines in this range whose pans are sealed with sealant rather than a formed gasket (form follows the engine); no sealant product number was verified in this build, so none is printed - the engine fitted is the referee, and sealant is applied to a clean, oil-free flange to the GM procedure, never over old sealant. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Turbo Oil Feed O-Ring - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Turbo Oil Feed O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turbo oil feed line sealing applies to the turbocharged engines in this range (2.7L Turbo and 3.0L Duramax); no O-ring size or number was verified in this build, so none is printed - every disturbed feed line gets new seals, and a feed-line leak is proven by trace evidence before seals are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Turbo Feed Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Turbo Feed Washer - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Turbo Feed Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Turbo Feed Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turbo feed line washers apply to the turbocharged engines in this range where the feed fitting uses crush washers (form follows the fitting); no washer size or number was verified in this build, so none is printed - crush washers are one-time-use and are never reused or doubled up. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Turbo Coolant Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Turbo Coolant Washer - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Turbo Coolant Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Turbo Coolant Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turbo coolant line washers apply to the water-cooled turbocharger forms in this range (the 2.7L Turbo form); no washer size or number was verified in this build, so none is printed - the turbo on the actual truck is the referee, and disturbed coolant fittings get new washers, never reused ones. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Turbo Oil Return Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Turbo Oil Return Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a turbo oil return (drain) gasket applies to the turbocharged engines in this range (2.7L Turbo and 3.0L Duramax); no gasket number was verified in this build, so none is printed - a return leak is proven by trace evidence, and a restricted return line is ruled out before a turbo is condemned for oil passing its seals. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Turbo Outlet O-Ring - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Turbo Outlet O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Turbo Outlet O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Turbo Outlet O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turbo outlet / charge-pipe sealing applies to the turbocharged engines in this range; no O-ring size or number was verified in this build, so none is printed - a charge-pipe leak is proven by boost-pressure / smoke evidence pinpointed to the joint, and every disturbed joint gets a new O-ring. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Breather Flange Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Breather Flange Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Breather Flange Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Breather Flange Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> crankcase breather flange sealing applies to the engines in this range with a bolted breather flange (form follows the engine); no gasket number was verified in this build, so none is printed - a breather-area leak is proven by trace evidence pinpointed to the flange seal before parts are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Radiator - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted on every form in this range (core form follows the engine and cooling package); no radiator number was verified in this build - a radiator is condemned on proven leak or restriction evidence (pressure test, temperature-drop test), and the coolant that comes out is judged with it, because dirty coolant kills the replacement the same way. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Hybrid Inverter Radiator - 2019-2024 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2019-2024 Chevrolet Silverado 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no form in this range is a hybrid or plug-in hybrid - there is no traction inverter and no inverter cooling circuit on this truck. There is no inverter radiator to buy; engine cooling is covered in the radiator entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
 }
-], [35,36,37,38,148,1176,1177,1178,1179,1180,1181,1182,1183,1184,1185,1196,1197,1198,7172,7173,7174,7175,7176,7177,7178,7179,7180,7181,7182,7183,7184,7185,7186,7187,7188,7189,7190,7191,8331,8332,8333,8334,8335,8336,8337,8338,8339,8340,8341,8342,8343,8344,8345,8346,8347,8348,8349,8350,8351,8352,8353,8354,8355,8356,8357,8358,8359,8360,8361,8362,8363,8364,8365,8366,8367,8368,8369,8370,12044,12045,12046,12047,12048,12049,12050,12051,12052,12053,12054,12055,12056,12057,12058,12059,12060,12061,12062,12063,12064,12065,12066,12067,12068,12069,12070,12071,12072,12073,12074,17470,17471,17472,17473,17474,17475,17476,17477,17478,17479,17480,17481,17482,17483,17484,17485,17486,17487,17488,17489,17490,17491,17492,17493,17494,17495,17496,17497,17498,17499,17500,17501,17502,17503,17504,17505,17506,17507,17508,17509,17510,17511,17512]);
+], [35,36,37,38,148,1176,1177,1178,1179,1180,1181,1182,1183,1184,1185,1196,1197,1198,7172,7173,7174,7175,7176,7177,7178,7179,7180,7181,7182,7183,7184,7185,7186,7187,7188,7189,7190,7191,8331,8332,8333,8334,8335,8336,8337,8338,8339,8340,8341,8342,8343,8344,8345,8346,8347,8348,8349,8350,8351,8352,8353,8354,8355,8356,8357,8358,8359,8360,8361,8362,8363,8364,8365,8366,8367,8368,8369,8370,12044,12045,12046,12047,12048,12049,12050,12051,12052,12053,12054,12055,12056,12057,12058,12059,12060,12061,12062,12063,12064,12065,12066,12067,12068,12069,12070,12071,12072,12073,12074,17470,17471,17472,17473,17474,17475,17476,17477,17478,17479,17480,17481,17482,17483,17484,17485,17486,17487,17488,17489,17490,17491,17492,17493,17494,17495,17496,17497,17498,17499,17500,17501,17502,17503,17504,17505,17506,17507,17508,17509,17510,17511,17512,30397,30398,30399,30400,30401,30402,30403,30404,30405,30406,30407,30408,30409,30410,30411,30412,30413,30414,30415,30416,30417,30418,30419,30420,30421,30422,30423,30424,30425,30426,30427,30428,30429,30430,30431,30432,30433,30434,30435,30436,30437,30438,30439,30440,30441,30442,30443,30444,30445,30446,30447,30448,30449,30450,30451]);

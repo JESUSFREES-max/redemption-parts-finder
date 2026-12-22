@@ -652,8 +652,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a turbo bypass / diverter function IS fitted on the EcoBoost and PowerBoost forms only (its form - mechanical versus electronic - follows the engine and year; naturally aspirated and Lightning forms have none); no valve number was verified in this build - the valve is condemned on proven boost-leak and command testing, never on a boost code alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'diverter-valve', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Diverter Valve (Turbo Bypass) - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Diverter Valve (Turbo Bypass) - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turbo bypass / diverter function IS fitted on the turbocharged engines in this range (2.7L Turbo and 3.0L Duramax - the form follows the turbocharger, and on some forms it is built into the turbo assembly rather than a separate valve); no valve number was verified in this build, so none is printed - the turbo on the actual truck is the referee, and a bypass fault is proven by boost-control scan evidence before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25982,28422,28825,30193]);
+], [25982,28422,28825,30193,30426]);
 RPF_REGISTER("g|2040", [
 {
 partId: 'washer-reservoir', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

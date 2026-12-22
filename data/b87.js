@@ -464,8 +464,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Oil Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an oil drain plug IS fitted; its thread size was not verified in this build, so no size is printed - the plug on the actual car is the referee, and a plug with damaged threads is renewed with its gasket, never forced. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Oil Drain Plug - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oil Drain Plug - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oil Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oil Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug IS fitted on every engine in this range (thread and form follow the engine and pan - the V8 pans differ from the 2.7L and diesel pans); no plug number or thread size was verified in this build, so none is printed - the pan on the actual truck is the referee, and a plug is condemned on proven thread or sealing-face damage, never reused with a crushed washer. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25915,26092,29772]);
+], [25915,26092,29772,30441]);
 RPF_REGISTER("g|2093", [
 {
 partId: 'mass-air-flow-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -656,5 +666,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> air metering differs by engine in this range - forms that meter air by mass-air-flow and forms that run speed-density (manifold pressure / temperature) both exist, so the metering fitted to the actual truck is the referee; no sensor number was verified in this build, and no MAF is ordered for a truck that does not carry one. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Mass Air Flow Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted on every engine in this range; no sensor number was verified in this build - a MAF is condemned on proven scan-plausibility evidence (reported airflow against RPM and load) after air leaks and a dirty element are ruled out, never on a lean code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26343,26517,26704,26921,27138,27355,27572,27785,28000,28210,28416,28819,29021,29215,29401,29550,29765,29967,30187]);
+], [26343,26517,26704,26921,27138,27355,27572,27785,28000,28210,28416,28819,29021,29215,29401,29550,29765,29967,30187,30420]);

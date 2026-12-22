@@ -695,8 +695,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a radiator IS fitted on every form in this range (core size and tank / cooler fittings differ by engine, tow package and form - Lightning included, for its thermal system); no radiator number was verified in this build - a radiator is condemned on proven leak, blockage or damage evidence, and the shutters and fans in front of it are proven before it is blamed for an overheat. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Radiator - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted on every form in this range (core form follows the engine and cooling package); no radiator number was verified in this build - a radiator is condemned on proven leak or restriction evidence (pressure test, temperature-drop test), and the coolant that comes out is judged with it, because dirty coolant kills the replacement the same way. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11086,12146,12180,25853,26059,26311,26493,26723,26952,27169,27386,27603,27817,28029,28221,28447,28848,29052,29427,29580,29797,29998,30218]);
+], [11086,12146,12180,25853,26059,26311,26493,26723,26952,27169,27386,27603,27817,28029,28221,28447,28848,29052,29427,29580,29797,29998,30218,30450]);
 RPF_REGISTER("g|1187", [
 {
 partId: 'transmission-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,

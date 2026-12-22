@@ -1088,8 +1088,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> valve springs ARE fitted on every gasoline/hybrid engine in this range (counts differ by valve count per engine); no spring number, rate or installed-height figure was verified in this build, so none is printed - a spring is condemned on proven breakage or measured height / pressure loss, never as a guess for a misfire. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Engine Valve Springs - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve springs ARE fitted on every engine in this range (spring form follows the engine and, on the V8s, the cylinder-deactivation hardware fitted); no spring number was verified in this build, so none is printed - a spring is condemned on proven breakage or pressure-test evidence, and a dropped-valve event is inspected for piston and guide damage before springs alone are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25946,26045,26341,26552,26699,26916,27133,27350,27567,27791,27995,28205,28411,28614,28814,29016,29210,29396,29545,29775,29962,30182]);
+], [25946,26045,26341,26552,26699,26916,27133,27350,27567,27791,27995,28205,28411,28614,28814,29016,29210,29396,29545,29775,29962,30182,30415]);
 RPF_REGISTER("g|2031", [
 {
 partId: 'hpfp-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1402,5 +1412,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: the spare tire and the jack / tool kit for this truck are covered in the spare-tire entry and this view together - the jack, lug wrench and spare winch tools are vehicle equipment fitted per form. No kit number was verified in this build, so none is printed; the equipment on the actual truck is the referee, and missing tools are replaced to match it. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Spare Tire & Jack Kit - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the spare tire and the jack / tool kit for this truck are covered in the spare-tire entry and this view together - the jack, lug wrench and spare winch tools are vehicle equipment fitted per form. No kit number was verified in this build, so none is printed; the equipment on the actual truck is the referee, and missing tools are replaced to match it. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26036,26668,26906,27123,27336,27546,27759,27985,28197,28400,28604,28800,29004,29201,29390,29511,29952,30172,30393]);
+], [26036,26668,26906,27123,27336,27546,27759,27985,28197,28400,28604,28800,29004,29201,29390,29511,29952,30172,30393,30401]);

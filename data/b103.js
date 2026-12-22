@@ -1030,8 +1030,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> knock sensors ARE fitted on the gasoline/hybrid engines in this range (count and location differ by engine); no sensor number was verified in this build - a sensor is condemned on proven signal and wiring testing, and its torque on refit follows the Ford specification for the actual engine, because an over- or under-torqued knock sensor reads wrong. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Knock Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> knock sensors ARE fitted on the gasoline engines in this range (count and position follow the engine); no sensor number was verified in this build - a sensor is condemned on proven signal evidence after wiring and mounting-torque causes are ruled out, and a sensor is never tightened past its specified torque, which changes what it hears. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25907,26049,26310,26491,26703,26920,27137,27354,27571,27784,27999,28209,28415,28618,28818,29020,29214,29400,29549,29763,29966,30186]);
+], [25907,26049,26310,26491,26703,26920,27137,27354,27571,27784,27999,28209,28415,28618,28818,29020,29214,29400,29549,29763,29966,30186,30419]);
 RPF_REGISTER("g|1975", [
 {
 partId: 'timing-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1222,8 +1232,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> timing cover sealing IS fitted on every gasoline/hybrid engine in this range (much of it is formed sealant plus seals rather than a single cut gasket - the arrangement on the actual engine is the referee); no gasket / seal number was verified in this build - a cover leak is proven by cleaned-down leak tracing before teardown is quoted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Timing Cover Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing cover sealing IS fitted on every engine in this range (several forms seal the cover with formed gaskets, others with sealant - the forms differ by engine); no gasket or sealant number was verified in this build, so none is printed - the engine fitted is the referee, and a cover reseal is planned with the front crank seal renewed in the same job. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25910,26344,26541,26705,26922,27139,27356,27573,27786,28001,28211,28417,28620,28820,29022,29216,29551,29968,30188]);
+], [25910,26344,26541,26705,26922,27139,27356,27573,27786,28001,28211,28417,28620,28820,29022,29216,29551,29968,30188,30421]);
 RPF_REGISTER("g|2160", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,

@@ -1107,8 +1107,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oil pan sealing IS fitted (pan material and sealing form differ by engine - plastic and metal pans both exist in this range and are never assumed interchangeable); no gasket number was verified in this build, so none is printed - a pan leak is proven against the drain plug, filter and upper-engine leaks first. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Oil Pan Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil pan sealing IS fitted on every engine in this range (gasket vs sealant form follows the engine and pan material); no number was verified in this build, so none is printed - a pan leak is proven by cleaning and dye / trace evidence first, because rear-main and cover leaks run down and impersonate a pan leak. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28821,29023,29217,29402,29552,29756,29969,30189]);
+], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28821,29023,29217,29402,29552,29756,29969,30189,30422]);
 RPF_REGISTER("g|2068", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

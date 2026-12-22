@@ -813,8 +813,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> valve cover gaskets ARE fitted on every gasoline/hybrid engine in this range (bank count and form differ by engine); no gasket number was verified in this build - a gasket is renewed on proven leak evidence traced to the cover, and the cover itself is proven flat and uncracked before a second leak is blamed on the gasket. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Valve Cover Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve cover gaskets ARE fitted on every engine in this range (form follows the engine - the V8 and V6 covers differ from the 2.7L and diesel covers); no gasket number was verified in this build - a gasket is condemned on proven external leak evidence after the PCV / ventilation system is proven healthy, because a plugged ventilation system pushes oil past a new gasket the same way. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25860,26044,26305,26487,26698,26915,27132,27349,27566,27780,27994,28204,28410,28613,28813,29015,29209,29544,29752,29961,30181]);
+], [25860,26044,26305,26487,26698,26915,27132,27349,27566,27780,27994,28204,28410,28613,28813,29015,29209,29544,29752,29961,30181,30414]);
 RPF_REGISTER("g|2072", [
 {
 partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

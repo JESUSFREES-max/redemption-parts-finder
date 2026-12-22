@@ -590,8 +590,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine mounts ARE fitted (forms differ by engine, cab and drive - the mount for the actual truck is the referee); no mount number was verified in this build - a mount is condemned on proven collapse, separation or fluid loss (where hydraulic) and on a lift / sag test, never on vibration alone before tires and driveline are proven. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Engine Mount - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted on every form in this range (mount form follows the engine and cab form); no mount number was verified in this build - a mount is condemned on proven sag, separation or fluid-leak evidence (the V8 mounts on these trucks are hydraulic) plus a lift-and-settle test, never on vibration alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25859,26043,26304,26486,26697,26914,27131,27348,27565,27779,27993,28409,28612,28812,29014,29208,29395,29543,29751,29960,30180]);
+], [25859,26043,26304,26486,26697,26914,27131,27348,27565,27779,27993,28409,28612,28812,29014,29208,29395,29543,29751,29960,30180,30413]);
 RPF_REGISTER("g|2053", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -792,5 +802,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a PCV valve IS fitted on the gasoline/hybrid engines in this range (its form and location differ by engine - some are serviced with the valve cover; the Lightning EV form has no PCV system); no valve number was verified in this build - a PCV fault is proven by rattle / flow and oil-consumption evidence, never assumed from mileage. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'PCV Valve - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> crankcase ventilation IS fitted on every engine in this range (on several forms the PCV function is built into the valve cover / oil separator assembly rather than a standalone screw-in valve - the forms are not interchangeable); no PCV number was verified in this build, so none is printed - the engine and cover on the actual truck are the referee, and a ventilation fault is proven by crankcase pressure / oil-consumption evidence before parts are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26057,26309,26492,26711,26928,27145,27362,27579,27790,28007,28216,28423,28626,28826,29028,29222,29557,29767,29974,30216]);
+], [26057,26309,26492,26711,26928,27145,27362,27579,27790,28007,28216,28423,28626,28826,29028,29222,29557,29767,29974,30216,30405]);

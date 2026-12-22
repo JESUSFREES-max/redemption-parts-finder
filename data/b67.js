@@ -282,8 +282,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Turbocharger - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> turbochargers ARE fitted on the EcoBoost and PowerBoost forms only (twin turbos on the V6 EcoBoost engines; the 3.3L and 5.0L are naturally aspirated and the Lightning is electric - those forms have no turbocharger to buy); no turbo number was verified in this build - a turbo is condemned only on proven shaft-play, oil, boost and actuator testing after its feed, return and charge pipes are proven. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Turbocharger - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Turbocharger - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Turbocharger - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a turbocharger IS fitted on the 2.7L Turbo gasoline engine and on the 3.0L Duramax diesel in this range (the V6 and V8 gasoline engines are naturally aspirated and have no turbocharger); no turbo number was verified in this build - a turbo is condemned on proven shaft-play, oil-feed / return and boost-control evidence after intake leaks are ruled out, never on a boost code alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11475,12131,25513,25850,28421,28824,29779,30192]);
+], [11475,12131,25513,25850,28421,28824,29779,30192,30425]);
 RPF_REGISTER("g|1160", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2025, y1: 2025,

@@ -838,8 +838,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in every road wheel on every form in this range (direct system - the sensor is part of the valve assembly); no sensor number or frequency was verified in this build, so none is printed - a sensor is condemned on proven scan / trigger-tool evidence after tire pressure is set to the door-jamb label, and sensors are relearned to the truck after replacement or rotation per the Ford procedure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'TPMS Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in every road wheel on every form in this range (direct system - the sensor is part of the valve assembly); no sensor number or frequency was verified in this build, so none is printed - a sensor is condemned on proven scan / trigger-tool evidence after tire pressure is set to the door-jamb label, and sensors are relearned to the truck after replacement or rotation per the GM procedure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29003,29389,29510,29743,30171,30392]);
+], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29003,29389,29510,29743,30171,30392,30408]);
 RPF_REGISTER("g|1495", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,
@@ -1323,8 +1333,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission filter IS fitted inside the automatic transmission on the gasoline/hybrid forms (service form follows the transmission on the actual truck - some forms service the filter with the pan); no filter number was verified in this build, so none is printed - the filter is renewed at a fluid service done to the Ford procedure for the transmission actually fitted, never guessed from the year alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Transmission Filter - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter IS fitted inside the automatic transmissions in this range (filter form follows the transmission - 8-speed and 10-speed forms differ); no filter number was verified in this build, so none is printed - the transmission fitted to the actual truck is the referee, and a filter is renewed with a fluid service, never as a fix for a shifting complaint on its own. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25897,26182,26334,26526,26826,26980,27197,27406,27631,27845,28057,28248,28474,28711,28925,29113,29249,29641,29881,30089,30310]);
+], [25897,26182,26334,26526,26826,26980,27197,27406,27631,27845,28057,28248,28474,28711,28925,29113,29249,29641,29881,30089,30310,30403]);
 RPF_REGISTER("g|1988", [
 {
 partId: 'fuel-pressure-regulator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

@@ -879,8 +879,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a thermostat IS fitted on every gasoline/hybrid engine in this range (opening temperature and housing form differ by engine, and some forms manage coolant flow electronically as well - the arrangement on the actual engine is the referee); no thermostat number or temperature figure was verified in this build, so none is printed - a thermostat is condemned on proven temperature testing against scan data, never on a gauge complaint alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Thermostat - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted on every engine in this range (form and opening temperature follow the engine); no thermostat number or temperature was verified in this build, so none is printed - a thermostat is condemned on proven temperature-control evidence (scan warm-up data, stuck open / closed testing), never on a gauge complaint alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20680,25852,26061,26293,26495,26730,26959,27176,27393,27610,27824,28033,28228,28453,28656,28855,29272,29433,29587,29799,30005,30225]);
+], [20680,25852,26061,26293,26495,26730,26959,27176,27393,27610,27824,28033,28228,28453,28656,28855,29272,29433,29587,29799,30005,30225,30402]);
 RPF_REGISTER("g|2163", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,

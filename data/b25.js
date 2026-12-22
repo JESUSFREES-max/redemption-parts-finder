@@ -493,7 +493,7 @@ rows: [
 companion: '<b>Held honestly:</b> the water pump drive arrangement differs by powertrain on this family (belt-driven on the gasoline form, electrically driven on the Hybrid and Prime forms, which have no water pump belt - the powertrain on the actual car is the referee); no separate belt number was verified in this build, so none is printed - order from the serpentine-belt entry where a belt is fitted. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26673,26863,27080,27302,27512,27733,27943,28153,28573,28966,29354,29913,30128]);
-RPF_REGISTER("g|2172", [
+RPF_REGISTER("g|2173", [
 {
 partId: 'engine-air-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
 title: 'Engine Air Filter - 2019-2025 Toyota RAV4 (HELD)',

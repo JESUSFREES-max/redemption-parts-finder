@@ -976,7 +976,7 @@ rows: [
 companion: '<b>Held honestly:</b> an A/C compressor IS fitted on every form in this range (engine-driven on the gasoline/hybrid forms, electric on the Lightning form - the two are not interchangeable); no compressor number was verified in this build - a compressor is condemned on proven clutch / control, pressure and leak evidence after charge level and electrical causes are ruled out, and the system is recovered and evacuated to procedure, never vented. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25892,26242,26477,26553,26893,27110,27283,27492,27714,27926,28184,28387,28544,28768,28972,29184,29375,29499,29734,29942,30159,30380]);
-RPF_REGISTER("g|2171", [
+RPF_REGISTER("g|2172", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Wiper Blades (general view) - 2016-2021 Honda Civic (HELD)',

@@ -407,5 +407,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> head gaskets ARE fitted on every gasoline/hybrid engine in this range (bank count and form differ by engine; EcoBoost, V8 and PowerBoost gaskets are never substituted); no set number was verified in this build - a head gasket is condemned only on proven combustion-leak, pressure and coolant evidence, and head bolts on these engines are treated as one-time-use where the Ford procedure says so. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Head Gasket Set - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> head gaskets ARE fitted on every engine in this range (set contents follow the engine); no set number was verified in this build, so none is printed - a head gasket is condemned on proven combustion-leak, pressure and coolant-evidence testing, and the set contents are counted before teardown because head bolts on these engines are torque-to-yield and are never reused. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622,28822,29024,29218,29403,29553,29753,29970,30190]);
+], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622,28822,29024,29218,29403,29553,29753,29970,30190,30423]);

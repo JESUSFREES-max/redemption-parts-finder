@@ -1170,3 +1170,25 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: these trucks steer with electric power assist (EPAS) - there is no hydraulic power steering pump and no power steering fluid service of the conventional kind (see the power-steering-pump entry, NOT EQUIPPED). This general view exists so the item is findable under either tree name; steering complaints on this range are diagnosed electrically and mechanically, never by topping up a reservoir that is not there. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [27675,27888,28146,28354,28949,29347,29531,30342]);
+RPF_REGISTER("g|2168", [
+{
+partId: 'turbo-outlet-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Turbo Outlet O-Ring - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Turbo Outlet O-Ring - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Turbo Outlet O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Turbo Outlet O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a turbo outlet O-ring seal IS fitted at the charge/outlet joint on the turbo models (form differs by joint); its number was not verified in this build - the seal is matched by measured size and renewed whenever the joint is opened. TURBO ONLY: this part exists only on the turbocharged models of this generation (1.5L Turbo and Type R 2.0L Turbo) - the 2.0L naturally aspirated models do not carry it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Turbo Outlet O-Ring - 2019-2024 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Turbo Outlet O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Turbo Outlet O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Turbo Outlet O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turbo outlet / charge-pipe sealing applies to the turbocharged engines in this range; no O-ring size or number was verified in this build, so none is printed - a charge-pipe leak is proven by boost-pressure / smoke evidence pinpointed to the joint, and every disturbed joint gets a new O-ring. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29786,30448]);
