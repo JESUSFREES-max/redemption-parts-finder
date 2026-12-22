@@ -266,7 +266,7 @@ rows: [
 companion: '2026 manual pp.318-319: with front camera sensor for Advanced Driver Assistance Systems, <b>a GM replacement windshield is recommended</b>, installed to GM specifications for proper alignment or systems may not work/display messages. Three-wiper upright glass; calibration, HUD/acoustic variants and number HELD. Grey rows.'
 }
 ], [11014,11042]);
-RPF_REGISTER("g|1058", [
+RPF_REGISTER("g|1057", [
 {
 partId: 'headlight-assembly', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
 title: 'Headlight Assembly — 2025 Lexus LC 500 (LED, Two Aim Bolts; Numbers HELD)',
@@ -298,7 +298,7 @@ rows: [
 companion: 'Manual p.470: low and high beam headlights are lettered <b>LED type, consult dealer for replacement</b> — no headlight bulb to sell. Aim adjustment p.455. Equipment-level interchange NEEDS CONFIRMATION; numbers/modules HELD. Grey rows.'
 }
 ], [11860,11888,11976]);
-RPF_REGISTER("g|1088", [
+RPF_REGISTER("g|1087", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Chevrolet Silverado 1500 (5.3L V8 L84, VIN D)',
@@ -351,7 +351,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Engine Specifications table (Technical Data p.438) prints <b>5.3L V8 (L84), VIN code D</b> — the ONLY 5.3L in the 2024 book (no L82 line) — spark plug gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, gaps preset — re-gapping not recommended; the eighth VIN character is the engine code. <b>Output HELD:</b> the manual prints no horsepower or torque, so none is headlined. Other engines are different designs; interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12045,12191,12608,18194,24973]);
-RPF_REGISTER("g|1154", [
+RPF_REGISTER("g|1153", [
 {
 partId: 'serpentine-belt', make: 'Buick', model: 'Encore GX', y0: 2025, y1: 2025,
 title: 'Drive Belt — 2025 Buick Encore GX (Separate 1.2L and 1.3L Routings)',
@@ -413,7 +413,7 @@ rows: [
 companion: 'Routings <b>verified for 2026, number held</b>: Technical Data (p.298) prints <b>separate Engine Drive Belt Routing diagrams for the 1.2L L3 and the 1.3L L3</b> — separate diagrams do not by themselves prove every pulley differs, and shared appearance would not prove the same belt, so interchange is <b>NEEDS CONFIRMATION</b> by VIN. Belt, tensioner and idler numbers and any inspection interval are HELD. This is the ACCESSORY belt — not the 1.2L\'s internal timing/oil-pump belts (own entry). Grey rows are placeholders only.'
 }
 ], [12422,12918,13308,14589,19419,20641]);
-RPF_REGISTER("g|1235", [
+RPF_REGISTER("g|1234", [
 {
 partId: 'engine-oil', make: 'Cadillac', model: 'Escalade', engine: '6.2L V8', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Cadillac Escalade L87 (dexos1 SAE 0W-20, 8.0 qt)',
@@ -455,7 +455,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual (p.313) prints <b>Use SAE 0W-20 viscosity grade engine oil for the 6.2L L87 Engine</b> with full synthetic oils meeting the <b>dexos1</b> specification, and its Capacities table (p.398) prints <b>engine oil with filter 7.6 L / 8.0 qt</b> (one row, both V8s). Check the level every 400 mi; change on the Oil Life System, at least once a year; no additives or flushes. Do not use this dexos1/0W-20 entry for the LT4 — the V takes dexosR 0W-40 (separate entry). Grey rows.'
 }
 ], [13286,14297,14298,19389]);
-RPF_REGISTER("g|1523", [
+RPF_REGISTER("g|1522", [
 {
 partId: 'engine-oil', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Kia Sorento 2.5L Turbo (Full Synthetic SAE 0W-30, 5.8 L / 6.13 US qt — Verified in the 2026 Owner\'s Manual)',
@@ -497,7 +497,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2027</b> from Kia\'s official 2027 Telluride Hybrid owner\'s manual (LQ2AH) Recommended lubricants and capacities page on ownersmanual.kia.com (read first-hand): <b>Smartstream G2.5 T-GDi HEV, full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6, 6.13 US qt (5.8 L) drain and refill</b> — identical grade and capacity to the gas car, verified in the Hybrid\'s own book, not assumed from it. Never add oil additives. Confirm the final level on the dipstick. Grey rows.'
 }
 ], [16932,17096,17427,17444]);
-RPF_REGISTER("g|1540", [
+RPF_REGISTER("g|1539", [
 {
 partId: 'engine-oil', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Subaru Outback 2.5L (Full Synthetic SAE 0W-16, 4.7 US qt — Verified in the 2026 Manual; NEW Grade for 2026)',
@@ -529,7 +529,7 @@ rows: [
 companion: '<b>Verified for the 2026 Hybrid:</b> Subaru\'s official 2026 Getting Started Guide — one book covering both cars — prints the single oil specification for the model: <b>only use 0W-16 synthetic engine oil, 4.7 US quarts during an oil and filter change</b>, with 0W-20 conventional allowed for replenishment only; and a Subaru retailer\'s study of the <b>2026 Forester Hybrid owner\'s manual (printed pp.536-539)</b>, read first-hand this run, confirms the Hybrid manual\'s oil entry is <b>identical: 0W-16 synthetic, 4.7 qt with filter, 4.4 qt oil only, 1.1 qt L-to-F</b>. Interval per the 2026 Hybrid booklet: <b>every 6,000 mi or 6 months</b> (3,000 / 3 months severe). The certification marks (GF-6B / GF-6A / API SP Resource Conserving) are the gas manual\'s printed wording (2026 gas book, p.550) — the Hybrid book\'s marks page was not paged, so they are stated as the shared specification, not quoted from the Hybrid book. No verified specific listing yet — grey rows.'
 }
 ], [17136,17386,17418]);
-RPF_REGISTER("g|1544", [
+RPF_REGISTER("g|1543", [
 {
 partId: 'pcv-valve', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
 title: 'PCV Valve — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
@@ -601,7 +601,7 @@ rows: [
 companion: '<b>Held honestly:</b> no pcv valve part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> confirm by VIN; no PCV number or service interval is printed in the 2025 owner manual read first-hand in the batch 1311 run. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17193,20874,20913,21006,21105,21956,25680]);
-RPF_REGISTER("g|1589", [
+RPF_REGISTER("g|1588", [
 {
 partId: 'transmission-fluid', make: 'Ram', model: '1500', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Ram 1500 (Mopar ZF 8 and 9 Speed ATF Only, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -643,7 +643,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s 6.4L Chassis Fluids table (p.352) states for the <b>8-Speed Automatic 8HP75: use only Mopar ZF 8 & 9 Speed ATF, or equivalent</b>, warning the wrong fluid may affect function or performance. <b>Not ATF+4 and not ATF 818</b> — the book assigns ATF 818 to the diesel\'s TorqueFlite (own entry). Capacity, pan and filter numbers HELD. Grey rows.'
 }
 ], [19078,19354,19524,19566]);
-RPF_REGISTER("g|1646", [
+RPF_REGISTER("g|1645", [
 // Batch 932: GMC Sierra 2500HD 2026 completion layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
@@ -666,7 +666,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Chevrolet/GMC 6.6L Duramax Diesel Engine Supplement (86595977 C, read first-hand this run) prints at p.65: <b>Engine 6.6L 8-Cylinder Turbo Diesel (L5P Engine), VIN Code Y, Type V8</b>. Output is not printed in the supplement; GM\'s own Powered Solutions L5P specification and GMC\'s 2026 Sierra HD pages rate this engine <b>470 hp at 2,800 rpm and 975 lb-ft at 1,600 rpm</b>, compression 16.0:1, common-rail direct injection, B20 compatible. <b>3500HD capability (GMC\'s own 3500 HD spec highlights, read first-hand this run):</b> with this engine in a <b>Regular Cab long-bed dual-rear-wheel</b> truck, max available gooseneck/fifth-wheel towing is <b>36,000 lb</b> and max available payload <b>7,290 lb</b>; Crew Cab DRW rates 31,440 lb gooseneck and 6,658 lb payload, Double Cab DRW 31,580 lb and 6,820 lb — configuration decides, and the truck\'s own labels govern. <b>Trap:</b> the same 6.6L displacement as the L8T gasoline V8 — a completely different engine. Grey rows.'
 }
 ], [19639,19817]);
-RPF_REGISTER("g|1969", [
+RPF_REGISTER("g|1967", [
 {
 partId: 'torque-converter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Torque Converter — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -856,9 +856,19 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a torque converter IS fitted on the 8-speed automatic in this range; no number was verified in this build, so none is printed - condemned on proven shudder / lockup evidence with fluid condition ruled out first. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Torque Converter - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted on every automatic form in this range (converter form follows the transmission and engine); no converter number was verified in this build, so none is printed - a converter is condemned on proven shudder / lockup evidence after fluid condition and software causes are ruled out, never on a shift complaint alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28926,29414,29642,29882,30090,30311,30527,30715]);
-RPF_REGISTER("g|2078", [
+], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28927,29415,29643,29883,30091,30312,30528,30716,30910]);
+RPF_REGISTER("g|2076", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1088,5 +1098,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electronic throttle body IS fitted on the gasoline engines in this range; no throttle body number was verified in this build, so none is printed - a throttle body is condemned on proven motor / position-sensor evidence, and cleaning + relearn are proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Throttle Body - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted on every gasoline engine in this range (the diesel uses its own intake air control form); no throttle body number was verified in this build, so none is printed - a throttle body is condemned on proven correlation / actuator evidence after cleaning, wiring and relearn causes are ruled out, because most throttle codes are not a bad throttle body. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26160,26406,26516,26804,27036,27253,27462,27685,27896,28121,28322,28512,28704,28913,29132,29321,29469,29664,29866,30067,30288,30404,30692]);
+], [26160,26406,26516,26804,27036,27253,27462,27685,27896,28121,28322,28512,28704,28914,29133,29322,29470,29665,29867,30068,30289,30405,30693,30901]);

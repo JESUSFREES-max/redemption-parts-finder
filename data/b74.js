@@ -392,7 +392,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>79-94 lbf-ft (11-13 kgf-m, 107-127 N-m)</b> — a RANGE as printed, not a single number — carried from the live 2025 entry (both 2025 tire tables agree) and labelled carried for 2026. Pick a value in range and torque evenly in sequence; retighten after any wheel disturbance per good practice. Thread, seat, hex and nut part number are not in either book: <b>HELD</b>. Grey rows.'
 }
 ], [9143,9826,11274,13008,15010,16962,18512]);
-RPF_REGISTER("g|1087", [
+RPF_REGISTER("g|1086", [
 // Batch 720: Chevrolet Silverado 1500 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
@@ -449,7 +449,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Engine Specifications table (Technical Data p.438) prints <b>2.7L L4 (L3B), VIN code K</b>, spark plug gap <b>0.65-0.75 mm (0.026-0.030 in)</b>, gaps preset — re-gapping not recommended; the eighth VIN character is the engine code. The 2024 truck badges this engine <b>TurboMax</b> — same L3B, same record. <b>Output HELD:</b> the manual prints no horsepower or torque, so none is headlined, following this catalog\'s Sierra convention. Other engines are different designs; interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12044,12190,12670,18193,24972]);
-RPF_REGISTER("g|1094", [
+RPF_REGISTER("g|1093", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Chevrolet Silverado 1500 (5.3L V8, Set of 8, Gap 0.95-1.10 mm)',
@@ -541,7 +541,7 @@ rows: [
 companion: '<b>Held on the number, verified on the service data:</b> the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s Engine Specifications table (p.394) prints for the <b>6.2L V8 (L87, VIN code L)</b> a <b>spark plug gap of 0.95-1.10 mm (0.037-0.043 in), preset — re-gapping is not recommended</b>, and its schedule (p.386) replaces plugs at <b>156 000 km (97,500 mi)</b>, inspecting wires and boots. The 2026 book prints <b>no plug number</b>: the 41-114 / GM 12622441 verified in this catalog at 2021-2024 scope was held at 2025 and is NOT stretched onto 2026. A Suburban V8 takes <b>eight plugs — a set of 8</b>; never buy a single as the headline quantity. Counterfeit floor is judged on seller/listing evidence at hunt, never price alone. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [12052,12053,12198,12199,12434,12611,12612,19283,19284]);
-RPF_REGISTER("g|1167", [
+RPF_REGISTER("g|1166", [
 {
 partId: 'engine-air-filter', make: 'Ram', model: '3500', motor: 'Diesel', engine: '6.7L Diesel', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Ram 3500 Cummins (Max 30,000 mi/24 Months)',
@@ -573,7 +573,7 @@ rows: [
 companion: 'Compartment p.329 item air cleaner/filter; plan pp.323-326 replaces the engine air cleaner filter on the mileage chart and inspects it at oil changes in dusty/off-road use. Exact chart mileage is not restated here because the digital table columns must be read on the printed page. Number HELD; 3.6L and other-2.0L interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12472,13356,13359]);
-RPF_REGISTER("g|1469", [
+RPF_REGISTER("g|1468", [
 {
 partId: 'fuel', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 BMW X7 (AKI 91 Recommended, M Performance AKI 93, Minimum AKI 87, E10 Max — Tank 21.9 US gal / 83.0 L)',
@@ -595,7 +595,7 @@ rows: [
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): p.366 — <b>Recommended gas quality: BMW recommends AKI 91; M Performance model: BMW recommends AKI 93. Minimum fuel grade: BMW recommends AKI 87</b>, with knocking possible at that minimum at high outside temperatures and no effect on engine life; p.365 — <b>fuels with a maximum ethanol content of 10%, i.e. E10, may be used</b>, the power and consumption specifications refer to operating with <b>RON 98 E10</b> fuel, fuels marked as containing metal must not be used, and leaded gasoline and metallic additives are prohibited; p.396 (Filling capacities) — <b>fuel tank approx 21.9 US gal / 83.0 liters</b> for the X6 range, confirmed independently by EPA fueleconomy.gov for both 2025 cars (read this run). Buy from Top Tier retailers per the book\'s recommendation (p.365). Grey rows.'
 }
 ], [15486,15707]);
-RPF_REGISTER("g|1542", [
+RPF_REGISTER("g|1541", [
 {
 partId: 'drive-belt', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Drive Belt — 2026 Subaru Outback 2.5L (Number HELD)',
@@ -667,7 +667,7 @@ rows: [
 companion: '<b>Verified for 2026:</b> the 2026 owner\'s manual prints the <b>Engine Drive Belt Routing diagram for the 1.5L L4 Engine (LSD) at p.291</b>, read first-hand this run — the routing exists in the book, but a diagram does not prove belt length, rib count or tensioner/idler interchange. <b>Held honestly:</b> belt, tensioner and idler numbers for the 2026 car are HELD by VIN — the same hold as this catalog\'s live 2025 entry — and interchange with 2023-2024 LSD cars or between FWD and AWD is NEEDS CONFIRMATION, never assumed. Grey rows are placeholders only.'
 }
 ], [17142,17153,17187,17226,17409,17833,17916]);
-RPF_REGISTER("g|1551", [
+RPF_REGISTER("g|1550", [
 {
 partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Highlander', y0: 2026, y1: 2026,
 title: 'Exterior Light Bulbs — 2026 Toyota Highlander, Both Powertrains (Front Turn / Parking 7444NA — Chart Verified for 2026)',
@@ -689,7 +689,7 @@ rows: [
 companion: '<b>Verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1 bulb chart and DIY pages, OM0C085U, read first-hand): the one owner-serviceable exterior bulb is <b>front turn signal / parking 7444NA, 28/8 W, wedge base amber (bulb type only)</b>. Everything else — headlights, DRL, LED-type front turn, fog, side marker and turn, tail, stop, back-up, rear turn, high-mount stop / cargo, bed and trailering lamps — is on the book\'s <b>dealer-replacement LED list</b>. <b>Trap:</b> bulb-type vs LED-type front turn is a real split — confirm which your truck has before buying a 7444NA. Grey rows.'
 }
 ], [17338,17596]);
-RPF_REGISTER("g|1965", [
+RPF_REGISTER("g|1963", [
 {
 partId: 'muffler', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Muffler — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -940,4 +940,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a muffler IS fitted on every form in this range (form and inlet/outlet layout follow the engine and cab/bed form); no muffler number was verified in this build, so none is printed - a muffler is condemned on proven internal-rattle, restriction or corrosion evidence, and the whole exhaust layout on the actual truck is the referee. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25888,26173,26419,26631,26817,27072,27277,27486,27708,27920,28134,28335,28538,28733,28958,29145,29334,29476,29677,29874,30080,30301,30518,30705,30897]);
+], [25888,26173,26419,26631,26817,27072,27277,27486,27708,27920,28134,28335,28538,28733,28959,29146,29335,29477,29678,29875,30081,30302,30519,30706,30898]);

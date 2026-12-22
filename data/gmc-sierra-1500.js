@@ -2719,5 +2719,555 @@ rows: [
 { brand: 'GM (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust manifolds ARE fitted on every engine in this range (the turbocharged engines integrate the manifold with the turbo mounting; the diesel manifold differs again); no manifold number was verified in this build, so none is printed - a manifold is condemned on proven cracking / warpage evidence, broken studs are planned into the same job, and manifold gaskets are renewed every time a manifold comes off. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Ignition Coils - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ignition coils ARE fitted on every gasoline engine in this range (coil-on-plug, one coil per cylinder; the diesel has no ignition coils - it uses glow plugs); no coil number was verified in this build, so none is printed - a coil is condemned on proven misfire evidence moved with the coil in a swap test after plug, power, ground and injector causes are ruled out, never on a misfire code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Throttle Body - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted on every gasoline engine in this range (the diesel uses its own intake air control form); no throttle body number was verified in this build, so none is printed - a throttle body is condemned on proven correlation / actuator evidence after cleaning, wiring and relearn causes are ruled out, because most throttle codes are not a bad throttle body. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Exhaust Pipe / Resonator - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust pipes and resonators ARE fitted on every form in this range (layout follows the engine, cab and bed form); no pipe number was verified in this build, so none is printed - a pipe section is condemned on proven corrosion, leak or damage evidence pinpointed to that section, and the whole layout on the actual truck is the referee. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'EGR Valve - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust gas recirculation on this range is fitted to the 3.0L Duramax diesel (LM2/LZ0) - the gasoline engines in this range use variable valve timing instead of a service EGR valve; no valve number was verified in this build, so none is printed - the engine fitted is the referee, and an EGR fault on the diesel is proven by commanded-vs-actual position and flow evidence before the valve is condemned. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Exhaust Manifold Gasket - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust manifold gaskets ARE fitted on every engine in this range (form follows the engine and the manifold); no gasket number was verified in this build, so none is printed - gaskets are renewed every time a manifold comes off, never reused, and a ticking leak is proven by soot / trace evidence at the joint before teardown. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Turbo-to-Catalyst Gasket - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Turbo-to-Catalyst Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a turbo-to-catalyst gasket applies to the turbocharged engines in this range (2.7L Turbo L3B and the 3.0L Duramax diesel) - the naturally aspirated V6/V8 forms have no turbo and no such gasket; no gasket number was verified in this build, so none is printed - a disturbed turbo joint always gets a new gasket, and the engine fitted is the referee. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'CV Axle - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front CV axles ARE fitted on the 4WD forms in this range (left and right forms differ; 2WD forms have no front CV axles); no axle number was verified in this build, so none is printed - the drive form on the actual truck is the referee, and an axle is condemned on proven boot, joint-play or vibration-under-load evidence. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Half Shaft / Drive Axle - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the front half shafts / drive axles for this truck are covered in the cv-axle entry - order from that entry. This general view exists so the shaft is findable under either tree name; the rear drive on this truck is a solid axle with a propeller shaft, covered in the u-joint entry. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Clutch Kit - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Clutch Kit - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Clutch Kit - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Clutch Kit - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no form in this range was offered with a manual transmission - every 2019-2024 Sierra 1500 in this catalog range uses an automatic transmission (6, 8 or 10 speed by engine and year), so there is no clutch kit to buy for this truck. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Transmission Filter - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter IS fitted on the automatic transmissions in this range (filter form follows the transmission - 6, 8 and 10 speed units differ and are NOT interchangeable); no filter number was verified in this build, so none is printed - the transmission fitted is the referee, and a filter is renewed with its fluid on the severe-service schedule, pan evidence read before the old filter is discarded. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Torque Converter - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted on every automatic form in this range (converter form follows the transmission and engine); no converter number was verified in this build, so none is printed - a converter is condemned on proven shudder / lockup evidence after fluid condition and software causes are ruled out, never on a shift complaint alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Universal Joint (U-Joint) - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> universal joints ARE fitted in the propeller (drive) shaft on every form in this range (joint size follows the shaft form; some shafts service the joint only with the shaft); no joint size or number was verified in this build, so none is printed - the shaft on the actual truck is the referee, and a joint is condemned on proven play, stiffness or rust-dust evidence at the caps. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Front Differential Fluid - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front differential fluid applies to the 4WD forms in this range (the front differential is part of the 4WD system; 2WD forms have no front differential); no fluid spec or number was verified in this build, so none is printed - the drive form fitted is the referee, and fluid is condemned on proven level, contamination or metal evidence, never topped up blind over a leak. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Rear Differential Fluid - LSD - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Differential Fluid - LSD - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: rear differential fluid for this truck rides with the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; the automatic locking differential (G80) fitted to many forms in this range is a mechanical locker, and whether its fluid differs is decided by the fluid entry and the axle fitted, never assumed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Rear Transaxle / e-Motor Fluid - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this truck has no rear transaxle and no e-motor - it is a conventional body-on-frame truck with a separate transmission, transfer case (4WD) and solid rear axle, and no hybrid or electric form exists in this range. Rear drive fluid is covered in the rear-differential-fluid entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-axle-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Front Axle Fluid - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: front axle fluid for this truck rides with the front-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; it applies to the 4WD forms only. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Rear Axle Fluid - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: rear axle fluid for this truck rides with the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Rear Differential Fluid - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear differential fluid IS fitted on every form in this range (the solid rear axle is fitted to every form; fluid form follows the axle and whether the automatic locking differential is fitted); no fluid spec or number was verified in this build, so none is printed - the axle fitted is the referee, and fluid is condemned on proven level, contamination or metal evidence at the magnet. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'e-lsd-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'e-LSD Fluid - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'e-LSD Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'e-LSD Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'e-LSD Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no form in this range carries an electronic limited-slip differential with its own fluid - the locking rear differential offered on this truck (G80) is a mechanical locker that shares the rear axle fluid. There is no separate e-LSD fluid to buy for this truck; see the rear-differential-fluid entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Transmission Mount - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted on every form in this range (mount form follows the transmission and drive form); no mount number was verified in this build, so none is printed - a mount is condemned on proven separation, sag or fluid-soak evidence, and a driveline vibration is proven against the mount before the mount is blamed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Shift Cable - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shift actuation on this range follows the transmission and trim - several forms use electronic range selection rather than a mechanical cable, so the equipment on the actual truck is the referee; no cable number was verified in this build, so none is printed - a shift fault is proven by range-sensor and actuation evidence before any cable or actuator is condemned. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Transmission Axle Seal (Front Diff) - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front differential / axle seals apply to the 4WD forms in this range (seal form follows the front differential and the axle shaft side); no seal number was verified in this build, so none is printed - a seal is condemned on proven leak evidence traced to the seal lip after the vent is proven clear, because a blocked vent pushes new seals out too. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Transmission Output Shaft Seal - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission / transfer case output shaft seal IS fitted on every form in this range (on 4WD forms the transfer case outputs carry their own seals); no seal number was verified in this build, so none is printed - a seal is condemned on proven leak evidence traced to the seal after the vent and the shaft surface are proven, and a grooved shaft found at the job is planned into it. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Transmission Front Pump Seal - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted on the automatic transmissions in this range (it seals the converter hub at the pump); no seal number was verified in this build, so none is printed - a front pump seal is only reached with the transmission out, so it is renewed whenever the converter is out for another job, and a front leak is proven to the seal before the transmission comes out. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Oil Drain Plug Gasket - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the oil drain plug gasket for this truck rides with the oil-drain-plug entry - order from that entry. This general view exists so the gasket is findable under either tree name; a disturbed plug always gets a new sealing washer. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Rear Cabin Air Filter - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this truck carries a single cabin air filter in the front HVAC case (covered in the cabin-air-filter entry) - there is no separate rear cabin air filter on any form in this range. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'EV System Coolant - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'EV System Coolant - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'EV System Coolant - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'EV System Coolant - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no form in this range is an EV or hybrid - every engine in this range is a gasoline or diesel combustion engine with a single conventional cooling system, covered in the coolant-antifreeze entry. There is no separate EV system coolant to buy for this truck. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Manual Transmission Fluid - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Manual Transmission Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Manual Transmission Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Manual Transmission Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no form in this range was offered with a manual transmission, so there is no manual transmission fluid to buy for this truck. Automatic transmission fluid is covered in the transmission-fluid entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Reduction Gear Fluid - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this truck has no EV reduction gear unit - drive reduction is by the automatic transmission, the transfer case (4WD) and the axle ratios, each with its own fluid entry. There is no reduction gear fluid to buy for this truck. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Clutch Fluid - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Clutch Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Clutch Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Clutch Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no form in this range was offered with a manual transmission or a hydraulic clutch, so there is no clutch fluid to buy for this truck. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Power Steering Fluid - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Power Steering Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Power Steering Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Power Steering Fluid - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> every form in this range uses ELECTRIC power steering - there is no hydraulic steering system, no reservoir and no power steering fluid to buy on this truck (see the power-steering-pump entry, also not equipped). Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'washer-reservoir', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Washer Reservoir - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted on every form in this range; no reservoir number was verified in this build, so none is printed - a reservoir is condemned on proven cracking or leak evidence after the pump, seals and hoses are proven, because the pump seal leaks far more often than the tank cracks. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Liftgate Support Strut - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Liftgate Support Strut - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Liftgate Support Strut - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Liftgate Support Strut - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a pickup truck - it has a tailgate, not a liftgate, and no liftgate support struts are fitted on any form in this range. Tailgate assist on these trucks is by torsion / damper mechanisms in the tailgate system, not a liftgate strut. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Drive Belt - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the drive belt for this truck is covered in the serpentine-belt entry - order from that entry. This general view exists so the belt is findable under either tree name; photograph the routing before removal. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Water Pump Drive Belt - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Water Pump Drive Belt - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: on the engines in this range the water pump is driven by the main serpentine drive belt - there is no separate water pump drive belt to order apart from it. This general view exists so the belt is findable under either tree name; see the serpentine-belt entry. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Drive Belt Tensioner - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the drive belt tensioner for this truck is covered in the belt-tensioner entry - order from that entry. This general view exists so the tensioner is findable under either tree name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Idler Pulley - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Idler Pulley - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> idler pulleys ARE fitted in the belt drive on the engines in this range (count and form follow the engine); no pulley number was verified in this build, so none is printed - a pulley is condemned on proven bearing roughness, wobble or noise evidence with the belt off, spun by hand, never on a belt chirp alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Heater Hose - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Heater Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted on every form in this range (routing follows the engine; the quick-connect fittings at the core are covered in the heater-hose-connector entry); no hose number was verified in this build, so none is printed - a hose is condemned on proven swelling, cracking or leak evidence at its ends first, and hoses disturbed at the connectors are renewed with the connectors when age matches. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Vacuum Hose - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum hoses ARE fitted on the engines in this range (count, routing and diameter follow the engine - several systems on these trucks are electronic rather than vacuum, so the hose on the actual truck is the referee); no hose size or number was verified in this build, so none is printed - a hose is condemned on proven cracking, collapse or leak evidence section by section, never replaced wholesale on a code alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Headlight Bulb - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight light sources ARE fitted on every form in this range (form follows the trim - several trims use LED modules serviced with the headlight assembly rather than a replaceable bulb, so the lamp on the actual truck is the referee); no bulb number was verified in this build, so none is printed - a lamp fault is proven by power, ground and swap evidence before a bulb or module is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Headlight Assembly - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight assemblies ARE fitted on every form in this range (left and right forms differ, and form follows the trim lighting package); no assembly number was verified in this build, so none is printed - the trim package on the actual truck is the referee, and an assembly is condemned on proven lens, reflector or internal-module evidence after the bulb / module and wiring are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Tail Light Assembly - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Tail Light Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tail light assemblies ARE fitted on every form in this range (left and right forms differ); no assembly number was verified in this build, so none is printed - an assembly is condemned on proven lens or internal-circuit evidence after bulbs, sockets and wiring are proven, because socket corrosion impersonates a dead assembly. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turn-signal-bulb', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Turn Signal Bulb - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turn signal light sources ARE fitted on every form in this range (on LED-equipped trims the signal is part of the lamp assembly rather than a replaceable bulb, so the lamp fitted is the referee); no bulb number was verified in this build, so none is printed - a signal fault is proven by power, ground and socket evidence before a bulb is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Brake Light Bulb - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Brake Light Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: brake light light sources for this truck ride with the tail-light-assembly entry (and the centre high-mount stop lamp is its own lamp) - order from that entry. This general view exists so the brake light is findable under either tree name; a brake-light fault is proven at the socket before any lamp is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Fog Light - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fog lights ARE fitted on many forms in this range (they are trim / package equipment, not universal - the bumper on the actual truck is the referee); no lamp number was verified in this build, so none is printed - a fog light fault is proven by power, ground and switch evidence before a lamp is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'License Plate Bulb - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'License Plate Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> license plate lamps ARE fitted on every form in this range; no bulb number was verified in this build, so none is printed - a plate lamp fault is proven at the socket first, because the rear bumper sockets live in road spray and corrode long before the bulb fails. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Exterior Light Bulbs - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: exterior bulbs for this truck are covered lamp by lamp in the headlight, turn-signal, fog-light, license-plate and tail-light entries - order from the entry for the lamp that failed. This general view exists so exterior bulbs are findable under the tree name; never order a generic bulb assortment against a specific lamp fault. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Front Wiper Blades - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Front Wiper Blades - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: front wiper blades for this truck are covered in the wiper-blades entry - order from that entry. This general view exists so the front blades are findable under either tree name; match blade length and connector to the blades coming off. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Rear Wiper Blade - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Wiper Blade - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Wiper Blade - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Wiper Blade - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a pickup truck with a fixed rear cab window - there is no rear wiper fitted on any form in this range. Front wiping is covered in the wiper-blades entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-motor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Wiper Motor - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Wiper Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield wiper motor IS fitted on every form in this range; no motor number was verified in this build, so none is printed - a motor is condemned on proven power, ground and command evidence with the linkage disconnected, because a seized linkage impersonates a dead motor. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Wiper Linkage - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Wiper Linkage - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a wiper linkage (transmission) IS fitted on every form in this range; no linkage number was verified in this build, so none is printed - a linkage is condemned on proven seized-pivot or worn-joint evidence with the motor proven free, and pivots are freed and lubricated before a linkage is condemned on stiffness alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Windshield Washer Pump - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Windshield Washer Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer pump IS fitted on every form in this range (it mounts in the washer reservoir); no pump number was verified in this build, so none is printed - a pump is condemned on proven power and ground evidence with the hose off, because a blocked nozzle or a split hose impersonates a dead pump. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Windshield - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield IS fitted on every form in this range (glass form follows the options fitted - camera / sensor brackets and acoustic forms differ, so the glass and its equipment on the actual truck are the referee); no glass number was verified in this build, so none is printed - camera-equipped trucks need the ADAS calibration after glass work, planned into the same job. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Side Mirror - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> side mirrors ARE fitted on every form in this range (towing mirrors, power-fold, signal and camera forms differ by package, and left and right differ); no mirror number was verified in this build, so none is printed - the package on the actual truck is the referee, and a mirror fault is proven by function - fold, adjust, heat, signal - section by section before the assembly is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Key Fob / Smart Key - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a remote key fob IS fitted on every form in this range (fob form follows the trim - remote-start and passive-entry forms differ; the fob battery is covered in the key-fob-battery entry); no fob number was verified in this build, so none is printed - a fob is condemned on proven battery and signal evidence first, and a replacement fob needs programming to the truck, planned into the same job. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [174,175,176,177,1186,1187,1188,1189,1190,1191,1192,1193,1194,1195,1199,1200,1201,7192,7193,7194,7195,7196,7197,7198,7199,7200,7201,7202,7203,7204,7205,7206,7207,7208,7209,7210,7211,9434,9435,9436,9437,9438,9439,9440,9441,9442,9443,9444,9445,9446,9447,9448,9449,9450,9451,9452,9453,12190,12191,12192,12193,12194,12195,12196,12197,12198,12199,12200,12201,12202,12203,12204,12205,12206,12207,12208,12209,12210,12211,12212,12213,12214,12215,12216,12217,12218,12219,12220,18193,18194,18195,18196,18197,18198,18199,18200,18201,18202,18203,18204,18205,18206,18207,18208,18209,18210,18211,18212,18213,18214,18215,18216,18217,18218,18219,18220,18221,18222,18223,18224,18225,18226,18227,18228,18229,18230,18231,18232,18233,18234,24972,24973,24974,24975,24976,24977,24978,24979,24980,24981,24982,24983,24984,24985,24986,24987,24988,24989,24990,24991,24992,24993,24994,24995,24996,24997,30789,30790,30791,30792,30793,30794,30795,30796,30797,30798,30799,30800,30801,30802,30803,30804,30805,30806,30807,30808,30809,30810,30811,30812,30813,30814,30815,30816,30817,30818,30819,30820,30821,30822,30823,30824,30825,30826,30827,30828,30829,30830,30831,30832,30833,30834,30835,30836,30837,30838,30839,30840,30841,30842,30843,30844,30845,30846,30847,30848,30849,30850,30851,30852,30853,30854,30855,30856,30857,30858,30859,30860,30861,30862,30863,30864,30865,30866,30867,30868,30869,30870,30871,30872,30873,30874,30875,30876,30877,30878,30879,30880,30881,30882,30883,30884,30885,30886,30887,30888,30889,30890,30891,30892,30893,30894,30895,30896,30897,30898]);
+], [174,175,176,177,1186,1187,1188,1189,1190,1191,1192,1193,1194,1195,1199,1200,1201,7192,7193,7194,7195,7196,7197,7198,7199,7200,7201,7202,7203,7204,7205,7206,7207,7208,7209,7210,7211,9434,9435,9436,9437,9438,9439,9440,9441,9442,9443,9444,9445,9446,9447,9448,9449,9450,9451,9452,9453,12190,12191,12192,12193,12194,12195,12196,12197,12198,12199,12200,12201,12202,12203,12204,12205,12206,12207,12208,12209,12210,12211,12212,12213,12214,12215,12216,12217,12218,12219,12220,18193,18194,18195,18196,18197,18198,18199,18200,18201,18202,18203,18204,18205,18206,18207,18208,18209,18210,18211,18212,18213,18214,18215,18216,18217,18218,18219,18220,18221,18222,18223,18224,18225,18226,18227,18228,18229,18230,18231,18232,18233,18234,24972,24973,24974,24975,24976,24977,24978,24979,24980,24981,24982,24983,24984,24985,24986,24987,24988,24989,24990,24991,24992,24993,24994,24995,24996,24997,30790,30791,30792,30793,30794,30795,30796,30797,30798,30799,30800,30801,30802,30803,30804,30805,30806,30807,30808,30809,30810,30811,30812,30813,30814,30815,30816,30817,30818,30819,30820,30821,30822,30823,30824,30825,30826,30827,30828,30829,30830,30831,30832,30833,30834,30835,30836,30837,30838,30839,30840,30841,30842,30843,30844,30845,30846,30847,30848,30849,30850,30851,30852,30853,30854,30855,30856,30857,30858,30859,30860,30861,30862,30863,30864,30865,30866,30867,30868,30869,30870,30871,30872,30873,30874,30875,30876,30877,30878,30879,30880,30881,30882,30883,30884,30885,30886,30887,30888,30889,30890,30891,30892,30893,30894,30895,30896,30897,30898,30899,30900,30901,30902,30903,30904,30905,30906,30907,30908,30909,30910,30911,30912,30913,30914,30915,30916,30917,30918,30919,30920,30921,30922,30923,30924,30925,30926,30927,30928,30929,30930,30931,30932,30933,30934,30935,30936,30937,30938,30939,30940,30941,30942,30943,30944,30945,30946,30947,30948,30949,30950,30951,30952,30953,30954]);

@@ -374,7 +374,7 @@ rows: [
 companion: '<b>Held honestly:</b> the 2026 manual specification pages read first-hand this run print no refrigerant type or charge figure for this car, and no R-1234yf or R-134a claim is published from secondary charts alone. Read the underhood refrigerant label on the actual car and charge by weight from it. Pressurised system — certified technicians only. Grey rows are placeholders only.'
 }
 ], [9979,10112,10202,16193,16351,16382,16435,16741]);
-RPF_REGISTER("g|1456", [
+RPF_REGISTER("g|1455", [
 {
 partId: 'starter', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Starter Motor — 2025 Porsche Macan (Stop-Start Duty, All Gas Engines — Part Number HELD, Order by VIN)',
@@ -406,7 +406,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no starter part number is printed for the 2026 car — no Porsche primary source read this run ties one to the 2026 Macan by name. Both gasoline engines use automatic stop-start, so the starter is a stop-start-duty unit and the 12V battery\'s state and registration (see the battery entry) are checked first in any no-crank diagnosis (carried context from the 2025 layer). Order by VIN and match the number on the unit removed. Grey rows are placeholders only.'
 }
 ], [15463,15536,23113]);
-RPF_REGISTER("g|1465", [
+RPF_REGISTER("g|1464", [
 {
 partId: 'spark-plugs', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 BMW X7 xDrive40i (LCI B58, Set of 6 — Plug Number HELD, Order by VIN)',
@@ -438,7 +438,7 @@ rows: [
 companion: 'HELD for 2024, exactly as the live catalog already holds it for the LCI car: the pre-LCI plug BMW <b>12122455258</b> (NGK SILZKGR8E8S / 96206) is verified in this catalog FOR THE X7 xDrive40i BY NAME only through 2022, and the live 2019-2022 plug entry states the LCI car is a newer B58 generation whose plug no primary source names for this car. The 2024 car is that LCI car, the 2024 book prints no plug number, and no source read this run names one — so <b>12122455258 is NOT carried forward to 2024</b>. The job quantity on any hunt is a <b>set of 6</b> — a single plug is never the job. Order by VIN and match the number on a plug removed from the car. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows are placeholders only.'
 }
 ], [15475,15696,25019]);
-RPF_REGISTER("g|1765", [
+RPF_REGISTER("g|1764", [
 {
 partId: 'headlight-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Headlight Assemblies — 2026 Toyota Tacoma 2.4L Turbo (LED Assembly; Only the 7444NA Turn Bulb Is Owner-Serviceable — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
@@ -520,7 +520,7 @@ rows: [
 companion: 'Chevrolet Canada 2026 build data (GM, read first-hand this run): <b>LED headlamps with LED signature Daytime Running Lamps and IntelliBeam auto high beam are standard equipment</b> — there is no owner bulb to sell for these lamps. Assembly numbers split by side/trim and are HELD by VIN. <b>Trap:</b> a gas-Equinox lamp, or a 2024-2025 EV lamp, is not assumed to fit the 2026 car. Grey rows.'
 }
 ], [22007,22061,22088,22150,22184,22275,22289,22404]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2019", [
 {
 partId: 'coolant-temp-sensor-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Temp Sensor Seal & Clip — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -721,4 +721,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> coolant temperature sensor sealing applies to every engine in this range; no seal size or clip number was verified in this build, so none is printed - every disturbed sensor gets a new seal, and a seep at the sensor is proven by trace evidence first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25999,26380,26572,26742,26971,27188,27496,27622,27836,28048,28240,28465,28668,28865,29068,29279,29691,30017,30237,30465]);
+], [25999,26380,26572,26742,26971,27188,27496,27622,27836,28048,28240,28465,28668,28866,29069,29280,29692,30018,30238,30466]);

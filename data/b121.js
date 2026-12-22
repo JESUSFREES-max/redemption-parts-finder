@@ -229,7 +229,7 @@ rows: [
 companion: 'Spec entry — the 2025 Hybrid manual\'s Tires and Wheels tables (§8-1, p.577): <b>Type A is 255/65R18 111H at 35 psi cold front and rear; Type B is 255/55R20 107V</b>; compact spare T165/90D18 107M at 60 psi. The MAX grades wear the 20-inch fitment on the upper trims — confirm YOUR size and pressure on the door-jamb label before ordering, and never mix the two sizes on an AWD car. No verified specific listing yet — grey rows.'
 }
 ], [4528,6510]);
-RPF_REGISTER("g|1060", [
+RPF_REGISTER("g|1059", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Tundra', y0: 2025, y1: 2025,
 title: 'Transfer Case Fluid — 2025 Toyota Tundra Gas 4WD (ATF WS 2.17 qt, Not Gear Oil)',
@@ -251,7 +251,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM0C087U, Transfer (4WD models), printed p.699, read first-hand this run): <b>oil capacity 2.17 qt. (2.05 L), oil type and viscosity Toyota Genuine ATF WS</b> — the same ATF as the transmission, NOT gear oil. 4WD models only (part-time 4WD; standard on 1794, Platinum, TRD Pro and Capstone, available on SR5 and Limited). <b>GENERATION TRAP: the previous-generation Sequoia transfer case took API GL-5 SAE 75W-90 gear oil; that fluid does NOT carry forward — and the differentials on THIS truck still take gear oil (own entries), so do not swap the two by habit.</b> Grey rows.'
 }
 ], [11872,19857]);
-RPF_REGISTER("g|1161", [
+RPF_REGISTER("g|1160", [
 {
 partId: 'engine-air-filter', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Cadillac CT5 (Life System; Housing Location Splits by Engine)',
@@ -273,7 +273,7 @@ rows: [
 companion: 'Manual p.303 filter life system if equipped; p.304 <b>2.0L shown, 2.7L similar: five screws, pull out the air cleaner/filter</b> (single). Similar layout does not prove one element number — HELD by VIN, <b>NEEDS CONFIRMATION</b>, not carried from 2020-2024. Never run with filter off. Grey rows.'
 }
 ], [12441,12591]);
-RPF_REGISTER("g|1228", [
+RPF_REGISTER("g|1227", [
 {
 partId: 'drive-belt', make: 'Ford', model: 'Bronco Sport', engine: '1.5L EcoBoost', y0: 2025, y1: 2025,
 title: 'Drive Belt — 2025 Ford Bronco Sport 1.5L (Routing Printed, Number Held)',
@@ -365,7 +365,7 @@ rows: [
 companion: '<b>Held honestly:</b> The 2026 Fact Sheet prints no belt number, length or routing, and no 2026 manual page was readable this run. Minder sub-code 2 includes a drive-belt inspection. Confirm by VIN and match the belt removed. Grey rows are placeholders only.'
 }
 ], [13181,13900,13934,14034,17312,17572,18441,20789,20790]);
-RPF_REGISTER("g|1273", [
+RPF_REGISTER("g|1272", [
 {
 partId: 'front-suspension-strut', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
 title: 'Front Struts — 2025 Honda CR-V (MacPherson, By Side)',
@@ -537,7 +537,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — suspension design, strut and spring numbers and any trim (LX / EX / SX / X-Line / X-Pro) tuning split are <b>not printed</b> in the 2025 owner book, and suspension mounting bolts are its named ch.8 check (p.8-13) — carried across to the 2024 car of the same generation and labelled carried; the 2024 book read this run likewise prints only the generic suspension-mounting-bolts check and no strut design or number. Bare strut vs complete strut-and-spring assembly serviceability is <b>NEEDS CONFIRMATION</b> by VIN before selling either form. Mounts, bearings, boots and bump stops audited; alignment with the job. Numbers HELD by trim, side and VIN. Grey rows.'
 }
 ], [13526,13574,13713,13812,13881,13916,13950,13984,14007,14052,14153,14174,14202,22501,22581,22624,25587]);
-RPF_REGISTER("g|1356", [
+RPF_REGISTER("g|1355", [
 {
 partId: 'ball-joint', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Ball Joints — 2025 Kia Sportage Gas (Lower Arm, Named In Schedule)',
@@ -590,7 +590,7 @@ rows: [
 companion: '<b>Verified for 2024:</b> Kia\'s own 2024 Sportage book, read first-hand this run, names this joint twice — the Explanation of scheduled maintenance items item is printed as <b>steering gear box, linkage & boots/lower arm ball joint</b> (check the dust boots and ball joints for deterioration, cracks, or damage; replace any damaged parts), and the schedule lists <b>Suspension ball joints</b> as an inspection item (severe use: inspect more frequently). Whether the joint is sold separately or only with the lower control arm on this car is <b>NEEDS CONFIRMATION</b> from Kia service information — do not sell a press-in or bolt-on joint for an arm that only comes complete, and do not import the QL-era joint numbers third-party articles stretch across 2017-2024. Taper, thread and number HELD by side and VIN. Grey rows.'
 }
 ], [14199,22505,22545,22585,25584]);
-RPF_REGISTER("g|1650", [
+RPF_REGISTER("g|1649", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Sierra 2500HD Duramax (DEX-COOL 50/50 — 29.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -612,7 +612,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Recommended Fluids table (p.61) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, and its Capacities table (p.64) prints the <b>engine cooling system at 27.5 L / 29.0 qt</b> (read first-hand this run). Drain and fill at <b>150,000 mi or six years</b> (schedule, p.60). <b>2026 change flagged:</b> the 2025 supplement printed 30.1 qt for this system — the 2026 book\'s 29.0 qt governs 2026 trucks. The separate low-temperature circuit has its own entry. <b>Never mix green conventional coolant into DEX-COOL.</b> Grey rows.'
 }
 ], [19645,19823]);
-RPF_REGISTER("g|1760", [
+RPF_REGISTER("g|1759", [
 {
 partId: 'cooling-fan', make: 'Nissan', model: 'Pathfinder', engine: '3.5L V6', y0: 2026, y1: 2026,
 title: 'Cooling Fan — 2026 Nissan Pathfinder 3.5L V6 (CARRIED — Verified for 2025, Same Generation)',
@@ -644,7 +644,7 @@ rows: [
 companion: '2026 Owner Manual (26OPTIQ_enUS_19235780D) Cooling System (p.281): the Single Power Inverter Module, Accessory Power Module and charger module are kept below a maximum temperature by their coolant loop, and <b>if the temperature rises above this temperature, the electric cooling fan will turn on to cool the coolant</b>; the charging section adds that it is normal to hear fans and pumps running while the car is off and charging. Fan, shroud and module numbers are not printed — HELD by VIN. A fan that never runs, or runs constantly, is a loop diagnosis (pump, sensor, module) before it is a fan sale. Grey rows.'
 }
 ], [21928,22109,22140]);
-RPF_REGISTER("g|1813", [
+RPF_REGISTER("g|1812", [
 {
 partId: 'wiper-motor', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Motors — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -676,7 +676,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22515,22555,22595]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'side-mirror', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Side Mirror — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -916,5 +916,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> side mirrors ARE fitted in this range (form follows trim - power / heated / tow mirror forms differ); no number was verified in this build, so none is printed - the mirror fitted to the actual truck is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Side Mirror - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> side mirrors ARE fitted on every form in this range (towing mirrors, power-fold, signal and camera forms differ by package, and left and right differ); no mirror number was verified in this build, so none is printed - the package on the actual truck is the referee, and a mirror fault is proven by function - fold, adjust, heat, signal - section by section before the assembly is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26030,26233,26467,26692,26884,27101,27323,27533,27769,27968,28174,28377,28593,28791,28993,29175,29367,29528,29726,29934,30149,30370,30569,30766]);
+], [26030,26233,26467,26692,26884,27101,27323,27533,27769,27968,28174,28377,28593,28791,28994,29176,29368,29529,29727,29935,30150,30371,30570,30767,30953]);

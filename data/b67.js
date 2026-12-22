@@ -202,7 +202,7 @@ rows: [
 companion: 'Held honestly: no Tesla catalog line pinning a reservoir or cap number to the 2025 Model Y was verified this run. <b>Verified owner-book context (2025 Model Y Owner\'s Manual, read first-hand):</b> battery coolant <b>does not need to be replaced for the life of the vehicle under most circumstances</b>, levels should only be checked by Tesla or a professional shop, and <b>any damage caused by opening the battery coolant reservoir is excluded from the warranty</b> — do not remove the filler cap and do not add fluid; a low-level touchscreen warning means stop and contact Tesla. The coolant spec itself (G-48 vs Texas-built HTF-LS) is in the coolant-antifreeze entry and governs here. Grey rows.'
 }
 ], [11087,25481]);
-RPF_REGISTER("g|1010", [
+RPF_REGISTER("g|1009", [
 {
 partId: 'turbocharger', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Turbocharger — 2025 Honda Civic Si (Oil Lubricated/Cooled, Over 100,000 rpm; Number HELD)',
@@ -313,8 +313,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a turbocharger IS fitted on the 2.7L Turbo gasoline engine and on the 3.0L Duramax diesel in this range (the V6 and V8 gasoline engines are naturally aspirated and have no turbocharger); no turbo number was verified in this build - a turbo is condemned on proven shaft-play, oil-feed / return and boost-control evidence after intake leaks are ruled out, never on a boost code alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11475,12131,25513,25850,28421,28824,29779,30192,30425,30605,30805]);
-RPF_REGISTER("g|1159", [
+], [11475,12131,25513,25850,28421,28825,29780,30193,30426,30606,30806]);
+RPF_REGISTER("g|1158", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Cadillac CT5 3.0L LGY (91+ Premium REQUIRED)',
@@ -356,7 +356,7 @@ rows: [
 companion: 'Manual pp.279-280: LF4 shares L3B requirement — <b>91+ premium required</b>, no regular fallback, no E85/over 15% ethanol. Track octane not in pages read, HELD not borrowed. Grey rows.'
 }
 ], [12438,12439,12588,12589]);
-RPF_REGISTER("g|1221", [
+RPF_REGISTER("g|1220", [
 {
 partId: 'hybrid-battery-pack', make: 'Toyota', model: '4Runner', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
 title: 'Hybrid Battery Pack — 2025 Toyota 4Runner i-FORCE MAX (288 V NiMH)',
@@ -388,7 +388,7 @@ rows: [
 companion: '<b>Verified in part, carried in part:</b> that the 2026 car stores energy in a <b>sealed nickel-metal hydride (NiMH) traction battery</b> is verified for 2026 in Toyota\'s 2026 Sienna specification material read this run — there is no lithium version and no plug. <b>Carried in-field:</b> the module figures — <b>7.2 V per module, 6.5 Ah (3HR), 40 modules, 288 V nominal</b> — are carried from the 2025 book (p.689) on the unchanged hybrid system; the 2026 book\'s hybrid battery section sits at the same place in its specifications (contents read this run) but its table was not read line by line this run. Pack and module part numbers are not printed — HELD by VIN. High-voltage work is qualified-workshop work. Grey rows.'
 }
 ], [13125,14971,18994]);
-RPF_REGISTER("g|1373", [
+RPF_REGISTER("g|1372", [
 {
 partId: 'spark-plugs', make: 'Ford', model: 'Maverick', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Ford Maverick 2.5L Hybrid (SP-530-X, Set of 4)',
@@ -420,7 +420,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> Motorcraft <b>SP-530-X</b> and the gap <b>1.25-1.35 mm (0.049-0.053 in)</b> are carried from this catalog\'s live 2025 Maverick hybrid entry (2025 manual pp.369-370) and labelled carried for 2026, confirm by VIN. The hybrid gap is roughly DOUBLE the EcoBoost gap — never gap hybrid plugs to the EcoBoost figure, or the reverse. Job quantity is a <b>set of 4</b>. Grey rows.'
 }
 ], [14408,14718,18251]);
-RPF_REGISTER("g|1439", [
+RPF_REGISTER("g|1438", [
 {
 partId: 'ev-system-coolant', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Traction Battery Coolant — 2025 Volvo XC90 T8 Plug-in Hybrid (Separate Container, Workshop Only — Fluid HELD)',
@@ -442,7 +442,7 @@ rows: [
 companion: '2025 XC60 Plug-in Hybrid User Manual, printed p.369, read first-hand this run: <b>there is a separate container in the engine compartment for the traction battery cooling system, and refilling the traction battery cooling fluid should only be done by authorised technicians</b>; section 13.6.1.2 describes the system actively regulating battery temperature while parked, charging or driving. <b>Held honestly:</b> the book prints no fluid type or capacity for this circuit, so neither is guessed and it is NOT assumed to be the engine coolant — workshop service only. T8 cars only; the mild cars have no such circuit. Grey rows are placeholders only.'
 }
 ], [15361,15542]);
-RPF_REGISTER("g|1735", [
+RPF_REGISTER("g|1734", [
 {
 partId: 'oxygen-sensor', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Oxygen Sensors — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -464,7 +464,7 @@ rows: [
 companion: '<b>Held honestly:</b> no sensor number for any position on the 2026 Expedition was verified this run. Upstream air-fuel and downstream oxygen sensors are different parts — order by bank and position, confirmed by VIN. Grey rows are placeholders only.'
 }
 ], [20882,20921]);
-RPF_REGISTER("g|1778", [
+RPF_REGISTER("g|1777", [
 {
 partId: 'brake-booster', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Booster — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -486,7 +486,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a booster type or number. Brake actuation on this dual-motor EV is integrated with the regenerative/ABS system — never substitute a vacuum booster from a gas Cadillac. HELD by VIN. Grey rows.'
 }
 ], [22047,22322]);
-RPF_REGISTER("g|1932", [
+RPF_REGISTER("g|1930", [
 {
 partId: 'fuel-injector', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Fuel Injector — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -508,7 +508,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
 }
 ], [25780,25798]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2033", [
 {
 partId: 'transmission-pump-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Front Pump Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -728,9 +728,19 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted on the 8-speed automatic in this range; no number was verified in this build, so none is printed - proven by a leak at the bellhousing with engine rear-main causes ruled out. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Transmission Front Pump Seal - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted on the automatic transmissions in this range (it seals the converter hub at the pump); no seal number was verified in this build, so none is printed - a front pump seal is only reached with the transmission out, so it is renewed whenever the converter is out for another job, and a front leak is proven to the seal before the transmission comes out. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341,28490,28728,28941,29130,29266,29658,29898,30106,30327,30539,30729]);
-RPF_REGISTER("g|2065", [
+], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341,28490,28728,28942,29131,29267,29659,29899,30107,30328,30540,30730,30923]);
+RPF_REGISTER("g|2063", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',
@@ -771,8 +781,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: radiator hose sealing for this truck rides with the upper- and lower-radiator-hose entries - the hoses seal on their barbs with clamps, there is no separate hose seal to order apart from a hose on most forms. This general view exists so the seal is findable under either tree name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26124,26384,29821,30851]);
-RPF_REGISTER("g|2131", [
+], [26124,26384,29822,30852]);
+RPF_REGISTER("g|2129", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -843,4 +853,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a high-voltage hybrid traction battery pack of the hybrid-car form is NOT fitted in this range; eTorque forms carry a small 48V battery module for the belt starter-generator system only - no number for either was verified in this build, so none is printed. The system fitted to the actual truck is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26660,29180,29371,29730,30155,30376,30770]);
+], [26660,29181,29372,29731,30156,30377,30771]);

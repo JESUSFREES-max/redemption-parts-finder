@@ -618,7 +618,7 @@ rows: [
 companion: '<b>System finding, carried from the live catalog\'s verified 2023-2025 CR-V entries and consistent with the 2026 books, which list no power steering fluid anywhere:</b> the sixth-generation CR-V uses electric power steering — there is no power steering pump, reservoir or fluid to buy or change. Any listing selling power steering fluid for this car is selling a fluid the car does not use. Grey rows mark the honest absence.'
 }
 ], [4340,7442,7563,17086]);
-RPF_REGISTER("g|989", [
+RPF_REGISTER("g|988", [
 {
 partId: 'coolant-reservoir', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Coolant Surge Tank / Reservoir — 2025 Dodge Charger Daytona (OAT MS.90032, Special Fill Tools)',
@@ -640,7 +640,7 @@ rows: [
 companion: 'Manual pp.273-275: <b>coolant surge tank in engine compartment on driver side</b>, check level on level surface, fill 50/50 DEX-COOL to <b>top rib on middle of tank</b> when cool; if coolant not visible, contact dealer per book. P.341 whole cooling system 16.9 L (17.9 qt). Tank, sensor and hoses HELD. Grey rows.'
 }
 ], [11232,12143]);
-RPF_REGISTER("g|1109", [
+RPF_REGISTER("g|1108", [
 {
 partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant and Desiccant — 2025 Chevrolet Silverado 1500 (Label Under Hood; Desiccant 7 Years)',
@@ -842,7 +842,7 @@ rows: [
 companion: 'Deferral <b>verified for 2026</b>: the 2026 manual Capacities section (p.295) states <b>for the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood</b> — so neither R-1234yf nor any charge weight is claimed here from Equinox, Terrain or earlier Envision data. Compressor oil and seal numbers HELD. Grey rows.'
 }
 ], [12071,12217,12238,12275,12359,12390,12420,12456,12558,12606,12663,12689,12721,12750,12796,12884,17914,18213,20458,20495]);
-RPF_REGISTER("g|1455", [
+RPF_REGISTER("g|1454", [
 {
 partId: 'power-steering-fluid', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Power Steering — 2025 Porsche Macan (Electric Power Steering — No Hydraulic Fluid)',
@@ -864,7 +864,7 @@ rows: [
 companion: 'Spec entry — US specification data for the 2025 car, read this run, lists <b>electric power-assist speed-sensing steering</b>: this car has <b>no hydraulic power-steering pump, no reservoir and no power-steering fluid to buy or top up</b>. Heavy steering or a steering warning on a 2025 Cayenne is an electrical/sensor diagnosis, not a fluid top-up — do not add hydraulic fluid anywhere on the strength of an older car\'s layout. Grey rows.'
 }
 ], [15460,15538]);
-RPF_REGISTER("g|1669", [
+RPF_REGISTER("g|1668", [
 {
 partId: 'exterior-light-bulbs', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Exterior Light Bulbs — 2026 Ford F-250 Super Duty Pickup (Series Split Chart Verified for 2026 in the 2026 Owner\'s Manual Bulb Chart)',
@@ -896,7 +896,7 @@ rows: [
 companion: 'Bulb chart <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Exterior Bulb Specification Chart, printed pp.480-481), pickup lines: <b>front side marker W5W low series (LED mid/high); reverse WT21W low series; license 168 low series (LED high); pickup rear brake/tail/side-marker 3157K and rear turn 3175K low/mid series (high series all-LED); cargo lamp 912 or LED; clearance and identification lamps LED</b>. Chassis-cab combined lines in the shared book are not applied to this pickup. <b>LED lamps are not serviceable items</b> per the book. Assembly numbers HELD. Grey rows.'
 }
 ], [19697,19739,19907]);
-RPF_REGISTER("g|1982", [
+RPF_REGISTER("g|1980", [
 {
 partId: 'rear-shock-absorber', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Shock Absorber — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1147,8 +1147,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: the rear shock absorbers for this truck are covered in the shock-absorber entry - order from that entry. This general view exists so the rear shocks are findable under either tree name; adaptive / magnetic dampers are not interchangeable with standard shocks. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25919,26139,26328,26592,26783,27027,27244,27453,27660,27873,28101,28303,28503,28695,28896,29092,29302,29453,29620,29845,30046,30266,30487,30671,30871]);
-RPF_REGISTER("g|2097", [
+], [25919,26139,26328,26592,26783,27027,27244,27453,27660,27873,28101,28303,28503,28695,28897,29093,29303,29454,29621,29846,30047,30267,30488,30672,30872]);
+RPF_REGISTER("g|2095", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {
 partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

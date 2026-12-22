@@ -598,7 +598,7 @@ note: '2.0 T-GDI coolant capacity: <b>7.61 US qt (7.2 L)</b> per the 2020 manual
 companion: 'Spec entry — 2.4L capacity <b>8.24 US qt (7.8 L)</b>; the manual\'s printed classification is a <b>mixture of antifreeze and water (ethylene-glycol with phosphate-based coolant)</b>. No bottle part number or "long life" branding is printed — none is published here. Scoped to the verified 2020 table like the other Sportage fluid entries. No verified specific listing yet — grey rows.'
 }
 ], [3795,3816]);
-RPF_REGISTER("g|1369", [
+RPF_REGISTER("g|1368", [
 {
 partId: 'radiator-cap', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Radiator Cap — 2025 Toyota Highlander 2.4L Turbo (Rating By Label, HELD)',
@@ -620,7 +620,7 @@ rows: [
 companion: '2025 Subaru Ascent Owner Manual (model A3260BE-A), Specifications chapter, verifies the cooling system (SUBARU SUPER COOLANT, 11.7 US qt) but prints no cap pressure rating in the pages read, so none is claimed. Match the rating printed on the original cap and confirm by VIN. Number HELD. Grey rows.'
 }
 ], [14367,14486]);
-RPF_REGISTER("g|1564", [
+RPF_REGISTER("g|1563", [
 {
 partId: 'engine-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Honda Accord Hybrid (2.0L Hybrid: 0W-20 — 4.2 US qt With Filter, Verified in the 2026 Owner Manual)',
@@ -652,7 +652,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b> — the same fill as the gas car, because the hybrid\'s engine is the same 1,993 cc block in Atkinson tune. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). Service is Maintenance Minder driven (codes A/B). Grey rows.'
 }
 ], [17776,17943,17944]);
-RPF_REGISTER("g|1781", [
+RPF_REGISTER("g|1780", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',

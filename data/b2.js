@@ -792,7 +792,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications (read first-hand this run): <b>unleaded gasoline, pump octane number 87 or higher</b>, fuel tank capacity <b>12.81 US gal (48.5 L)</b> — smaller than the gas car\'s 14.8 US gal tank, so range math from a gas Accord does not transfer. The filler is capless. Grey rows.'
 }
 ], [8263,17786]);
-RPF_REGISTER("g|988", [
+RPF_REGISTER("g|987", [
 {
 partId: 'headlight-assembly', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Headlight Assembly — 2025 Dodge Charger Daytona (LED Low/High + Park/Turn, Non-Serviceable)',
@@ -814,7 +814,7 @@ rows: [
 companion: 'Bulb wattage 9-7: front <b>high beam LED, low beam LED, side marker LED, position/daytime running/turn signal LED, mirror turn signal LED, fog lamp LED</b> — no serviceable front bulb number is printed at all. Replacing lights (LED type) 8-57 is assembly/dealer territory. <b>Trap:</b> do not buy an H11/9005-style bulb from a generic chart for this car. Type, side and trim assembly numbers HELD by VIN. Grey rows.'
 }
 ], [11225,11278]);
-RPF_REGISTER("g|1032", [
+RPF_REGISTER("g|1031", [
 {
 partId: 'transmission-fluid', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
 title: 'Automatic Transmission Fluid — 2026 Genesis G90 (ATF SP-IV-RR, 9.7 qt Total)',
@@ -836,7 +836,7 @@ rows: [
 companion: 'Manual p.2-16, one line for both engines: <b>9.7 US qt (9.2 L), GS ATF SP-IV-RR, Genesis/HYUNDAI genuine ATF SP-IV-RR</b> or approved brands meeting that spec — <b>SP-IV-RR, not plain SP-IV or SP4-M by assumption</b>. P.9-13 normal: <b>no check, no service required</b>; p.9-14 severe: replace every <b>60,000 miles</b>. P.9-17: red when new, darkening alone is normal, only the specified fluid. 9.7 qt is the book volume, not a proven drain-and-fill amount; gear count, procedure and filter HELD. Grey rows.'
 }
 ], [11678,11796]);
-RPF_REGISTER("g|1100", [
+RPF_REGISTER("g|1099", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Chevrolet Silverado 1500 (6.2L V8, Premium 91+, No E85)',
@@ -898,7 +898,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fuel (6.2L V8 Engine) section (pp.304-305) prints <b>premium unleaded gasoline meeting ASTM D4814, posted octane (R+M)/2 of 91 or greater, recommended</b>; 87 may be used if premium is unavailable, with reduced performance and driveability; <b>do not use any fuel labeled E85 or FlexFuel, and no gasoline over 15% ethanol</b>. TOP TIER recommended. <b>EPA disclosure:</b> the EPA\'s 2024 2WD class page read this run lists no 6.2L 2WD Sierra (the 6.2L is a 4WD application in this line), so no EPA MPG is headlined for this engine rather than borrowed from a 4WD page not read or from another engine. Tank (manual): <b>24.0 gal standard/short, 28.3 gal long box</b>. Nothing to order. Grey rows by design.'
 }
 ], [12059,12205,12649,12900,18204,24994]);
-RPF_REGISTER("g|1225", [
+RPF_REGISTER("g|1224", [
 {
 partId: 'engine-specs', make: 'Ford', model: 'Bronco Sport', engine: '2.0L EcoBoost', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Ford Bronco Sport 2.0L EcoBoost I4 (Badlands)',
@@ -921,7 +921,7 @@ rows: [
 companion: '2025 Ford Maverick Owner Manual (Ford, Edition date: 202410) p.368: <b>2.0L EcoBoost, displacement 1,995 cm3 (121.7 in3), compression ratio 10.8:1, firing order 1-3-4-2, coil-on-plug ignition, spark plug gap 0.65-0.75 mm (0.026-0.030 in)</b>. The 2025 book is a facelift-year book (Maverick CFE, Edition date: 202410) and its figures are scoped to 2025 only; 2022-2024 EcoBoost figures in the earlier entries are not assumed to carry over. Grey rows.'
 }
 ], [13150,14398]);
-RPF_REGISTER("g|1719", [
+RPF_REGISTER("g|1718", [
 {
 partId: 'sway-bar-link', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Sway Bar Links — 2026 Chevrolet Trax — HELD (No Number Verified for 2026)',
@@ -973,7 +973,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a sway (stabilizer) bar link number for the 2026 car, or separates link part numbers by axle. Verified architecture only: double-joint spring strut front / five-link rear (press release) — links are bought by axle and VIN, and M50 chassis tuning is not assumed to share the 30 link. Grey rows are placeholders only.'
 }
 ], [20604,22503,22543,22583,22626]);
-RPF_REGISTER("g|1978", [
+RPF_REGISTER("g|1976", [
 {
 partId: 'oil-cooler-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Cooler Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1204,4 +1204,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> engine oil cooler sealing IS fitted on the forms in this range equipped with an oil cooler (fitment follows the engine and cooling package); no gasket number was verified in this build, so none is printed - the equipment on the actual truck is the referee, and a cooler leak is proven by trace evidence before seals are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25914,26086,26606,26720,26937,27154,27371,27588,27802,28014,28269,28432,28635,28833,29037,29231,29566,29789,29983,30202,30435,30616,30816]);
+], [25914,26086,26606,26720,26937,27154,27371,27588,27802,28014,28269,28432,28635,28834,29038,29232,29567,29790,29984,30203,30436,30617,30817]);

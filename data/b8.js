@@ -603,7 +603,7 @@ rows: [
 companion: 'Ford.com names this application directly: <b>"Ford Engine Auxiliary Water Pump 2.0L Bronco Sport/Escape/Maverick — LX6Z18D473P."</b> Read the title carefully: this is the <b>auxiliary (electric) pump</b> — it circulates coolant for the turbocharger after shutdown and supports heater-core flow — not the main belt-driven water pump (Motorcraft PW609, own entry). The two pumps fail independently; a truck can need either, or both, and neither substitutes for the other. <b>Scope disclosure:</b> the Ford.com listing names model and engine, not years — the 2022–2025 scope is this generation\'s run; confirm by VIN. No verified specific listing yet — grey rows.'
 }
 ], [5617,6861]);
-RPF_REGISTER("g|1052", [
+RPF_REGISTER("g|1051", [
 {
 partId: 'spare-tire', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Spare Tire — 2024 Ford F-350 (SRW Outward; DRW Inner/Outboard Orientation Flips)',
@@ -625,7 +625,7 @@ rows: [
 companion: 'Manual Changing a Road Wheel, section headed <b>F-250 and F-350 Single Rear Wheel Vehicles</b> (pp.513-515): spare valve stem <b>facing outward front, and outward for single-rear-wheel rear position</b>; dual-rear-wheel flip in the shared book not applied to F-250. Winch stow minimum three clicks, tire flat against frame. Tire/wheel size, load rating, TPMS HELD to door label/VIN. Grey rows.'
 }
 ], [11716,11764]);
-RPF_REGISTER("g|1197", [
+RPF_REGISTER("g|1196", [
 {
 partId: 'engine-oil', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Volkswagen Tiguan 2.0L TSI (Spec on Car Label — 10,000-Mile Interval)',
@@ -657,7 +657,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, from the VW USA Warranty and Maintenance booklet 25VWGASWMUSENV3 (05.2025) pp.29–30: <b>engine oil and filter at every Minor and Standard service — 10,000 miles or one year</b>, sooner under severe conditions. <b>Spec HELD honestly:</b> no US primary read prints the standard for this generation — VW 508 00 0W-20 is a dealer-reported lead only and <b>NEEDS CONFIRMATION</b> against the underhood/filler label, which governs; secondary capacity figures conflict (5.7–6.3 qt) and none is printed. Grey rows.'
 }
 ], [12926,14264,21890]);
-RPF_REGISTER("g|1207", [
+RPF_REGISTER("g|1206", [
 {
 partId: 'ac-desiccant', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'A/C Desiccant — 2025 Buick Enclave (Every Seven Years)',
@@ -709,7 +709,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Owner Checks in the 2026 book (p.392) print <b>replace Air Conditioning Desiccant every seven years</b> — a complex service, see dealer. Location (separate vs condenser-integrated), seals and number HELD — confirm the integrated assembly by VIN before selling a loose part. Grey rows.'
 }
 ], [12975,13307,13441,14309,19418]);
-RPF_REGISTER("g|1642", [
+RPF_REGISTER("g|1641", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Chevrolet Silverado 2500HD (CR2450, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -731,7 +731,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s remote key section (p.17) instructs: insert the new battery positive side facing up and <b>replace with a CR2450 Lithium or equivalent battery</b>; pull the seal by its tab, do not use a metal object to remove the old cell, and reseat the seal in its groove so liquids cannot enter. <b>Trap:</b> CR2450 is larger than the common CR2032 — do not force the common cell in. Fob number HELD. Grey rows.'
 }
 ], [19617,19785]);
-RPF_REGISTER("g|2023", [
+RPF_REGISTER("g|2021", [
 {
 partId: 'pump-union-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Water Pump Union O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -942,8 +942,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> water pump union / crossover sealing applies to the engines in this range with a bolted pump union (form follows the engine); no O-ring size or number was verified in this build, so none is printed - every disturbed union gets a new O-ring, lubricated at assembly. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26001,26574,26756,26973,27190,27498,27624,27838,28050,28242,28467,28670,28867,29070,29281,29693,29819,30019,30239,30467,30847]);
-RPF_REGISTER("g|2105", [
+], [26001,26574,26756,26973,27190,27498,27624,27838,28050,28242,28467,28670,28868,29071,29282,29694,29820,30020,30240,30468,30848]);
+RPF_REGISTER("g|2103", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1064,4 +1064,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: differential fluids for this truck are covered in the front-differential-fluid, rear-differential-fluid and rear-differential-fluid-lsd entries by position and axle type - order from those entries. This general view exists so the fluids are findable under either tree name; the axle actually fitted is the referee for grade and friction-modifier needs. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26533,26830,26984,27201,27410,27634,27847,28061,28252,28715,29253,30314]);
+], [26533,26830,26984,27201,27410,27634,27847,28061,28252,28715,29254,30315]);

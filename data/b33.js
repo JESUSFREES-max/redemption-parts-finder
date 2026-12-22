@@ -562,7 +562,7 @@ rows: [
 companion: 'Manual p.2-13: <b>DOT-4</b>, as required, to maintain braking and ABS/ESC performance; p.9-14 repeats <b>only hydraulic brake fluid conforming to DOT 4</b>. P.9-21: MAX/MIN, level falls normally with lining wear, frequent additions may mean a leak, never fluid long exposed to open air, a few drops of mineral oil can damage the system. Not DOT 3 by habit. Bleed routine, pads/rotors and air-suspension service mode HELD. Grey rows.'
 }
 ], [4592,4601,7493,11684]);
-RPF_REGISTER("g|1104", [
+RPF_REGISTER("g|1103", [
 {
 partId: 'differential-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'Axle / Differential Fluid — 2025 Chevrolet Silverado 1500 (See Your Dealer — Grade HELD)',
@@ -604,7 +604,7 @@ rows: [
 companion: 'Verified HELD for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fluids table (pp.431-432) prints, for <b>Front Axle (Four-Wheel Drive) and Rear Axle: \'See your dealer\'</b>, and the same for driveshaft splines — the book prints <b>no viscosity, no specification and no capacity</b> for the axles, so none is claimed here from habit, from another GM truck, or from a gear-oil bottle label. Axle ratio, locker type and any additive requirement are by-VIN facts: <b>NEEDS CONFIRMATION</b> in GM service information before any fluid is bought. This matches the live 2025 Sierra layer\'s honest held treatment of the same line. Grey rows by design.'
 }
 ], [12065,12211,18208,24996]);
-RPF_REGISTER("g|1156", [
+RPF_REGISTER("g|1155", [
 // Batch 733: Cadillac CT5 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
@@ -628,7 +628,7 @@ rows: [
 companion: '2025 GM Cadillac CT4 Owner Manual 85653735 B (GMNA-Localizing-U.S./Canada-17986944, 2024 GM LLC, official GM contentdelivery PDF) p.381, whole table: <b>2.0L L4 Turbo (LSY) VIN K automatic; 2.7L L4 Turbo (L3B) VIN L automatic; 3.6L V6 Twin Turbo (LF4) VIN P automatic or manual</b>. P.377: eighth VIN character is engine code; V-Series Blackwing serialized steering-wheel plate codes gearbox <b>6 = 6-speed manual, 1 = 10-speed automatic</b>. Book prints 8-speed and 10-speed automatic fluids (p.375) but <b>does not assign a speed count to LSY or L3B</b> in pages read — HELD, never guessed. Trim-to-engine mapping and output HELD; go by VIN, not V badge alone. Nothing borrowed from CT5; interchange with 2020-2024 CT4 <b>NEEDS CONFIRMATION</b> by VIN in GM catalog data. Grey rows.'
 }
 ], [12427,12577]);
-RPF_REGISTER("g|1238", [
+RPF_REGISTER("g|1237", [
 {
 partId: 'front-suspension-strut', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
 title: 'Air Suspension / Magnetic Ride — 2025 Cadillac Escalade (If Equipped, Service Mode)',
@@ -660,7 +660,7 @@ rows: [
 companion: 'Held entry — <b>no number printed</b>: the 2026 book verifies air suspension (if equipped) with <b>Service Mode, which disables all air suspension including the compressor</b> for hoist/jack/flatbed work, and Magnetic Ride Control coverage. Coil/air/magnetic and corner splits HELD by VIN and equipment. Escalade IQ suspension is never borrowed. Grey rows.'
 }
 ], [13312,14316,19423]);
-RPF_REGISTER("g|1243", [
+RPF_REGISTER("g|1242", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'ABS Wheel Speed Sensors — 2025 Ford Explorer',
@@ -682,7 +682,7 @@ rows: [
 companion: 'ABS and brake-system warnings pp.192-193 (low voltage after jump start may illuminate ABS light); EBD p.193. Sensor numbers, hub integration and corner splits unprinted — <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [13334,13484]);
-RPF_REGISTER("g|1321", [
+RPF_REGISTER("g|1320", [
 {
 partId: 'tpms-sensor', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'TPMS Sensors — 2025 Toyota Corolla Gas (Warning Valves And Transmitters)',
@@ -704,7 +704,7 @@ rows: [
 companion: 'Pp.399-403: this is a <b>direct</b> system — the multi-information display shows the <b>inflation pressure of each tire</b> after wheel-position registration (drive straight at about <b>25 mph or more for about 10 to 30 minutes</b>, p.400), and each <b>tire pressure warning valve and transmitter carries a unique ID code that must be registered</b> in the tire pressure warning computer when new valves are installed (p.403, TPWS setting, Register New Valve / ID, Tire Set 1 or 2). Sensor part number and frequency are not printed — HELD by VIN. An indirect, ABS-only claim for this car is wrong. Grey rows.'
 }
 ], [13815,14084]);
-RPF_REGISTER("g|1392", [
+RPF_REGISTER("g|1391", [
 {
 partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'Brake Fluid — 2025 Mercedes-Benz GLC (MB 331.0, All Variants)',
@@ -746,7 +746,7 @@ rows: [
 companion: '2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run), notes on brake fluid: <b>only use a brake fluid approved by Mercedes-Benz in accordance with MB-Freigabe or MB-Approval 331.0</b>; have it regularly replaced at a qualified specialist workshop — brake fluid absorbs moisture, the boiling point falls, and vapor pockets under hard braking impair braking. Read first-hand in the 2026 book this run; the note sits in the general operating-fluids text with no variant exception, so it covers the AMG and plug-in hybrid cars too. The book prints no bottle part number and no fixed year interval — HELD on both. Plain DOT 4 without the 331.0 approval is not the spec. Grey rows.'
 }
 ], [14685,15855,16537,23051]);
-RPF_REGISTER("g|1509", [
+RPF_REGISTER("g|1508", [
 {
 partId: 'washer-fluid', make: 'Jaguar', model: 'F-Pace', y0: 2025, y1: 2025,
 title: 'Washer Fluid — 2025 Jaguar F-Pace (Washer Fluid With Frost Protection — Reservoir Capacity HELD)',
@@ -778,7 +778,7 @@ rows: [
 companion: 'Spec entry: use a proper windscreen washer fluid with frost protection (dilute concentrate per its packaging in cold weather); plain water alone freezes and can split the reservoir and lines. Verified system context (Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run)): <b>automatic rain-sensing windshield wipers are standard on every 2026 trim</b>, so the washer system works with the rain sensor — a dry spray is a washer diagnosis, not a sensor purchase. <b>Capacity HELD:</b> no GTI handbook figure was read first-hand this run, so no litre figure is printed — fill to the neck of the reservoir under the hood. Grey rows.'
 }
 ], [16037,16155,22651]);
-RPF_REGISTER("g|1512", [
+RPF_REGISTER("g|1511", [
 {
 partId: 'lug-nuts', make: 'Cadillac', model: 'XT4', y0: 2025, y1: 2025,
 title: 'Wheel Nuts — 2025 Cadillac XT4 (190 Nm / 140 lb-ft — Verified in the 2025 Book; Thread HELD)',
@@ -800,7 +800,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2025 GMC Savana owner manual (GMNA-18528035) Capacities table (p.248): <b>Wheel Nut Torque 190 Nm, 140 lb ft</b> — do not use a generic lighter chart figure on this heavy van. The live Savana record adds the dual-wheel caution from the 2019 book: dual-rear-wheel nut torque is rechecked at 100, 1,000 and 6,000 miles after a wheel service. <b>Held:</b> thread, seat and GM nut number — not printed in the 2025 book and not EPC-verified this run. Grey rows are placeholders only.'
 }
 ], [16204,16283]);
-RPF_REGISTER("g|1681", [
+RPF_REGISTER("g|1680", [
 {
 partId: 'ac-compressor-oil', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'A/C Compressor Oil — 2026 Ford F-250 Super Duty (PAG YN-12-D Carried From the Verified 2024 Layer; Quantity HELD for 2026)',
@@ -832,7 +832,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> <b>Motorcraft PAG refrigerant oil YN-12-D, WSH-M1C231-B</b> is carried from this catalog\'s verified 2024 Super Duty layer, where the 2024 book printed it paired with this truck line\'s R-134a system. No 2026 primary source read this run prints a compressor-oil change — and none prints a 2026 system quantity either, so the 2024 layer\'s system figure is NOT headlined at 2026 scope: oil quantity follows the service procedure for the component being replaced, and the under-hood label governs the refrigerant side. Grey rows.'
 }
 ], [19717,19759,19925]);
-RPF_REGISTER("g|2007", [
+RPF_REGISTER("g|2005", [
 {
 partId: 'vacuum-pump-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Vacuum Pump Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1053,8 +1053,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a vacuum pump IS fitted on the turbocharged and diesel engines in this range (brake-booster vacuum supply; form follows the engine); no pump gasket number was verified in this build, so none is printed - a pump-area oil leak is proven by trace evidence, and a pump is condemned on proven vacuum-output evidence, never on noise alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25985,26090,26610,26744,26941,27158,27375,27592,27806,28018,28436,28639,28837,29041,29235,29570,29795,29987,30206,30439,30620,30820]);
-RPF_REGISTER("g|2054", [
+], [25985,26090,26610,26744,26941,27158,27375,27592,27806,28018,28436,28639,28838,29042,29236,29571,29796,29988,30207,30440,30621,30821]);
+RPF_REGISTER("g|2052", [
 {
 partId: 'radiator-cap', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Cap — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1285,8 +1285,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> coolant pressure is controlled on this range by the reservoir / surge-tank cap form; no cap number or pressure rating was verified in this build, so none is printed - a cap is condemned on proven pressure-hold testing, never on age alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26065,26312,26496,26737,26966,27183,27400,27617,27831,28043,28235,28460,28663,28860,29063,29274,29594,29804,30012,30232,30462,30645,30842]);
-RPF_REGISTER("g|2061", [
+], [26065,26312,26496,26737,26966,27183,27400,27617,27831,28043,28235,28460,28663,28861,29064,29275,29595,29805,30013,30233,30463,30646,30843]);
+RPF_REGISTER("g|2059", [
 {
 partId: 'cam-adjuster-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Cam Adjuster Seal (CVVT) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1307,8 +1307,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> cam adjuster (VTC actuator) joint seals ARE fitted on this generation; their numbers were not verified in this build - a seal is renewed whenever its joint is opened during chain or actuator service, never reused. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26089,29788]);
-RPF_REGISTER("g|2113", [
+], [26089,29789]);
+RPF_REGISTER("g|2111", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Control Arm - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1519,8 +1519,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: the front control arms for this truck are covered in the control-arm entry - order from that entry. This general view exists so the arms are findable under either tree name; upper and lower forms differ and are not interchangeable. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28894,29090,29451,29618,29843,30044,30264,30485,30669,30869]);
-RPF_REGISTER("g|2175", [
+], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28895,29091,29452,29619,29844,30045,30265,30486,30670,30870]);
+RPF_REGISTER("g|2173", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Feed Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',
@@ -1541,4 +1541,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> turbo feed line washers apply to the turbocharged engines in this range where the feed fitting uses crush washers (form follows the fitting); no washer size or number was verified in this build, so none is printed - crush washers are one-time-use and are never reused or doubled up. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [30445,30826]);
+], [30446,30827]);

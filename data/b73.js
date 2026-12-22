@@ -874,7 +874,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> every 2026 Corolla uses <b>electric power steering — there is no power steering fluid, reservoir or pump to service</b>, carried from this catalog\'s live 2020–2025 Corolla and Corolla Hybrid entries and consistent with the 2026 manuals\' Steering tables, which list free play only (less than 1.2 in / 30 mm). This entry is shared and unscoped. A listing selling power steering fluid or a pump for this car is a wrong part on its face. Grey rows are placeholders only.'
 }
 ], [4557,4574,4618,4634,4680,4682,4693,4709,4728,4803,4832,4849,4872,4886,4911,4947,5149,9224,10331,16885,16887,18014]);
-RPF_REGISTER("g|1119", [
+RPF_REGISTER("g|1118", [
 {
 partId: 'transmission-filter', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 GMC Terrain CVT (Severe Service 45,000 mi)',
@@ -906,7 +906,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026, number held</b>: the genuine 2026 manual\'s Severe Service schedule (p.283) at <b>45,000 mi</b> is fluid only for the 8-speed but <b>fluid and filter for the CVT</b> — on a FWD car (the CVT pairing is verified in the transmission-fluid entry) the filter is a scheduled job part, not optional. Whether the 8-speed has a serviceable filter is not printed in the book. Filter, gasket/seal and fluid-quantity numbers HELD; seal audit owed with any hunt. Grey rows.'
 }
 ], [12230,12412,20448]);
-RPF_REGISTER("g|1211", [
+RPF_REGISTER("g|1210", [
 {
 partId: 'engine-oil', make: 'Kia', model: 'Carnival', engine: '1.6L Turbo Hybrid', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Kia Carnival Hybrid 1.6L Turbo (0W-20 Full Synthetic — 5.07 qt)',
@@ -968,7 +968,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>5.07 US qt (4.8 L), full synthetic 0W-20 API SN PLUS/SP or ILSAC GF-6</b>, carried from the live 2025 hybrid entry (2025 KA4KH manual chapter10_8) and labelled carried for 2026. Same grade as the V6, <b>1.38 qt less</b> — grade alone never identifies the fill. Every 8,000 mi / 12 months normal per the 2025 schedule (carried); never oil additives. The hybrid oil FILTER number stays HELD (own entry). Grey rows.'
 }
 ], [12990,16943,16984,17027,18390,18486]);
-RPF_REGISTER("g|1233", [
+RPF_REGISTER("g|1232", [
 {
 partId: 'wheel-rim', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Wheels — 2025 Nissan Sentra (16/17/18 in, Offsets Printed)',
@@ -990,7 +990,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 wheel size, offset or part number, so none is printed. Wheel fitment splits by trim (Pro through AWD Pro S Plus) and by the mid-model-year change Volkswagen announces for 2026 — buy by trim, VIN and build date, and never borrow an ID. Buzz or earlier-year ID.4 wheel on name similarity. Grey rows are placeholders only.'
 }
 ], [13279,22559]);
-RPF_REGISTER("g|1535", [
+RPF_REGISTER("g|1534", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Honda CR-V Hybrid 2.0L (Set of 4 — NGK DILZKAR7G11Y, Honda 12290-6MA-J01 — Verified in the 2026 Hybrid Owner\'s Manual; Gap HELD)',
@@ -1032,7 +1032,7 @@ rows: [
 companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run) print <b>NGK DILZKAR7G11Y</b> — the same type as the gas car. The Honda number <b>12290-6MA-J01</b> is <b>carried</b> from this catalog\'s documented number for that NGK type — labelled carried for 2026, confirm by VIN. The job quantity is a <b>set of 4</b>. Replaced on Maintenance Minder sub item 4. Counterfeit caution applies to iridium plugs — buy traceable. Grey rows.'
 }
 ], [17072,17795,17963,17964]);
-RPF_REGISTER("g|1666", [
+RPF_REGISTER("g|1665", [
 {
 partId: 'front-axle-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Front Axle Fluid — 2026 Ford F-250 Super Duty 4WD (SAE 80W-90 XY-80W90-QL; 9.25 Axle 2.20 qt / 10.08 Axle 2.75 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -1064,7 +1064,7 @@ rows: [
 companion: 'Spec entry — <b>tables verified for 2026</b> in the genuine 2026 owner\'s manual\'s Front Axle sections: both axles take <b>Motorcraft SAE 80W-90 Premium Rear Axle Lubricant XY-80W90-QL, WSP-M2C197-A</b> — <b>9.25 axle 2.20 qt (2.08 L)</b> (limited-slip total includes 4.4 fl oz of Additive Friction Modifier XL-3, EST-M2C118-A), <b>10.08 axle 2.75 qt (2.6 L)</b>. Ford Media\'s 2026 sheet gives the F-450 its own front-suspension line (mono beam, WIDE front track), but neither source maps a front-axle size to the F-450 — identify the axle on the truck or by VIN first; the mapping stays HELD. 4WD only. Grey rows.'
 }
 ], [19689,19731,19899]);
-RPF_REGISTER("g|1851", [
+RPF_REGISTER("g|1850", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Wheel Bolts — 2026 Mercedes-Benz E-Class (Bolts, Not Lug Nuts — 2026 Torque HELD, See Companion)',
@@ -1096,7 +1096,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints the 2026 wheel-bolt torque or bolt number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer reports <b>160 Nm (118 ft-lbf)</b> from handbook-based torque tables — labelled carried; if your car\'s manual prints a different figure, the manual wins. The Macan uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Grey rows are placeholders only.'
 }
 ], [22981,23024,23102]);
-RPF_REGISTER("g|2014", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Outlet Pipe O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1149,8 +1149,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> turbo outlet / charge-pipe sealing applies ONLY on the 3.0L EcoDiesel form in this range (charge-air form follows the year); no O-ring number was verified in this build, so none is printed - a boost leak is proven by pressure / smoke test pinpointed to the joint before a pipe or the turbo is condemned. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25992,28445,28846,30215,30629]);
-RPF_REGISTER("g|2106", [
+], [25992,28445,28847,30216,30630]);
+RPF_REGISTER("g|2104", [
 {
 partId: 'front-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1340,5 +1340,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front differential fluid applies on 4WD forms in this range; no specification figure was verified in a primary Mopar source read in this build, so none is printed as settled - the owner manual for the actual truck is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Front Differential Fluid - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front differential fluid applies to the 4WD forms in this range (the front differential is part of the 4WD system; 2WD forms have no front differential); no fluid spec or number was verified in this build, so none is printed - the drive form fitted is the referee, and fluid is condemned on proven level, contamination or metal evidence, never topped up blind over a leak. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26534,26831,26985,27202,27411,27635,27848,28062,28253,28478,28716,28929,29254,29417,29646,30094,30315,30530,30718]);
+], [26534,26831,26985,27202,27411,27635,27848,28062,28253,28478,28716,28930,29255,29418,29647,30095,30316,30531,30719,30912]);

@@ -710,7 +710,7 @@ rows: [
 companion: 'The Cross Sport runs <b>DOT 4</b> brake fluid — the same Atlas-family specification verified in this catalog for the Atlas, on the shared brake system. VW\'s maintenance schedule rule is time-based, not mileage-based: for 2021+ cars the first change is <b>3 years after registration, then every 2 years</b> regardless of mileage. Use only fresh fluid from a sealed container — DOT 4 absorbs moisture in the bottle as well as in the car. No verified specific listing yet — grey rows.'
 }
 ], [5449,5830]);
-RPF_REGISTER("g|1037", [
+RPF_REGISTER("g|1036", [
 // Batch 706: Ford F-350 Super Duty 2024 depth — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -734,7 +734,7 @@ rows: [
 companion: '2024 Ford Super Duty manual pp.520-522, engine-stated tables in the shared Super Duty book: diesel <b>6.7L V8, 406 in3 (6,651 cm3), 15.2:1, firing 1-3-7-2-6-5-4-8</b>; <b>6.8L V8 415 ci, 10.8:1, coil on plug, plug gap 0.051 in</b>; <b>7.3L V8 445 in3 (7,293 cm3), 10.5:1, coil near plug with wire, gap 0.049-0.053 in</b>, both gas firing 1-5-4-8-6-3-7-2. Horsepower/torque and standard-vs-high-output diesel rating HELD — not printed here, never borrow marketing. Grey rows.'
 }
 ], [11697,11745]);
-RPF_REGISTER("g|1232", [
+RPF_REGISTER("g|1231", [
 {
 partId: 'timing-chain', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Timing Chain — 2025 Nissan Sentra MR20DD (Chain, No Belt)',
@@ -757,7 +757,7 @@ rows: [
 companion: 'Maintenance Minder p.653 lists oil, filters, drive-belt inspection (sub 2), plugs (sub 4), transmission fluid (sub 3), coolant (sub 5) and brake fluid (sub 7) — <b>there is no timing belt item anywhere in the Minder</b>, and no belt is named in the specs pp.762-763: this 2.0L runs a timing chain. Chain, guides, tensioner and sprocket numbers are not printed in the owner book and are HELD by VIN; a timing-belt kit listing for this car is a wrong part. <b>Fence:</b> 2025 US gas Civics are LX/Sport sedan and Sport hatchback, 2.0L CVT only; the Si is a separate sedan-only 1.5L turbo with a 6-speed manual, the Sport Hybrid / Sport Touring Hybrid are a separate hybrid powertrain (their own book, 31T50600), and the Type R is a separate 2.0L turbo hatchback — none of their parts, fluids or figures are sold here. Grey rows.'
 }
 ], [13252,13957]);
-RPF_REGISTER("g|1418", [
+RPF_REGISTER("g|1417", [
 {
 partId: 'water-pump', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Water Pump — 2025 Lexus GX 550 — HELD (No Lexus Pump Number Verified)',
@@ -779,7 +779,7 @@ rows: [
 companion: 'Held entry: no water-pump part number was verified in a 2026 primary source this run, so none is printed, and no Expedition or F-150 pump is borrowed across — the Expedition twin trap applies to hardware exactly as it does to figures. Match by VIN. Grey rows are placeholders only.'
 }
 ], [15084,21523]);
-RPF_REGISTER("g|1470", [
+RPF_REGISTER("g|1469", [
 {
 partId: 'spare-tire', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Spare Tire / Emergency Wheel — 2025 BMW X7 (T 155/80 R 19 114 M, 60 psi, Max 50 mph)',
@@ -831,7 +831,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23)</b> tire-pressure tables (pp.333-334) close with the same emergency-wheel line in both tables read — <b>T 155/80 R 19 114 M at 4.2 bar / 60 psi, speed up to a max. of 50 mph / 80 km/h</b> — in the <b>sDrive40i / xDrive40i</b> table and in the <b>M60i xDrive</b> table. <b>Agreement, disclosed:</b> the live 2024 X7 layer headlines the identical emergency wheel from the X7\'s own 2024 book — an agreement, not a carry; the figure here was read from the X5 book itself. <b>Scope discipline:</b> the xDrive50e tire table was not separately read this run, so no 50e-specific spare claim is made. The emergency wheel is an <b>optional fitment</b> — the standard cars run run-flat tires and not every 2024 X5 carries a spare; check the underfloor compartment of the actual car before ordering, fit no more than one emergency wheel, and check its pressure regularly. This upgrades the live 2026 layer\'s held spare record for the 2024 car only. Grey rows are placeholders only.'
 }
 ], [15489,15710,16588,25075,25106]);
-RPF_REGISTER("g|1610", [
+RPF_REGISTER("g|1609", [
 {
 partId: 'engine-oil', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Ram 2500 6.7L Cummins (10W-30 MS-10902 CK-4 Above 0°F, 5W-40 Synthetic Below, 12 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -853,7 +853,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s own diesel fluids table</b> (p.350): above 0°F, <b>10W-30 meeting MS-10902 and API CK-4</b> (Cummins CES 20081 products may also be used); below 0°F, <b>5W-40 synthetic</b> to the same standards. Capacities (p.354): <b>12 qt (11.4 L) with filter</b>. The diesel Maintenance Plan (p.291) sets oil changes at <b>15,000 miles / 12 months / 500 hours</b> or sooner if the indicator prompts — and with biodiesel over 5% the interval must never exceed 15,000 miles / 500 hours / 6 months (p.348). Grey rows.'
 }
 ], [19516,19558]);
-RPF_REGISTER("g|1684", [
+RPF_REGISTER("g|1683", [
 {
 partId: 'fuel-filler-cap', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
 title: 'Fuel Filler Cap — 2026 Toyota Sequoia (Conventional Removable Cap on a Pressurized Tank — Verified for 2026 in the 2026 Owner\'s Manual; Number HELD)',
@@ -885,7 +885,7 @@ rows: [
 companion: 'Filler fact <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM60U55U, read first-hand this run) (Refueling, printed pp.219-220): <b>hold the grips on the fuel tank cap and turn it slowly to remove it</b> — a whooshing sound on loosening is normal on this pressurized tank — and the book warns to <b>use only a genuine Lexus fuel tank cap designed for this vehicle</b> when replacing it. A conventional removable cap, not a capless filler. Cap and tether numbers HELD by VIN. Grey rows.'
 }
 ], [19876,20007,20019]);
-RPF_REGISTER("g|1931", [
+RPF_REGISTER("g|1929", [
 {
 partId: 'engine-mount', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Engine Mounts — 2025 Chevrolet Silverado 3500HD (HELD — Numbers Not Verified for 2025; Mounts Split by Engine)',
@@ -907,7 +907,7 @@ rows: [
 companion: '<b>Held honestly:</b> no engine mount part number, durometer or torque naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Mounts carry very different loads by engine — the <b>gas 6.6L and the Duramax 6.6L mounts are not assumed interchangeable</b> — hold by VIN, engine and position. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 manuals contain no mount specification — carried as corroboration only, never as a 2025 source. Grey rows are placeholders only.'
 }
 ], [25756,25775]);
-RPF_REGISTER("g|1948", [
+RPF_REGISTER("g|1946", [
 {
 partId: 'oil-pan-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Pan Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1138,8 +1138,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> oil pan sealing IS fitted on every engine in this range (gasket vs sealant form follows the engine and pan material); no number was verified in this build, so none is printed - a pan leak is proven by cleaning and dye / trace evidence first, because rear-main and cover leaks run down and impersonate a pan leak. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28821,29023,29217,29402,29552,29756,29969,30189,30422,30602,30802]);
-RPF_REGISTER("g|2067", [
+], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28822,29024,29218,29403,29553,29757,29970,30190,30423,30603,30803]);
+RPF_REGISTER("g|2065", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1340,4 +1340,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> front strut assemblies ARE fitted on every form in this range (coil-over strut form; complete-assembly vs bare-strut routes differ); no assembly number was verified in this build, so none is printed - an assembly is condemned on proven damper, mount or spring evidence, and the complete-assembly route is priced against the bare strut plus mount before ordering. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26128,26389,26510,26772,27016,27233,27442,27649,27862,28090,28292,28492,28684,28886,29082,29296,30255,30476,30660,30860]);
+], [26128,26389,26510,26772,27016,27233,27442,27649,27862,28090,28292,28492,28684,28887,29083,29297,30256,30477,30661,30861]);

@@ -469,7 +469,7 @@ rows: [
 companion: '2025 manual pp.330-332: <b>electric vehicle cooling system pressure caps are tamper-resistant and must be fully installed on coolant surge tanks at all times; coolant should only be serviced by a qualified technician</b>. Caps not secured = coolant loss/electrical damage. HV tank+cap and rear HVAC tank under covers (p.330). Not an ICE radiator-cap routine; pressure rating/count/numbers HELD. Grey rows.'
 }
 ], [10892,11029,11059]);
-RPF_REGISTER("g|1245", [
+RPF_REGISTER("g|1244", [
 {
 partId: 'belt-tensioner', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Drive Belt Tensioner — 2025 Ford Explorer (Routings By Engine, p.366)',
@@ -491,7 +491,7 @@ rows: [
 companion: 'Companion to the drive belt entry: 2025 Mazda3 Owner Manual (8MS8-EA-24E) p.9-6 inspects the drive belts, and the book prints no tensioner number, travel check or replacement interval — HELD by VIN. Replace on measured wear or noise diagnosis, not on a guessed schedule. Grey rows.'
 }
 ], [13350,14590]);
-RPF_REGISTER("g|1397", [
+RPF_REGISTER("g|1396", [
 {
 partId: 'tire', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'Tires — 2025 Mercedes-Benz GLC (Sizes And Pressures On The Vehicle Labels Only) — HELD',
@@ -533,7 +533,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints 2026 tire sizes or pressures, so neither is printed — the same hold as the 2025 layer, which recorded pressures as label-only (Tire and Loading Information placard on the B-pillar and the tire pressure table inside the fuel filler flap; carried X254 context). Equipment context read this run (Mercedes-Benz USA\'s own GLC SUV page (mbusa.com, read first-hand this run)): GLC 300 models come standard with 19-inch AMG wheels, with options up to 20 inches — wheel diameter alone does not pin a tire size. Read the size and pressures on the actual car\'s labels. Carried equipment trap: MOExtended run-flat cars carry no TIREFIT kit from the factory. Grey rows are placeholders only.'
 }
 ], [14701,15863,22980,23068]);
-RPF_REGISTER("g|1452", [
+RPF_REGISTER("g|1451", [
 {
 partId: 'drive-belt', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Drive Belt — 2025 Porsche Macan (Ribbed Accessory Belt, All Gas Engines — Belt Number HELD, Order by VIN)',
@@ -585,7 +585,7 @@ rows: [
 companion: 'Spec entry — <b>held honestly:</b> the 2025 Owner\'s Manual read this run prints no drive-belt number, routing or length for any engine in this batch, and no maker primary source read this run names a belt for the 2025 G70 — the B58, PHEV and S68 cars do not automatically share one belt, so no number is published rather than borrowed from another BMW model. Order by VIN and engine, lay any candidate against the old belt for rib count and length, and inspect the automatic tensioner and idlers with the belt off. Grey rows are placeholders only.'
 }
 ], [15457,15501,15533,15722,16600]);
-RPF_REGISTER("g|1508", [
+RPF_REGISTER("g|1507", [
 {
 partId: 'ac-refrigerant', make: 'Jaguar', model: 'F-Pace', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Jaguar F-Pace (Type and Charge on the Under-Hood Label — Read the Car)',
@@ -637,7 +637,7 @@ rows: [
 companion: '<b>HELD honestly:</b> this catalog held the refrigerant type and charge at the 2025 scope — <b>NEEDS CONFIRMATION from the underhood label</b> — and no 2026 BMW source read this run prints either, so neither is asserted here and no refrigerant type is headlined on inference from other BMW cars. Charge by weight from the label on the actual car, never by pressure alone. Pressurised system — certified technicians only. Grey rows are placeholders only.'
 }
 ], [16035,16153,22649,22824,22911]);
-RPF_REGISTER("g|1538", [
+RPF_REGISTER("g|1537", [
 {
 partId: 'front-brake-pads', make: 'Hyundai', model: 'Santa Fe', y0: 2026, y1: 2026,
 title: 'Front Brake Pads — 2026 Hyundai Santa Fe — HELD',
@@ -679,7 +679,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru catalog line pinning a front pad number to this generation was verified for the 2025 car in this catalog, and none was verified for 2026, so none is printed — a pad number circulating in secondary roundups for this generation traces to other Subaru applications and is fenced out. Verified context for 2026 (Subaru USA): 4-wheel ventilated disc brakes, <b>12.4 in front / 11.8 in rear rotors</b> on the standard car and <b>12.6 in front</b> on the heavier-duty trims — pad shapes follow the caliper fitted, so compare pad shape, wear-sensor arrangement and hardware against the pads coming off YOUR car and confirm by VIN. The system runs DOT 3 / DOT 4 fluid — see the brake-fluid entry. Grey rows are placeholders only.'
 }
 ], [17130,17171,17256,17406]);
-RPF_REGISTER("g|1570", [
+RPF_REGISTER("g|1569", [
 {
 partId: 'rear-brake-rotors', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Honda Accord (Pair, EPB — Numbers HELD)',
@@ -721,7 +721,7 @@ rows: [
 companion: '<b>Held honestly:</b> same basis as the front entry, with the electric parking brake at the rear — sizes, minimum thickness and numbers held by VIN. Rotors are a <b>pair</b>. Grey rows are placeholders only.'
 }
 ], [17807,17977,18021,18107]);
-RPF_REGISTER("g|1744", [
+RPF_REGISTER("g|1743", [
 {
 partId: 'iccu', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'ICCU — Integrated Charging Control Unit — 2026 Kia EV9 — HELD (No Number Verified for 2026)',
@@ -743,7 +743,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints an ICCU part number for the 2026 Ioniq 5. Charging context verified this run is the port/charge-time side only (native NACS, CCS adapter times — Hyundai USA and the catalog\'s 2026 battery-charger entry). The ICCU is a high-voltage charging unit: diagnose charging faults with Hyundai service data, never swap in an EV6/Ioniq 6/GV60 unit on E-GMP similarity, and never guess a number from recall-era coverage of earlier cars. Grey rows are placeholders only.'
 }
 ], [21040,22075]);
-RPF_REGISTER("g|1751", [
+RPF_REGISTER("g|1750", [
 {
 partId: 'ignition-coils', make: 'Acura', model: 'ADX', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Acura ADX — HELD (No Number Verified in Any Year)',
@@ -953,9 +953,19 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a ignition coils applies on the forms in this range so equipped; no number was verified in this build, so none is printed - the form on the actual truck is proven before a part is ordered. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Ignition Coils - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ignition coils ARE fitted on every gasoline engine in this range (coil-on-plug, one coil per cylinder; the diesel has no ignition coils - it uses glow plugs); no coil number was verified in this build, so none is printed - a coil is condemned on proven misfire evidence moved with the coil in a swap test after plug, power, ground and injector causes are ruled out, never on a misfire code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [21359,26151,26320,26626,26795,27064,27340,27557,27771,27950,28113,28314,28568,28707,28908,29313,29632,29857,30058,30279,30683]);
-RPF_REGISTER("g|1882", [
+], [21359,26151,26320,26626,26795,27064,27340,27557,27771,27950,28113,28314,28568,28707,28909,29314,29633,29858,30059,30280,30684,30900]);
+RPF_REGISTER("g|1881", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Hyundai Venue 1.6L — HELD (No Plug Type Verified For 2026; Job Quantity Is A Set Of 4)',
@@ -977,7 +987,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 Niro plug type, so none is headlined. This catalog\'s Niro research HELD the plugs for BOTH generations on the same evidence gap, and nothing read this run settles it: no Kia dealer-catalog or NGK-catalog application naming the Niro has been retrieved. <b>Lead, aggregator-tier only (disclosed, NOT headlined):</b> DENSO cross data lists the 18846-11070 plug family (= NGK SILZKR7B11 family) among Niro/Ioniq fitments, but 18846-11070 is a generic Hyundai/Kia number shared across many engines, and the twin Ioniq Hybrid\'s plugs were held on exactly this evidence. The job quantity is a <b>set of 4</b> — a single plug is never the job. CARRIED CONTEXT (labelled): the SG2 replacement interval recorded in the live research is 96,000 mi (the DE car\'s is 105,000 mi) — intervals carried, the plug number still owed a Kia dealer VIN-catalog or NGK Part Finder read. Buy the genuine plug when the number is confirmed for your VIN — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [23485,23505]);
-RPF_REGISTER("g|1994", [
+RPF_REGISTER("g|1992", [
 {
 partId: 'timing-chain', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Chain — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1228,8 +1238,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> timing chains ARE fitted on every engine in this range (chain count and layout follow the engine); no chain number was verified in this build - a chain is condemned on proven stretch / correlation-code and guide-wear evidence, and a chain job on these engines is planned with its guides, tensioners and seals as one job, never a chain alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609,28810,29011,29205,29394,29540,29747,29957,30177,30410,30590,30790]);
-RPF_REGISTER("g|2144", [
+], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609,28810,29012,29206,29395,29541,29748,29958,30178,30411,30591,30791]);
+RPF_REGISTER("g|2142", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1320,8 +1330,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> engine coolant IS used on every form in this range (the gasoline/hybrid forms cool the engine; the PowerBoost and Lightning forms run additional electric-drive / battery cooling loops on the same Ford coolant family); no coolant product number, chemistry or capacity figure was verified in this build, so none is printed - never mix coolant chemistries, and the specification for the actual truck is the referee. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26848,27002,27219,27428,28346,29687,29902,30113,30334]);
-RPF_REGISTER("g|2149", [
+], [26848,27002,27219,27428,28346,29688,29903,30114,30335]);
+RPF_REGISTER("g|2147", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -1362,4 +1372,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> water-cooled charge-air cooling applies only to forms so equipped in this range; no pump number was verified in this build, so none is printed - the cooling package on the actual truck is the referee, and a pump is condemned on proven flow evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28450,28851,30453,30833]);
+], [28450,28852,30454,30834]);

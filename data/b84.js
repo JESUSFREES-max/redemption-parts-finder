@@ -762,259 +762,7 @@ rows: [
 companion: 'Capacities p.299: <b>for air conditioning refrigerant charge type and amount, see the refrigerant label under the hood</b>; dealer for more information. Cooling p.240 adds why it matters: the A/C compressor also cools HV battery coolant when pack temperature rises. Book names no refrigerant, grams or oil, so none assumed. Read your car label before recovery/charging. Grey rows.'
 }
 ], [11027,11148,11197]);
-RPF_REGISTER("g|981", [
-{
-partId: 'windshield', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
-title: 'Windshield — 2024–2025 Tesla Cybertruck (Camera Area; Lightbar Bonds to Glass)',
-oemBrand: 'Tesla spec', oemPart: 'Windshield — number HELD',
-rows: [
-{ brand: 'Tesla spec', part: 'Windshield (by VIN)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Tesla spec', part: 'Windshield (by VIN)', price: '—', where: 'eBay', nolisting: true },
-],
-companion: 'Tesla inspection: no damage allowed in driver view, airbag impact, forward camera area, or within <b>50 mm of edge</b>; max 3 chips/cracks in that inspection standard. Inside glass in camera enclosure needs periodic cleaning. Off-road lightbar bonds to upper windshield with promoter/tape/brackets — glass replacement can involve lightbar rework. Glass/camera calibration numbers HELD. Grey rows.'
-},
-{
-partId: 'windshield', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Windshield — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Windshield — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Windshield — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Windshield — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no windshield glass number was verified in a primary Ford source read in this build, so none is printed. Glass must be ordered by VIN and cab configuration through a glass supplier. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Windshield — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Windshield — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Windshield — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Windshield — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a laminated windshield IS fitted. Glass on this car splits by equipment (e.g. solar/heat features and any sensor or antenna provisions follow trim), and the sources read in this build print no glass part number — so none is printed. Confirm by VIN with the glass supplier before ordering; the part number is normally etched in the glass corner. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Windshield - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a laminated windshield IS fitted, but there is no one windshield number for a 2016 CR-V - the glass splits by TRIM and equipment: the Touring carries the Honda Sensing suite (Collision Mitigation Braking System, Forward Collision Warning and Lane Departure Warning are Touring-only in Honda Newsroom 2016 CR-V Specifications & Features), whose forward camera looks through the windshield, so Sensing glass differs from the glass on LX/SE/EX/EX-L cars. Windshield numbers circulating in glass-shop and secondary guides for this split were not read on a Honda dealer catalog page tying them to the US 2016 CR-V in this build, so no number is printed. Confirm trim/Sensing equipment by VIN before ordering, and plan on camera calibration after glass replacement on a Sensing car. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Windshield - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the windshield IS a fitted, bonded glass part on this car, in more than one equipment form (rain sensor / lane-keeping and heated-wiper-park variants exist on this generation), so the glass form matters; no glass part number is printed - windshield glass is ordered by VIN and the car\'s equipment by a glass installer, never from a generic listing. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Windshield - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted; whether the car carries EyeSight driver-assist (which requires the correct glass and camera calibration after replacement) was not verified in this build - glass is sourced by VIN and EyeSight fitment, and calibration follows any replacement on an EyeSight car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Windshield - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted; whether the car carries EyeSight driver-assist (which requires the correct glass and camera calibration after replacement) was not verified in this build - glass is sourced by VIN and EyeSight fitment, and calibration follows any replacement on an EyeSight car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Windshield - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted; its number/form (sensor/camera and tint variants by trim) was not verified in this build - glass is matched by VIN and by the features fitted at the glass before ordering; professional fitting is the norm for bonded glass. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Windshield - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted; its number/form (sensor/camera and tint variants by trim) was not verified in this build - glass is matched by VIN and by the features fitted at the glass before ordering; professional fitting is the norm for bonded glass. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Windshield - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted; its number and feature set (any camera/sensor mounting for driver-assistance fitted to this car) were not verified in this build - glass is ordered by VIN and feature set, and any camera fitted is recalibrated after glass replacement. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1516-1519). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Windshield - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted; its number and any sensor/camera bracket form were not verified in this build - glass is ordered against the exact options on this car, and any camera system is recalibrated after replacement. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Windshield - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted; its number was not verified in this build - glass is replaced only on proven damage; the glass form and any mirror mount are matched to the glass removed before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Windshield - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted; its number was not verified in this build - glass is replaced only on proven damage; the glass form and any mirror mount are matched to the glass removed before ordering. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Windshield - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield part form was not verified in this build - the glass form, including any camera, sensor and heating options carried in the glass, is matched to the glass being replaced by the glass installer before ordering, and camera calibration follows a glass replacement. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Windshield - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield form for this van (with its sensor/trim variants) was not verified in this build - the exact form is confirmed against the glass removed and the van options before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Windshield - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted; was not verified was not verified in this build - glass is replaced on proven damage; the exact glass variant (sensors, camera and heating options fitted to the specific car) is confirmed by VIN before ordering. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Windshield — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted; its number was not verified in this build - glass is replaced on proven cracking or damage, and the glass fitted to the specific car (sensors/camera options) is matched by VIN before ordering. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Windshield - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the windshield is a bonded glass panel (camera/sensor variants by trim differ); its number was not verified in this build - glass is ordered by VIN with the sensor/camera configuration from the actual car, and ADAS calibration follows replacement where fitted. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Windshield - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted (versions with rain/light sensor and lane-assist camera areas differ); its number was not verified in this build - glass is matched by the sensor/camera equipment on the actual car and fitted by a glass specialist, with camera calibration after replacement where equipped. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Windshield - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted (glass forms differ by the camera/options fitted at the glass - the sensor/camera bracket arrangement differs by trim); its number was not verified in this build - glass is matched to the actual car by VIN and options, and camera calibration follows a glass change where the car carries one. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Windshield - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted (the glass form differs on cars with the camera-based driver-assist system - the camera bracket and frit differ, so the VIN and the camera fitment are the referee); no glass number was verified in this build - after any windshield renewal the driver-assist camera is aimed/calibrated per Honda procedure before the car is returned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Windshield - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted (its form differs by the camera / sensor equipment mounted on it - the equipment on the actual car is the referee, and a camera-equipped windshield needs its calibration after renewal); no glass number was verified in this build - glass is condemned on proven crack, chip-in-sightline or delamination evidence, and any camera calibration is part of the job, never skipped. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Windshield - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted on every form in this range (glass specification follows the options on the actual truck - camera / sensor brackets, acoustic and heated forms differ and are not interchangeable); no glass number was verified in this build, so none is printed - glass is matched by the VIN and the equipment on the actual truck, and camera calibration follows any glass replacement. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Windshield - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted on every form in this range (glass form follows trim options such as camera / sensor brackets and is not interchangeable across those forms); no glass number was verified in this build, so none is printed - the options on the actual truck are the referee, and glass is condemned on proven crack / delamination evidence in the driver view or a failed inspection. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'windshield', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Windshield - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Windshield - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a windshield IS fitted on every form in this range (form follows cab and the sensor / camera equipment fitted - rain sensor and driver-assist camera forms differ); no number was verified in this build, so none is printed - the glass fitted to the actual truck is the referee, and camera calibration follows a glass replacement. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [11091,26029,26232,26466,26691,26883,27100,27322,27532,27768,27967,28173,28376,28592,28790,28992,29174,29366,29527,29725,29933,30148,30369,30568,30765]);
-RPF_REGISTER("g|1030", [
+RPF_REGISTER("g|1029", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Full-Size Spare — 2025 Silverado 3500HD (If Equipped; No TPMS Sensor)',
@@ -1046,7 +794,7 @@ rows: [
 companion: '<b>Held on size:</b> no spare size or pressure was read as a verified 2026 record for this truck this run, so none is headlined. The spare and its hoist live under the rear of the truck; a dually\'s spare position and wheel finish differ from a single-rear-wheel truck\'s — confirm what YOUR truck carries, and its pressure, against the door-jamb placard before a trip. Grey rows are placeholders only.'
 }
 ], [11670,11742,19844]);
-RPF_REGISTER("g|1483", [
+RPF_REGISTER("g|1482", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q7', engine: '2.0L Turbo', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Audi Q7 45 TFSI (Set of 4 — Plug Number HELD, Order by VIN)',
@@ -1078,7 +826,7 @@ rows: [
 companion: 'Spec entry — <b>held honestly:</b> the 45 TFSI is a different tune of the same engine, and a plug verified for an early car or for the 40 tune is not asserted for this tune in 2025. This catalog held the 2022-2024 US Q3 plugs for lack of a Q3-by-name primary source, nothing read this run supplies one for 2025, and the 2025 Owner\'s Manual prints no plug number — so <b>no plug number is headlined</b>. Set of 4. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [15625,15772,15773]);
-RPF_REGISTER("g|1586", [
+RPF_REGISTER("g|1585", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Chevrolet Colorado (NONE — Electric Power-Assisted Rack-and-Pinion Steering, Verified for 2026)',
@@ -1110,7 +858,7 @@ rows: [
 companion: 'There is <b>no power steering fluid to buy or top up</b> on this truck, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the steering type as <b>electric power-assisted rack-and-pinion</b>. There is no steering reservoir under the hood; heavy steering or a steering warning is an electrical/EPS diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19021,19106,21251]);
-RPF_REGISTER("g|1694", [
+RPF_REGISTER("g|1693", [
 {
 partId: 'radiator', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Radiator — 2026 GMC Sierra 3500HD (DEX-COOL System Verified in the 2026 Owner\'s Manual; Radiator Number HELD)',
@@ -1132,7 +880,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
 ], [20195,20230]);
-RPF_REGISTER("g|1950", [
+RPF_REGISTER("g|1948", [
 {
 partId: 'coolant-reservoir', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Reservoir — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1373,8 +1121,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a coolant surge tank / reservoir IS fitted on every form in this range; no tank number was verified in this build, so none is printed - a tank is condemned on proven cracking or leak evidence at its seams and hose necks first. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25868,26066,26313,26497,26738,26967,27184,27401,27618,27832,28044,28236,28461,28664,28861,29064,29275,29595,29805,30013,30233,30463,30646,30843]);
-RPF_REGISTER("g|2093", [
+], [25868,26066,26313,26497,26738,26967,27184,27401,27618,27832,28044,28236,28461,28664,28862,29065,29276,29596,29806,30014,30234,30464,30647,30844]);
+RPF_REGISTER("g|2091", [
 {
 partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Crankshaft Front Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1585,4 +1333,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted on every engine in this range; no seal number was verified in this build - a front seal is condemned on proven leak evidence after the balancer and PCV / ventilation causes are ruled out, because excess crankcase pressure pushes oil past a new seal the same way. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26355,26607,26721,26938,27155,27372,27589,27803,28015,28270,28433,28636,28834,29038,29232,29567,29984,30203,30436,30617,30817]);
+], [26355,26607,26721,26938,27155,27372,27589,27803,28015,28270,28433,28636,28835,29039,29233,29568,29985,30204,30437,30618,30818]);

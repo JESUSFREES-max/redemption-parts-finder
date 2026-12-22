@@ -683,7 +683,7 @@ rows: [
 companion: 'Spec entry — fluid and capacity <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications (read first-hand this run): <b>Honda HEVF-Type 1, change capacity 2.6 US qt (2.5 L)</b>, serviced on Maintenance Minder sub item 3 as dealer service. <b>Held honestly:</b> the HEVF-Type 1 BOTTLE number is still not primary-verified — the same hold as this catalog\'s live 2023–2025 entry — so none is printed; buy by the fluid NAME. <b>Traps:</b> this is NOT the 2018–2022 Hybrid\'s ATF DW-1 and NOT the gas car\'s HCF-2; Honda Newsroom confirms the two-motor system uses no traditional transmission or CVT at all. Grey rows.'
 }
 ], [8260,17780]);
-RPF_REGISTER("g|1059", [
+RPF_REGISTER("g|1058", [
 // Batch 713: Toyota Tundra 2025 gas — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Toyota', model: 'Tundra', y0: 2025, y1: 2025,
@@ -707,7 +707,7 @@ rows: [
 companion: 'Lexus GX 550 Owner Manual, Specifications, viewer p.563 (printed p.560), read first-hand: <b>model 3.5 L V6 (V35A-FTS)</b> — the book name for the engine Lexus markets as 3.4L — <b>6-cylinder V type, 4-cycle, gasoline, with turbocharger; bore and stroke 3.37 x 3.94 in. (85.5 x 100.0 mm); displacement 210.2 cu.in. (3445 cm3); valve clearance automatic adjustment; drive belt tension automatic adjustment</b>. Horsepower and torque are not printed in this table — HELD, not borrowed from press material. Grey rows.'
 }
 ], [11862,15062]);
-RPF_REGISTER("g|1241", [
+RPF_REGISTER("g|1240", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Ford Explorer (Pair, EPB)',
@@ -879,7 +879,7 @@ rows: [
 companion: '<b>Held honestly:</b> No rear rotor dimension or number was verified for the 2026 Trax in a primary source this run. The rear calipers work with the electric parking brake — use the service procedure, never force a piston. Measure and confirm by VIN. Axle pairs. Grey rows are placeholders only.'
 }
 ], [13331,13466,13502,13627,13675,13710,13809,13878,13913,13947,13980,14049,14661,14933,18175,18723,20595]);
-RPF_REGISTER("g|1257", [
+RPF_REGISTER("g|1256", [
 {
 partId: 'key-fob', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Smart Key Fob — 2025 Kia Telluride (Digital Key Separate)',
@@ -931,7 +931,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 SmartKey or transmitter number, so none is printed — the same hold as the 2025 layer. Book-verified key fact for 2026: the battery is a CR 2032 3 V cell (live 2026 key-fob-battery entry, read in the 2026 book this run). A replacement key is a programming/provisioning job, not just a part sale — confirm by VIN and budget the procedure. Grey rows are placeholders only.'
 }
 ], [13449,14464,14699,15012,23065]);
-RPF_REGISTER("g|1852", [
+RPF_REGISTER("g|1851", [
 {
 partId: 'headlight-assembly', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Headlamp Assembly — 2026 Mercedes-Benz E-Class (LED Unit, Each Side By VIN — Number HELD)',
@@ -953,7 +953,7 @@ rows: [
 companion: 'HELD on the number: no primary source read this run prints a 2026 headlamp assembly number, so none is printed. Verified equipment for 2026 in the Owner\'s Manual (OMF6051U, pp.692-693, read first-hand this run): headlights are LED dealer-replacement units — the assembly splits by side and equipment, so confirm by VIN before ordering. This scope is new in the 2026 layer (the live earlier-year layer carried the lighting entry under headlight-bulb only). Grey rows are placeholders only.'
 }
 ], [22994,23157]);
-RPF_REGISTER("g|1910", [
+RPF_REGISTER("g|1909", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2021, y1: 2021,
 title: 'Oil Filter — 2021 Mercedes-Benz S-Class (Number HELD For 2021, Order By VIN — See Companion)',
@@ -975,7 +975,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read this run prints a 2021 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2026 G80 layer carries for this partId (its 2025 layer records \'Filter number HELD\' too). <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24554,24574]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2008", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Oil Feed O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1056,8 +1056,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> turbo oil feed line sealing applies to the turbocharged engines in this range (2.7L Turbo and 3.0L Duramax); no O-ring size or number was verified in this build, so none is printed - every disturbed feed line gets new seals, and a feed-line leak is proven by trace evidence before seals are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25988,28441,28842,29783,30211,30444,30625,30825]);
-RPF_REGISTER("g|2094", [
+], [25988,28441,28843,29784,30212,30445,30626,30826]);
+RPF_REGISTER("g|2092", [
 {
 partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Inner Tie Rod - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1248,4 +1248,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> inner tie rods ARE fitted on every form in this range (they thread to the electric steering rack); no tie rod number was verified in this build, so none is printed - an inner rod is condemned on proven play evidence with the boot removed, and a torn boot found at the same time is renewed with it. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26391,26586,26776,27020,27237,27446,27653,27866,28094,28296,28496,28688,29086,29449,30039,30259,30480,30664,30864]);
+], [26391,26586,26776,27020,27237,27446,27653,27866,28094,28296,28496,28688,29087,29450,30040,30260,30481,30665,30865]);
