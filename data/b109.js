@@ -1066,9 +1066,19 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a belt tensioner IS fitted on every engine in this range; no number was verified in this build, so none is printed - condemned on proven bearing / spring evidence, checked whenever the belt is replaced. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'belt-tensioner', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Belt Tensioner - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a drive-belt tensioner IS fitted on both engines in this range; no tensioner number was verified in this build, so none is printed - a tensioner is condemned on proven weak spring, pulley bearing or alignment evidence, and the belt is renewed with it when worn. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25855,26215,26454,26674,26864,27081,27303,27513,27734,27944,28154,28574,28753,28968,29356,29709,29915,30130,30351,30748]);
-RPF_REGISTER("g|2066", [
+], [25855,26215,26454,26674,26864,27081,27303,27513,27734,27944,28154,28574,28753,28968,29356,29709,29915,30130,30351,30748,30980]);
+RPF_REGISTER("g|2058", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Front Suspension Strut — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

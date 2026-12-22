@@ -836,259 +836,7 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read this run prints a 2023 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2022, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24634,24654]);
-RPF_REGISTER("g|1960", [
-{
-partId: 'brake-booster', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Brake Booster — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Brake Booster — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Brake Booster — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Brake Booster — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no booster number was verified in a primary Ford source read this run, and the booster type is flagged rather than settled: Ford\'s 2000 Owner Guide calls the diesel brake-fluid reservoir the Hydromax reservoir, while secondary service literature describes the Super Duty Pickup booster as a Hydro-Boost unit powered by the power steering pump — a different system from the vacuum boosters (with a belt-driven vacuum pump on diesels) used on other 2000 truck models. Do not substitute a vacuum-booster part for this diesel. Confirm booster type and number by VIN in the Ford catalog. Grey rows are placeholders only.'
-},
-{
-partId: 'brake-booster', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Brake Booster — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Brake Booster — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Brake Booster — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Brake Booster — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the MD service manual specifications prove the unit and pin its type — brake booster: 10 in single type, boosting ratio 8.0 : 1 (Hyundai Elantra MD service manual, Brake System Specifications, read in this build) — but the manual prints no part number, and no candidate number was verified in a primary source. Specs are printed as specs only; the part number stays held. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Brake Booster - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum power brake booster IS fitted - Honda Newsroom lists power-assisted brakes on every 2016 trim, and Honda service information for this car carries a Brake Booster Test (deplete the vacuum, hold the pedal, replace the booster if the test fails). A Honda dealer catalog page via AutoNation Parts for a Power Brake Booster described only as \'Exc, Japan Built\' was read in this build, but that page does not tie its number to the CR-V or to 2016 - US 2016 CR-Vs were not all Japan-built and booster fitment splits by build origin - so that number is NOT printed here. Confirm build origin and VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Brake Booster - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> power brake assist IS fitted, but it is the hybrid electronically controlled assist, not a plain engine-vacuum booster of the non-hybrid type: the Lexus Pressroom 2011 RX 450h release says brake feel on the RX 450h is enhanced by optimizing booster output characteristics alongside ECB2, the Lexus Canada release describes an electronically controlled hydraulic braking system with integrated regenerative braking, and the Owners Manual warns specifically about the power brake assist function not operating. Assist hardware on this car is therefore catalogued as part of the ECB brake system and splits by component, so no single conventional booster number is asserted here. The official parts.lexus.com Brake Booster & Vacuum Tube category page surfaced in this build returned no number tied to the US 2011 RX 450h, and no Lexus dealer catalog page tying a booster or assist-unit number to this car was read, so no number is printed. Confirm which assist component has failed and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Brake Booster - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted; its number was not verified in this build - a hard pedal is checked for vacuum supply and the check valve before the booster itself is condemned. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Brake Booster - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted; its number was not verified in this build - a booster fault is proven by the pedal/hiss/vacuum-hold tests and by ruling out the check valve and vacuum supply first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Brake Booster - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted; its number was not verified in this build - a booster fault is proven by pedal/hiss/vacuum-hold tests and by ruling out the check valve and vacuum supply first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Brake Booster - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - condemned only after vacuum/hold testing proves it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Brake Booster - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted; its number was not verified in this build - a booster fault is proven by vacuum hold and pedal-feel testing before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Brake Booster - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - a booster fault is proven by pedal and vacuum testing first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Brake Booster - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - a booster fault is proven by vacuum and pedal testing before it is condemned. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Brake Booster - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - a booster fault is proven by vacuum and pedal testing, ruling out the vacuum hose and check valve, before the booster is condemned. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Brake Booster - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - a booster fault is proven by pedal-feel, vacuum/assist and hold testing before the booster is condemned. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Brake Booster - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - a booster fault is proven by vacuum and pedal testing before the booster is condemned. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Brake Booster - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a brake booster IS fitted; its number was not verified in this build - a booster fault is proven by pedal, vacuum and hold testing before a booster is condemned. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Brake Booster — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the brake booster / brake actuator arrangement for this hybrid was not verified in this build - the electronically controlled brake system arrangement fitted to the specific car is confirmed by VIN before ordering, so this part type is held rather than guessed. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Brake Booster - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the brake booster arrangement on this hybrid (vacuum vs electro-hydraulic) was not verified in this build, so no form or number is printed - confirm the arrangement on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Brake Booster - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted; its number was not verified in this build - a booster is condemned on proven vacuum-hold and pedal-assist testing before it is ordered. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Brake Booster - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a brake booster IS fitted (vacuum form on gas models, an electronically controlled booster/actuator arrangement on Hybrid models); its number was not verified in this build - a booster is condemned on proven assist testing, and the form on the actual car is the referee. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Brake Booster - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum brake booster IS fitted (the turbo cars draw vacuum assistance differently from the naturally aspirated cars, but the booster form on the actual car is the referee); its number was not verified in this build - a booster is condemned on proven vacuum-hold and pedal-assist testing after its check valve and hose are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Brake Booster - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a brake booster arrangement IS fitted (vacuum / electric assist form differs by powertrain - the powertrain on the actual car is the referee); no number was verified in this build - a booster is condemned on proven assist testing after its vacuum / power supply is proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Brake Booster - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake boost on this truck differs by form - vacuum boost (with an engine-driven or electric vacuum source on the forms so equipped) and electric boost both exist in this range, so the booster fitted to the actual truck is the referee; no booster number was verified in this build - a booster is condemned on proven assist testing, and its vacuum supply / power and ground are proven before the booster itself. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Brake Booster - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake boost IS fitted on every form in this range (vacuum and electronic forms differ by engine / package); no booster number was verified in this build, so none is printed - the form on the actual truck is the referee, and a booster is condemned on proven assist evidence, never on pedal feel alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Brake Booster - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a brake booster applies on the forms in this range so equipped (vacuum / hydro forms follow the engine - the EcoDiesel form differs); no booster number was verified in this build, so none is printed - a booster is condemned on proven assist-loss evidence with vacuum supply proven first. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-booster', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Brake Booster - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Brake Booster - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake boost on this range is provided by an integrated electric boost / master-cylinder unit on most forms rather than a standalone vacuum booster (the form follows the build); no booster number was verified in this build, so none is printed - the equipment on the actual truck is the referee, and a boost fault is proven by pedal-effort and scan evidence before the unit is condemned. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25886,26117,26387,26507,26768,27053,27270,27479,27701,27913,28083,28288,28557,28680,28883,29079,29293,29446,29606,29831,30032,30252,30474,30657,30858]);
-RPF_REGISTER("g|2009", [
+RPF_REGISTER("g|2001", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Oil Return Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1170,7 +918,7 @@ rows: [
 companion: '<b>Held honestly:</b> a turbo oil return (drain) gasket applies to the turbocharged engines in this range (2.7L Turbo and 3.0L Duramax); no gasket number was verified in this build, so none is printed - a return leak is proven by trace evidence, and a restricted return line is ruled out before a turbo is condemned for oil passing its seals. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25991,28444,28846,29785,30215,30448,30629,30829]);
-RPF_REGISTER("g|2024", [
+RPF_REGISTER("g|2016", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'High-Pressure Fuel Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1332,7 +1080,7 @@ rows: [
 companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on the direct-injected gasoline engines and the Duramax diesel in this range; no pump number was verified in this build, so none is printed - a pump is condemned on proven commanded-vs-actual rail-pressure evidence after the low-pressure supply is proven, and its follower / lifter is inspected at the same job. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26007,26410,27257,27466,27689,27900,28516,28918,29326,29669,29778,30072,30293,30507,30697,30889]);
-RPF_REGISTER("g|2069", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Starter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1354,7 +1102,7 @@ rows: [
 companion: '<b>Held honestly:</b> a starter motor IS fitted on gas models (Hybrid models are started by the hybrid motor-generator through the transaxle - there is no conventional starter to buy on a Hybrid); its number was not verified in this build - a starter is condemned on proven power/ground and draw testing. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26144,29626]);
-RPF_REGISTER("g|2076", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'injector-seal-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector Seal Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

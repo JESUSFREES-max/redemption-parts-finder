@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2024: no Audi primary source read first-hand this run prints an oil filter part number for the 8Y car, so none is headlined — the same hold the live 2022, 2023 and 2026 A3 layers carry for this partId. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies the cartridge element <b>06L115562B</b> for the 8V 1.8T and 2.0T cars from Audi of America\'s 2015 service chart — the 2024 car is the later 8Y generation with a revised engine, so that number is named here only as context and is NOT carried across the generation change as a fitment. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24484,24825]);
-RPF_REGISTER("g|2007", [
+RPF_REGISTER("g|1999", [
 {
 partId: 'turbo-feed-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Banjo Washer (12 mm) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1330,7 +1330,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo banjo sealing washers apply ONLY on the 3.0L EcoDiesel form in this range; no washer number was verified in this build, so none is printed - banjo washers are one-time crush seals, renewed at every disturbance, sized at the bolt on the actual truck. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25989,28442,28844,30213,30627]);
-RPF_REGISTER("g|2011", [
+RPF_REGISTER("g|2003", [
 {
 partId: 'breather-flange-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Breather Tube Flange Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

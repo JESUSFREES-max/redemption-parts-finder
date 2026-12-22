@@ -1277,7 +1277,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a rear shock number for the 2026 car. Buy by VIN; trim and wheel package (19-in. LT vs 21-in. RS) may split the tuning. A Blazer EV shock on the shared Ultium platform is <b>NEEDS CONFIRMATION</b>, never an assumption. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
 }
 ], [22178,22295,22418]);
-RPF_REGISTER("g|1986", [
+RPF_REGISTER("g|1978", [
 {
 partId: 'exhaust-manifold-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Exhaust Manifold Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1509,7 +1509,7 @@ rows: [
 companion: '<b>Held honestly:</b> exhaust manifold gaskets ARE fitted on every engine in this range (form follows the engine and the manifold); no gasket number was verified in this build, so none is printed - gaskets are renewed every time a manifold comes off, never reused, and a ticking leak is proven by soot / trace evidence at the joint before teardown. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25931,26177,26635,26821,27076,27281,27490,27712,27924,28138,28339,28542,28737,28963,29149,29339,29682,29756,30085,30306,30523,30710,30904]);
-RPF_REGISTER("g|2119", [
+RPF_REGISTER("g|2111", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1691,7 +1691,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: front axle fluid for this truck rides with the front-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; it applies to the 4WD forms only. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26638,26834,26988,27205,27414,27638,27851,28065,28256,28481,28719,28933,29258,29421,29650,30319,30722,30915]);
-RPF_REGISTER("g|2169", [
+RPF_REGISTER("g|2161", [
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Exterior Light Bulbs (general view) - 2016-2021 Honda Civic (HELD)',

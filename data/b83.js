@@ -1104,7 +1104,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant temperature sensing IS fitted on every engine in this range (sensor form and count follow the engine); no sensor number was verified in this build - a sensor is condemned on proven resistance / scan-plausibility evidence against actual coolant temperature, never on a gauge complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25863,26048,26342,26490,26702,26919,27136,27353,27570,27783,27998,28208,28414,28617,28817,29020,29214,29400,29549,29765,29966,30186,30419,30599,30799]);
-RPF_REGISTER("g|2081", [
+RPF_REGISTER("g|2073", [
 {
 partId: 'exhaust-manifold', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Exhaust Manifold — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1334,5 +1334,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust manifolds ARE fitted on every engine in this range (the turbocharged engines integrate the manifold with the turbo mounting; the diesel manifold differs again); no manifold number was verified in this build, so none is printed - a manifold is condemned on proven cracking / warpage evidence, broken studs are planned into the same job, and manifold gaskets are renewed every time a manifold comes off. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Exhaust Manifold - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold IS fitted on both engines in this range (form follows the engine fitted, with converter integration differing by engine); no manifold number was verified in this build, so none is printed - a manifold is condemned on proven crack or leak evidence, and gaskets and fasteners are renewed whenever it is disturbed. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26174,26632,26818,27073,27278,27487,27709,27921,28135,28336,28539,28734,28960,29147,29336,29478,29679,29876,30082,30303,30520,30707,30899]);
+], [26174,26632,26818,27073,27278,27487,27709,27921,28135,28336,28539,28734,28960,29147,29336,29478,29679,29876,30082,30303,30520,30707,30899,30993]);

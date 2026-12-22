@@ -1441,7 +1441,7 @@ rows: [
 companion: '<b>Held honestly:</b> fuel filtration differs by engine in this range (gasoline forms use an in-tank filter serviced with the module; the EcoDiesel carries a serviceable diesel fuel filter) - the engine fitted is the referee; no filter number was verified in this build, so none is printed. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28911,29109,29319,29535,29662,29864,30065,30286,30690]);
-RPF_REGISTER("g|1979", [
+RPF_REGISTER("g|1971", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'ABS Wheel Speed Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1681,5 +1681,17 @@ rows: [
 { brand: 'GM (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at every wheel in this range (front sensors on some forms are part of the hub assembly harness); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal evidence against the tone ring / hub bearing after wiring is proven, never on an ABS code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1846 entries - 2021-2025 Nissan Rogue ONLY. Whole-car build. Grey only unless noted.
+
+{
+partId: 'abs-wheel-speed-sensor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'ABS Wheel Speed Sensor - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at the wheels on every form in this range; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal-dropout or circuit evidence with a scan tool / scope after tone-ring and wiring are proven, never on an ABS lamp alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25921,26118,26508,26769,27054,27271,27480,27702,27914,28084,28289,28558,28681,28884,29080,29294,29447,29607,29832,30033,30253,30475,30658,30859]);
+], [25921,26118,26508,26769,27054,27271,27480,27702,27914,28084,28289,28558,28681,28884,29080,29294,29447,29607,29832,30033,30253,30475,30658,30859,30976]);

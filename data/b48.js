@@ -620,9 +620,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine mounts ARE fitted on every form in this range (mount form follows the engine and cab form); no mount number was verified in this build - a mount is condemned on proven sag, separation or fluid-leak evidence (the V8 mounts on these trucks are hydraulic) plus a lift-and-settle test, never on vibration alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Engine Mount - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine and transmission mounts ARE fitted on every form in this range (positions and forms follow the engine and driveline fitted); no mount number was verified in this build, so none is printed - a mount is condemned on proven torn, collapsed or fluid-leaked evidence with the engine supported and loaded, never on vibration alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25859,26043,26304,26486,26697,26914,27131,27348,27565,27779,27993,28409,28612,28812,29015,29209,29396,29544,29752,29961,30181,30414,30594,30794]);
-RPF_REGISTER("g|2048", [
+], [25859,26043,26304,26486,26697,26914,27131,27348,27565,27779,27993,28409,28612,28812,29015,29209,29396,29544,29752,29961,30181,30414,30594,30794,30991]);
+RPF_REGISTER("g|2040", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

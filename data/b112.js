@@ -952,7 +952,7 @@ rows: [
 companion: '<b>Held honestly:</b> idler pulleys ARE fitted in the belt drive on the engines in this range (count and form follow the engine); no pulley number was verified in this build, so none is printed - a pulley is condemned on proven bearing roughness, wobble or noise evidence with the belt off, spun by hand, never on a belt chirp alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25856,26217,26676,26866,27083,27305,27515,27736,27946,28156,28362,28576,28755,28970,29358,29711,29917,30132,30353,30554,30750,30936]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2054", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',

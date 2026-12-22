@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22867,23187]);
-RPF_REGISTER("g|2052", [
+RPF_REGISTER("g|2044", [
 // Batches 1352-1355: 2013 Hyundai Elantra sedan 1.8L Nu MPI whole-car layer x40 — built 2026-12-17.
 {
 partId: 'evap-canister', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1038,5 +1038,17 @@ rows: [
 { brand: 'GM (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an EVAP charcoal canister IS fitted on the gasoline forms in this range; no canister number was verified in this build - a canister is condemned on proven contamination evidence (fuel-soaked from overfilling, or a failed vent / purge flow test pinpointed to the canister), never as a first guess for an EVAP code. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1848 entries - 2021-2025 Nissan Rogue ONLY. Whole-car build. Grey only unless noted.
+
+{
+partId: 'evap-canister', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'EVAP Canister - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP charcoal canister IS fitted on every form in this range; no canister number was verified in this build, so none is printed - a canister is condemned on proven saturation, contamination or valve evidence after a smoke / system test, never on an EVAP code alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26079,26300,26548,26713,26930,27147,27364,27581,27795,28009,28218,28425,28628,28829,29031,29225,29406,29560,29771,29977,30196,30429,30610,30810]);
+], [26079,26300,26548,26713,26930,27147,27364,27581,27795,28009,28218,28425,28628,28829,29031,29225,29406,29560,29771,29977,30196,30429,30610,30810,30992]);
