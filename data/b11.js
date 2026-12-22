@@ -1376,8 +1376,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a hydraulic timing chain tensioner IS fitted; its number was not verified in this build - a tensioner is condemned on proven plunger-travel or bleed-down evidence with the cover off, and a start-up rattle is proven to the tensioner before the chain is blamed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Timing Chain Tensioner - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing chain tensioners ARE fitted (count and form differ by engine and bank); no tensioner number was verified in this build - a tensioner is condemned on proven bleed-down / rattle testing at cold start, after oil level, grade and pressure are proven. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25945,26042,26303,26485,26696,26913,27130,27347,27564,27778,27992,28203,28408,28611,28811,29013,29207,29542,29749,29959]);
+], [25945,26042,26303,26485,26696,26913,27130,27347,27564,27778,27992,28203,28408,28611,28811,29013,29207,29542,29749,29959,30179]);
 RPF_REGISTER("g|2007", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1540,8 +1550,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the variable-valve-timing adjuster / solenoid seals ARE fitted at the front of the head (forms differ by intake and exhaust side); their numbers were not verified in this build - a seal is condemned on proven leak evidence at its joint, by side, and the solenoid O-ring is renewed whenever the solenoid comes out. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Cam Adjuster Magnet Seal - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> camshaft phaser / adjuster sealing IS fitted on the variable-cam engines in this range (every gasoline/hybrid engine here uses variable cam timing; seal form and count differ by engine); no seal number was verified in this build - phaser-area leaks are proven by cleaned-down tracing, and a phaser rattle is a timing-system diagnosis, not a seal. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25984,26609,26743,26940,27157,27374,27591,27805,28017,28435,28638,28836,29040,29234,29569,29986]);
+], [25984,26609,26743,26940,27157,27374,27591,27805,28017,28435,28638,28836,29040,29234,29569,29986,30205]);
 RPF_REGISTER("g|2035", [
 {
 partId: 'transmission-output-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

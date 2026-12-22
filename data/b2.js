@@ -1163,5 +1163,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an engine oil cooler arrangement is fitted on some forms of this family (fitment itself differs by powertrain and market, so the actual car is the referee); no cooler or gasket number was verified in this build - a gasket is condemned on proven leak evidence at its joint only where a cooler is actually fitted. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Oil Cooler Gasket - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine oil cooler IS fitted on many forms in this range (standard or optional by engine and tow package - the equipment on the actual truck is the referee, and forms without a cooler have no gasket to buy); no cooler gasket number was verified in this build - cooler seals are renewed whenever the cooler is disturbed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25914,26086,26606,26720,26937,27154,27371,27588,27802,28014,28269,28432,28635,28833,29037,29231,29566,29789,29983]);
+], [25914,26086,26606,26720,26937,27154,27371,27588,27802,28014,28269,28432,28635,28833,29037,29231,29566,29789,29983,30202]);

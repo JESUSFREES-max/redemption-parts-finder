@@ -803,8 +803,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oil filter bracket / housing seals ARE fitted where the filter housing meets the block; their numbers were not verified in this build - a seal is condemned on proven leak evidence at its joint after the filter and its own seal are proven, because a filter-seal leak imitates a housing leak. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Oil Filter Bracket Gasket - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil filter mounting sealing IS fitted (the filter mounts directly on some engines in this range and through a bracket / cooler arrangement on others - the arrangement on the actual engine is the referee); no gasket number was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25983,26353,26605,26719,26936,27153,27370,27587,27801,28013,28268,28431,28634,28832,29036,29230,29565,29982]);
+], [25983,26353,26605,26719,26936,27153,27370,27587,27801,28013,28268,28431,28634,28832,29036,29230,29565,29982,30201]);
 RPF_REGISTER("g|2064", [
 {
 partId: 'breather-flange-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

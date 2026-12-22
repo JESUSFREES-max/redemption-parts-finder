@@ -1167,8 +1167,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain IS fitted on the 2.5L; its number was not verified in this build - a chain is condemned on proven stretch, guide-wear or rattle evidence measured against the service limits, never on mileage alone, and the tensioner and guides are inspected with it. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Timing Chain - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing chains ARE fitted on every gasoline/hybrid engine in this range (forms and lengths differ by engine, and EcoBoost / V8 chains are never substituted); no chain number was verified in this build - a chain is condemned on proven stretch, guide wear or phaser evidence, and guides, tensioners and phasers are assessed with it, never the chain alone on a noise complaint. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609,28810,29011,29205,29394,29540,29747,29957]);
+], [25943,26040,26301,26483,26694,26911,27128,27345,27562,27776,27990,28202,28406,28609,28810,29011,29205,29394,29540,29747,29957,30177]);
 RPF_REGISTER("g|2145", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,

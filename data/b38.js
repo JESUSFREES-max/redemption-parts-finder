@@ -1015,8 +1015,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a turbo oil feed O-ring IS fitted at the feed joint on the turbo models (form differs by joint); its number was not verified in this build - the O-ring is matched by measured size and renewed whenever the joint is opened, never reused once compressed. TURBO ONLY: this part exists only on the turbocharged models of this generation (1.5L Turbo and Type R 2.0L Turbo) - the 2.0L naturally aspirated models do not carry it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Turbo Oil Feed O-Ring - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Turbo Oil Feed O-Ring - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turbo oil feed sealing IS fitted on the EcoBoost and PowerBoost forms only (naturally aspirated and Lightning forms have no turbo feed); no O-ring size or number was verified in this build, so none is printed - feed seals are renewed whenever the feed line is disturbed, never reused after a leak. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25988,28441,28842,29783]);
+], [25988,28441,28842,29783,30211]);
 RPF_REGISTER("g|2095", [
 {
 partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

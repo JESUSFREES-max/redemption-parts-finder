@@ -3956,9 +3956,9 @@ title: 'Hybrid Battery Pack — 2010–2015 Toyota Prius (G9510-47062)',
 oemBrand: 'Toyota', oemPart: 'G9510-47062 (supersedes G9510-47060)',
 rows: [
 { brand: 'Toyota', part: 'G9510-47062 (supersedes G9510-47060)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'G9510-47062 (supersedes G9510-47060)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Hybrid Battery Service', part: 'Remanufactured complete pack - crosses G9510-47062 / Dorman 587-007 (1-year unlimited-mile warranty; core return required on prepaid label, no deposit; cooling fan not included)', price: 'See listing', where: 'eBay', url: 'https://www.ebay.com/itm/386058187642?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
-companion: 'Dealer and catalog listings read this run: <b>BATTERY ASSY, HV SUPPLY G9510-47062, superseding G9510-47060; a 28-module NiMH pack, 201.6 V nominal</b>. <b>HIGH-VOLTAGE SAFETY: this pack can kill. Service plug removal, insulated gloves and Toyota hybrid procedure are mandatory; never open the pack or bridge modules without training.</b> Prius c, Prius v and Plug-in packs are different parts. Core charge normally applies. Grey rows.'
+companion: 'Dealer and catalog listings read this run: <b>BATTERY ASSY, HV SUPPLY G9510-47062, superseding G9510-47060; a 28-module NiMH pack, 201.6 V nominal</b>. <b>HIGH-VOLTAGE SAFETY: this pack can kill. Service plug removal, insulated gloves and Toyota hybrid procedure are mandatory; never open the pack or bridge modules without training.</b> Prius c, Prius v and Plug-in packs are different parts. (2012-2015 dealer chain: G9510-76012.) Remanufactured pack row live on eBay - reconditioned, capacity-matched modules, not new. Core return required on the seller prepaid label. Amazon row grey - no verified priced listing found.'
 },
 {
 partId: 'battery-charger', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,

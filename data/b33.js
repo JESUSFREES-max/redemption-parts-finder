@@ -1012,8 +1012,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a vacuum pump arrangement serves the brake booster circuit on forms of this family (fitment and drive form differ by powertrain, so the actual car is the referee); no pump or gasket number was verified in this build - a gasket is condemned on proven leak evidence at its joint only where the pump is fitted. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Vacuum Pump Gasket - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a vacuum pump IS fitted on many EcoBoost forms in this range (engine-driven vacuum for the brake booster on forms so equipped - the equipment on the actual truck is the referee); no pump gasket number was verified in this build - pump seals are renewed whenever the pump is lifted, and a pump leak is proven against the valve cover above it first. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25985,26090,26610,26744,26941,27158,27375,27592,27806,28018,28436,28639,28837,29041,29235,29570,29795,29987]);
+], [25985,26090,26610,26744,26941,27158,27375,27592,27806,28018,28436,28639,28837,29041,29235,29570,29795,29987,30206]);
 RPF_REGISTER("g|2055", [
 {
 partId: 'radiator-cap', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

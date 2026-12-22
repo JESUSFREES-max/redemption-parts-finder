@@ -887,5 +887,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an oil drain plug and its sealing washer ARE fitted; no plug or washer number was verified in this build - the washer is renewed at every oil change, never reused, and a weeping plug is proven to be the washer before the pan threads are blamed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Oil Drain Plug & Washer - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug IS fitted (thread and form differ by pan - plastic pans in this range can use a quarter-turn plug rather than a threaded plug, so the pan on the actual truck is the referee); no plug number, thread or torque figure was verified in this build, so none is printed - a plug is renewed on proven thread, seal or head damage, never reused with a crushed seal weeping. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26612,26746,26943,27160,27377,27594,27808,28020,28275,28438,28641,28839,29043,29237,29572,29989]);
+], [26612,26746,26943,27160,27377,27594,27808,28020,28275,28438,28641,28839,29043,29237,29572,29989,30208]);

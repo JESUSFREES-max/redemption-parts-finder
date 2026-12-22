@@ -1078,8 +1078,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> valve springs ARE fitted (intake and exhaust forms can differ); their numbers were not verified in this build - a spring is condemned on proven free-length, squareness or seat-pressure measurement against the service limits, by position, with the head work proven first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Engine Valve Springs - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve springs ARE fitted on every gasoline/hybrid engine in this range (counts differ by valve count per engine); no spring number, rate or installed-height figure was verified in this build, so none is printed - a spring is condemned on proven breakage or measured height / pressure loss, never as a guess for a misfire. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25946,26045,26341,26552,26699,26916,27133,27350,27567,27791,27995,28205,28411,28614,28814,29016,29210,29396,29545,29775,29962]);
+], [25946,26045,26341,26552,26699,26916,27133,27350,27567,27791,27995,28205,28411,28614,28814,29016,29210,29396,29545,29775,29962,30182]);
 RPF_REGISTER("g|2031", [
 {
 partId: 'hpfp-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

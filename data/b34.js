@@ -1458,8 +1458,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain kit (chain, guides, tensioner, sprockets as a set) is the normal service route when the front cover is off; no kit number was verified in this build - kit contents differ between makers, so the contents list is counted against the job before ordering, never assumed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Timing Chain Kit - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain kit view IS the service route for a proven chain job on this truck (chain, guides, tensioners and phasers by engine); no kit number was verified in this build, so none is printed - kit contents are counted against the engine actually fitted before ordering, because a kit missing phasers or guides is not the whole job. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25944,26041,26302,26484,26695,26912,27129,27346,27563,27777,27991,28407,28610,29012,29206,29541,29748,29958]);
+], [25944,26041,26302,26484,26695,26912,27129,27346,27563,27777,27991,28407,28610,29012,29206,29541,29748,29958,30178]);
 RPF_REGISTER("g|2025", [
 {
 partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1842,5 +1852,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a canister close / vent valve function IS fitted as part of the canister pump module on this family rather than a stand-alone valve in the standard route - no separate valve number was verified in this build, so none is printed; a vent fault is proven to the module before the canister is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Canister Close Valve - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister vent / close valve IS fitted on the gasoline/hybrid forms in this range (the Lightning has no EVAP system); no valve number was verified in this build - the valve and its filter are proven for dust / mud blockage before an EVAP pressure fault is blamed on the canister. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26080,26349,26549,26714,26931,27148,27365,27582,27796,28010,28219,28426,28629,28829,29031,29225,29406,29560,29771,29977]);
+], [26080,26349,26549,26714,26931,27148,27365,27582,27796,28010,28219,28426,28629,28829,29031,29225,29406,29560,29771,29977,30196]);

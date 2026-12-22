@@ -884,5 +884,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a throttle body gasket IS fitted at the throttle body joint; its number was not verified in this build - the gasket is renewed whenever the throttle body comes off, never reused, and an idle fault is proven at the bore and motor before the gasket is blamed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Throttle Body Gasket - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket / seal IS fitted on the gasoline/hybrid engines in this range (form differs by engine); no gasket number was verified in this build - the seal is renewed whenever the throttle body is lifted, and an idle or lean fault is proven to an air leak by testing before the seal alone is called the repair. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26084,26352,26551,26718,26935,27152,27369,27586,27800,28012,28267,28430,28633,28831,29035,29229,29564,29794,29981]);
+], [26084,26352,26551,26718,26935,27152,27369,27586,27800,28012,28267,28430,28633,28831,29035,29229,29564,29794,29981,30200]);

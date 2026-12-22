@@ -998,5 +998,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an EVAP charcoal canister IS fitted (its pump module is part of the canister assembly on this family); its number was not verified in this build - a canister is condemned on proven leak or saturation evidence with smoke testing, and overfilling the tank is ruled out first because it floods canisters. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'EVAP Canister - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP charcoal canister IS fitted on the gasoline/hybrid forms (the Lightning EV form has no fuel EVAP system and nothing to buy here); no canister number was verified in this build - a canister is condemned on proven contamination or restriction evidence, and a canister flooded by overfilling is a filling-habit fix as much as a part. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26079,26300,26548,26713,26930,27147,27364,27581,27795,28009,28218,28425,28628,28828,29030,29224,29405,29559,29770,29976]);
+], [26079,26300,26548,26713,26930,27147,27364,27581,27795,28009,28218,28425,28628,28828,29030,29224,29405,29559,29770,29976,30195]);
