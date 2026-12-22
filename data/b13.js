@@ -604,8 +604,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> catalytic converters ARE fitted (forms and positions differ by powertrain); their numbers were not verified in this build - a converter is condemned on proven restriction or efficiency testing after the sensors, misfires and oil consumption are proven, never on an efficiency code alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Catalytic Converter - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted on every gasoline/hybrid form in this range (count and position differ by engine - manifold-close and underfloor converters both exist in this family, and they are not interchangeable); no converter number was verified in this build - a converter is condemned on proven restriction / efficiency evidence after misfire, fuel-trim and sensor causes are ruled out, because converters are usually killed by an engine fault, not old age. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141,29330,29472,29673,29870,30076]);
+], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141,29330,29472,29673,29870,30076,30297]);
 RPF_REGISTER("g|2118", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -776,8 +786,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electric rack-and-pinion steering gear IS fitted; its number was not verified in this build - a gear is condemned on proven play, noise or assist evidence after the tie rods, column and power supply are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Rack & Pinion Steering Gear - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric rack-and-pinion steering gear IS fitted on every form in this range (Raptor steering is its own form and is never substituted with a standard rack); no rack number was verified in this build - a rack is condemned on proven play, assist or control evidence after power, ground and module communication are proven, and toe is set on an alignment after any rack work. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698,28899,29095,29305,29456,29848,30049]);
+], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698,28899,29095,29305,29456,29848,30049,30269]);
 RPF_REGISTER("g|2120", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -948,5 +968,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the engine-room and cabin boxes (ratings and positions are printed on the box covers and in the owner manual for the actual car); no assortment number was verified in this build - a fuse is renewed like-for-like by rating only, and a repeatedly blown fuse is a circuit fault to prove, never a bigger fuse. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuses & Relays - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted in engine-bay and cabin fuse panels (ratings and positions differ by form and year in this range - the panel diagram on the actual truck is the referee); no fuse rating chart or relay number was verified in this build, so none is printed - a blown fuse is a symptom: the circuit is proven for the short or overload that opened it before a second fuse is fitted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26623,26792,27061,27297,27507,27728,27940,28110,28311,28565,28808,28905,29101,29460,29629,29854,30055]);
+], [26623,26792,27061,27297,27507,27728,27940,28110,28311,28565,28808,28905,29101,29460,29629,29854,30055,30275]);

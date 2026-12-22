@@ -2881,5 +2881,505 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front suspension on this truck is a coil-over shock / strut unit (standard, and electronically controlled / continuously controlled forms on the trims so equipped - the units fitted to the actual truck are the referee and are never mixed side to side); no strut number was verified in this build - a unit is condemned on proven damping, leak or control evidence, replaced in axle pairs. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Rear Shock Absorber - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted on every form in this range (standard and electronically controlled forms exist - the units fitted to the actual truck are the referee and are never mixed side to side); no shock number was verified in this build - a shock is condemned on proven damping, leak or control evidence, replaced in axle pairs. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Rear Shock Mount - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock mounts ARE fitted (form follows the shock and frame on the actual truck); no mount number was verified in this build - a mount is condemned on proven wear, cracking or separation evidence, and is renewed whenever its shock is renewed and the mount shows age. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Power Steering Pump - 2021-2024 Ford F-150 (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Power Steering Pump - NOT EQUIPPED on the 2021-2024 Ford F-150',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Power Steering Pump - NOT EQUIPPED on the 2021-2024 Ford F-150', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Power Steering Pump - NOT EQUIPPED on the 2021-2024 Ford F-150', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> every form in this range uses electric power-assisted steering (EPAS) - there is no engine-driven hydraulic power steering pump, no hydraulic reservoir and no steering fluid to buy. Steering assist faults are electrical / rack faults - see the steering-rack entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'steering-rack', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Rack & Pinion Steering Gear - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric rack-and-pinion steering gear IS fitted on every form in this range (Raptor steering is its own form and is never substituted with a standard rack); no rack number was verified in this build - a rack is condemned on proven play, assist or control evidence after power, ground and module communication are proven, and toe is set on an alignment after any rack work. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Alternator - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator IS fitted on every gasoline/hybrid form in this range (output rating and control differ by engine and electrical load package; the Lightning EV form has no alternator - it uses a DC-DC converter); no alternator number or rating was verified in this build, so none is printed - a charging fault is proven by voltage-drop and output testing before the alternator is condemned. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Starter Motor - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a starter motor IS fitted on every gasoline/hybrid form in this range (the Lightning EV form has no starter); no starter number was verified in this build - a no-crank is proven through battery, cable voltage-drop and command testing before the starter itself is condemned. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Battery Cables - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables ARE fitted on every form in this range (routing and terminal form differ by form; hybrid / Lightning low-voltage cables follow their own layouts); no cable number was verified in this build - a cable is condemned on proven voltage-drop under load, never on surface corrosion alone, and terminals are cleaned and protected at assembly. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Ignition Switch - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> starting on this truck is by push-button / keyed switch by form, with the switch signal passing through body and powertrain modules - there is no simple standalone switch circuit to assume; no switch number was verified in this build, so none is printed - a switch fault is proven by scan-data signal testing before any part is ordered. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Door Lock Actuator - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door lock actuators ARE fitted in every door (most forms service the actuator with the latch assembly - the arrangement on the actual door is the referee); no actuator number was verified in this build - an actuator is condemned on proven power, ground and command testing at the latch, after wiring in the door jamb is ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuses & Relays - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted in engine-bay and cabin fuse panels (ratings and positions differ by form and year in this range - the panel diagram on the actual truck is the referee); no fuse rating chart or relay number was verified in this build, so none is printed - a blown fuse is a symptom: the circuit is proven for the short or overload that opened it before a second fuse is fitted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Electrical Connector / Housing - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connectors and housings are serviced by the harness section and terminal they belong to - there is no single connector part for the whole truck; no connector or terminal number was verified in this build, so none is printed - a connector fault is proven by pin-fit, voltage-drop and wiggle testing, and terminals are never probed from the sealing face. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Ground Strap - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine and body ground straps / cables ARE fitted on every form in this range (positions differ by form); no strap number was verified in this build - a ground is condemned on proven voltage-drop under load, and most phantom electrical faults on these trucks trace to a ground that was never drop-tested. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Spark Plugs - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Spark Plugs - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Spark Plugs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> spark plugs ARE fitted on every gasoline/hybrid engine in this range (the Lightning EV form has none); per-engine numbers are covered in the engine-scoped entries for this truck family (for example SP-578 for the 3.5L EcoBoost in its scoped entry) - no additional blanket 2021-2024 number was verified in this build, so none is printed here; the engine fitted to the actual truck and its scoped entry are the referee, and a plug is condemned on proven wear / fouling evidence, gapped and torqued to the scoped specification. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Ignition Coils - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted, one per cylinder, on every gasoline/hybrid engine in this range; no coil number was verified in this build - a coil is condemned by swapping it to another cylinder and watching the misfire follow it, after plug, power, ground and injector causes are ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Spark Plug Wire Set - 2021-2024 Ford F-150 (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED on the 2021-2024 Ford F-150',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED on the 2021-2024 Ford F-150', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED on the 2021-2024 Ford F-150', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> every engine in this range uses coil-on-plug ignition - the coils sit directly on the plugs, so there are no spark plug wires to buy. Ignition is covered in the ignition-coils and spark-plugs entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Distributor Cap & Rotor - 2021-2024 Ford F-150 (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2021-2024 Ford F-150',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2021-2024 Ford F-150', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2021-2024 Ford F-150', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no engine in this range has a distributor - ignition timing is electronic and the coils are fired by the powertrain control module. There is no distributor cap or rotor to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Ignition Control Module - 2021-2024 Ford F-150 (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Ignition Control Module - NOT EQUIPPED on the 2021-2024 Ford F-150',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Ignition Control Module - NOT EQUIPPED on the 2021-2024 Ford F-150', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Ignition Control Module - NOT EQUIPPED on the 2021-2024 Ford F-150', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no standalone ignition control module on this truck - coil control is integrated into the powertrain control module and the coils themselves. There is no separate module to buy; ignition faults are proven at the coil, plug and module-command level in the ignition-coils entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuel (Spec) - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry is the fuel specification view: the gasoline/hybrid forms in this range run on regular unleaded gasoline (the EcoBoost forms deliver their rated output on premium, per Ford guidance), and the Lightning is electric - no octane figure is printed here because no Ford specification page for this exact range was read first-hand in this build; the fuel door label and owners manual for the actual truck are the referee. Flex-fuel capability differs by engine and year in this range and is never assumed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuel Pump - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pump IS fitted - the in-tank low-pressure pump on every gasoline/hybrid form (form and control differ by tank and engine; the Lightning has no fuel pump); no pump number was verified in this build - a pump is condemned on proven pressure AND volume testing plus power / ground voltage-drop, never on a no-start alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuel Filter - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel filtration on this truck follows the pump module in the tank on most forms in this range - there is no routine inline filter service like older trucks; no filter number or service arrangement was verified for the actual truck in this build, so none is printed - the arrangement on the actual truck is the referee, and a fuel-delivery fault is proven by pressure / volume testing before any filter claim is made. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuel Injector - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted on every gasoline/hybrid engine in this range - port injectors, direct injectors, or both on the dual-injection engines, and the sets are not interchangeable; no injector number was verified in this build - an injector is condemned on proven electrical, flow and leak-down evidence, and its seals are renewed whenever it is disturbed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuel Pressure Regulator - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel pressure on this truck is regulated electronically - pump control and rail pressure sensing take the place of a simple mechanical regulator on most forms in this range; no regulator form or number was verified in this build, so none is printed - pressure faults are proven against scan-data rail pressure before any part is ordered. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Throttle Body - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted on every gasoline/hybrid engine in this range (bore size and form differ by engine); no throttle body number was verified in this build - a throttle fault is proven by command / feedback scan testing after intake leaks and wiring are ruled out, and the bore is never forced open by hand for cleaning. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Mass Air Flow (MAF) Sensor - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> air metering on this truck differs by engine - some forms meter with a MAF sensor and others are speed-density (MAP-based) with no MAF fitted, so the engine fitted to the actual truck is the referee; no sensor number was verified in this build - a metering fault is proven by scan-data plausibility testing, and a sensor is never condemned for a dirty element alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuel Level Sending Unit - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted with the in-tank pump module on the gasoline/hybrid forms (on many forms it is serviced with the module - the arrangement on the actual truck is the referee); no sender number was verified in this build - a gauge fault is proven by sender resistance / signal testing before the tank is opened. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuel Tank - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted on the gasoline/hybrid forms (capacity and form differ by cab, bed and form - the tank on the actual truck is the referee; the Lightning has no fuel tank); no tank number or capacity figure was verified in this build, so none is printed - a tank is replaced on proven damage or leak evidence only. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'High-Pressure Fuel Pump - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on the direct-injection engines in this range (the EcoBoost forms and the dual-injection 5.0L form; port-only forms have no high-pressure pump and nothing to buy here); no pump number was verified in this build - a pump is condemned on proven rail-pressure evidence against commanded pressure, and its follower / tappet is inspected whenever the pump is lifted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'HPFP Cam Follower - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the high-pressure fuel pump on the direct-injection engines in this range is driven through a cam follower / tappet (form follows the pump and engine - the arrangement on the actual engine is the referee); no follower number was verified in this build - a follower is inspected for scoring and wear whenever the pump is lifted, and a worn follower is a pump-and-follower job, never a follower alone fitted blind. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuel Injector Seal Kit - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> direct-injector seals ARE fitted on the direct-injection engines in this range and are one-time-use - they are renewed every time an injector is disturbed, with the correct sizing / installation tooling; no seal kit number was verified in this build, so none is printed - a reused direct-injector seal is a combustion and fuel leak in waiting. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'HPFP Mounting Seal - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the high-pressure fuel pump mounting seal on the direct-injection engines in this range is renewed whenever the pump is lifted (seal form follows the pump on the actual engine); no seal number was verified in this build, so none is printed - the seal is sized from the pump actually fitted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuel Pump Flange Seal - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the in-tank pump module flange seal IS fitted on the gasoline/hybrid forms and is renewed whenever the module is lifted (seal form follows the tank and module on the actual truck); no seal number was verified in this build, so none is printed - a disturbed flange seal that is reused is an EVAP and fuel-smell fault waiting to happen. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Catalytic Converter - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted on every gasoline/hybrid form in this range (count and position differ by engine - manifold-close and underfloor converters both exist in this family, and they are not interchangeable); no converter number was verified in this build - a converter is condemned on proven restriction / efficiency evidence after misfire, fuel-trim and sensor causes are ruled out, because converters are usually killed by an engine fault, not old age. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Oxygen (O2) Sensor - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: oxygen / air-fuel sensors for this truck are covered in the oxygen-sensor-upstream and oxygen-sensor-downstream entries (position is everything on these sensors) - order from those entries. This general view exists so the sensors are findable under either tree name. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Oxygen Sensor - Upstream (Air/Fuel) - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> upstream air/fuel ratio sensors ARE fitted ahead of the converters on every gasoline/hybrid engine in this range (one per bank); no sensor number was verified in this build - a sensor is condemned on proven response and heater-circuit testing, and an upstream sensor fault is proven before a converter is blamed for its codes. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Oxygen Sensor - Downstream - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oxygen Sensor - Downstream - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> downstream oxygen sensors ARE fitted behind the converters on every gasoline/hybrid form in this range (one per converter monitored); no sensor number was verified in this build - a downstream sensor is condemned on proven signal and heater testing, and its job is reporting converter health, so a lazy converter is not masked by fitting a sensor first. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Muffler - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler IS fitted on every gasoline/hybrid form in this range (form differs by cab, bed, engine and exhaust package - dual and single forms both exist; the Lightning has no exhaust system); no muffler number was verified in this build - a muffler is replaced on proven internal failure, restriction or corrosion evidence, and the whole run is inspected while it is apart. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Exhaust Manifold - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust manifolds ARE fitted on every gasoline/hybrid engine in this range (on the EcoBoost forms the manifold is part of the turbocharger exhaust path and its form is engine-specific); no manifold number was verified in this build - a manifold is condemned on proven cracking / warping measurement, and broken studs are expected and planned for on these engines before the job is quoted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Exhaust Pipe / Resonator - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust pipes and resonators ARE fitted on the gasoline/hybrid forms (routing differs by cab, bed and form); no pipe number was verified in this build - a pipe section is replaced on proven corrosion, damage or leak evidence traced to the section itself, with hangers and joints assessed at the same time. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'EGR Valve - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust gas recirculation on the engines in this range is managed largely through variable valve timing rather than a traditional external EGR valve on most forms - whether a given engine carries a separate EGR valve or cooler follows the engine fitted to the actual truck, which is the referee; no EGR valve form or number was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Exhaust Manifold Gasket - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust manifold gaskets ARE fitted on every gasoline/hybrid engine in this range (form is engine-specific and follows the manifold actually fitted); no gasket number was verified in this build - manifold gaskets are renewed whenever a manifold is lifted, never reused after a leak, and stud condition is part of the same job. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Turbo-to-Catalyst Gasket - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Turbo-to-Catalyst Gasket - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a turbo-to-catalyst gasket / seal IS fitted on the turbocharged forms in this range (EcoBoost and PowerBoost forms; the naturally aspirated and Lightning forms have no turbo outlet joint and nothing to buy here); no gasket number was verified in this build - the joint seal is renewed whenever the turbo or catalyst connection is separated, never reused after a leak. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'CV Axle - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front CV axles ARE fitted on the 4WD forms in this range (the 2WD forms have no front drive axles and nothing to buy here; form differs by side and drive package); no axle number was verified in this build - an axle is condemned on proven joint play, boot-and-grease-loss or vibration evidence tied to the axle, and the hub and differential causes are ruled out first. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Half Shaft / Drive Axle - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the front drive axles for this truck are covered in the cv-axle entry - order from that entry. This general view exists so the shafts are findable under either tree name; the rear drive on this truck is a propshaft and axle shafts, covered in their own drivetrain entries. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Clutch Kit - 2021-2024 Ford F-150 (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Clutch Kit - NOT EQUIPPED on the 2021-2024 Ford F-150',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Clutch Kit - NOT EQUIPPED on the 2021-2024 Ford F-150', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Clutch Kit - NOT EQUIPPED on the 2021-2024 Ford F-150', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no form in this range was offered with a manual transmission - every gasoline/hybrid form uses an automatic transmission and the Lightning is a single-speed electric drive. There is no clutch to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Transmission Filter - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter IS fitted inside the automatic transmission on the gasoline/hybrid forms (service form follows the transmission on the actual truck - some forms service the filter with the pan); no filter number was verified in this build, so none is printed - the filter is renewed at a fluid service done to the Ford procedure for the transmission actually fitted, never guessed from the year alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Torque Converter - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted on every gasoline/hybrid form in this range (form follows the transmission and engine - converters are not interchangeable across this family); no converter number was verified in this build - a converter is condemned on proven shudder / lockup evidence after fluid condition and calibration causes are ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Complete Transmission - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the automatic transmissions in this range are form- and engine-specific assemblies (the Lightning uses electric drive units instead); no transmission assembly number was verified in this build, so none is printed - a complete unit is a last resort after diagnosis proves an internal failure, and any used / reman unit is matched by the tag on the actual transmission, never by year alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Universal Joint (U-Joint) - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> universal joints ARE fitted in the rear propshaft on the driven forms in this range (count and series differ by cab, bed and drive - some shafts service joints and some are serviced as a shaft, so the shaft on the actual truck is the referee); no joint number or series was verified in this build, so none is printed - a joint is condemned on proven play, stiffness or rust-dust evidence at the caps. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Differential Fluid - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: differential fluids for this truck are covered in the front-differential-fluid, rear-differential-fluid and rear-differential-fluid-lsd entries by position and axle type - order from those entries. This general view exists so the fluids are findable under either tree name; the axle actually fitted is the referee for grade and friction-modifier needs. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Front Differential Fluid - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front differential fluid IS used on the 4WD forms in this range (the 2WD forms have no front differential); no fluid grade or capacity figure was verified in this build, so none is printed - grade and fill are taken from the Ford specification for the axle actually fitted, and the fluid is condemned on proven contamination / metal evidence, not colour alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [13,14,15,47,70,71,72,73,144,145,267,268,269,270,271,292,293,294,295,300,301,302,303,1167,1168,1169,1170,1171,1172,1173,1174,1175,7470,7471,7472,7473,7474,7475,7476,7477,7478,7479,7480,7481,7482,7483,7484,7485,7486,7487,7488,7489,7920,7921,7922,7923,7924,7925,7926,7927,7928,7929,7930,7931,7932,7933,7934,7935,7936,7937,7938,7939,8269,8270,8271,8272,8273,8274,8275,8276,8277,8278,8279,8280,8281,8282,8283,8284,8285,8286,8287,8288,8289,8477,8478,8479,8480,8481,8482,8483,8484,8485,8486,8487,8488,8489,8490,8491,8492,8493,8494,8495,8496,12016,12017,12018,12019,12020,12021,12022,12023,12024,12025,12026,12027,12028,12029,12030,12031,12032,12033,12034,12035,12036,12037,12038,12039,12040,12041,12042,12043,17513,17514,17515,17516,17517,17518,17519,17520,17521,17522,17523,17524,17525,17526,17527,17528,17529,17530,17531,17532,17533,17534,17535,17536,17537,17538,17539,17540,17541,17542,17543,17544,17545,17546,17547,17548,17549,17550,17551,17552,17553,17554,17555,17556,17557,30176,30177,30178,30179,30180,30181,30182,30183,30184,30185,30186,30187,30188,30189,30190,30191,30192,30193,30194,30195,30196,30197,30198,30199,30200,30201,30202,30203,30204,30205,30206,30207,30208,30209,30210,30211,30212,30213,30214,30215,30216,30217,30218,30219,30220,30221,30222,30223,30224,30225,30226,30227,30228,30229,30230,30231,30232,30233,30234,30235,30236,30237,30238,30239,30240,30241,30242,30243,30244,30245,30246,30247,30248,30249,30250,30251,30252,30253,30254,30255,30256,30257,30258,30259,30260,30261,30262,30263,30264,30265]);
+], [13,14,15,47,70,71,72,73,144,145,267,268,269,270,271,292,293,294,295,300,301,302,303,1167,1168,1169,1170,1171,1172,1173,1174,1175,7470,7471,7472,7473,7474,7475,7476,7477,7478,7479,7480,7481,7482,7483,7484,7485,7486,7487,7488,7489,7920,7921,7922,7923,7924,7925,7926,7927,7928,7929,7930,7931,7932,7933,7934,7935,7936,7937,7938,7939,8269,8270,8271,8272,8273,8274,8275,8276,8277,8278,8279,8280,8281,8282,8283,8284,8285,8286,8287,8288,8289,8477,8478,8479,8480,8481,8482,8483,8484,8485,8486,8487,8488,8489,8490,8491,8492,8493,8494,8495,8496,12016,12017,12018,12019,12020,12021,12022,12023,12024,12025,12026,12027,12028,12029,12030,12031,12032,12033,12034,12035,12036,12037,12038,12039,12040,12041,12042,12043,17513,17514,17515,17516,17517,17518,17519,17520,17521,17522,17523,17524,17525,17526,17527,17528,17529,17530,17531,17532,17533,17534,17535,17536,17537,17538,17539,17540,17541,17542,17543,17544,17545,17546,17547,17548,17549,17550,17551,17552,17553,17554,17555,17556,17557,30176,30177,30178,30179,30180,30181,30182,30183,30184,30185,30186,30187,30188,30189,30190,30191,30192,30193,30194,30195,30196,30197,30198,30199,30200,30201,30202,30203,30204,30205,30206,30207,30208,30209,30210,30211,30212,30213,30214,30215,30216,30217,30218,30219,30220,30221,30222,30223,30224,30225,30226,30227,30228,30229,30230,30231,30232,30233,30234,30235,30236,30237,30238,30239,30240,30241,30242,30243,30244,30245,30246,30247,30248,30249,30250,30251,30252,30253,30254,30255,30256,30257,30258,30259,30260,30261,30262,30263,30264,30265,30266,30267,30268,30269,30270,30271,30272,30273,30274,30275,30276,30277,30278,30279,30280,30281,30282,30283,30284,30285,30286,30287,30288,30289,30290,30291,30292,30293,30294,30295,30296,30297,30298,30299,30300,30301,30302,30303,30304,30305,30306,30307,30308,30309,30310,30311,30312,30313,30314,30315]);

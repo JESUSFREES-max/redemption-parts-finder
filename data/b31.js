@@ -1134,5 +1134,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a downstream heated oxygen sensor IS fitted behind the catalyst; its number was not verified in this build - a sensor is condemned on proven response testing after its heater circuit and wiring are proven, and it is never blamed for a catalyst code until its own signal is proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Oxygen Sensor - Downstream - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oxygen Sensor - Downstream - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> downstream oxygen sensors ARE fitted behind the converters on every gasoline/hybrid form in this range (one per converter monitored); no sensor number was verified in this build - a downstream sensor is condemned on proven signal and heater testing, and its job is reporting converter health, so a lazy converter is not masked by fitting a sensor first. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26172,26418,26816,27071,27276,27485,27707,27919,28133,28334,28537,28732,28957,29144,29333,29475,29676,29873,30079]);
+], [26172,26418,26816,27071,27276,27485,27707,27919,28133,28334,28537,28732,28957,29144,29333,29475,29676,29873,30079,30300]);

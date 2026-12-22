@@ -826,8 +826,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a torque converter IS fitted on the gasoline automatic forms only (the Hybrid and Prime eCVT forms have no torque converter - the powertrain on the actual car is the referee); no converter number was verified in this build - a converter is condemned on proven shudder, lockup or stall testing after the fluid and its level are proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Torque Converter - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted on every gasoline/hybrid form in this range (form follows the transmission and engine - converters are not interchangeable across this family); no converter number was verified in this build - a converter is condemned on proven shudder / lockup evidence after fluid condition and calibration causes are ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28926,29414,29642,29882,30090]);
+], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28926,29414,29642,29882,30090,30311]);
 RPF_REGISTER("g|2079", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1028,5 +1038,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electronic throttle body IS fitted; its number was not verified in this build - a throttle body is condemned on proven command-versus-plate testing after its wiring is proven, the bore is cleaned before it is blamed for an idle fault, and an idle relearn follows any renewal. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Throttle Body - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted on every gasoline/hybrid engine in this range (bore size and form differ by engine); no throttle body number was verified in this build - a throttle fault is proven by command / feedback scan testing after intake leaks and wiring are ruled out, and the bore is never forced open by hand for cleaning. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26160,26406,26516,26804,27036,27253,27462,27685,27896,28121,28322,28512,28704,28913,29132,29321,29469,29664,29866,30067]);
+], [26160,26406,26516,26804,27036,27253,27462,27685,27896,28121,28322,28512,28704,28913,29132,29321,29469,29664,29866,30067,30288]);

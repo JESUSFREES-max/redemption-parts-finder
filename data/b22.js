@@ -961,5 +961,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: this is the drive-axle view of the same front axles covered in the cv-axle entry - order once, from that entry, by side and drivetrain. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Half Shaft / Drive Axle - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the front drive axles for this truck are covered in the cv-axle entry - order from that entry. This general view exists so the shafts are findable under either tree name; the rear drive on this truck is a propshaft and axle shafts, covered in their own drivetrain entries. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26180,26424,26524,26824,26978,27195,27404,27629,27843,28055,28246,28472,28709,28923,29111,29247,29412]);
+], [26180,26424,26524,26824,26978,27195,27404,27629,27843,28055,28246,28472,28709,28923,29111,29247,29412,30308]);

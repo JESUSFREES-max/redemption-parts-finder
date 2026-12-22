@@ -799,8 +799,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel pump module flange / tank seal IS fitted; its number was not verified in this build - the seal is renewed whenever the module comes out, never reused, and a fuel smell after module work is proven to this seal first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Fuel Pump Flange Seal - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the in-tank pump module flange seal IS fitted on the gasoline/hybrid forms and is renewed whenever the module is lifted (seal form follows the tank and module on the actual truck); no seal number was verified in this build, so none is printed - a disturbed flange seal that is reused is an EVAP and fuel-smell fault waiting to happen. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26010,26168,26414,26602,26812,27044,27261,27470,27693,27904,28129,28330,28520,28766,28921,29140,29329,29672,29869,30075]);
+], [26010,26168,26414,26602,26812,27044,27261,27470,27693,27904,28129,28330,28520,28766,28921,29140,29329,29672,29869,30075,30296]);
 RPF_REGISTER("g|2124", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

@@ -1050,8 +1050,18 @@ rows: [
 { brand: 'Hyundai', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> spark plugs ARE fitted (job takes 4); their number, gap and thread spec were not verified in this build - plugs are ordered by VIN from the underhood emissions label spec, never from a generic iridium listing. Counterfeit risk is real on plug listings - buy only from a verified seller. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Spark Plugs - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Spark Plugs - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Spark Plugs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> spark plugs ARE fitted on every gasoline/hybrid engine in this range (the Lightning EV form has none); per-engine numbers are covered in the engine-scoped entries for this truck family (for example SP-578 for the 3.5L EcoBoost in its scoped entry) - no additional blanket 2021-2024 number was verified in this build, so none is printed here; the engine fitted to the actual truck and its scoped entry are the referee, and a plug is condemned on proven wear / fouling evidence, gapped and torqued to the scoped specification. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11893,27770,27949,29312]);
+], [11893,27770,27949,29312,30278]);
 RPF_REGISTER("g|1320", [
 {
 partId: 'transmission-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,

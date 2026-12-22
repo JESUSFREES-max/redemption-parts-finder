@@ -711,5 +711,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> electrical connector housings and terminals ARE fitted throughout the harness (forms differ by circuit); no generic connector number was verified in this build - a connector is condemned on proven pin-fit, corrosion or water-entry evidence by circuit, and repaired with the correct terminal, never a wire twist. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Electrical Connector / Housing - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connectors and housings are serviced by the harness section and terminal they belong to - there is no single connector part for the whole truck; no connector or terminal number was verified in this build, so none is printed - a connector fault is proven by pin-fit, voltage-drop and wiggle testing, and terminals are never probed from the sealing face. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25973,26624,26793,27062,27298,27508,27729,27971,28111,28312,28566,28705,28906,29102,29461,29855,30056]);
+], [25973,26624,26793,27062,27298,27508,27729,27971,28111,28312,28566,28705,28906,29102,29461,29855,30056,30276]);

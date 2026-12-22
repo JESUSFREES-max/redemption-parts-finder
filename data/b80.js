@@ -933,8 +933,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted, one per cylinder; their numbers were not verified in this build - a coil is condemned on proven misfire testing (swap to another cylinder and watch the misfire follow) after its plug and wiring are proven, by cylinder. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Ignition Coils - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted, one per cylinder, on every gasoline/hybrid engine in this range; no coil number was verified in this build - a coil is condemned by swapping it to another cylinder and watching the misfire follow it, after plug, power, ground and injector causes are ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [21359,26151,26320,26626,26795,27064,27340,27557,27771,27950,28113,28314,28568,28707,28908,29313,29632,29857,30058]);
+], [21359,26151,26320,26626,26795,27064,27340,27557,27771,27950,28113,28314,28568,28707,28908,29313,29632,29857,30058,30279]);
 RPF_REGISTER("g|1883", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,

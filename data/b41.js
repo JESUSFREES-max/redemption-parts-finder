@@ -744,8 +744,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a starter motor IS fitted on the gasoline forms (hybrid forms crank through the hybrid transaxle); its number was not verified in this build - a starter is condemned on proven voltage-drop and draw testing after the battery and cables are proven, never on a click alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Starter Motor - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a starter motor IS fitted on every gasoline/hybrid form in this range (the Lightning EV form has no starter); no starter number was verified in this build - a no-crank is proven through battery, cable voltage-drop and command testing before the starter itself is condemned. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12154,20683,25535,25843,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28700,28901,29307,29850,30051]);
+], [12154,20683,25535,25843,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28700,28901,29307,29850,30051,30271]);
 RPF_REGISTER("g|1261", [
 {
 partId: 'valve-cover-gasket', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,

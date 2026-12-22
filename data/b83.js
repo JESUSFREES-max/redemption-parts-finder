@@ -1244,5 +1244,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an exhaust manifold IS fitted (on this family it is closely integrated with the cylinder head / catalyst arrangement by form); its number was not verified in this build - a manifold is condemned on proven crack or leak evidence at its joint, with its gasket proven first. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Exhaust Manifold - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust manifolds ARE fitted on every gasoline/hybrid engine in this range (on the EcoBoost forms the manifold is part of the turbocharger exhaust path and its form is engine-specific); no manifold number was verified in this build - a manifold is condemned on proven cracking / warping measurement, and broken studs are expected and planned for on these engines before the job is quoted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26174,26632,26818,27073,27278,27487,27709,27921,28135,28336,28539,28734,28959,29146,29335,29477,29678,29875,30081]);
+], [26174,26632,26818,27073,27278,27487,27709,27921,28135,28336,28539,28734,28959,29146,29335,29477,29678,29875,30081,30302]);

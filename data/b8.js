@@ -1033,5 +1033,15 @@ rows: [
 { brand: 'Hyundai', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front differential lives inside the dual-clutch transaxle and shares its fluid - there is no separate differential fluid product for this car; service fluid is ordered from the transmission fluid entry, never from a generic gear-oil listing. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Differential Fluid - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: differential fluids for this truck are covered in the front-differential-fluid, rear-differential-fluid and rear-differential-fluid-lsd entries by position and axle type - order from those entries. This general view exists so the fluids are findable under either tree name; the axle actually fitted is the referee for grade and friction-modifier needs. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26533,26830,26984,27201,27410,27634,27847,28061,28252,28715,29253]);
+], [26533,26830,26984,27201,27410,27634,27847,28061,28252,28715,29253,30314]);

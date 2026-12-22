@@ -937,8 +937,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an alternator IS fitted on the gasoline forms (the Hybrid and Prime forms charge the 12V system from the hybrid system instead - the powertrain on the actual car is the referee); its number was not verified in this build - an alternator is condemned on proven output and ripple testing after the battery, cables and drive belt are proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Alternator - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator IS fitted on every gasoline/hybrid form in this range (output rating and control differ by engine and electrical load package; the Lightning EV form has no alternator - it uses a DC-DC converter); no alternator number or rating was verified in this build, so none is printed - a charging fault is proven by voltage-drop and output testing before the alternator is condemned. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28900,29306,29624,29849,30050]);
+], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28900,29306,29624,29849,30050,30270]);
 RPF_REGISTER("g|2140", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

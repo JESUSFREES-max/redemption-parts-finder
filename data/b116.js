@@ -1154,8 +1154,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a cam follower / tappet IS fitted between the cam and the high-pressure fuel pump on this family; its number was not verified in this build - a follower is condemned on proven face-wear measurement whenever the pump comes off, and renewed with the pump work, never reused worn. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'HPFP Cam Follower - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the high-pressure fuel pump on the direct-injection engines in this range is driven through a cam follower / tappet (form follows the pump and engine - the arrangement on the actual engine is the referee); no follower number was verified in this build - a follower is inspected for scoring and wear whenever the pump is lifted, and a worn follower is a pump-and-follower job, never a follower alone fitted blind. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26008,27258,27467,27690,27901,28517,28918,29326,29669,30072]);
+], [26008,27258,27467,27690,27901,28517,28918,29326,29669,30072,30293]);
 RPF_REGISTER("g|2100", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

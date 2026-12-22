@@ -936,8 +936,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> complete transmission / transaxle assemblies ARE the service route for a major internal failure (the form differs completely by powertrain - automatic versus hybrid eCVT); no assembly number was verified in this build, so none is printed - confirm by VIN, and an assembly is condemned only on proven internal-failure evidence after the fluid, control and wiring are proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Complete Transmission - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the automatic transmissions in this range are form- and engine-specific assemblies (the Lightning uses electric drive units instead); no transmission assembly number was verified in this build, so none is printed - a complete unit is a last resort after diagnosis proves an internal failure, and any used / reman unit is matched by the tag on the actual transmission, never by year alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713,28927,29115,29251,29415,29643,29883,30091]);
+], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713,28927,29115,29251,29415,29643,29883,30091,30312]);
 RPF_REGISTER("g|2027", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1270,8 +1280,18 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: oxygen sensors are covered in position in the upstream and downstream entries - order by position from those entries, never from this general view. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Oxygen (O2) Sensor - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: oxygen / air-fuel sensors for this truck are covered in the oxygen-sensor-upstream and oxygen-sensor-downstream entries (position is everything on these sensors) - order from those entries. This general view exists so the sensors are findable under either tree name. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26170,26630,26814,27069,27274,27705,27917,28131,28332,28535,28730,28955,29142,29331,29473]);
+], [26170,26630,26814,27069,27274,27705,27917,28131,28332,28535,28730,28955,29142,29331,29473,30298]);
 RPF_REGISTER("g|2156", [
 {
 partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,

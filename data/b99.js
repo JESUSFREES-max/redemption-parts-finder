@@ -1007,5 +1007,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an EGR arrangement IS fitted on forms of this engine family (fitment and form differ by powertrain, so the actual car is the referee); no valve number was verified in this build - a valve is condemned on proven command-versus-flow testing only where one is fitted, and carbon in the passages is cleaned before a valve is blamed. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'EGR Valve - 2021-2024 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust gas recirculation on the engines in this range is managed largely through variable valve timing rather than a traditional external EGR valve on most forms - whether a given engine carries a separate EGR valve or cooler follows the engine fitted to the actual truck, which is the referee; no EGR valve form or number was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26634,26820,27075,27280,27489,27711,27923,28137,28338,28541,28736,28961,29337,29680,29877,30083]);
+], [26634,26820,27075,27280,27489,27711,27923,28137,28338,28541,28736,28961,29337,29680,29877,30083,30304]);
