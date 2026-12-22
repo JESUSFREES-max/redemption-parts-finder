@@ -1122,5 +1122,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fog lights ARE fitted on many trims of this generation (and absent on the base forms - the bumper on the actual car is the referee); no bulb type or assembly number was verified in this build - a fog light is condemned on proven bulb/LED, lens or wiring evidence, by side, after its switch and relay are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fog Light - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fog lamps ARE fitted on equipped forms only (not every trim carries them - the equipment on the actual car is the referee); no lamp or bulb number was verified in this build - a fog lamp is condemned on proven lens, bulb or wiring evidence by side, where one is fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28985,29386,29519,29718,29924]);
+], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28985,29386,29519,29718,29924,30139]);

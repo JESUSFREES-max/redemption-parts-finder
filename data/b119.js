@@ -1117,5 +1117,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake light bulbs ARE fitted on the bulb-type lamp forms, with a centre high-mount stop lamp on every form (its form differs by body); no bulb type was verified in this build, so none is printed - the lamp on the actual car is the referee, and a dead brake light is proven at the bulb, socket and brake switch before wiring is blamed. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Brake Light Bulb - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Light Bulb - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake light bulbs ARE fitted where the lamp form is bulb-serviceable (some forms are LED - the lamp on the actual car is the referee); no bulb number was verified in this build, so none is printed - a brake-light complaint is proven through the stop switch and the bulb before the assembly is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26682,26873,27090,27312,27522,27743,27958,28163,28367,28583,28782,28984,29198,29385,29518,29717,29923]);
+], [26682,26873,27090,27312,27522,27743,27958,28163,28367,28583,28782,28984,29198,29385,29518,29717,29923,30138]);

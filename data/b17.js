@@ -1099,5 +1099,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted on the bulb-type lamp forms (the LED lamp forms signal with integrated LEDs - the assembly is then the service part); no bulb type was verified in this build, so none is printed - the lamp form on the actual car is the referee, and a fast flash is proven at the bulb and socket before the flasher logic is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turn-signal-bulb', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Turn Signal Bulb - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted where the lamp form is bulb-serviceable (some forms are LED - the lamp on the actual car is the referee); no bulb number was verified in this build, so none is printed - the bulb type is read from the lamp and the owner manual, and a fast flash is proven to the out bulb before any flasher part is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26681,26872,27089,27311,27521,27742,27957,28162,28366,28582,28781,28983,29197,29384,29517,29716,29922]);
+], [26681,26872,27089,27311,27521,27742,27957,28162,28366,28582,28781,28983,29197,29384,29517,29716,29922,30137]);

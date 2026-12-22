@@ -1086,5 +1086,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield washer pump IS fitted in the reservoir (the hatchback rear washer shares the system by form); its number was not verified in this build - a pump is condemned on proven command-versus-spray testing after its hoses and nozzles are proven clear, and a clogged nozzle imitates a dead pump. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Windshield Washer Pump - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Windshield Washer Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a washer pump IS fitted in the reservoir (forms with a rear washer carry the dual-outlet arrangement); its number was not verified in this build - a pump is condemned on proven command-versus-flow testing after its fuse, wiring and hoses are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26028,26231,26690,26882,27099,27321,27531,27767,27966,28172,28375,28591,28789,28991,29173,29365,29526,29724,29932]);
+], [26028,26231,26690,26882,27099,27321,27531,27767,27966,28172,28375,28591,28789,28991,29173,29365,29526,29724,29932,30147]);

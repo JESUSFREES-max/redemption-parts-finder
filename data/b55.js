@@ -1066,8 +1066,18 @@ rows: [
 { brand: 'Hyundai', part: 'EV System Coolant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the hybrid/inverter cooling circuit coolant spec for this car was not verified in this build, so no product or spec is printed - use only the coolant the Hyundai service data names for this VIN; never mix coolant families. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'EV System Coolant - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'EV System Coolant - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'EV System Coolant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'EV System Coolant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a separate inverter / EV-system coolant circuit IS fitted on the Hybrid and Prime forms only (gasoline forms have no such circuit and nothing to buy for this part type); no product number was verified in this build, so none is printed - the circuit takes the coolant specified for it in the Toyota service information, and its level is proven before any overheating complaint is blamed on the inverter. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26645,29152,29343]);
+], [26645,29152,29343,30114]);
 RPF_REGISTER("g|2149", [
 {
 partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,

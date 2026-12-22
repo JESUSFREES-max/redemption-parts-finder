@@ -972,8 +972,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield IS fitted (the glass form differs on cars with the camera-based driver-assist system - the camera bracket and frit differ, so the VIN and the camera fitment are the referee); no glass number was verified in this build - after any windshield renewal the driver-assist camera is aimed/calibrated per Honda procedure before the car is returned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Windshield - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield IS fitted (its form differs by the camera / sensor equipment mounted on it - the equipment on the actual car is the referee, and a camera-equipped windshield needs its calibration after renewal); no glass number was verified in this build - glass is condemned on proven crack, chip-in-sightline or delamination evidence, and any camera calibration is part of the job, never skipped. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11091,26029,26232,26466,26691,26883,27100,27322,27532,27768,27967,28173,28376,28592,28790,28992,29174,29366,29527,29725,29933]);
+], [11091,26029,26232,26466,26691,26883,27100,27322,27532,27768,27967,28173,28376,28592,28790,28992,29174,29366,29527,29725,29933,30148]);
 RPF_REGISTER("g|1030", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,

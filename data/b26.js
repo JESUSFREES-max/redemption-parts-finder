@@ -1641,8 +1641,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this entry carries the specification only: the ball joints, tie-rod ends and bushings on this generation are sealed-for-life designs with no grease fittings, so there is no chassis grease service to buy - a joint is condemned on proven play or torn-boot evidence, by joint, and renewed, never greased back to life. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Chassis Lubrication (Spec) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry carries the chassis lubrication specification only: the sealed joints on this family are not grease-serviceable in the standard form, and the propeller shaft joints on the all-wheel-drive forms follow the Toyota service information for the actual drivetrain (the service information is the referee - no grease figure is printed here because none was verified in a primary source read in this build). (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28948,29156,29346,29486,29701,29907]);
+], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28948,29156,29346,29486,29701,29907,30120]);
 RPF_REGISTER("g|2102", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1783,8 +1793,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> liftgate support struts ARE fitted on the HATCHBACK forms only (the sedan uses trunk struts/springs and the coupe its own form - the body on the actual car is the referee); their numbers were not verified in this build - a strut is condemned on proven failure to hold the gate open, renewed in pairs, and the gate is supported before one is removed. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Liftgate Support Strut - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> liftgate support struts ARE fitted (powered-liftgate forms use a different spindle drive arrangement - the tailgate form on the actual car is the referee); no strut number was verified in this build - struts are renewed in pairs on proven holding evidence, and a liftgate is never propped as a repair. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26451,26655,26860,27014,27231,27679,27970,28150,28533,28749,29194,29351,29489,29910]);
+], [26451,26655,26860,27014,27231,27679,27970,28150,28533,28749,29194,29351,29489,29910,30125]);
 RPF_REGISTER("g|2112", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

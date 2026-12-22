@@ -766,8 +766,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> transaxle axle seals ARE fitted where the CV axles enter the case (forms differ by side and transmission); their numbers were not verified in this build - a seal is renewed whenever its axle comes out on a proven leak, never reused, and the leak is proven to be the seal and not the axle surface first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Transmission Axle Seal (Front Diff) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front axle / differential side seals ARE fitted where the CV axles pass into the transaxle (forms differ by side and transmission); no seal number was verified in this build - a seal is renewed whenever its axle comes out, never reused, and a leak is proven to the seal face before the axle is blamed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26014,26197,26532,26841,26995,27212,27421,27645,27858,28072,28263,28488,28726,28939,29128,29264,29896]);
+], [26014,26197,26532,26841,26995,27212,27421,27645,27858,28072,28263,28488,28726,28939,29128,29264,29896,30104]);
 RPF_REGISTER("g|2038", [
 {
 partId: 'clutch-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

@@ -928,5 +928,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hoses ARE fitted between the engine and the heater core (forms differ by engine, and molded sections differ from bulk hose); their numbers were not verified in this build - a hose is condemned on proven swelling, softness or leak evidence at its joint, and the core is proven clear before hoses alone are blamed for poor heat. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Heater Hose - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Heater Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted (their routing differs by powertrain - the powertrain on the actual car is the referee); no hose number was verified in this build - a hose is condemned on proven swelling, cracking or leak evidence, and its clamps are renewed with it. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25875,26218,26457,26677,26867,27084,27306,27516,27737,27947,28157,28363,28577,28756,28970,29166,29358,29537,29711,29917]);
+], [25875,26218,26457,26677,26867,27084,27306,27516,27737,27947,28157,28363,28577,28756,28970,29166,29358,29537,29711,29917,30132]);

@@ -946,3 +946,25 @@ rows: [
 companion: '<b>Held honestly:</b> an A/C compressor IS fitted (form differs by engine, and the refrigerant and oil specification follow the under-hood label, which is the referee); its number was not verified in this build, and no refrigerant type is printed because the label on the actual car governs - a compressor is condemned on proven clutch, pressure or seizure evidence after the charge level and its wiring are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25892,26242,26477,26553,26893,27110,27283,27492,27714,27926,28184,28387,28544,28768,28972,29184,29375,29499,29734,29942]);
+RPF_REGISTER("g|2171", [
+{
+partId: 'wiper-blades', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Wiper Blades (general view) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Wiper Blades (general view) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Wiper Blades (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Wiper Blades (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front and rear wiper blades on this car are covered in the wiper-blades-front and wiper-blades-rear entries - order from those entries. This general view exists so the blades are findable under either name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Wiper Blades (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Wiper Blades (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Wiper Blades (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Wiper Blades (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the wiper blades on this car are covered in the wiper-blades-front and wiper-blades-rear entries - order from those entries. This general view exists so the blades are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29927,30142]);

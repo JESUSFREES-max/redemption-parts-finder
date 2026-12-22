@@ -868,8 +868,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this entry carries the oil specification only: the grade and approval for the actual engine are read from the oil filler cap and the owners manual for that car, which are the referee - no viscosity figure is printed in this build because it was not verified in a primary Honda source read here. Oil is condemned on level, condition and the maintenance minder, never on colour alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Engine Oil - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Engine Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry carries the engine oil specification only: the oil grade and specification for this engine family are printed in the owner manual for the actual car (the manual is the referee - no viscosity figure is printed here because none was verified in a primary Toyota source read in this build); capacity is read from the same manual with the filter change stated. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26643,26846,27000,27217,27426,27666,27879,28344,29529,29685,29900]);
+], [26643,26846,27000,27217,27426,27666,27879,28344,29529,29685,29900,30111]);
 RPF_REGISTER("g|2167", [
 {
 partId: 'drain-plug-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,

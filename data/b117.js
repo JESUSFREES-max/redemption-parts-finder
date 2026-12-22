@@ -1004,5 +1004,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this entry carries specifications only - capacities, torque figures and clearances for the actual engine are read from the Honda service information for that VIN, which is the referee; no figure is printed in this build because none was verified in a primary Honda source read here. No part is bought for this entry. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Engine Specifications - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry carries service specifications only (capacities, torque figures and clearances are read from the Toyota service information for the actual engine - nothing is printed here from memory); the engine fitted to the actual car is the referee. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28943,29342,29530,29901]);
+], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28943,29342,29530,29901,30112]);

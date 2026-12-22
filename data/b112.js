@@ -900,8 +900,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> idler / guide pulleys ARE fitted in the accessory drive on some engine forms (the count and positions differ by engine); their numbers were not verified in this build - a pulley is condemned on proven bearing roughness or wobble evidence with the belt off, by position. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Idler Pulley - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Idler Pulley - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> idler / guide pulleys ARE fitted in the gasoline accessory drive (forms differ by position); no pulley number was verified in this build - a pulley is condemned on proven bearing roughness or wobble evidence by position, with the belt off, never by noise alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25856,26217,26676,26866,27083,27305,27515,27736,27946,28156,28362,28576,28755,28969,29357,29710,29916]);
+], [25856,26217,26676,26866,27083,27305,27515,27736,27946,28156,28362,28576,28755,28969,29357,29710,29916,30131]);
 RPF_REGISTER("g|2067", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

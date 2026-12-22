@@ -1276,8 +1276,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front wiper blades ARE fitted (driver and passenger lengths differ, and no length figure is printed because none was verified in a primary Honda source read in this build - the blade length is measured off the old blade or read in the owners manual, which is the referee); blades are condemned on proven streaking, chatter or torn rubber evidence, renewed as a pair. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Front Wiper Blades - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Wiper Blades - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front wiper blades ARE fitted (driver and passenger lengths differ - the lengths are printed in the owner manual for the actual car); no blade number was verified in this build - blades are condemned on proven streaking, chatter or torn rubber evidence, and the arm tension and windshield are proven before a second set is blamed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26025,26078,26686,26878,27095,27317,27527,27763,27962,28168,28371,28587,28785,28987,29169,29361,29522,29720,29928]);
+], [26025,26078,26686,26878,27095,27317,27527,27763,27962,28168,28371,28587,28785,28987,29169,29361,29522,29720,29928,30143]);
 RPF_REGISTER("g|2125", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

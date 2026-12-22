@@ -1288,8 +1288,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> BOTH DESIGNS: a rear wiper IS fitted on the HATCHBACK forms only - the sedan and coupe have no rear wiper and nothing to buy for this part type. On the hatchback, no blade length figure is printed because none was verified in this build; the old blade is measured before ordering. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Rear Wiper Blade - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear wiper blade IS fitted on this hatchback form; its number was not verified in this build - the blade is condemned on proven streaking or torn rubber evidence, and the rear washer spray is proven with it. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26687,26879,27096,27764,27963,28588,28786,29170,29362,29523,29929]);
+], [26687,26879,27096,27764,27963,28588,28786,29170,29362,29523,29929,30144]);
 RPF_REGISTER("g|2158", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,

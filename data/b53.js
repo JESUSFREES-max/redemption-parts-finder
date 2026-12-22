@@ -696,8 +696,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (halogen and LED forms differ completely, by side and trim); their numbers were not verified in this build - an assembly is condemned on proven lens, reflector or LED-driver evidence after its wiring and aim are proven, by side, and aim is set after renewal. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Headlight Assembly - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (forms differ by side, trim and lamp type - the lamp on the actual car is the referee); no assembly number was verified in this build - an assembly is condemned on proven lens, reflector, adjuster or internal LED evidence by side, and its aim is proven after any renewal. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160,28580,28779,28981,29195,29382,29515,29714,29920]);
+], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160,28580,28779,28981,29195,29382,29515,29714,29920,30135]);
 RPF_REGISTER("g|2026", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

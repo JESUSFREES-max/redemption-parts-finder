@@ -867,8 +867,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Reduction Gear Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the reduction gears on this car live inside the transaxle (the Hybrid eCVT power-split device and the automatic both carry their reduction gearing internally) and share the transaxle fluid - there is no separate reduction-gear fluid service apart from the transaxle service covered in the transmission-fluid entry. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Reduction Gear Fluid - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Reduction Gear Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Reduction Gear Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Reduction Gear Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> reduction gear fluid IS a service item inside the hybrid transaxle on the Hybrid and Prime forms (on those forms it is serviced with the transmission fluid arrangement - the powertrain on the actual car is the referee; gasoline forms have no separate reduction gear case); no separate fluid product number was verified in this build, so none is printed. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26647,29154,29345,29699]);
+], [26647,29154,29345,29699,30117]);
 RPF_REGISTER("g|2152", [
 {
 partId: 'e-lsd-fluid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
@@ -899,5 +909,15 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'e-LSD Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> NOT APPLICABLE as an electronic-LSD fluid on this car - the quattro rear differential is a mechanical unit covered in the rear-differential entries; no fluid is printed here. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'e-LSD Fluid - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'e-LSD Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'e-LSD Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'e-LSD Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronically controlled coupling / e-LSD arrangement IS fitted on certain all-wheel-drive forms of this family (fitment is by drivetrain form, so the actual car is the referee); no e-LSD-specific fluid number was verified in this build, so none is printed - the specification for the actual unit is read from the Toyota service information, never assumed. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28485,28936,29424]);
+], [28485,28936,29424,30101]);

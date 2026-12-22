@@ -1621,3 +1621,25 @@ rows: [
 companion: '<b>Held honestly:</b> on this front-wheel-drive-based car the front axle is driven through the transaxle and shares the transmission fluid - there is no separate front axle fluid service. See the transmission-fluid entry. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26638,26834,26988,27205,27414,27638,27851,28065,28256,28481,28719,28932,29257,29420,29649]);
+RPF_REGISTER("g|2170", [
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Exterior Light Bulbs (general view) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Exterior Light Bulbs (general view) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Exterior Light Bulbs (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Exterior Light Bulbs (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the individual exterior bulbs on this car are covered in the headlight-bulb, turn-signal-bulb, brake-light-bulb and license-plate-bulb entries - order from those entries. This general view exists so the bulbs are findable under one name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Exterior Light Bulbs (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exterior Light Bulbs (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exterior Light Bulbs (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exterior Light Bulbs (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the exterior bulbs on this car are covered in their own entries (headlight, turn signal, brake light, license plate, fog) - order from those entries. This general view exists so the bulbs are findable under the tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29926,30141]);

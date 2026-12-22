@@ -648,8 +648,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a front pump / input seal arrangement IS fitted on the CVT forms (the manual cars carry an input shaft seal instead); no number was verified in this build - the seal form on the actual transmission is the referee, confirmed by VIN, and a seal is condemned on proven leak evidence at its joint, never on mileage alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Transmission Front Pump Seal - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front pump / input seal IS fitted on the gasoline automatic forms (the Hybrid and Prime eCVT forms have no conventional front pump - the powertrain on the actual car is the referee); no seal number was verified in this build - the seal is renewed whenever the transmission and converter separate, never reused. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341,28490,28728,28941,29130,29266,29658,29898]);
+], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341,28490,28728,28941,29130,29266,29658,29898,30106]);
 RPF_REGISTER("g|2066", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

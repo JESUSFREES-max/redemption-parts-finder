@@ -378,8 +378,18 @@ rows: [
 { brand: 'Ford', part: 'Cabin Air Filter — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no cabin filter number — and no cabin filter at all — was verified in a primary Ford source read this run: the 2000 Owner Guide\'s climate-control section and Motorcraft part-numbers table list no cabin filter for any engine, and the Diesel Supplement never mentions one. Secondary sources conflict (some aftermarket catalogs list a filter for 1999-2003 Super Duty trucks; others report no factory cabin filter in this generation, or a dealer-installed kit only), so neither a number nor a blanket no-filter claim is printed as verified. Inspect the truck and confirm by VIN in the Ford catalog before buying anything sold as a cabin filter for this truck. Grey rows are placeholders only.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Cabin Air Filter - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Cabin Air Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cabin air filter IS fitted behind the glove box; its number was not verified in this build - the filter is renewed on the service interval or on proven odor / airflow evidence, and the door and arrow direction are proven on refit. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11895,11943,11972,12078,12123,12162,12298,19084,25858]);
+], [11895,11943,11972,12078,12123,12162,12298,19084,25858,30109]);
 RPF_REGISTER("g|1133", [
 {
 partId: 'timing-belt-kit', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,

@@ -1239,8 +1239,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine coolant IS specified for this car (a long-life premixed coolant of the Honda type); no product number or capacity figure was verified in this build, so none is printed - coolant is condemned on proven contamination, acidity or leak evidence, and the system is pressure-tested before any part is blamed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Coolant / Antifreeze - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coolant / Antifreeze - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine coolant IS a service item on all forms of this family (the gasoline, Hybrid and Prime forms share the pink long-life coolant family, and the hybrid forms carry a separate inverter circuit covered in the ev-system-coolant entry); no product number was verified in this build, so none is printed - the coolant type is read from the reservoir cap and the owner manual for the actual car, and coolants are never mixed by color alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26848,27002,27219,27428,28346,29687,29902]);
+], [26848,27002,27219,27428,28346,29687,29902,30113]);
 RPF_REGISTER("g|2150", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,

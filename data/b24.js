@@ -1148,5 +1148,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> BOTH DESIGNS: this generation was sold with halogen projector headlights on most trims and full LED headlights on the higher trims - the LED forms have no replaceable bulb (the assembly is the service part), while the halogen forms take a replaceable bulb whose type was not verified in this build, so no bulb type is printed. The lamp on the actual car is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Headlight Bulb - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the headlamp arrangement differs by form and trim on this generation (bulb-serviceable and sealed LED forms both exist - the lamp fitted to the actual car is the referee); no bulb number was verified in this build, so none is printed - the bulb type is read from the lamp and the owner manual before anything is ordered, and a sealed LED lamp is serviced as an assembly (see headlight-assembly). When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28980,29713,29919]);
+], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28980,29713,29919,30134]);

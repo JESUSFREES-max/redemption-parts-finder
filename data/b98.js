@@ -1061,5 +1061,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake fluid IS a service item on this car. HOUSE PICK RULE (De, 2026-12-20): DOT 4 is the preferred fill on cars that call for DOT 3 - the one-way rule, never DOT 3 where DOT 4 is specified. No product number is printed in this build because the brake-fluid entry\'s verified rows were not re-verified here - fluid is condemned on proven moisture/streak testing, and the system is bled in the maker\'s sequence after hydraulic work. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Brake Fluid - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake fluid IS a service item on all forms: Toyota specifies DOT 3 for this family, and DOT 4 is our preferred pick on a DOT 3 car (the one-way rule - DOT 4 goes into a DOT 3 system, never the reverse where DOT 4 is specified); no product number was verified in this build, so none is printed - fluid is renewed from a sealed container, and a spongy pedal is proven to air, hoses and the master cylinder before fluid alone is blamed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26648,26853,27007,27224,27433,27672,27885,28351,29689]);
+], [26648,26853,27007,27224,27433,27672,27885,28351,29689,30118]);

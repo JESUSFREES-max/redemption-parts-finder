@@ -1680,5 +1680,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> transmission fluid IS a service item (the 8-speed automatic and the Hybrid eCVT take different fluids/procedures); the exact fluid specification was not verified in this build - never guess a fluid spec or substitute a universal ATF, the transmission type on the actual car is the referee, and fluid level on the 8-speed is set at a specified temperature. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Transmission Fluid - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transmission fluid IS a service item (the specification differs completely by transmission form - gasoline automatic versus hybrid eCVT - so the transmission on the actual car is the referee); no fluid product number was verified in this build, so none is printed - the specification and the temperature-checked level procedure are read from the Toyota service information, and fluid is never substituted across transmission forms. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26850,27004,27221,27430,27669,27882,28348,29688]);
+], [26850,27004,27221,27430,27669,27882,28348,29688,30115]);
