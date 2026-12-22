@@ -945,8 +945,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheel bearing & hub assemblies ARE fitted in this range; no hub number was verified in this build, so none is printed - a hub is condemned on proven play / noise evidence pinpointed to the corner (load-transfer test), never on a humming complaint alone. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Wheel Bearing & Hub Assembly - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel hub assemblies ARE fitted at every corner in this range (front driven hubs differ from rear on 2WD vs 4WD forms); no hub number was verified in this build, so none is printed - a hub is condemned on proven play / noise evidence loaded the way the bearing is loaded in service, and an ABS tone fault traced to the hub is the same job. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26588,26779,27023,27240,27449,27656,27869,28097,28299,28499,28691,28892,29089,30042,30262,30483,30667]);
+], [26588,26779,27023,27240,27449,27656,27869,28097,28299,28499,28691,28892,29089,30042,30262,30483,30667,30867]);
 RPF_REGISTER("g|2161", [
 {
 partId: 'differential-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,

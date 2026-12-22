@@ -2169,5 +2169,555 @@ rows: [
 { brand: 'GM (OEM)', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a coolant surge tank / reservoir IS fitted on every form in this range; no tank number was verified in this build, so none is printed - a tank is condemned on proven cracking or leak evidence at its seams and hose necks first. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Coolant Flange - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant flange / outlet sealing applies to the engines in this range (form follows the engine - several forms use a bolted outlet housing rather than a separate flange); no flange number was verified in this build, so none is printed - a flange-area leak is proven by pressure test and trace evidence pinpointed to the joint before parts are ordered. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Coolant Temperature Sensor Seal - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Coolant Temperature Sensor Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Coolant Temperature Sensor Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Coolant Temperature Sensor Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: coolant temperature sensor sealing for this truck rides with the coolant-temperature-sensor entry - order from that entry. This general view exists so the seal is findable under either tree name; a disturbed sensor always gets a new seal. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Thermostat O-Ring - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> thermostat housing sealing IS fitted on every engine in this range (seal form follows the housing); no seal size or number was verified in this build, so none is printed - a disturbed housing always gets a new seal, and a housing leak is proven by pressure test before the seal is blamed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Water Pump Union O-Ring - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> water pump union / crossover sealing applies to the engines in this range with a bolted pump union (form follows the engine); no O-ring size or number was verified in this build, so none is printed - every disturbed union gets a new O-ring, lubricated at assembly. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Water Pump Mounting Gasket - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> water pump mounting sealing IS fitted on every engine in this range (gasket vs sealant form follows the engine); no number was verified in this build, so none is printed - the engine fitted is the referee, and a pump-area leak is proven by trace evidence pinpointed to the mounting joint first. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Coolant Flange Seal - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Coolant Flange Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Coolant Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Coolant Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: coolant flange sealing for this truck rides with the coolant-flange entry - order from that entry. This general view exists so the seal is findable under either tree name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Coolant Pipe - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rigid coolant pipes / crossover tubes ARE fitted on the engines in this range (routing and form follow the engine); no pipe number was verified in this build, so none is printed - a pipe is condemned on proven corrosion or leak evidence at its seals first, because the seals fail long before the pipe does. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Radiator Hose Seal - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Radiator Hose Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Radiator Hose Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Radiator Hose Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: radiator hose sealing for this truck rides with the upper- and lower-radiator-hose entries - the hoses seal on their barbs with clamps, there is no separate hose seal to order apart from a hose on most forms. This general view exists so the seal is findable under either tree name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Heater Hose Connector - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Heater Hose Connector - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Heater Hose Connector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Heater Hose Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hose quick-connectors ARE fitted on every form in this range (the plastic quick-connect fittings at the heater core and surge tank are a known age-failure point on this platform); no connector number was verified in this build, so none is printed - a connector is condemned on proven cracking / leak evidence, and both sides of a disturbed pair are renewed together. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Rear Brake Shoes - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Brake Shoes - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Brake Shoes - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> every form in this range uses rear DISC brakes with an integrated electric parking brake in the rear calipers - there are no rear brake shoes (no drum service brakes and no separate drum-in-hat parking brake shoes) on this truck. Rear braking is covered in the rear-brake-pads and rear-brake-rotors entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Brake Caliper - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted on every form in this range (front and rear forms differ, and the rear calipers carry the electric parking brake motors); no caliper number was verified in this build, so none is printed - a caliper is condemned on proven piston-seizure, leak or uneven-wear evidence after slides and hoses are proven free, never on a pull complaint alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Brake Hose - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted on every form in this range (front and rear positions differ); no hose number was verified in this build, so none is printed - a hose is condemned on proven cracking, swelling or internal-restriction evidence (a hose that acts as a one-way valve holds its caliper on), and hoses are renewed in axle pairs. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Brake Master Cylinder - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted on every form in this range (on many forms it works with an integrated electric boost unit rather than a vacuum booster); no cylinder number was verified in this build, so none is printed - a master cylinder is condemned on proven internal-bypass evidence (pedal sink with no external leak) after the ABS unit is ruled out. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Brake Booster - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake boost on this range is provided by an integrated electric boost / master-cylinder unit on most forms rather than a standalone vacuum booster (the form follows the build); no booster number was verified in this build, so none is printed - the equipment on the actual truck is the referee, and a boost fault is proven by pedal-effort and scan evidence before the unit is condemned. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'ABS Wheel Speed Sensor - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at every wheel in this range (front sensors on some forms are part of the hub assembly harness); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal evidence against the tone ring / hub bearing after wiring is proven, never on an ABS code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Shock Absorber - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shock absorbers ARE fitted on every form in this range (front strut-form and rear shock forms differ, and premium trims carry adaptive / magnetic dampers that are NOT interchangeable with standard shocks); no shock number was verified in this build, so none is printed - the suspension package on the actual truck is the referee, and a shock is condemned on proven leak or damping-loss evidence, renewed in axle pairs. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Strut Assembly - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut assemblies ARE fitted on every form in this range (coil-over strut form; complete-assembly vs bare-strut routes differ); no assembly number was verified in this build, so none is printed - an assembly is condemned on proven damper, mount or spring evidence, and the complete-assembly route is priced against the bare strut plus mount before ordering. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Control Arm - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> control arms ARE fitted on every form in this range (upper and lower, front - stamped, cast and forged forms differ by suspension package and are NOT interchangeable); no arm number was verified in this build, so none is printed - the material / form on the actual truck is the referee, and an arm is condemned on proven bushing, ball-joint or damage evidence. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Ball Joint - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ball joints ARE fitted on every form in this range (upper and lower front; on several forms a joint is serviced only with its control arm); no joint number was verified in this build, so none is printed - the service form on the actual truck is the referee, and a joint is condemned on proven play measured with the suspension loaded the way GM specifies, never on a visual guess. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Tie Rod End - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted on every form in this range; no end number was verified in this build, so none is printed - an end is condemned on proven play evidence, renewed in pairs where wear matches, and an alignment follows any tie-rod work. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Inner Tie Rod - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Inner Tie Rod - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inner tie rods ARE fitted on every form in this range (they thread to the electric steering rack); no tie rod number was verified in this build, so none is printed - an inner rod is condemned on proven play evidence with the boot removed, and a torn boot found at the same time is renewed with it. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Sway Bar Link - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar (stabilizer) links ARE fitted front and rear in this range; no link number was verified in this build, so none is printed - a link is condemned on proven play / rattle evidence over bumps with the bar loaded, and links are renewed in axle pairs. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Sway Bar Bushing - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar bushings ARE fitted front and rear in this range (bar diameter follows the suspension package, so bushing size follows the bar); no bushing size or number was verified in this build, so none is printed - the bar diameter on the actual truck is measured before ordering, never guessed from the trim name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Wheel Bearing & Hub Assembly - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel hub assemblies ARE fitted at every corner in this range (front driven hubs differ from rear on 2WD vs 4WD forms); no hub number was verified in this build, so none is printed - a hub is condemned on proven play / noise evidence loaded the way the bearing is loaded in service, and an ABS tone fault traced to the hub is the same job. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Strut / Shock Mount - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Strut / Shock Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, and mounts are renewed whenever a strut is replaced for wear. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Front Control Arm - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the front control arms for this truck are covered in the control-arm entry - order from that entry. This general view exists so the arms are findable under either tree name; upper and lower forms differ and are not interchangeable. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Front Suspension Strut - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the front struts for this truck are covered in the strut-assembly entry - order from that entry. This general view exists so the strut is findable under either tree name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Rear Shock Absorber - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the rear shock absorbers for this truck are covered in the shock-absorber entry - order from that entry. This general view exists so the rear shocks are findable under either tree name; adaptive / magnetic dampers are not interchangeable with standard shocks. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Rear Shock Mount - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock mounting hardware IS fitted on every form in this range (upper mount form follows the shock type); no mount number was verified in this build, so none is printed - mounting hardware is renewed whenever a rear shock is replaced and the old hardware shows corrosion or thread damage. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Power Steering Pump - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Power Steering Pump - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Power Steering Pump - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Power Steering Pump - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> every form in this range uses ELECTRIC power steering (a motor-assisted steering rack) - there is no hydraulic power steering pump, no hydraulic lines and no power steering fluid to buy on this truck. Steering assist faults are covered in the steering-rack entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'steering-rack', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Rack & Pinion Steering Gear - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric rack-and-pinion steering gear IS fitted on every form in this range; no rack number was verified in this build, so none is printed - a rack is condemned on proven play, assist or scan evidence after tie rods and column causes are ruled out, and a rack replacement is followed by the GM-required programming / calibration and an alignment. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Battery Cables - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables ARE fitted on every form in this range (the negative cable carries the battery current sensor on these trucks, so cable form is not a generic cut-to-length part); no cable number was verified in this build, so none is printed - a cable is condemned on proven voltage-drop evidence under load, never on surface corrosion alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Ignition Switch - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> starting on this range is by push-button on most forms (key-cylinder forms exist on base trims), with the switch / button feeding the body and engine modules rather than switching starter current directly; no switch number was verified in this build, so none is printed - the trim form on the actual truck is the referee, and a switch fault is proven by scan and circuit evidence before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Door Lock Actuator - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power door lock actuators (latch-integrated on these trucks) ARE fitted at every door in this range; no actuator number was verified in this build, so none is printed - an actuator is condemned on proven command-without-action evidence after wiring at the door jamb is proven, because broken jamb wires impersonate a dead actuator. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Electrical Connector / Housing - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connectors and housings ARE fitted throughout this range (form is connector-specific - there is no universal connector for a truck); no connector number was verified in this build, so none is printed - the connector on the actual truck is identified by its cavity count, colour and lock form before ordering, and a connector is condemned on proven pin-fit / corrosion evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Ground Strap - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine and body ground straps ARE fitted on every form in this range; no strap number was verified in this build, so none is printed - a ground is condemned on proven voltage-drop evidence under load after its mounting points are cleaned to bright metal, because a painted or corroded mount impersonates a bad strap. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Spark Plug Wire Set - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> every engine in this range is coil-on-plug (coil-over-plug on the V6/V8s and the 2.7L, coil packs with short boots on the diesel glow system has no ignition wires at all) - there are no spark plug wires to buy on this truck. Ignition is covered in the ignition-coils and spark-plugs entries. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Distributor Cap & Rotor - 2019-2024 GMC Sierra 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500',
+rows: [
+{ brand: 'GM (OEM)', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Distributor Cap & Rotor - NOT EQUIPPED on the 2019-2024 GMC Sierra 1500', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no engine in this range has a distributor - ignition timing is fully electronic and coil-on-plug. There is no cap or rotor to buy on this truck. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Ignition Control Module - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Ignition Control Module - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Ignition Control Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Ignition Control Module - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ignition control on this range is a function of the engine control module driving the coils directly - there is no separate service ignition module on most forms; no module number was verified in this build, so none is printed - an ignition fault is proven by coil, power, ground and command evidence before any module is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Fuel Pump - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an in-tank electric fuel pump module IS fitted on the gasoline forms in this range (the diesel uses a lift pump in its fuel module with a separate high-pressure pump); no pump number was verified in this build, so none is printed - a pump is condemned on proven pressure / volume evidence after power, ground and filter causes are ruled out, never on a no-start alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Fuel Injector - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted on every engine in this range (direct injection on the gasoline engines and the diesel - high-pressure forms that are NOT interchangeable with port injectors); no injector number was verified in this build, so none is printed - an injector is condemned on proven balance / leak / electrical evidence, and disturbed direct injectors get new seals every time. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Fuel Pressure Regulator - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel pressure regulation on this range is electronic - the module-controlled pump and the high-pressure pump regulation are managed by the engine module rather than a standalone vacuum regulator; no regulator number was verified in this build, so none is printed - a pressure fault is proven by commanded-vs-actual pressure scan evidence before any part is condemned. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Mass Air Flow (MAF) Sensor - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the mass air flow sensor for this truck is covered in the mass-air-flow-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; the diagnostic standard is the same - proven scan-plausibility evidence, never a lean code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Fuel Level Sending Unit - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted on every form in this range (it rides with the in-tank pump module on most forms); no sender number was verified in this build, so none is printed - a sender is condemned on proven sweep evidence across its range after the cluster and wiring are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'High-Pressure Fuel Pump - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on the direct-injected gasoline engines and the Duramax diesel in this range; no pump number was verified in this build, so none is printed - a pump is condemned on proven commanded-vs-actual rail-pressure evidence after the low-pressure supply is proven, and its follower / lifter is inspected at the same job. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'HPFP Cam Follower - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam follower / roller lifter drives the high-pressure fuel pump on the direct-injected engines in this range; no follower number was verified in this build, so none is printed - a follower is inspected whenever the high-pressure pump is off, and a worn follower found there condemns the pump inspection with it, because a scored follower destroys a new pump. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Fuel Injector Seal Kit - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> direct-injector seal kits ARE fitted on every direct-injected engine in this range (seal form follows the injector); no kit number was verified in this build, so none is printed - seals are one-time-use: every removed direct injector goes back with a new seal kit, fitted with the correct sizing tool, never dry-forced. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'HPFP Mounting Seal - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: high-pressure fuel pump mounting sealing for this truck rides with the high-pressure-fuel-pump entry - order from that entry. This general view exists so the seal is findable under either tree name; a disturbed pump always gets a new mounting seal. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Fuel Pump Flange Seal - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the fuel pump module flange seal for this truck rides with the fuel-pump entry - order from that entry. This general view exists so the seal is findable under either tree name; a disturbed module always gets a new flange seal. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Catalytic Converter - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted on every form in this range (gasoline forms carry close-coupled and underfloor converters; the diesel carries its oxidation catalyst / DPF assembly - different parts under one tree name); no converter number was verified in this build, so none is printed - a converter is condemned on proven efficiency / restriction evidence after misfire and fuel causes are fixed first, because a converter killed by a misfire dies the same way twice. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Oxygen (O2) Sensor - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oxygen sensors ARE fitted on the gasoline forms in this range (upstream air/fuel and downstream forms differ and are NOT interchangeable); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven response evidence after exhaust leaks and wiring are ruled out, never on an efficiency code alone, which condemns the converter, not the sensor. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Oxygen Sensor - Upstream (Air/Fuel) - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the upstream air/fuel sensors for this truck are covered in the oxygen-sensor entry - order from that entry. This general view exists so the upstream sensor is findable under either tree name. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Oxygen Sensor - Downstream - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oxygen Sensor - Downstream - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW: the downstream oxygen sensors for this truck are covered in the oxygen-sensor entry - order from that entry. This general view exists so the downstream sensor is findable under either tree name. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Muffler - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler IS fitted on every form in this range (form and inlet/outlet layout follow the engine and cab/bed form); no muffler number was verified in this build, so none is printed - a muffler is condemned on proven internal-rattle, restriction or corrosion evidence, and the whole exhaust layout on the actual truck is the referee. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Exhaust Manifold - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust manifolds ARE fitted on every engine in this range (the turbocharged engines integrate the manifold with the turbo mounting; the diesel manifold differs again); no manifold number was verified in this build, so none is printed - a manifold is condemned on proven cracking / warpage evidence, broken studs are planned into the same job, and manifold gaskets are renewed every time a manifold comes off. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [174,175,176,177,1186,1187,1188,1189,1190,1191,1192,1193,1194,1195,1199,1200,1201,7192,7193,7194,7195,7196,7197,7198,7199,7200,7201,7202,7203,7204,7205,7206,7207,7208,7209,7210,7211,9434,9435,9436,9437,9438,9439,9440,9441,9442,9443,9444,9445,9446,9447,9448,9449,9450,9451,9452,9453,12190,12191,12192,12193,12194,12195,12196,12197,12198,12199,12200,12201,12202,12203,12204,12205,12206,12207,12208,12209,12210,12211,12212,12213,12214,12215,12216,12217,12218,12219,12220,18193,18194,18195,18196,18197,18198,18199,18200,18201,18202,18203,18204,18205,18206,18207,18208,18209,18210,18211,18212,18213,18214,18215,18216,18217,18218,18219,18220,18221,18222,18223,18224,18225,18226,18227,18228,18229,18230,18231,18232,18233,18234,24972,24973,24974,24975,24976,24977,24978,24979,24980,24981,24982,24983,24984,24985,24986,24987,24988,24989,24990,24991,24992,24993,24994,24995,24996,24997,30789,30790,30791,30792,30793,30794,30795,30796,30797,30798,30799,30800,30801,30802,30803,30804,30805,30806,30807,30808,30809,30810,30811,30812,30813,30814,30815,30816,30817,30818,30819,30820,30821,30822,30823,30824,30825,30826,30827,30828,30829,30830,30831,30832,30833,30834,30835,30836,30837,30838,30839,30840,30841,30842,30843]);
+], [174,175,176,177,1186,1187,1188,1189,1190,1191,1192,1193,1194,1195,1199,1200,1201,7192,7193,7194,7195,7196,7197,7198,7199,7200,7201,7202,7203,7204,7205,7206,7207,7208,7209,7210,7211,9434,9435,9436,9437,9438,9439,9440,9441,9442,9443,9444,9445,9446,9447,9448,9449,9450,9451,9452,9453,12190,12191,12192,12193,12194,12195,12196,12197,12198,12199,12200,12201,12202,12203,12204,12205,12206,12207,12208,12209,12210,12211,12212,12213,12214,12215,12216,12217,12218,12219,12220,18193,18194,18195,18196,18197,18198,18199,18200,18201,18202,18203,18204,18205,18206,18207,18208,18209,18210,18211,18212,18213,18214,18215,18216,18217,18218,18219,18220,18221,18222,18223,18224,18225,18226,18227,18228,18229,18230,18231,18232,18233,18234,24972,24973,24974,24975,24976,24977,24978,24979,24980,24981,24982,24983,24984,24985,24986,24987,24988,24989,24990,24991,24992,24993,24994,24995,24996,24997,30789,30790,30791,30792,30793,30794,30795,30796,30797,30798,30799,30800,30801,30802,30803,30804,30805,30806,30807,30808,30809,30810,30811,30812,30813,30814,30815,30816,30817,30818,30819,30820,30821,30822,30823,30824,30825,30826,30827,30828,30829,30830,30831,30832,30833,30834,30835,30836,30837,30838,30839,30840,30841,30842,30843,30844,30845,30846,30847,30848,30849,30850,30851,30852,30853,30854,30855,30856,30857,30858,30859,30860,30861,30862,30863,30864,30865,30866,30867,30868,30869,30870,30871,30872,30873,30874,30875,30876,30877,30878,30879,30880,30881,30882,30883,30884,30885,30886,30887,30888,30889,30890,30891,30892,30893,30894,30895,30896,30897,30898]);

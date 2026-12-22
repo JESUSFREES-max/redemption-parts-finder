@@ -634,8 +634,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> catalytic converters ARE fitted on every engine in this range (count and form follow the engine); no converter number was verified in this build, so none is printed - a converter is condemned on proven restriction / efficiency evidence with upstream causes (misfire, oil/coolant consumption) ruled out first. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Catalytic Converter - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted on every form in this range (gasoline forms carry close-coupled and underfloor converters; the diesel carries its oxidation catalyst / DPF assembly - different parts under one tree name); no converter number was verified in this build, so none is printed - a converter is condemned on proven efficiency / restriction evidence after misfire and fuel causes are fixed first, because a converter killed by a misfire dies the same way twice. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141,29330,29472,29673,29870,30076,30297,30516,30701]);
+], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28954,29141,29330,29472,29673,29870,30076,30297,30516,30701,30893]);
 RPF_REGISTER("g|2117", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -836,8 +846,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electric rack & pinion steering gear IS fitted on every form in this range; no rack number was verified in this build, so none is printed - a rack is condemned on proven play, assist or signal evidence with tie rods, power and ground ruled out first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Rack & Pinion Steering Gear - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric rack-and-pinion steering gear IS fitted on every form in this range; no rack number was verified in this build, so none is printed - a rack is condemned on proven play, assist or scan evidence after tie rods and column causes are ruled out, and a rack replacement is followed by the GM-required programming / calibration and an alignment. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698,28899,29095,29305,29456,29848,30049,30269,30490,30674]);
+], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698,28899,29095,29305,29456,29848,30049,30269,30490,30674,30874]);
 RPF_REGISTER("g|2119", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

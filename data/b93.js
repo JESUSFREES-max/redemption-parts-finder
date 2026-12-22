@@ -1314,8 +1314,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted on every form in this range (electric steering rack); no number was verified in this build, so none is printed - an end is condemned on proven play evidence, and alignment is counted in the whole job. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Tie Rod End - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted on every form in this range; no end number was verified in this build, so none is printed - an end is condemned on proven play evidence, renewed in pairs where wear matches, and an alignment follows any tie-rod work. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25879,26131,26775,27019,27236,27445,27652,27865,28093,28295,28495,28687,28889,30258,30479,30663]);
+], [25879,26131,26775,27019,27236,27445,27652,27865,28093,28295,28495,28687,28889,30258,30479,30663,30863]);
 RPF_REGISTER("g|1962", [
 {
 partId: 'brake-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1556,8 +1566,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake hoses ARE fitted on every form in this range; no hose number was verified in this build, so none is printed - a hose is condemned on proven cracking, swelling or internal-restriction evidence (a restricted hose holds a caliper on - proven before the caliper is blamed). (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Brake Hose - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted on every form in this range (front and rear positions differ); no hose number was verified in this build, so none is printed - a hose is condemned on proven cracking, swelling or internal-restriction evidence (a hose that acts as a one-way valve holds its caliper on), and hoses are renewed in axle pairs. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25884,26115,26386,26505,26766,27051,27268,27477,27699,27911,28081,28286,28555,28678,28880,29076,29290,29443,29603,29828,30029,30249,30471,30654]);
+], [25884,26115,26386,26505,26766,27051,27268,27477,27699,27911,28081,28286,28555,28678,28880,29076,29290,29443,29603,29828,30029,30249,30471,30654,30855]);
 RPF_REGISTER("g|2136", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

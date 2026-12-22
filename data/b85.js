@@ -1177,8 +1177,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> shock absorbers ARE fitted on every form in this range (front coil-over and rear forms; air-suspension forms differ); no shock number was verified in this build, so none is printed - a shock is condemned on proven leak, damping-loss or bushing evidence, and they are replaced in axle pairs. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Shock Absorber - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shock absorbers ARE fitted on every form in this range (front strut-form and rear shock forms differ, and premium trims carry adaptive / magnetic dampers that are NOT interchangeable with standard shocks); no shock number was verified in this build, so none is printed - the suspension package on the actual truck is the referee, and a shock is condemned on proven leak or damping-loss evidence, renewed in axle pairs. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25877,26127,26388,26583,26771,27015,27232,27441,27648,27861,28089,28291,28491,28683,28885,29081,29295,30254,30475,30659]);
+], [25877,26127,26388,26583,26771,27015,27232,27441,27648,27861,28089,28291,28491,28683,28885,29081,29295,30254,30475,30659,30859]);
 RPF_REGISTER("g|2058", [
 {
 partId: 'pcv-hose', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1531,5 +1541,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Ignition Control Module - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ignition control in this range is integrated (PCM-controlled coil-on-plug) - there is no widely serviced separate ignition module form proven in this build; no module number was verified, so none is printed - an ignition fault is proven at the coil, plug and PCM evidence before any module is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-control-module', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Ignition Control Module - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Ignition Control Module - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Ignition Control Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Ignition Control Module - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ignition control on this range is a function of the engine control module driving the coils directly - there is no separate service ignition module on most forms; no module number was verified in this build, so none is printed - an ignition fault is proven by coil, power, ground and command evidence before any module is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26629,26798,27067,27343,27560,27774,27953,28116,28316,29316,30686]);
+], [26629,26798,27067,27343,27560,27774,27953,28116,28316,29316,30686,30882]);

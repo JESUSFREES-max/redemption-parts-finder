@@ -1671,7 +1671,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: front axle fluid for 4WD forms is also covered in the front-differential-fluid entry. This view exists so the fluid is findable under either tree name; no figure is printed as settled here. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26638,26834,26988,27205,27414,27638,27851,28065,28256,28481,28719,28932,29257,29420,29649,30318,30721]);
-RPF_REGISTER("g|2170", [
+RPF_REGISTER("g|2172", [
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Exterior Light Bulbs (general view) - 2016-2021 Honda Civic (HELD)',

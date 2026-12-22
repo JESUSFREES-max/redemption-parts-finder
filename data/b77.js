@@ -942,5 +942,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel injectors ARE fitted on every engine in this range (gasoline port/direct forms and EcoDiesel diesel injectors differ completely); no injector number was verified in this build, so none is printed - an injector is condemned on proven flow / electrical evidence pinpointed to the cylinder. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Fuel Injector - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted on every engine in this range (direct injection on the gasoline engines and the diesel - high-pressure forms that are NOT interchangeable with port injectors); no injector number was verified in this build, so none is printed - an injector is condemned on proven balance / leak / electrical evidence, and disturbed direct injectors get new seals every time. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26158,26404,26515,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28911,29109,29319,29467,29662,29864,30065,30286,30501,30690]);
+], [26158,26404,26515,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28911,29109,29319,29467,29662,29864,30065,30286,30501,30690,30884]);

@@ -1184,8 +1184,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a cam follower for a high-pressure fuel pump applies only where the fuel system fitted uses one (the EcoDiesel diesel high-pressure system form is the referee; the gasoline engines in this range do not use a GDI cam follower of the European form); no follower number was verified in this build, so none is printed - the system on the actual truck is proven before a follower is ordered. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'HPFP Cam Follower - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam follower / roller lifter drives the high-pressure fuel pump on the direct-injected engines in this range; no follower number was verified in this build, so none is printed - a follower is inspected whenever the high-pressure pump is off, and a worn follower found there condemns the pump inspection with it, because a scored follower destroys a new pump. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26008,27258,27467,27690,27901,28517,28918,29326,29669,30072,30293,30512,30697]);
+], [26008,27258,27467,27690,27901,28517,28918,29326,29669,30072,30293,30512,30697,30889]);
 RPF_REGISTER("g|2099", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

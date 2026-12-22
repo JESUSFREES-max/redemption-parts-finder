@@ -929,5 +929,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a muffler IS fitted on every form in this range (form follows cab/bed and engine); no number was verified in this build, so none is printed - condemned on proven corrosion / internal-rattle evidence. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Muffler - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler IS fitted on every form in this range (form and inlet/outlet layout follow the engine and cab/bed form); no muffler number was verified in this build, so none is printed - a muffler is condemned on proven internal-rattle, restriction or corrosion evidence, and the whole exhaust layout on the actual truck is the referee. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25888,26173,26419,26631,26817,27072,27277,27486,27708,27920,28134,28335,28538,28733,28958,29145,29334,29476,29677,29874,30080,30301,30518,30705]);
+], [25888,26173,26419,26631,26817,27072,27277,27486,27708,27920,28134,28335,28538,28733,28958,29145,29334,29476,29677,29874,30080,30301,30518,30705,30897]);

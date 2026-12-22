@@ -1340,8 +1340,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oxygen sensors ARE fitted in the exhaust in this range (upstream/downstream forms differ by engine); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal / heater evidence at the sensor, not on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Oxygen (O2) Sensor - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oxygen sensors ARE fitted on the gasoline forms in this range (upstream air/fuel and downstream forms differ and are NOT interchangeable); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven response evidence after exhaust leaks and wiring are ruled out, never on an efficiency code alone, which condemns the converter, not the sensor. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26170,26630,26814,27069,27274,27705,27917,28131,28332,28535,28730,28955,29142,29331,29473,30298,30517,30702]);
+], [26170,26630,26814,27069,27274,27705,27917,28131,28332,28535,28730,28955,29142,29331,29473,30298,30517,30702,30894]);
 RPF_REGISTER("g|2155", [
 {
 partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,

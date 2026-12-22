@@ -972,5 +972,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Heater Hose Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hose connectors/junctions ARE fitted in the heater hose runs; their numbers were not verified in this build - a connector is condemned on proven leak or embrittlement evidence at its joint, by position. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Heater Hose Connector - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Heater Hose Connector - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Heater Hose Connector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Heater Hose Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hose quick-connectors ARE fitted on every form in this range (the plastic quick-connect fittings at the heater core and surge tank are a known age-failure point on this platform); no connector number was verified in this build, so none is printed - a connector is condemned on proven cracking / leak evidence, and both sides of a disturbed pair are renewed together. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26125,26385,29806]);
+], [26125,26385,29806,30852]);

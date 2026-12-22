@@ -923,5 +923,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> control arms ARE fitted on the front suspension in this range (upper and lower forms differ; material and form follow the suspension); no arm number was verified in this build, so none is printed - an arm is condemned on proven ball-joint / bushing evidence pinpointed to it, and alignment is counted in the whole job. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Control Arm - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> control arms ARE fitted on every form in this range (upper and lower, front - stamped, cast and forged forms differ by suspension package and are NOT interchangeable); no arm number was verified in this build, so none is printed - the material / form on the actual truck is the referee, and an arm is condemned on proven bushing, ball-joint or damage evidence. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26129,26511,26773,27017,27234,27443,27650,27863,28091,28293,28493,28685,28887,29083,29297,30256,30477,30661]);
+], [26129,26511,26773,27017,27234,27443,27650,27863,28091,28293,28493,28685,28887,29083,29297,30256,30477,30661,30861]);

@@ -1324,5 +1324,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust manifolds ARE fitted on the gasoline engines in this range (EcoDiesel form differs; broken manifold bolts are a documented HEMI pattern - proven at the manifold before parts are ordered); no number was verified in this build, so none is printed. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Exhaust Manifold - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust manifolds ARE fitted on every engine in this range (the turbocharged engines integrate the manifold with the turbo mounting; the diesel manifold differs again); no manifold number was verified in this build, so none is printed - a manifold is condemned on proven cracking / warpage evidence, broken studs are planned into the same job, and manifold gaskets are renewed every time a manifold comes off. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26174,26632,26818,27073,27278,27487,27709,27921,28135,28336,28539,28734,28959,29146,29335,29477,29678,29875,30081,30302,30519,30706]);
+], [26174,26632,26818,27073,27278,27487,27709,27921,28135,28336,28539,28734,28959,29146,29335,29477,29678,29875,30081,30302,30519,30706,30898]);

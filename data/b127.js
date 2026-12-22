@@ -1596,8 +1596,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel pressure regulation in this range is module / system integrated (form follows the engine and fuel system); no regulator number was verified in this build, so none is printed - a pressure fault is proven by measured pressure against the system actually fitted before any part is ordered. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Fuel Pressure Regulator - 2019-2024 GMC Sierra 1500 (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel pressure regulation on this range is electronic - the module-controlled pump and the high-pressure pump regulation are managed by the engine module rather than a standalone vacuum regulator; no regulator number was verified in this build, so none is printed - a pressure fault is proven by commanded-vs-actual pressure scan evidence before any part is condemned. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511,28699,28912,29131,29320,29468,29663,29865,30066,30287,30502,30691]);
+], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511,28699,28912,29131,29320,29468,29663,29865,30066,30287,30502,30691,30885]);
 RPF_REGISTER("g|2090", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
