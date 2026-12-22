@@ -1366,8 +1366,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain tensioner IS fitted; its number was not verified in this build - a tensioner is condemned on proven plunger travel or rattle evidence, and it is renewed whenever the chain is replaced. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Timing Chain Tensioner - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a hydraulic timing chain tensioner IS fitted; its number was not verified in this build - a tensioner is condemned on proven plunger-travel or bleed-down evidence with the cover off, and a start-up rattle is proven to the tensioner before the chain is blamed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25945,26042,26303,26485,26696,26913,27130,27347,27564,27778,27992,28203,28408,28611,28811,29013,29207,29542,29749]);
+], [25945,26042,26303,26485,26696,26913,27130,27347,27564,27778,27992,28203,28408,28611,28811,29013,29207,29542,29749,29959]);
 RPF_REGISTER("g|2007", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1520,8 +1530,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> VVT oil control valve / cam adjuster seals ARE fitted at the timing cover (positions differ by engine); their numbers were not verified in this build - seals are renewed on proven weep evidence at the valve joint. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Cam Adjuster Magnet Seal - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the variable-valve-timing adjuster / solenoid seals ARE fitted at the front of the head (forms differ by intake and exhaust side); their numbers were not verified in this build - a seal is condemned on proven leak evidence at its joint, by side, and the solenoid O-ring is renewed whenever the solenoid comes out. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25984,26609,26743,26940,27157,27374,27591,27805,28017,28435,28638,28836,29040,29234,29569]);
+], [25984,26609,26743,26940,27157,27374,27591,27805,28017,28435,28638,28836,29040,29234,29569,29986]);
 RPF_REGISTER("g|2035", [
 {
 partId: 'transmission-output-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

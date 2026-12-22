@@ -1010,8 +1010,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a knock sensor IS fitted; its number was not verified in this build - a sensor is condemned on proven signal and wiring testing, and its bolt torque matters to its reading, so it is fitted to the service specification. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Knock Sensor - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a knock sensor IS fitted on the block; its number was not verified in this build - a sensor is condemned on proven signal testing after its harness and mounting torque are proven (mounting torque changes its reading), never on a timing complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25907,26049,26310,26491,26703,26920,27137,27354,27571,27784,27999,28209,28415,28618,28818,29020,29214,29400,29549,29763]);
+], [25907,26049,26310,26491,26703,26920,27137,27354,27571,27784,27999,28209,28415,28618,28818,29020,29214,29400,29549,29763,29966]);
 RPF_REGISTER("g|1975", [
 {
 partId: 'timing-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1182,8 +1192,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the timing cover on these engines is sealed with formed-in-place gasket (FIPG) sealant plus O-rings rather than a single cut gasket on most forms; no gasket number was verified in this build - what the cover fitted actually takes is decided on removal, and disturbed O-rings are renewed. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Timing Cover Gasket - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the timing cover on this engine family is sealed with formed-in-place gasket (liquid sealant) rather than a pre-formed gasket in the standard service route - no pre-formed gasket number was verified in this build, so none is printed; the sealant specification is read from the Toyota service information for the actual engine, which is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25910,26344,26541,26705,26922,27139,27356,27573,27786,28001,28211,28417,28620,28820,29022,29216,29551]);
+], [25910,26344,26541,26705,26922,27139,27356,27573,27786,28001,28211,28417,28620,28820,29022,29216,29551,29968]);
 RPF_REGISTER("g|2160", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,

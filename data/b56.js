@@ -818,8 +818,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Crankshaft Position Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: this is the same part covered in the crankshaft-position-sensor entry - order from that entry; this general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Crankshaft Position Sensor (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Crankshaft Position Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Position Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Position Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the crankshaft position sensor on this car is covered in the crankshaft-position-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29408,29562]);
+], [29408,29562,29979]);
 RPF_REGISTER("g|2155", [
 {
 partId: 'cam-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
@@ -840,5 +850,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Camshaft Position Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: this is the same part covered in the camshaft-position-sensor entry - order from that entry; this general view exists so the part is findable under either name. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Camshaft Position Sensor (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Camshaft Position Sensor (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Camshaft Position Sensor (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Camshaft Position Sensor (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the camshaft position sensors on this car are covered in the camshaft-position-sensor entry - order from that entry. This general view exists so the sensors are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29409,29563]);
+], [29409,29563,29980]);

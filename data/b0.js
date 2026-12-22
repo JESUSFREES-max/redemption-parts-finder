@@ -1074,8 +1074,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an intake manifold gasket IS fitted; its number was not verified in this build - the gasket is renewed whenever the manifold comes off, never reused, and the mating faces are cleaned before it goes on. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Intake Manifold Gasket - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an intake manifold gasket set IS fitted; its number was not verified in this build - a gasket is condemned on proven vacuum-leak evidence (smoke or fuel-trim testing) at its joint, and it is renewed whenever the manifold comes off, never reused. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213,28420,28623,28823,29025,29219,29554,29754]);
+], [25911,26054,26347,26544,26708,26925,27142,27359,27576,27789,28004,28213,28420,28623,28823,29025,29219,29554,29754,29971]);
 RPF_REGISTER("g|2043", [
 {
 partId: 'wiper-blades-front', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

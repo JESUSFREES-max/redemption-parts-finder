@@ -793,8 +793,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a valve cover gasket IS fitted (the 1.5L Turbo and 2.0L covers differ in form); its number was not verified in this build - a gasket is renewed whenever the cover comes off, never reused once compressed, and the spark plug tube seals are checked with it. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Valve Cover Gasket - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a valve cover gasket IS fitted (the cover also carries the spark-plug tube seals on this engine family); its number was not verified in this build - a gasket is condemned on proven leak evidence at its joint after the cover bolts are proven torqued, never on an oil film alone. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25860,26044,26305,26487,26698,26915,27132,27349,27566,27780,27994,28204,28410,28613,28813,29015,29209,29544,29752]);
+], [25860,26044,26305,26487,26698,26915,27132,27349,27566,27780,27994,28204,28410,28613,28813,29015,29209,29544,29752,29961]);
 RPF_REGISTER("g|2072", [
 {
 partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

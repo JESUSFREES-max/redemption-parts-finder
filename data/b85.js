@@ -1339,8 +1339,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> PCV/breather hoses ARE fitted; their numbers were not verified in this build - a hose is condemned on proven cracking, collapse or oil-softening evidence, by run. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'PCV Hose - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> PCV and breather hoses ARE fitted (molded forms differ by circuit); their numbers were not verified in this build - a hose is condemned on proven cracking, collapse or oil-softening evidence by circuit, and a split hose imitates a failed PCV valve. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26081,26350,26550,26715,26932,27149,27366,27583,27797,28011,28220,28427,28630,28830,29032,29226,29407,29561,29768]);
+], [26081,26350,26550,26715,26932,27149,27366,27583,27797,28011,28220,28427,28630,28830,29032,29226,29407,29561,29768,29978]);
 RPF_REGISTER("g|2121", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

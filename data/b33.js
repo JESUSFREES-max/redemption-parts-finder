@@ -1002,8 +1002,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a vacuum pump gasket IS fitted where a cam-driven vacuum pump is carried (form differs by engine and market); its number was not verified in this build - the gasket is renewed whenever the pump comes off, never reused once compressed. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Vacuum Pump Gasket - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a vacuum pump arrangement serves the brake booster circuit on forms of this family (fitment and drive form differ by powertrain, so the actual car is the referee); no pump or gasket number was verified in this build - a gasket is condemned on proven leak evidence at its joint only where the pump is fitted. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25985,26090,26610,26744,26941,27158,27375,27592,27806,28018,28436,28639,28837,29041,29235,29570,29795]);
+], [25985,26090,26610,26744,26941,27158,27375,27592,27806,28018,28436,28639,28837,29041,29235,29570,29795,29987]);
 RPF_REGISTER("g|2055", [
 {
 partId: 'radiator-cap', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

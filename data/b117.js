@@ -852,8 +852,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Inverter Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> HYBRID ONLY: an electric inverter water pump IS fitted on Hybrid models only - gas models have no inverter cooling circuit. Its number was not verified in this build - a pump is condemned on proven power/ground and flow testing, and the inverter loop is bled separately after service. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-water-pump', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Inverter Water Pump - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Inverter Water Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Inverter Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Inverter Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an inverter water pump IS fitted on the HYBRID and Prime forms only (the gasoline forms have no inverter circuit - the powertrain on the actual car is the referee); no number was verified in this build - a pump is condemned on proven command-versus-flow testing in the inverter circuit after its wiring is proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26501,29271,29586]);
+], [26501,29271,29586,30004]);
 RPF_REGISTER("g|2127", [
 {
 partId: 'engine-specs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

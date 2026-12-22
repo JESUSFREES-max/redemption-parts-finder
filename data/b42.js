@@ -988,5 +988,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an EVAP charcoal canister IS fitted; its number was not verified in this build - a canister is condemned only on proven saturation or damage evidence after the valves and lines are proven, because a flooded canister comes from overfilling, not age. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'EVAP Canister - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP charcoal canister IS fitted (its pump module is part of the canister assembly on this family); its number was not verified in this build - a canister is condemned on proven leak or saturation evidence with smoke testing, and overfilling the tank is ruled out first because it floods canisters. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26079,26300,26548,26713,26930,27147,27364,27581,27795,28009,28218,28425,28628,28828,29030,29224,29405,29559,29770]);
+], [26079,26300,26548,26713,26930,27147,27364,27581,27795,28009,28218,28425,28628,28828,29030,29224,29405,29559,29770,29976]);

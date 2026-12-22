@@ -1551,8 +1551,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a mechanical water pump IS fitted, driven off the engine; its number was not verified in this build - a pump is condemned on proven bearing, weep-hole or flow evidence, and its gasket is renewed with it, never reused. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Water Pump - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine water pump IS fitted (electric on this engine family - there is no belt-driven pump to tension); its number was not verified in this build - a pump is condemned on proven command-versus-flow testing and leak evidence after its wiring and the thermostat are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20681,21358,25851,26060,26563,26725,26954,27171,27388,27605,27819,28031,28223,28651,28849,29267,29582,29798]);
+], [20681,21358,25851,26060,26563,26725,26954,27171,27388,27605,27819,28031,28223,28651,28849,29267,29582,29798,30000]);
 RPF_REGISTER("g|1739", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,

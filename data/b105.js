@@ -870,3 +870,25 @@ rows: [
 companion: '<b>Held honestly:</b> this entry carries the oil specification only: the grade and approval for the actual engine are read from the oil filler cap and the owners manual for that car, which are the referee - no viscosity figure is printed in this build because it was not verified in a primary Honda source read here. Oil is condemned on level, condition and the maintenance minder, never on colour alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26643,26846,27000,27217,27426,27666,27879,28344,29529,29685,29900]);
+RPF_REGISTER("g|2165", [
+{
+partId: 'drain-plug-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Drain Plug Gasket (general view) - 2016-2021 Honda Civic (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Drain Plug Gasket (general view) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Drain Plug Gasket (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Drain Plug Gasket (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the oil drain plug gasket on this car is covered in the oil-drain-plug-gasket entry - order from that entry. This general view exists so the gasket is findable under either name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Drain Plug Gasket (general view) - 2019-2025 Toyota RAV4 (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Drain Plug Gasket (general view) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Drain Plug Gasket (general view) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Drain Plug Gasket (general view) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drain plug sealing washer on this car is covered in the oil-drain-plug entry - order from that entry. This general view exists so the washer is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29774,29990]);
