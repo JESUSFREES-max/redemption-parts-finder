@@ -1020,5 +1020,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheels ARE fitted on every form in this range (diameter, width and form follow trim and package - steel and alloy forms both appear and are not assumed interchangeable for load rating); no wheel number or size was verified in this build, so none is printed - the wheel and door-jamb label on the actual truck are the referee, and a wheel is condemned on proven bend, crack or bead-seat evidence. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Wheel / Rim - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheels / rims ARE fitted in this range (diameter, width and offset follow the trim / package fitted); no number was verified in this build, so none is printed - the wheel fitted to the actual truck is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26034,26252,26473,26665,26903,27120,27333,27543,27756,27982,28194,28397,28602,28799,29002,29200,29388,29508,29742,29950,30169,30390,30585]);
+], [26034,26252,26473,26665,26903,27120,27333,27543,27756,27982,28194,28397,28602,28799,29002,29200,29388,29508,29742,29950,30169,30390,30585,30783]);

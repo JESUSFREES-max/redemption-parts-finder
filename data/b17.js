@@ -785,8 +785,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> blend / mode door actuators ARE fitted in this range (count and position follow the HVAC form - single and dual zone differ); no actuator number was verified in this build, so none is printed - an actuator is condemned on proven scan / output-test evidence pinpointed to the door, and calibration is attempted before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Blend Door Actuator - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> blend door actuator(s) ARE fitted in this range (count and form follow the climate system fitted - single / dual zone differ); no number was verified in this build, so none is printed - proven by temperature-control evidence pinpointed to the actuator. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26032,26247,26481,26558,26898,27115,27288,27553,27719,27931,28189,28392,28549,28773,28977,29189,29379,29504,29739,29947,30164,30385,30582]);
+], [26032,26247,26481,26558,26898,27115,27288,27553,27719,27931,28189,28392,28549,28773,28977,29189,29379,29504,29739,29947,30164,30385,30582,30779]);
 RPF_REGISTER("g|2072", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1179,5 +1189,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> turn signal light sources ARE fitted in this range (replaceable-bulb and LED forms differ by trim); no bulb number was verified in this build, so none is printed - the lamp form on the actual truck is the referee, and a fast-flash is proven at the lamp and its circuit before a bulb is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turn-signal-bulb', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Turn Signal Bulb - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turn signal bulb form follows the lamp fitted (incandescent / LED forms differ by trim - LED forms are serviced as assemblies); no bulb number was verified in this build, so none is printed - the lamp on the actual truck is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26681,26872,27089,27311,27521,27742,27957,28162,28366,28582,28781,28983,29197,29384,29517,29716,29922,30137,30358,30559]);
+], [26681,26872,27089,27311,27521,27742,27957,28162,28366,28582,28781,28983,29197,29384,29517,29716,29922,30137,30358,30559,30755]);

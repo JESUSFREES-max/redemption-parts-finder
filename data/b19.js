@@ -612,8 +612,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> key fobs ARE fitted on every form in this range (button count and form follow trim and remote-start options); no fob number was verified in this build, so none is printed - the fob form on the actual truck is the referee, a fob battery is proven first, and a replacement fob requires programming to the truck. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Key Fob / Smart Key - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> key fobs / smart keys ARE fitted in this range (form follows the ignition / entry system fitted); no number was verified in this build, so none is printed - a dead fob battery is ruled out first, and a replacement fob needs programming to the truck. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25961,26235,26657,26886,27103,27325,27535,27748,27974,28177,28380,28594,28792,28995,29177,29368,29492,29727,29935,30152,30373,30570]);
+], [25961,26235,26657,26886,27103,27325,27535,27748,27974,28177,28380,28594,28792,28995,29177,29368,29492,29727,29935,30152,30373,30570,30767]);
 RPF_REGISTER("g|2019", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

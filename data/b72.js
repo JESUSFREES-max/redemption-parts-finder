@@ -1116,5 +1116,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield washer pump IS fitted on every form in this range; no pump number was verified in this build, so none is printed - a pump is condemned on proven power and ground at the pump with a confirmed-full reservoir and clear nozzles first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Windshield Washer Pump - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Windshield Washer Pump - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer pump IS fitted on every form in this range; no number was verified in this build, so none is printed - proven by no-spray evidence at the pump with fuse / hose / nozzle causes ruled out first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26028,26231,26690,26882,27099,27321,27531,27767,27966,28172,28375,28591,28789,28991,29173,29365,29526,29724,29932,30147,30368,30567]);
+], [26028,26231,26690,26882,27099,27321,27531,27767,27966,28172,28375,28591,28789,28991,29173,29365,29526,29724,29932,30147,30368,30567,30764]);

@@ -848,8 +848,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in every road wheel on every form in this range (direct system - the sensor is part of the valve assembly); no sensor number or frequency was verified in this build, so none is printed - a sensor is condemned on proven scan / trigger-tool evidence after tire pressure is set to the door-jamb label, and sensors are relearned to the truck after replacement or rotation per the GM procedure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'TPMS Sensor - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in this range; no sensor number was verified in this build, so none is printed - condemned on proven sensor evidence (dead battery / no-read at the sensor), and sensors are relearned after replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29003,29389,29510,29743,30171,30392,30408]);
+], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29003,29389,29510,29743,30171,30392,30408,30784]);
 RPF_REGISTER("g|1494", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,

@@ -1336,8 +1336,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: front wiper blades for this truck are also covered in the wiper-blades entry - order from that entry where a verified row exists. This view exists so the blades are findable under either tree name; blade size follows the truck form and the size on the actual truck is the referee - a blade is condemned on proven streaking, chatter or torn rubber evidence. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Front Wiper Blades - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Front Wiper Blades - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front wiper blades ARE fitted on every form in this range; no blade size or number was verified in a primary Mopar source read in this build, so none is printed as settled - the owner manual for the actual truck is the referee, and blades are condemned on proven streaking / chatter / torn rubber evidence. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26025,26078,26686,26878,27095,27317,27527,27763,27962,28168,28371,28587,28785,28987,29169,29361,29522,29720,29928,30143,30364,30563]);
+], [26025,26078,26686,26878,27095,27317,27527,27763,27962,28168,28371,28587,28785,28987,29169,29361,29522,29720,29928,30143,30364,30563,30760]);
 RPF_REGISTER("g|2124", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

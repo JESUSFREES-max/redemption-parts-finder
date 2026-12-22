@@ -1127,8 +1127,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> A/C compressor oil IS used on every form in this range (oil type follows the compressor form); no oil product number or specification was verified in this build, so none is printed - the compressor / system specification for the actual truck is the referee, and oil quantity is balanced whenever a component is replaced. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'A/C Compressor Oil - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C compressor oil specification follows the refrigerant / compressor fitted in this range; no figure was verified in a primary Mopar source read in this build, so none is printed as settled - the underhood label and factory service information are the referees. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394,28551,28774,28978,29191,29380,29506,29740,29948,30166,30387,30583]);
+], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394,28551,28774,28978,29191,29380,29506,29740,29948,30166,30387,30583,30780]);
 RPF_REGISTER("g|2116", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

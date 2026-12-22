@@ -997,5 +997,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a heater core IS fitted on every form in this range; no core number was verified in this build, so none is printed - a core is condemned on proven leak or restriction evidence (coolant smell / film in the cabin, proven flow test) after hose and connection causes outside the dash are ruled out. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Heater Core - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater core IS fitted on every form in this range; no number was verified in this build, so none is printed - condemned on proven leak / restriction evidence at the core. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25449,25895,26246,26480,26557,26897,27114,27287,27552,27718,27930,28188,28391,28548,28772,28976,29188,29378,29503,29738,29946,30163,30384,30581]);
+], [25449,25895,26246,26480,26557,26897,27114,27287,27552,27718,27930,28188,28391,28548,28772,28976,29188,29378,29503,29738,29946,30163,30384,30581,30778]);

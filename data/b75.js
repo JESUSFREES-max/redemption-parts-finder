@@ -1418,5 +1418,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tires ARE fitted on every form in this range (size, load rating and speed rating follow the trim, wheel and tow package - the door-jamb tire label on the actual truck is the referee); no tire size or product was verified in this build, so none is printed - a tire is condemned on proven tread, age, damage or uniformity evidence, and replacements match the label size and at least the label load rating. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Tire - 2019-2024 Ram 1500 (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tire size and load rating follow the tire placard on the actual truck (sizes differ by trim / wheel package); no size figure was verified in a primary Mopar source read in this build, so none is printed as settled - the placard is the referee, and tires are condemned on proven tread / age / damage evidence. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26664,26902,27119,27332,27542,27755,27981,28193,28396,28601,29507,30168,30389]);
+], [26664,26902,27119,27332,27542,27755,27981,28193,28396,28601,29507,30168,30389,30782]);
