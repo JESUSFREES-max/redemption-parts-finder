@@ -1722,7 +1722,7 @@ rows: [
 companion: '<b>Held honestly:</b> water pump mounting sealing follows the engine fitted (gasket or formed-in-place sealant); no gasket number was verified in this build, so none is printed. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1855-1857). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,29072,29283,29695,29821,30021,30241,30469,30849,31063]);
-RPF_REGISTER("g|2038", [
+RPF_REGISTER("g|2037", [
 {
 partId: 'canister-close-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Canister Close Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

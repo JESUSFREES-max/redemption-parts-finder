@@ -846,7 +846,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant flange sealing applies to the engines in this range (seal form follows the engine); no seal size or number was verified in this build, so none is printed - every disturbed flange gets a new seal, and a seep at the flange is proven by pressure-test trace evidence first. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25997,26109,26378,26570,26740,26969,27186,27494,27620,27834,28046,28238,28463,28666,28864,29067,29278,29684,30016,30236,30508]);
-RPF_REGISTER("g|2142", [
+RPF_REGISTER("g|2141", [
 {
 partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Half Shaft / Drive Axle (general view) - 2018-2024 Toyota Camry (HELD)',

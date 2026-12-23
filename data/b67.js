@@ -740,7 +740,7 @@ rows: [
 companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted on the automatic transmissions in this range (it seals the converter hub at the pump); no seal number was verified in this build, so none is printed - a front pump seal is only reached with the transmission out, so it is renewed whenever the converter is out for another job, and a front leak is proven to the seal before the transmission comes out. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341,28490,28728,28942,29131,29267,29659,29899,30107,30328,30540,30730,30923]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',
@@ -782,7 +782,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: radiator hose sealing for this truck rides with the upper- and lower-radiator-hose entries - the hoses seal on their barbs with clamps, there is no separate hose seal to order apart from a hose on most forms. This general view exists so the seal is findable under either tree name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26124,26384,29822,30852]);
-RPF_REGISTER("g|2113", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

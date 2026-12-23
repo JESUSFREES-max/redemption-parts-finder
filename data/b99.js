@@ -857,7 +857,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the wiper system itself is verified for 2026 — the subaru.com 2026 Compare Specs sheet (read first-hand this run) lists two-speed windshield wipers with variable-intermittent mode and mist feature as standard — but no source read this run prints 2026 blade sizes or numbers, so both are HELD. This catalog carries <b>22 in driver / 20 in passenger</b> at the <b>2025</b> scope from maker fit data recorded in the live 2022-2024 BRZ entry — that scope is pointed at, not stretched. There is no rear wiper on this coupe. Measure the old blades if in doubt, or confirm by VIN. Grey rows.'
 }
 ], [22661,22774]);
-RPF_REGISTER("g|2103", [
+RPF_REGISTER("g|2102", [
 {
 partId: 'egr-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'EGR Valve - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1057,5 +1057,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust gas recirculation on this range is fitted to the 3.0L Duramax diesel (LM2/LZ0) - the gasoline engines in this range use variable valve timing instead of a service EGR valve; no valve number was verified in this build, so none is printed - the engine fitted is the referee, and an EGR fault on the diesel is proven by commanded-vs-actual position and flow evidence before the valve is condemned. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'EGR Valve - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust gas recirculation hardware follows the engine fitted in this range (the KR15DDT and PR25DD emissions packages differ); no EGR valve number was verified in this build, so none is printed - an EGR fault is proven by commanded-vs-actual flow / position evidence and passage inspection before a valve is condemned, because carboned passages impersonate a failed valve. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26634,26820,27075,27280,27489,27711,27923,28137,28338,28541,28736,28962,29338,29681,29878,30084,30305,30522,30709,30903]);
+], [26634,26820,27075,27280,27489,27711,27923,28137,28338,28541,28736,28962,29338,29681,29878,30084,30305,30522,30709,30903,31077]);

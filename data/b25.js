@@ -361,7 +361,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this spec is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual states: only use coolant <b>premixed with the required antifreeze protection</b> and approved for Mercedes-Benz, per the <b>Mercedes-Benz Specifications for Operating Fluids 320.1</b>; antifreeze concentrate proportion <b>minimum 50%</b> (protection to about -35°F / -37°C), <b>maximum 55%</b> (to about -49°F / -45°C). Two circuits, filled separately in that book\'s table: <b>drive system 11.6 US qt (11.0 L) on the 350+, 12.7 US qt (12.0 L) on the 4MATIC models; high-voltage battery 13.7 US qt (13.0 L) on ALL models</b> (the separate AMG EQE 53 table in that book reads the same 12 L drive / 13 L battery). <b>Trim-name flag:</b> those table labels are the PRE-2026 trim names — for 2026 the non-AMG cars are renamed 320+ / 320 4MATIC SUV (see the engine-specs entry), and no 2026 source read this run re-states this table under the new names, so the capacities are carried as the same X294 car\'s figures, not as a 2026 trim-by-trim table. <b>Climate note, carried from the same live-layer manual work:</b> R-1234yf refrigerant only, 1150 ± 10 g on all models, PAG oil 160 ± 10 g — workshop-only, and there is no standalone A/C entry in this layer. <b>Trap:</b> the EQE sedan\'s capacities were never consulted for this entry in the live layer and are not consulted here — every figure is from the EQE SUV\'s own book as carried. Have coolant replaced regularly at a qualified specialist workshop per the manual. Grey rows.'
 }
 ], [24095,24145]);
-RPF_REGISTER("g|2120", [
+RPF_REGISTER("g|2119", [
 {
 partId: 'water-pump-drive-belt', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Water Pump Drive Belt - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -513,7 +513,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: on the engines in this range the water pump is driven by the main serpentine drive belt - there is no separate water pump drive belt to order apart from it. This general view exists so the belt is findable under either tree name; see the serpentine-belt entry. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26673,26863,27080,27302,27512,27733,27943,28153,28573,28967,29355,29914,30129,30747,30934]);
-RPF_REGISTER("g|2156", [
+RPF_REGISTER("g|2155", [
 {
 partId: 'engine-air-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
 title: 'Engine Air Filter - 2019-2025 Toyota RAV4 (HELD)',

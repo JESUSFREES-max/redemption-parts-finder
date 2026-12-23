@@ -892,7 +892,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rear main (rear crankshaft) seal IS fitted on both engines in this range; no seal number was verified in this build, so none is printed - a rear main leak is proven by dye/trace with the inspection evidence distinguishing it from an oil-pan or transaxle-pump leak, because the repair labour is large. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25913,26088,26356,26608,26722,26939,27156,27373,27590,27804,28016,28271,28434,28637,28836,29040,29234,29569,29758,29986,30205,30438,30619,30819,31037]);
-RPF_REGISTER("g|2076", [
+RPF_REGISTER("g|2075", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -912,5 +912,15 @@ rows: [
 { brand: 'Honda', part: 'Oxygen Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; this is the collective listing - the upstream and downstream sensors are covered by their own entries below and differ, do not buy one sensor for both positions. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Oxygen Sensor - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Oxygen Sensor - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Oxygen Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Oxygen Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oxygen / air-fuel sensors ARE fitted upstream and downstream on both engines in this range (sensor form, thread and connector follow the engine and position fitted); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven heater-circuit and signal evidence (scope / scan data against a known mixture change) after wiring and exhaust-leak causes are ruled out, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26416,27483]);
+], [26416,27483,31086]);

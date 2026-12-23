@@ -1040,7 +1040,7 @@ rows: [
 companion: '<b>Held honestly:</b> the timing cover joint IS sealed on both engines in this range (gasket or formed-in-place sealant follows the engine fitted); no seal number was verified in this build, so none is printed - a cover leak is proven to the joint by dye/trace after valve-cover and front-seal causes are ruled out. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25910,26344,26541,26705,26922,27139,27356,27573,27786,28001,28211,28417,28620,28820,29023,29217,29552,29969,30189,30422,30602,30802,31026]);
-RPF_REGISTER("g|2141", [
+RPF_REGISTER("g|2140", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Control Arm (general view) - 2018-2024 Toyota Camry (HELD)',

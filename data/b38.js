@@ -1067,7 +1067,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo oil feed sealing IS fitted on the turbocharged KR15DDT (2022-2025) and does not exist on the naturally aspirated PR25DD (2021); no O-ring number was verified in this build, so none is printed - feed-line sealing is renewed whenever the feed line is disturbed, and a turbo oil leak is proven to the joint before the turbo is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25988,28441,28843,29784,30212,30445,30626,30826,31042]);
-RPF_REGISTER("g|2075", [
+RPF_REGISTER("g|2074", [
 {
 partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Inner Tie Rod - 2016 Honda CR-V 2.4L K24W9 (HELD)',

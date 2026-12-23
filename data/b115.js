@@ -755,7 +755,7 @@ rows: [
 companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted on every form in this range (it rides with the in-tank pump module on most forms); no sender number was verified in this build, so none is printed - a sender is condemned on proven sweep evidence across its range after the cluster and wiring are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25928,26162,26408,26596,26806,27038,27255,27464,27687,27898,28123,28324,28514,28760,28916,29135,29324,29472,29667,29868,30070,30291,30505,30695,30888]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'dipstick-o-ring', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Dipstick O-Ring — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

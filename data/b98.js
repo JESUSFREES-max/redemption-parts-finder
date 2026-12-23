@@ -825,7 +825,7 @@ rows: [
 companion: '<b>Held honestly:</b> oil filter housing / adapter sealing applies on every engine in this range (the Pentastar carries the well-known oil-filter-and-cooler housing under the intake - its seals and the housing itself are the referee on that engine); no gasket number was verified in this build, so none is printed - a leak in the valley is proven at the housing seals before the housing is condemned. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25983,26353,26605,26719,26936,27153,27370,27587,27801,28013,28268,28431,28634,28833,29037,29231,29566,29983,30202,30616]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'breather-flange-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Breather Flange Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -887,7 +887,7 @@ rows: [
 companion: '<b>Held honestly:</b> crankcase breather flange sealing IS present on both engines in this range (form follows the engine fitted); no gasket number was verified in this build, so none is printed - a breather-area leak is proven to the joint by dye/trace, and breather restriction is checked before a seal is blamed for oil leaks elsewhere. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26099,29788,29998,30450,30831,31047]);
-RPF_REGISTER("g|2070", [
+RPF_REGISTER("g|2069", [
 {
 partId: 'clutch-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Clutch Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -979,7 +979,7 @@ rows: [
 companion: '<b>Held honestly:</b> a clutch kit IS fitted on the manual-transmission cars only (the 6-speed standard cars and the Type R - the CVT cars have no clutch kit); no number was verified in this build - a clutch is condemned on proven slip or release evidence after its hydraulics are proven, and the flywheel surface is measured and the release bearing renewed with the kit. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26181,26825,26979,27196,27405,28056,29249,29414,29881]);
-RPF_REGISTER("g|2092", [
+RPF_REGISTER("g|2091", [
 {
 partId: 'inverter-coolant-hoses', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Coolant Hoses - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1031,7 +1031,7 @@ rows: [
 companion: '<b>Held honestly:</b> inverter coolant hoses ARE fitted on the electrified forms only (PowerBoost hybrid and Lightning low-temperature circuit; gasoline-only forms have none); no hose number was verified in this build - a hose is condemned on proven leak / deterioration evidence traced to the hose itself. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26567,29062,29593,30011,30231]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2110", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

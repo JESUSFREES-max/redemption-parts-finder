@@ -555,7 +555,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
 ], [22385,22432]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2052", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -747,7 +747,7 @@ rows: [
 companion: '<b>Held honestly:</b> an alternator / generator IS fitted on every engine in this range (output and form follow the engine and eTorque form - eTorque trucks carry a belt starter-generator in place of a conventional alternator on those forms, so the form fitted is the referee); no number was verified in this build, so none is printed - a charging unit is condemned on proven output evidence with battery and cable causes ruled out first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28901,29307,29625,29850,30051,30271,30676]);
-RPF_REGISTER("g|2121", [
+RPF_REGISTER("g|2120", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -967,5 +967,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> turn signal light sources ARE fitted on every form in this range (on LED-equipped trims the signal is part of the lamp assembly rather than a replaceable bulb, so the lamp fitted is the referee); no bulb number was verified in this build, so none is printed - a signal fault is proven by power, ground and socket evidence before a bulb is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turn-signal-bulb', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Turn Signal Bulb - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turn-signal bulbs follow the lamp form fitted in this range (LED lamp forms have no serviceable bulb); no bulb number was verified in this build, so none is printed. LED-swap note for this position: an LED turn-signal bulb can hyperflash without an LED-rated flasher or load resistors - that caveat rides with the LED pick when it lands. When assembling any electrical connection, add dielectric grease to prevent corrosion. Per De’s 2026-12-22 LED-everything standard, a verified LED upgrade in the correct bulb size/base is the DE PICK target for this slot and its hunt is owed; the stock bulb stays listed below it once verified. LED caveats for this position (CANbus bulb-out warnings / decoders where they apply) will be stated on the entry when the LED row lands. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26681,26872,27089,27311,27521,27742,27957,28162,28366,28582,28781,28984,29198,29385,29518,29717,29923,30138,30359,30560,30756,30942]);
+], [26681,26872,27089,27311,27521,27742,27957,28162,28366,28582,28781,28984,29198,29385,29518,29717,29923,30138,30359,30560,30756,30942,31089]);

@@ -1054,7 +1054,7 @@ rows: [
 companion: '<b>Held honestly:</b> rigid coolant pipes / crossover tubes ARE fitted on the engines in this range (routing and form follow the engine); no pipe number was verified in this build, so none is printed - a pipe is condemned on proven corrosion or leak evidence at its seals first, because the seals fail long before the pipe does. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239,28464,28667,28865,29068,29279,29691,29817,30017,30237,30509,30851]);
-RPF_REGISTER("g|2124", [
+RPF_REGISTER("g|2123", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',

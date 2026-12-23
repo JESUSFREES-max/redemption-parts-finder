@@ -1020,7 +1020,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: high-pressure fuel pump mounting sealing for this truck rides with the high-pressure-fuel-pump entry - order from that entry. This general view exists so the seal is findable under either tree name; a disturbed pump always gets a new mounting seal. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26009,27260,27469,27692,27903,28519,28921,29329,29672,29779,30075,30296,30515,30700,30892]);
-RPF_REGISTER("g|2031", [
+RPF_REGISTER("g|2030", [
 {
 partId: 'spare-tire-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Spare Tire & Jack Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

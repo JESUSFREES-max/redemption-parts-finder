@@ -1332,7 +1332,7 @@ rows: [
 companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted on both engines in this range (count and position follow the engine fitted); no sensor number was verified in this build, so none is printed - a cam sensor is condemned on proven signal evidence with correlation to the crank signal, after oil condition and VVT causes are ruled out. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25909,31033]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2116", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1482,5 +1482,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tires ARE fitted on every form in this range (size and load rating follow the trim, wheel and package fitted - the door-jamb placard on the actual truck is the referee, never a catalogue guess); no tire size or product was verified in this build, so none is printed - a tire is condemned on proven tread, age, damage or leak evidence, and replacements match the placard size and at least the placard load rating. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Tire - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tire size follows the trim and wheel fitted in this range (the door-jamb placard on the actual vehicle is the referee for size and pressure); no tire listing was verified in this build, so none is printed - tires are condemned on proven tread-depth, age, damage or uneven-wear evidence, and uneven wear is diagnosed to its alignment / suspension cause before new tires are blamed. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26664,26902,27119,27332,27542,27755,27981,28193,28396,28601,29508,30169,30390,30783,30969]);
+], [26664,26902,27119,27332,27542,27755,27981,28193,28396,28601,29508,30169,30390,30783,30969,31092]);
