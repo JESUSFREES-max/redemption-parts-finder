@@ -530,6 +530,7 @@ var MAKES_MODELS = {
 // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
 var CATEGORIES = [
 { name: 'Engine', parts: [
+{ id: 'glow-plugs', name: 'Glow Plugs' }, { id: 'oil-pump', name: 'Oil Pump' },
 { id: 'timing-belt-kit', name: 'Timing Belt Kit' }, { id: 'timing-chain', name: 'Timing Chain' }, { id: 'timing-chain-kit', name: 'Timing Chain Kit' }, { id: 'timing-chain-tensioner', name: 'Timing Chain Tensioner' },
 { id: 'engine-mount', name: 'Engine Mount' }, { id: 'valve-cover-gasket', name: 'Valve Cover Gasket' }, { id: 'engine-valve-springs', name: 'Engine Valve Springs' }, { id: 'camshaft-position-sensor', name: 'Camshaft Position Sensor' }, { id: 'crankshaft-position-sensor', name: 'Crankshaft Position Sensor' }, { id: 'coolant-temperature-sensor', name: 'Coolant Temperature Sensor' }, { id: 'knock-sensor', name: 'Knock Sensor' }, { id: 'mass-air-flow-sensor', name: 'Mass Air Flow Sensor' }, { id: 'timing-cover-gasket', name: 'Timing Cover Gasket' }, { id: 'oil-gallery-gasket', name: 'Oil Gallery Gasket' },
 { id: 'oil-pan-gasket', name: 'Oil Pan Gasket' }, { id: 'head-gasket-set', name: 'Head Gasket Set' },
@@ -557,18 +558,21 @@ var CATEGORIES = [
 { id: 'pump-mounting-gasket', name: 'Water Pump Mounting Gasket' }, { id: 'radiator-hose-seal', name: 'Radiator Hose O-Ring', aka: ['Radiator Hose Seal', 'Quick-Connect O-Ring'] },
 { id: 'heater-hose-connector', name: 'Heater Hose Connector & Clip', aka: ['Heater Hose Fitting', 'Heater Inlet Fitting', 'Quick-Connect Fitting', 'Coolant Elbows'] } ] },
 { name: 'Brakes', parts: [
+{ id: 'brake-drum', name: 'Brake Drum' }, { id: 'parking-brake-cable', name: 'Parking Brake Cable' }, { id: 'brake-lines', name: 'Steel Brake Line / Line Kit' },
 { id: 'front-brake-pads', name: 'Front Brake Pads' }, { id: 'rear-brake-pads', name: 'Rear Brake Pads' }, { id: 'rear-brake-shoes', name: 'Rear Brake Shoes' },
 { id: 'front-brake-rotors', name: 'Front Brake Rotors' }, { id: 'rear-brake-rotors', name: 'Rear Brake Rotors' },
 { id: 'brake-caliper', name: 'Brake Caliper' }, { id: 'brake-hose', name: 'Brake Hose' },
 { id: 'brake-master-cylinder', name: 'Brake Master Cylinder' }, { id: 'brake-booster', name: 'Brake Booster' },
 { id: 'abs-wheel-speed-sensor', name: 'ABS Wheel Speed Sensor' }, { id: 'electric-parking-brake-actuator', name: 'Electric Parking Brake Actuator' } ] },
 { name: 'Suspension & Steering', parts: [
+{ id: 'steering-shaft', name: 'Intermediate Steering Shaft' }, { id: 'coil-spring', name: 'Coil Spring' }, { id: 'leaf-spring', name: 'Leaf Spring' },
 { id: 'shock-absorber', name: 'Shock Absorber' }, { id: 'strut-assembly', name: 'Strut Assembly' },
 { id: 'control-arm', name: 'Control Arm' }, { id: 'ball-joint', name: 'Ball Joint' },
 { id: 'tie-rod-end', name: 'Tie Rod End' }, { id: 'tie-rod-inner', name: 'Inner Tie Rod' }, { id: 'sway-bar-link', name: 'Sway Bar Link' }, { id: 'sway-bar-bushing', name: 'Sway Bar Bushing' },
 { id: 'wheel-hub-assembly', name: 'Wheel Bearing & Hub Assembly' }, { id: 'strut-mount', name: 'Strut / Shock Mount' }, { id: 'front-control-arm', name: 'Front Control Arm' }, { id: 'front-suspension-strut', name: 'Front Suspension Strut' }, { id: 'rear-shock-absorber', name: 'Rear Shock Absorber' }, { id: 'rear-shock-mount', name: 'Rear Shock Mount' }, { id: 'power-steering-pump', name: 'Power Steering Pump' },
 { id: 'steering-rack', name: 'Rack & Pinion Steering Gear' } ] },
 { name: 'Electrical & Starting/Charging', parts: [
+{ id: 'horn', name: 'Horn' }, { id: 'backup-camera', name: 'Rear View Camera' }, { id: 'park-assist-sensor', name: 'Park Assist Sensor' },
 { id: 'alternator', name: 'Alternator' }, { id: 'starter', name: 'Starter Motor' },
 { id: 'battery-cable-set', name: 'Battery Cables' }, { id: 'ignition-switch', name: 'Ignition Switch' }, { id: 'door-lock-actuator', name: 'Door Lock Actuator' },
 { id: 'fuses-relays', name: 'Fuses & Relays' }, { id: 'electrical-connector', name: 'Electrical Connector / Housing' },
@@ -586,11 +590,13 @@ var CATEGORIES = [
 { id: 'injector-seal-kit', name: 'Fuel Injector Seal Kit' }, { id: 'hpfp-seal', name: 'HPFP Mounting Seal' },
 { id: 'fuel-pump-flange-seal', name: 'Fuel Pump Flange Seal' } ] },
 { name: 'Exhaust', parts: [
+{ id: 'exhaust-hanger', name: 'Exhaust Hanger / Insulator' },
 { id: 'catalytic-converter', name: 'Catalytic Converter' }, { id: 'oxygen-sensor', name: 'Oxygen (O2) Sensor' }, { id: 'oxygen-sensor-upstream', name: 'Oxygen Sensor — Upstream (Air/Fuel)' }, { id: 'oxygen-sensor-downstream', name: 'Oxygen Sensor — Downstream' },
 { id: 'muffler', name: 'Muffler' }, { id: 'exhaust-manifold', name: 'Exhaust Manifold' },
 { id: 'exhaust-pipe', name: 'Exhaust Pipe / Resonator' }, { id: 'egr-valve', name: 'EGR Valve' },
 { id: 'exhaust-manifold-gasket', name: 'Exhaust Manifold Gasket' }, { id: 'turbo-outlet-gasket', name: 'Turbo-to-Catalyst Gasket' } ] },
 { name: 'Transmission & Drivetrain', parts: [
+{ id: 'flywheel-flexplate', name: 'Flywheel / Flexplate' }, { id: 'driveshaft', name: 'Driveshaft / Prop Shaft' },
 { id: 'cv-axle', name: 'CV Axle' }, { id: 'half-shaft-drive-axle', name: 'Half Shaft / Drive Axle' }, { id: 'clutch-kit', name: 'Clutch Kit' },
 { id: 'transmission-filter', name: 'Transmission Filter' }, { id: 'torque-converter', name: 'Torque Converter' },
 { id: 'complete-transmission', name: 'Complete Transmission' },
@@ -599,6 +605,7 @@ var CATEGORIES = [
 { id: 'transmission-axle-seal', name: 'Transmission Axle Seal (Front Diff)' }, { id: 'transmission-output-seal', name: 'Transmission Output Shaft Seal' },
 { id: 'transmission-pump-seal', name: 'Transmission Front Pump Seal' } ] },
 { name: 'Filters & Fluids', parts: [
+{ id: 'hood-support-strut', name: 'Hood Support Strut' },
 { id: 'oil-filter', name: 'Oil Filter' }, { id: 'oil-drain-plug-gasket', name: 'Oil Drain Plug Gasket' }, { id: 'engine-air-filter', name: 'Engine Air Filter' },
 { id: 'cabin-air-filter', name: 'Cabin Air Filter' }, { id: 'rear-cabin-air-filter', name: 'Rear Cabin Air Filter' }, { id: 'engine-oil', name: 'Engine Oil' }, { id: 'engine-specs', name: 'Engine Specifications' },
 { id: 'coolant-antifreeze', name: 'Coolant / Antifreeze' }, { id: 'ev-system-coolant', name: 'EV System Coolant' }, { id: 'transmission-fluid', name: 'Transmission Fluid' }, { id: 'transmission-fluid-manual', name: 'Manual Transmission Fluid' }, { id: 'reduction-gear-fluid', name: 'Reduction Gear Fluid' }, { id: 'brake-fluid', name: 'Brake Fluid' }, { id: 'clutch-fluid', name: 'Clutch Fluid' }, { id: 'chassis-lubrication', name: 'Chassis Lubrication (Spec)' },
@@ -608,11 +615,13 @@ var CATEGORIES = [
 { id: 'idler-pulley', name: 'Idler Pulley' }, { id: 'heater-hose', name: 'Heater Hose' },
 { id: 'vacuum-hose', name: 'Vacuum Hose' } ] },
 { name: 'Lighting', parts: [
+{ id: 'interior-light-bulb', name: 'Interior Light Bulbs' },
 { id: 'headlight-bulb', name: 'Headlight Bulb' }, { id: 'headlight-assembly', name: 'Headlight Assembly' },
 { id: 'tail-light-assembly', name: 'Tail Light Assembly' }, { id: 'turn-signal-bulb', name: 'Turn Signal Bulb' },
 { id: 'brake-light-bulb', name: 'Brake Light Bulb' }, { id: 'fog-light', name: 'Fog Light' },
 { id: 'license-plate-bulb', name: 'License Plate Bulb' }, { id: 'exterior-light-bulbs', name: 'Exterior Light Bulbs' } ] },
 { name: 'Wipers & Glass', parts: [
+{ id: 'wiper-arm', name: 'Wiper Arm' },
 { id: 'wiper-blades', name: 'Wiper Blades' }, { id: 'wiper-blades-front', name: 'Front Wiper Blades' }, { id: 'wiper-blades-rear', name: 'Rear Wiper Blade' }, { id: 'wiper-motor', name: 'Wiper Motor' },
 { id: 'wiper-linkage', name: 'Wiper Linkage' }, { id: 'washer-pump', name: 'Windshield Washer Pump' },
 { id: 'windshield', name: 'Windshield' }, { id: 'side-mirror', name: 'Side Mirror' } ] },
@@ -622,13 +631,27 @@ var CATEGORIES = [
 { id: 'hybrid-battery-fan-filter', name: 'Hybrid Battery Fan Filter' },
 { id: 'battery-charger', name: 'Battery Charger / Maintainer' } ] },
 { name: 'Heating & A/C', parts: [
+{ id: 'ac-evaporator', name: 'A/C Evaporator Core' }, { id: 'ac-expansion-valve', name: 'A/C Expansion Valve / Orifice Tube' },
 { id: 'ac-compressor', name: 'A/C Compressor' }, { id: 'ac-condenser', name: 'A/C Condenser' }, { id: 'ac-desiccant', name: 'A/C Desiccant / Receiver-Drier' },
 { id: 'blower-motor', name: 'Blower Motor' }, { id: 'heater-core', name: 'Heater Core' },
 { id: 'blend-door-actuator', name: 'Blend Door Actuator' }, { id: 'ac-refrigerant', name: 'A/C Refrigerant' }, { id: 'ac-compressor-oil', name: 'A/C Compressor Oil' }, { id: 'ac-o-ring', name: 'A/C O-Ring (by Size)' } ] },
 { name: 'Wheels & Tires', parts: [
+{ id: 'wheel-center-cap', name: 'Wheel Center Cap' },
 { id: 'tire', name: 'Tire' }, { id: 'wheel-rim', name: 'Wheel / Rim' },
 { id: 'lug-nuts', name: 'Lug Nuts' }, { id: 'tpms-sensor', name: 'TPMS Sensor' },
-{ id: 'spare-tire-kit', name: 'Spare Tire & Jack Kit' }, { id: 'spare-tire', name: 'Spare Tire' }, { id: 'tire-repair-kit', name: 'Tire Repair Kit' }, { id: 'tire-mobility-kit', name: 'Tire Mobility Kit' } ] }
+{ id: 'spare-tire-kit', name: 'Spare Tire & Jack Kit' }, { id: 'spare-tire', name: 'Spare Tire' }, { id: 'tire-repair-kit', name: 'Tire Repair Kit' }, { id: 'tire-mobility-kit', name: 'Tire Mobility Kit' } ] },
+{ name: 'Body', parts: [
+{ id: 'hood', name: 'Hood' }, { id: 'hood-hinges', name: 'Hood Hinges' }, { id: 'hood-latch', name: 'Hood Latch' }, { id: 'front-bumper-cover', name: 'Front Bumper Cover' }, { id: 'rear-bumper-cover', name: 'Rear Bumper Cover' }, { id: 'front-bumper-reinforcement', name: 'Front Bumper Reinforcement' }, { id: 'rear-bumper-reinforcement', name: 'Rear Bumper Reinforcement' }, { id: 'front-fender', name: 'Front Fender' }, { id: 'rear-quarter-panel', name: 'Rear Quarter Panel' }, { id: 'front-door', name: 'Front Door Shell' }, { id: 'rear-door', name: 'Rear Door Shell' }, { id: 'door-handle-exterior', name: 'Exterior Door Handle' }, { id: 'door-latch', name: 'Door Latch' }, { id: 'door-hinge', name: 'Door Hinge' }, { id: 'door-check', name: 'Door Check Strap' }, { id: 'grille', name: 'Grille' }, { id: 'trunk-lid', name: 'Trunk Lid' }, { id: 'liftgate', name: 'Liftgate / Hatch' }, { id: 'tailgate', name: 'Tailgate (Truck)' }, { id: 'rocker-panel', name: 'Rocker Panel' }, { id: 'emblems', name: 'Emblems & Nameplates' }, { id: 'fuel-door', name: 'Fuel Filler Door' }, { id: 'cowl-panel', name: 'Cowl Panel' } ] },
+{ name: 'Glass & Mirrors', parts: [
+{ id: 'rear-window-glass', name: 'Rear Window Glass (Backlite)' }, { id: 'door-glass', name: 'Door Window Glass' }, { id: 'quarter-window-glass', name: 'Quarter Window Glass' }, { id: 'window-regulator', name: 'Window Regulator' }, { id: 'window-motor', name: 'Window Motor' }, { id: 'window-switch', name: 'Power Window Switch' }, { id: 'side-mirror-glass', name: 'Side Mirror Glass' }, { id: 'rearview-mirror', name: 'Interior Rearview Mirror' }, { id: 'sunroof-glass', name: 'Sunroof Glass Panel' }, { id: 'sunroof-motor', name: 'Sunroof Motor' }, { id: 'washer-nozzles', name: 'Windshield Washer Nozzles' } ] },
+{ name: 'Interior', parts: [
+{ id: 'seat-belt', name: 'Seat Belt Assembly' }, { id: 'seat-belt-buckle', name: 'Seat Belt Buckle' }, { id: 'seat-track', name: 'Seat Track / Adjuster' }, { id: 'seat-motor', name: 'Power Seat Motor' }, { id: 'headrest', name: 'Headrest' }, { id: 'dashboard', name: 'Dashboard / Instrument Panel' }, { id: 'instrument-cluster', name: 'Instrument Cluster' }, { id: 'center-console', name: 'Center Console' }, { id: 'door-panel', name: 'Interior Door Panel' }, { id: 'carpet', name: 'Carpet / Floor Liner' }, { id: 'headliner', name: 'Headliner' }, { id: 'sun-visor', name: 'Sun Visor' }, { id: 'glove-box', name: 'Glove Box Door / Assembly' }, { id: 'steering-wheel', name: 'Steering Wheel' }, { id: 'airbag-module', name: 'Airbag Module' }, { id: 'clock-spring', name: 'Clock Spring (SRS)' }, { id: 'shift-knob', name: 'Shift Knob' }, { id: 'pedal-pads', name: 'Pedal Pads' } ] },
+{ name: 'Exterior Trim & Moldings', parts: [
+{ id: 'body-side-molding', name: 'Body Side Molding' }, { id: 'window-trim-molding', name: 'Window Surround / Belt Molding' }, { id: 'wheel-arch-molding', name: 'Fender / Wheel Arch Molding' }, { id: 'mud-guards', name: 'Mud Guards / Splash Guards' }, { id: 'side-step', name: 'Running Boards / Side Steps' }, { id: 'roof-rack', name: 'Roof Rails & Cross Bars' }, { id: 'license-plate-bracket', name: 'License Plate Bracket' }, { id: 'antenna', name: 'Antenna Mast' }, { id: 'mirror-cap', name: 'Side Mirror Cover / Cap' }, { id: 'spoiler', name: 'Rear Spoiler' } ] },
+{ name: 'Weatherstripping & Seals', parts: [
+{ id: 'door-weatherstrip', name: 'Door Weatherstrip Seal' }, { id: 'trunk-weatherstrip', name: 'Trunk / Liftgate / Tailgate Weatherstrip' }, { id: 'window-channel-seal', name: 'Window Run Channel Seal' }, { id: 'windshield-weatherstrip', name: 'Windshield Seal / Weatherstrip' }, { id: 'hood-seal', name: 'Hood Seal' }, { id: 'sunroof-seal', name: 'Sunroof Seal' } ] },
+{ name: 'Accessories', parts: [
+{ id: 'floor-mats', name: 'Floor Mats' }, { id: 'seat-covers', name: 'Seat Covers' }, { id: 'sunshade', name: 'Windshield Sunshade' }, { id: 'phone-mount', name: 'Phone Mount' }, { id: 'jump-starter', name: 'Portable Jump Starter' }, { id: 'tire-inflator', name: 'Portable Tire Inflator' }, { id: 'cargo-organizer', name: 'Cargo Organizer / Net' }, { id: 'steering-wheel-cover', name: 'Steering Wheel Cover' }, { id: 'key-fob-cover', name: 'Key Fob Cover / Case' }, { id: 'roadside-kit', name: 'Roadside Emergency Kit' }, { id: 'car-cover', name: 'Car Cover' } ] }
 ];
 
 // VERIFIED entries — the ONLY place part numbers appear on this site.
@@ -728,7 +751,7 @@ var CATEGORIES = [
 // First user: C-HR rear brake pads (build-date split, both pads verified
 // from Toyota's Fast Moving Parts Catalog: 04466-10010 to 05/2018
 // production, 04466-F4010 from 06/2018, Japan-built ZGX10).
-var RPF_BUILD = '3d56dea1bd3b';
+var RPF_BUILD = 'c24d68fc287c';
 var VERIFIED = [];
 // ================= ON-DEMAND CATALOG (page split, 2026-12-17) =================
 // The catalog no longer rides inside this page. Each vehicle's entries
