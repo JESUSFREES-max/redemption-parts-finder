@@ -1288,7 +1288,51 @@ rows: [
 companion: 'Verified for 2024: the gearbox itself — Mercedes-Benz USA\'s 2024 guide names the <b>9G-TRONIC 9-speed automatic</b> on both 2024 sedans and the EPA certifies every 2024 E-Class configuration as <b>Automatic 9-spd</b>. <b>HELD honestly:</b> no source read this run prints the W214 fluid approval or capacity for 2024, so neither is printed — the same hold the live 2025 and 2026 W214 layers carry for this partId. <b>Do-not-carry:</b> the W213 transmission-fluid entry (9G-Tronic 725.0 practice, MB 236.17) must not be carried forward to 2024 on a shared gearbox name — the live W214 layers refuse the same carry. Fluid service is by VIN-specified fluid only. Grey rows are placeholders only.'
 }
 ], [24490,24500]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|1959", [
+{
+partId: 'crank-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Crank Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Crank Position Sensor — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Crank Position Sensor — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Crank Position Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the Engine-category companion to the held crankshaft-position-sensor entry elsewhere in this catalog — same truck, same answer, worded for this placement: no crank position sensor or number is named in the Ford primary sources read for this batch. Secondary literature consistently describes this engine\'s camshaft position sensor, mounted at the front cover, as the signal the PCM uses for engine speed and crankshaft position — which is why most listings sold as a crank position sensor for a 7.3L cross back to that cam sensor — but that architecture description was not read in a Ford primary source this run, so no number and no verified negative prints here either. Confirm in the Ford catalog by VIN before buying anything under either name. Grey rows are placeholders only.'
+},
+{
+partId: 'crank-position-sensor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Crank Position Sensor - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Crank Position Sensor - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Crank Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Crank Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted on both engines in this range; no sensor number was verified in this build, so none is printed - a crank sensor is condemned on proven signal evidence on a scope with power, ground and reference proven first, never on a code alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [25908,31032]);
+RPF_REGISTER("g|1960", [
+{
+partId: 'cam-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Cam Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Cam Position Sensor — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Cam Position Sensor — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Cam Position Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the Engine-category companion to the held camshaft-position-sensor entry elsewhere in this catalog — the sensor owners call the CPS (Ford: CMP). It is this engine\'s best-known failure item (a no-start / dies-while-driving suspect; experienced owners carry a spare), it mounts at the front timing cover, and no number for it was verified in a primary Ford source read this run: the Diesel Supplement never names it. Secondary sources conflict on the suffix chain — an original, a recall-era revision, and a current Motorcraft listing whose page does not establish 2000 F-250 fitment without a vehicle selected — so no suffix prints: on this sensor, printing the wrong suffix is a real-world harm. Confirm the current Ford number by VIN in the Ford/Motorcraft catalog. Grey rows are placeholders only.'
+},
+{
+partId: 'cam-position-sensor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Cam Position Sensor - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Cam Position Sensor - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Cam Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Cam Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted on both engines in this range (count and position follow the engine fitted); no sensor number was verified in this build, so none is printed - a cam sensor is condemned on proven signal evidence with correlation to the crank signal, after oil condition and VVT causes are ruled out. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [25909,31033]);
+RPF_REGISTER("g|2118", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -952,7 +952,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; the gasoline engine headlined in this layer is a V6, and a single plug is never the job). This entry is scoped to the 2.9L V6 only, mirroring Batch 1173 and the live layer\'s engine-split plug entries; the live 2026 (972) layer holds the number too, so there is no 972 number to carry. The earlier-year pairing is named here only as do-not-carry context: <b>9A790560150, paired in the live layer with NGK 93560 / SILKGR9A7ES, Porsche schedule 30,000 miles / 4 years, 14 mm bi-hex thin-wall socket required</b>, verified in this catalog for the 971 V6 cars at 2017-2023. It is not asserted for 2025. <b>Fences:</b> the live layer\'s 4.0L V8 plug (NGK 96220, set of 8) belongs to the 971 V8 variants and is not carried here either — the 2025 GTS is a real 2025 car (see engine-specs), but no 2025 V8 plug source was read this run, so no V8 plug entry is built in this batch; and gap figures were not printed in the live layer (single-source), so none is printed here either. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24386,24417]);
-RPF_REGISTER("g|1977", [
+RPF_REGISTER("g|1979", [
 {
 partId: 'fog-light', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fog Light — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

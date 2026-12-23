@@ -1385,7 +1385,7 @@ rows: [
 companion: '<b>Held honestly:</b> a transmission filter IS fitted on the automatic transmissions in this range (filter form follows the transmission - 6, 8 and 10 speed units differ and are NOT interchangeable); no filter number was verified in this build, so none is printed - the transmission fitted is the referee, and a filter is renewed with its fluid on the severe-service schedule, pan evidence read before the old filter is discarded. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25897,26182,26334,26526,26826,26980,27197,27406,27631,27845,28057,28248,28474,28711,28926,29114,29250,29642,29882,30090,30311,30404,30715,30909]);
-RPF_REGISTER("g|1971", [
+RPF_REGISTER("g|1973", [
 {
 partId: 'fuel-pressure-regulator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fuel Pressure Regulator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1628,7 +1628,7 @@ rows: [
 companion: '<b>Held honestly:</b> fuel pressure regulation on this range is electronic - the module-controlled pump and the high-pressure pump regulation are managed by the engine module rather than a standalone vacuum regulator; no regulator number was verified in this build, so none is printed - a pressure fault is proven by commanded-vs-actual pressure scan evidence before any part is condemned. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511,28699,28913,29132,29321,29469,29664,29866,30067,30288,30503,30692,30886]);
-RPF_REGISTER("g|2071", [
+RPF_REGISTER("g|2072", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1740,7 +1740,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: the wiper blades for this truck are covered in the wiper-blades-front entry - order from that entry (this range has no rear wiper; see wiper-blades-rear, NOT EQUIPPED). This general view exists so the blades are findable under either tree name; blade length follows the windshield on the actual truck. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26227,26462,26877,27094,27316,27526,28167,28404,29169,29361,30364]);
-RPF_REGISTER("g|2127", [
+RPF_REGISTER("g|2128", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',

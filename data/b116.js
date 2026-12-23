@@ -1054,7 +1054,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Audi primary source read this run prints the 2026 oil standard, viscosity or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 layer charts the earlier 3.0L V6 at <b>7.6 L with filter</b>, with Audi\'s table listing VW 508 00 / 504 00 / 511 00 for the family and <b>the standard on the car\'s engine-compartment label governing</b> — the 2026 car is a new generation, so confirm standard and fill on the actual car\'s label/book before buying. An oil meeting the wrong VW standard is the wrong oil even at the right viscosity. Grey rows are placeholders only.'
 }
 ], [22839,23177,23250]);
-RPF_REGISTER("g|2013", [
+RPF_REGISTER("g|2014", [
 {
 partId: 'cam-follower', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Cam Follower — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1196,7 +1196,7 @@ rows: [
 companion: '<b>Held honestly:</b> a cam follower / roller lifter drives the high-pressure fuel pump on the direct-injected engines in this range; no follower number was verified in this build, so none is printed - a follower is inspected whenever the high-pressure pump is off, and a worn follower found there condemns the pump inspection with it, because a scored follower destroys a new pump. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26008,27258,27467,27690,27901,28517,28919,29327,29670,30073,30294,30513,30698,30890]);
-RPF_REGISTER("g|2080", [
+RPF_REGISTER("g|2081", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Axle Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1218,7 +1218,7 @@ rows: [
 companion: '<b>Held honestly:</b> transmission axle (differential side) seals ARE fitted where the CV axles enter the transaxle (left/right forms may differ); their numbers were not verified in this build - a seal is condemned on proven leak evidence at the axle entry, by side, and is renewed whenever the axle is out on a high-mileage car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26437,29657]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2124", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1340,7 +1340,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rear wiper blade IS fitted on this hatchback form; its number was not verified in this build - the blade is condemned on proven streaking or torn rubber evidence, and the rear washer spray is proven with it. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26687,26879,27096,27764,27963,28588,28786,29171,29363,29524,29930,30145]);
-RPF_REGISTER("g|2139", [
+RPF_REGISTER("g|2140", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Shock Absorber (general view) - 2018-2024 Toyota Camry (HELD)',

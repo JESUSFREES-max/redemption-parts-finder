@@ -1441,7 +1441,7 @@ rows: [
 companion: '<b>Held honestly:</b> fuel filtration differs by engine in this range (gasoline forms use an in-tank filter serviced with the module; the EcoDiesel carries a serviceable diesel fuel filter) - the engine fitted is the referee; no filter number was verified in this build, so none is printed. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28911,29109,29319,29535,29662,29864,30065,30286,30690]);
-RPF_REGISTER("g|1968", [
+RPF_REGISTER("g|1970", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'ABS Wheel Speed Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

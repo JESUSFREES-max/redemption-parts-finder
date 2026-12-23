@@ -917,7 +917,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971129620</b> (revisions A / B) is the one long panel element verified in this catalog for every 971 engine at 2017-2023, with MAHLE LX 6118 / LX 6232 recorded there as the maker crosses for the same element class. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s element (97011022001) is a different, smaller filter and will not fit the 971 airbox; do not assume it fits the 972 either. Porsche\'s schedule in the live layer replaces the element at 80,000 miles / 4 years — carried as schedule context only. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23414,23444,23454,23464,23524,23564,23604,23614,24265,24295,24305,24315]);
-RPF_REGISTER("g|2072", [
+RPF_REGISTER("g|2073", [
 {
 partId: 'ac-compressor-oil', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'A/C Compressor Oil — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1149,7 +1149,7 @@ rows: [
 companion: '<b>Held honestly:</b> A/C compressor oil IS used in the refrigerant system on every form in this range (oil type follows the refrigerant and compressor fitted - the system label on the actual truck is the referee); no oil spec or bottle number was verified in this build, so none is printed - oil is added only in the measured amount the compressor / component replacement calls for, never topped up blind, because over-oiling kills cooling performance. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394,28551,28774,28979,29192,29381,29507,29741,29949,30167,30388,30584,30781,30967]);
-RPF_REGISTER("g|2098", [
+RPF_REGISTER("g|2099", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Brake Shoes - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
