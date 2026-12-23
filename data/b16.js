@@ -694,7 +694,7 @@ rows: [
 companion: '<b>Held honestly for 2026.</b> This entry plus the transmission-fluid entry are where the gas set\'s engine-oil slot lives in the EV layers (Batch 1094 treatment): there is no engine on this truck and no engine-oil filter exists for it. Whether the 2026 Silverado EV\'s drive units carry a serviceable oil filter at all is not stated in any primary source read this run — no 2026 owner manual was reachable, and the live Silverado EV layer likewise prints no drive-unit filter (its transmission-fluid entry holds \'any filter\' with the capacities) — so neither the part\'s existence as a service item nor any number is asserted here, and no filter is copied from another GM EV or from an aftermarket cross. If a filter is found on the unit at service time, match the number on the part removed. Grey rows are placeholders only.'
 }
 ], [23642,23712,23808,23868]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2015", [
 {
 partId: 'throttle-body-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -946,7 +946,7 @@ rows: [
 companion: '<b>Held honestly:</b> a throttle body gasket IS fitted between the throttle body and the intake on both engines in this range (gasket form follows the engine fitted); no gasket number was verified in this build, so none is printed - the gasket is renewed whenever the throttle body is removed, and an idle or vacuum fault at the joint is proven by smoke evidence before parts are ordered. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26084,26352,26551,26718,26935,27152,27369,27586,27800,28012,28267,28430,28633,28832,29036,29230,29565,29795,29982,30201,30434,30615,30815,31034,31173]);
-RPF_REGISTER("g|2130", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'coolant-temp-sensor-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Coolant Temperature Sensor Seal - 2016-2021 Honda Civic (HELD)',

@@ -804,7 +804,7 @@ rows: [
 companion: '<b>Held honestly:</b> sway bar links ARE fitted in this range (front, and rear where a rear bar is fitted); no link number was verified in this build, so none is printed - a link is condemned on proven joint play or breakage evidence. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1880-1883). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25880,26133,26392,26512,26777,27021,27238,27447,27654,27867,28095,28297,28497,28689,28891,29088,29615,29840,30041,30261,30482,30666,30866,31000,31265]);
-RPF_REGISTER("g|2133", [
+RPF_REGISTER("g|2128", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Wiper Blades (general view) - 2016-2021 Honda Civic (HELD)',

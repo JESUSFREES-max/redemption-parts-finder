@@ -519,7 +519,7 @@ rows: [
 companion: '<b>Held honestly:</b> front wheel hub / bearing assemblies ARE fitted on every form in this range (2WD/4WD forms differ); no hub number was verified in this build, so none is printed - a hub is condemned on proven play, roughness or noise evidence isolated to that corner. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25882,26135,26394,29617,29842,31225]);
-RPF_REGISTER("g|2037", [
+RPF_REGISTER("g|2033", [
 {
 partId: 'fuel-tank', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Tank — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -759,5 +759,15 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel tank IS fitted on every form in this range (capacity and sender/pump access follow the driveline fitted); no tank number was verified in this build, so none is printed - a tank is condemned on proven leak, damage or internal contamination evidence, never on a fuel-gauge complaint alone, because the sender and wiring are proven first. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Fuel Tank - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted on every form in this range (capacity and form follow the cab and bed fitted); no tank number was verified in this build, so none is printed - a tank is condemned on proven leakage, damage or internal contamination evidence, never on a fuel smell alone until the source is traced. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26163,26409,26597,26807,27039,27256,27465,27688,27899,28124,28325,28515,28761,28917,29136,29325,29536,29668,29869,30071,30292,30506,30696,31015]);
+], [26163,26409,26597,26807,27039,27256,27465,27688,27899,28124,28325,28515,28761,28917,29136,29325,29536,29668,29869,30071,30292,30506,30696,31015,31282]);

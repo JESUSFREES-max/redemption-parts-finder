@@ -865,7 +865,7 @@ rows: [
 companion: '<b>Held honestly:</b> a hydraulic power steering pump IS fitted on both engines in this range (form follows the engine fitted); no pump number was verified in this build, so none is printed - a pump is condemned on proven pressure / flow evidence after fluid, belt and hose causes are ruled out, never on noise alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25917,27662,27875,28103,28305,28697,28899,29456,31231]);
-RPF_REGISTER("g|2056", [
+RPF_REGISTER("g|2051", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -995,9 +995,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> universal joints ARE fitted in the propeller (drive) shaft on every form in this range (joint size follows the shaft form; some shafts service the joint only with the shaft); no joint size or number was verified in this build, so none is printed - the shaft on the actual truck is the referee, and a joint is condemned on proven play, stiffness or rust-dust evidence at the caps. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Universal Joint (U-Joint) - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> universal joints ARE fitted in the propeller shaft(s) in this range (count follows the drive fitted); no joint number was verified in this build, so none is printed - a joint is condemned on proven play, stiffness or rust-bleed evidence at that joint, measured at the shaft. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26426,26829,26983,27633,27846,28477,28929,29417,30093,30314,30530,30718,30911]);
-RPF_REGISTER("g|2100", [
+], [26426,26829,26983,27633,27846,28477,28929,29417,30093,30314,30530,30718,30911,31297]);
+RPF_REGISTER("g|2095", [
 {
 partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Light Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

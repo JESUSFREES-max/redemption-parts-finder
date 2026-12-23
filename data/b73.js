@@ -1096,7 +1096,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints the 2026 wheel-bolt torque or bolt number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer reports <b>160 Nm (118 ft-lbf)</b> from handbook-based torque tables — labelled carried; if your car\'s manual prints a different figure, the manual wins. The Macan uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Grey rows are placeholders only.'
 }
 ], [22981,23024,23102]);
-RPF_REGISTER("g|1983", [
+RPF_REGISTER("g|1982", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Outlet Pipe O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1150,7 +1150,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo outlet / charge-pipe sealing applies ONLY on the 3.0L EcoDiesel form in this range (charge-air form follows the year); no O-ring number was verified in this build, so none is printed - a boost leak is proven by pressure / smoke test pinpointed to the joint before a pipe or the turbo is condemned. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25992,28445,28847,30216,30630]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'front-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1350,5 +1350,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front differential fluid applies to the 4WD forms in this range (the front differential is part of the 4WD system; 2WD forms have no front differential); no fluid spec or number was verified in this build, so none is printed - the drive form fitted is the referee, and fluid is condemned on proven level, contamination or metal evidence, never topped up blind over a leak. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Front Differential Fluid - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front differential fluid IS used on 4WD forms in this range only; no fluid specification was verified in this build, so none is printed - the fluid grade and capacity are taken from the owner manual for the actual vehicle, never from a generic chart, and the level is proven at the fill plug. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26534,26831,26985,27202,27411,27635,27848,28062,28253,28478,28716,28930,29255,29418,29647,30095,30316,30531,30719,30912]);
+], [26534,26831,26985,27202,27411,27635,27848,28062,28253,28478,28716,28930,29255,29418,29647,30095,30316,30531,30719,30912,31298]);

@@ -541,7 +541,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read first-hand this run prints an air element number for either 2021 engine, so none is headlined — the same hold the live 2018, 2019 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2021; how many elements a 2021 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. <b>Facelift note:</b> 2021\'s redesigned front fascia and intakes are styling/airflow changes documented in the pressroom release; no 2021 source read this run states an airbox or element change, so none is claimed either way. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24555,24766]);
-RPF_REGISTER("g|1972", [
+RPF_REGISTER("g|1971", [
 {
 partId: 'electrical-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Electrical Connector / Housing — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -763,3 +763,25 @@ rows: [
 companion: '<b>Held honestly:</b> electrical connectors and housings are application-specific on this range (the connector fitted to the circuit is the referee); no generic connector number was verified in this build, so none is printed - a connector is condemned on proven pin-fit / corrosion / continuity evidence, and dielectric grease is added when assembling an electrical connection. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1855-1857). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25973,26624,26793,27062,27298,27508,27729,27971,28111,28312,28566,28705,28907,29103,29462,29856,30057,30277,30496,30682,30879,31069]);
+RPF_REGISTER("g|2138", [
+{
+partId: 'spark-plug-wires', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Spark Plug Wire Set - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: both engines in this range use coil-on-plug ignition (see the ignition-coils entry), so there is no spark plug wire set to buy for a 2021-2025 Rogue. Confirm by VIN before ordering.'
+},
+{
+partId: 'spark-plug-wires', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Spark Plug Wire Set - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: both engines in this range use coil-on-plug ignition with one coil per cylinder mounted directly on the plug - there are no separate spark plug wires fitted on this range to buy. Confirm by VIN before ordering.'
+}
+], [31071,31274]);

@@ -636,7 +636,7 @@ rows: [
 companion: '<b>Held honestly:</b> the <b>twin-turbo 3.5L EcoBoost application is verified for 2026</b> (live engine-specs entry: standard <b>400 hp / 480 lb-ft</b>, High-Output <b>440 hp / 510 lb-ft</b>), but no turbocharger number for either side was verified this run. Left and right are separate numbers — confirm by side and VIN, and plan feed/return seals and gaskets with the job. Grey rows are placeholders only.'
 }
 ], [20877,20916]);
-RPF_REGISTER("g|1978", [
+RPF_REGISTER("g|1977", [
 {
 partId: 'oil-pan-sealant', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Pan Sealant — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -858,7 +858,7 @@ rows: [
 companion: '<b>Held honestly:</b> the oil pans in this range are sealed with formed-in-place silicone sealant rather than a cut gasket on the engines catalogued here; no sealant number was verified in this build, so none is printed - a pan is re-sealed only on proven leakage at the pan rail after the drain plug, filter housing and rear main leak paths are ruled out, and the sealing surfaces are cleaned to bare metal before new sealant is applied. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25987,26614,26748,26945,27162,27379,27596,27810,28022,28277,28440,28643,28842,29046,29240,29574,30211,30444,30625,30825,31041,31180]);
-RPF_REGISTER("g|2113", [
+RPF_REGISTER("g|2108", [
 {
 partId: 'crank-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Crankshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -890,7 +890,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the crankshaft position sensor on this car is covered in the crankshaft-position-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29409,29563,29980]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2109", [
 {
 partId: 'cam-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Camshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',

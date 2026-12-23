@@ -646,7 +646,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> the 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) tank tables print All models (not plug-in hybrid) at 16.4 gal, the GLC 350 e at 12.9 gal, and an AMG table naming only the <b>Mercedes-AMG GLC 53 4MATIC+ at 16.4 gal, reserve 1.8 gal</b> — <b>no GLC 63 S E PERFORMANCE tank figure is printed in the 2026 book</b>, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live 2025 layer reports the 2025 book\'s AMG E PERFORMANCE table at <b>17.2 gal (65.0 liters), reserve 2.6 gal (10.0 liters)</b> — labelled carried; do not plan range or order tank hardware off it without confirming by VIN. Part numbers HELD. Grey rows.'
 }
 ], [22979,23056]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'cv-axle', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'CV Axle — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -886,5 +886,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front CV axles ARE fitted on the 4WD forms in this range (left and right forms differ; 2WD forms have no front CV axles); no axle number was verified in this build, so none is printed - the drive form on the actual truck is the referee, and an axle is condemned on proven boot, joint-play or vibration-under-load evidence. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'CV Axle - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front CV axles ARE fitted on 4WD forms in this range (2WD forms drive the rear wheels only and have no front CV axles); no axle number was verified in this build, so none is printed - an axle is condemned on proven joint play, boot failure with joint contamination, or vibration evidence traced to that shaft. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054,28245,28471,28708,28923,29111,29247,29412,29639,29879,30087,30308,30525,30712,30906]);
+], [26179,26333,26523,26823,26977,27194,27403,27628,27842,28054,28245,28471,28708,28923,29111,29247,29412,29639,29879,30087,30308,30525,30712,30906,31293]);

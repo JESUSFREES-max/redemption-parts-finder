@@ -1209,7 +1209,7 @@ rows: [
 companion: '<b>Held honestly:</b> shock absorbers ARE fitted at the rear (and struts at the front) on every form in this range (form follows the drive and trim fitted); no shock number was verified in this build, so none is printed - a shock is condemned on proven leakage or damping-loss evidence, replaced in axle pairs. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25877,26127,26388,26583,26771,27015,27232,27441,27648,27861,28089,28291,28491,28683,28886,29082,29296,30255,30476,30660,30860,31065,31228]);
-RPF_REGISTER("g|2080", [
+RPF_REGISTER("g|2075", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

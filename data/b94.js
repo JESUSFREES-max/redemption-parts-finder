@@ -861,7 +861,7 @@ rows: [
 companion: '<b>Held honestly:</b> shift actuation on this range follows the transmission and trim - several forms use electronic range selection rather than a mechanical cable, so the equipment on the actual truck is the referee; no cable number was verified in this build, so none is printed - a shift fault is proven by range-sensor and actuation evidence before any cable or actuator is condemned. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25906,26196,26436,26531,26840,26994,27211,27420,27644,27857,28071,28262,28487,28725,28939,29128,29264,29427,29656,29896,30104,30325,30537,30727,30920]);
-RPF_REGISTER("g|2033", [
+RPF_REGISTER("g|2031", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
