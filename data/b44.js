@@ -835,7 +835,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23), washer fluid, pp.369-370</b> — <b>all spray nozzles are supplied from one tank</b>; use a <b>mixture of tap water and windshield washer concentrate</b>, and if desired a concentrate containing antifreeze can be used; <b>use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended</b>; <b>recommended minimum fill quantity 0.4 US gal / 2 liters</b>; and the book warns that undiluted concentrate or alcohol-based antifreeze can cause incorrect level readings below +5 °F / -15 °C. <b>HELD inside this entry — total reservoir capacity:</b> the pages read print a minimum fill quantity, NOT a total capacity, so no gallon total is headlined. <b>Not carried, disclosed:</b> the live 2024 X7 layer headlines the same minimum-fill figure from the X7\'s own book — the figure here rests on the X5 book itself, and this entry replaces the live 2026 layer\'s held washer record for the 2024 car only. US mixture ratios are EPA/state regulated — follow the container. Grey rows by design — this entry exists so the spec is on the record.'
 }
 ], [25078,25107]);
-RPF_REGISTER("g|2033", [
+RPF_REGISTER("g|2028", [
 {
 partId: 'inverter-radiator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Inverter Radiator - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -877,7 +877,7 @@ rows: [
 companion: '<b>Held honestly:</b> power-electronics cooling IS fitted on the electrified forms only - the PowerBoost hybrid and the Lightning carry a separate low-temperature cooling circuit for the inverter / power electronics (the gasoline-only forms have no inverter and nothing to buy here); no radiator number was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26494,29054,29582,30220]);
-RPF_REGISTER("g|2060", [
+RPF_REGISTER("g|2055", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Key Fob Battery - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1019,7 +1019,7 @@ rows: [
 companion: '<b>Held honestly:</b> a key fob battery IS fitted in every fob in this range; no battery size was verified first-hand in this build, so no size is printed as settled - the size printed inside the fob for the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26656,26885,27102,27324,27534,27747,27973,28176,28379,29177,29492,30152,30373,31539]);
-RPF_REGISTER("g|2073", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Electric Parking Brake Actuator - 2017 Subaru Forester 2.5L FB25 (HELD)',

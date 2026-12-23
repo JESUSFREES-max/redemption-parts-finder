@@ -659,7 +659,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: Buick Pressroom\'s 2026 sheet lists a <b>standard Tire Pressure Monitor System including tire fill alert (excludes the spare tire, if equipped)</b>. No primary source read this run printed a sensor part number for the 2026 car, so none is printed rather than borrowed from a sibling. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20550,20573,20635]);
-RPF_REGISTER("g|2092", [
+RPF_REGISTER("g|2087", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Rear Axle Fluid (general view) - 2018-2024 Toyota Camry (HELD)',

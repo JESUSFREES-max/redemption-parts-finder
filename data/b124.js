@@ -612,7 +612,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; this is a V6, and a single plug is never the job). The earlier-year pairing is named here only as do-not-carry context: <b>18852-09070 (NGK stock 97976, dealer-only)</b> is verified in this catalog for the G70 3.3T at 2019-2022 ONLY — the live entry itself holds 2023-2024, so it is not asserted for 2026 either. The live entry also records the Genesis schedule interval of <b>42,000 miles</b> for the turbo cars, carried here as schedule context, not 2026 verification. <b>Warnings:</b> do not substitute the 2.0T or 2.5T plugs. Order by VIN and match the number on a plug removed from the car; buy genuine — counterfeit risk is judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
 }
 ], [23395,24317,24326]);
-RPF_REGISTER("g|1958", [
+RPF_REGISTER("g|1955", [
 {
 partId: 'diverter-valve', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Diverter Valve (Turbo Bypass) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -692,9 +692,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a diverter / bypass function IS fitted on the EcoBoost engines in this range (form follows the engine and year fitted - integrated or separate by application); no valve number was verified in this build, so none is printed - a valve is condemned on proven diaphragm, actuator or boost-control evidence at that valve. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; all are chain-driven; turbocharged forms are the EcoBoost and diesel engines only; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1892-1895). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'diverter-valve', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Diverter Valve (Turbo Bypass) - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Diverter Valve (Turbo Bypass) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a turbo bypass / diverter function IS fitted on the 1.5L forms only in this range (built into the turbocharger assembly on these engines rather than a separate bolt-on valve on most forms); the 2.4L and hybrid forms have no turbo and no such valve; no number was verified in this build, so none is printed - whether a separate service valve exists follows the turbo fitted to the actual vehicle, which is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25982,28422,28826,30194,30427,30607,30807,31361]);
-RPF_REGISTER("g|1991", [
+], [25982,28422,28826,30194,30427,30607,30807,31361,31582]);
+RPF_REGISTER("g|1987", [
 {
 partId: 'tire-mobility-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tire Mobility Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -906,7 +916,7 @@ rows: [
 companion: '<b>Held honestly:</b> a tire mobility kit (compressor / sealant kit in place of a spare) applies only to a form factory-fitted without a spare; most forms in this range carry a fitted spare under the bed, so no mobility kit number was verified in this build and none is printed - the equipment on the actual truck is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29007,29204,29393,29515,29747,29956,30176,30397,31141,31563]);
-RPF_REGISTER("g|2048", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Cables - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

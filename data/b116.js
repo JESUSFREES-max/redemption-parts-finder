@@ -1054,7 +1054,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Audi primary source read this run prints the 2026 oil standard, viscosity or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 layer charts the earlier 3.0L V6 at <b>7.6 L with filter</b>, with Audi\'s table listing VW 508 00 / 504 00 / 511 00 for the family and <b>the standard on the car\'s engine-compartment label governing</b> — the 2026 car is a new generation, so confirm standard and fill on the actual car\'s label/book before buying. An oil meeting the wrong VW standard is the wrong oil even at the right viscosity. Grey rows are placeholders only.'
 }
 ], [22839,23177,23250]);
-RPF_REGISTER("g|1981", [
+RPF_REGISTER("g|1977", [
 {
 partId: 'cam-follower', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Cam Follower — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1216,7 +1216,7 @@ rows: [
 companion: '<b>Held honestly:</b> the high-pressure fuel pump on the direct-injection forms in this range is cam-driven and its follower/ tappet interface is a wear surface worth inspecting whenever the pump is off; no follower number was verified in this build, so none is printed - follower form follows the engine and pump fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26008,27258,27467,27690,27901,28517,28919,29327,29670,30073,30294,30513,30698,30890,31284,31459]);
-RPF_REGISTER("g|2027", [
+RPF_REGISTER("g|2022", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Axle Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1248,7 +1248,7 @@ rows: [
 companion: '<b>Held honestly:</b> the CVT transaxle axle seals are side-specific (left and right differ) and are replaced when a half-shaft is removed or a seal weeps CVT fluid; no seal number was verified in this build, so none is printed - order the seal for the side being serviced, confirmed by VIN. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26437,29657,31118]);
-RPF_REGISTER("g|2071", [
+RPF_REGISTER("g|2066", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1370,7 +1370,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rear wiper blade IS fitted on this hatchback form; its number was not verified in this build - the blade is condemned on proven streaking or torn rubber evidence, and the rear washer spray is proven with it. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26687,26879,27096,27764,27963,28588,28786,29171,29363,29524,29930,30145]);
-RPF_REGISTER("g|2087", [
+RPF_REGISTER("g|2082", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Shock Absorber (general view) - 2018-2024 Toyota Camry (HELD)',

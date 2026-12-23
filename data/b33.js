@@ -832,259 +832,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> <b>Motorcraft PAG refrigerant oil YN-12-D, WSH-M1C231-B</b> is carried from this catalog\'s verified 2024 Super Duty layer, where the 2024 book printed it paired with this truck line\'s R-134a system. No 2026 primary source read this run prints a compressor-oil change — and none prints a 2026 system quantity either, so the 2024 layer\'s system figure is NOT headlined at 2026 scope: oil quantity follows the service procedure for the component being replaced, and the under-hood label governs the refrigerant side. Grey rows.'
 }
 ], [19717,19759,19925]);
-RPF_REGISTER("g|1961", [
-{
-partId: 'vacuum-pump-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Vacuum Pump Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Vacuum Pump Gasket — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Vacuum Pump Gasket — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Vacuum Pump Gasket — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no vacuum pump gasket number was verified in a primary Ford source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Vacuum Pump Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Vacuum Pump Gasket — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Vacuum Pump Gasket — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Vacuum Pump Gasket — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no vacuum pump was found in the primary sources read in this build — the MD service manual\'s Brake System specifications list only a vacuum-type brake booster (10 in single, boosting ratio 8.0 : 1), and the 2013 Owner\'s Manual maintenance schedule lists only \'Inspect vacuum hose\' — but no service-manual statement read in this build expressly says this engine has no separate vacuum pump or names the booster\'s vacuum source, so this is held rather than declared a verified negative. If a vacuum pump is not fitted, there is no vacuum-pump gasket to buy; confirm by VIN in the Hyundai catalog before ordering any such gasket. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Vacuum Pump Gasket - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> braking on this hybrid is by the electronically controlled braking (ECB) system with a hydraulic brake booster unit, and no engine-driven vacuum pump fitment for the US 2011 RX 450h was verified in a primary source read in this build; no pump form, no gasket form and no number is printed - do not order a vacuum pump gasket for a pump this car is not shown to have. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Vacuum Pump Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this car carries a separate engine-driven vacuum pump with its own gasket, versus intake-manifold vacuum for the brake booster, was not verified in a primary source read in this build, so no pump or gasket form is printed - confirm the hardware on the car first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Vacuum Pump Gasket - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether a separate vacuum pump and gasket are fitted on this car in the form this part type assumes was not verified in this build (brake vacuum on this car is engine-manifold sourced in the form catalogued here) - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Vacuum Pump Gasket - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether a separate vacuum pump and gasket are fitted in the form this part type assumes was not verified in this build (brake vacuum on this car is conventionally intake-sourced) - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Vacuum Pump Gasket - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether a separate vacuum pump and gasket are fitted in the form this part type assumes was not verified in this build (brake vacuum on this car is conventionally intake-sourced) - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1476-1480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Vacuum Pump Gasket - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether a separate vacuum pump and gasket are fitted in the form this part type assumes was not verified in this build - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1496-1500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Vacuum Pump Gasket - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this engine carries a separate vacuum pump with its own gasket was not verified in this build - confirm the pump form on the engine before ordering; brake-booster vacuum faults are proven by vacuum testing first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Vacuum Pump Gasket - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this car carries a separate vacuum pump gasket was not verified in this build - on this car vacuum is engine-supplied on most applications; confirm on the engine before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Vacuum Pump Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum pump gasket arrangement IS fitted where a vacuum pump is fitted; its number/form was not verified in this build - the form is confirmed on the pump removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Vacuum Pump Gasket - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this engine carries a separate vacuum pump, and its gasket form, were not verified in this build - that form is confirmed on the car before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Vacuum Pump Gasket - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the vacuum pump gasket number for this engine was not verified in this build - whether the specific car carries a separate vacuum pump and its gasket form are confirmed on the car before ordering. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Vacuum Pump Gasket — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the vacuum pump arrangement for this car was not verified in this build - this hybrid uses an electric brake vacuum supply rather than a proven engine-driven pump, so whether a serviceable vacuum pump gasket is fitted is confirmed on the car before ordering, and this part type is held rather than called not equipped. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Vacuum Pump Gasket - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this engine carries a separate mechanical vacuum pump and gasket in this application was not verified in this build, so no form or number is printed - confirm the arrangement on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Vacuum Pump Gasket - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> where a vacuum pump is fitted (form differs by engine - some engines drive the brake booster from a cam-driven pump, others use an electric pump or intake vacuum), its gasket is a service item; no number was verified in this build - the pump form on the actual car is the referee. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Vacuum Pump Gasket - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum pump gasket IS fitted where a cam-driven vacuum pump is carried (form differs by engine and market); its number was not verified in this build - the gasket is renewed whenever the pump comes off, never reused once compressed. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Vacuum Pump Gasket - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum pump arrangement serves the brake booster circuit on forms of this family (fitment and drive form differ by powertrain, so the actual car is the referee); no pump or gasket number was verified in this build - a gasket is condemned on proven leak evidence at its joint only where the pump is fitted. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Vacuum Pump Gasket - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum pump IS fitted on many EcoBoost forms in this range (engine-driven vacuum for the brake booster on forms so equipped - the equipment on the actual truck is the referee); no pump gasket number was verified in this build - pump seals are renewed whenever the pump is lifted, and a pump leak is proven against the valve cover above it first. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Vacuum Pump Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum pump IS fitted on the turbocharged and diesel engines in this range (brake-booster vacuum supply; form follows the engine); no pump gasket number was verified in this build, so none is printed - a pump-area oil leak is proven by trace evidence, and a pump is condemned on proven vacuum-output evidence, never on noise alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Vacuum Pump Gasket - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum pump applies on the forms in this range so equipped (the EcoDiesel form is the referee); no gasket number was verified in this build, so none is printed - every disturbed vacuum pump gets a new seal, and a leak is proven at the pump joint before the pump is blamed. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Vacuum Pump Gasket - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a vacuum pump IS fitted on the turbocharged and diesel engines in this range (brake-booster vacuum supply; form follows the engine); no pump gasket number was verified in this build, so none is printed - a pump-area oil leak is proven by trace evidence, and a pump is condemned on proven vacuum-output evidence, never on noise alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Vacuum Pump Gasket - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> vacuum pump sealing IS present where a vacuum pump is fitted in this range (fitment follows the engine fitted); no gasket number was verified in this build, so none is printed - a pump-area oil leak is proven to the joint by dye/trace before the pump itself is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Vacuum Pump Gasket - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> vacuum pump sealing follows the engine and equipment fitted in this range; no gasket number was verified in this build, so none is printed - a vacuum pump gasket is condemned on proven leakage at the pump joint after cleaning, and brake-booster vacuum supply is proven with a gauge before any pump part is ordered. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'vacuum-pump-gasket', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Vacuum Pump Gasket - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Vacuum Pump Gasket - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cam-driven vacuum pump and its gasket ARE fitted on the EcoBoost engines in this range; no gasket number was verified in this build, so none is printed - the gasket is renewed whenever the pump is removed, on proven leakage evidence at that pump. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; all are chain-driven; turbocharged forms are the EcoBoost and diesel engines only; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1892-1895). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25985,26090,26610,26744,26941,27158,27375,27592,27806,28018,28436,28639,28838,29042,29236,29571,29796,29988,30207,30440,30621,30821,31039,31178,31375]);
-RPF_REGISTER("g|1993", [
+RPF_REGISTER("g|1988", [
 {
 partId: 'radiator-cap', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Cap — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1336,7 +1084,7 @@ rows: [
 companion: '<b>Held honestly:</b> a pressure cap IS fitted on this range at the coolant degas/reservoir bottle rather than on the radiator itself; no cap number was verified in this build, so none is printed - pressure rating follows the cap fitted to the actual vehicle, and a cap is condemned on proven pressure-hold or seal evidence. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26065,26312,26496,26737,26966,27183,27400,27617,27831,28043,28235,28460,28663,28861,29064,29275,29595,29805,30013,30233,30463,30646,30843,31252,31400]);
-RPF_REGISTER("g|1996", [
+RPF_REGISTER("g|1991", [
 {
 partId: 'cam-adjuster-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Cam Adjuster Seal (CVVT) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1368,7 +1116,7 @@ rows: [
 companion: '<b>Held honestly:</b> cam adjuster / VVT sealing IS present on both engines in this range (form follows the engine fitted); no seal number was verified in this build, so none is printed - adjuster sealing is renewed when the adjuster or cover is disturbed, and a VVT fault is proven by commanded-versus-actual cam evidence first. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26089,29789,31038]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2038", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Control Arm - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1610,7 +1358,7 @@ rows: [
 companion: '<b>Held honestly:</b> front control arms ARE fitted on every form in this range (upper and lower, per side); no arm number was verified in this build, so none is printed - arm form follows the side, position and drive fitted, and an arm is condemned on proven bushing, ball-joint or damage evidence at that arm. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28895,29091,29452,29619,29844,30045,30265,30486,30670,30870,31066,31266,31432]);
-RPF_REGISTER("g|2105", [
+RPF_REGISTER("g|2100", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Feed Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',
