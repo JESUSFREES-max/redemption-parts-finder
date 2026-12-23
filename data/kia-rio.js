@@ -358,4 +358,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no belt number or length printed — manuals read publish none and no Kia catalog line was verified by name. Two engines plus A/C equipment make one assumed belt unsafe: photograph routing, record engine (GDI vs MPI) and VIN, confirm the exact belt and inspect tensioner/idlers while in there. Accent belts are not evidence. Grey rows are placeholders only.'
 }
-], [3546,3547,3548,3549,3550,3551,3552,3553,3554,3555,3556,3557,3558,3559,3560,9140,9141,9142,9143,9144,9145,9146,9147,9148,9149,9150,9151,9152,9153,9154,9155,9156,9157,9158,9159]);
+], [3547,3548,3549,3550,3551,3552,3553,3554,3555,3556,3557,3558,3559,3560,3561,9141,9142,9143,9144,9145,9146,9147,9148,9149,9150,9151,9152,9153,9154,9155,9156,9157,9158,9159,9160]);

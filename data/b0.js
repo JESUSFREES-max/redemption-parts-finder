@@ -23,7 +23,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11476+Engine+Air+Filter&mkcid=
 ],
 companion: 'Panel filter — Acura <b>17220-5A2-A00</b> with FRAM CA11476, named for the TLX 2.4L (K24W7) in maker data. OEM kept first — no verified option clearly separates on price/shipping. <b>Traps:</b> the V6 TLX takes 17220-5J6-A10, and this number does NOT fit the ILX despite the shared 2.4L engine family.'
 }
-], [12,684]);
+], [12,685]);
 RPF_REGISTER("g|211", [
 {
 partId: 'cabin-air-filter', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2026,
@@ -96,7 +96,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>87139-60030</b> (standard pollen element; activated-carbon option <b>87139-30110</b>), carried from this catalog’s live 2025 4Runner entry and labelled carried for 2026. The basis: 4Runner-specific sources name 60030 for the 2025-2026 truck and maker cross lists tie the element to FRAM CF12964 / WIX WP10652 — and what the 2026 manual itself verifies (OM35C07U section 6-3, p.555, read this run) is that the car HAS a serviceable air conditioning filter, inspected and replaced per the maintenance schedule, with the filter cover’s UP marking refitted pointing up. The 2026 book prints no element number, so <b>match the element coming out of YOUR truck and confirm by VIN</b>. <b>Conflict carried forward, disclosed:</b> some TNGA-F family listings headline the sibling trucks’ 87139-0C010 — the cross data treats it as the same element family, but 4Runner-specific sources name 60030. <b>Trap:</b> the 2010-2024 truck’s CF10285-family element does not carry over. One entry serves both powertrains, as in the 2025 layer. Grey rows.'
 }
-], [855,1552,1628,6372,16771,18912]);
+], [856,1553,1629,6373,16772,18913]);
 RPF_REGISTER("g|344", [
 {
 partId: 'front-brake-pads', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
@@ -214,7 +214,7 @@ note: 'The 345 mm car: pad shape <b>FMSI D1865</b>, OE family <b>31445975 / 3144
 },
 companion: 'The 322 mm car: pad shape <b>FMSI D1924</b>, OE family <b>31423651 / 31423652</b> — Brembo catalog data ties those OE numbers to its <b>P 86 028</b> and lists the <b>V90 II and V90 II Cross Country</b> among its fitments. <b>Not this entry:</b> the T8 Polestar Engineered car wears a larger front brake — its pads are held until a primary number verifies. The two pad families are NOT interchangeable — measure the disc first, then order. No verified specific listing yet — grey rows.'
 }
-], [2023,2084,2128,2464,2475]);
+], [2024,2085,2129,2465,2476]);
 RPF_REGISTER("g|495", [
 {
 partId: 'coolant-antifreeze', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2024,
@@ -286,7 +286,7 @@ rows: [
 ],
 companion: 'Motorcraft <b>Yellow</b> prediluted coolant <b>VC-13DL-G</b> to <b>WSS-M97B57-A2</b> — the product and spec the 2025 book prints and the 2026 schedule summaries read this run carry forward. <b>Capacity changed slightly for 2026:</b> a summary of the 2026 manual read this run gives <b>15.7-16.06 qt depending on configuration</b>, against the 2025 book\'s 15.5-15.85 qt — fill to the reservoir mark for your truck, never pour one year\'s figure into another year\'s car. First change at 200,000 miles or 10 years, then every 100,000 miles or 5 years. Do not mix coolant types. Grey rows.'
 }
-], [3023,3031,5461,5932,15113,15114,15287]);
+], [3024,3032,5462,5933,15114,15115,15288]);
 RPF_REGISTER("g|767", [
 {
 partId: 'transmission-fluid', make: 'Audi', model: 'A6', engine: '3.0L Turbo (55 TFSI)', y0: 2019, y1: 2025,
@@ -308,7 +308,7 @@ rows: [
 ],
 companion: 'Capacities verified for the A8\'s 8-speed Tiptronic (gearbox family <b>0D5/0D6/0DY</b>): <b>initial fill ≈ 8.6–9.1 L, service refill ≈ 3.6–4.0 L</b> — Audi\'s published capacity table for the A8 (4N) gives these ranges, and they agree with the 0D5 figures this catalog carries for the A6 55 TFSI (initial 8.6 L; refill 3.6–4.0 L). <b>Fluid part number HELD:</b> the gearbox is a ZF 8HP-family unit and ZF\'s own data sheet specifies <b>ZF LifeguardFluid 8 (S671.090.312)</b> for 8HP transmissions, but no Audi source pinned the Audi-bottled G-number for THIS car, and secondary sources conflict between G 060 162 and later G-numbers — so no Audi number is headlined rather than guessed; confirm the G-number by VIN / gearbox code before ordering, and never substitute a generic multi-vehicle ATF. Grey rows are placeholders only.'
 }
-], [5336,5845]);
+], [5337,5846]);
 RPF_REGISTER("g|809", [
 {
 partId: 'ac-refrigerant', make: 'Subaru', model: 'Impreza', y0: 2024, y1: 2025,
@@ -330,7 +330,7 @@ rows: [
 ],
 companion: 'The 2024 Crosstrek owner\'s manual (Climate Control, \'Refrigerant for Your Climate Control System\') states: <b>\'Your air conditioner uses ozone friendly refrigerant R-1234yf (HFO-1234yf)\'</b> and directs you to the air conditioner label under the hood to confirm the type, with service by a Subaru dealer. <b>Charge amount HELD:</b> the manual prints no gram figure — read it off YOUR car\'s underhood A/C label rather than trusting any round-number figure online. <b>Trap:</b> R-134a is NOT this car\'s refrigerant, whatever generic Crosstrek recharge guides say; the fittings differ and mixing is not covered under warranty. No verified specific listing yet — grey rows.'
 }
-], [5981,6926]);
+], [5982,6927]);
 RPF_REGISTER("g|922", [
 {
 partId: 'tie-rod-inner', make: 'Buick', model: 'Envision', engine: '2.5L', y0: 2017, y1: 2020,
@@ -352,7 +352,7 @@ rows: [
 ],
 companion: 'DRiV/MOOG maker line: <b>EV801523 Terrain 2018-2024 front inner, qty 2</b>, no engine qualifier shown. Outer tie rods held (retailer-only numbers rejected). Alignment after replacement. No verified specific listing yet — grey rows.'
 }
-], [9552,9664]);
+], [9553,9665]);
 RPF_REGISTER("g|1003", [
 {
 partId: 'spark-plugs', make: 'GMC', model: 'Sierra 2500HD', motor: 'Gas', engine: '6.6L V8 (L8T)', y0: 2026, y1: 2026,
@@ -374,7 +374,7 @@ rows: [
 ],
 companion: 'Manual p.406 L8T VIN 7: spark plug gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, preset by manufacturer; <b>re-gapping is not recommended and can damage the plug</b>. Diesel has no spark plugs in this entry. Plug/coil/wire numbers were not in pages read and are HELD by VIN; price any hunt as a set of 8, counterfeit floor checked on seller evidence. Grey rows.'
 }
-], [11455,11723]);
+], [11456,11724]);
 RPF_REGISTER("g|1145", [
 {
 partId: 'key-fob-battery', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
@@ -506,7 +506,7 @@ rows: [
 ],
 companion: 'Cell <b>verified for 2026</b>: the 2026 manual Remote Key battery procedure states <b>insert the new battery with the positive side facing up; replace with a CR2450 Lithium or equivalent battery</b>. <b>Trap:</b> the 2019-2020 Envision fob in this catalog took CR2032 — this generation takes the larger CR2450. Confirm against the cell that comes out of YOUR fob. Grey rows.'
 }
-], [12365,12453,12603,12638,12695,12758,12789,12972,13305,17904,19296,19416,20499]);
+], [12366,12454,12604,12639,12696,12759,12790,12973,13306,17905,19297,19417,20500]);
 RPF_REGISTER("g|1222", [
 {
 partId: 'thermostat', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
@@ -629,7 +629,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no thermostat part number, opening temperature, or housing arrangement for the L84/L87 was verified from a primary GM source naming the 2025 Yukon in this run, so none is printed — confirm whether the thermostat is serviced alone or as a housing assembly by VIN before ordering. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Capacities, p.411), read first-hand this run, splits the engine cooling system by engine — <b>5.3L V8 14.8 L (15.6 qt); 6.2L V8 14.3 L (15.1 qt)</b> — and the live 2025 coolant-antifreeze entries carry the DEX-COOL 50/50 (GMW3420) spec from the same book. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same thermostat number on this same basis; carried as corroboration only. Modern GM V8s may integrate the thermostat into a housing/module, so do not assume a standalone old-style thermostat or borrow an earlier truck\'s part. Grey rows are placeholders only.'
 }
-], [13147,13691,13893,13927,13961,14027,20578,20827,20857,20980,20993,25613]);
+], [13148,13692,13894,13928,13962,14028,20579,20828,20858,20981,20994,25614]);
 RPF_REGISTER("g|1469", [
 {
 partId: 'tire-mobility-kit', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
@@ -671,7 +671,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> the BMW kit number — no BMW primary source read this run prints one for 2026, so none is published, the same hold as the 2025 layer (whose book describes the set: sealant bottle with filler hose and a compressor, stored in the cargo area — carried G60 context). The set temporarily seals minor tire damage so driving can continue. Check the sealant bottle\'s expiry date whenever the set is checked and replace an expired or used bottle by VIN. Grey rows.'
 }
-], [15490,15711,16589,23023]);
+], [15491,15712,16590,23024]);
 RPF_REGISTER("g|1502", [
 {
 partId: 'rear-brake-rotors', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
@@ -713,7 +713,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a disc number or diameter to the 2026 U11, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines rear disc <b>34216799369</b> at 300 mm (cross-reference level there) — carried only. Measure the disc on the car and order by VIN. Rotors are replaced in <b>pairs</b>. Grey rows are placeholders only.'
 }
-], [15872,22989,23017,23171]);
+], [15873,22990,23018,23172]);
 RPF_REGISTER("g|1513", [
 {
 partId: 'spare-tire', make: 'Toyota', model: 'GR86', y0: 2025, y1: 2025,
@@ -745,7 +745,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no source read this run verifies a factory spare tire size for the US 2026 GR86, and the 2026 manual\'s flat-tire procedure works through the emergency tire puncture repair kit rather than a spare swap — so no size is headlined. Check what is actually in the trunk well of your car before ordering anything; if the car carries the repair kit, see the tire-repair-kit entry. Grey rows are placeholders only.'
 }
-], [16357,16438,16747]);
+], [16358,16439,16748]);
 RPF_REGISTER("g|1520", [
 {
 partId: 'complete-transmission', make: 'Hyundai', model: 'Palisade', engine: '3.5L V6', y0: 2026, y1: 2026,
@@ -797,7 +797,7 @@ rows: [
 ],
 companion: '<b>Verified:</b> the 2027 gas car routes power through an <b>8-speed automatic</b> to the front wheels or available AWD (Kia America 2027 release, read first-hand; fluid and 7.5 qt capacity in the 2027 owner\'s manual). <b>Held honestly:</b> no assembly number for the new unit was read on a Kia primary page this run, so none is printed. Assembly, converter and calibration are by VIN. Grey rows.'
 }
-], [16821,17102,17315,17360,17439]);
+], [16822,17103,17316,17361,17440]);
 RPF_REGISTER("g|1596", [
 {
 partId: 'rear-brake-rotors', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
@@ -819,7 +819,7 @@ rows: [
 ],
 companion: 'Fitment entry, <b>verified for 2026</b> on size: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the <b>rear disc at 13.6 x 1.0 in (345 x 20.0 mm), vented Duralife</b>. No GM rotor number was verified for 2026, so none is printed. The rear calipers carry the electric parking brake — put them in service mode before piston work. Grey rows are placeholders only.'
 }
-], [19113,21255]);
+], [19114,21256]);
 RPF_REGISTER("g|1807", [
 {
 partId: 'rear-shock-absorber', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
@@ -861,7 +861,7 @@ rows: [
 ],
 companion: 'BMW Group U.S. press release (June 18, 2024, read first-hand this run): the rear axle is a <b>five-link axle in lightweight aluminum/steel construction</b> on both models, with M-specific elastokinematics and electronically controlled Adaptive M dampers on the M50. Damper numbers HELD by model, suspension option and VIN — never sell an M50 electronic damper as a 30 part or the reverse. Job label <b>pair</b> where both sides are replaced. Grey rows.'
 }
-], [22502,22542,22582,22625]);
+], [22503,22543,22583,22626]);
 RPF_REGISTER("g|1870", [
 {
 partId: 'oil-filter', make: 'BMW', model: 'X6', y0: 2026, y1: 2026,
@@ -883,7 +883,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cartridge number for any engine in this merged scope, and the V8 / OCTA numbers were HELD in this catalog\'s live 2025 layer too, so no number is headlined here. CARRIED CONTEXT (labelled, not 2026 headlines): the live layer carries the Ingenium cartridges <b>LR073669</b> for the 2.0L P300 (90/110) and <b>LR133455</b> for the 3.0L I6 (P400 AND the six-cylinder 130 P300) — named here only so the carried context is auditable; neither is asserted for 2026, and neither fits a V8 car. The filter CAP LR133514 is a separate service part, not the filter. <b>Trap:</b> the two Ingenium elements do not interchange — a 130 P300 ordered as a 2.0L car gets the wrong cartridge. Order by VIN and match the number on the element removed. Grey rows are placeholders only.'
 }
-], [23348,23368]);
+], [23349,23369]);
 RPF_REGISTER("g|2046", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -995,7 +995,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> whether this car carries a separate rear cabin air filter in addition to the front cabin filter was not verified in this build, so no form or number is printed - confirm on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26642,26845,26999,27665,27878,28140,28522,28740,28943,29152,29342]);
+], [26643,26846,27000,27666,27879,28141,28523,28741,28944,29153,29343]);
 RPF_REGISTER("g|2114", [
 {
 partId: 'intercooler-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -1017,4 +1017,4 @@ rows: [
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: the turbocharged engines in this range use an AIR-TO-AIR charge-air cooler - there is no intercooler coolant circuit and no intercooler water pump fitted on this range to buy. Confirm by VIN before ordering.'
 }
-], [31246,31390]);
+], [31247,31391]);

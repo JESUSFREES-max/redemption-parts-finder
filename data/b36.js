@@ -119,7 +119,7 @@ rows: [
 ],
 companion: 'Rigid panel filter — <b>verified for 2026</b>: <b>17220-5J6-A10</b> is printed for the 2026 Ridgeline in Honda dealer service material reproducing the 2026 Owner\'s Manual (read first-hand this run) — the same element this catalog lists for the live 2017-2025 Ridgeline. Maintenance Minder sub item 2; replace at 15,000 mi in dusty conditions. <b>Platform trap:</b> the number is shared with Pilot/Passport applications in other catalogs, but it is headlined here because a Ridgeline source names it for the 2026 Ridgeline — never the reverse. Grey rows.'
 }
-], [99,103,305,457,578,8141,15136,18448,18527]);
+], [99,103,306,458,579,8142,15137,18449,18528]);
 RPF_REGISTER("g|484", [
 {
 partId: 'key-fob-battery', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2025,
@@ -141,7 +141,7 @@ rows: [
 ],
 companion: 'The fob takes one <b>CR2450 coin cell</b> — the R1S Owner\'s Guide (2023.10 printing: "Insert a new CR2450 (or equivalent IEC60086-4 compliant) coin cell battery"; Key Fob Battery Replacement section in the MY2022–2024 v2024.51 guide p.372 and the MY2025 v2024.47 guide p.388) and Rivian <b>highly recommends the Murata CR2450</b>, warning other brands "may experience drastically limited life." A low fob shows "Low battery" / "Change battery" under Settings > Drivers and Keys > Key fob. Pry the cover off with a coin in the slot under the carabiner hook, and make sure the cover O-ring is seated when it snaps back on. No verified specific listing yet — grey rows.'
 }
-], [2942,2951]);
+], [2943,2952]);
 RPF_REGISTER("g|594", [
 {
 partId: 'fuel-filter', make: 'Jeep', model: 'Gladiator', engine: '3.0L EcoDiesel V6', y0: 2021, y1: 2023,
@@ -174,7 +174,7 @@ rows: [
 ],
 companion: '<b>FCA primary:</b> Safety Recall Z96 / NHTSA 22V-767, DT parts table lists <b>68436631AA Filter Kit (Fuel Water Separator) (DT)</b> for 2020-2022 DT 3.0L (EXH/EXJ), contaminated vehicles. That verifies the DT number; 2023 not in that recall scope, so not extended. Gen 2 filters are different — confirm by VIN, drain water per manual, new seals. No verified specific buy listing — grey rows.'
 }
-], [3617,5906,9207]);
+], [3618,5907,9208]);
 RPF_REGISTER("g|646", [
 {
 partId: 'wiper-blades', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
@@ -226,7 +226,7 @@ rows: [
 ],
 companion: 'Disclosure: front sizes <b>22 in driver / 20 in passenger</b> are carried from this catalog\'s live 2022-2024 GR86 wiper entry, where they rest on maker fit data (Bosch ICON application data) — Toyota\'s owner manual prints no blade lengths, and the 2026 book read this run is no different, so the carry and its evidence tier are stated plainly. There is no rear wiper on this coupe. Measure the old blades if in doubt. Grey rows.'
 }
-], [3982,3994,16314,16353,16743]);
+], [3983,3995,16315,16354,16744]);
 RPF_REGISTER("g|891", [
 {
 partId: 'key-fob-battery', make: 'Buick', model: 'Encore GX', y0: 2020, y1: 2024,
@@ -258,7 +258,7 @@ rows: [
 ],
 companion: 'Battery <b>verified for 2026</b>: the genuine 2026 manual\'s Remote Key battery procedure (p.16) states: <b>insert the new battery, positive side toward the back cover; replace with a CR2032 or equivalent battery</b>, and keep the silicone mat correctly positioned with no gaps or wrinkles so the halves seal. Confirm against the cell that comes out of YOUR fob. No programming is needed after the swap. Grey rows.'
 }
-], [8849,20556,20646]);
+], [8850,20557,20647]);
 RPF_REGISTER("g|1001", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'TX 500h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -310,7 +310,7 @@ rows: [
 ],
 companion: 'Manual p.368: electronic key <b>CR2032 lithium</b>, plus terminal up, same or equivalent type only. <b>Card key battery (if equipped) is available only at Lexus dealers</b> — a CR2032 does not fix a card key. Fob numbers HELD. Grey rows.'
 }
-], [11439,11565,11588,11612,11850]);
+], [11440,11566,11589,11613,11851]);
 RPF_REGISTER("g|1099", [
 {
 partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
@@ -502,7 +502,7 @@ rows: [
 ],
 companion: 'Interval <b>verified for 2026, number held</b>: the 2026 schedule (p.289) sets <b>passenger compartment air filter replacement every 22,500 mi or 24 months</b>, sooner with heavy traffic, poor air quality, high dust, allergens, reduced airflow, fogging or odors. The 2026 book prints no filter number, so the 2020-2024 CF185 verification is <b>NOT carried to 2026</b> — confirm by VIN and match the element removed. Grey rows are placeholders only.'
 }
-], [12062,12208,12228,12265,12348,12380,12410,12442,12593,12616,12654,12711,12876,17499,19270,20446,20487,20535,20620]);
+], [12063,12209,12229,12266,12349,12381,12411,12443,12594,12617,12655,12712,12877,17500,19271,20447,20488,20536,20621]);
 RPF_REGISTER("g|1148", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
@@ -614,7 +614,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 number, so none is printed for any 2026 G60 engine, so none is printed — the same hold as the 2025 layer. The G30 elements verified through 2023 belong to the previous generation\'s airboxes and are NOT carried forward, and the B48 and B58 cars do not automatically share one element. (The i5 is a separate electric model — it has no engine air filter and nothing here is asserted for it.) Grey rows are placeholders only.'
 }
-], [12379,12501,12653,12875,14653,15849,16530,18137,22606,22966,23006]);
+], [12380,12502,12654,12876,14654,15850,16531,18138,22607,22967,23007]);
 RPF_REGISTER("g|1188", [
 {
 partId: 'fuses-relays', make: 'Chevrolet', model: 'Malibu', y0: 2025, y1: 2025,
@@ -656,7 +656,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2025 Equinox entry, documented there from the owner\'s manual — an <b>engine compartment fuse block</b> (with the fuse puller) and an <b>instrument panel fuse block</b>; fit only the identical size and rating, never exceed the specified amperage, and read individual ratings and positions from YOUR car\'s block labels, not from a generic chart — labelled carried for 2026, confirm against your car\'s covers. No rating table is printed here, and the book may show fuses for features a given car lacks. Grey rows.'
 }
-], [12729,12759,12890,17923]);
+], [12730,12760,12891,17924]);
 RPF_REGISTER("g|1200", [
 {
 partId: 'washer-fluid', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
@@ -688,7 +688,7 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.30: <b>windshield wiper/washer system freeze protection and filling fluid checked</b> at every 20,000-mile Standard service; the 2026 guide again lists heated washer nozzles. Reservoir capacity and any VW fluid number unprinted: <b>HELD</b>. Use proper washer fluid rated for your winter temperatures, never plain water in freezing weather. Grey rows.'
 }
-], [12944,14282,21903]);
+], [12945,14283,21904]);
 RPF_REGISTER("g|1792", [
 {
 partId: 'wiper-motor', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
@@ -710,7 +710,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a wiper-motor number for the 2026 car. The 2026 owner book\'s fuse list (read this run) shows a dedicated <b>Rear Wiper</b> circuit, confirming front and rear motors are separate service questions, each HELD by VIN and position. A gas-Equinox motor never applies. Grey rows are placeholders only.'
 }
-], [22308,22427]);
+], [22309,22428]);
 RPF_REGISTER("g|1805", [
 {
 partId: 'brake-hose', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
@@ -752,7 +752,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no brake hoses part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> hose length and fittings split by position and corner; confirm by position and VIN and match the hose removed — never substitute a hose by approximate length. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [22497,22537,22577,25663]);
+], [22498,22538,22578,25664]);
 RPF_REGISTER("g|1855", [
 {
 partId: 'tire', make: 'BMW', model: '5 Series', engine: '2.0L Turbo', y0: 2026, y1: 2026,
@@ -794,7 +794,7 @@ rows: [
 ],
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints 2026 U11 tire sizes or pressures, so none is headlined and none is carried — the live F48 layer carries no tire entry to carry from, and no X2/X3 size is borrowed. The governing source for YOUR car is the <b>tire pressure label on the driver\'s door pillar</b>: read the size and pressures there before ordering or inflating, and check whether the fitment is staggered before ordering four identical tires. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
-], [23019,23020,23021,23176]);
+], [23020,23021,23022,23177]);
 RPF_REGISTER("g|1875", [
 {
 partId: 'engine-air-filter', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
@@ -916,7 +916,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971129620</b> (revisions A / B) is the one long panel element verified in this catalog for every 971 engine at 2017-2023, with MAHLE LX 6118 / LX 6232 recorded there as the maker crosses for the same element class. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s element (97011022001) is a different, smaller filter and will not fit the 971 airbox; do not assume it fits the 972 either. Porsche\'s schedule in the live layer replaces the element at 80,000 miles / 4 years — carried as schedule context only. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
-], [23414,23444,23454,23464,23524,23564,23604,23614,24265,24295,24305,24315]);
+], [23415,23445,23455,23465,23525,23565,23605,23615,24266,24296,24306,24316]);
 RPF_REGISTER("g|1994", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -938,7 +938,7 @@ rows: [
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: the parking brake on this range is a conventional cable-operated system on the rear drum brakes - there is no electric parking brake actuator fitted on this range to buy. Confirm by VIN before ordering.'
 }
-], [26126,31261]);
+], [26127,31262]);
 RPF_REGISTER("g|2038", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1110,7 +1110,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> parking-brake shoe forms are catalogued for the drum-in-hat parking brake used on forms in this range, while other forms use an electric parking brake actuator with no shoes; no shoe number was verified in this build, so none is printed - whether shoes are fitted at all follows the parking-brake form on the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26616,26762,27047,27264,27473,27696,27907,28077,28284,28674,28879,29075,29287,30026,30470,31064,31413]);
+], [26617,26763,27048,27265,27474,27697,27908,28078,28285,28675,28880,29076,29288,30027,30471,31065,31414]);
 RPF_REGISTER("g|2101", [
 {
 partId: 'inverter-radiator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -1142,4 +1142,4 @@ rows: [
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: no hybrid form exists in this 2015-2020 range - there is no traction inverter and no separate inverter cooling circuit or radiator fitted on this range to buy; the hybrid PowerBoost form arrives for 2021 under its own entry. Confirm by VIN before ordering.'
 }
-], [31048,31245,31387]);
+], [31049,31246,31388]);

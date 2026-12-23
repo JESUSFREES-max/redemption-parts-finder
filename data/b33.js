@@ -330,7 +330,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in the HV book</b>: OM35C08U section 8-1, p.622 prints <b>Automatic transmission — fluid type Toyota Genuine ATF WS, fluid capacity 13.2 qt. (12.5 L)</b>, with the same warning against any other fluid type. That is a full quart MORE than the gas truck’s 12.2 qt total, because the traction motor lives inside this transmission — same fluid (bottle 00289-ATFWS, catalog-verified), different quantity: do not pour the gas figure into the hybrid or the reverse. The capacity is a total reference quantity, not a drain-and-fill amount. Grey rows.'
 }
-], [341,1291,1870,1888,1889,1896,1897,1910,1921,1922,1930,1931,2331,2495,2506,4318,5529,5530,5781,5793,6031,6032,6033,6294,6295,6366,6367,6394,6505,16780,18893,18916]);
+], [342,1292,1871,1889,1890,1897,1898,1911,1922,1923,1931,1932,2332,2496,2507,4319,5530,5531,5782,5794,6032,6033,6034,6295,6296,6367,6368,6395,6506,16781,18894,18917]);
 RPF_REGISTER("g|309", [
 {
 partId: 'brake-fluid', make: 'Cadillac', model: 'XT5', y0: 2017, y1: 2021,
@@ -402,7 +402,7 @@ rows: [
 ],
 companion: 'Spec entry, 2018 only — the one year the catalog\'s existing 3.6L brake-fluid entries (DOT 3 for 2019–2021, DOT 4 for 2022–2023) do not cover: the 2018 manual\'s Recommended Fluids table (p.373) specifies <b>DOT 3 Hydraulic Brake Fluid, GM Part No. 19353126</b> for the hydraulic brake system — the same bottle number the 2019–2020 books name, so 2018 belongs with the DOT 3 years. <b>Do not carry this spec forward past 2021:</b> the 2022 refresh cars switched to DOT 4 (see the separate 2022–2023 entry), and do not carry it backward either — the split is real and year-scoped. Never use DOT 5 (silicone). No capacity is printed in the owner manuals, so none is stated. No verified specific listing — grey rows.'
 }
-], [1681,1700,1718,1746,1763,1953,8223]);
+], [1682,1701,1719,1747,1764,1954,8224]);
 RPF_REGISTER("g|414", [
 {
 partId: 'wiper-blades', make: 'Kia', model: 'Forte', engine: '2.0L', y0: 2019, y1: 2024,
@@ -424,7 +424,7 @@ rows: [
 ],
 companion: 'Sizes: <b>driver 26 in, passenger 16 in</b> — Bosch application data (NAPA fitment for the Bosch 26 in blade) names the K4 2025–2026, and independent K4 size guides agree on the 26/16 pairing. The K4 is a sedan/hatchback with hook-fit arms and no rear blade on the sedan. Any quality 26 in + 16 in hook-fit pair matches the factory sizes. <b>Held:</b> the Kia blade part numbers were not verified, so none is published. No verified specific listing yet — grey rows.'
 }
-], [2401,2485]);
+], [2402,2486]);
 RPF_REGISTER("g|622", [
 {
 partId: 'brake-fluid', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
@@ -496,7 +496,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>Motorcraft DOT 4 LV High Performance Brake Fluid, PM-20, spec WSS-M6C65-A2</b> (ISO 4925 Class 6), carried from this catalog\'s live 2025 entry (2025 manual) — the RHD 2026 Explorer book read in search excerpts this run prints the same DOT 4 LV / WSS-M6C65-A2 / Class 6 classification, consistent with the carry. <b>Verified for 2026:</b> change the brake fluid <b>every 3 years</b> regardless of mileage, per the 2026 schedule. Fill between MIN and MAX on the reservoir from a fresh sealed bottle — it is the low-viscosity DOT 4 LV formulation, not plain DOT 3 or standard DOT 4. Grey rows.'
 }
-], [3786,3807,3882,6466,7315,8026,17276]);
+], [3787,3808,3883,6467,7316,8027,17277]);
 RPF_REGISTER("g|627", [
 // Batch 324: Honda Ridgeline depth (10) + Honda Passport depth (10) — built 2026-12-08.
 {
@@ -519,7 +519,7 @@ rows: [
 ],
 companion: 'Spec entry — verified in the Passport\'s OWN manuals (2019 p.643 and the 2024 manual), not copied from the Pilot: <b>Honda Genuine Motor Oil 0W-20</b>, or API Premium-grade 0W-20 detergent oil (later manuals: "API service SN or higher"), capacity <b>5.7 US qt (5.4 L) with filter</b> / 5.4 US qt (5.1 L) without. <b>Trap:</b> the all-new 2026 Passport is a different engine (DOHC J35Y8, 5.8 qt) and is NOT covered here. No verified specific listing yet — grey rows.'
 }
-], [3846,3856]);
+], [3847,3857]);
 RPF_REGISTER("g|726", [
 {
 partId: 'brake-fluid', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
@@ -561,7 +561,7 @@ rows: [
 ],
 companion: 'Manual p.2-13: <b>DOT-4</b>, as required, to maintain braking and ABS/ESC performance; p.9-14 repeats <b>only hydraulic brake fluid conforming to DOT 4</b>. P.9-21: MAX/MIN, level falls normally with lining wear, frequent additions may mean a leak, never fluid long exposed to open air, a few drops of mineral oil can damage the system. Not DOT 3 by habit. Bleed routine, pads/rotors and air-suspension service mode HELD. Grey rows.'
 }
-], [4592,4601,7493,11684]);
+], [4593,4602,7494,11685]);
 RPF_REGISTER("g|1101", [
 {
 partId: 'differential-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
@@ -603,7 +603,7 @@ rows: [
 ],
 companion: 'Verified HELD for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fluids table (pp.431-432) prints, for <b>Front Axle (Four-Wheel Drive) and Rear Axle: \'See your dealer\'</b>, and the same for driveshaft splines — the book prints <b>no viscosity, no specification and no capacity</b> for the axles, so none is claimed here from habit, from another GM truck, or from a gear-oil bottle label. Axle ratio, locker type and any additive requirement are by-VIN facts: <b>NEEDS CONFIRMATION</b> in GM service information before any fluid is bought. This matches the live 2025 Sierra layer\'s honest held treatment of the same line. Grey rows by design.'
 }
-], [12065,12211,18208,24996]);
+], [12066,12212,18209,24997]);
 RPF_REGISTER("g|1154", [
 // Batch 733: Cadillac CT5 2025 — built 2026-12-11.
 {
@@ -627,7 +627,7 @@ rows: [
 ],
 companion: '2025 GM Cadillac CT4 Owner Manual 85653735 B (GMNA-Localizing-U.S./Canada-17986944, 2024 GM LLC, official GM contentdelivery PDF) p.381, whole table: <b>2.0L L4 Turbo (LSY) VIN K automatic; 2.7L L4 Turbo (L3B) VIN L automatic; 3.6L V6 Twin Turbo (LF4) VIN P automatic or manual</b>. P.377: eighth VIN character is engine code; V-Series Blackwing serialized steering-wheel plate codes gearbox <b>6 = 6-speed manual, 1 = 10-speed automatic</b>. Book prints 8-speed and 10-speed automatic fluids (p.375) but <b>does not assign a speed count to LSY or L3B</b> in pages read — HELD, never guessed. Trim-to-engine mapping and output HELD; go by VIN, not V badge alone. Nothing borrowed from CT5; interchange with 2020-2024 CT4 <b>NEEDS CONFIRMATION</b> by VIN in GM catalog data. Grey rows.'
 }
-], [12427,12577]);
+], [12428,12578]);
 RPF_REGISTER("g|1236", [
 {
 partId: 'front-suspension-strut', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
@@ -659,7 +659,7 @@ rows: [
 ],
 companion: 'Held entry — <b>no number printed</b>: the 2026 book verifies air suspension (if equipped) with <b>Service Mode, which disables all air suspension including the compressor</b> for hoist/jack/flatbed work, and Magnetic Ride Control coverage. Coil/air/magnetic and corner splits HELD by VIN and equipment. Escalade IQ suspension is never borrowed. Grey rows.'
 }
-], [13312,14316,19423]);
+], [13313,14317,19424]);
 RPF_REGISTER("g|1241", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
@@ -681,7 +681,7 @@ rows: [
 ],
 companion: 'ABS and brake-system warnings pp.192-193 (low voltage after jump start may illuminate ABS light); EBD p.193. Sensor numbers, hub integration and corner splits unprinted — <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [13334,13484]);
+], [13335,13485]);
 RPF_REGISTER("g|1319", [
 {
 partId: 'tpms-sensor', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
@@ -703,7 +703,7 @@ rows: [
 ],
 companion: 'Pp.399-403: this is a <b>direct</b> system — the multi-information display shows the <b>inflation pressure of each tire</b> after wheel-position registration (drive straight at about <b>25 mph or more for about 10 to 30 minutes</b>, p.400), and each <b>tire pressure warning valve and transmitter carries a unique ID code that must be registered</b> in the tire pressure warning computer when new valves are installed (p.403, TPWS setting, Register New Valve / ID, Tire Set 1 or 2). Sensor part number and frequency are not printed — HELD by VIN. An indirect, ABS-only claim for this car is wrong. Grey rows.'
 }
-], [13815,14084]);
+], [13816,14085]);
 RPF_REGISTER("g|1390", [
 {
 partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
@@ -745,7 +745,7 @@ rows: [
 ],
 companion: '2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run), notes on brake fluid: <b>only use a brake fluid approved by Mercedes-Benz in accordance with MB-Freigabe or MB-Approval 331.0</b>; have it regularly replaced at a qualified specialist workshop — brake fluid absorbs moisture, the boiling point falls, and vapor pockets under hard braking impair braking. Read first-hand in the 2026 book this run; the note sits in the general operating-fluids text with no variant exception, so it covers the AMG and plug-in hybrid cars too. The book prints no bottle part number and no fixed year interval — HELD on both. Plain DOT 4 without the 331.0 approval is not the spec. Grey rows.'
 }
-], [14685,15855,16537,23051]);
+], [14686,15856,16538,23052]);
 RPF_REGISTER("g|1507", [
 {
 partId: 'washer-fluid', make: 'Jaguar', model: 'F-Pace', y0: 2025, y1: 2025,
@@ -777,7 +777,7 @@ rows: [
 ],
 companion: 'Spec entry: use a proper windscreen washer fluid with frost protection (dilute concentrate per its packaging in cold weather); plain water alone freezes and can split the reservoir and lines. Verified system context (Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run)): <b>automatic rain-sensing windshield wipers are standard on every 2026 trim</b>, so the washer system works with the rain sensor — a dry spray is a washer diagnosis, not a sensor purchase. <b>Capacity HELD:</b> no GTI handbook figure was read first-hand this run, so no litre figure is printed — fill to the neck of the reservoir under the hood. Grey rows.'
 }
-], [16037,16155,22651]);
+], [16038,16156,22652]);
 RPF_REGISTER("g|1510", [
 {
 partId: 'lug-nuts', make: 'Cadillac', model: 'XT4', y0: 2025, y1: 2025,
@@ -799,7 +799,7 @@ rows: [
 ],
 companion: 'Verified first-hand this run in the 2025 GMC Savana owner manual (GMNA-18528035) Capacities table (p.248): <b>Wheel Nut Torque 190 Nm, 140 lb ft</b> — do not use a generic lighter chart figure on this heavy van. The live Savana record adds the dual-wheel caution from the 2019 book: dual-rear-wheel nut torque is rechecked at 100, 1,000 and 6,000 miles after a wheel service. <b>Held:</b> thread, seat and GM nut number — not printed in the 2025 book and not EPC-verified this run. Grey rows are placeholders only.'
 }
-], [16204,16283]);
+], [16205,16284]);
 RPF_REGISTER("g|1679", [
 {
 partId: 'ac-compressor-oil', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -831,7 +831,7 @@ rows: [
 ],
 companion: '<b>Carried, basis stated plainly:</b> <b>Motorcraft PAG refrigerant oil YN-12-D, WSH-M1C231-B</b> is carried from this catalog\'s verified 2024 Super Duty layer, where the 2024 book printed it paired with this truck line\'s R-134a system. No 2026 primary source read this run prints a compressor-oil change — and none prints a 2026 system quantity either, so the 2024 layer\'s system figure is NOT headlined at 2026 scope: oil quantity follows the service procedure for the component being replaced, and the under-hood label governs the refrigerant side. Grey rows.'
 }
-], [19717,19759,19925]);
+], [19718,19760,19926]);
 RPF_REGISTER("g|1988", [
 {
 partId: 'cam-adjuster-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -863,7 +863,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> cam adjuster / VVT sealing IS present on both engines in this range (form follows the engine fitted); no seal number was verified in this build, so none is printed - adjuster sealing is renewed when the adjuster or cover is disturbed, and a VVT fault is proven by commanded-versus-actual cam evidence first. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26089,29789,31038]);
+], [26090,29790,31039]);
 RPF_REGISTER("g|2035", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1105,7 +1105,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> front control arms ARE fitted on every form in this range (upper and lower, per side); no arm number was verified in this build, so none is printed - arm form follows the side, position and drive fitted, and an arm is condemned on proven bushing, ball-joint or damage evidence at that arm. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28895,29091,29452,29619,29844,30045,30265,30486,30670,30870,31066,31266,31432]);
+], [26591,26782,27026,27243,27452,27659,27872,28100,28302,28502,28694,28896,29092,29453,29620,29845,30046,30266,30487,30671,30871,31067,31267,31433]);
 RPF_REGISTER("g|2097", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
@@ -1137,4 +1137,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> turbo feed sealing washers ARE fitted on the turbocharged KR15DDT (2022-2025) and do not exist on the PR25DD (2021); no washer number was verified in this build, so none is printed - crush washers are one-time-use hardware, renewed every time the joint is opened. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [30446,30827,31043]);
+], [30447,30828,31044]);

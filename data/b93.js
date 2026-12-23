@@ -563,7 +563,7 @@ rows: [
 ],
 companion: '<b>Verified from the Honda parts catalog:</b> spin-on oil filter <b>15400-PLM-A02</b>, superseding 15400-PLM-A01 and 15400-RTA-003. Same filter on every 2016 CR-V trim, FWD and AWD. The owners manual prints no filter number; the catalog number above governs. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
-], [9,11,29,78,98,102,218,304,423,427,456,484,488,567,573,577,603,616,680,683,712,1396,1400,1431,1481,4279,4291,6229,8140,8427,15135,17055,17069,17239,17789,17790,17959,17960,18447,18526,20313,21300,26261]);
+], [9,11,29,78,98,102,219,305,424,428,457,485,489,568,574,578,604,617,681,684,713,1397,1401,1432,1482,4280,4292,6230,8141,8428,15136,17056,17070,17240,17790,17791,17960,17961,18448,18527,20314,21301,26262]);
 RPF_REGISTER("g|244", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'A4', y0: 2017, y1: 2018,
@@ -626,7 +626,7 @@ rows: [
 ],
 companion: 'Per Audi\'s own coolant bulletin (TSB 19-19-98, scope: ALL Audi models), <b>model year 2018 and older cars use G13 — specification TL 774 J</b> — and the genuine G13 service jug is this <b>1-gallon concentrate, G013A81G</b>: mix it with distilled water (40–45% additive in warm regions, 50–55% in cold regions). The bulletin\'s mixing chart allows G13 and G12evo to be mixed, so a 2018 car topped up with G13 per this entry is correct; the split here follows the TSB\'s explicit model-year rule, the same pattern as the S4 / S5. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (2019–2024 SQ5s take G12evo instead — see that entry.)'
 }
-], [1154,1258,1424,1455,1470,1502]);
+], [1155,1259,1425,1456,1471,1503]);
 RPF_REGISTER("g|254", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'C-Class', engine: '2.0L (M274)', y0: 2015, y1: 2018,
@@ -653,7 +653,7 @@ rows: [
 ],
 companion: 'FLAT panel filter, 276 x 177 mm — Mercedes <b>A2740940104</b> for the W213 E300 with the M274.920, verified in maker cross blocks naming the W213 + M274.920 (the E-Class shares this flat element with the C300 sedan). Maker-verified cross: <b>MANN C 28 004</b>. <b>Trap:</b> A2740940004 is the OVAL GLC element — same engine family, wrong airbox; it does NOT fit the W213.'
 }
-], [1225,1241]);
+], [1226,1242]);
 RPF_REGISTER("g|269", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', engine: '4.0L V8 (M176)', y0: 2018, y1: 2020,
@@ -701,7 +701,7 @@ rows: [
 ],
 companion: 'CARTRIDGE element — Mercedes <b>A 176 180 08 00</b>. Verified FOR THE GLS 580: TecDoc cross data (Blue Print ADBP210065 table) lists OE 176 180 08 00 with GLS among its fit vehicles and ties it to the <b>MAHLE (KNECHT) OX 1236D</b> cross, and an M176 oil-change kit naming this OE number lists the <b>GLS580 4MATIC (X167)</b> in its fits with the <b>Hengst E155H01 D122</b> element. The same OE number is already verified in this catalog for the S-Class and GLE M176 cars. A MANN HU 6008/1 z cross is indicated in supplier data but was NOT confirmed in MANN\'s own catalog, so no MANN row is printed. <b>Traps:</b> A2781800009 is the AMG M177 / earlier M278 element — a different filter; do not order by \'4.0L V8\' alone, and the GLS 450\'s A2561840000 (M256 six) does not fit. No verified specific listing yet — grey rows.'
 }
-], [1269,3091,5421,5720]);
+], [1270,3092,5422,5721]);
 RPF_REGISTER("g|542", [
 {
 partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'EQS', motor: 'Electric', y0: 2022, y1: 2025,
@@ -733,7 +733,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQS manual was read this run, so this spec is carried from the live 2022–2025 Mercedes-Benz EQS layer, where the EQS Operator\'s Manual is absolute: \'<b>Only use a brake fluid according to MB-Freigabe or MB-Approval 331.0</b> approved by Mercedes-Benz\', renewed at the specified intervals at a qualified specialist workshop. Note what the manual does NOT do: it never prints a generic DOT grade for this car, so this entry does not convert 331.0 into a plain \'any DOT 4\' claim — the bottle must carry the MB 331.0 approval inscription. Brake fluid absorbs moisture from the air continuously, which lowers its boiling point — that is why the change interval applies even though regenerative braking does most of the slowing on this EV. The full approved list lives in the Mercedes-Benz Specifications for Operating Fluids. No Mercedes-Benz bottle part number is published in the owner\'s literature, so none is printed. Grey rows.'
 }
-], [3291,3300,24054]);
+], [3292,3301,24055]);
 RPF_REGISTER("g|550", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RZ', motor: 'Electric', y0: 2023, y1: 2025,
@@ -787,7 +787,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 RZ Owner\'s Manual OM46161U (p.695) tells the owner to prepare a <b>Lithium battery CR2032</b> — <b>Use a CR2032 lithium battery</b>, replace only with the same or equivalent type recommended by the manufacturer, and insert the new cell with the <b>[+] terminal facing up</b> (p.696) after taking out the mechanical key and removing the cover. A depleted cell shows up as the smart access system and wireless remote not functioning properly and a reduced operational range. The battery for the optional <b>card key is dealer-only</b> (p.695) — this CR2032 entry is for the standard electronic key. Grey rows are placeholders only.'
 }
-], [3326,3398,3407,3506,21637]);
+], [3327,3399,3408,3507,21638]);
 RPF_REGISTER("g|570", [
 {
 partId: 'coolant-antifreeze', make: 'Volvo', model: 'C40 Recharge', motor: 'Electric', y0: 2022, y1: 2024,
@@ -819,7 +819,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — neither a coolant type nor a capacity is printed, exactly as the live 2025 layer holds them. Carried context, labelled: the live 2025 Volvo EX40 entry records what the EX40 User Manual verifies — the traction battery is actively temperature-regulated by the car\'s cooling system while parked, charging or driving, and that system is a <b>closed system for trained technicians only — the owner does not add coolant</b> — and that no Volvo source retrieved there publishes the coolant chemistry, a product name, or a system capacity for the EX40. No 2026 primary source read this run publishes any of them either. Do not pour a coolant chosen from the XC40 Recharge book (this car\'s former name) or a generic EV coolant guide into it on name-history logic; the EX40\'s own literature is the authority, and it publishes no fill spec. A low level or a cooling warning is a workshop job. Grey rows are placeholders only.'
 }
-], [3418,3427,24025]);
+], [3419,3428,24026]);
 RPF_REGISTER("g|576", [
 {
 partId: 'lug-nuts', make: 'Hyundai', model: 'Kona Electric', motor: 'Electric', y0: 2019, y1: 2025,
@@ -841,7 +841,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2024 Kona Owner\'s Manual Tires and Wheels table (P.2-13) gives \' <b>Wheel nut torque 79–94 lbf·ft (107–127 N·m)</b>\' for every factory wheel on the SX2 gasoline car. <b>Held:</b> thread pitch and socket size — the manual does not publish them, so the generic figures from other Hyundais were not imported as verified for this car. Tighten in a star pattern in stages up to the range, and re-check after a wheel change. (The Kona Electric\'s book prints the same torque range, but this figure was taken from the gasoline car\'s own table.) No verified specific listing yet — grey rows.'
 }
-], [3451,3545]);
+], [3452,3546]);
 RPF_REGISTER("g|890", [
 {
 partId: 'fuel', make: 'Buick', model: 'Encore GX', y0: 2020, y1: 2024,
@@ -863,7 +863,7 @@ rows: [
 ],
 companion: 'Spec entry — Recommended Fuel in the 2024 manual (GMNA 16898395, p.191): <b>regular unleaded gasoline meeting ASTM D4814 with posted octane (R+M)/2 of 87 or greater</b>; <b>do not use E85 or FlexFuel, and do not use gasoline with ethanol greater than 15% by volume</b>. Capacities: <b>fuel tank 50 L (13.2 gal)</b>, matching Chevrolet pressroom. GM recommends TOP TIER detergent gasoline. Turbo does not mean premium required in this scope. <b>Trap:</b> the 2025 1.2L LBP flex-fuel change is out of scope — do not back-apply E85 to 2023–2024. No verified specific listing — grey rows.'
 }
-], [8844,9062]);
+], [8845,9063]);
 RPF_REGISTER("g|1291", [
 {
 partId: 'turbocharger', make: 'Ford', model: 'Bronco', engine: '2.7L EcoBoost', y0: 2025, y1: 2025,
@@ -895,7 +895,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no turbochargers part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> Ford\'s 2025 tech specs (batch 1311 run) describe this engine as <b>twin turbo</b> in both outputs (standard 400 hp / High-Output 440 hp) — turbo call splits by bank and output; confirm by bank, output and VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13662,13663,25693]);
+], [13663,13664,25694]);
 RPF_REGISTER("g|1316", [
 {
 partId: 'cabin-air-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
@@ -917,7 +917,7 @@ rows: [
 ],
 companion: 'P.410: the air conditioning filter is changed through the <b>glove box</b> — remove the glove-box cover, unlock and remove the filter cover, remove the filter case, and fit the new filter with the <b>UP marks on the filter and case pointing up</b>; the same page sends the checking interval to the separate Scheduled Maintenance Guide or Owner Manual Supplement, so no interval is printed here. The older-generation cabin number in the live catalog is <b>not</b> extended to this car — HELD by VIN. Grey rows.'
 }
-], [13789,14078]);
+], [13790,14079]);
 RPF_REGISTER("g|1432", [
 {
 partId: 'headlight-bulb', make: 'Toyota', model: 'Grand Highlander', y0: 2025, y1: 2025,
@@ -1029,7 +1029,7 @@ rows: [
 ],
 companion: 'Verified for 2026: Mercedes-Benz USA\'s own GLC SUV page (mbusa.com, read first-hand this run) — <b>LED headlamps and LED taillamps are this car\'s lighting, also available with DIGITAL LIGHT technology</b> — and the 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) carries a full DIGITAL LIGHT section of its own, so the LED fitment is a 2026 book fact, not a carry. Service is at the lamp-unit level, by side and equipment, confirmed by VIN. <b>Held:</b> the assembly number — no source read this run prints one. <b>Trap:</b> there is no replaceable halogen or HID bulb to buy for an LED lamp. This scope is new in the 2026 layer (the 2025 layer carried no lighting entry). Grey rows are placeholders only.'
 }
-], [15262,15342,15611,15648,15764,15797,15876,20382,22868,22993,23066]);
+], [15263,15343,15612,15649,15765,15798,15877,20383,22869,22994,23067]);
 RPF_REGISTER("g|1744", [
 {
 partId: 'water-pump', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
@@ -1061,7 +1061,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the Model Y has no belt-driven water pump — coolant is moved by electric pump(s) in the thermal system — but no Tesla catalog line pinning an electric coolant pump number to the Model Y was verified in any year, in either neighbouring layer or this run, so no number is printed. This partId is new to the 2025 Model Y layer in this catalog (it exists previously only in the 2026 layer, held the same way). System context verified for 2025 in batch 1257: one G-48 / HTF-LS coolant spec serves the thermal system (see the coolant entry — never mix the two, and the build plant decides which is in the car); Tesla directs owners not to open the coolant reservoir — pump diagnosis is scan-tool, professional work. Confirm any pump number by VIN. Grey rows are placeholders only.'
 }
-], [21048,21192,25029]);
+], [21049,21193,25030]);
 RPF_REGISTER("g|1767", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
@@ -1153,7 +1153,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no control arm part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Upper vs lower, left vs right and 2WD vs 4WD are separate parts, and whether a ball joint services separately from its arm is service-manual data held with the numbers. The 2025 truck\'s front suspension is an independent short/long-arm design with torsion bars (GMC Pressroom specifications, read first-hand this run). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Confirm by position, side and VIN. Grey rows are placeholders only.'
 }
-], [22023,22055,22213,22252,22296,22328,25705,25751,25770]);
+], [22024,22056,22214,22253,22297,22329,25706,25752,25771]);
 RPF_REGISTER("g|1940", [
 {
 partId: 'tie-rod-end', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1357,7 +1357,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted on every form in this range (electric power steering rack); no end number was verified in this build, so none is printed - end form follows the side fitted, and an end is condemned on proven play evidence at that joint, with an alignment after renewal. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25879,26131,26775,27019,27236,27445,27652,27865,28093,28295,28495,28687,28890,30259,30480,30664,30864,31098,31264,31426]);
+], [25880,26132,26776,27020,27237,27446,27653,27866,28094,28296,28496,28688,28891,30260,30481,30665,30865,31099,31265,31427]);
 RPF_REGISTER("g|2058", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1489,4 +1489,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> lug nuts ARE fitted on every form in this range; no lug nut number was verified in this build, so none is printed - thread and seat form follow the wheel and stud fitted, and lug nuts are torqued to the figure in the owner manual for the actual vehicle. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26666,26904,27121,27334,27544,27757,27983,28195,28398,29510,30171,30392,31558]);
+], [26667,26905,27122,27335,27545,27758,27984,28196,28399,29511,30172,30393,31559]);

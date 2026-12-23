@@ -100,7 +100,7 @@ rows: [
 ],
 companion: 'Verified — from Toyota\'s parts catalog (the owner manuals print no pad numbers; their brake content is the fluid spec and the 0.04 in. / 1.0 mm pad wear limit in the brake-fluid entry): front pads <b>04465-33480</b> for the 2021–2024 Venza, already verified in this catalog at the motor scope. <b>Catalog note disclosed:</b> a secondary compilation also lists a second front number (04465-AZ227) for this car — where two numbers circulate, the VIN check at a Toyota parts counter, not this page, is the final word, and pad shape, wear-sensor arrangement and hardware must be compared against the pads coming off YOUR car. Regenerative braking means hybrid front pads often outlast gas-car pads — measure before replacing on mileage alone. No verified specific listing in this entry — grey rows.'
 }
-], [1900,1934,2323,4323,7999]);
+], [1901,1935,2324,4324,8000]);
 RPF_REGISTER("g|328", [
 {
 partId: 'brake-fluid', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2022,
@@ -122,7 +122,7 @@ rows: [
 ],
 companion: 'Spec entry — the G70 owner\'s manual\'s lubricants table calls for brake fluid <b>\"As required — FMVSS116 DOT-4\"</b> (2024 book, read directly; the spec carries across the IK run). Check the reservoir cap — it is the final word. <b>Traps:</b> never DOT 5 silicone, and do not downgrade to DOT 3 on a car whose cap/table says DOT 4. No verified specific listing yet — grey rows.'
 }
-], [1958,2046]);
+], [1959,2047]);
 RPF_REGISTER("g|330", [
 {
 partId: 'transmission-fluid', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
@@ -144,7 +144,7 @@ rows: [
 ],
 companion: 'From 2020 the Ridgeline has the <b>ZF 9-speed</b> automatic, and its owner\'s manuals specify <b>Honda ATF-TYPE 3.1 or higher</b>, quart <b>08200-9017</b> (2021 manual: change capacity <b>3.7 US qt</b> — note this truck takes a little more than the same gearbox in the Pilot/Passport). <b>Do NOT use ATF DW-1</b> — that is the 2017–2019 6-speed fluid (separate entry), and the two are not interchangeable. Honda-fluid rows only: no maker equivalent has been verified for this fluid. No verified specific listing yet — grey rows.'
 }
-], [1969,1975]);
+], [1970,1976]);
 RPF_REGISTER("g|362", [
 {
 partId: 'brake-fluid', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
@@ -296,7 +296,7 @@ rows: [
 ],
 companion: 'Spec entry verified for <b>2026</b> in the 2026 manual summaries: <b>SAE J1704 DOT-4 LV / FMVSS 116 DOT-4 / ISO 4925 Class-6</b>, reservoir 0.87±0.02 US qt; the 2026 schedule replaces brake fluid every 48,000 mi / 48 months. No bottle part number is printed — none was verified. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
 }
-], [2113,2133,2489,3237,3399,3408,3444,3901,5587,7374,11803,13000,17000,18503,21765]);
+], [2114,2134,2490,3238,3400,3409,3445,3902,5588,7375,11804,13001,17001,18504,21766]);
 RPF_REGISTER("g|479", [
 {
 partId: 'wiper-blades', make: 'Nissan', model: 'Titan', y0: 2017, y1: 2024,
@@ -318,7 +318,7 @@ rows: [
 ],
 companion: 'Pair of two different sizes: <b>24 in driver side, 21 in passenger side</b> — Bosch\'s application listings name the Charger by year at exactly 24 in front-left / 21 in front-right, TRICO\'s Gold 18-2421 application list covers the Charger across this run, and the size pairing is the same one the Chrysler 300 of these years uses. The sedan has <b>no rear wiper</b>. <b>Trap:</b> the 2006–2010 Charger takes 22 in + 22 in — the earlier body\'s sizes do not carry over. Dodge publishes no wiper part number in the owner\'s literature, so none is printed here. No verified specific listing yet — grey rows.'
 }
-], [2855,3008]);
+], [2856,3009]);
 RPF_REGISTER("g|561", [
 {
 partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2023, y1: 2025,
@@ -360,7 +360,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — no cabin filter part number is printed for this SUV, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2023–2025 Mercedes-Benz EQE SUV entry records that this is a pure EV, so there is <b>no engine air filter</b> on this vehicle — the cabin (dust/combination) filter serving the climate control system is the intake filter in the picture — and that Mercedes-Benz handles its replacement as a scheduled-maintenance item tracked by the vehicle\'s ASSYST PLUS service display rather than an owner procedure with a published part number in the Operator\'s Manual; no Mercedes-Benz source retrieved there publishes the number, and no filter maker\'s own catalog naming the EQE SUV was verified there. <b>Trap carried from the live layer:</b> a number carried across from the EQE sedan or a GLC is exactly what this catalog does not do. Match the filter coming out of the vehicle, or order by VIN through Mercedes-Benz. Grey rows are placeholders only.'
 }
-], [3366,3375,24107,24149]);
+], [3367,3376,24108,24150]);
 RPF_REGISTER("g|567", [
 {
 partId: 'lug-nuts', make: 'Genesis', model: 'Electrified GV70', motor: 'Electric', y0: 2023, y1: 2025,
@@ -412,7 +412,7 @@ rows: [
 ],
 companion: '<b>Carried — verified for the 2021–2025 GV80 only, NOT verified for 2026:</b> the GV80 uses <b>wheel bolts</b> (not lug nuts). The manual Tires and Wheels table specifies <b>101–116 lbf·ft (14–16 kgf·m, 137–157 N·m)</b>, repeated in the wheel-change and rotation sections — cross-checked in the 2021, 2023 and 2025 prints in this catalog. Tighten in a star pattern and re-check after fitting. Grey rows are placeholders only.'
 }
-], [3406,3415,4227,4239,21548]);
+], [3407,3416,4228,4240,21549]);
 RPF_REGISTER("g|590", [
 {
 partId: 'brake-fluid', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
@@ -464,7 +464,7 @@ rows: [
 ],
 companion: '2026 Nissan Pathfinder Owner\'s Manual OM26EA 0R53U0 (Edit: 09/16/2025, 716 pp.), read first-hand this run via the manual\'s page-by-page text, p.660: <b>Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3</b> (dealer-available in mainland USA). DOT 5 silicone must never go in. No Nissan bottle number is printed in the 2026 pages read — none claimed. Grey rows.'
 }
-], [3594,3647,3655,6141,18325]);
+], [3595,3648,3656,6142,18326]);
 RPF_REGISTER("g|617", [
 {
 partId: 'wiper-blades', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
@@ -497,7 +497,7 @@ rows: [
 ],
 companion: 'Sizes carried from this catalog\'s existing verified Murano wiper entry, sourced from Bosch application data for this car: <b>26 in driver, 18 in passenger, 12 in rear</b>. <b>Conflict disclosed in the existing entry:</b> some secondary size guides claim a 17 in passenger blade — the Bosch-data listings support 18 in. The owner manuals print no blade sizes, so none is sourced from them. No verified specific listing in this batch — grey rows.'
 }
-], [3737,5591,8694]);
+], [3738,5592,8695]);
 RPF_REGISTER("g|630", [
 {
 partId: 'front-brake-rotors', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
@@ -521,7 +521,7 @@ rows: [
 ],
 companion: 'Maker-catalog entry — the front ROTOR is shared across Passport, Pilot and Ridgeline even though the front PAD is not: NiBK\'s <b>RN2219V</b> verifies a <b>vented 320 mm x 28 mm</b> disc (min 26 mm) for the Passport 2019–2025, crossing Honda <b>45251-TK8-A00 / -A01 / -A02</b> and 45251-THR-A00. <b>Conflict flagged:</b> a retailer "305 mm x 9 mm" spec for this rotor is erroneous against the maker data. <b>Held:</b> any Brembo rotor number (Brembo\'s catalog was not retrievable). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
 }
-], [3852,3861]);
+], [3853,3862]);
 RPF_REGISTER("g|649", [
 {
 partId: 'brake-fluid', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
@@ -543,7 +543,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2023 and 2024 Trailblazer manuals\' fluids tables both state <b>"Hydraulic Brake System — DOT 4 Hydraulic Brake Fluid."</b> Use only GM-approved <b>DOT 4</b> from a clean, sealed container (GM 19299570 / ACDelco 10-4086 is GM\'s DOT 4 fluid). <b>Traps:</b> many GM vehicles of the era specify DOT 3 — this crossover does not; never downgrade to DOT 3, and never DOT 5 silicone. Replace every 5 years per the maintenance schedule. No verified specific listing yet — grey rows.'
 }
-], [3999,4010]);
+], [4000,4011]);
 RPF_REGISTER("g|678", [
 {
 partId: 'ac-refrigerant', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
@@ -585,7 +585,7 @@ rows: [
 ],
 companion: 'Spec entry — the manuals\' A/C pages give the same charge for both engines: <b>R-1234yf Refrigerant YN-33-A, spec WSS-M17B21-A, 19.4 oz (0.55 kg)</b>, with <b>Motorcraft R-1234yf Refrigerant PAG Oil YN-35, spec WSS-M2C300-A2</b>. The refrigerant-oil quantity splits by engine: <b>1.5L 2.7 fl oz (80 ml)</b> (2021 manual A/C page read directly) and <b>2.0L 3.4 fl oz (100 ml)</b>. A/C service is qualified-personnel work; the underhood sticker is the final authority for your car. No verified specific listing yet — grey rows.'
 }
-], [4308,4370,4371,5654]);
+], [4309,4371,4372,5655]);
 RPF_REGISTER("g|697", [
 {
 partId: 'brake-fluid', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
@@ -627,7 +627,7 @@ rows: [
 ],
 companion: 'Verified first-hand this run in the 2025 BRZ manual Fluids table: brake fluid is <b>FMVSS No.116, DOT 3 or DOT 4 brake fluid</b> — the same wording as this catalog live 2022-2024 BRZ brake-fluid entry, now confirmed for 2025 itself. <b>Carried conflict:</b> Toyota GR86 manual for the same hardware prints DOT 3 only — Subaru book is the wider one, and this entry follows Subaru for the BRZ. Use only freshly opened fluid; never DOT 5 silicone. Grey rows.'
 }
-], [4398,7745,8192,16307]);
+], [4399,7746,8193,16308]);
 RPF_REGISTER("g|742", [
 {
 partId: 'lug-nuts', make: 'Ford', model: 'Fiesta', y0: 2012, y1: 2019,
@@ -649,7 +649,7 @@ rows: [
 ],
 companion: 'Spec entry, cross-checked in two manual years — the wheel lug nut torque is printed identically in the <b>2014 Fusion manual (p.286) and the 2016 Fusion manual: 100 lb-ft (135 N·m) on M12 x 1.5 studs</b>, for the standard cars. Both books add: torque figures are for threads free of dirt and rust, use only Ford-recommended replacement fasteners, and <b>retighten within 100 miles (160 km) after any wheel disturbance</b>. <b>Trap:</b> the 2.7L EcoBoost Sport is a different stud and a much higher torque — see its own entry; never borrow this figure for that car. No verified specific listing yet — grey rows.'
 }
-], [4713,4852]);
+], [4714,4853]);
 RPF_REGISTER("g|756", [
 {
 partId: 'brake-fluid', make: 'Chevrolet', model: 'Colorado', y0: 2023, y1: 2025,
@@ -841,7 +841,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual specifies <b>GM approved DOT 4 brake fluid</b> from a clean, sealed container (Brake Fluid section and Recommended Fluids table, p.373), changed every five years per the manual\'s schedule. Do not top off to hide wear — the level falls only from lining wear or a leak, and adding fluid overfills the reservoir when new linings go in. Capacity HELD. Grey rows.'
 }
-], [5145,5889,6116,7175,8334,8354,8992,9105,9443,9962,11325,11463,11663,11735,16272,17498,19035,19409,19834]);
+], [5146,5890,6117,7176,8335,8355,8993,9106,9444,9963,11326,11464,11664,11736,16273,17499,19036,19410,19835]);
 RPF_REGISTER("g|789", [
 // Batch 415: Jeep Wagoneer depth — built 2026-12-09.
 {
@@ -885,7 +885,7 @@ rows: [
 ],
 companion: 'Spec entry — the DT manual\'s capacities page gives the 3.6L <b>5.0 qt (4.7 L) with filter</b> and its fluids page specifies <b>Mopar SAE 0W-20 Full Synthetic meeting MS-6395</b> for the 3.6L & 5.7L together. <b>Conflict disclosed:</b> Ram press material and some dealer tables print 6.0 qt for this engine — the owner\'s manual figure (5.0 qt) is the one published here; fill to the dipstick, not to a round number. The 3.6L in this truck is eTorque-only and takes the cartridge filter 68191349AC (see that entry), never the Hemi spin-on. No verified specific listing yet — grey rows.'
 }
-], [5660,5661,5680,5681]);
+], [5661,5662,5681,5682]);
 RPF_REGISTER("g|843", [
 {
 partId: 'transmission-mount', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
@@ -917,7 +917,7 @@ rows: [
 ],
 companion: 'The mount SPLITS by drivetrain: GM\'s own parts list in Customer Satisfaction Program <b>N252517790</b> (October 2025) — a bulletin whose stated coverage spans the <b>2025-2026 Colorado/Canyon</b> family — names <b>MOUNT, TRANS (w/ 4WD) 84653921</b> and <b>MOUNT, TRANS (w/ 2WD) 84653922</b> for the Colorado/Canyon; because the bulletin itself spans 2026, these numbers are verified for 2026, not merely carried. Order the one that matches your truck; they are not interchangeable. The bulletin exists for a reaction-carrier inspection inside the 8-speed, which is dealer-program work — the mount numbers here are for a mount replaced on its own merits (sagging, torn rubber, driveline clunk). <b>Trap:</b> do not carry a 2015-2022 Canyon mount number across the generation line. Grey rows.'
 }
-], [6540,19034,20293]);
+], [6541,19035,20294]);
 RPF_REGISTER("g|943", [
 {
 partId: 'washer-fluid', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2023, y1: 2023,
@@ -949,7 +949,7 @@ rows: [
 ],
 companion: '2021 US manual p.8-16: translucent reservoir, <b>plain water may be used if washer fluid is not available, but use washer solvent with antifreeze characteristics in cold climates</b>; never radiator coolant/antifreeze in the washer reservoir. <b>Held:</b> no reservoir capacity in the p.9-6 capacities table (reduction gear, coolant, brake only), so no litre figure is borrowed from the hybrid. Grey rows.'
 }
-], [10481,10681,10825]);
+], [10482,10682,10826]);
 RPF_REGISTER("g|992", [
 {
 partId: 'fuel', make: 'Ram', model: '3500', motor: 'Gas', engine: '6.4L', y0: 2024, y1: 2024,
@@ -971,7 +971,7 @@ rows: [
 ],
 companion: 'OM p.363: 87 octane, <b>higher octane premium will not provide any benefit</b>; p.364 no E-85/methanol/over 15% ethanol; p.365 tanks 17.5 gal 2-door / 21.5 gal 4-door. 392 fuel HELD (not in main OM). Grey rows.'
 }
-], [11336,13056]);
+], [11337,13057]);
 RPF_REGISTER("g|1066", [
 {
 partId: 'transmission-fluid', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2025, y1: 2025,
@@ -1003,7 +1003,7 @@ rows: [
 ],
 companion: 'Manual chassis table p.299: <b>automatic if equipped — use only Mopar ZF 8 &amp; 9 Speed ATF or equivalent</b>; 8-speed operation p.115, fluid/filter p.262. Gearbox code, capacity, pan/filter HELD — not ATF+4, which book assigns to manual box and transfer case. Grey rows.'
 }
-], [11934,12117,12290]);
+], [11935,12118,12291]);
 RPF_REGISTER("g|1192", [
 {
 partId: 'fuel-filler-cap', make: 'Chevrolet', model: 'Corvette', y0: 2025, y1: 2025,
@@ -1055,7 +1055,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual states <b>the capless refueling system does not have a fuel cap</b>; the capless funnel adapter must be inserted and latched for portable containers. Overfilling past the clicks can stall or damage the system. There is no cap to buy for this truck — the funnel adapter number is HELD. Grey rows.'
 }
-], [12901,12960,13293,14301,19401]);
+], [12902,12961,13294,14302,19402]);
 RPF_REGISTER("g|1382", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
@@ -1107,7 +1107,7 @@ rows: [
 ],
 companion: '<b>Verified for 2026, number held:</b> the 2026 Owner\'s Manual (p.690, read first-hand this run) documents the electric parking brake by its indicator logic: <b>pulling the parking brake switch for 1 to 4 seconds turns the indicator on (brake set); pushing it for 1 to 4 seconds turns it off</b>, and the brake system warning light (yellow) must not be illuminated. There is no cable to adjust on this car. The book prints no actuator, caliper or switch number and no rear-pad service mode procedure — all HELD by VIN. Grey rows.'
 }
-], [14614,14762,14867,14967,18981]);
+], [14615,14763,14868,14968,18982]);
 RPF_REGISTER("g|1611", [
 {
 partId: 'fuel-filter', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
@@ -1129,7 +1129,7 @@ rows: [
 ],
 companion: '<b>Verified for 2026 on spec, held on numbers:</b> the genuine 2026 manual\'s diesel fluids table (p.350) states <b>Fuel Filters: Mopar Fuel Filters — must meet 3 micron rating (front mounted filter), must meet 5 micron rating (rear engine mounted filter)</b>, and the biodiesel section (p.348) requires <b>Mopar/Cummins approved fuel filter elements in both engine-mounted assemblies</b> for water separation. The diesel Maintenance Plan carries the rear-filter replacement line. <b>No filter part number is printed in the 2026 book</b>, so none is headlined — confirm both elements by VIN. Grey rows are placeholders only.'
 }
-], [19519,19561]);
+], [19520,19562]);
 RPF_REGISTER("g|1624", [
 {
 partId: 'engine-air-filter', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
@@ -1171,7 +1171,7 @@ rows: [
 ],
 companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 Duramax supplement carries the <b>Engine Air Filter Life System</b> (pp.48-49): replace at the next oil change on REPLACE AT NEXT OIL CHANGE, at the earliest convenience on REPLACE ENGINE AIR FILTER SOON, and reset the display after replacement. <b>No air-filter part number is printed in either 2026 book</b>, so none is headlined and the gasoline truck\'s carried A3244C is NOT cross-applied to the diesel here — match the element coming out and confirm by VIN. Grey rows are placeholders only.'
 }
-], [19538,19581,19644,19822]);
+], [19539,19582,19645,19823]);
 RPF_REGISTER("g|1643", [
 {
 partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
@@ -1193,7 +1193,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified structure for 2026, numbers held</b>: the genuine 2026 manual (pp.300-302) gives the <b>base level headlight assembly an owner bulb-replacement procedure</b> (cover, socket counterclockwise, connector clip) and directs <b>midlevel headlight replacement and uplevel service to the dealer</b>, with LED lighting assemblies dealer-replaced. Headlight aim is preset. <b>No headlight bulb number is printed in the 2026 book</b>, so none is headlined — do not carry a halogen number from an earlier HD layer into 2026 scope without a GM catalog line naming 2026. Grey rows are placeholders only.'
 }
-], [19623,19791]);
+], [19624,19792]);
 RPF_REGISTER("g|1715", [
 {
 partId: 'steering-rack', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
@@ -1215,7 +1215,7 @@ rows: [
 ],
 companion: 'Type <b>verified for 2026, number held</b>: GMC Pressroom\'s 2026 Yukon specifications (read first-hand this run) list the steering type as <b>electric power-assisted rack-and-pinion</b> — there is no hydraulic pump, reservoir or fluid (live power-steering-fluid entry). Rack, motor, tie-rod and boot numbers are HELD — confirm by VIN, and expect a steering learn/calibration procedure after replacement per GM service information (procedure HELD). Grey rows are placeholders only.'
 }
-], [20568,20816]);
+], [20569,20817]);
 RPF_REGISTER("g|1874", [
 {
 partId: 'oil-filter', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
@@ -1277,7 +1277,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no Genesis/Hyundai primary source read this run prints a 2026 2.5T filter number, so none is headlined. This is not a new gap — the live layer\'s Batch 213 research already held the 2.5T filter for 2024, the only earlier 2.5T year, so there is no verified 2.5T number at ANY year in this catalog to carry. <b>Warnings:</b> do NOT order the 2.0T car\'s spin-on can (Hyundai 26300-35505, live 2019-2023) for this engine — the 2.0L is a different, discontinued engine — and do NOT order the 3.3T cartridge (own entry) either; the two 2026 engines do not share a filter. Match the filter removed or confirm by VIN at a Genesis parts counter. Grey rows are placeholders only.'
 }
-], [23408,23418,23448,23458,23518,24323]);
+], [23409,23419,23449,23459,23519,24324]);
 RPF_REGISTER("g|1970", [
 {
 partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1509,4 +1509,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a water pump mounting gasket/seal IS fitted on engines in this range at the pump-to-block joint; no gasket number was verified in this build, so none is printed - a disturbed pump mounting seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,29072,29283,29695,29821,30021,30241,30469,30849,31063,31197,31408]);
+], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469,28672,29073,29284,29696,29822,30022,30242,30470,30850,31064,31198,31409]);

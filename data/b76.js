@@ -69,7 +69,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> Motorcraft <b>FA-1948</b>, carried from this catalog\'s live 2025 Maverick hybrid entry (2025 manual Motorcraft Parts table — unchanged there from 2022-2024) and labelled carried for 2026, confirm by VIN. The EcoBoost element is a different number (FA-2064) — do not cross the two. Grey rows.'
 }
-], [536,1794,5601,14405,14716,14893,18253]);
+], [537,1795,5602,14406,14717,14894,18254]);
 RPF_REGISTER("g|393", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
@@ -91,7 +91,7 @@ rows: [
 ],
 companion: 'Rear pad set <b>58302-GIA60</b> — manufacturer brake catalog cross data (Brembo P 30 152 / P 30 153 family) lists this OE number for the EV6 (CV) / Ioniq 5 (NE) rear axle with electric parking brake, FMSI D2394 shape (aftermarket catalogs confirm the D2394 fitment for 2022–2026 EV6). Kia service data: rear disc 325 mm (12.79 in) solid, 12 mm thick, pad service limit 2 mm. Put the EPB in service mode before pushing the pistons back. <b>Trap:</b> not for the EV6 GT. No verified specific listing yet — grey rows.'
 }
-], [2280,2289]);
+], [2281,2290]);
 RPF_REGISTER("g|911", [
 {
 partId: 'timing-cover-gasket', make: 'Dodge', model: 'Charger', engine: '3.6L V6', y0: 2015, y1: 2020,
@@ -129,7 +129,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'DRiV/FEL-PRO lists <b>TCS 46162, Challenger 2011–2020 3.6L V6</b>, qty 1. <b>2021–2023 not claimed</b> — the manufacturer line ends in 2020. Crank-seal inclusion not itemized in the source; confirm contents and one-time hardware before teardown. No verified specific listing yet — grey rows.'
 }
-], [9321,9398,9482]);
+], [9322,9399,9483]);
 RPF_REGISTER("g|934", [
 {
 partId: 'key-fob-battery', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
@@ -161,7 +161,7 @@ rows: [
 ],
 companion: 'Verified first-hand this run in the 2025 manual (Keys and Remote Controls, p.71): <b>the remote control uses one coin-type 3-volt lithium battery CR2450 or equivalent</b> — unchanged from the live 2020–2024 entry, now confirmed for 2025 itself despite the new Phone as a Key standard equipment. <b>Trap carried:</b> CR2032 is the common wrong guess. Replacement does not erase the programmed key. Grey rows.'
 }
-], [10008,10223,16240]);
+], [10009,10224,16241]);
 RPF_REGISTER("g|957", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2025, y1: 2025,
@@ -213,7 +213,7 @@ rows: [
 ],
 companion: 'Spec <b>carried</b> from the verified 2025 Prologue layer: <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>; <b>do not use fluid with any water repellent coating</b> (blade chatter/skip), no engine coolant, do not dilute ready-to-use fluid, and <b>fill only three-quarters full when very cold</b> for freeze expansion. Reservoir capacity was not printed in the pages read in any year — HELD. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [10876,11003,11047,11149,21208]);
+], [10877,11004,11048,11150,21209]);
 RPF_REGISTER("g|1018", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -255,7 +255,7 @@ rows: [
 ],
 companion: 'Manual pp.294-295: refrigerant label on the hood shows system, lubricant type, registered-technician and <b>flammable refrigerant</b> symbols — the pages read print no refrigerant name or charge, so both HELD rather than assumed. A/C part repair/replacement by the dealer per the book, replaced evaporator must be new. Read your hood label. Grey rows.'
 }
-], [11576,11600,11623,11861]);
+], [11577,11601,11624,11862]);
 RPF_REGISTER("g|1051", [
 {
 partId: 'turn-signal-bulb', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -277,7 +277,7 @@ rows: [
 ],
 companion: 'Manual p.460: front turn/parking low <b>4257NA 30/7 W</b>, mid/high LED; pickup rear turn low/mid <b>3175K 27/7</b> (brake/rear is 3157K — one-digit trap), high LED. Position and series decide. Grey rows.'
 }
-], [11719,11767]);
+], [11720,11768]);
 RPF_REGISTER("g|1218", [
 {
 partId: 'fuel-filler-cap', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
@@ -309,7 +309,7 @@ rows: [
 ],
 companion: 'This year HAS a cap — it is not capless. Owner Manual pp.5-95 to 5-96: press the rear center edge of the fuel filler door (door unlocks with the driver door), <b>turn the fuel tank cap counterclockwise to remove it, place it on the fuel filler door, and on closing turn it clockwise until it clicks one time</b>. The schedule inspects the vapor hose and fuel filler cap p.9-13, and the maintenance explanation p.9-19 covers the same inspection. Cap part number HELD by VIN. Grey rows.'
 }
-], [13120,14370,14435]);
+], [13121,14371,14436]);
 RPF_REGISTER("g|2074", [
 {
 partId: 'turbo-outlet-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
@@ -391,4 +391,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a turbo-to-catalyst gasket IS fitted on the turbocharged forms only in this range (EcoBoost and diesel); the naturally aspirated forms have no turbo and no such gasket; no gasket number was verified in this build, so none is printed - gasket form follows the engine fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28543,28964,30307,30524,30711,30905,31108,31472]);
+], [28544,28965,30308,30525,30712,30906,31109,31473]);

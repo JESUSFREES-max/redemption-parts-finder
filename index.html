@@ -189,8 +189,15 @@ font-size: 15px; font-weight: 800; letter-spacing: 0.02em;
 .promise-strip { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
 .promise-strip span { flex: 1 1 200px; background: #fffbeb; border: 1px solid #d4af37; color: #713f12; border-radius: 8px; padding: 8px 10px; font-size: 12.5px; font-weight: 700; }
 table.compare td.where a.order-btn { display: inline-block; font-weight: 900; padding: 8px 14px; border-radius: 9px; text-decoration: none; font-size: 13.5px; white-space: nowrap; }
-table.compare td.where a.order-btn.amz { background: #e0a966; color: #1a1206; }
-table.compare td.where a.order-btn.ebay { background: #0f2439; color: #fff; border: 1px solid #334155; }
+/* ORDER BUTTONS (De, 2026-12-23): GREEN IS GO — every verified-listing
+order button is the verified green (pale fill #f0fdf4, border #16a34a,
+dark-green text), whatever the store. Gold NEVER colors a button: gold
+is only the gold-pick row tint + Personal Pick badge on a part De
+bought, installed and proved. The old tan/gold Amazon button (#e0a966)
+falsely read as Gold Pick on every Amazon row — De caught it live on
+the Ioniq bulbs, parts he never bought. Gate: ORDERBTN-GREEN. */
+table.compare td.where a.order-btn.amz { background: #f0fdf4; color: #14532d; border: 1.5px solid #16a34a; }
+table.compare td.where a.order-btn.ebay { background: #f0fdf4; color: #14532d; border: 1.5px solid #16a34a; }
 table.compare td.where a.order-btn.search { background: #dbeafe; color: #0f2439; border: 1.5px solid #0f766e; }
 table.compare td.where a.order-btn.search:hover { background: #bfdbfe; }
 table.compare tr.search-row td { background: #eff6ff; }
@@ -549,7 +556,7 @@ var CATEGORIES = [
 { id: 'radiator', name: 'Radiator' }, { id: 'inverter-radiator', name: 'Hybrid Inverter Radiator' },
 { id: 'water-pump', name: 'Water Pump' }, { id: 'auxiliary-water-pump', name: 'Auxiliary Water Pump' }, { id: 'intercooler-water-pump', name: 'Intercooler Water Pump' }, { id: 'intercooler-coolant', name: 'Intercooler Coolant' }, { id: 'inverter-water-pump', name: 'Inverter Water Pump' }, { id: 'thermostat', name: 'Thermostat' },
 { id: 'upper-radiator-hose', name: 'Upper Radiator Hose' }, { id: 'radiator-hoses', name: 'Radiator Hoses' },
-{ id: 'lower-radiator-hose', name: 'Lower Radiator Hose' }, { id: 'cooling-fan', name: 'Cooling Fan' },
+{ id: 'lower-radiator-hose', name: 'Lower Radiator Hose' }, { id: 'cooling-fan', name: 'Cooling Fan' }, { id: 'grille-shutter', name: 'Grille Shutter (Active Air Flap)' },
 { id: 'inverter-coolant-hoses', name: 'Inverter Coolant Hoses' }, { id: 'radiator-core-support', name: 'Radiator Core Support' },
 { id: 'radiator-cap', name: 'Radiator Cap' }, { id: 'coolant-reservoir', name: 'Coolant Reservoir' },
 { id: 'coolant-flange', name: 'Coolant Flange' }, { id: 'coolant-flange-seal', name: 'Coolant Flange O-Ring', aka: ['Coolant Flange Seal', 'Flange O-Ring'] }, { id: 'coolant-pipe', name: 'Coolant Pipe', aka: ['Coolant Pipe O-Ring', 'Coolant Pipe Seal Ring'] },
@@ -751,7 +758,7 @@ var CATEGORIES = [
 // First user: C-HR rear brake pads (build-date split, both pads verified
 // from Toyota's Fast Moving Parts Catalog: 04466-10010 to 05/2018
 // production, 04466-F4010 from 06/2018, Japan-built ZGX10).
-var RPF_BUILD = 'c24d68fc287c';
+var RPF_BUILD = '3142851c49c3';
 var VERIFIED = [];
 // ================= ON-DEMAND CATALOG (page split, 2026-12-17) =================
 // The catalog no longer rides inside this page. Each vehicle's entries

@@ -252,7 +252,7 @@ rows: [
 ],
 companion: '<b>Verified:</b> Hyundai OE spin-on oil filter for the 2013 Elantra 1.8L — the number has superseded in sequence <b>26300-35503 → 26300-35504 → 26300-35505</b>; all three are the same can at different dates, and <b>26300-35505</b> is the current service number. The 2013 Owner\'s Manual prints no filter number (it only directs genuine Hyundai filters). Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
-], [178,192,197,381,384,387,391,399,553,556,640,2039,2257,2265,3546,3561,4187,8741,26069]);
+], [178,192,197,382,385,388,392,400,554,557,641,2040,2258,2266,3547,3562,4188,8742,26070]);
 RPF_REGISTER("g|205", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
@@ -302,7 +302,7 @@ url: 'https://www.ebay.com/itm/377722220077?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Panel filter — ACDelco <b>A3251C</b> (GM 42712666) from the genuine 2024 Envista manual; the ECOGARD XA11899 listing names the Envista and this exact GM number. <b>Trap:</b> mirrored copies of a Tahoe/Suburban manual circulate mislabeled as an Envista manual — its A3244C filter does NOT fit this car.'
 }
-], [801,807,812,816]);
+], [802,808,813,817]);
 RPF_REGISTER("g|215", [
 {
 partId: 'cabin-air-filter', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
@@ -338,7 +338,7 @@ rows: [
 ],
 companion: 'Mazda <b>KR9P-61-J6X</b> — the number already verified FOR THE CX-90 BY NAME in this catalog (live entry: WIX application data pairs WP10915 with this OE number for the CX-90 in both engines). The 2025 book\'s part, read first-hand: Scheduled Maintenance, printed p.9-7, <b>cabin air filter — replace every 48,000 km (30,000 miles) or 24 months</b>, and the A/C pages (printed pp.9-37 to 9-38) describe the pollen and dust collecting air filter, replaced more often in dusty, heavy-traffic use. The book prints no filter number (disclosed). One element for both engines. <b>Traps, from the live entry:</b> KD45-61-J6X (CX-5) and TK48-61-J6X (CX-9) do not fit this car — no number was borrowed from another Mazda for this entry; KR9P-61-J6X is the CX-90\'s own verified number. Grey rows.'
 }
-], [877,880,15226]);
+], [878,881,15227]);
 RPF_REGISTER("g|237", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Express', engine: '6.0L V8', y0: 2019, y1: 2020,
@@ -360,7 +360,7 @@ url: 'https://www.ebay.com/itm/201250880024?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Iridium plug, ACDelco <b>41-110</b> per the 2019 GMC Savana owner\'s manual (GMNA 12146167), read directly — its Maintenance Replacement Parts table. Set of 8. Factory gap 0.037–0.043 in, preset — do not re-gap. <b>Note:</b> the GM box number for this plug differs between the two manuals read (12680072 in the 2019 Savana manual, 12621258 in the 2020 Express manual) — the ACDelco 41-110 number is the same in both, so order by 41-110 and confirm the GM number by VIN if buying the GM box.'
 }
-], [1033,1039]);
+], [1034,1040]);
 RPF_REGISTER("g|631", [
 {
 partId: 'rear-brake-rotors', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
@@ -384,7 +384,7 @@ rows: [
 ],
 companion: 'Maker-catalog entry — NiBK\'s <b>RN2351</b> verifies the Passport\'s rear disc: <b>solid, 330 mm x 11 mm</b> (min 9 mm) with a 210 mm drum-in-hat parking brake, Honda cross <b>42510-TG7-A00</b>, shared with the Pilot and Ridgeline (Passport applications 2019–2025 in NiBK\'s table). <b>Traps:</b> 42510-TK8-A01 is the previous Pilot generation\'s disc and 42510-THR-A00 is the 2018+ Odyssey\'s — neither fits. <b>Held:</b> the Brembo rear number (retailer listings only — not confirmed on Brembo\'s catalog, so no Brembo row). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
 }
-], [3853,3862]);
+], [3854,3863]);
 RPF_REGISTER("g|799", [
 {
 partId: 'lug-nuts', make: 'Infiniti', model: 'QX60', y0: 2022, y1: 2025,
@@ -416,7 +416,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>83 ft-lb (113 N·m)</b>, carried from this catalog\'s live 2022–2025 Pathfinder entry (identical in the 2022 and 2025 manuals there, re-tighten after 621 mi / 1,000 km) — labelled carried for 2026; the 2026 technical pages read this run do not re-print the torque, and a 2026-manual FAQ summary quoting the same 83 ft-lb is a secondary source, not the basis here. Tighten in the star sequence. Nut number/thread HELD. Grey rows.'
 }
-], [5949,6132,18340]);
+], [5950,6133,18341]);
 RPF_REGISTER("g|804", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2024, y1: 2025,
@@ -448,7 +448,7 @@ rows: [
 ],
 companion: 'The 2024 Crosstrek owner\'s manual (Engine Coolant table, p.507) specifies <b>SUBARU SUPER COOLANT</b> — capacity <b>8.4 US qt (7.9 L) for 2.0L models, 8.9 US qt (8.4 L) for 2.5L models</b>, which is why this entry carries both figures. Bottle <b>SOA868V9270</b> is the 1-gallon 50/50 Super Coolant in Subaru Service Bulletin 01-167-08R\'s Engine Coolants table. <b>Trap:</b> the GK capacities (8.0 MT / 8.2 CVT 2.0L / 8.8 qt 2.5L) do not carry over, and a claimed SOA868V9272 successor formula is retailer-only. No verified specific listing yet — grey rows.'
 }
-], [5971,5972,6917]);
+], [5972,5973,6918]);
 RPF_REGISTER("g|898", [
 {
 partId: 'engine-oil', make: 'Kia', model: 'Carnival', y0: 2022, y1: 2024,
@@ -490,7 +490,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> drain and refill <b>6.13 US qt (5.8 L)</b> of <b>full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b> is carried from this catalog’s live 2023–2025 Sportage entry, sourced there from the NQ5 owner’s manual Recommended Lubricants table — the 2026 US gas book’s lubricants page was not paged directly this run, so the figure is labelled carried, not 2026-book-verified; the same 5.8 L / 0W-20 figure appears in Kia’s NQ5 webhelp lubricants table read this run. Schedule pattern (verified for the 2026 hybrid book and carried for gas): oil and filter every <b>8,000 miles or 12 months</b> normal, <b>5,000 miles or 6 months</b> severe. Never add oil additives. No verified specific listing yet — grey rows.'
 }
-], [9001,16931,16972,17014]);
+], [9002,16932,16973,17015]);
 RPF_REGISTER("g|1072", [
 {
 partId: 'serpentine-belt', make: 'Subaru', model: 'WRX', y0: 2025, y1: 2025,
@@ -742,7 +742,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the accessory drive belt IS fitted on every form in this range (the serpentine-belt entry carries the same drive); no belt number was verified first-hand in this build, so none is printed - form follows the engine fitted. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11973,12005,21515,26213,26672,26862,27079,27301,27511,27732,27942,28152,28359,28572,28751,28966,29354,29491,30349,30551,30746,30933,30990,31319,31516]);
+], [11974,12006,21516,26214,26673,26863,27080,27302,27512,27733,27943,28153,28360,28573,28752,28967,29355,29492,30350,30552,30747,30934,30991,31320,31517]);
 RPF_REGISTER("g|1142", [
 {
 partId: 'wiper-blades-front', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
@@ -854,7 +854,7 @@ rows: [
 ],
 companion: 'Disclosure: the connector detail here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual p.241: type and length from the dealer; <b>release button on top</b>, pull the blade out of the arm end, slide the connector in until the button clicks — not an assumed J-hook), the arms and cowl carry over, and no 2026 page read this run prints a wiper length or a change — carried, not re-verified for 2026. No lengths are carried from the 2020-2024 GM wiper entry (42709497 / 42709499 / 42709516). Job quantity is the front <b>pair</b>. Grey rows.'
 }
-], [12362,12393,12423,12666,12692,12724,12753,12793,12885,20506,20643]);
+], [12363,12394,12424,12667,12693,12725,12754,12794,12886,20507,20644]);
 RPF_REGISTER("g|1266", [
 {
 partId: 'brake-caliper', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
@@ -1056,7 +1056,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no caliper part number for any corner of the 2025 Yukon was verified in a primary source read first-hand this run, and no rotor diameter or thickness is printed here — the live 2025 front/rear brake-rotor entries record that the 2025 book prints no rotor size, and the rotor sizes in the live 2026 layer come from GMC Pressroom 2026 specifications, so they are NOT carried into this 2025 entry. <b>VERIFIED for 2025:</b> the live 2025 brake-fluid entry, from this same book, settles the bleed fluid — <b>GM approved DOT 4 brake fluid only</b> — and the genuine 2025 Owner Manual (GMNA-17942154, p.411), read first-hand this run, gives <b>wheel nut torque 140 lb ft</b>; the live 2025 rear-rotor entry records the rear calipers working with the <b>electric parking brake</b> (book pp.215, 336). Confirm by corner and VIN. <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same caliper numbers on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
-], [13504,13711,13748,13810,13879,13914,13948,13981,14005,14050,14136,14171,17937,18801,20596,20840,20884,20923,25572,25626]);
+], [13505,13712,13749,13811,13880,13915,13949,13982,14006,14051,14137,14172,17938,18802,20597,20841,20885,20924,25573,25627]);
 RPF_REGISTER("g|1297", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -1168,7 +1168,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no alternator part number or output rating naming the 2025 Expedition was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual prints no alternator output or number, so neither is printed; output can split by option content, so never order by engine size alone. <b>VERIFIED for 2025 context:</b> the 2025 book\'s Motorcraft Parts table (p.416), read first-hand this run, prints the battery line only as <b>\'See your dealer for the most current part number\'</b> with a footnote requiring the battery management system to be configured to match a replacement battery (the live 2025 car-battery-12v entry carries that hold) — so rule out the 12-volt battery and its BMS configuration first, then confirm alternator rating and number by VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same alternator on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
-], [13696,13730,13797,14166,20825,20971,21313,22017,25554,25615,25650]);
+], [13697,13731,13798,14167,20826,20972,21314,22018,25555,25616,25651]);
 RPF_REGISTER("g|1489", [
 {
 partId: 'transfer-case-fluid', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
@@ -1189,4 +1189,4 @@ rows: [
 ],
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar is AWD with a single-speed transfer box, but no Land Rover primary source read this run prints its fluid specification or capacity, so none is headlined. Secondary compilations print workshop fluid codes for earlier Velars, but those are not primary evidence and are not carried here. Confirm the specification by VIN at a Land Rover retailer before any service. Grey rows are placeholders only.'
 }
-], [15684,16496]);
+], [15685,16497]);

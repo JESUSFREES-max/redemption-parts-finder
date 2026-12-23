@@ -266,4 +266,4 @@ note: 'The non-heated-windscreen 2.0 petrol alternator: <b>T2H18582</b> (Jaguar 
 },
 companion: 'Alternators from Jaguar\'s Trade Parts Catalogue (E-PACE ALTERNATOR, 2.0TP): WITH heated windscreen <b>T2H34202</b>; WITHOUT <b>T2H18582</b> — BOTH designs presented; match your car\'s equipment, and compare the pulley and connector on the old unit before fitting. Diesel alternators carry additional check-fitment numbers (T2H26974) and are not covered here. No verified specific listing yet — grey rows.'
 }
-], [2714,2715,2716,2717,2718,2719,2720,2721,2722,2723,2895,2896,2897,2898,2899,2900,2901,2902,2903,2904]);
+], [2715,2716,2717,2718,2719,2720,2721,2722,2723,2724,2896,2897,2898,2899,2900,2901,2902,2903,2904,2905]);

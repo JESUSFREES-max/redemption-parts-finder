@@ -174,4 +174,4 @@ rows: [
 ],
 companion: 'Spec entry — the S90 owner\'s manual\'s specification pages prescribe exactly one fluid for the automatic transmission: <b>AW1</b> (verified in the 2018 S90 manual). Do not substitute a generic multi-vehicle ATF on the strength of a bottle label alone — if an aftermarket fluid does not name the AW1 specification, it is not verified for this gearbox. No verified specific listing yet — grey rows.'
 }
-], [2457,2458,2459,2460,2461,2462,2463,2464,2465,2466,2467,2514]);
+], [2458,2459,2460,2461,2462,2463,2464,2465,2466,2467,2468,2515]);

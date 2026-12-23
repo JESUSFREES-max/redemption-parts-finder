@@ -63,7 +63,7 @@ rows: [
 ],
 companion: 'Verified — behind the glove box, no tools needed. The cabin element is shared across the KF CX-5 range, turbo included: Mazda <b>KD45-61-J6X</b> (also listed with the -9U suffix, KD45-61-J6X-9U — same filter), with FRAM CF11811 and WIX 24103 as the maker crosses, as verified in this catalog\'s CX-5 cabin entries (2017–2022 and 2023–2025 scopes) and carried here at the turbo scope. Install with the airflow arrow pointing down. A clogged element cuts HVAC airflow before it smells — replace on the maintenance schedule and sooner in dusty or smoky use. No verified specific listing in this entry — grey rows.'
 }
-], [172,246,264,2807,8327]);
+], [172,247,265,2808,8328]);
 RPF_REGISTER("g|312", [
 {
 partId: 'transmission-fluid', make: 'Buick', model: 'Enclave', y0: 2018, y1: 2024,
@@ -155,7 +155,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>DEXRON-VI</b> automatic transmission fluid only, per the owner manual. The manual schedules transmission fluid service on the <b>severe-service schedule only</b> — no normal-service change interval is printed. <b>Traps:</b> DEXRON HP and DEXRON ULV are different fluids for other GM transmissions — not substitutes.'
 }
-], [1748,1756,1757,1765,1773,1774,1799,1804,1809]);
+], [1749,1757,1758,1766,1774,1775,1800,1805,1810]);
 RPF_REGISTER("g|359", [
 {
 partId: 'coolant-antifreeze', make: 'Genesis', model: 'G80', y0: 2017, y1: 2020,
@@ -187,7 +187,7 @@ rows: [
 ],
 companion: 'Spec entry — all Stinger manuals checked call for an <b>ethylene-glycol coolant for an aluminum radiator</b> (mixture of antifreeze and distilled water). Capacities differ by engine: 2.0T <b>8.8 L</b>, 2.5T <b>9.5 L</b> (plus a separate 2.7 L water-cooled-intercooler circuit), 3.3T <b>11.6 L</b>. <b>Traps:</b> never green/universal coolant, never mix chemistries, only distilled water for mixing. No bottle part number is published — no Kia coolant bottle number was verified for this car. No verified specific listing yet — grey rows.'
 }
-], [2091,2190,3569]);
+], [2092,2191,3570]);
 RPF_REGISTER("g|532", [
 {
 partId: 'front-brake-pads', make: 'Volkswagen', model: 'ID. Buzz', motor: 'Electric', y0: 2025, y1: 2025,
@@ -219,7 +219,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>held honestly: no pad number is printed for this SUV yet.</b> The Lucid Gravity Owner\'s Manual\'s Brakes specifications (p.254) verify the hardware the pads must fit: <b>ventilated front rotors 15.35 in. (390 mm)</b> diameter (new thickness 1.5 in. / 38 mm, service limit 1.4 in. / 36 mm) with <b>six-piston fixed front calipers</b>; the <b>front pad thickness is 0.37 in. (9.34 mm) new with a 0.08 in. (2 mm) service limit</b>. For reference the rear runs 15.27 in. (388 mm) ventilated rotors with four-piston floating calipers and a separate electronically actuated parking-brake caliper. No Lucid source retrieved this pass publishes a front pad part number for the Gravity, and no pad maker\'s own catalog naming the Gravity was verified this pass, so the number stays held rather than guessed from the disc diameter. Regenerative braking does most of the slowing — inspect the friction brakes for corrosion as well as wear. No verified specific listing yet — grey rows.'
 }
-], [3226,3289,3343]);
+], [3227,3290,3344]);
 RPF_REGISTER("g|695", [
 {
 partId: 'key-fob-battery', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -291,7 +291,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>CR2032</b>, carried from this catalog\'s live 2021-2025 Rogue entry (T33 Intelligent Key) — labelled carried for 2026. The mechanical key inside the fob releases the cover; a cell swap does not unpair the key. <b>Trap:</b> a CR2025 is thinner and makes intermittent contact in a CR2032 key — match the cell that comes out. Grey rows.'
 }
-], [4383,7135,7438,7559,10482,17081,17207]);
+], [4384,7136,7439,7560,10483,17082,17208]);
 RPF_REGISTER("g|928", [
 {
 partId: 'ac-refrigerant', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
@@ -373,7 +373,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the 2026 manual specification pages read first-hand this run print no refrigerant type or charge figure for this car, and no R-1234yf or R-134a claim is published from secondary charts alone. Read the underhood refrigerant label on the actual car and charge by weight from it. Pressurised system — certified technicians only. Grey rows are placeholders only.'
 }
-], [9979,10112,10202,16193,16351,16382,16435,16741]);
+], [9980,10113,10203,16194,16352,16383,16436,16742]);
 RPF_REGISTER("g|1454", [
 {
 partId: 'starter', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
@@ -405,7 +405,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no starter part number is printed for the 2026 car — no Porsche primary source read this run ties one to the 2026 Macan by name. Both gasoline engines use automatic stop-start, so the starter is a stop-start-duty unit and the 12V battery\'s state and registration (see the battery entry) are checked first in any no-crank diagnosis (carried context from the 2025 layer). Order by VIN and match the number on the unit removed. Grey rows are placeholders only.'
 }
-], [15463,15536,23113]);
+], [15464,15537,23114]);
 RPF_REGISTER("g|1463", [
 {
 partId: 'spark-plugs', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
@@ -437,7 +437,7 @@ rows: [
 ],
 companion: 'HELD for 2024, exactly as the live catalog already holds it for the LCI car: the pre-LCI plug BMW <b>12122455258</b> (NGK SILZKGR8E8S / 96206) is verified in this catalog FOR THE X7 xDrive40i BY NAME only through 2022, and the live 2019-2022 plug entry states the LCI car is a newer B58 generation whose plug no primary source names for this car. The 2024 car is that LCI car, the 2024 book prints no plug number, and no source read this run names one — so <b>12122455258 is NOT carried forward to 2024</b>. The job quantity on any hunt is a <b>set of 6</b> — a single plug is never the job. Order by VIN and match the number on a plug removed from the car. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows are placeholders only.'
 }
-], [15475,15696,25019]);
+], [15476,15697,25020]);
 RPF_REGISTER("g|1762", [
 {
 partId: 'headlight-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
@@ -519,7 +519,7 @@ rows: [
 ],
 companion: 'Chevrolet Canada 2026 build data (GM, read first-hand this run): <b>LED headlamps with LED signature Daytime Running Lamps and IntelliBeam auto high beam are standard equipment</b> — there is no owner bulb to sell for these lamps. Assembly numbers split by side/trim and are HELD by VIN. <b>Trap:</b> a gas-Equinox lamp, or a 2024-2025 EV lamp, is not assumed to fit the 2026 car. Grey rows.'
 }
-], [22007,22061,22088,22150,22184,22275,22289,22404]);
+], [22008,22062,22089,22151,22185,22276,22290,22405]);
 RPF_REGISTER("g|1967", [
 {
 partId: 'coolant-temp-sensor-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -741,4 +741,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a coolant temperature sensor seal and retaining clip ARE fitted on engines in this range at the temperature sensor joint; no seal/clip number was verified in this build, so none is printed - a disturbed sensor seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25999,26380,26572,26742,26971,27188,27496,27622,27836,28048,28240,28465,28668,28866,29069,29280,29692,30018,30238,30466,31060,31405]);
+], [26000,26381,26573,26743,26972,27189,27497,27623,27837,28049,28241,28466,28669,28867,29070,29281,29693,30019,30239,30467,31061,31406]);

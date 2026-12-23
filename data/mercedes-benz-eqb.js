@@ -89,4 +89,4 @@ rows: [
 ],
 companion: 'Factory sizes, square at all four corners: <b>235/55R18</b> on the standard 18 in wheels (the EQB 250+\'s standard fitment), <b>235/50R19</b> on 19 in wheels (standard on the EQB 350 4MATIC), and <b>235/45R20</b> on the optional 20 in wheels — the three sizes carried in the car\'s type-approval data (factory wheels 7.5Jx18 / 7.5Jx19 / 8.5Jx20). Buy <b>XL (extra load)</b> rated tires: this is a heavy EV (roughly 4,500–4,900 lb), and many US cars shipped on extended-mobility (run-flat-type) tires with a TIREFIT kit instead of a spare. Wheel bolts are M14 x 1.5 on a 5x112 pattern; the manual\'s wheel-bolt torque is 150 Nm (111 lb-ft), tightened in two passes (80 Nm first). Always confirm size, load index and pressure against the tire-information label in the driver\'s door opening — the label, not this entry, is the final word for your car. No verified specific listing yet — grey rows.'
 }
-], [3100,3101,3102,3103,3104,3105,3106,3107,3108]);
+], [3101,3102,3103,3104,3105,3106,3107,3108,3109]);

@@ -83,7 +83,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'The Plug-In\'s own owner\'s manuals (2012, 2013, 2014 and 2015 books all checked) name the <b>DENSO SC20HR11</b> (Toyota 90919-01253) for the whole run — no mid-run plug change on this car. Set of 4, iridium, gap 0.043 in — do not adjust the gap. Toyota later superseded it with the hotter 90919-01275 / SC16HR11, which is also a correct service plug.'
 }
-], [8,21,1819,1836,1852]);
+], [8,21,1820,1837,1853]);
 RPF_REGISTER("g|44", [
 {
 partId: 'spark-plugs', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
@@ -109,7 +109,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01297+Spark+Plugs&mkcid=
 ],
 companion: 'Set of 4. Toyota\'s spark-plug chart names <b>90919-01297 = DENSO FC20HR-Q8</b> for the gas M20A-FKS. <b>Big trap:</b> most listings push 90919-01289 / FC16HR-Q8 for \'Corolla Cross\' — that is the HYBRID (M20A-FXS) plug and is WRONG for the gas car. No NGK row — no NGK primary-catalog pairing to this plug was verified.'
 }
-], [77,466]);
+], [77,467]);
 RPF_REGISTER("g|64", [
 // Batch 20 (Mazda CX-5 + GMC Sierra 1500) added 2026-11-25.
 {
@@ -172,7 +172,7 @@ url: 'https://www.ebay.com/itm/145873070781?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Spin-on filter — Mazda <b>PE01-14-302A</b>, also sold under the current US number <b>1WPE-14-302</b> (one genuine Mazda listing carries both), named for the CX-50 2.5L in Mazda dealer data. WIX 57002 is the SkyActiv-spec cross. <b>Traps:</b> the 2.5T takes PY8W-14-302 / 1WPY-14-302, and the 2025+ CX-50 Hybrid uses a Toyota-pattern filter — neither fits this car.'
 }
-], [170,244,262,664]);
+], [170,245,263,665]);
 RPF_REGISTER("g|114", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Colorado', engine: '3.6L V6', y0: 2017, y1: 2022,
@@ -194,7 +194,7 @@ url: 'https://www.ebay.com/itm/305440208023?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'CARTRIDGE element (not a spin-on). GM’s own 2017 Canyon owner manual lists <b>55594651 / ACDelco PF2257G</b> for the 3.6L LGZ, and GM’s Colorado manuals (2019, 2022) confirm the same number across the LGZ years. <b>Do NOT use PF2130</b> — that cartridge fits the 2015–2016 LFX Canyon only.'
 }
-], [284,288]);
+], [285,289]);
 RPF_REGISTER("g|204", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2019, y1: 2024,
@@ -226,7 +226,7 @@ rows: [
 ],
 companion: 'Set of 6 — <b>ACDelco 41-130 / GM 12646780</b>; gap <b>0.031–0.035 in</b> per the XT6 manual, preset. <b>Trap:</b> generic GM 3.6L tables printing 0.043 in are for the older LFX engine. NGK/DENSO crosses held.'
 }
-], [798,1678,1697]);
+], [799,1679,1698]);
 RPF_REGISTER("g|405", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Legacy', y0: 2020, y1: 2024,
@@ -258,7 +258,7 @@ rows: [
 ],
 companion: '<b>26296AN04A</b> is carried from this catalog\'s existing verified unscoped 2020–2024 Outback front-pad entry, whose title covers both engines (2.5L & 2.4L Turbo) and which the 2.5L-scoped entry ties to Subaru TSB 06-91-24R — the turbo cars share this front pad kit; the owner manuals print no pad number. <b>Scope honesty:</b> the source entries are titled 2020–2024; no 2025-specific pad source was read this pass, so a 2025 car should confirm this kit by VIN before ordering. This car has an electronic parking brake at the REAR — rear pad service needs the service-mode wind-back procedure (see the rear-brake-pads entries); the front calipers are conventional. Bed new pads gently and re-check wheel-nut torque (120 N·m) after the first drive. No verified specific listing yet — grey rows.'
 }
-], [2311,4642,8592]);
+], [2312,4643,8593]);
 RPF_REGISTER("g|673", [
 {
 partId: 'cabin-air-filter', make: 'Genesis', model: 'GV80', y0: 2021, y1: 2025,
@@ -280,7 +280,7 @@ rows: [
 ],
 companion: 'Held-spec entry — the Prime\'s traction battery breathes through an intake vent and filter like the liftback\'s, and the liftback\'s filter entry is live — but <b>no primary source names the Prime\'s filter number</b>, so it is not borrowed. A clogged filter is the first check for battery-temperature warnings and a noisy cooling fan; the filter is a clean-or-replace service item. Confirm by VIN. No verified specific listing yet — grey rows.'
 }
-], [4234,4257]);
+], [4235,4258]);
 RPF_REGISTER("g|759", [
 {
 partId: 'lug-nuts', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2025,
@@ -322,7 +322,7 @@ rows: [
 ],
 companion: '<b>Verified first-hand in the 2026 owner\'s manual (printed p.564): wheel nut torque 97 ft·lbf (131 N·m, 13.4 kgf·m)</b> in the 22-inch and 20-inch tire tables alike — the same figure this book family prints for every wheel size on the truck, 18-inch included (live 2024-2025 entry). <b>Trap:</b> do not borrow the lighter Lexus/Toyota car figure (76 ft·lbf class) — this body-on-frame truck takes 97. Tighten in a star pattern and re-check after any wheel service. No Lexus wheel-nut part number is headlined — match thread and seat off the nut that comes off the truck. No verified specific listing pinned this run — grey rows.'
 }
-], [5185,15045,15075,16787]);
+], [5186,15046,15076,16788]);
 RPF_REGISTER("g|845", [
 {
 partId: 'key-fob-battery', make: 'Honda', model: 'Odyssey', y0: 2018, y1: 2025,
@@ -384,7 +384,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>battery type CR2032</b>, carried from this catalog\'s live 2018-2025 Odyssey entry (the Owner\'s Manual remote-transmitter service page states it plainly there) and labelled carried for 2026 — confirm against the cell that comes out of YOUR fob. Remove the built-in key, pry the upper half of the cover off with a cloth-wrapped coin, and mind the polarity. A weak fob battery on this van shows up as the \'To Start, Hold Remote Near Start Button\' message; holding the fob against the ENGINE START/STOP button starts the van with a dead fob battery. No verified specific listing yet — grey rows.'
 }
-], [6600,8613,8726,9775,11965,18467]);
+], [6601,8614,8727,9776,11966,18468]);
 RPF_REGISTER("g|868", [
 {
 partId: 'brake-fluid', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2019, y1: 2024,
@@ -406,7 +406,7 @@ rows: [
 ],
 companion: 'Spec entry — the manuals\' Brakes table prints BOTH fluid families for this car: <b>FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b>. The genuine Toyota DOT 3 bottle is <b>00475-1BF03</b>, already verified in this catalog. The same table prints the service limits that belong with any brake job on this car: <b>brake pad wear limit 0.04 in. (1.0 mm)</b>, <b>pedal clearance 5.1 in. (129 mm) minimum</b> and <b>pedal free play 0.04–0.24 in. (1.0–6.0 mm)</b>. Never use DOT 5 (silicone). No capacity is printed in the owner manual, so none is stated. No verified specific listing — grey rows.'
 }
-], [7883,7987]);
+], [7884,7988]);
 RPF_REGISTER("g|872", [
 {
 partId: 'brake-fluid', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2020, y1: 2024,
@@ -468,7 +468,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>FMVSS No. 116, DOT 3 or DOT 4</b>, no capacity printed (reservoir filled to its mark), carried from this catalog\'s live 2023–2025 Ascent entry — labelled carried for 2026. Do not mix DOT 3 and DOT 4 or brands per the live entry\'s manual caution; use fresh fluid from a sealed container, never DOT 5 silicone, and keep it off paint. Grey rows.'
 }
-], [7962,8582,8704,8809,17160,18159]);
+], [7963,8583,8705,8810,17161,18160]);
 RPF_REGISTER("g|1206", [
 {
 partId: 'tire', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -500,7 +500,7 @@ rows: [
 ],
 companion: 'Tire safety pp.394-409: size, load and pressures from the <b>driver B-pillar placard / certification label pp.190, 398</b>; example sizes in the sizing chart (P215/65R15 etc.) are illustrations, never this vehicle. Rotate at first irregular wear even before the oil indicator. No trim size table printed; matched set discipline on 4WD. Grey rows.'
 }
-], [12982,13313,13379]);
+], [12983,13314,13380]);
 RPF_REGISTER("g|1268", [
 {
 partId: 'headlight-assembly', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
@@ -652,7 +652,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> No headlight assembly number naming the 2026 Trax was verified this run. Left and right are separate numbers; confirm by side, VIN and trim before ordering, and note the manual\'s headlamp desiccant is a separate service item from the A/C desiccant. Grey rows are placeholders only.'
 }
-], [13511,13583,13617,13645,13719,13818,13921,13955,13988,14011,14057,14086,14157,17768,20600]);
+], [13512,13584,13618,13646,13720,13819,13922,13956,13989,14012,14058,14087,14158,17769,20601]);
 RPF_REGISTER("g|1552", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2026, y1: 2026,
@@ -674,7 +674,7 @@ rows: [
 ],
 companion: '<b>Verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) remote-key battery replacement procedure, read first-hand this run: <b>replace with a CR2450 Lithium or equivalent battery</b>, positive side facing up. Replace the cell when the Driver Information Center displays REPLACE BATTERY IN REMOTE KEY. <b>Trap — carried from the live entries:</b> pre-refresh trucks (2019-2021 and the 2022 LTD) take a CR2032; the refreshed truck\'s larger CR2450 does not substitute backwards. No verified specific listing yet — grey rows.'
 }
-], [17347,17506]);
+], [17348,17507]);
 RPF_REGISTER("g|1572", [
 {
 partId: 'rear-differential-fluid', make: 'Mazda', model: 'CX-5', engine: '2.5L', y0: 2026, y1: 2026,
@@ -706,7 +706,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>SG1, 0.35 L (0.37 US qt)</b>, carried from the live 2025 entry and labelled carried for 2026. Do not import a larger CX-5/CX-9 capacity because the engine family is shared. Coupling, seals and bottle number HELD. Grey rows.'
 }
-], [17869,18697,18698]);
+], [17870,18698,18699]);
 RPF_REGISTER("g|1637", [
 {
 partId: 'intercooler-coolant', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
@@ -728,7 +728,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement labels a separate <b>low temperature cooling circuit coolant reservoir and pressure cap</b> beside the engine surge tank (p.51), gives the circuit its own cooling chapter (p.53), and lists it separately in Capacities (p.64) at <b>1.9 L / 2.0 qt</b> on top of the 29.0 qt engine circuit, on the same DEX-COOL 50/50 fluid. Two reservoirs means check both levels. Pump, reservoir and cap numbers HELD. Grey rows.'
 }
-], [19610,19778]);
+], [19611,19779]);
 RPF_REGISTER("g|1698", [
 {
 partId: 'transmission-filter', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
@@ -750,7 +750,7 @@ rows: [
 ],
 companion: 'Service <b>verified for 2026, filter number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) requires, under <b>Additional Required Services — Severe Service, every 45,000 mi: change automatic transmission fluid and filter</b> (p.366), and specifies <b>DEXRON ULV automatic transmission fluid</b> (Recommended Fluids, p.368). The 6.6L Duramax supplement (86595977 C, read first-hand this run) (p.61) specifies the same DEXRON ULV for the diesel\'s transmission. Filter number is printed in neither book — held by VIN and transmission. Grey rows.'
 }
-], [20217,20236]);
+], [20218,20237]);
 RPF_REGISTER("g|1822", [
 {
 partId: 'water-pump', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
@@ -772,7 +772,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a water pump number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering, and plan the coolant and the seals the job disturbs with it. Grey rows are placeholders only.'
 }
-], [22747,22788]);
+], [22748,22789]);
 RPF_REGISTER("g|1842", [
 {
 partId: 'ac-refrigerant', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
@@ -794,4 +794,4 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
-], [22867,23187]);
+], [22868,23188]);

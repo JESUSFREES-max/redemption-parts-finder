@@ -449,4 +449,4 @@ rows: [
 ],
 companion: 'Architecture verified, part numbers HELD: 2019 window-sticker copy (not the original sticker) and 2020 dealer spec feeds. <b>Conflict disclosed:</b> a 2016 Scion iA spec source says 7.9-in rear drum — possible data error or changeover, so 9.0 in is not applied to 2016-2018 and no pad/rotor/shoe PN is published from this pass. What is firm: no rear pads or rotors on this car, unlike the Toyota-built Yaris SE. No verified specific listing yet — grey rows.'
 }
-], [5043,5044,5045,5046,5047,5048,5049,5050,5051,5052,5053,5054,5055,5056,5057,5058,5059,5060,5061,5062,5063,5064,5065,9908,9909,9910,9911,9912,9913,9914,9915,9916,9917,9918,9919,9920,9921,9922,9923,9924,9925,9926,9927,9928]);
+], [5044,5045,5046,5047,5048,5049,5050,5051,5052,5053,5054,5055,5056,5057,5058,5059,5060,5061,5062,5063,5064,5065,5066,9909,9910,9911,9912,9913,9914,9915,9916,9917,9918,9919,9920,9921,9922,9923,9924,9925,9926,9927,9928,9929]);

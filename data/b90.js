@@ -66,7 +66,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Canyon manual\'s Recommended Fluids table (p.319, read first-hand this run) specifies <b>DEXRON-HP Automatic Transmission Fluid</b> for this truck\'s 8-speed automatic, and its Severe Service schedule changes <b>fluid and filter at 45,000 mi</b>. <b>Trap:</b> DEXRON-HP is not DEXRON ULV (the 10-speed fluid) and not DEXRON-VI (the older Canyon 6-speed fluid, and this truck\'s TRANSFER CASE fluid) — the three are not interchangeable. There is no dipstick; level is set by the temperature/check-plug dealer procedure. Grey rows.'
 }
-], [5146,17489,19032,20291]);
+], [5147,17490,19033,20292]);
 RPF_REGISTER("g|813", [
 {
 partId: 'lug-nuts', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
@@ -88,7 +88,7 @@ rows: [
 ],
 companion: 'Spec entry — this car uses wheel BOLTS, not lug nuts, and the 2021 IS manual\'s Tires and Wheels tables give <b>wheel bolt torque 103 ft·lbf (140 N·m)</b> for EVERY wheel type (18 in and both 19 in fitments). <b>Trap:</b> that is far above the ~76–80 ft·lbf lug-nut figure used on most Toyotas — do not torque these bolts to a generic Toyota number. No verified specific listing yet — grey rows.'
 }
-], [6013,6038]);
+], [6014,6039]);
 RPF_REGISTER("g|878", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2023, y1: 2025,
@@ -130,7 +130,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in BOTH 2026 owner manuals\' Specifications (Honda TechInfo, read first-hand this run): the washer tank holds <b>1.6 US qt (1.5 L) on U.S. cars and 4.8 US qt (4.5 L) on Canadian cars</b> — gas and hybrid books print the same split, so this entry is shared and unscoped. <b>Trap:</b> the Canadian tank is three times the U.S. tank; quoting one size for every car is wrong. Any ready-to-use washer fluid is the practical fill; use a winter-rated fluid in freezing weather. Grey rows.'
 }
-], [8257,8267,17787,17955]);
+], [8258,8268,17788,17956]);
 RPF_REGISTER("g|1122", [
 {
 partId: 'fuses-relays', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
@@ -162,7 +162,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual (pp.234-237) puts the <b>engine compartment fuse block on the driver side</b>, with the fuse puller in the block; replace a blown fuse only with one of the <b>identical size and rating</b> meeting GM specifications — oversized fuses can cause fire, and a borrowed same-amperage fuse from an unused feature is the book\'s roadside procedure. The 2026 chart read this run lists positions including <b>F01 STRTR MTR (starter motor)</b> and <b>F06 FTZM (fuel tank zone module)</b>, but equipment varies and amperage values are <b>HELD to the fuse block cover</b>, never guessed. Grey rows.'
 }
-], [12247,13277,20467]);
+], [12248,13278,20468]);
 RPF_REGISTER("g|1613", [
 {
 partId: 'fuel-tank', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
@@ -184,7 +184,7 @@ rows: [
 ],
 companion: 'Capacities <b>verified for 2026 in the 2026 manual\'s diesel specifications</b> (p.354): fuel rows <b>28 gal (Standard Cab Longbed), 31 gal (Crew/Mega Cab Shortbed), 32 gal (Crew Cab Longbed), 50 gal (Crew Cab Longbed — If Equipped)</b> and <b>Diesel Exhaust Fluid Tank 7.5 gal (28.4 L)</b>. Configuration governs — read the truck\'s own build, never the trim badge. Tank and DEF pump/sender numbers HELD by VIN. Grey rows.'
 }
-], [19521,19563]);
+], [19522,19564]);
 RPF_REGISTER("g|1918", [
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
@@ -206,4 +206,4 @@ rows: [
 ],
 companion: 'Held honestly — a genuine first-coverage gap proved by this run’s audit (no Golf R brake-hose entry exists at any year, and the partId is valid in PARTS): <b>no VW primary source read this run pins a brake hose or line number to the 2025 car</b>, so none is printed rather than borrowed. Inspect hoses for cracking, chafing, swelling and leaks at every brake service, and replace by position: front and rear hoses are different parts, left and right may differ, and a hose is ordered for its exact corner with its banjo and bracket fittings matched to the hose removed. Confirm by VIN. Grey rows are placeholders only.',
 }
-], [25207,25234]);
+], [25208,25235]);

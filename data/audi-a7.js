@@ -174,4 +174,4 @@ rows: [
 ],
 companion: 'Verified for 2025 from a primary source read first-hand this run. EPA FuelEconomy.gov certifies the <b>2025 Audi A7 quattro, 3.0 L, 6 cyl, Auto (AM-S7), Premium Gasoline</b> at <b>25 MPG combined (22 city / 30 hwy), 482 miles total range, tank 19.3 gallons, $2,700 annual fuel cost, $4.50 per 25 miles, $87 cost to fill</b> (MSRP $72,000-$82,450 on the same page). There is exactly ONE 2025 A7 configuration — no 2.0L line and no plug-in-hybrid line exists on the EPA\'s 2025 Audi page. Annual-cost figures move with EPA fuel-price dates (other EPA mirrors print $2,350-$3,200 for this same car), so the MPG / range / tank figures are the stable record. <b>Fences:</b> the 2025 RS 7 (17 MPG) and S7 (22 MPG) EPA lines are different cars, and the A6 quattro\'s identical-looking 25 MPG line is a different picker model. This entry exists so the spec is on the record — there is nothing to order. Grey rows by design.'
 }
-], [1377,1378,1379,1380,1381,1382,24372,24373,24374,24375,24376,24377,24378,24379,24380,24381]);
+], [1378,1379,1380,1381,1382,1383,24373,24374,24375,24376,24377,24378,24379,24380,24381,24382]);

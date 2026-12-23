@@ -203,4 +203,4 @@ rows: [
 ],
 companion: 'Sizes and numbers from the <b>Toyota/Lexus wiper application chart</b> and <b>Trico\'s maker catalogue</b> OE crosses, agreeing: driver <b>26 in (650 mm)</b> — production blade 85222-60260, Toyota service blade 85222-YZZTL; passenger <b>20 in (500 mm)</b> — 85212-60210 / service 85212-YZZTE; rear <b>12 in (300 mm)</b>. <b>Held honestly:</b> the rear blade\'s OEM number was not verified (the 12 in size is corroborated) — order the rear by size. No verified specific listing yet — grey rows.'
 }
-], [897,898,899,900,4135,4136,4137,4138,4139,4140,4141,4142,4143,4144,4145,4146,4147,4148]);
+], [898,899,900,901,4136,4137,4138,4139,4140,4141,4142,4143,4144,4145,4146,4147,4148,4149]);

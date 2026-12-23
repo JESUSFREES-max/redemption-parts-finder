@@ -34,7 +34,7 @@ url: 'https://www.amazon.com/dp/B074BHR574?tag=redemptionm06-20' }
 ],
 companion: 'Behind the glove box. Honda <b>80292-TF0-G01</b> — Honda has superseded it with <b>80291-TF3-E01</b>; either fits (maker data names the Fit 2009–2020 for this CF11182-family element). ECOGARD Amazon row first. <b>Trap:</b> 80292-SDA-407 / FRAM CF10134 is the older, larger Honda cabin size — it does NOT fit the Fit.'
 }
-], [46,714]);
+], [46,715]);
 RPF_REGISTER("g|92", [
 {
 partId: 'cabin-air-filter', make: 'Ford', model: 'Edge', y0: 2019, y1: 2024,
@@ -87,7 +87,7 @@ rows: [
 ],
 companion: '<b>Motorcraft FP-71A</b> from the Nautilus manuals, with the <b>FP-80</b> odor-control version as the second design — both are listed per the both-designs rule. <b>Trap:</b> FP-71 (no A) is not the number. WIX WP10084 / FRAM CF11174 claims are secondary only — held, not published.'
 }
-], [232,317,323,327,1705]);
+], [233,318,324,328,1706]);
 RPF_REGISTER("g|260", [
 {
 partId: 'cabin-air-filter', make: 'BMW', model: '5 Series', y0: 2018, y1: 2023,
@@ -216,7 +216,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2025 verification, and carried at G07-chassis level exactly as the live layer discloses. Carried from this catalog\'s live 2023–2024 X7 M60i layer: Activated-charcoal cabin SET of 2 — BMW <b>64115A1BDB6 = MANN CUK 23 014-2</b> (FP 23 014-2 is the premium biofunctional version). Verified at G07-chassis level in the live layer — the cabin set is shared across the X7 range including the M60i; no M60i-specific cabin variant exists. Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 in the same fitment family (option-dependent, per the live X7 records). <b>Trap:</b> single-filter listings for older BMWs do NOT fit — this car takes the 2-piece set. Grey rows.'
 }
-], [1248,1264,1368,1593,1600,1618,1634,1645,24225,24245,24255,24786]);
+], [1249,1265,1369,1594,1601,1619,1635,1646,24226,24246,24256,24787]);
 RPF_REGISTER("g|320", [
 {
 partId: 'cabin-air-filter', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2025,
@@ -302,7 +302,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> cabin (air conditioning) filter <b>87139-0R030</b>, carried from this catalog\'s live 2020–2025 Corolla Hybrid entry — labelled carried for 2026, confirm by VIN. <b>Split:</b> the gas car\'s live entries carry 87139-58010 (own entry); do not assume the two numbers interchange. Note the airflow direction on the old filter before fitting the new one. Grey rows.'
 }
-], [1880,1928,4322,5525,18007]);
+], [1881,1929,4323,5526,18008]);
 RPF_REGISTER("g|438", [
 {
 partId: 'oil-filter', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L Ingenium', y0: 2018, y1: 2023,
@@ -373,7 +373,7 @@ rows: [
 ],
 companion: 'Disclosure: CARTRIDGE element <b>LR073669</b> is carried from this catalog live Land Rover entries, where it is verified for the same 2.0L Ingenium engine in the Discovery Sport (2018–2023), Range Rover Evoque (2019–2023), Discovery (2017–2021) and Defender P300 — from Land Rover own Trade Parts Catalogue. The Velar P250 uses that same Ingenium four, but no Velar-specific primary page pinning LR073669 to the L560 was read this run, so the carry is stated plainly — match the element removed if in doubt. <b>Trap:</b> the P400 six takes LR133455 (own entry) — the Velar engines do NOT share an oil filter. No verified specific listing yet — grey rows.'
 }
-], [2553,2573,2664,2732,15658,16486]);
+], [2554,2574,2665,2733,15659,16487]);
 RPF_REGISTER("g|634", [
 {
 partId: 'differential-fluid', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
@@ -408,7 +408,7 @@ rows: [
 ],
 companion: 'Spec entry — on CVT Foresters the front differential is its OWN fill, separate from the CVT fluid: the manuals\' gear-oil table (2019 p.491; 2022 p.515) gives the front differential <b>SUBARU Extra MT</b> (the factory fill) or <b>API GL-5 (75W-90)</b>, capacity <b>1.4 US qt (1.3 L)</b> — a guideline; fill to the plug level and check. Subaru\'s bulletin fluids table lists Extra MT as SOA748V0100 (5-gallon pail; quart SOA635300) — dealer-sold, which is why the rows are grey. Do not confuse this fill with the CVT fluid entry: different fluid, different plugs, and mixing them up is an expensive mistake. No verified specific listing yet — grey rows.'
 }
-], [3916,4399]);
+], [3917,4400]);
 RPF_REGISTER("g|739", [
 {
 partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Traverse', y0: 2018, y1: 2023,
@@ -600,7 +600,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no refrigerant type or charge is printed here, on purpose:</b> the Specifications chapter of the genuine 2025 book read first-hand for this truck (pp.630-637) prints <b>neither an R-134a nor an R-1234yf type nor a charge weight</b>, and no 2026 book page was read this run, so no changeover or capacity is claimed either way for 2026. <b>Read the refrigerant label under YOUR truck\'s hood before any A/C service</b> — it, not a chart, governs, and the two refrigerants and their oils must never be mixed. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
 }
-], [4686,4732,4810,4838,4876,4899,4915,4932,5040,5057,5072,5140,5158,5200,5228,5247,15061,18680,19210]);
+], [4687,4733,4811,4839,4877,4900,4916,4933,5041,5058,5073,5141,5159,5201,5229,5248,15062,18681,19211]);
 RPF_REGISTER("g|750", [
 {
 partId: 'lug-nuts', make: 'Chevrolet', model: 'Cruze', y0: 2011, y1: 2019,
@@ -652,7 +652,7 @@ rows: [
 ],
 companion: 'Spec entry — every Terrain manual in this run (2018–2024, Capacities and Specifications) prints the same wheel nut torque: <b>140 N·m (100 lb-ft)</b>, tightened in a crisscross / star pattern. <b>Trap:</b> the previous-generation Terrain (2011–2017) torqued to 140 lb-ft — carrying that figure forward over-torques this car\'s studs by 40%. Re-check torque after the first miles on a refitted wheel. No lug-nut part number is printed — match thread and seat off the nut coming off. No verified specific listing yet — grey rows.'
 }
-], [4808,4836,4950,7078,7094]);
+], [4809,4837,4951,7079,7095]);
 RPF_REGISTER("g|1086", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
@@ -704,7 +704,7 @@ rows: [
 ],
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Engine Specifications table (Technical Data p.438) prints <b>6.2L V8 (L87), VIN code L</b>, spark plug gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, gaps preset — re-gapping not recommended; the eighth VIN character is the engine code. <b>Output HELD:</b> the manual prints no horsepower or torque, so none is headlined. Other engines are different designs; interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12046,12192,12609,18195,24974]);
+], [12047,12193,12610,18196,24975]);
 RPF_REGISTER("g|1394", [
 {
 partId: 'ac-compressor', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
@@ -746,7 +746,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 compressor number, so none is printed — the same hold as the 2025 layer. What is verified for any compressor job on this car: refrigerant is R-1234yf only, charges split 21.2 oz vs 22.2 oz by variant and PAG oil splits 2.8 oz vs the AMG case (live 2026 ac-refrigerant and ac-compressor-oil entries), and the system should only be serviced by trained technicians certified to SAE Standard J2845. Compressor, clutch and seal numbers stay HELD. Grey rows are placeholders only.'
 }
-], [14696,15875,22992,23062]);
+], [14697,15876,22993,23063]);
 RPF_REGISTER("g|1410", [
 {
 partId: 'radiator', make: 'Acura', model: 'RDX', engine: '2.0L Turbo (K20C4)', y0: 2025, y1: 2025,
@@ -778,7 +778,7 @@ rows: [
 ],
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a radiator number to the 2025 Hybrid</b>, so none is printed rather than borrowed. The live 2025 Gas layer holds its radiator number the same way, and the only other Highlander radiator entry is a held 2020-2022 gas record — neither scopes onto the Hybrid. <b>Trap:</b> the Hybrid’s cooling system has two circuits (engine circuit 10.5 US qt and power control unit circuit 2.0 US qt, both verified live at this scope) — confirm the radiator’s circuit and its fan/shroud fitment by VIN before ordering, and never substitute the gas car’s radiator on a part-number guess. Grey rows are placeholders only.'
 }
-], [14952,25237,25248]);
+], [14953,25238,25249]);
 RPF_REGISTER("g|1485", [
 {
 partId: 'key-fob-battery', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
@@ -799,7 +799,7 @@ rows: [
 ],
 companion: 'Verified in Land Rover own handbook text (JLR Topix, read first-hand this run — the same smart-key battery procedure carried in the live 2025 Defender entry from its handbook): when the <b>SMART KEY BATTERY LOW</b> message shows, fit a <b>new and unused CR2032 battery with the positive (+) side upward</b>; use the emergency key blade to separate the smart key body, avoid touching the new battery (finger moisture and oil reduce life and corrode contacts), and if the low-battery warning does not clear, the replacement battery was not new. No verified specific listing yet — grey rows.'
 }
-], [15675,16508]);
+], [15676,16509]);
 RPF_REGISTER("g|1607", [
 {
 partId: 'engine-specs', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
@@ -821,7 +821,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: Ram\'s own 2026 Ram 3500 Capability material (ramtrucks.com, read first-hand this run) rates the <b>available High-Output 6.7L Cummins Turbo Diesel at 430 maximum horsepower and 1,075 lb-ft</b>, with <b>maximum diesel towing 36,610 lb and maximum diesel payload 6,050 lb, properly equipped</b> — the towing figure no other Ram reaches. The genuine 2026 Owner\'s Manual (E5) carries full 6.7L diesel sections — fuel and biodiesel rules (pp.347-348), fluids (pp.350-351), capacities (p.354) and its own diesel Maintenance Plan (pp.291-293) — <b>the HD book integrates the diesel; no separate Cummins supplement was needed or used</b>. The HO is the only diesel in the 2026 3500 material read — the lower-output chassis-cab diesel tune is a different truck and is never scoped here. Grey rows.'
 }
-], [19514,19556]);
+], [19515,19557]);
 RPF_REGISTER("g|1916", [
 {
 partId: 'rear-brake-pads', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
@@ -843,7 +843,7 @@ rows: [
 ],
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its rear pad number the same way and records that the 2025 car’s parking brake is <b>electric</b> — the caliper service mode must come from Toyota service information before rear calipers are touched, never forced. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records rear pad kit 04466-02430 on the same FMPC joint row (shim kit 04946-02160, fit kit 04948-02180); its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only.'
 }
-], [25205,25243]);
+], [25206,25244]);
 RPF_REGISTER("g|1948", [
 {
 partId: 'tie-rod-inner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -875,7 +875,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> inner tie rods ARE fitted inside the steering rack boots; their numbers were not verified in this build - an inner rod is condemned on proven play measurement with the outer end disconnected, by side, and the boot is renewed if it is split. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25918,26132,29839]);
+], [25919,26133,29840]);
 RPF_REGISTER("g|2059", [
 {
 partId: 'spare-tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1097,7 +1097,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a spare tire IS fitted on most forms in this range (full-size spare under the bed on most forms); no spare size was verified first-hand in this build, so none is printed - fitment and size follow the form fitted, and the spare on the actual truck is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29513,29745,29954,30174,30395,30587,30787,30973,31139,31340,31561]);
+], [26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29514,29746,29955,30175,30396,30588,30788,30974,31140,31341,31562]);
 RPF_REGISTER("g|2068", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
@@ -1311,4 +1311,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> headlight bulbs ARE fitted on halogen forms in this range (higher trims carry LED headlamps with no serviceable bulb); no bulb size was verified first-hand in this build, so no size is printed as settled - the bulb chart for the actual vehicle is the referee. LED upgrade standard (De, 2026-12-22): a verified LED upgrade row matched to the verified bulb size is owed as De’s Pick on this entry behind the best-value gate - no LED listing verified yet, so the LED pick stays grey/owed rather than guessed. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28981,29714,29920,30135,30356,30557,30753,30939,31087,31210,31523]);
+], [26870,27087,27309,27519,27740,27955,28160,28366,28580,28779,28982,29715,29921,30136,30357,30558,30754,30940,31088,31211,31524]);

@@ -190,4 +190,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. Carried from the live 2024–2025 layer, where the i5 manual\'s Operating fluids section states: <b>All spray nozzles are supplied from one tank. Use a mixture of tap water and windshield washer concentrate. Recommended minimum fill quantity: 0.4 US gal/2 liters</b>, with the US warning that the mixture ratio is regulated by the EPA and many states. <b>Held:</b> any BMW bottle part number — none is published in the owner\'s literature in the live layer. Grey rows.'
 }
-], [3308,3309,3310,3311,3312,3313,3314,3315,3316,23972,23973,23974,23975,23976,23977,23978,23979,23980,23981]);
+], [3309,3310,3311,3312,3313,3314,3315,3316,3317,23973,23974,23975,23976,23977,23978,23979,23980,23981,23982]);

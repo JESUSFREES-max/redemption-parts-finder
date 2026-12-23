@@ -54,7 +54,7 @@ url: 'https://www.amazon.com/dp/B00J5ZL42O?tag=redemptionm06-20' },
 ],
 companion: 'Panel filter in the engine airbox — the KF airbox and its <b>PE07-13-3A0A</b> element are unchanged through the end of the KF run (the 2017–2022 entry above is the same element; this entry extends it to the facelift cars). FRAM CA11259 / WIX 49247 are the maker crosses. <b>Trap:</b> the 2.5T takes PY8W-13-3A0, and the 2026-on new-generation CX-5 takes a different element again. No verified specific listing yet — grey rows.'
 }
-], [171,245,263,2806]);
+], [171,246,264,2807]);
 RPF_REGISTER("g|235", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Express', engine: '4.3L V6', y0: 2019, y1: 2020,
@@ -136,7 +136,7 @@ url: 'https://www.ebay.com/itm/154728857333?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'One element for BOTH engines — the 2023 and 2024 Savana owner’s manuals, read directly, print a single air-filter row: GM <b>84612001</b> / ACDelco <b>A3228C</b>, and the 2023 manual’s single six-screw procedure for both engines confirms the housings unified. <b>Trap:</b> do not back-apply this row to 2021–2022, when the 6.6L took A3221C.'
 }
-], [1030,1036,1049,1051,1055,1057]);
+], [1031,1037,1050,1052,1056,1058]);
 RPF_REGISTER("g|505", [
 {
 partId: 'washer-fluid', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
@@ -158,7 +158,7 @@ rows: [
 ],
 companion: 'Spec entry — the Tahoe/Suburban manuals\' Recommended Fluids tables ask for <b>\'Automotive windshield washer fluid that meets regional freeze protection requirements\'</b> (2025 book, read directly; same wording family in the earlier T1XX books). Fill the underhood reservoir until full; in cold climates use a winter-rated fluid rather than plain water, which can freeze in the lines and crack the reservoir. No verified specific listing yet — grey rows.'
 }
-], [3069,5894]);
+], [3070,5895]);
 RPF_REGISTER("g|555", [
 {
 partId: 'coolant-antifreeze', make: 'Lucid', model: 'Gravity', motor: 'Electric', y0: 2025, y1: 2025,
@@ -230,7 +230,7 @@ rows: [
 ],
 companion: '<b>Held honestly for 2026: neither a coolant type nor a capacity is printed.</b> Carried context, labelled — carried from the live 2024–2025 Macan EV layer, not 2026 verification: Porsche verifies there that the Performance Battery Plus is a <b>100 kWh (gross) / 95 kWh (net) lithium-ion pack on an 800 V architecture</b> with liquid thermal management, so this SUV does have coolant circuits serving its battery and motors — and they are not an owner-service fill in the literature retrieved. The 100 kWh battery figure itself is confirmed for 2026 by the Porsche Newsroom US GTS release read this run. No Porsche source in either pass publishes the coolant chemistry, a product name, or a system capacity for the Macan Electric, and no PPE-platform, Taycan or gas-Macan coolant was carried across on platform logic. If the level is low or a coolant warning appears, that is a Porsche Center job until Porsche publishes the Macan Electric\'s own spec. Grey rows are placeholders only.'
 }
-], [3337,3346,3355,3391,3472,23945,23955]);
+], [3338,3347,3356,3392,3473,23946,23956]);
 RPF_REGISTER("g|599", [
 {
 partId: 'transmission-fluid', make: 'Ford', model: 'Ranger', y0: 2019, y1: 2023,
@@ -272,7 +272,7 @@ rows: [
 ],
 companion: 'Spec entry — 2025 Corsair Owner Manual (CTF, Edition 202407) p.247, Automatic Transmission Fluid Capacity and Specification: <b>Motorcraft MERCON ULV, XT-12-QULV (U.S. and Canada), spec WSS-M2C949-A</b>, with the warning to use only fluid conforming to the specification. Scheduled change <b>every 150,000 mi (240,000 km)</b>, severe service earlier, p.533. A total fill capacity is not printed in the pages read, so none is claimed. <b>Flag:</b> whether the Grand Touring eCVT takes this same fluid is not stated in the pages read — <b>NEEDS CONFIRMATION</b> by VIN before a hybrid transmission service. Grey rows.'
 }
-], [3637,5174,5643,14728]);
+], [3638,5175,5644,14729]);
 RPF_REGISTER("g|614", [
 {
 partId: 'coolant-antifreeze', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
@@ -294,7 +294,7 @@ rows: [
 ],
 companion: 'Spec entry — the Maxima manuals specify <b>pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue)</b> or equivalent; capacity <b>9.2 L (2-3/8 US gal) with reservoir</b>, factory-fill life 105,000 mi / 7 years. <b>Held:</b> the gallon product number (999MP-LB20P) could not be verified on a Nissan primary page this pass, so no number is printed. Do not mix with green coolant. No verified specific listing yet — grey rows.'
 }
-], [3731,3741]);
+], [3732,3742]);
 RPF_REGISTER("g|918", [
 {
 partId: 'head-gasket-set', make: 'Dodge', model: 'Journey', engine: '3.6L V6', y0: 2011, y1: 2019,
@@ -320,7 +320,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'DRiV/FEL-PRO lists <b>HS 26541 PT, Challenger 2011–2020 3.6L V6</b>, qty 1 set. <b>2021–2023 not claimed; head bolts not verified included</b> (third-party bundles differ). Diagnose the Pentastar failure first — oil-cooler/filter-housing leaks and rocker/cam wear mimic or accompany head-gasket jobs; check heads for flatness. No verified specific listing yet — grey rows.'
 }
-], [9401,9484]);
+], [9402,9485]);
 RPF_REGISTER("g|950", [
 {
 partId: 'washer-fluid', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2025, y1: 2025,
@@ -372,7 +372,7 @@ rows: [
 ],
 companion: '<b>Carried — verified for the 2025 Lyriq only, NOT verified for 2026:</b> the 2025 manual (pp.268-269, fluids table p.322) specifies <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>. <b>Traps printed by GM:</b> no washer fluid with <b>any type of water repellent coating</b> (blade chatter/skip), no antifreeze, do not dilute ready-to-use fluid, and fill only <b>three-quarters full when very cold</b>. Reservoir capacity was not printed for 2025 and stays HELD. Grey rows are placeholders only.'
 }
-], [10774,10891,11024,11199,21575]);
+], [10775,10892,11025,11200,21576]);
 RPF_REGISTER("g|969", [
 // Batch 676: Chevrolet Silverado EV depth — built 2026-12-10.
 {
@@ -416,7 +416,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in the diesel book itself</b>: the genuine 2026 Duramax supplement\'s fluids table (p.61) specifies <b>DEXRON ULV Automatic Transmission Fluid</b> — verified in the supplement, not carried over from the gas truck\'s table. The supplement\'s schedule (p.60) points to the owner\'s manual for other services, so no diesel-specific fluid interval is claimed here. Capacity, filter number and unit code HELD. Transfer case remains DEXRON-VI. Grey rows.'
 }
-], [11000,11044,19612,19780]);
+], [11001,11045,19613,19781]);
 RPF_REGISTER("g|1025", [
 {
 partId: 'cabin-air-filter', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
@@ -458,7 +458,7 @@ rows: [
 ],
 companion: 'Manual pp.499-500: switch off, glove box open, panel out, unlock cover claws, filter case out, <b>UP marks on filter and case pointing up</b>; earlier in dusty/heavy-traffic use; never run the system without a filter. No part number printed and the file entry ends 2024 — no number carried over. Grey rows.'
 }
-], [11620,11780,11858,11885]);
+], [11621,11781,11859,11886]);
 RPF_REGISTER("g|1052", [
 {
 partId: 'fuses-relays', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -480,7 +480,7 @@ rows: [
 ],
 companion: 'Manual pp.429-438 shared Super Duty fuse charts: under-hood and interior boxes; types Micro 2, Micro 3, Maxi, Mini, M Case, J Case, J Case Low Profile, Slotted M Case. Engine traps e.g. vehicle power 2 <b>20 A gas / 10 A diesel</b>, power 5 10 A gas / 20 A diesel; DEF tank/line heaters 15 A each, glow plug/dosing 15 A. Equipment-dependent slots may be absent on your F-250 — match your box. Never higher amperage; disconnect battery for high-current fuses. Relay numbers HELD. Grey rows.'
 }
-], [11720,11768]);
+], [11721,11769]);
 RPF_REGISTER("g|1108", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
@@ -522,7 +522,7 @@ rows: [
 ],
 companion: 'Ford 2026 brake table (Technical Specifications): <b>power anti-lock disc, 12.1 in outer / 6.5 in inner rotor, caliper configuration printed as two calipers 1.89 in diameter, 163 sq in axle swept area</b> — wording reproduced as Ford prints it, piston count not reinterpreted. The Order Guide adds two 2026 changes: <b>brake pad wear indicators are now included</b> (they warn on the cluster) and Ford claims pad life up to 50 percent improved depending on habits and configuration. T-150 through 350HD, standard vs heavy-duty front axle, SRW/DRW: no pad number headlined — this catalog has never verified a Transit pad number at any scope. Axle set, HELD by VIN. Grey rows, hunts owed.'
 }
-], [12082,12167,12335,22713]);
+], [12083,12168,12336,22714]);
 RPF_REGISTER("g|1115", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Terrain', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -554,7 +554,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual (Cooling System pp.223-224) allows <b>only a mix of DEX-COOL coolant meeting GM Standard GMW3420 and clean, drinkable water</b> — anything else can damage the system and void coverage — and Capacities (p.288) prints the entire cooling system at <b>6.4 qt (6.1 L)</b> for the LSD, with no FWD/AWD split for coolant (unlike oil). The schedule (p.282) drains and fills <b>every 150,000 mi or every six years</b>, whichever first. The surge tank sits on the driver side; fill to the mark following the book\'s specific fill procedure or the engine can overheat; if coolant is not visible in the tank, contact the dealer. Cap and bottle numbers HELD. Grey rows.'
 }
-], [12224,12734,20441]);
+], [12225,12735,20442]);
 RPF_REGISTER("g|1172", [
 {
 partId: 'coolant-reservoir', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
@@ -586,7 +586,7 @@ rows: [
 ],
 companion: '2025 Chevrolet Blazer Owner Manual 87844715 B p.261: the coolant surge tank is in the engine compartment on the driver side, coolant must be visible in it, and the level is filled to the indicated mark with 50/50 DEX-COOL; capacities are 11.0 qt (2.0L) and 13.7 qt (V6) p.330 and <b>include the surge tank as part of the system</b>. Tank, cap and hose numbers HELD by VIN. Grey rows.'
 }
-], [12555,14326,14554]);
+], [12556,14327,14555]);
 RPF_REGISTER("g|1434", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'A4', engine: '2.0L TFSI 40', y0: 2025, y1: 2025,
@@ -608,7 +608,7 @@ rows: [
 ],
 companion: 'FY CAR. Carried forward from this catalog\'s live Q5 verification with disclosure: Audi\'s own 2021 service / fluid-capacity data for the Q5 (FY) lists the 2.0L at <b>VW 508 00 (0W-20), 5.2 L (5.5 qt) with filter</b>, and the live 2021-2025 Q5 entry already scopes that spec to 2025 — the facelift B-cycle engine is built around this oil, and the <b>55 TFSI e plug-in hybrid uses the same 2.0L and the same spec</b>. The 2025 sources read this run confirm the FY powertrains carry over unchanged. <b>Traps:</b> do NOT substitute the pre-facelift VW 502 00 5W-40; a generic 0W-20 without the VW 508 00 approval is NOT this oil; one secondary guide prints 5.9 qt — Audi\'s table says 5.2 L and the table governs. The underhood approval sticker is the final word. Grey rows.'
 }
-], [15319,15580]);
+], [15320,15581]);
 RPF_REGISTER("g|1522", [
 {
 partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
@@ -630,7 +630,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> the 8-speed automatic’s fluid — <b>SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1, 6.87 US qt (6.5 L)</b> total fill — is carried from this catalog’s live 2023–2025 Sportage entry (NQ5 manual table; the same fluid family and 6.5 L appear in Kia’s NQ5 webhelp table read this run). The printed figure is a total fill, not a drain amount. The book warns a non-specified fluid, even one marked compatible, can cause shift deterioration and transmission failure. SP-IV fluid from the older Sportage is a different spec. Grey rows.'
 }
-], [16935,17019]);
+], [16936,17020]);
 RPF_REGISTER("g|1774", [
 {
 partId: 'brake-caliper', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
@@ -742,7 +742,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Calipers vary by position, single- vs dual-rear-wheel and brake package; confirm by position and VIN, with seal/hardware audit owed on any caliper listing. <b>Carried, labelled:</b> the existing 2025 front-brake-pads entry records the pad life system and axle-set service from the 2025 manual, and the live 2026 Sierra 3500HD layer holds calipers on this same held basis with DOT 4 fluid — carried as labelled context only, never as a 2025 caliper number. GMC Pressroom\'s 2025 specifications (read first-hand this run) confirm four-wheel disc brakes. Grey rows are placeholders only.'
 }
-], [22046,22097,22130,22209,22292,22409,22495,22535,25704,25746,25766]);
+], [22047,22098,22131,22210,22293,22410,22496,22536,25705,25747,25767]);
 RPF_REGISTER("g|1996", [
 {
 partId: 'control-arm', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -954,4 +954,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> front control arms ARE fitted on every form in this range (upper and lower, per side); no arm number was verified in this build, so none is printed - arm form follows the side, position and drive fitted, and an arm is condemned on proven bushing, ball-joint or damage evidence at that arm. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26129,26511,26773,27017,27234,27443,27650,27863,28091,28293,28493,28685,28888,29084,29298,30257,30478,30662,30862,31262,31424]);
+], [26130,26512,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28889,29085,29299,30258,30479,30663,30863,31263,31425]);

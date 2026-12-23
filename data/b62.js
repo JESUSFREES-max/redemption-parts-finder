@@ -29,7 +29,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>26 in driver / 24 in passenger, Honda 76620-TG7-A01 / 76630-TG7-A01</b>, carried from this catalog\'s live 2017-2025 Ridgeline entry, where maker cross data (JIKIU) verified the sizes — the 2025 book printed no sizes and no 2026 blade source was read this run, so both are labelled carried for 2026. <b>Conflict already resolved on the live entry:</b> the 22 in passenger size in generic guides is wrong for this truck. A pickup has no rear wiper. Grey rows.'
 }
-], [3848,3857,18543]);
+], [3849,3858,18544]);
 RPF_REGISTER("g|661", [
 {
 partId: 'engine-oil', make: 'Mercedes-Benz', model: 'GLB', y0: 2020, y1: 2024,
@@ -51,7 +51,7 @@ rows: [
 ],
 companion: 'Spec entry — the US GLA Operator\'s Manual (Edition B 2023, Technical Data) lists all models under <b>MB-Approval 229.51, 229.52, 229.61, 229.71, 229.72</b>, with 229.71/229.72 recommended for lowest fuel consumption, and gives the capacity as <b>5.8 US qt (5.5 litres) with filter</b>. The 229.71/229.72 sheets are 0W-20-only, so <b>0W-20 to 229.71</b> is the headline fill for a US car. <b>Conflict disclosed:</b> the European GLA manual for the same car narrows the approvals to 229.71/229.72 only (the others as a one-time top-up of at most 1.0 L) and prints a 5.0-litre capacity for the GLA 250 4MATIC — the US manual governs US cars, and both figures are shown rather than merged. No verified specific listing yet — grey rows.'
 }
-], [4081,4104]);
+], [4082,4105]);
 RPF_REGISTER("g|667", [
 {
 partId: 'power-steering-fluid', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -83,7 +83,7 @@ rows: [
 ],
 companion: 'Spec entry — this generation has <b>hydraulic</b> power steering. The 2022 manual\'s Steering table (§8-1, p.550) verifies <b>power steering fluid type: automatic transmission fluid DEXRON II or III</b>, with steering free play less than 1.2 in. (30 mm); no capacity is published (a check-and-top-up item). Use ATF meeting DEXRON II or III — not ATF WS (that is the automatic transmission\'s fluid, a different product) and not a generic “power steering fluid” unless its label states the DEXRON spec. <b>Scope note:</b> the 2024+ Tacoma has ELECTRIC power steering with no fluid at all (own entry) — do not go looking for this reservoir on the new truck, and do not pour ATF anywhere for steering on it. No verified specific listing — grey rows.'
 }
-], [4129,4141,7299]);
+], [4130,4142,7300]);
 RPF_REGISTER("g|760", [
 // Batch 392: Hyundai Santa Cruz depth — built 2026-12-08.
 {
@@ -126,7 +126,7 @@ rows: [
 ],
 companion: 'Spec entry verified for <b>2026</b>: the 2026 Santa Cruz Owner’s Manual (code NX4OB, transcribed by two Hyundai dealers from ownersmanual.hyundai.com) gives the non-turbo 2.5L (Smartstream G2.5 GDI) <b>SAE 0W-20 meeting API SN PLUS/SP or ILSAC GF-6, 6.13 US qt (5.8 L) drain and refill, full synthetic required</b> — a lower grade forces the severe-maintenance schedule. Normal interval 8,000 mi / 12 months. <b>Trap:</b> the turbo truck takes 0W-30 (see its entry) — the grades are not interchangeable. No verified specific listing yet — grey rows.'
 }
-], [5201,6270,7371,21759]);
+], [5202,6271,7372,21760]);
 RPF_REGISTER("g|936", [
 {
 partId: 'lug-nuts', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
@@ -158,7 +158,7 @@ rows: [
 ],
 companion: 'Verified first-hand this run in the 2025 manual Wheel Nuts section (p.427): <b>M14 x 1.5, 150 lb-ft (204 Nm)</b>, threads free of dirt and rust, retighten within 100 mi after any wheel disturbance — identical to the live 2020–2024 entry, now confirmed for 2025 itself. That is truck-class torque; do not use a generic 100 lb-ft Lincoln chart (that figure belongs to the 2003–2005 Aviator). Seat style and the Ford nut number were not verified in a primary catalog this run and stay held; match the wheel seat on the actual car. Grey rows are placeholders only.'
 }
-], [10011,10104,16243]);
+], [10012,10105,16244]);
 RPF_REGISTER("g|966", [
 {
 partId: 'ac-desiccant', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
@@ -190,7 +190,7 @@ rows: [
 ],
 companion: '2025 manual p.392: <b>replace Air Conditioning Desiccant every seven years</b>; system requires maintenance every seven years, desiccant helps longevity/efficient operation, service can be complex, see dealer. Matters beyond cabin: A/C compressor also cools HV battery coolant (p.330). Location/number/seals HELD — no Hummer EV, Silverado EV or ICE Escalade part borrowed. Grey rows.'
 }
-], [10935,11001,11045]);
+], [10936,11002,11046]);
 RPF_REGISTER("g|1386", [
 {
 partId: 'front-suspension-strut', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
@@ -212,7 +212,7 @@ rows: [
 ],
 companion: 'The 2024 Venza Owner Manual prints <b>no strut, spring or mount number</b> — all HELD by VIN and side. Steering datum that is verified (p.487): steering free play <b>less than 1.2 in (30 mm)</b> — excess play is a rack/tie-rod diagnosis before struts are condemned. Replace struts in pairs and align the car afterwards. Grey rows.'
 }
-], [14635,14842]);
+], [14636,14843]);
 RPF_REGISTER("g|1425", [
 {
 partId: 'transmission-fluid', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
@@ -234,7 +234,7 @@ rows: [
 ],
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>specified Honda ATF-TYPE 3.1 or higher, capacity change 3.7 US qt (3.5 L)</b>. The transmission-fluid page: have a dealer check the level and replace if necessary — do not attempt to check or change it yourself, and never mix Type 3.1 with other fluids. Transmission and transfer fluid are Maintenance Minder sub item 3; towing or low-speed mountain driving means a change every 30,000 miles or 2 years. <b>Trap:</b> 3.7 qt is this truck\'s figure — the Passport\'s 3.5 qt and the 2017-2019 Ridgeline\'s DW-1 6-speed fluid do NOT apply here. Grey rows.'
 }
-], [15141,15173]);
+], [15142,15174]);
 RPF_REGISTER("g|1554", [
 {
 partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2026, y1: 2026,
@@ -286,7 +286,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual\'s Recommended Fluids table names <b>DEXRON ULV Automatic Transmission Fluid</b> for this truck\'s 10-speed automatic — the only ATF the book names for it. <b>Traps:</b> DEXRON ULV is NOT interchangeable with DEXRON-VI or DEXRON-HP, and the manual prints <b>no transmission capacity</b>, so none is claimed — fill is by the transmission\'s own level procedure. Grey rows are placeholders only.'
 }
-], [17490,17491,19097,19273,21245]);
+], [17491,17492,19098,19274,21246]);
 RPF_REGISTER("g|1591", [
 {
 partId: 'fuel-filler-cap', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
@@ -318,7 +318,7 @@ rows: [
 ],
 companion: 'There is <b>no fuel cap to buy</b> on this truck, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual describes a <b>capless refueling system</b> with a funnel adapter for portable containers. A loose-cap warning or a missing cap is not a diagnosis this truck can have — an evaporative fault here is a filler-neck/valve diagnosis. Grey rows are placeholders only — there is nothing to buy here.'
 }
-], [19108,19281,21257]);
+], [19109,19282,21258]);
 RPF_REGISTER("g|1614", [
 {
 partId: 'coolant-antifreeze', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
@@ -340,7 +340,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual specifies <b>Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT</b> (p.348) conforming to <b>MS.90032</b>, and prints <b>Cooling System — 6.4L Engine: 18.5 qt (17.5 L)</b> (p.354). Flush and replace at <b>10 years or 150,000 miles</b> (gas Maintenance Plan, p.289). Never mix HOAT, \'global\' or propylene-glycol coolant into OAT. Bottle numbers (concentrate vs 50/50) are this catalog\'s older HD lines and are not headlined at 2026 scope. Grey rows.'
 }
-], [19522,19564]);
+], [19523,19565]);
 RPF_REGISTER("g|1876", [
 {
 partId: 'spark-plugs', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
@@ -452,4 +452,4 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 2.5T plug number, so none is headlined — the job quantity is the only headline (<b>set of 4</b>; this is a four-cylinder engine, and a single plug is never the job). There is no earlier-year 2.5T plug in this catalog to carry — the live layer held the 2.5T plugs in its Batch 213 research as well. <b>Warnings:</b> the live 2.0T plug (Hyundai 18857-09085 / NGK SILZKR8H9G, 2021-2023) belongs to the discontinued 2.0L engine and is NOT asserted for this car, and the 3.3T plug (own entry) is a different plug in a different quantity. Order by VIN and match the number on a plug removed from the car. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows are placeholders only.'
 }
-], [23415,23445,23455,23525,23575,23605,23615,24267,24297,24307,24325]);
+], [23416,23446,23456,23526,23576,23606,23616,24268,24298,24308,24326]);

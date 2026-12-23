@@ -84,7 +84,7 @@ url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' }
 ],
 companion: 'HKS\'s manufacturer fitment for the CT 200h lists <b>87139-50100</b> with the 87139-52040 / 87139-52020 variants for the same slot. <b>Note:</b> the CT\'s factory cabin number differs from the Gen3 Prius number even though the FRAM CF10285-size filter crosses both.'
 }
-], [119,697,899,1818,1835]);
+], [119,698,900,1819,1836]);
 RPF_REGISTER("g|58", [
 {
 partId: 'spark-plugs', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2013,
@@ -142,7 +142,7 @@ url: 'https://www.ebay.com/itm/800724451921?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Set of 8, gap 0.043–0.044 in. Lexus\'s own spark-plug chart keeps the GX 460 on <b>90919-01191 = DENSO SK20HR11</b> for the whole run. <b>Do NOT copy the 4Runner split</b> — 90919-01233 / SK16HR11 does NOT fit the GX, and 90919-01237 is the older GX 470 plug.'
 }
-], [120,275,896,900]);
+], [120,276,897,901]);
 RPF_REGISTER("g|220", [
 {
 partId: 'engine-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2020, y1: 2022,
@@ -224,7 +224,7 @@ rows: [
 ],
 companion: 'Number <b>verified for 2026</b>: <b>Motorcraft FA-1950</b> is printed in BOTH gasoline Motorcraft Parts tables of the genuine 2026 owner\'s manual (6.8L p.492 and 7.3L p.493) — one element for both gas V8s. The diesel takes FA-2031 plus its foam pre-filter instead (own entry). Unscoped following the live catalog\'s 2023-2025 gas convention. Grey rows.'
 }
-], [908,947,988,1002,1011,1020,19706,19748]);
+], [909,948,989,1003,1012,1021,19707,19749]);
 RPF_REGISTER("g|333", [
 {
 partId: 'brake-fluid', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
@@ -246,7 +246,7 @@ rows: [
 ],
 companion: 'Spec entry — the WRX owner\'s manual fluids table calls for <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid. On <b>manual-transmission cars the clutch fluid is the same DOT 3 or DOT 4 spec</b> (shared reservoir family — the manual lists clutch fluid with the identical specification). Never mix DOT 3 and DOT 4 or different brands, use only a sealed container, and let the reservoir cap be the final check. Replace per Subaru\'s schedule (30,000 miles in the maintenance booklet); never DOT 5 silicone. No verified specific listing yet — grey rows.'
 }
-], [1978,1983]);
+], [1979,1984]);
 RPF_REGISTER("g|345", [
 {
 partId: 'rear-brake-pads', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
@@ -284,7 +284,7 @@ rows: [
 ],
 companion: 'Volvo <b>31471265</b> family (pad shape FMSI D1821) — already verified for the XC90 by name in this catalog (live 2016-2024 entry, Brembo catalog data for the XC90 II rear brake). Disclosure: the 2025 books print no pad number, so the number stands on the catalog\'s earlier XC90-by-name verification. <b>Service note:</b> electric parking brake — put the rear calipers in service mode with a scan tool before pushing pistons back; never force them. The 340 mm rear brake variant stays outside this entry, as in the live entry. Grey rows.'
 }
-], [2024,2062,15367]);
+], [2025,2063,15368]);
 RPF_REGISTER("g|406", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Legacy', engine: '2.5L', y0: 2020, y1: 2024,
@@ -306,7 +306,7 @@ rows: [
 ],
 companion: '<b>2.5L only.</b> Subaru Bulletin 01-167-08R lists <b>Subaru CVTF-III — SOA427V2600</b> (5 gal; per-quart warranty number SOA635319) as the CVT fluid for the <b>2020 Legacy / Outback (TR580) 2.5L</b> — the bulletin names the Outback itself. The owner manual does not name the fluid (capacity 12.4 US qt (CORRECTED 2026-12-10 — 11.9 qt is the Legacy 2.5L line in the shared manual; Outback 2.5L is 12.4 qt); \"consult your SUBARU dealer\"), so the bulletin is the naming source. <b>Traps:</b> CVTF-II (SOA427V1660) is the earlier TR580 fluid for pre-2020 cars — NOT this Outback — and the 2.4L Turbo takes CVTF-LV (separate entry). <b>Scope note:</b> 2025 fluid naming was not re-verified in a primary source this pass, so this entry stops at 2024. No verified specific listing yet — grey rows.'
 }
-], [2314,4640]);
+], [2315,4641]);
 RPF_REGISTER("g|600", [
 // Batch 315: Mazda CX-30 depth (10) + Subaru Crosstrek depth (10) — built 2026-12-08.
 {
@@ -355,7 +355,7 @@ note: 'Turbo cars: <b>SAE 5W-30</b>, capacity <b>5.1 US qt (4.8 L) with filter</
 },
 companion: 'Spec entry — non-turbo capacity with filter: <b>4.8 US qt (4.5 L)</b>, verified in the 2019 and 2020 Mazda6 manual spec tables; the grade split (0W-20 non-turbo / 5W-30 turbo) is identical across the 2018, 2020 and 2021 Mazda sources checked. <b>Trap:</b> the same manuals print Mexico/other-market rows listing 5W-30 for the non-turbo — this entry is the US/Canada spec only. No verified specific listing yet — grey rows.'
 }
-], [3658,3690]);
+], [3659,3691]);
 RPF_REGISTER("g|606", [
 {
 partId: 'brake-fluid', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
@@ -417,7 +417,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual (OM0A034U, Brakes p.445, read first-hand this run) prints the fluid type as <b>FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b> — either grade is factory-approved on this car, from a sealed container. The same page gives pad wear limits of <b>1.5 mm front / 2.0 mm rear</b>. Brake fluid absorbs moisture from the air; a falling reservoir level with worn pads is normal, a sudden drop is a leak — inspect before topping up. Never DOT 5 silicone. Grey rows.'
 }
-], [3671,3957,3988,7157,11958,18575]);
+], [3672,3958,3989,7158,11959,18576]);
 RPF_REGISTER("g|681", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
@@ -449,7 +449,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no rear rotor number is printed yet, on purpose:</b> the same primary-source gap as the front rotor. The rear rotor also carries the electronic-parking-brake hardware — confirm the exact rotor (including whether your car\'s parking-brake drum/shoe arrangement applies) by VIN before ordering. <b>Confirm by VIN and measure your old rotor before ordering.</b> No verified specific listing yet — grey rows.'
 }
-], [4312,4344,4412]);
+], [4313,4345,4413]);
 RPF_REGISTER("g|883", [
 {
 partId: 'transmission-fluid-manual', make: 'Jeep', model: 'Wrangler', engine: '2.0L Turbo', y0: 2021, y1: 2024,
@@ -481,7 +481,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 manual\'s Chassis Fluids table (p.351): the <b>manual transmission takes Mopar ATF+4</b>. Level sits between the bottom of the fill hole and no more than 3/16 in below it. The 2026 Maintenance Plan changes manual fluid on the severe-service schedule (towing, off-road, heavy loading and similar). The manual gearbox is a 3.6L-only fitment for 2026. Grey rows.'
 }
-], [8294,8623,18078]);
+], [8295,8624,18079]);
 RPF_REGISTER("g|908", [
 {
 partId: 'strut-assembly', make: 'Dodge', model: 'Charger', engine: '3.6L V6', y0: 2015, y1: 2023,
@@ -507,7 +507,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'DRiV/Monroe lists <b>172665 Challenger front qty 2, 3.6L 2012–2016 then 2017–2023 RWD</b>, scoped 2015–2023: spring, mount, insulators, bump stop and hardware included, passive, <b>25.5 in extended / 20.36 in compressed / 5.14 in travel</b>. <b>No V8 or AWD lines</b>, and the indexed table showed no standard-vs-sport suspension footnote — confirm your suspension code and ride height before ordering. Replace in pairs, alignment after. No verified specific listing yet — grey rows.'
 }
-], [9318,9478]);
+], [9319,9479]);
 RPF_REGISTER("g|1054", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
@@ -590,7 +590,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> an oil filter IS fitted on every form in this range; no Motorcraft filter number was verified first-hand in this build, so none is printed - filter form follows the engine fitted, and the filter is replaced with the engine oil at the interval in the owner manual. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11840,11864,11892,11950,12002,12076,30329,31494]);
+], [11841,11865,11893,11951,12003,12077,30330,31495]);
 RPF_REGISTER("g|1208", [
 {
 partId: 'liftgate-support-strut', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -632,7 +632,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 schedule (p.391) prints <b>replace hood and/or body lift support gas struts every 100,000 mi or 10 years</b>, and the Vehicle Care section covers the hood/liftgate gas struts that lift and hold those panels open. Inspect for wear/cracks; a failing strut is a serious-injury warning. Positions and numbers HELD. Grey rows.'
 }
-], [12986,13317,14321,19428]);
+], [12987,13318,14322,19429]);
 RPF_REGISTER("g|1564", [
 {
 partId: 'ac-compressor-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
@@ -654,7 +654,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): the hybrid\'s A/C compressor lubricant is <b>ND-OIL 11 (POE)</b>, total quantity <b>7.32–8.24 cu-in (120–135 cm3)</b>. The quantity is the TOTAL system charge, not a top-up amount; how much goes back in depends on which component was replaced. The gas car\'s oil is ND-OIL 14 — a different oil for its compressor. Grey rows.'
 }
-], [17783,17951]);
+], [17784,17952]);
 RPF_REGISTER("g|1586", [
 {
 partId: 'engine-oil', make: 'Ram', model: '1500', engine: '5.7L Hemi V8', y0: 2026, y1: 2026,
@@ -676,7 +676,7 @@ rows: [
 ],
 companion: '2026 Dodge Durango Owner\'s Manual 26_WD_OM_EN_USC (First Edition, © FCA US LLC; official book read via disclosed mirror at manua.ls — Mopar\'s own manual access is a sign-in selector) p.279: <b>5.7L engine oil with filter 7 qt (6.6 L)</b>; oil selection grouped with the 3.6L at p.234 → p.276 (0W-20 MS-6395, API Starburst — see the 3.6L entry for the mirror-page disclosure). <b>Trap:</b> older 5.7L habit was 5W-20 — the current Durango books print 0W-20. Cap 10,000 mi / 12 months / 350 hours. Grey rows.'
 }
-], [19059,21963]);
+], [19060,21964]);
 RPF_REGISTER("g|1605", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'Mustang', y0: 2026, y1: 2026,
@@ -758,7 +758,7 @@ rows: [
 ],
 companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications\' F-450 column prints the rear brakes as <b>400 x 20 mm vented rotors, sliding dual-piston calipers, 64 mm pistons</b> — the largest rear brake in the Super Duty pickup line. <b>The F-250/F-350 column\'s 363 x 20 mm rear rotor is NOT claimed here.</b> <b>Held honestly:</b> no primary source read this run pinned a rear rotor part number to the 2026 F-450, so none is printed — measure and confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [19438,19439,19693,19694,19735,19736,19903,19904]);
+], [19439,19440,19694,19695,19736,19737,19904,19905]);
 RPF_REGISTER("g|1773", [
 {
 partId: 'tire-mobility-kit', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
@@ -780,7 +780,7 @@ rows: [
 ],
 companion: 'Live spare-tire entry verifies plainly: <b>no spare, no tire-changing equipment, no place to store a tire; self-sealing tires are the factory answer</b>, and TPMS context requires <b>GM approved sealant only</b>. Whether a given car carries a separate inflator/sealant kit, and any kit number, is HELD by VIN — do not sell a generic kit as the factory kit. Grey rows.'
 }
-], [22042,22350]);
+], [22043,22351]);
 RPF_REGISTER("g|1787", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
@@ -802,7 +802,7 @@ rows: [
 ],
 companion: 'Live wiper-blades entry verifies a <b>rear intermittent wiper</b> on this car; the manual prints no rear blade length and defers to the dealer, so the size is HELD — measure the blade coming off. Never borrow a Lyriq rear blade length on Cadillac-EV logic. Grey rows.'
 }
-], [22227,22345]);
+], [22228,22346]);
 RPF_REGISTER("g|1788", [
 {
 partId: 'washer-reservoir', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
@@ -844,7 +844,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no washer reservoir part number or capacity naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so neither is printed. <b>Context:</b> reservoir, cap and any level-sensor splits are by VIN — match the reservoir removed. <b>Carried, labelled:</b> the live 2026 bZ4X washer-reservoir entry holds this same part on this same basis, and the live 2024 washer-fluid entry carries the fluid rule for the system this reservoir serves (washer fluid only); carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [22230,22310,22349,25731]);
+], [22231,22311,22350,25732]);
 RPF_REGISTER("g|1819", [
 {
 partId: 'wiper-blades-front', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
@@ -866,7 +866,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> the wiper system itself is verified for 2026 — the subaru.com 2026 Compare Specs sheet (read first-hand this run) lists two-speed windshield wipers with variable-intermittent mode and mist feature as standard — but no source read this run prints 2026 blade sizes or numbers, so both are HELD. This catalog carries <b>22 in driver / 20 in passenger</b> at the <b>2025</b> scope from maker fit data recorded in the live 2022-2024 BRZ entry — that scope is pointed at, not stretched. There is no rear wiper on this coupe. Measure the old blades if in doubt, or confirm by VIN. Grey rows.'
 }
-], [22661,22774]);
+], [22662,22775]);
 RPF_REGISTER("g|2043", [
 {
 partId: 'egr-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1098,4 +1098,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> exhaust gas recirculation in this range is engine-specific: the 3.0L Power Stroke diesel carries a serviced EGR valve/cooler circuit, while the gasoline forms manage EGR internally through variable cam timing with no separate service EGR valve; no valve number was verified in this build, so none is printed - whether a valve exists at all follows the engine fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26634,26820,27075,27280,27489,27711,27923,28137,28338,28541,28736,28962,29338,29681,29878,30084,30305,30522,30709,30903,31077,31237,31470]);
+], [26635,26821,27076,27281,27490,27712,27924,28138,28339,28542,28737,28963,29339,29682,29879,30085,30306,30523,30710,30904,31078,31238,31471]);

@@ -56,7 +56,7 @@ rows: [
 ],
 companion: 'Verified from Volkswagen Group of America maintenance parts charts: the A6 pollen (cabin) filter is <b>1K0 819 644 B</b>, listed for the A6 line in both the VW 2016 and 2017 charts — one number across the engines, unlike the engine air filter. Mind the airflow arrow direction on fitting. No verified specific listing yet — grey rows.'
 }
-], [720,4978]);
+], [721,4979]);
 RPF_REGISTER("g|201", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2019, y1: 2019,
@@ -110,7 +110,7 @@ rows: [
 ],
 companion: '2019 GM manual 84161699 A p.373 parts table, read directly. <b>Trap:</b> a mislabeled online 2019 manual prints PF48/41-985 — that is an older-generation book, NOT this truck. Later PF63 supersession is in the 2021-2025 entry; confirm current GM number at order. Oil 8.0 qt with filter. No verified specific listing yet — grey rows.'
 }
-], [792,1674,1736,9689]);
+], [793,1675,1737,9690]);
 RPF_REGISTER("g|500", [
 {
 partId: 'transmission-fluid', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2024, y1: 2025,
@@ -202,7 +202,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual Recommended Fluids table (p.395) names <b>DEXRON ULV Automatic Transmission Fluid</b> — the fluid for the 10-speed. <b>Serious trap:</b> DEXRON-VI is NOT a substitute; ULV is a different, lower-viscosity fluid family and the wrong fluid can damage this transmission. No owner dipstick check — dealer procedure. Severe service: change fluid AND filter every 45,000 mi (p.392). Grey rows.'
 }
-], [3050,3059,3068,3248,5888,6115,6432,19237,19404]);
+], [3051,3060,3069,3249,5889,6116,6433,19238,19405]);
 RPF_REGISTER("g|540", [
 {
 partId: 'lug-nuts', make: 'Audi', model: 'Q4 e-tron', motor: 'Electric', y0: 2022, y1: 2025,
@@ -261,7 +261,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — no torque figure is printed, exactly as the live prior-year layer holds it, because the sources conflict. Carried context, labelled: the live 2022–2025 Audi Q4 e-tron entry records that this car uses wheel BOLTS, not lug nuts, tightened in a diagonal pattern after a wheel change per the Owner\'s Manual\'s wheel-changing procedure; that the manual\'s own torque figure was not retrieved there; and that the third-party fitment databases DISAGREE with each other — <b>120 Nm, 135 Nm and 140 Nm all appear for this car on different sites</b> — so no winner is picked here: an under- or over-torqued wheel on a heavy EV is a safety failure, not a rounding choice. <b>Before any wheel work, read the torque in the car\'s own manual (Wheels / Changing a wheel) or have it confirmed by an authorized Audi facility, and check the torque with a torque wrench as soon as possible after fitting.</b> The bolt\'s own Audi part number is not published in the owner\'s literature behind the live layer, so none is printed. Grey rows are placeholders only.'
 }
-], [3279,3288,4566,24020]);
+], [3280,3289,4567,24021]);
 RPF_REGISTER("g|608", [
 {
 partId: 'rear-differential-fluid', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
@@ -326,7 +326,7 @@ rows: [
 ],
 companion: '2025 Mazda CX-90 Owner\'s Manual, Lubricant Quality, printed p.10-64, and Capacities, printed p.10-65, both read first-hand (PHEV Capacities agree figure-for-figure): <b>front and rear differentials take Mazda Long Life Hypoid Gear Oil SG1</b>; capacities <b>rear 0.90 L (0.95 US qt in the gas book; the PHEV table rounds it 1.0 US qt), front 0.35 L (0.37 US qt)</b>. The book footnotes replacement as necessary when the component has been submerged in water. The TRANSFER CASE is not on this entry — per Service Alert SA-017/23 it takes ATF-A7, not SG1. Grey rows.'
 }
-], [3689,3709,4062,4261,15223]);
+], [3690,3710,4063,4262,15224]);
 RPF_REGISTER("g|893", [
 {
 partId: 'washer-fluid', make: 'Buick', model: 'Encore GX', y0: 2020, y1: 2024,
@@ -348,7 +348,7 @@ rows: [
 ],
 companion: 'Spec entry — 2024 Recommended Fluids table (p.285): <b>windshield washer: automotive windshield washer fluid that meets regional freeze protection requirements</b>; capacities print <b>no washer volume</b>, so none is invented. One reservoir serves windshield and rear window. Never plain water where it freezes, never coolant or household cleaners. No verified specific listing yet — grey rows.'
 }
-], [8851,9065]);
+], [8852,9066]);
 RPF_REGISTER("g|1267", [
 {
 partId: 'windshield', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
@@ -390,7 +390,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no windshield glass number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry:</b> driver-assistance camera, HUD, acoustic, deicer and sensor variants are equipment-dependent and are not tabulated in the owner book — every variant is <b>NEEDS CONFIRMATION</b> by VIN, and camera calibration is part of the job, never an afterthought. The book\'s wiper-care pages add that worn blades can damage the windshield and impair vision, and glass should be cleaned until water does not bead. A windshield ordered on year/model alone is a wrong-glass comeback waiting to happen. Grey rows are placeholders only.'
 }
-], [13509,13684,13773,17772]);
+], [13510,13685,13774,17773]);
 RPF_REGISTER("g|1325", [
 {
 partId: 'complete-transmission', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
@@ -432,7 +432,7 @@ rows: [
 ],
 companion: '<b>Gearbox verified on Subaru USA\'s official 2026 specifications: a Lineartronic CVT with 8-speed manual mode</b> behind the 2.5L on every gas trim, Symmetrical AWD standard; the Wilderness runs a revised unit with a shorter final drive (Subaru media) — assemblies are trim-specific. No transmission code or assembly number for the 2026 car was verified from a Subaru primary source this run, so the number is HELD by VIN. Total fluid capacity guideline 11.9 US qt (Wilderness 12.4) is in the transmission-fluid entry. Grey rows.'
 }
-], [13924,17144,17155,17394]);
+], [13925,17145,17156,17395]);
 RPF_REGISTER("g|1388", [
 {
 partId: 'wiper-blades-front', make: 'BMW', model: 'X3', y0: 2025, y1: 2025,
@@ -464,7 +464,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints 2026 front blade lengths or numbers, so neither is printed — the same hold as the 2025 layer, which printed the replacement-position procedure but no lengths. Match the blades coming off the car (length per side and connector type) or confirm by VIN. Blades are a <b>pair</b> — the two sides are not assumed to be the same length. Grey rows are placeholders only.'
 }
-], [14667,14706,23073]);
+], [14668,14707,23074]);
 RPF_REGISTER("g|1791", [
 {
 partId: 'front-suspension-strut', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
@@ -486,7 +486,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a front strut number for the 2026 car. Chevrolet Canada verifies only the trim-level context — <b>\'Ride and Handling suspension\'</b> — so strut valving may split by trim/wheel package and is bought by VIN. This is a heavy EV; gas-Equinox struts are a different car and never apply. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
 }
-], [22294,22417]);
+], [22295,22418]);
 RPF_REGISTER("g|1838", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
@@ -518,7 +518,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 coolant additive standard or system capacity, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2024 A6 C8 layer verifies <b>G12evo (TL 774 L)</b>, genuine premix jug G12E0501GRTU, from that car\'s manual — do not stretch that verification to the new-generation 2026 car; top up only with the additive named for the actual car, and never mix chemistries. Grey rows are placeholders only.'
 }
-], [22844,23182,23253]);
+], [22845,23183,23254]);
 RPF_REGISTER("g|1908", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2021, y1: 2021,
@@ -540,7 +540,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2021: no primary source read first-hand this run prints an air element number for either 2021 engine, so none is headlined — the same hold the live 2018, 2019 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2021; how many elements a 2021 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. <b>Facelift note:</b> 2021\'s redesigned front fascia and intakes are styling/airflow changes documented in the pressroom release; no 2021 source read this run states an airbox or element change, so none is claimed either way. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
-], [24555,24766]);
+], [24556,24767]);
 RPF_REGISTER("g|1954", [
 {
 partId: 'electrical-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -774,7 +774,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> electrical connectors and housings ARE fitted throughout this range; no connector number was verified in this build, so none is printed - connector form follows the exact harness position, and a connector is condemned on proven terminal, seal or heat evidence at that connector. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25973,26624,26793,27062,27298,27508,27729,27971,28111,28312,28566,28705,28907,29103,29462,29856,30057,30277,30496,30682,30879,31069,31444]);
+], [25974,26625,26794,27063,27299,27509,27730,27972,28112,28313,28567,28706,28908,29104,29463,29857,30058,30278,30497,30683,30880,31070,31445]);
 RPF_REGISTER("g|2108", [
 {
 partId: 'spark-plug-wires', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -796,4 +796,4 @@ rows: [
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: both engines in this range use coil-on-plug ignition with one coil per cylinder mounted directly on the plug - there are no separate spark plug wires fitted on this range to buy. Confirm by VIN before ordering.'
 }
-], [31071,31274]);
+], [31072,31275]);

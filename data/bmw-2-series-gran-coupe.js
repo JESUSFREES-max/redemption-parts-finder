@@ -46,4 +46,4 @@ rows: [
 ],
 companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> = NGK <b>SILZKGR8E8S</b> (stock <b>96206</b>). How this is verified for the F44, stated honestly: NGK fitment data names this car\'s B48 variants for the predecessor plug 95248 (SILZKGR8C8S), and maker/dealer data ties 12122455258 to the 96206 plug and states it REPLACES 95248 — the documented supersession chain, the same BMW number the G42 coupe takes. <b>Traps:</b> NGK 94201 / BMW 12120040551 is the early-B48 plug and NGK 97506 is the old F22 228i\'s N20 plug — neither fits this car.'
 }
-], [1404,1405,1406,1407]);
+], [1405,1406,1407,1408]);

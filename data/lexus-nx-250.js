@@ -178,4 +178,4 @@ rows: [
 ],
 companion: 'Coin cell — the NX owner\'s manual\'s electronic-key battery replacement section states: \'Use a <b>CR2032</b> lithium battery\' (batteries \'can be purchased at your Lexus dealer, local electrical appliance shops or camera stores\'). One cell per key. <b>Trap:</b> the thinner CR2025 found in older Toyota/Lexus keys can lose contact in this key — do not substitute it. No verified specific listing yet — grey rows.'
 }
-], [1408,1409,1410,1411,1412,1413,5780,5781,5782,5783,5784,5785,5786,5787,5788,5789]);
+], [1409,1410,1411,1412,1413,1414,5781,5782,5783,5784,5785,5786,5787,5788,5789,5790]);

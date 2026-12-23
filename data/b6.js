@@ -51,7 +51,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> engine air filter <b>17220-6MA-J01</b>, carried from this catalog\'s live 2023–2025 Accord Hybrid entry — labelled carried for 2026, confirm by VIN. Replaced on Maintenance Minder sub item 2. <b>Trap:</b> the gas car\'s element (17220-64A-A00) does not fit this airbox. Grey rows.'
 }
-], [489,617,8425,17070,17792]);
+], [490,618,8426,17071,17793]);
 RPF_REGISTER("g|234", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Express', engine: '6.0L V8', y0: 2019, y1: 2020,
@@ -77,7 +77,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=GM+19303975+Oil+Filter&mkcid=1&mkrid=
 ],
 companion: 'Spin-on filter. the 2019 GMC Savana owner\'s manual (GMNA 12146167), read directly — its Maintenance Replacement Parts table lists the 6.0L V8 oil filter as GM <b>19303975</b> / ACDelco <b>PF48E</b> — a DIFFERENT filter from the 4.3L V6\'s PF63E in the same van; the two are not interchangeable. No Amazon ASIN was verified for PF48E, so only eBay rows are shown.'
 }
-], [1029,1035]);
+], [1030,1036]);
 RPF_REGISTER("g|273", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q7', engine: '3.0L V6 Turbo', y0: 2020, y1: 2024,
@@ -187,7 +187,7 @@ rows: [
 ],
 companion: 'Set of 6 — Audi <b>06M905606F</b> = NGK <b>SILKGR9A7ES</b> (stock <b>93560</b>). Disclosure: carried forward from this catalog\'s live Q8 entry, verified FOR THE Q8 55 TFSI BY NAME there (NGK/TecDoc data for the 93560 names the Q8 (4MN) 55 TFSI Mild Hybrid quattro; factory gap 0.7 mm, preset — do not re-gap; slim M12 thread). Audi\'s published schedule pattern for this engine family is plugs at 40,000 miles / 6 years — confirm against your car\'s own 2025 maintenance booklet. <b>Trap:</b> the supercharged 3.0T plug PFR8S8EG does NOT fit this engine. Grey rows.'
 }
-], [1322,1328,1380,1389,1454,1469,1501,5848,15737]);
+], [1323,1329,1381,1390,1455,1470,1502,5849,15738]);
 RPF_REGISTER("g|669", [
 {
 partId: 'serpentine-belt', make: 'Acura', model: 'ILX', y0: 2016, y1: 2016,
@@ -219,7 +219,7 @@ rows: [
 ],
 companion: '<b>Verified from American Honda Service Bulletin 17-063:</b> Drive Belt (2015-16 CR-V) - <b>31110-5LA-A02</b>. Bulletin 17-063 (September 15, 2017, Water Pump Seizes or the Drive Belt Is Shredded) covers the 2013-16 CR-V, all trims, and its Parts Information table separates the years: 31110-R5A-A01 is the 2013-14 CR-V belt and 31110-5LA-A02 is the 2015-16 CR-V belt - do not carry the earlier number over to this car. This is the ONE single serpentine/accessory drive belt on this engine: Honda Newsroom 2015 CR-V Powertrain describes the high-efficiency accessory belt design (hydraulic auto tensioner, resin tensioner pulley, decreased belt length, idler pulley eliminated), and the same bulletin replaces this one belt when the water pump is replaced - the belt drives the accessories including the belt-driven water pump (press-fit water pump pulley, same Newsroom release). Same belt on every 2016 CR-V trim, FWD and AWD. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [4177,26291,26452]);
+], [4178,26292,26453]);
 RPF_REGISTER("g|882", [
 {
 partId: 'tire-repair-kit', make: 'Honda', model: 'Accord Hybrid', motor: 'Hybrid', engine: '2.0L Hybrid', y0: 2023, y1: 2025,
@@ -251,7 +251,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> the hybrid Civic fits <b>no spare tire</b> — it carries a <b>temporary tire repair kit (sealant bottle + compressor)</b> instead, carried from the hybrid\'s documented equipment in this catalog\'s Civic Hybrid context and the 2026 hybrid manual material — labelled carried for 2026. Check the sealant bottle\'s expiration date at service — an expired bottle is the replacement item here, not a tire. The kit is a get-to-a-shop measure for tread punctures only; sidewall damage means a tow. <b>Do not order the gas car\'s T125 spare for this car.</b> Grey rows.'
 }
-], [8265,17801,17968]);
+], [8266,17802,17969]);
 RPF_REGISTER("g|926", [
 {
 partId: 'wiper-blades-front', make: 'Cadillac', model: 'XT5', y0: 2017, y1: 2019,
@@ -273,7 +273,7 @@ rows: [
 ],
 companion: '2020 GMNA 12984300 p.340, 2022 p.406 and 2024 GMNA 17373255 p.356 identical: <b>23372088 driver 60 cm, 23360287 passenger 50 cm</b>, no ACDelco number. J-hook latch procedure 2024 pp.298-299. <b>Trap:</b> XT4 driver numbers 84142870/84580856 are different cars despite same lengths; retail 24+20 rounding is not printed 23.6/19.7. No verified specific listing yet — grey rows.'
 }
-], [9574,10115]);
+], [9575,10116]);
 RPF_REGISTER("g|940", [
 {
 partId: 'tpms-sensor', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
@@ -325,7 +325,7 @@ rows: [
 ],
 companion: 'Disclosure — CARRIED, not 2026-verified: the indirect system stands on this catalog\'s live 2019-2024 XC40 TPMS entry (pressure loss is inferred from wheel rotational speed and the wheels carry no sensors), carried at the 2025 scope; no 2026 TPMS article was read first-hand this run. <b>Trap:</b> a universal direct sensor listing for this car is not proof the car has sensors — there is nothing in the wheel to replace, but the system DOES need its reference value stored at correct cold pressures after a wheel change or it may not warn correctly. Grey rows are placeholders only.'
 }
-], [10273,15378,15553,15899,22739]);
+], [10274,15379,15554,15900,22740]);
 RPF_REGISTER("g|1011", [
 {
 partId: 'spare-tire', make: 'Lexus', model: 'RX 500h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -347,7 +347,7 @@ rows: [
 ],
 companion: 'Manual pp.536,541-543: vehicle <b>is equipped with a spare tire</b> (not a repair-kit car), TEMPORARY USE ONLY sidewall, <b>do not exceed 50 mph (80 km/h)</b>, no TPMS valve/transmitter so warning light stays on, vehicle sits lower, no chains on spare; snow/ice flat front goes on rear first. Tools p.537: jack, handle, towing eyelet, bolt wrench, guide pin, socket. Size/pressure HELD. Grey rows.'
 }
-], [11538,11596]);
+], [11539,11597]);
 RPF_REGISTER("g|1075", [
 {
 partId: 'fuel-filler-cap', make: 'Honda', model: 'Ridgeline', y0: 2025, y1: 2025,
@@ -379,7 +379,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: Ford\'s 2026 Escape Order Guide (read first-hand this run) lists an <b>Easy Fuel Capless Fuel Filler</b> as standard equipment — <b>there is no fuel cap to buy</b>. Use the car\'s own filler funnel for container filling; the capless unit\'s part number is HELD. Grey rows are placeholders only.'
 }
-], [12007,18536,18762]);
+], [12008,18537,18763]);
 RPF_REGISTER("g|1105", [
 {
 partId: 'lug-nuts', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
@@ -561,7 +561,7 @@ rows: [
 ],
 companion: '2026 Nissan Murano Owner\'s Manual OM26EA 0Z53U0 (©2025 Nissan North America; official book read via disclosed mirror — Nissan USA manuals selector is dynamic) p.463: <b>wheel nut tightening torque 83 ft-lb (113 N·m)</b> — verified in the 2026 book itself, not assumed from the V6 car (which happens to match). Retighten after 621 mi (1,000 km); no oil or grease on studs or nuts. Thread, seat and number HELD; 20/21-inch alloy fitment by VIN. Grey rows.'
 }
-], [12070,12216,12237,12274,12358,12389,12419,12454,12567,12662,12688,12720,12749,12785,12818,12883,20457,21860]);
+], [12071,12217,12238,12275,12359,12390,12420,12455,12568,12663,12689,12721,12750,12786,12819,12884,20458,21861]);
 RPF_REGISTER("g|1120", [
 {
 partId: 'wiper-blades', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
@@ -603,7 +603,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026, lengths held</b>: the genuine 2026 manual (pp.231-232) states replacement blades come in different types and are removed in different ways — <b>for proper type and length, see your dealer</b> — so no lengths are claimed here from 2018-2024 data. The front procedure shown is a latch in the middle of the blade on a <b>J-hooked arm</b>; never let the bare arm touch the windshield. Job quantity is a <b>pair</b> (driver plus passenger, lengths to be verified separately). Numbers HELD. Grey rows.'
 }
-], [12244,12919,13273,20464]);
+], [12245,12920,13274,20465]);
 RPF_REGISTER("g|1262", [
 {
 partId: 'cv-axle', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
@@ -655,7 +655,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>the driveline inspection facts are verified for 2024:</b> Kia\'s own 2024 Sportage owner\'s manual (ownersmanual.kia.com, 24MY en_US), read first-hand this run, lists in its Explanation of scheduled maintenance items: <b>Drive shafts and boots</b> — check the drive shafts, boots and clamps for cracks, deterioration or damage, replace damaged parts and repack grease if necessary; and <b>Propeller shaft</b> — check the propeller shaft, boots, clamps, rubber coupling and center bearing rubber the same way (AWD cars). <b>Carried, labelled:</b> the live 2025 Sportage entry\'s interval line — drive shaft inspected every 16,000 mi on the normal table, more frequently severe (2025 book ch.8) — is carried across and labelled; the 2024 schedule table itself was not read this run, so the interval is NOT promoted to verified-2024. <b>Held honestly:</b> corners, FWD/AWD splits, axle seals and every shaft number stay HELD by VIN. Grey rows are placeholders only.'
 }
-], [13499,13707,13743,13874,25567]);
+], [13500,13708,13744,13875,25568]);
 RPF_REGISTER("g|1397", [
 {
 partId: 'cabin-air-filter', make: 'Lincoln', model: 'Corsair', y0: 2025, y1: 2025,
@@ -677,7 +677,7 @@ rows: [
 ],
 companion: 'Verified first-hand this run, and it is a CHANGE: the 2025 manual Motorcraft Parts table prints <b>cabin air filter FP-90</b>. This catalog live entries run FP-89 for 2020–2022 and FP-103 for 2023–2024 — <b>do not carry FP-103 forward to 2025</b>; batch 631 research had already flagged FP-90 as the 2025 number, and the 2025 book confirms it. No aftermarket cross was verified by Aviator name for FP-90 this run, so none is published. Confirm by VIN if the car shows a different filter on removal. Grey rows.'
 }
-], [14725,16225]);
+], [14726,16226]);
 RPF_REGISTER("g|1654", [
 {
 partId: 'washer-fluid', make: 'GMC', model: 'Sierra 2500HD', y0: 2026, y1: 2026,
@@ -719,7 +719,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the 2026 sources read first-hand this run (Hyundai USA specifications; the 2026 book\'s lubricants and tire tables) print no washer-fluid specification or reservoir capacity for this car, so none is claimed. Use automotive windshield washer fluid meeting your region\'s freeze protection; never engine coolant, never plain water where it can freeze. Grey rows are placeholders only.'
 }
-], [19672,19838,20501,20722]);
+], [19673,19839,20502,20723]);
 RPF_REGISTER("g|1672", [
 {
 partId: 'engine-air-filter', make: 'Ford', model: 'F-250 Super Duty', engine: '6.7L Diesel', y0: 2026, y1: 2026,
@@ -751,7 +751,7 @@ rows: [
 ],
 companion: 'Numbers <b>verified for 2026</b> in the 6.7L Diesel Motorcraft Parts table of the genuine 2026 owner\'s manual: <b>air filter FA-2031 and foam pre-filter FA-1952</b> — the diesel takes BOTH pieces; the book\'s change procedure adds that on diesel applications the arrow on the new element points toward the front of the vehicle, and the foam block in the air-cleaner tray is not to be removed. The gasoline FA-1950 belongs to gas Super Duty trucks — no F-450 pickup takes it. Grey rows.'
 }
-], [19707,19749,19915]);
+], [19708,19750,19916]);
 RPF_REGISTER("g|1691", [
 {
 partId: 'water-pump', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
@@ -773,7 +773,7 @@ rows: [
 ],
 companion: 'System <b>verified for 2026, pump number held</b>: gas cooling capacity is <b>14.6 L / 15.4 qt</b> in the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Capacities, p.372), while the 6.6L Duramax supplement (86595977 C, read first-hand this run) (Capacities, p.64) gives the diesel a completely different <b>27.5 L / 29.0 qt engine cooling system plus a separate 1.9 L / 2.0 qt low-temperature cooling circuit</b>. <b>L8T and L5P cooling hardware is not interchangeable, and no pump number is printed in either book — held by VIN and engine.</b> Coolant in both is 50/50 DEX-COOL meeting GMW3420. Grey rows.'
 }
-], [20193,20229]);
+], [20194,20230]);
 RPF_REGISTER("g|1700", [
 {
 partId: 'ignition-coils', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
@@ -795,7 +795,7 @@ rows: [
 ],
 companion: 'Gas-only, stated plainly: ignition coils exist on the <b>gas 6.6L V8 (L8T)</b> — the Duramax L5P diesel has <b>no ignition coils and no spark plugs</b> (it uses glow plugs / wait-to-start, supplement p.4), so do not order this partId for a diesel. For the gas truck, the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) verifies the ignition service around the coils: <b>replace spark plugs and inspect plug wires and/or boots every 97,500 mi</b> (Maintenance Schedule, p.365) with plug gap <b>0.95-1.10 mm (0.037-0.043 in), preset, do not re-gap</b> (Engine Specifications, p.373). Coil number is not printed — held by VIN. Grey rows.'
 }
-], [20221,20238]);
+], [20222,20239]);
 RPF_REGISTER("g|1777", [
 {
 partId: 'cv-axle', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
@@ -847,7 +847,7 @@ rows: [
 ],
 companion: '<b>Verified for 2025:</b> EPA FuelEconomy.gov\'s spec data for the 2025 bZ4X AWD lists <b>80 kW AC Synchronous</b> motors (the dual-motor AWD car; the FWD car is single-motor), and the Toyota USA Newsroom 2026 release presents the <b>silicon carbide (SiC) eAxle upgrade as a 2026 change</b> — so the 2025 car\'s drive units are the pre-SiC generation. Shaft part numbers are not printed in either source: HELD. Buy by position (front / rear AWD only) and VIN; a 2026 SiC-era shaft or a Solterra shaft is <b>NEEDS CONFIRMATION</b> for a 2025 car, never assumed interchangeable in either direction. <b>Carried, labelled:</b> the live 2026 layer\'s SiC/338 hp facts are carried here as contrast only, never as 2025 specifications. Grey rows are placeholders only.'
 }
-], [22060,22219,22302,22336,25706]);
+], [22061,22220,22303,22337,25707]);
 RPF_REGISTER("g|1900", [
 {
 partId: 'cabin-air-filter', make: 'Porsche', model: 'Panamera', y0: 2025, y1: 2025,
@@ -869,7 +869,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 cabin filter number, so none is headlined — the same hold the live 2026 GLB layer carries for this partId. The earlier-year number is named here only as do-not-carry context: <b>A2478300800</b> (later Mercedes numbers A2478301702 and A2478307203 are supersessions of the same filter) is the activated-charcoal element verified in this catalog for the GLB (247) at 2020-2024, with MANN CUK 28 013 / FP 28 013 and Hengst E5965LC recorded there as maker crosses. It is not asserted for 2025 until a 2025 Mercedes source is read. The element sits below the glove compartment. <b>Fence:</b> this filter family is shared across the MFA2 platform in the live layer (A-Class / GLA / EQB entries record the same OE family) — that sharing is live-layer context, not a 2025 verification, and no sibling model\'s entry is a substitute for confirming this car by VIN. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
-], [24416,24546]);
+], [24417,24547]);
 RPF_REGISTER("g|2020", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1071,4 +1071,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this is a consumable specification entry, not a single buyable part: washer fluid is a generic consumable and no Ford part number applies; use a fluid rated for the temperatures the vehicle will see and never plain water in freezing weather. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28951,29159,29349,29533,30123,30344,30741,31316,31511]);
+], [26449,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531,28952,29160,29350,29534,30124,30345,30742,31317,31512]);

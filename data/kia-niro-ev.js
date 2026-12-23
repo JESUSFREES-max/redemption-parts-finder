@@ -432,4 +432,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Niro EV manual was read this run, so this figure is carried from the live 2019–2025 Kia Niro EV layer, where the Niro EV manuals\' Tires and wheels tables give <b>wheel lug nut torque 79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)</b> for Gen1 and Gen2 alike, and the Gen2 flat-tire section repeats it. The Gen2 manual also states the vehicle has metric threads on the wheel studs and nuts, but neither generation publishes a thread pitch or socket size, so neither is printed here. Tighten in a star pattern in stages up to the range, and re-check after a wheel change. Grey rows.'
 }
-], [3434,3435,3436,3437,3438,3439,3440,3441,3442,10817,10818,10819,10820,10821,10822,10823,10824,10825,10826,10827,10828,10829,10830,10831,10832,10833,10834,10835,10836,10837,10838,10839,10840,24152,24153,24154,24155,24156,24157,24158,24159,24160,24161]);
+], [3435,3436,3437,3438,3439,3440,3441,3442,3443,10818,10819,10820,10821,10822,10823,10824,10825,10826,10827,10828,10829,10830,10831,10832,10833,10834,10835,10836,10837,10838,10839,10840,10841,24153,24154,24155,24156,24157,24158,24159,24160,24161,24162]);

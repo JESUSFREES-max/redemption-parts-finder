@@ -29,7 +29,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-520+Spark+Plugs&mkcid=1
 ],
 companion: 'Set of 6. The 2020 and 2022 Transit manuals’ 3.5L Duratec (PFDi) Motorcraft tables, read directly, list <b>SP-520</b>; factory gap 0.049–0.053 in. <b>2023 note:</b> no distinct 2023 Transit manual exists and the 2023 plug is not published here until a primary source settles it — the 2024 van changed to SP-589 (see that entry), so do not assume either number for a 2023 without checking. No aftermarket cross was verified from a maker catalog.'
 }
-], [295,366,1043]);
+], [296,367,1044]);
 RPF_REGISTER("g|153", [
 {
 partId: 'oil-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.4T', y0: 2019, y1: 2021,
@@ -77,7 +77,7 @@ url: 'https://enthusiastautoholdingseah.onepath.io/enmbOz' }
 ],
 companion: 'Verified from Volkswagen Group of America maintenance parts charts: the 1.4T (CZTA) oil filter is <b>04E 115 561 H</b>, printed identically in the VW 2016 and 2017 charts. Pair it with the 1.4T oil spec (VW 502 00, 4.0 L with filter — see the engine-oil entry). No verified specific listing yet — grey rows.'
 }
-], [470,737,4974]);
+], [471,738,4975]);
 RPF_REGISTER("g|210", [
 {
 partId: 'cabin-air-filter', make: 'Nissan', model: 'Altima', y0: 2019, y1: 2025,
@@ -115,7 +115,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> the verified maker family <b>FRAM CF12552 / WIX WP10447</b>, carried from this catalog\'s live 2022–2025 Pathfinder entry — labelled carried for 2026, confirm by VIN. Nissan\'s OE number sits among related numbers/supersessions a dealer catalog must sort out, so no Nissan OE number is printed. The 2026 schedule calls the part the in-cabin microfilter. Combo-kit lists claiming CF12312 conflict with the maker data and are not used. Grey rows.'
 }
-], [852,885,18338]);
+], [853,886,18339]);
 RPF_REGISTER("g|278", [
 {
 partId: 'cabin-air-filter', make: 'BMW', model: 'X1', y0: 2016, y1: 2022,
@@ -176,7 +176,7 @@ rows: [
 ],
 companion: 'Cabin microfilter <b>64116835404</b> — sold as a PAIR (the -2 sets); a single-element listing is the wrong product. DENSO\'s maker bulletin names this chassis for the number; MANN CU/CUK 23 015-2 and MAHLE LA 1156/S cross it. (DENSO data also writes the number with a 64 31 prefix — same 6835404 core; the 64 11 form is published.) No verified specific listing yet — grey rows.'
 }
-], [1336,1344,2602,2603]);
+], [1337,1345,2603,2604]);
 RPF_REGISTER("g|504", [
 {
 partId: 'cabin-air-filter', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
@@ -219,7 +219,7 @@ rows: [
 ],
 companion: 'From the Owner\'s Manual\'s Maintenance Replacement Parts table: <b>Passenger Compartment Air Filter — GM 13508023, ACDelco CF185</b>. There is NO engine air filter on this truck (no combustion engine). <b>Traps, both directions:</b> (1) this is NOT the Blazer EV\'s filter — the other Ultium Chevrolet takes 13540923 / CF206C, a different filter verified from its own manual; do not swap the two EVs\' numbers. (2) The same 13508023 number also appears in gas-truck manuals — it is printed here ONLY because the Silverado EV\'s own manual prints it for this truck, not because the ICE truck uses it. Replace it on the manual\'s maintenance schedule, and sooner in dusty or high-allergen use or when airflow drops. No verified specific listing yet — grey rows.'
 }
-], [3064,3150,3159,3177]);
+], [3065,3151,3160,3178]);
 RPF_REGISTER("g|511", [
 {
 partId: 'front-brake-pads', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
@@ -321,7 +321,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — no pad number, disc dimension or pad thickness figure is printed for this SUV, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2023–2025 Mercedes-Benz EQE SUV entry records that Mercedes-Benz publishes no brake hardware specifications in the EQE SUV\'s owner\'s literature retrieved there — no rotor diameter, no caliper description, no pad wear limit — so nothing is borrowed from the EQE sedan\'s or any other model\'s brake data here; and that this SUV slows primarily through <b>recuperation (regenerative braking)</b>, adjustable via the steering-wheel paddles, so its friction brakes see light duty — inspect them for <b>corrosion and surface condition as well as wear</b>, because lightly used pads and discs deteriorate sitting still. Pad service belongs in the same workshop visit as the scheduled MB-Approval 331.0 brake fluid renewal (see the brake-fluid entry). Grey rows are placeholders only.'
 }
-], [3107,3352,3361,3370,3379,3397,23951,23961,24111,24151]);
+], [3108,3353,3362,3371,3380,3398,23952,23962,24112,24152]);
 RPF_REGISTER("g|560", [
 {
 partId: 'coolant-antifreeze', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2023, y1: 2025,
@@ -343,7 +343,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>this SUV has TWO coolant circuits with DIFFERENT capacities; a single \'coolant capacity\' for it would be wrong.</b> From the EQE SUV Operator\'s Manual\'s Operating fluids: the <b>high-voltage battery cooling circuit takes 13.7 US qt (13 liters) on ALL models</b> — the manual prints that as an explicit all-models line — and the <b>drive system cooling circuit takes 11.6 US qt (11 liters) on the EQE 350+ and 12.7 US qt (12 liters) on the 4MATIC models</b> (350 4MATIC, with the 500 4MATIC row listed at the 4MATIC value; the separate Mercedes-AMG EQE 53 4MATIC+ table reads the same 12 liters drive / 13 liters battery). The fluid rules: \' <b>Only use coolant that has been premixed with the required antifreeze protection</b>\' and only coolant approved for Mercedes-Benz, per the Specification for Operating Fluids <b>320.1</b>, antifreeze-concentrate proportion <b>minimum 50%</b> (protection to about -35°F / -37°C), <b>maximum 55%</b> (to about -49°F / -45°C), and have the coolant regularly replaced at a qualified specialist workshop. (Climate system, verified in the same manual: R-1234yf refrigerant only, 1,150 ± 10 g on all models, PAG oil 160 ± 10 g — workshop-only.) <b>Trap:</b> the EQE sedan\'s capacities were never consulted — every figure here is from the EQE SUV\'s own book. No verified specific listing yet — grey rows.'
 }
-], [3364,3373]);
+], [3365,3374]);
 RPF_REGISTER("g|598", [
 {
 partId: 'key-fob-battery', make: 'Jeep', model: 'Gladiator', y0: 2020, y1: 2024,
@@ -575,7 +575,7 @@ rows: [
 ],
 companion: 'Verified for 2025, read first-hand in the <b>2025 Toyota Highlander Hybrid owner’s manual §6-3, “Electronic key battery” (p.425)</b>: the tools list reads <b>“Lithium battery CR2450”</b> and the note states <b>“Use a CR2450 lithium battery”</b> — replace only with the same or equivalent type recommended by the manufacturer, “+” terminal facing up (procedure p.426). <b>Change caught:</b> the 2020–2024 Highlander (all engines, live entry in this catalog) takes a <b>CR2032</b> — the 2025 key is a different, larger cell and the CR2032 does NOT carry forward; a CR2450 is 24.5 mm across against the CR2032’s 20 mm, so the wrong cell will not seat. Standard battery life is 1–2 years. If the cell in your fob reads differently, trust the cell in your hand. No verified specific listing yet — grey rows.'
 }
-], [3623,4028,4164,4241,5534,5916,6015,6375,6491,6509,6776,6880,8075,8634,15256,16472,17126,18037,18095,18298,18899,19367,25465]);
+], [3624,4029,4165,4242,5535,5917,6016,6376,6492,6510,6777,6881,8076,8635,15257,16473,17127,18038,18096,18299,18900,19368,25466]);
 RPF_REGISTER("g|687", [
 {
 partId: 'power-steering-fluid', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
@@ -617,7 +617,7 @@ rows: [
 ],
 companion: '<b>System finding, carried from the live catalog\'s verified 2023-2025 CR-V entries and consistent with the 2026 books, which list no power steering fluid anywhere:</b> the sixth-generation CR-V uses electric power steering — there is no power steering pump, reservoir or fluid to buy or change. Any listing selling power steering fluid for this car is selling a fluid the car does not use. Grey rows mark the honest absence.'
 }
-], [4340,7442,7563,17086]);
+], [4341,7443,7564,17087]);
 RPF_REGISTER("g|986", [
 {
 partId: 'coolant-reservoir', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2025, y1: 2025,
@@ -639,7 +639,7 @@ rows: [
 ],
 companion: 'Manual pp.273-275: <b>coolant surge tank in engine compartment on driver side</b>, check level on level surface, fill 50/50 DEX-COOL to <b>top rib on middle of tank</b> when cool; if coolant not visible, contact dealer per book. P.341 whole cooling system 16.9 L (17.9 qt). Tank, sensor and hoses HELD. Grey rows.'
 }
-], [11232,12143]);
+], [11233,12144]);
 RPF_REGISTER("g|1106", [
 {
 partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
@@ -841,7 +841,7 @@ rows: [
 ],
 companion: 'Deferral <b>verified for 2026</b>: the 2026 manual Capacities section (p.295) states <b>for the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood</b> — so neither R-1234yf nor any charge weight is claimed here from Equinox, Terrain or earlier Envision data. Compressor oil and seal numbers HELD. Grey rows.'
 }
-], [12071,12217,12238,12275,12359,12390,12420,12456,12558,12606,12663,12689,12721,12750,12796,12884,17914,18213,20458,20495]);
+], [12072,12218,12239,12276,12360,12391,12421,12457,12559,12607,12664,12690,12722,12751,12797,12885,17915,18214,20459,20496]);
 RPF_REGISTER("g|1453", [
 {
 partId: 'power-steering-fluid', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
@@ -863,7 +863,7 @@ rows: [
 ],
 companion: 'Spec entry — US specification data for the 2025 car, read this run, lists <b>electric power-assist speed-sensing steering</b>: this car has <b>no hydraulic power-steering pump, no reservoir and no power-steering fluid to buy or top up</b>. Heavy steering or a steering warning on a 2025 Cayenne is an electrical/sensor diagnosis, not a fluid top-up — do not add hydraulic fluid anywhere on the strength of an older car\'s layout. Grey rows.'
 }
-], [15460,15538]);
+], [15461,15539]);
 RPF_REGISTER("g|1667", [
 {
 partId: 'exterior-light-bulbs', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -895,7 +895,7 @@ rows: [
 ],
 companion: 'Bulb chart <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Exterior Bulb Specification Chart, printed pp.480-481), pickup lines: <b>front side marker W5W low series (LED mid/high); reverse WT21W low series; license 168 low series (LED high); pickup rear brake/tail/side-marker 3157K and rear turn 3175K low/mid series (high series all-LED); cargo lamp 912 or LED; clearance and identification lamps LED</b>. Chassis-cab combined lines in the shared book are not applied to this pickup. <b>LED lamps are not serviceable items</b> per the book. Assembly numbers HELD. Grey rows.'
 }
-], [19697,19739,19907]);
+], [19698,19740,19908]);
 RPF_REGISTER("g|2017", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {
@@ -918,4 +918,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> exhaust pipes ARE fitted; their numbers by section were not verified in this build - matched by section and VIN after inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26421,27488]);
+], [26422,27489]);

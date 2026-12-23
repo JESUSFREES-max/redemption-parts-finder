@@ -428,7 +428,7 @@ url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
 ],
 companion: 'Spin-on filter — <b>verified for 2026</b>: the 2026 Owner\'s Manual, Motorcraft Parts - 1.5L EcoBoost (viewer p.524, read first-hand this run), lists <b>engine oil filter FL-910-S</b>, with the book footnote that if a Motorcraft filter is not available, use one aligning to <b>SAE/USCAR-36, Filter Type B</b>. <b>Trap:</b> the 2.0L EcoBoost in the next table takes FL-2127 — a different thread; the cans do not interchange. Grey rows.'
 }
-], [64,105,222,228,313,319,325,359,412,413,414,520,526,533,534,687,745,1683,1702,1791,1793,4991,5600,7615,13153,14403,14712,14888,14890,18249,18408,18728]);
+], [64,105,223,229,314,320,326,360,413,414,415,521,527,534,535,688,746,1684,1703,1792,1794,4992,5601,7616,13154,14404,14713,14889,14891,18250,18409,18729]);
 RPF_REGISTER("g|189", [
 {
 partId: 'spark-plugs', make: 'Ram', model: '2500', y0: 2019, y1: 2024,
@@ -460,7 +460,7 @@ url: 'https://www.ebay.com/itm/236489341886?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: '16 plugs — two per cylinder — gap 0.044 in, 100,000-mile interval. Mopar <b>SP138239AC</b> is verified by name for the 3500 6.4L in Mopar dealer-catalog data through 2022; NGK 4469 and Champion 9055 are the maker crosses verified for the HD 6.4. 2023–2024 plugs are not published yet — the number is still being confirmed in the Mopar catalog. <b>Trap:</b> SP143877AB / NGK 92145 is the 5.7L plug — bundle listings blur the two Hemi engines, but it is a different plug.'
 }
-], [744,961]);
+], [745,962]);
 RPF_REGISTER("g|241", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'A4', y0: 2017, y1: 2024,
@@ -520,7 +520,7 @@ rows: [
 ],
 companion: 'Audi <b>8W0819439</b> (the same element family is also charted as 4M0819439), already verified for the A4 B9 by name in this catalog (live 2017-2024 entry: MANN product data naming the A4 B9 2.0 TFSI against this OE family; basic cross MANN CU 31 003, charcoal CUK 31 003). Disclosure: the 2025 book prints no cabin filter number. Audi charts two versions of this element — standard dust and pollen, and an activated-charcoal version in the same size and slot. <b>Trap:</b> the B8 cabin family 8K0819439 does NOT fit the B9. Grey rows.'
 }
-], [1151,1453,15323]);
+], [1152,1454,15324]);
 RPF_REGISTER("g|298", [
 {
 partId: 'engine-air-filter', make: 'BMW', model: 'X7 M60i', y0: 2023, y1: 2024,
@@ -592,7 +592,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2025 verification. Carried from this catalog\'s live 2023–2024 X7 M60i layer: TWO different elements, one per bank — <b>13718091495 (cyl 1–4)</b> and <b>13718091496 (cyl 5–8)</b>; order both. Verified FOR THE X7 M60i BY NAME in ETK-derived catalog data (G07N M60iX rows). No maker cross was verified for the pair, so none is printed. <b>Traps:</b> the B58 car\'s single element does NOT fit, the N63 M50i pair 13718613250/251 does not carry over, and 13719845089/090 seen in some listings are intake silencers, not filter elements. Grey rows.'
 }
-], [1617,1633,1644,24224,24244,24254,24785]);
+], [1618,1634,1645,24225,24245,24255,24786]);
 RPF_REGISTER("g|305", [
 {
 partId: 'coolant-antifreeze', make: 'Jeep', model: 'Wagoneer', y0: 2022, y1: 2023,
@@ -650,7 +650,7 @@ url: 'https://www.amazon.com/dp/B017DP433O?tag=redemptionm06-20' }
 ],
 companion: 'Mopar <b>10-Year/150,000-Mile OAT</b> coolant meeting <b>MS.90032</b> — the 2024 WS manual gives the Hurricane <b>TWO circuits on the same fluid</b>: engine cooling <b>16.6 qt (15.7 L)</b> and the intercooler circuit <b>3.2 qt (3.0 L)</b>; service both, and do not assume the intercooler bottle is full because the engine bottle is. Premix <b>68163849AB</b> leads; concentrate <b>68163848AB</b> makes two gallons at 50/50. Rows reuse the verified Mopar coolant listings already carried in this catalog. <b>Traps:</b> never mix OAT with HOAT; the 5.7L car takes the same fluid but a single 17 qt system (Batch 177 entry).'
 }
-], [1671,2296,3005,3014,5666]);
+], [1672,2297,3006,3015,5667]);
 RPF_REGISTER("g|323", [
 {
 partId: 'wiper-blades', make: 'Toyota', model: 'Venza', motor: 'Hybrid', y0: 2021, y1: 2024,
@@ -687,7 +687,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'Sizes from Bosch catalogue data (Bosch\'s catalogue chart for the Tucson III): <b>650 mm (26 in) driver, 400 mm (16 in) passenger, 350 mm (14 in) rear</b> — an asymmetric pair, NOT the 26/18 split some generic charts print for Hyundai SUVs. The Bosch ICON set designation for this pairing is <b>held</b> (not confirmed on a Bosch page for this car this pass), so only the MicroEdge driver number is printed. No verified specific listing yet — grey rows.'
 }
-], [1902,3665,3897]);
+], [1903,3666,3898]);
 RPF_REGISTER("g|325", [
 {
 partId: 'front-brake-pads', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
@@ -739,7 +739,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> Toyota <b>04465-02530</b> (fit kit 04947-0E010, shim kit 04945-02311 in the live entry), carried from this catalog live 2024–2025 Grand Highlander gas entry, where Toyota FMPC Brake Pads data assigns it to the gas car — labelled carried for 2026, confirm by VIN. Complete <b>axle set</b>. Service limit carried with the brake-fluid entry: pad wear limit 0.04 in (1 mm). <b>Trap:</b> 04465-48260 is the Hybrid MAX front pad — a different part, never cross powertrains on pads. Wheel nuts go back at <b>103 ft-lbf</b> (verified in the 2026 manual). Grey rows.'
 }
-], [1925,4165,8109,15260,18300]);
+], [1926,4166,8110,15261,18301]);
 RPF_REGISTER("g|545", [
 {
 partId: 'key-fob-battery', make: 'BMW', model: 'i5', motor: 'Electric', y0: 2024, y1: 2025,
@@ -761,7 +761,7 @@ rows: [
 ],
 companion: 'The i7 Owner\'s Manual\'s Replacing the battery procedure is explicit: press and hold the button, push the cover forward and remove it from the side, remove the battery housing from the vehicle key, take the battery out of the housing, and \' <b>Insert a CR2032 3V battery with the positive side facing down</b>\' — then refit the housing and cover. Always replace the discharged battery with one of the same voltage, the same size and the same specification. <b>Orientation trap:</b> positive side DOWN is the opposite of most other cars\' fobs — a CR2032 fitted positive-up in this key is fitted wrong. <b>Other-key trap:</b> BMW Display Keys and some other BMW fobs use rechargeable cells or a CR2450 — those are different keys; the i7 vehicle key in this manual takes the CR2032 above. Have old batteries disposed of by an authorized service center or take them to a collection point. No verified specific listing yet — grey rows.'
 }
-], [3308,3317]);
+], [3309,3318]);
 RPF_REGISTER("g|690", [
 {
 partId: 'ignition-coils', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
@@ -793,7 +793,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a lead exists — secondary catalog summaries list <b>30520-59B-023</b> (superseding 30520-59B-013) across recent Honda 1.5T and 2.0L Hybrid applications, and Honda\'s own bulletin A25-062 does name 30520-59B-023 — <b>but for the 2017–2021 Civic Type R, which does not verify this car</b>. No Honda catalog page for the 2023–2025 CR-V Hybrid coil and no Denso maker number for it was retrieved this pass, so the lead is not printed as verified. Coil-on-plug, one per cylinder (4 total). The plugs ARE verified for this car (NGK DILZKAR7G11Y — see the Hybrid Spark Plugs entry); a verified plug does not verify its coil. <b>Confirm by VIN at a Honda dealer.</b> No verified specific listing yet — grey rows.'
 }
-], [4348,4408,5520]);
+], [4349,4409,5521]);
 RPF_REGISTER("g|834", [
 {
 partId: 'fuel', make: 'GMC', model: 'Acadia', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -815,7 +815,7 @@ rows: [
 ],
 companion: 'Spec entry — read directly from the 2025 Yukon manual\'s Recommended Fuel (5.3L Engine) page (p.283): <b>regular unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 87 or greater is recommended</b>, and GM recommends TOP TIER detergent gasoline (p.283); if TOP TIER is unavailable, add ACDelco Fuel System Treatment Plus – Gasoline at every oil change or 15,000 km (9,000 mi) (p.284). <b>Prohibited:</b> no E85/FlexFuel and no gasoline over 15% ethanol (p.284). Tank capacity (p.411): <b>24.0 gal (90.8 L)</b> — that is the SHORT-wheelbase Yukon figure; the long-wheelbase Yukon XL holds 28.0 gal, so do not quote one tank size for both trucks. <b>Engine trap:</b> the 6.2L in this same truck is a premium-fuel engine — see its own entry. Grey rows are placeholders only — there is nothing to buy here.'
 }
-], [6325,6424]);
+], [6326,6425]);
 RPF_REGISTER("g|1033", [
 {
 partId: 'cabin-air-filter', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
@@ -837,7 +837,7 @@ rows: [
 ],
 companion: 'Manual pp.9-27 to 9-29, the trap on this car: <b>two cabin air filter locations</b> — behind the <b>glove box</b> (support rod, both stoppers, left lock) and in the <b>engine compartment</b> (screwed air filter cover, left lock). Directions are opposite: <b>glove box arrow down, engine compartment arrow up</b>. Severe pollution/dusty rough roads means inspect more often and replace immediately (p.9-27). Normal-schedule R columns and whether both elements share one number HELD — do not sell one filter as the whole job. Grey rows.'
 }
-], [11686,11805]);
+], [11687,11806]);
 RPF_REGISTER("g|1098", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
@@ -1049,7 +1049,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 U11 element number, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines panel element <b>13718513944</b> for the F48 airbox — carried only; the U11 airbox is a different generation, so match the element removed and confirm by VIN. Grey rows are placeholders only.'
 }
-], [12061,12207,12227,12264,12347,12409,12710,12774,12839,12840,14019,17435,18713,18714,20445,20486,20534,20619,20962,21372,23161]);
+], [12062,12208,12228,12265,12348,12410,12711,12775,12840,12841,14020,17436,18714,18715,20446,20487,20535,20620,20963,21373,23162]);
 RPF_REGISTER("g|1144", [
 {
 partId: 'headlight-assembly', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
@@ -1091,7 +1091,7 @@ rows: [
 ],
 companion: 'Lighting <b>verified for 2026</b>: the 2026 manual LED Lighting section states <b>this vehicle is equipped with LED light sources for all exterior lights</b> — there is no serviceable headlamp bulb to sell for this car (see the headlight-bulb entry). A failed unit is an assembly, ordered by side and VIN; assembly numbers HELD. Trim/option split NEEDS CONFIRMATION by VIN. Grey rows.'
 }
-], [12364,12455,13340,20498]);
+], [12365,12456,13341,20499]);
 RPF_REGISTER("g|1252", [
 {
 partId: 'heater-hose', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
@@ -1113,7 +1113,7 @@ rows: [
 ],
 companion: 'Manual p.8-7: at least every 6 months check the <b>radiator, heater and air conditioning hoses for leaks or damage</b>; cooling system p.8-14. Radiator hoses are live; heater hoses, rear-climate routing if equipped, clamps and connectors HELD by VIN. Grey rows.'
 }
-], [13406,13438]);
+], [13407,13439]);
 RPF_REGISTER("g|1259", [
 {
 partId: 'fuel-filler-cap', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
@@ -1135,7 +1135,7 @@ rows: [
 ],
 companion: 'Manual How to Refuel topic: <b>your fuel tank is not equipped with a fuel filler cap; the tank seals itself again when you pull out the nozzle</b>. Minimum add <b>1.3 US gal (5 L)</b> if not filling full, repeated smaller fills may light the malfunction lamp; smaller siphon tubes can damage the filler opening. Specifications: <b>unleaded 87 octane or higher, 14 US gal (53 L)</b> — a dealer page claiming 91 recommended contradicts Honda. A catalog gas cap is a wrong part; filler/door hardware HELD. Grey rows.'
 }
-], [13492,13519]);
+], [13493,13520]);
 RPF_REGISTER("g|1574", [
 {
 partId: 'spark-plugs', make: 'Toyota', model: 'Corolla', engine: '2.0L', y0: 2026, y1: 2026,
@@ -1157,7 +1157,7 @@ rows: [
 ],
 companion: 'Set of 4. The plug TYPE and GAP are <b>verified for 2026</b>: the 2026 Owner\'s Manual (OM0A034U, Ignition system p.443, read first-hand this run) prints <b>make DENSO FC20HR-Q8, gap 0.031 in. (0.8 mm)</b>, iridium-tipped — do not adjust the gap. The Toyota-box number <b>90919-01297</b> is <b>carried</b> from this catalog\'s live 2022-2025 Corolla Cross entry (Toyota\'s spark-plug chart there) and labelled carried for 2026. <b>Big trap:</b> most listings push 90919-01289 / FC16HR-Q8 for \'Corolla Cross\' — that is the HYBRID (M20A-FXS) plug and is WRONG for the gas car. No NGK row — no NGK primary-catalog pairing to this plug was verified. Counterfeit caution on iridium plugs — buy traceable. Grey rows.'
 }
-], [18008,18569]);
+], [18009,18570]);
 RPF_REGISTER("g|1656", [
 // Batch 933: Ford F-250 Super Duty 2026 first layer — built 2026-12-13.
 {
@@ -1181,7 +1181,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: Ford Media\'s 2026 F-Series Super Duty Pickup Technical Specifications (fromtheroad.ford.com, 02/27/26 V 1.0, read first-hand this run) print the same four engines for the whole Super Duty pickup line — <b>6.8L PFI gas V8 405 hp @ 5,000 / 445 lb-ft @ 4,000; 7.3L PFI gas V8 430 hp @ 5,500 / 485 lb-ft @ 4,000; 6.7L Power Stroke V8 turbo diesel 475 hp @ 2,600 / 1,050 lb-ft @ 1,600; High-Output 6.7L Power Stroke 500 hp @ 2,600 / 1,200 lb-ft @ 1,600</b>. Displacements 6.8/415, 7.3/445, 6.7/406 cu in; bore x stroke 4.22 x 3.68 (6.8L), 4.22 x 3.98 (7.3L), 3.90 x 4.25 (6.7L); compression 10.8:1 / 10.5:1 / 15.2:1. The genuine 2026 owner\'s manual (Super Duty TFH, Canada/United States enUSA, Edition 202506, read first-hand this run) prints the same architecture (printed pp.488-490): diesel firing order 1-3-7-2-6-5-4-8, gas firing order 1-5-4-8-6-3-7-2, 6.8L coil-on-plug, 7.3L coil-near-plug with plug wires. <b>F-350-SPECIFIC capability, from the same media sheet\'s F-350 payload tables (NOT the F-250 tables): F-350 SRW GVWR runs to 12,400 lb (Crew Cab 175.9-in, 18-in all-terrain table, diesel) with maximum SRW payload 5,137 lb; F-350 DRW GVWR is 14,000 lb across the table with maximum DRW payload 7,774 lb (4x2 Regular Cab 6.8L, requires the F-350 Gas Heavy-Duty Payload Package) and 6,952 lb for the DRW diesel.</b> The F-250\'s ceilings (11,400 lb GVWR / 4,246 lb payload) are the smaller truck\'s and are NOT claimed here. Trims XL / XLT / Lariat / King Ranch / Platinum. Grey rows.'
 }
-], [19681,19723]);
+], [19682,19724]);
 RPF_REGISTER("g|1677", [
 {
 partId: 'fuses-relays', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -1213,7 +1213,7 @@ rows: [
 ],
 companion: '<b>Carried, basis stated plainly:</b> the fuse-type set is carried from this catalog\'s verified 2024 Super Duty layer (Micro 2, Micro 3, Maxi, Mini, M Case, J Case, J Case Low Profile, Slotted M Case across the under-hood and interior boxes, with diesel-only circuits such as the DEF heater and glow plugs live on this all-diesel truck). The genuine 2026 owner\'s manual keeps a full Fuses chapter and adds a <b>Battery Fuse Box</b> section the 2024 layer did not headline — but its rating tables were not read line-by-line this run, so individual 2026 ratings are NOT headlined here: match the rating printed in YOUR truck\'s box and in the 2026 book, never fit a higher amperage, and disconnect the batteries (this diesel carries two) before servicing high-current fuses. Relay numbers HELD. Grey rows.'
 }
-], [19713,19755,19921]);
+], [19714,19756,19922]);
 RPF_REGISTER("g|1850", [
 {
 partId: 'engine-oil', make: 'BMW', model: '5 Series', engine: '2.0L Turbo', y0: 2026, y1: 2026,
@@ -1255,7 +1255,7 @@ rows: [
 ],
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 oil approval, viscosity grade or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live F48 layer reports <b>BMW Longlife-17 FE+ at SAE 0W-20, 5.25 litres with filter</b> for the earlier B46 car — F48 figures, carried only; the U11 approval and capacity must be confirmed in the 2026 book for your VIN before buying. <b>Generation trap:</b> the live earlier layer is the F48 (2016-2022) — the 2026 car is the U11 generation (in the US since 2023), a different car; no F48 number is headlined here and every F48 figure below is labelled CARRIED context only, confirm by VIN before buying for a 2026 car. Grey rows.'
 }
-], [23001,23002,23003,23159]);
+], [23002,23003,23004,23160]);
 RPF_REGISTER("g|1902", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLC', y0: 2024, y1: 2024,
@@ -1277,7 +1277,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2024: no Audi primary source read first-hand this run prints an oil filter part number for the 8Y car, so none is headlined — the same hold the live 2022, 2023 and 2026 A3 layers carry for this partId. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies the cartridge element <b>06L115562B</b> for the 8V 1.8T and 2.0T cars from Audi of America\'s 2015 service chart — the 2024 car is the later 8Y generation with a revised engine, so that number is named here only as context and is NOT carried across the generation change as a fitment. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
-], [24484,24825]);
+], [24485,24826]);
 RPF_REGISTER("g|1961", [
 {
 partId: 'turbo-feed-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1349,7 +1349,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> turbo oil feed banjo washers are fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25989,28442,28844,30213,30627,31381,31602]);
+], [25990,28443,28845,30214,30628,31382,31603]);
 RPF_REGISTER("g|1965", [
 {
 partId: 'breather-flange-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1561,4 +1561,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a breather tube flange gasket IS fitted on the gasoline forms in this range; no gasket number was verified in this build, so none is printed - gasket form follows the engine fitted, and a disturbed flange gasket is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25993,26369,26615,26754,26951,27168,27385,27602,27816,28028,28283,28446,28649,28848,29052,29246,29580,30218,30631,31385,31606]);
+], [25994,26370,26616,26755,26952,27169,27386,27603,27817,28029,28284,28447,28650,28849,29053,29247,29581,30219,30632,31386,31607]);

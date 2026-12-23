@@ -357,4 +357,4 @@ rows: [
 ],
 companion: '<b>Held honestly, continuing the Batch 68 / 339 hold at this engine scope:</b> two different filter families circulate for this car in aftermarket data (an F2000-family claim and a D1000-family claim from the sibling Kona program), and no Hyundai primary source retrieved this pass resolves which family the Smartstream Accent takes — so <b>no number is printed as verified</b> rather than picking a side of a live conflict. <b>Verified context:</b> the filter sits behind the glove box — pull the old element, note its exact dimensions and airflow arrow, and match them before ordering. Confirm by VIN at a Hyundai dealer. Grey rows are placeholders only.'
 }
-], [649,4180,4181,4182,4183,4184,4185,4186,4187,4188,4189,4190,4191,8820,8821,8822,8823,8824,8825,8826,8827,8828,8829,8830,8831,8832,8833,8834,8835,8836,8837,8838,8839]);
+], [650,4181,4182,4183,4184,4185,4186,4187,4188,4189,4190,4191,4192,8821,8822,8823,8824,8825,8826,8827,8828,8829,8830,8831,8832,8833,8834,8835,8836,8837,8838,8839,8840]);

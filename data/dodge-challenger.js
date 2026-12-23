@@ -370,4 +370,4 @@ rows: [
 ],
 companion: '2020 manual pp.293-294/297-299: <b>3.6L 87; 5.7L automatic 89 recommended, 87 acceptable; 5.7L MANUAL, 6.4L and 6.2L supercharged require 91 or higher</b> (R+M)/2, 0–15% ethanol, no E-85; tank <b>18.5 US gal / 70 L approx</b> all versions. Transmission changes the 5.7L octane requirement — the trap most guides miss. No verified specific listing yet — grey rows.'
 }
-], [672,673,674,675,3010,3011,3012,3013,3014,3015,3016,3017,3018,9474,9475,9476,9477,9478,9479,9480,9481,9482,9483,9484,9485,9486,9487,9488,9489,9490,9491,9492,9493]);
+], [673,674,675,676,3011,3012,3013,3014,3015,3016,3017,3018,3019,9475,9476,9477,9478,9479,9480,9481,9482,9483,9484,9485,9486,9487,9488,9489,9490,9491,9492,9493,9494]);

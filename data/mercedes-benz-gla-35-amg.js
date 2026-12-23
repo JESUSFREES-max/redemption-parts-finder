@@ -50,4 +50,4 @@ rows: [
 ],
 companion: 'Set of 4 — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), factory gap <b>0.7 mm</b>, preset — do not re-gap. Verified FOR THE GLA 35 AMG BY NAME: NGK 97566 fitment data lists the GLA (H247) AMG GLA 35 4-matic (247.751, 306 hp, M260.920), and NGK\'s own catalogue assigns this plug to the <b>M260.920</b> 35 AMG applications — so the AMG-tuned M260 takes the SAME plug as the GLA 250, verified for the AMG by name rather than carried over on a guess. <b>The Mercedes OE plug number is held:</b> the only M260-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace listing, so no Mercedes-box number is printed — the same hold as the GLA 250 / CLA 35 / GLB / GLE entries. <b>Traps:</b> NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug; the GLA 45 (M139) plug is different.'
 }
-], [1458,1459,1460,1461]);
+], [1459,1460,1461,1462]);

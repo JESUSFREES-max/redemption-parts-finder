@@ -323,4 +323,4 @@ companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carr
 ],
 "companion": "There is <b>no standalone PCV valve to buy</b> for the B58 in this car: the crankcase-ventilation diaphragm is built into the valve cover — named for the M240i explicitly in B58 PCV failure data. A torn diaphragm whistles at idle, raises oil consumption and can smoke; BMW's official repair is the whole valve cover, and BMW SIB 01 14 23 extended the crankcase pressure control valve warranty to 15 years / 150,000 miles on eligible B58 cars — check warranty before paying. <b>Trap:</b> do not order a Gen-1 B58 valve cover or a universal PCV valve for this car — the G42 cover number was not verified for this entry, so no cover number is printed. No verified specific listing yet — grey rows."
 }
-], [1427,1428,1429,1430,4500,4501,4502,4503,4504,4505,4506,4507,4508,4509]);
+], [1428,1429,1430,1431,4501,4502,4503,4504,4505,4506,4507,4508,4509,4510]);

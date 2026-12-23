@@ -75,4 +75,4 @@ rows: [
 ],
 companion: 'The GLC Operator\'s Manual (Edition A 2019) gives the <b>AMG GLC 43 its own coolant capacity: 12.2 US qt (11.5 L)</b> — less than the four-cylinder cars\' 12.7 US qt, so do not borrow the GLC 300 figure. Same coolant rule as the rest of the X253 range: concentrate per <b>MB 310.1</b>, mixed <b>50–55%</b>, premixed before it goes in. No verified specific listing yet — grey rows.'
 }
-], [1473,1474,1475,1476,5279,5283]);
+], [1474,1475,1476,1477,5280,5284]);

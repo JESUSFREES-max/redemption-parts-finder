@@ -31,7 +31,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2022 manual\'s Brakes table (§8-1, p.550) verifies the fluid for this truck: <b>FMVSS No.116 DOT 3 or SAE J1703</b> — DOT 3 only in these books. The genuine Toyota DOT 3 bottle is <b>00475-1BF03</b>, the number this catalog verifies across the Toyota family. The same page prints the service limits that belong with any brake-fluid job on this truck: <b>brake pad wear limit 0.04 in. (1.0 mm)</b> and <b>brake lining (rear shoe) wear limit 0.04 in. (1.0 mm)</b>. <b>Trap:</b> DOT 4 wording belongs to the 2024+ redesign\'s book — it is not printed for this truck; never use DOT 5 (silicone) in either. No capacity is printed in the owner manual, so none is stated. No verified specific listing — grey rows.'
 }
-], [2243,2252,7295]);
+], [2244,2253,7296]);
 RPF_REGISTER("g|456", [
 // Batch 257: Tesla Model S 2021-24 (11) + Model X 2021-24 (11) — built 2026-12-07.
 {
@@ -56,7 +56,7 @@ rows: [
 ],
 companion: 'ONE single in-cabin filter — Tesla <b>1688910-00-C</b> — in the passenger-footwell HVAC module (Febi\'s own catalog crosses its 197874 activated-carbon filter, 230 × 208 × 30 mm, to this number for Model X 2021+ AND Model S 2021+; Tesla Shop sells the same filter for both 2021+ cars, one required, replace every 2 years). Tool-free swap on the refresh cars; airflow arrows point to the rear. <b>Traps:</b> the Model 3/Y in-cabin PAIR (1107681-00-A) does not fit, and the pre-refresh Model X filter is a different part. The frunk HEPA + carbon filters are a separate service (separate entry). No verified specific listing yet — grey rows.'
 }
-], [2642,2643]);
+], [2643,2644]);
 RPF_REGISTER("g|670", [
 {
 partId: 'engine-air-filter', make: 'Acura', model: 'ILX', y0: 2016, y1: 2022,
@@ -108,7 +108,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no rear pad number is printed as verified, on purpose:</b> every Accord of this generation shares the <b>11.1 in (282 mm) rear disc</b> per Honda specification sheets, but the candidate Honda number (43022-TVA-A03 family) appears only in aftermarket cross/manufacturer-clone data — no Honda DreamShop/dealer page and no Brembo-own Accord rear listing was retrieved. <b>Confirm by VIN at a Honda dealer and match the old pad shape.</b> No verified specific listing yet — grey rows.'
 }
-], [4178,4190,4191,4203,4286]);
+], [4179,4191,4192,4204,4287]);
 RPF_REGISTER("g|725", [
 // Batch 359: Hyundai Santa Fe + Kia Sorento depth — built 2026-12-08.
 {
@@ -131,7 +131,7 @@ rows: [
 ],
 companion: 'Spec entry — verified from Kia\'s own books across the run: the 2021, 2024 and later Sorento manuals all print the same table — drain and refill <b>6.13 US qt (5.8 L)</b> for both Smartstream 2.5 engines, with the grade split by engine: <b>2.5L = SAE 0W-20, 2.5L Turbo = SAE 0W-30</b>, both <b>full synthetic, API SN PLUS/SP or ILSAC GF-6</b>. The 2024 facelift changed the face, not the engines, so one entry covers 2021–2025. <b>Trap:</b> identical fill volume, different grades — a turbo Sorento on 0W-20 is out of spec even with the level perfect. The Hybrid takes a smaller 0W-20 fill — see its own entry. Uses the 26350-2S000 cartridge in this catalog. No verified specific listing yet — grey rows.'
 }
-], [4588,4599]);
+], [4589,4600]);
 RPF_REGISTER("g|754", [
 {
 partId: 'brake-fluid', make: 'Toyota', model: 'Yaris', engine: '1.5L Sedan (Mazda-built)', y0: 2017, y1: 2019,
@@ -183,7 +183,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2019 CX-5 owner manual\'s Lubricant Quality table verifies <b>Brake fluid/Clutch fluid — SAE J1703 or FMVSS116 DOT-3</b> for this car, turbo included. That is the whole spec: Mazda does <b>not</b> call for DOT 4 on this generation, so do not \'upgrade\' to DOT 4 or use silicone DOT 5 on the strength of a generic chart. No system capacity is printed in the owner manual, so none is stated — fill to the reservoir MAX line. No verified specific listing — grey rows.'
 }
-], [5060,7353,7513,8089,8314]);
+], [5061,7354,7514,8090,8315]);
 RPF_REGISTER("g|983", [
 {
 partId: 'power-steering-fluid', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
@@ -205,7 +205,7 @@ rows: [
 ],
 companion: 'Manual p.659: <b>Electric Power Steering (EPS) system</b> — if the indicator comes on, stop in a safe place and restart; if it stays on, have the car inspected. Repeated accelerator blips at idle can also light it and make steering harder. There is no hydraulic pump, reservoir or power steering fluid to buy for this car; heavy steering is an EPS, voltage or alignment diagnosis. Rack numbers HELD. Grey rows.'
 }
-], [11184,11379]);
+], [11185,11380]);
 RPF_REGISTER("g|1039", [
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -227,7 +227,7 @@ rows: [
 ],
 companion: 'Manual Motorcraft Parts tables pp.523-525, engine-stated: <b>6.8L transmission fluid filter FT-202</b>; <b>7.3L and 6.7L diesel ten-speed 10R140 filter FT-221</b>. Engine decides — never order FT-221 for every F-250. Pan gasket, bolts, fluid quantity HELD; fluid MERCON ULV. Grey rows.'
 }
-], [11703,11751]);
+], [11704,11752]);
 RPF_REGISTER("g|1323", [
 {
 partId: 'fuses-relays', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -259,7 +259,7 @@ rows: [
 ],
 companion: 'Fuse ratings are read from the exact-year panels and covers on the car, never guessed or uprated, and never copied from the Hybrid book (separate 540-page book) or the Elantra N book. Panel locations follow the 2025 CN7_PE book for this car only. Grey rows.'
 }
-], [13919,13953,14009]);
+], [13920,13954,14010]);
 RPF_REGISTER("g|1602", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Yukon', engine: '6.2L V8', y0: 2026, y1: 2026,
@@ -281,7 +281,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual prints <b>6.2L V8 cooling system 15.1 US qt (14.3 L)</b> of <b>DEX-COOL 50/50</b> — the 6.2L holds about half a quart LESS than the 5.3L, a split that is easy to get backwards, so check which engine your XL carries before filling. Grey rows are placeholders only.'
 }
-], [19129,21241]);
+], [19130,21242]);
 RPF_REGISTER("g|1799", [
 {
 partId: 'steering-rack', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
@@ -303,7 +303,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
-], [22390,22456]);
+], [22391,22457]);
 RPF_REGISTER("g|1971", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -515,7 +515,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> radiator hose O-ring seals ARE fitted on forms in this range at quick-connect hose joints; no seal number was verified in this build, so none is printed - a disturbed hose seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469,28672,28870,29073,29284,29696,30022,30242,30510,31145,31409]);
+], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28245,28470,28673,28871,29074,29285,29697,30023,30243,30511,31146,31410]);
 RPF_REGISTER("g|1977", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -647,7 +647,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: rear axles in this range are open or electronic-locking forms rather than a clutch-pack limited-slip on most builds, and whether any friction modifier is called for follows the axle fitted; no Ford specification line was verified first-hand in this build, so no modifier call is printed as settled - the axle tag and owner manual on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26013,27636,27849,28479,28931,29419,30096,30317,30532,30720,30913,31299,31482]);
+], [26014,27637,27850,28480,28932,29420,30097,30318,30533,30721,30914,31300,31483]);
 RPF_REGISTER("g|2078", [
 {
 partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
@@ -669,7 +669,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a coolant outlet/flange IS fitted at the cylinder-head coolant joint (form differs by engine); its number was not verified in this build - a flange is condemned on proven leak evidence at its joint after its seal is proven, and a plastic flange that has heat-cycled is renewed with its seal, never resealed alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29597,29815]);
+], [29598,29816]);
 RPF_REGISTER("g|2093", [
 {
 partId: 'front-axle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
@@ -691,4 +691,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: front axle fluid on this car is covered in the front-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29890,30098]);
+], [29891,30099]);

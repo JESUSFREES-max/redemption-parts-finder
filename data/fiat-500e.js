@@ -431,4 +431,4 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints blade lengths or part numbers, so none is headlined. The live layer held sizes and numbers for 2024-2025 as well; what it records from the 2024 Owner\'s Manual, as context only, is that the car has <b>front wipers AND a rear wiper</b> — the front blade releases with a <b>locking button</b> on the arm, and the rear blade\'s arm is held by a nut under a pivot cap. Wiper-size aggregator figures are NOT printed here as fact — <b>measure the blades coming off the car before ordering</b>. Grey rows are placeholders only.'
 }
-], [3227,3228,3229,3230,3231,3232,3233,3234,3235,11236,11237,11238,11239,11240,11241,11242,11243,11244,11245,11246,11247,11248,11249,11250,11251,11252,11253,11254,11255,11256,11257,11258,11259,24332,24333,24334,24335,24336,24337,24338,24339,24340,24341]);
+], [3228,3229,3230,3231,3232,3233,3234,3235,3236,11237,11238,11239,11240,11241,11242,11243,11244,11245,11246,11247,11248,11249,11250,11251,11252,11253,11254,11255,11256,11257,11258,11259,11260,24333,24334,24335,24336,24337,24338,24339,24340,24341,24342]);

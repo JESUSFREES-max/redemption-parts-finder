@@ -21,7 +21,7 @@ url: 'https://www.ebay.com/itm/820214304747?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Set of 4, iridium, factory gap 0.028–0.031 in (the 2015 manual prints 0.027–0.031). The Ford Mustang manuals list Motorcraft <b>SP-537</b> for the 2.3L EcoBoost in 2015, 2017 and 2019. From 2020 the plug changed to SP-550 — see that entry.'
 }
-], [233,364]);
+], [234,365]);
 RPF_REGISTER("g|134", [
 {
 partId: 'cabin-air-filter', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
@@ -47,7 +47,7 @@ rows: [
 ],
 companion: 'Behind the glove box — <b>97133-G2000</b> is the DE-generation Niro cabin element for ALL powertrains, EV included: WIX WP2064 catalog data crosses 97133-G2000, and maker fitment data (MEYLE) lists the Niro (DE) 1.6 GDI Hybrid from 09/2016 for this element family. <b>Trap:</b> 97133-F2000 / F2100 belong to other Hyundai/Kia housings (Elantra/Kona/Tucson) and do not fit the DE Niro; the 2023+ SG2 car takes 97133-N9000 (separate entry). No verified specific listing yet — grey rows.'
 }
-], [401,2259]);
+], [402,2260]);
 RPF_REGISTER("g|165", [
 {
 partId: 'coolant-antifreeze', make: 'Jeep', model: 'Wrangler', y0: 2019, y1: 2023,
@@ -115,7 +115,7 @@ url: 'https://www.amazon.com/dp/B017DP43ZC?tag=redemptionm06-20' },
 ],
 companion: 'The SAME coolant as the 2019–2023 Wrangler entry in this catalog — Mopar <b>10-Year/150,000-Mile OAT meeting MS.90032</b>; premix <b>68163849AB</b> pours straight in, concentrate <b>68163848AB</b> makes two gallons at 50/50. This entry exists because the 2024 manual\'s capacities moved: <b>2.0L 12.0 qt, 3.6L 13.4 qt, 6.4L 392 15.6 qt</b> (plus, where fitted, 2.0L intercooler 3.7 qt and 4xe battery coolant 5.6 qt — that loop is dealer service), all including the recovery bottle at MAX. Earlier manuals list smaller engine-coolant figures (2.0L 10.3–11.8 qt), so fill a 2024+ car to ITS manual, not to an early-JL figure. <b>Traps:</b> never mix OAT with HOAT (Zerex G05 / old Mopar 5-year); Dex-Cool is not MS.90032. No verified specific listing yet on this extension — grey rows (the 2019–2023 entry carries the live rows for the same bottles).'
 }
-], [559,2010,2995,3599,3606,5907]);
+], [560,2011,2996,3600,3607,5908]);
 RPF_REGISTER("g|510", [
 {
 partId: 'washer-fluid', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
@@ -137,7 +137,7 @@ rows: [
 ],
 companion: 'From the GLC Operator\'s Manual: fill the reservoir with a mixture of water and <b>MB SummerFit</b> above freezing (1 part SummerFit to 100 parts water) or <b>MB WinterFit</b> below freezing, at the ratio printed on the antifreeze reservoir. Use only washer fluid suitable for lamp lenses, <b>never distilled or de-ionized water</b> (it can fool the level sensor), and never mix SummerFit and WinterFit together. The manual prints no reservoir capacity, so none is claimed here. No verified specific listing yet — grey rows.'
 }
-], [3105,5292]);
+], [3106,5293]);
 RPF_REGISTER("g|553", [
 {
 partId: 'key-fob-battery', make: 'Lucid', model: 'Gravity', motor: 'Electric', y0: 2025, y1: 2025,
@@ -159,7 +159,7 @@ rows: [
 ],
 companion: 'Spec entry — the WL fob takes a <b>CR2450</b>: the manuals\' KEYS section reads \'The replacement battery model is one CR2450 battery\' (2024 book; the 2021 book reads the same). <b>Trap:</b> most generic guides — and the WK2 fob — say CR2032; the two cells do not interchange (CR2450 is 24.5 mm × 5.0 mm, CR2032 is 20 mm × 3.2 mm). The fob is a platform part, identical on the V8 cars. When in doubt, read the old cell before buying. No verified specific listing — grey rows.'
 }
-], [3335,8444]);
+], [3336,8445]);
 RPF_REGISTER("g|619", [
 {
 partId: 'transmission-fluid', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
@@ -257,7 +257,7 @@ rows: [
 ],
 companion: 'Spec <b>carried</b> from the verified 2023–2025 layer: <b>Toyota Genuine ATF WS</b> only for the 8-speed automatic, reference capacity <b>7.5 qt (7.1 L)</b> per the 2024 RX manual. Reference quantities are totals, not a drain-and-fill amount. No dipstick; level is set by the factory overflow procedure at the specified fluid temperature. The 2026 Lexus release confirms the RX 350 keeps an eight-speed automatic — it prints no fluid spec, so the spec stays carried. Carried from the verified 2023–2025 layer of this same vehicle and generation (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [3752,4035,4036,4045,4161,5626,21116]);
+], [3753,4036,4037,4046,4162,5627,21117]);
 RPF_REGISTER("g|1380", [
 {
 partId: 'power-steering-fluid', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
@@ -289,7 +289,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> this car\'s steering is <b>electric power steering with no fluid to buy, top up or flush</b>, carried from this catalog\'s live 2025 Mazda3 entry — and consistent with the genuine 2026 book read this run, whose Lubricant Quality table (p.10-64) lists <b>no power steering fluid</b> for this car while its U.S. chart (p.9-7) still inspects steering operation and linkages at every service. Any steering assist fault is a motor, rack or control diagnosis by VIN, HELD. Grey rows are placeholders only.'
 }
-], [14603,14637,18135]);
+], [14604,14638,18136]);
 RPF_REGISTER("g|1435", [
 {
 partId: 'fuel', make: 'Audi', model: 'A4', y0: 2025, y1: 2025,
@@ -321,7 +321,7 @@ rows: [
 ],
 companion: 'EPA / FuelEconomy.gov 2025 listings read this run certify all three variants (Q8, SQ8, RS Q8 Performance) on <b>Premium Gasoline</b>, and the 2025 owner\'s manual fuel section recommends <b>premium gasoline with minimum 91 AKI / 95 RON to achieve the rated horsepower and torque</b>, with the grade on your car\'s filler-door label governing. Unleaded only (the catalytic converter is destroyed by leaded fuel), ethanol up to E15 permitted, E30-E100 and methanol fuels prohibited — all per the manual. Audi recommends TOP TIER detergent gasoline. Grey rows.'
 }
-], [15330,15595,15746]);
+], [15331,15596,15747]);
 RPF_REGISTER("g|1546", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Pilot', y0: 2026, y1: 2026,
@@ -343,7 +343,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no blade lengths or Toyota blade numbers for the 2026 truck were verified from a primary source this run — the same hold as the live 2024-2025 entry, whose manuals print no sizes and whose secondary size guides disagree. Measure the blades on YOUR truck until a Toyota catalog or a wiper maker\'s own application guide pins the 2026 sizes. Grey rows are placeholders only.'
 }
-], [17259,17837]);
+], [17260,17838]);
 RPF_REGISTER("g|1553", [
 {
 partId: 'lug-nuts', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2026, y1: 2026,
@@ -365,7 +365,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Capacities table (p.402) prints <b>wheel nut torque 190 Nm / 140 lb-ft</b>, and its rotation service (p.393) requires evenly tightening the nuts in the proper sequence to that specification — re-verified in THIS book rather than assumed from 2025. The manual does <b>not</b> print the nut thread size or hex, so neither is claimed here — match the nuts on the truck before ordering replacements. Grey rows are placeholders only.'
 }
-], [17348,17505]);
+], [17349,17506]);
 RPF_REGISTER("g|1707", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2026, y1: 2026,
@@ -387,7 +387,7 @@ rows: [
 ],
 companion: 'Fuel <b>verified for 2026</b>: the 2026 manual\'s Recommended Fuel (1.3L L3 Engine) section (pp.202-203) states <b>regular unleaded ASTM D4814, 87 or greater</b> and, in the same section, <b>do not use any fuel labeled E85 or FlexFuel and do not use gasoline with ethanol levels greater than 15% by volume</b>. The 1.2L\'s yellow-cap E85 rule does NOT transfer to this engine. TOP TIER recommended; without it, ACDelco Fuel System Treatment Plus – Gasoline at every oil change or 9,000 mi (p.203). Below-87 octane, methanol, methylal, ferrocene, aniline and MMT fuels are prohibited. Tank 13.2 gal (fuel-tank entry). Grey rows are placeholders only.'
 }
-], [20532,20616]);
+], [20533,20617]);
 RPF_REGISTER("g|1801", [
 {
 partId: 'cooling-fan', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2026, y1: 2026,
@@ -409,7 +409,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a cooling-fan number for the 2026 N car. The N thermal package (N Battery conditioning, upgraded coolant heater — Hyundai North America, read this run) is reworked hardware; fan numbers HELD by VIN, never borrowed from the standard car or the Ioniq 5 N. Grey rows are placeholders only.'
 }
-], [22434,22472]);
+], [22435,22473]);
 RPF_REGISTER("g|1919", [
 {
 partId: 'ac-condenser', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
@@ -431,7 +431,7 @@ rows: [
 ],
 companion: 'Held honestly — first A/C condenser coverage for the Highlander Hybrid in this catalog (the partId is live for Highlander only in the 2025 Gas layer): <b>no Toyota primary source read this run pins a condenser number to the 2025 Hybrid</b>, and the Gas layer holds its own number the same way, so none is printed rather than borrowed across powertrains. Condenser fitment follows the car’s A/C system and front-end build — confirm by VIN and match the condenser removed, including its receiver/drier arrangement. Grey rows are placeholders only.'
 }
-], [25238,25249]);
+], [25239,25250]);
 RPF_REGISTER("g|1946", [
 {
 partId: 'oil-drain-plug', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -483,7 +483,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> an oil drain plug IS fitted on every engine in this range (thread and form follow the engine and pan - the V8 pans differ from the 2.7L and diesel pans); no plug number or thread size was verified in this build, so none is printed - the pan on the actual truck is the referee, and a plug is condemned on proven thread or sealing-face damage, never reused with a crushed washer. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25915,26092,29773,30442,30823]);
+], [25916,26093,29774,30443,30824]);
 RPF_REGISTER("g|2012", [
 {
 partId: 'mass-air-flow-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -735,7 +735,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted on the gasoline forms in this range; no sensor number was verified in this build, so none is printed - sensor form follows the engine fitted, and a sensor is condemned on proven signal evidence, never cleaned or condemned on a fuel-trim code alone. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26343,26517,26704,26921,27138,27355,27572,27785,28000,28210,28416,28819,29022,29216,29402,29551,29766,29968,30188,30421,30601,30801,31157,31354,31575]);
+], [26344,26518,26705,26922,27139,27356,27573,27786,28001,28211,28417,28820,29023,29217,29403,29552,29767,29969,30189,30422,30602,30802,31158,31355,31576]);
 RPF_REGISTER("g|2113", [
 {
 partId: 'water-pump-drive-belt', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -757,4 +757,4 @@ rows: [
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: the water pump on both engines in this range is driven by the main serpentine drive belt - there is no separate water pump drive belt fitted on this range to buy; the main belt is listed under its own drive-belt / serpentine-belt entries. Confirm by VIN before ordering.'
 }
-], [31129,31320]);
+], [31130,31321]);

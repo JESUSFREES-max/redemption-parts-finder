@@ -190,4 +190,4 @@ rows: [
 ],
 companion: '<b>Held honestly for 2026: no pad number is printed.</b> Carried context, labelled — carried from the live 2024–2025 Macan EV layer, not 2026 verification: Porsche verifies there <b>regenerative four-wheel vented disc brakes with an electric parking brake</b>, and Porsche Cars North America\'s BEV maintenance plan includes <b>brake pads in the 6-year / 60,000-mile service</b> — regen does most of the slowing, so pads are a long-life item, but the friction brakes still need inspection for corrosion as well as wear. Trim-level disc sizes and caliper counts vary across the Macan Electric range — for 2026 that range now spans five trims including the new GTS — and no Porsche source in either pass publishes a pad part number or a single disc specification for the range, so neither is printed rather than guessed from one trim. Grey rows are placeholders only.'
 }
-], [3389,3390,3391,3392,3393,3394,3395,3396,3397,23952,23953,23954,23955,23956,23957,23958,23959,23960,23961]);
+], [3390,3391,3392,3393,3394,3395,3396,3397,3398,23953,23954,23955,23956,23957,23958,23959,23960,23961,23962]);

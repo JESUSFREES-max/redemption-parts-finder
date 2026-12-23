@@ -45,7 +45,7 @@ url: 'https://www.ebay.com/itm/407312651376?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Behind the glove box. Mopar <b>68406048AA</b> is the activated-carbon version of this element; <b>68318365AA</b> is the particle version of the same element — verified for the Ram HD trucks, with FRAM CF11671 and WIX 24579 as the maker crosses. The same element serves both engines.'
 }
-], [124,743,960]);
+], [124,744,961]);
 RPF_REGISTER("g|301", [
 {
 partId: 'coolant-antifreeze', make: 'Lincoln', model: 'Navigator', y0: 2018, y1: 2024,
@@ -107,7 +107,7 @@ rows: [
 ],
 companion: 'Spec entry — both engines take <b>Motorcraft Yellow Prediluted VC-13DL-G, spec WSS-M97B57-A2</b> (concentrate VC-13-G). Capacities from the manuals themselves: <b>1.5L 7.9 qt (7.5 L)</b> (2024 manual) and <b>2.0L 8.6 qt (8.1 L)</b> (2021 manual). Ford\'s rounded tech-spec sheet prints slightly different figures (7.7 / 8.8 qt) — the manual figures are the ones published here. Use prediluted coolant at 48–50% concentration; do not mix with the older Orange VC-3 family. No verified specific listing yet — grey rows.'
 }
-], [1662,1691,1709,1726,1796,5642]);
+], [1663,1692,1710,1727,1797,5643]);
 RPF_REGISTER("g|337", [
 {
 partId: 'wiper-blades', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
@@ -140,7 +140,7 @@ rows: [
 ],
 companion: 'Sizes from Bosch Clear Advantage listings for the 2022 TLX: <b>26 in front-left, 20 in front-right</b>. <b>Generation change:</b> the passenger blade grew from 17 in (2015–2020 car) to 20 in — a 26/17 pair is the OLD car\'s set and will leave the passenger side short on this one. Source note: Bosch-product retailer catalog data, as with the first-generation entry. No verified specific listing yet — grey rows.'
 }
-], [2015,3759,3770]);
+], [2016,3760,3771]);
 RPF_REGISTER("g|425", [
 {
 partId: 'front-brake-pads', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2025,
@@ -192,7 +192,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> front axle pad kit <b>04465-34040</b>, carried from this catalog’s live 2025 4Runner entry and labelled carried for 2026. The basis is stated, not hidden: Toyota’s Technical Service Bulletin T-SB-0046-25 (Rev1) specifies this kit (with shim kit 04945-0C060) for the 2025 truck, and no 2026 Toyota source read this run supersedes it — but no 2026 source names it either, so <b>confirm by VIN before ordering</b>. What IS verified for 2026, in OM35C07U p.619: the <b>brake pad wear limit is 0.04 in. (1 mm)</b>. The bulletin exists because some early trucks squeal in reverse — if yours does, the bulletin work is a warranty conversation before it is a parts purchase. One entry serves both powertrains, as in the 2025 layer. Grey rows.'
 }
-], [2496,2502,6380,16776,18904]);
+], [2497,2503,6381,16777,18905]);
 RPF_REGISTER("g|507", [
 {
 partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
@@ -214,7 +214,7 @@ rows: [
 ],
 companion: 'Spec entry — the EQB Operator\'s Manual (Operating fluids) reads: \'Only use a brake fluid approved by Mercedes-Benz according to MB-Freigabe or MB-Approval <b>331.0</b>.\' The Genuine Mercedes fluid sold against 331.0 is its <b>DOT 4 Plus</b> low-viscosity DOT 4 class fluid — match the approval number on the bottle, not just the DOT grade. Yes, an EV still needs brake-fluid service: regenerative braking means the friction brakes work less, not that the fluid ages less — it constantly absorbs moisture from the air, its boiling point falls, and Mercedes has it renewed at the specified intervals. Pour from a freshly opened bottle, never reuse bled fluid, and never use DOT 5 (silicone). No verified specific listing yet — grey rows.'
 }
-], [3097,3102]);
+], [3098,3103]);
 RPF_REGISTER("g|684", [
 {
 partId: 'thermostat', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2019, y1: 2025,
@@ -246,7 +246,7 @@ rows: [
 ],
 companion: 'There is <b>no standalone thermostat to order for this engine</b>: on the A25A-FKS the thermostat function lives in the <b>water inlet housing serviced as one assembly with the electric water pump under PNC 16032</b> — the design verified in this catalog for this same engine in the RAV4 (AISIN WPT-207 / OEM family 16032-25010 and successors). The NX-specific housing suffix was not separately pinned, so the design is headlined rather than a guessed suffix. Listings selling a loose wax thermostat for this car should be treated with suspicion; a temperature-control fault is diagnosed at the pump/housing assembly and its control circuit. Grey rows are placeholders for the housing assembly only.'
 }
-], [4333,5539,5786]);
+], [4334,5540,5787]);
 RPF_REGISTER("g|1043", [
 {
 partId: 'power-steering-fluid', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -268,7 +268,7 @@ rows: [
 ],
 companion: 'Manual Hydraulic Power Steering section, variant All fill as required: <b>MERCON LV WSS-M2C938-A, XT-10-QLVC</b>. Same LV as transfer case, NOT transmission ULV and not generic power-steering fluid by assumption. Pump/gear/hoses HELD. Grey rows.'
 }
-], [11708,11756]);
+], [11709,11757]);
 RPF_REGISTER("g|1058", [
 {
 partId: 'wiper-blades', make: 'Toyota', model: 'Tundra', y0: 2025, y1: 2025,
@@ -290,7 +290,7 @@ rows: [
 ],
 companion: 'Guide charts pp.40-44: wiper blades <b>I at every 5,000-mile column</b>; p.49 no cracking, splitting, wear, contamination or deformation, clear windshield without streaking or skipping. Manual contents p.163 wipers and washer p.200. Lengths, connector, beam vs conventional HELD. Grey rows.'
 }
-], [11889,12187]);
+], [11890,12188]);
 RPF_REGISTER("g|1155", [
 {
 partId: 'oil-filter', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
@@ -312,7 +312,7 @@ rows: [
 ],
 companion: 'Book requires oil <b>and filter</b> together, with-filter capacities p.379, but <b>2025 book prints no replacement-part numbers at all</b> (no PF numbers in text). HELD for GM catalog by VIN: LSY K / L3B L / LF4 P not assumed shared, 2020-2024 PF66/PF63 catalog entries not carried forward on habit — interchange <b>NEEDS CONFIRMATION</b>. Drain-plug seal audit owed. Grey rows.'
 }
-], [12431,12581]);
+], [12432,12582]);
 RPF_REGISTER("g|1403", [
 {
 partId: 'belt-tensioner', make: 'Nissan', model: 'Armada', engine: '3.5L', y0: 2025, y1: 2025,
@@ -334,7 +334,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no tensioner number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2022-2025 entry — so none is printed. A weak tensioner takes the new belt with it: check bearing play and tensioner travel whenever the belt is off, and confirm the part by VIN. Grey rows are placeholders only.'
 }
-], [14801,17188]);
+], [14802,17189]);
 RPF_REGISTER("g|1889", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2026, y1: 2026,
@@ -356,7 +356,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this torque is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s wheel-change procedure states: slide the wheel onto the centering pin, tighten the bolts evenly in a diagonal pattern in the order 1 to 5, first to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This SUV uses wheel BOLTS, not lug nuts. Never oil or grease the threads; tighten fully only with the vehicle on the ground, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap carried from the live layer:</b> 150 Nm was verified in the EQE SUV\'s own manual — it was not assumed from the EQS SUV, even though the bigger SUV\'s book prints the same figure. <b>Held:</b> the bolt\'s own Mercedes-Benz part number — not published in the owner\'s literature, in the live layer or this run. Grey rows.'
 }
-], [24098,24146]);
+], [24099,24147]);
 RPF_REGISTER("g|1968", [
 {
 partId: 'thermostat-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -609,7 +609,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a thermostat O-ring/housing seal IS fitted on engines in this range at the thermostat housing joint; no seal number was verified in this build, so none is printed - a disturbed thermostat seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26000,26121,26381,26573,26755,26972,27189,27497,27623,27837,28049,28241,28466,28669,28867,29070,29281,29693,30019,30239,30467,30847,31061,31195,31406]);
+], [26001,26122,26382,26574,26756,26973,27190,27498,27624,27838,28050,28242,28467,28670,28868,29071,29282,29694,30020,30240,30468,30848,31062,31196,31407]);
 RPF_REGISTER("g|2003", [
 {
 partId: 'fuel-pump', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -861,4 +861,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a fuel pump module IS fitted in the tank on every form in this range; no pump number was verified in this build, so none is printed - pump form follows the engine, tank and wheelbase fitted, and a pump is condemned on proven pressure, volume or sender evidence at that pump, never on a gauge reading alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26156,26800,27032,27249,27458,27681,27892,28117,28318,28508,28675,28910,29108,29318,29467,29661,29863,30064,30285,30501,30689,30884,30994,31276,31449]);
+], [26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28911,29109,29319,29468,29662,29864,30065,30286,30502,30690,30885,30995,31277,31450]);

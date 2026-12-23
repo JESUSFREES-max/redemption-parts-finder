@@ -313,4 +313,4 @@ rows: [
 ],
 companion: 'Verified in the manuals read: 2013 GS 350 OM30C34U pp.646-647, 2013 GS 450h OM30D01U p.669, 2016 OM30E86U pp.429-430, 2019 GS 300/350 OM30G96U pp.412-413 — <b>CR2032 every time</b>. The optional card key is the exception: the books say its battery is available only at Lexus dealers and print no type, so none is claimed. The 2020 key page was not directly read, which is why this entry stops at 2019 rather than assuming. No verified specific listing yet — grey rows.'
 }
-], [699,700,701,702,881,10127,10128,10129,10130,10131,10132,10133,10134,10135,10136,10137,10138,10139,10140,10141,10142,10143,10144,10145,10146,10147,10148]);
+], [700,701,702,703,882,10128,10129,10130,10131,10132,10133,10134,10135,10136,10137,10138,10139,10140,10141,10142,10143,10144,10145,10146,10147,10148,10149]);

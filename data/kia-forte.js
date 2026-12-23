@@ -433,4 +433,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no Kia catalog line pinning a CV axle number to the BD Forte 2.0L was verified this pass, so none is printed — axles are side-specific and IVT vs manual-transmission cars differ. <b>Verified context:</b> the 2.0L car\'s gearbox is the <b>IVT (SP-CVT1, 7.1 qt)</b> or a 6-speed manual (see the transmission-fluid entries) — confirm transmission and side, and match spline count and length against the axle coming out. Confirm by VIN at a Kia parts counter. Grey rows are placeholders only.'
 }
-], [391,392,393,394,2399,2400,2401,2402,2403,3904,3905,3906,3907,3908,3909,3910,3911,3912,3913,7252,7253,7254,7255,7256,7257,7258,7259,7260,7261,7262,7263,7264,7265,7266,7267,7268,7269,7270,7271]);
+], [392,393,394,395,2400,2401,2402,2403,2404,3905,3906,3907,3908,3909,3910,3911,3912,3913,3914,7253,7254,7255,7256,7257,7258,7259,7260,7261,7262,7263,7264,7265,7266,7267,7268,7269,7270,7271,7272]);

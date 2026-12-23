@@ -61,7 +61,7 @@ url: 'https://click.linksynergy.com/link?id=OsxjxD8Dok8&offerid=1906383.53571675
 ],
 companion: 'This pump is <b>electric</b> — no belt, no pulley (this engine has no accessory belt at all). Toyota EPC number <b>161A0-29015</b> for April 2012 production onward; the first months of 2012 production carried 161A0-39015, which 29015 supersedes as the service number. First pick is the <b>AISIN WPT-190</b> — AISIN names the Prius V for this pump in its own product title, AISIN is the OE maker, and this is the exact pump De buys and installs himself. Renew the pump gasket <b>16271-37020</b> with it (separate entry). This is the ENGINE loop pump; the inverter has its own pump.'
 }
-], [346,1837,1857,1867,1905]);
+], [347,1838,1858,1868,1906]);
 RPF_REGISTER("g|221", [
 {
 partId: 'spark-plugs', make: 'Ford', model: 'F-250 Super Duty', motor: 'Gas', engine: '6.2L V8', y0: 2020, y1: 2022,
@@ -83,7 +83,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-526+Spark+Plugs&mkcid=1
 ],
 companion: 'Set of 8, gap 0.041–0.047 in. The 6.2L Motorcraft table in all three manuals (2020–2022) lists <b>SP-526</b>. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
 }
-], [910,1004]);
+], [911,1005]);
 RPF_REGISTER("g|341", [
 {
 partId: 'spark-plugs', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
@@ -175,7 +175,7 @@ rows: [
 ],
 companion: 'Set of 4 — one per cylinder, priced and sold as the kit the job needs. Disclosure — CARRIED, not 2026-verified: Volvo kit <b>32290011</b> (replaces 31673604) stands on this catalog\'s live 2019-2024 XC40 spark-plug entry, verified for the XC40 by name there, and carried at the 2025 scope; no Volvo primary source read this run prints a 2026 plug number — confirm by VIN. Buy the genuine kit — counterfeit iridium plugs are judged on seller and listing evidence, never on price alone. Grey rows are placeholders only.'
 }
-], [2019,2057,2079,2101,2125,2460,2471,15883,22723]);
+], [2020,2058,2080,2102,2126,2461,2472,15884,22724]);
 RPF_REGISTER("g|351", [
 {
 partId: 'spark-plugs', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '3.3L T-GDI V6', y0: 2019, y1: 2022,
@@ -197,7 +197,7 @@ rows: [
 ],
 companion: 'The genuine Hyundai plug for the 3.3 twin-turbo is <b>18852-09070</b> — the plug inside is NGK stock <b>97976</b>, made for Hyundai/Kia/Genesis dealers only; the genuine listing for this number names the <b>G80 3.3T</b> alongside the G70/G90/Stinger 3.3T cars (verified in the Batch 213 research). 6 plugs, iridium, replace at <b>42,000 miles</b> per the Genesis schedule — the turbo car gets the short interval. <b>Held:</b> the 3.8 and 5.0 plug numbers are NOT published — the only candidate found rests on a low-quality aggregator, so confirm the number on the plug that comes out of a 3.8/5.0 car. No verified specific listing yet — grey rows.'
 }
-], [2044,2090]);
+], [2045,2091]);
 RPF_REGISTER("g|445", [
 {
 partId: 'oil-filter', make: 'Alfa Romeo', model: 'Giulia', engine: '2.0L Turbo', y0: 2017, y1: 2024,
@@ -223,7 +223,7 @@ rows: [
 ],
 companion: 'SPIN-ON filter for the 2.0L — Mopar <b>4892339AA</b>; MANN\'s European applications catalog and MAHLE\'s filter catalog both name the Giulia/Stelvio 2.0 for their crosses (W 7030 / OC 614). <b>Trap:</b> the 2.9 Quadrifoglio takes a CARTRIDGE (separate entry) — and huge generic cross lists (PF48 etc.) are NOT Alfa-specific; only the maker-catalog crosses above are verified for this car. No verified specific listing yet — grey rows.'
 }
-], [2579,2580]);
+], [2580,2581]);
 RPF_REGISTER("g|516", [
 {
 partId: 'coolant-antifreeze', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
@@ -275,7 +275,7 @@ rows: [
 ],
 companion: 'Spec entry — Polestar\'s own Powertrain cooling page for this car IS the specification: the system \'actively regulates the temperature of the traction battery while you\'re parked, charging or driving your vehicle\', and under the heading <b>\'Never attempt to add coolant yourself\'</b> it states: \' <b>The cooling system is a closed system. A trained technician must perform any required maintenance of the cooling system.</b>\' <b>Held:</b> any product name or spec code — Polestar publishes none for owner use on this car, and the generic \'ethylene glycol 50/50 premix\' figures on labor-guide sites are not a Polestar specification for this car. <b>Related verified fluid fact for this car:</b> its climate system uses <b>R1234yf</b> refrigerant (Polestar\'s own fluid-specifications pages for the Polestar 4; the car\'s Emergency Response Guide lists an 850 g charge) — that is the A/C system, not the coolant loop; do not confuse the two. A coolant-service warning means a workshop, not a top-up. No verified specific listing yet — grey rows.'
 }
-], [3120,3184,3193,3202,3211]);
+], [3121,3185,3194,3203,3212]);
 RPF_REGISTER("g|672", [
 {
 partId: 'serpentine-belt', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2024,
@@ -297,7 +297,7 @@ rows: [
 ],
 companion: 'Held-spec entry — the Turbo drive belt was held in Batch 266 and <b>stays held</b>: no Mazda or belt-maker (Gates/Mitsuboshi) page naming a 2.5T CX-5 belt number was retrieved this pass. The non-turbo belt (PY01-15-909A, existing entry) is a different number — do not carry it over to the Turbo. Confirm by VIN, and inspect the tensioner (separate entry) while the belt is off. No verified specific listing yet — grey rows.'
 }
-], [4218,4268]);
+], [4219,4269]);
 RPF_REGISTER("g|733", [
 {
 partId: 'key-fob-battery', make: 'Subaru', model: 'Outback', y0: 2020, y1: 2025,
@@ -369,7 +369,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> the access key fob takes a <b>CR2032 button battery, or equivalent</b>, carried from this catalog\'s live Ascent entries — labelled carried for 2026. <b>Trap carried from the live entry:</b> this car\'s books also document a plain remote transmitter taking a <b>CR1620</b> — match the cell to the key in YOUR hand, not to the model name. One cell per fob. Grey rows.'
 }
-], [4648,4656,8589,8711,8777,8811,18165]);
+], [4649,4657,8590,8712,8778,8812,18166]);
 RPF_REGISTER("g|746", [
 {
 partId: 'power-steering-fluid', make: 'Dodge', model: 'Journey', y0: 2011, y1: 2020,
@@ -411,7 +411,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: BOTH chassis tables of the genuine 2026 manual (6.4L p.352, 6.7L p.353) recommend <b>Mopar Power Steering Fluid +4 or Mopar ATF+4</b> for the power steering reservoir — hydraulic steering, not the Ram 1500\'s electric rack. On this truck the fluid is brake-assist critical too: the book\'s Hydraulic Brake Assist section states the power assist is provided by a hydro-boost system (see the brake-booster entry). ATF+4 here never makes it the transmission fluid — the transmissions take ZF ATF (gas) or ATF 818 (diesel). Unscoped, following the live 2025 convention. Grey rows.'
 }
-], [4747,11941,19531,19573]);
+], [4748,11942,19532,19574]);
 RPF_REGISTER("g|858", [
 {
 partId: 'engine-oil', make: 'Mazda', model: 'CX-5', engine: '2.5L', y0: 2017, y1: 2022,
@@ -433,7 +433,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 CX-30 Owner Manual figures as reproduced from that book (Scheduled Maintenance pp.9-6 to 9-8 and its Recommended Oil / Capacities tables, read first-hand this run) specify <b>SAE 0W-20</b> for the SKYACTIV-G 2.5, capacity <b>4.5 L (4.8 US qt) with filter / 4.3 L (4.5 US qt) without</b>; oil and filter every <b>10,000 mi / 12 months</b> normal, <b>5,000 mi / 6 months</b> severe — and on this car the severe schedule moves ONLY the oil row. The turbo takes a different oil (own entry). Grey rows.'
 }
-], [7351,18688]);
+], [7352,18689]);
 RPF_REGISTER("g|864", [
 {
 partId: 'lug-nuts', make: 'Nissan', model: 'Altima', engine: '2.5L', y0: 2019, y1: 2024,
@@ -495,7 +495,7 @@ rows: [
 ],
 companion: 'Spec entry — 2016 manual 8-38/39 and 2020/2023 manuals print <b>83 ft-lb (113 N·m)</b>; retighten after <b>600 miles (1,000 km)</b>, check at rotation (5,000 mi in 2016 book). <b>Conflict note:</b> a secondary torque site claims some early books print 112 N·m — the 2016 Nissan PDF read direct prints 113, so 113 is headlined; 83 ft-lb agrees. Nut thread/seat/part number not in manuals, none guessed. No verified specific listing yet — grey rows.'
 }
-], [7700,8378,8692,8773,8865,9183]);
+], [7701,8379,8693,8774,8866,9184]);
 RPF_REGISTER("g|871", [
 {
 partId: 'power-steering-fluid', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
@@ -517,7 +517,7 @@ rows: [
 ],
 companion: 'Spec entry — verified negative: this car\'s steering is <b>Motor Driven Power Steering (MDPS)</b>, an electric-assist rack the owner manual covers as MDPS — there is <b>no hydraulic pump, no reservoir and no power steering fluid to buy, check or change</b> on any 2021–2023 Santa Fe. <b>Trap:</b> a parts listing selling \'power steering fluid\' for this car is selling a fluid for a system the car does not have; heavy steering, a warning light or assist loss on an MDPS car is an electrical / steering-column diagnosis (battery voltage first), not a fluid top-up. Grey rows are placeholders only — there is no product for this entry by design.'
 }
-], [7944,8172]);
+], [7945,8173]);
 RPF_REGISTER("g|886", [
 {
 partId: 'lug-nuts', make: 'Ford', model: 'Explorer', engine: '3.0L EcoBoost', y0: 2020, y1: 2024,
@@ -539,7 +539,7 @@ rows: [
 ],
 companion: '<b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (wheel nut table): <b>bolt size M14 x 1.5, wheel nut torque 150 lb-ft (204 Nm)</b> — unchanged from this catalog\'s live 2021-2024 entries. Torque on clean, dry threads in a star pattern and re-check after 100 miles. Grey rows.'
 }
-], [8467,17551]);
+], [8468,17552]);
 RPF_REGISTER("g|987", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Fiat', model: '500e', motor: 'Electric', y0: 2024, y1: 2024,
@@ -561,7 +561,7 @@ rows: [
 ],
 companion: 'Brake system 5-25: <b>Electronic Parking Brake</b> — pull switch with pedal depressed to apply, EPB applies automatically if AUTO HOLD is on when the vehicle is turned off, releases automatically shifting P/N to R/D with engine on and pedal depressed. Click or electric brake motor whine is normal. Do not operate while moving except emergency; driving with EPB applied causes excessive pad and rotor wear. Rear-brake service mode procedure and actuator/caliper numbers HELD — do not force pistons on owner-book evidence. Grey rows.'
 }
-], [11251,11282]);
+], [11252,11283]);
 RPF_REGISTER("g|1077", [
 {
 partId: 'engine-oil', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
@@ -593,7 +593,7 @@ rows: [
 ],
 companion: '<b>Conflict disclosed, nothing settled:</b> the Ford 2026 Technical Specifications sheet prints <b>oil capacity/grade as 6 quarts for BOTH engines and names no grade at all</b> — yet this catalog verified from the Ford 2024 Transit manual that the PFDi sump is 12.0 US qt of 5W-30 against the EcoBoost 6.0 qt, and the same 2026 sheet demonstrably repeats older coolant figures (see the coolant entry), so it cannot referee a fill quantity. Dealer pages claiming 2026 figures were NOT used as verification. Viscosity, WSS specification and both capacities <b>HELD</b> until the 2026 manual oil pages are read — underfilling a 12-quart sump on an editorial sheet is exactly the harm to avoid. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
-], [12020,12311,22680]);
+], [12021,12312,22681]);
 RPF_REGISTER("g|1253", [
 {
 partId: 'brake-booster', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
@@ -785,7 +785,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no brake booster part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> booster specification can split by option content; diagnose the booster against the master cylinder and vacuum/electric assist fitted to YOUR truck and confirm by VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13409,14336,14471,14506,14551,14581,17608,20885,20924,21054,21222,21926,22001,22132,22173,22499,22539,22579,25661]);
+], [13410,14337,14472,14507,14552,14582,17609,20886,20925,21055,21223,21927,22002,22133,22174,22500,22540,22580,25662]);
 RPF_REGISTER("g|1284", [
 {
 partId: 'tie-rod-end', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2025, y1: 2025,
@@ -807,7 +807,7 @@ rows: [
 ],
 companion: 'Named outright in main item B pp.427-428 with the steering gearbox and boots. Inner vs outer, side and thread details not printed and HELD — never one vague tie rod listing. Boots and alignment in the job audit. Grey rows.'
 }
-], [13602,13631]);
+], [13603,13632]);
 RPF_REGISTER("g|1336", [
 {
 partId: 'transmission-filter', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -849,7 +849,7 @@ rows: [
 ],
 companion: 'The owner book prints turbo transaxle fluid quality (p.10-64) and capacity (p.10-65) but <b>no owner-serviceable filter, pan or gasket and no fluid-change interval</b> in the pages read — filter serviceability is <b>NEEDS CONFIRMATION</b> from Mazda service information before any filter kit is sold. The non-turbo car\'s 2025 fluid change (ATF A7) is a non-turbo fact and is never copied onto the turbo car, which stays ATF FZ. Grey rows.'
 }
-], [14097,14114,14233,14251]);
+], [14098,14115,14234,14252]);
 RPF_REGISTER("g|1352", [
 {
 partId: 'engine-mount', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -911,7 +911,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no engine-mount part number for either V8 in the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed for any position. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Engine Specifications, p.412), read first-hand this run, scopes this truck\'s gasoline engines as the <b>5.3L V8 (L84), VIN code D, and the 6.2L V8 (L87), VIN code L</b> — two different engines, so never assume mounts cross between them; confirm by position, engine and VIN. <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same mount numbers on this same basis; carried as corroboration only. Do NOT borrow a Tahoe/Suburban or Silverado/Sierra mount number for this truck until a GM source ties it to the 2025 Yukon by engine and VIN. Grey rows are placeholders only.'
 }
-], [14191,14224,20603,20844,25608,25631]);
+], [14192,14225,20604,20845,25609,25632]);
 RPF_REGISTER("g|1355", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -1013,7 +1013,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no high-pressure fuel pump part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> this engine family uses direct injection with a cam-driven high-pressure pump alongside the in-tank module (the live 2025 fuel-pump entry, batch 1311, carries the tank split 23.6 gal Base / 27.8 gal MAX, manual p.188); confirm by VIN — no F-150 pump number is borrowed. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [14223,17636,17637,20763,20871,20910,21003,22032,25607,25676]);
+], [14224,17637,17638,20764,20872,20911,21004,22033,25608,25677]);
 RPF_REGISTER("g|1633", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
@@ -1035,7 +1035,7 @@ rows: [
 ],
 companion: '<b>Interval verified for 2026, number held:</b> the genuine 2026 Duramax supplement\'s Maintenance Schedule (p.60) reads <b>Replace fuel filter every 36,000 km (22,500 mi), or every two years, or when the CHANGE FUEL FILTER message comes on, whichever comes first</b> — sooner with biodiesel use, excessive dust, off-road or extended towing (towing is this truck\'s home ground — do not stretch it). The supplement carries a full Fuel Filter Replacement procedure (p.24) and a fuel filter life display. <b>No filter part number is printed in the 2026 books read</b>, so none is headlined — confirm by VIN. Grey rows are placeholders only.'
 }
-], [19606,19774]);
+], [19607,19775]);
 RPF_REGISTER("g|2049", [
 {
 partId: 'ev-system-coolant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1087,7 +1087,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: the electric-drive cooling loops on the PowerBoost hybrid and Lightning forms are covered in the coolant-antifreeze entry - order from that entry. This general view exists so the coolant is findable under either tree name; the loops use the same Ford coolant family as the engine circuit on those forms, and the actual truck specification is the referee. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26645,29153,29344,30115,30336]);
+], [26646,29154,29345,30116,30337]);
 RPF_REGISTER("g|2070", [
 {
 partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
@@ -1169,7 +1169,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: these trucks steer with electric power assist (EPAS) - there is no hydraulic power steering pump and no power steering fluid service of the conventional kind (see the power-steering-pump entry, NOT EQUIPPED). This general view exists so the item is findable under either tree name; steering complaints on this range are diagnosed electrically and mechanically, never by topping up a reservoir that is not there. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27675,27888,28146,28354,28950,29348,29532,30343]);
+], [27676,27889,28147,28355,28951,29349,29533,30344]);
 RPF_REGISTER("g|2089", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
@@ -1211,4 +1211,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> turbo outlet sealing IS fitted on the KR15DDT (2022-2025) and does not exist on the PR25DD (2021); no O-ring number was verified in this build, so none is printed - an outlet leak is proven by boost / soot / whistle evidence at the joint before the turbo is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29787,30449,30830,31046]);
+], [29788,30450,30831,31047]);

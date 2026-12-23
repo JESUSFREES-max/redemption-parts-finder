@@ -154,4 +154,4 @@ rows: [
 ],
 companion: 'Spec entry — the new-generation PHEV still has <b>NO CVT</b>: its twin-motor transaxle check in the 2023 PDI TSB directs <b>DiaQueen ATF SP III, MZ320200</b>, and the same TSB lists <b>CVT Fluid J4 MZ320185</b> separately (for the oil cooler circuit) — the two fluids do NOT interchange. Scoped to 2023 — 2024–2025 not yet verified. No verified specific listing yet — grey rows.'
 }
-], [2150,2151,2152,2153,2154,2155,2156,2157,2158,2159,2160,2161,2162,2163,2164]);
+], [2151,2152,2153,2154,2155,2156,2157,2158,2159,2160,2161,2162,2163,2164,2165]);

@@ -19,7 +19,7 @@ rows: [
 ],
 companion: 'Spec entry — the owner\'s manual specifies <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5</b> for both axles: <b>front 1.23 qt</b>; <b>rear 7.22 qt</b> without the differential lock, <b>6.87 qt</b> with it (Overtrail locker trucks take the smaller fill). <b>Trap:</b> the transfer case takes a DIFFERENT oil (Transfer Gear Oil LF — separate entry), never this one. No verified specific listing yet — grey rows.'
 }
-], [2497,2507]);
+], [2498,2508]);
 RPF_REGISTER("g|574", [
 {
 partId: 'cabin-air-filter', make: 'Kia', model: 'Niro EV', motor: 'Electric', y0: 2019, y1: 2025,
@@ -41,7 +41,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>held honestly: no cabin filter part number is printed for this car yet.</b> The Kona Electric manuals verify the service in both generations: the filter sits <b>behind the glove box</b> — Gen1 procedure: open the glove box, remove the stoppers on both sides and the support strap, \' <b>Remove the climate control air filter case while pressing the lock on the right side of the cover</b>\', replace the filter, and install the new one with the <b>arrow facing downwards</b>. Gen2\'s schedule is explicit: <b>inspect every 8,000 miles / 12 months, replace every 16,000 miles / 24 months</b>, repeating — sooner in dusty conditions; a Gen1-specific numeric interval could not be verified from the Gen1 book this pass, so it is held rather than borrowed from Gen2 (\'replace the filter according to the Maintenance Schedule\'). There is no engine air filter on this car (no combustion engine). Aftermarket filter crosses for this car conflict with each other and none comes from a Hyundai source naming the Kona Electric, so none is printed. No verified specific listing yet — grey rows.'
 }
-], [3439,3448]);
+], [3440,3449]);
 RPF_REGISTER("g|586", [
 {
 partId: 'brake-fluid', make: 'Nissan', model: 'Armada', y0: 2025, y1: 2025,
@@ -143,7 +143,7 @@ rows: [
 ],
 companion: 'Verified for 2021 from the <b>2021 Frontier Owner\'s Manual fluids table (p.10-3)</b>, read first-hand this run: <b>Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3</b>, with no capacity printed (the reservoir is filled to MAX, not by volume; the manual notes the genuine fluid is available in mainland U.S.A. through a NISSAN dealer). Use only new fluid from a sealed container — brake fluid absorbs moisture from the air and its boiling point falls — and never DOT 5 silicone. The bottle number is HELD — the DOT 3 approval wording above is the headline. Grey rows.'
 }
-], [3525,3534,7823,8685,18777,18821,19479,20943,24689,24730]);
+], [3526,3535,7824,8686,18778,18822,19480,20944,24690,24731]);
 RPF_REGISTER("g|651", [
 // Batch 332: Ford Bronco depth (11) + Toyota Tundra depth (11) — built 2026-12-08.
 {
@@ -197,7 +197,7 @@ rows: [
 ],
 companion: 'Spec entry — the Bronco Sport manuals\' 2.0L oil page specifies <b>Motorcraft SAE 5W-30 (XO-5W30-Q1SP) meeting WSS-M2C961-A1</b>, capacity <b>5.5 qt (5.2 L) including the oil filter</b> (2022 manual read directly; Ford\'s 2021 Bronco Sport technical specifications sheet agrees at 5.5 qt). The 2.0L does NOT take the 1.5L\'s 5W-20 — the two engines have different oil specs on this car. Filter is FL-910-S (separate entry). No verified specific listing yet — grey rows.'
 }
-], [4020,4021,4298,4357,5641]);
+], [4021,4022,4299,4358,5642]);
 RPF_REGISTER("g|903", [
 {
 partId: 'valve-cover-gasket', make: 'Chevrolet', model: 'Impala', engine: '2.5L 4-cyl', y0: 2016, y1: 2019,
@@ -239,7 +239,7 @@ rows: [
 ],
 companion: 'DRiV/FEL-PRO maker line: <b>VS 50961 R-1 Terrain 2018-2020 2.0L 1998cc, qty 1</b> — exact 2.0T availability, no 2021-on 2.0T exists. Confirm tube seals included before teardown. No verified specific listing yet — grey rows.'
 }
-], [9303,9556,9557,9658]);
+], [9304,9557,9558,9659]);
 RPF_REGISTER("g|913", [
 {
 partId: 'valve-cover-gasket', make: 'Dodge', model: 'Charger', engine: '5.7L V8', y0: 2015, y1: 2023,
@@ -265,7 +265,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'DRiV/FEL-PRO lists <b>VS 50625 R Challenger 5.7L 2009–2023</b> (separate 6.4L 2011–2023 and 6.2L 2015–2023 lines also read, not scoped to this 5.7L entry), qty 1 set. Grommets are a separate line elsewhere — do not assume they are in the box. Inspect coil boots and PCV. No verified specific listing yet — grey rows.'
 }
-], [9324,9485]);
+], [9325,9486]);
 RPF_REGISTER("g|958", [
 {
 partId: 'radiator-cap', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2025, y1: 2025,
@@ -297,7 +297,7 @@ rows: [
 ],
 companion: '<b>Held on the rating, carried on the rule:</b> the 2025 layer verified <b>electric vehicle cooling system pressure caps are tamper-resistant and must be fully installed on the coolant surge tanks at all times</b>; coolant only by a qualified technician. There are separate HV battery, power-electronics and cabin-heater loops — <b>not one radiator cap</b> like a gas Honda. Pressure rating and cap numbers were never verified — HELD. Grey rows are placeholders only.'
 }
-], [10877,10913,21214]);
+], [10878,10914,21215]);
 RPF_REGISTER("g|991", [
 {
 partId: 'chassis-lubrication', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2025, y1: 2025,
@@ -339,7 +339,7 @@ rows: [
 ],
 companion: 'Spec <b>verified for 2026</b>: the 2026 manual Recommended Fluids table (p.291) specifies <b>chassis lubrication — lubricant meeting requirements of NLGI #2, Category LB or GC-LB</b> (hood latch assembly takes the same spec); key lock cylinders and hinges take Multi-Purpose Lubricant, Superlube. This is a specification entry, not a grease part-number claim. Grey rows.'
 }
-], [11331,11662,11734,20500]);
+], [11332,11663,11735,20501]);
 RPF_REGISTER("g|1197", [
 {
 partId: 'spark-plugs', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
@@ -361,7 +361,7 @@ rows: [
 ],
 companion: 'Booklet Additional Maintenance table, Jetta named in the 2025 schedule summaries: <b>spark plugs every 80,000 miles or 6 years</b> — the Golf R in the same table is 40,000/4 years, do not borrow its interval or plug. Four plugs, replaced as a set. <b>Number HELD for 2025:</b> this catalog carries VW 05E 905 602 = NGK ILKER7A8EGS (95929) for 2022-2024 with its own VIN caveat; no 2025 primary confirms it — <b>NEEDS CONFIRMATION</b>. Gap and torque also held. Grey rows.'
 }
-], [12933,14268]);
+], [12934,14269]);
 RPF_REGISTER("g|1345", [
 {
 partId: 'wheel-hub-assembly', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -433,7 +433,7 @@ rows: [
 ],
 companion: '<b>Verified for 2024:</b> the 2024 Sportage book\'s Tires and wheels table, read first-hand this run via its published transcription, prints the wheel lug nut torque for any wheel work on this car: <b>79 ~ 94 lbf-ft (11 ~ 13 kgf-m, 107 ~ 127 N-m)</b>. Hub and bearing numbers, bolt patterns and ABS tone integration are <b>not printed</b> in that book — HELD by corner, drive and VIN; driven vs non-driven hub sameness (front hubs drive on both cars; the rear hubs drive only on AWD) is <b>NEEDS CONFIRMATION</b> — never sell a front hub for a rear corner, or an FWD rear hub for an AWD car, on look-alike. Grey rows.'
 }
-], [14177,14204,22508,22548,22588,22630,25589]);
+], [14178,14205,22509,22549,22589,22631,25590]);
 RPF_REGISTER("g|1381", [
 {
 partId: 'cooling-fan', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
@@ -475,7 +475,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a cooling-fan number for the 2026 Ioniq 5. Fan/shroud splits with trim and heat-pump equipment are service data, HELD by VIN; an EV6 fan module is <b>NEEDS CONFIRMATION</b>, never assumed interchangeable. Grey rows are placeholders only.'
 }
-], [14610,14755,14820,22072]);
+], [14611,14756,14821,22073]);
 RPF_REGISTER("g|1391", [
 {
 partId: 'front-brake-pads', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
@@ -537,7 +537,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a pad set number to the 2026 U11, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front pad set <b>34106876245</b> from BMW NA\'s F48 bulletin — carried only. Pads split by trim and brake option: the M35i\'s brakes are not assumed to be the xDrive28i\'s — read the caliper and order by VIN and brake option. Pads are replaced as an <b>axle set</b>. Grey rows are placeholders only.'
 }
-], [14686,15869,22986,23014,23052,23168]);
+], [14687,15870,22987,23015,23053,23169]);
 RPF_REGISTER("g|1452", [
 {
 partId: 'washer-fluid', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
@@ -569,7 +569,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> the reservoir capacity — no Porsche primary source read this run prints one for 2026, so none is published; fill to the neck and check for leaks if the level drops repeatedly. Fill the washer reservoir with <b>windshield washer fluid only</b> (a water/washer-fluid mix suited to the season; never engine coolant, never plain water in freezing weather). Headlight-washer cars draw from the same reservoir (carried context from the 2025 layer). Grey rows are placeholders only.'
 }
-], [15459,15529,23109]);
+], [15460,15530,23110]);
 RPF_REGISTER("g|1519", [
 {
 partId: 'ac-compressor', make: 'Mercedes-Benz', model: 'S-Class', y0: 2025, y1: 2025,
@@ -591,7 +591,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a part number for this item on the 2026 car. Compressor numbers are HELD by VIN. (Refrigerant spec itself is already catalogued for 2022-2025 and is not repeated or re-dressed here.) Grey rows are placeholders only.'
 }
-], [16558,22383]);
+], [16559,22384]);
 RPF_REGISTER("g|1817", [
 {
 partId: 'ignition-coils', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
@@ -623,4 +623,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a coil number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. One pencil coil per cylinder (4 total), each on its plug; there are no plug wires. Confirm by VIN in the Subaru parts catalog and match against the part removed before ordering; swap a suspect coil to another cylinder to see whether the misfire follows it before buying anything. Grey rows are placeholders only.'
 }
-], [22644,22724,22765]);
+], [22645,22725,22766]);

@@ -31,7 +31,7 @@ rows: [
 ],
 companion: 'Set of 4. Mopar <b>68292346AA</b> (Fiat cross 50051491) is the 2.0L Hurricane plug — cross data names the <b>Jeep Cherokee 2.0 L4</b> for this number alongside the Wrangler JL 2.0L, where this catalog already verifies it as the <b>NGK ILZKR7G7G (stock 90219)</b>, pre-gapped 0.026 in. The Cherokee owner\'s manual puts the 2.0L plug interval at <b>60,000 miles</b> (the 2.4L/3.2L run 100,000). <b>Traps:</b> the 3.2L plug SP149125AE and the 2.4L plug SP148183AB do NOT fit this engine. No verified specific listing yet — grey rows.'
 }
-], [497,2295,2989]);
+], [498,2296,2990]);
 RPF_REGISTER("g|182", [
 {
 partId: 'spark-plugs', make: 'Lexus', model: 'IS', y0: 2014, y1: 2017,
@@ -83,7 +83,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'Set of <b>8</b>, iridium. The owner\'s manual specifies <b>DENSO FK20HBR11</b> (stock 3473), gap <b>0.043 in. (1.1 mm) — do NOT adjust</b>; Lexus 90919-01249 is the same plug in a Lexus box (the Lexus Fast Moving Parts Catalog names that pairing). Lexus\'s schedule calls for the first replacement at <b>60,000 miles</b>. The DENSO Iridium TT (4705) is DENSO\'s own listed performance alternative for this car — a sharper spark, but a shorter service life than the long-life OE plug, so the OE-spec plug leads. <b>Buy genuine:</b> this plug is one of the most counterfeited DENSO numbers — the grey rows below mean we have not verified a listing we trust yet, and a too-cheap set of 8 is the classic fake. <b>Traps:</b> 90919-01247 / FK20HR11 (the V6 2GR plug) and SK20HR11 do NOT fit this direct-injection V8. <b>Held:</b> no NGK plug could be verified for the 1UR-FSE by name, so no NGK row is guessed. All rows grey for now — verified listings are the follow-up hunt.'
 }
-], [691,699,1302]);
+], [692,700,1303]);
 RPF_REGISTER("g|240", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'A4', y0: 2017, y1: 2024,
@@ -155,7 +155,7 @@ rows: [
 ],
 companion: 'One element serves the FY Q5 family — Audi <b>8W0133843C</b>, maker cross <b>MANN C 17 013</b>. Disclosure: verified for the Q5 FY by name in this catalog twice over (live 2018-2024 Q5 entry: MANN fitment data listing the Q5 2018-2024 and dealer-catalog Q5 pages; live SQ5-scoped entry: MANN\'s C 17 013 list names the Q5, Q5 PHEV and SQ5 2018-2025 on the one element — the FY platform shares the airbox). <b>Traps:</b> 4M0133843C is the Q7 filter; the B8 numbers 8R0133843K / 8K0133843M do NOT fit the FY. If the old element carries a different number, trust the old element and confirm by VIN. Grey rows.'
 }
-], [1150,1252,1309,1499,15322,15584]);
+], [1151,1253,1310,1500,15323,15585]);
 RPF_REGISTER("g|498", [
 {
 partId: 'reduction-gear-fluid', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2024,
@@ -237,7 +237,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>Motorcraft MERCON ULV, XT-12-QULV, specification WSS-M2C949-A</b>, carried from this catalog\'s live 2025 Maverick EcoBoost entry (2025 manual p.175) and labelled carried for 2026 — the 2026 book\'s Automatic Transmission Fluid Capacity and Specification section sits at p.179 (table of contents read this run) but its contents were not read first-hand. MERCON LV and MERCON V are different fluids and are not substitutes for ULV. The 2026 schedule (as reproduced in dealer material read this run) puts the automatic transmission fluid change at 150,000 mi. The Lobo\'s 7-speed is a distinct gearbox — its fluid is <b>NEEDS CONFIRMATION</b> by VIN before service. No refill capacity is claimed. Grey rows.'
 }
-], [3026,3035,5463,5990,6093,14411,15288,18257]);
+], [3027,3036,5464,5991,6094,14412,15289,18258]);
 RPF_REGISTER("g|611", [
 // Batch 318: Honda Fit 2015-2020 depth (10) + Nissan Murano 2015-2024 depth (10) — built 2026-12-08.
 {
@@ -287,7 +287,7 @@ note: 'V6 cars: <b>SAE 0W-20</b>, capacity <b>4.5 US qt (4.3 L) with filter</b> 
 },
 companion: 'Spec entry — the TLX owner\'s manual (2018 manual, Specifications) recommends <b>Genuine Acura Motor Oil 0W-20</b> or API Premium-grade 0W-20 detergent oil. Capacities with filter: <b>2.4L — 4.4 US qt (4.2 L); 3.5L V6 — 4.5 US qt (4.3 L)</b>. <b>Held:</b> the 2021–2025 TLX (2.0T / Type S 3.0T) oil grade and capacity could not be verified from the manual this pass — aggregator figures conflict (4.6 vs 5.1 qt for the 2.0T), so no 2021+ oil figure is printed anywhere in this catalog yet. No verified specific listing yet — grey rows.'
 }
-], [3720,3762]);
+], [3721,3763]);
 RPF_REGISTER("g|642", [
 {
 partId: 'wiper-blades', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
@@ -309,7 +309,7 @@ rows: [
 ],
 companion: 'Front sizes <b>26 in driver / 18 in passenger</b> from Bosch product data for the Taos (Bosch front-left 26 in and 18 in blade data as published on retailer Bosch listings; Bosch\'s own fitment page did not load this pass — the same evidence tier as this catalog\'s Ascent wiper entry). <b>Rear blade HELD:</b> retailer Bosch-data listings give an 11.0 in rear size while other wiper-set data claims 12 in — the conflict is unresolved on primary sources, so no rear size is printed as settled; measure the old rear blade before ordering. VW\'s manual prints no blade lengths. No verified specific listing yet — grey rows.'
 }
-], [3942,3953]);
+], [3943,3954]);
 RPF_REGISTER("g|657", [
 {
 partId: 'wiper-blades', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
@@ -341,7 +341,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no blade set is printed as settled for this car yet, on purpose:</b> no genuine A-number and no maker\'s-own-catalog size for the H247 was retrieved this pass, and the commonly quoted 26 in / 19 in front pair traces to non-primary sources whose OE cross (A2468201345) belongs to the previous-generation X156 car — it is not carried over. <b>Measure your front and rear blades before ordering</b>, or confirm the genuine blade numbers by VIN at a Mercedes dealer. No verified specific listing yet — grey rows.'
 }
-], [4065,4090,4112]);
+], [4066,4091,4113]);
 RPF_REGISTER("g|1279", [
 {
 partId: 'ac-condenser', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
@@ -363,7 +363,7 @@ rows: [
 ],
 companion: 'Middle core of the radiator/condenser/intercooler stack pp.522/526. Manual and automatic A/C systems pp.442/447; refrigerant type/charge are a live held entry (underhood label only) — no charge figure invented here. Desiccant integration and seals HELD. Grey rows.'
 }
-], [13578,13616]);
+], [13579,13617]);
 RPF_REGISTER("g|1430", [
 // Batch 818: Toyota Grand Highlander 2025 — built 2026-12-11.
 {
@@ -396,7 +396,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>engine model T24A-FTS, 4-cylinder in line, 4-cycle gasoline with turbocharger, bore and stroke 3.44 x 3.92 in (87.5 x 99.5 mm), displacement 146.0 cu in (2393 cm3), valve clearance automatic adjustment, drive belt tension automatic adjustment</b> — carried from this catalog live 2025 Grand Highlander gas entry (2025 gas book OM0E111U, Specifications p.521); the 2026 gas book pages read this run did not include its engine table, so the table is labelled carried for 2026, confirm by VIN. No output figure is headlined — the owner books print none on this page. This is the Grand Highlander — do NOT use regular Highlander figures. Grey rows.'
 }
-], [15243,15275,18283]);
+], [15244,15276,18284]);
 RPF_REGISTER("g|1466", [
 {
 partId: 'transmission-fluid', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
@@ -458,7 +458,7 @@ rows: [
 ],
 companion: 'Verified existence, held specification — the same posture as the Batch 1258 S68 entry and the live 2025/2026 engine-null layers. The gearbox itself is verified for the 2024 xDrive40i: <b>EPA FuelEconomy.gov certifies the 2024 xDrive40i with an Automatic (S8)</b> and BMW\'s technical data prints an <b>8-speed automatic</b> for the car. But <b>no 2024 primary source names an ATF specification, a fluid number or a capacity</b> — the 2024 Owner\'s Manual contains no transmission-fluid specification — so none is headlined and none is carried from 2025, 2026 or any other year. Service is by VIN through BMW channels; do not fill on a generic ATF claim. Grey rows are placeholders only.'
 }
-], [15479,15700,16577,22892,25015,25031]);
+], [15480,15701,16578,22893,25016,25032]);
 RPF_REGISTER("g|1590", [
 {
 partId: 'transfer-case-fluid', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
@@ -500,7 +500,7 @@ rows: [
 ],
 companion: '<b>4WD trucks only. Split verdict, stated plainly:</b> the 2026 combined Yukon/Yukon XL manual verifies the <b>capacity — 1.6 US qt (1.5 L)</b> — but its Recommended Fluids table lists the transfer case as <b>see your dealer</b>: GM names no fluid specification in this book, so <b>none is printed here</b>. Do not pour a generic ATF or gear oil on a forum\'s say-so; confirm the fluid by VIN at a GM parts counter. Grey rows are placeholders only.'
 }
-], [19105,19241,19290,21247]);
+], [19106,19242,19291,21248]);
 RPF_REGISTER("g|1714", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
@@ -532,7 +532,7 @@ rows: [
 ],
 companion: 'Service <b>verified for 2026, number held</b>: the 2026 manual\'s Owner Checks (p.290) order <b>Air Conditioning Desiccant replacement every seven years</b> — the system requires it for longevity and efficient operation, and the book calls the service complex (dealer). The headlamp-fogging desiccant mentioned elsewhere in the book is a DIFFERENT part — do not merge them. No desiccant number was printed in a 2026 source read this run. Grey rows are placeholders only.'
 }
-], [20555,20572,20640]);
+], [20556,20573,20641]);
 RPF_REGISTER("g|1796", [
 {
 partId: 'blower-motor', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
@@ -554,7 +554,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
-], [22385,22432]);
+], [22386,22433]);
 RPF_REGISTER("g|1999", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -766,7 +766,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> an alternator IS fitted on every form in this range; no alternator number was verified in this build, so none is printed - output rating follows the engine and electrical package fitted (towing and auxiliary loads differ), and an alternator is condemned on proven charge-output or diode evidence, never on a battery light alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28901,29307,29625,29850,30051,30271,30676,31269,31438]);
+], [26144,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28808,28902,29308,29626,29851,30052,30272,30677,31270,31439]);
 RPF_REGISTER("g|2061", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1018,4 +1018,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted on forms in this range; no bulb size was verified first-hand in this build, so no size is printed as settled - the bulb chart for the actual vehicle is the referee. LED swap caveat where an LED upgrade is fitted: turn signals can hyperflash without an LED-rated flasher or load resistors. LED upgrade row owed as De’s Pick behind the best-value gate. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26681,26872,27089,27311,27521,27742,27957,28162,28366,28582,28781,28984,29198,29385,29518,29717,29923,30138,30359,30560,30756,30942,31089,31212,31526]);
+], [26682,26873,27090,27312,27522,27743,27958,28163,28367,28583,28782,28985,29199,29386,29519,29718,29924,30139,30360,30561,30757,30943,31090,31213,31527]);

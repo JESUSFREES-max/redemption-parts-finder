@@ -69,4 +69,4 @@ rows: [
 ],
 companion: 'Spec: <b>DOT 4 LV</b> (low-viscosity DOT 4, ISO 4925 Class 6) — BMW\'s own service-scope catalog for this car lists <b>Brake fluid DOT4 LV, low viscosity</b> as its brake-fluid item, BMW USA\'s booklet carries brake-fluid service for the Z4 M40i (G29), and BMW AG\'s own part table identifies <b>83132405977</b> as the 1-litre DOT 4 LV bottle (ISO 4925 Class 6). Maker cross: <b>Pentosin DOT 4 LV</b>. <b>Traps:</b> ordinary non-LV DOT 4 is not the specified fluid for this car\'s DSC/ABS hydraulics, and silicone DOT 5 is never approved by BMW.'
 }
-], [1562,1563,1564,1565,1566,1567]);
+], [1563,1564,1565,1566,1567,1568]);

@@ -48,7 +48,7 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+Spark+Plugs&mkcid
 ],
 companion: 'Set of 4, iridium — replace at 75,000 miles on the PHEV. Mazda\'s CX-70 Plug-In Hybrid manual data names <b>PE5R-18-110-A</b> for the 2.5L PHEV; NGK\'s ILKAR7L11 (94124) is the verified plug-maker equivalent and leads here. <b>Trap:</b> the 3.3L Turbo six takes H302-18-110 — a completely different plug.'
 }
-], [663,876,879]);
+], [664,877,880]);
 RPF_REGISTER("g|185", [
 {
 partId: 'oil-filter', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2013,
@@ -79,7 +79,7 @@ url: 'https://www.ebay.com/itm/407254930296?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Top-mount cartridge — Mopar <b>68079744AD</b> (MO-744; the TSB chart prints the earlier 68079744AC suffix). FCA TSB 09-003-13 names the (JC) Journey in its models list for this filter. <b>Warning:</b> the 2014+ Pentastar cartridge (68191349AC) is NOT interchangeable with this one — FCA says the wrong filter can cause permanent engine damage. The Journey never took a spin-on filter on the 3.6L.'
 }
-], [703,722]);
+], [704,723]);
 RPF_REGISTER("g|422", [
 {
 partId: 'coolant-antifreeze', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
@@ -101,7 +101,7 @@ rows: [
 ],
 companion: 'Spec entry — Volvo\'s own V90 support pages prescribe <b>Volvo-approved premixed coolant</b>; if concentrated coolant is used, mix it <b>50% with water of approved quality</b>. Never mix in a universal coolant: Volvo warns non-approved coolant can impair the cooling system and damage the engine. The T8 / Recharge has more than one cooling circuit — top up only the circuit you opened. <b>Held:</b> the Genuine concentrate bottle number (31439721) was verified for the XC60/V60 but was NOT re-verified for the V90 by name in a primary source this pass, so it is not printed here. No verified specific listing yet — grey rows.'
 }
-], [2461,2472]);
+], [2462,2473]);
 RPF_REGISTER("g|708", [
 {
 "partId": "tire",
@@ -159,7 +159,7 @@ RPF_REGISTER("g|708", [
 ],
 "companion": "Spec entry — the NX 350h manual's Tires and wheels table: <b>235/60R18 103H</b> on 18×7½J wheels or <b>235/50R20 100V</b> on 20×7½J, both at <b>33 psi cold front and rear</b> (add 6 psi front and rear on the 20-inch fitment for sustained driving above 100 mph where legal). The door-jamb label is the final authority for your trim. No verified specific listing yet — grey rows."
 }
-], [4484,4494]);
+], [4485,4495]);
 RPF_REGISTER("g|800", [
 {
 partId: 'differential-fluid', make: 'Infiniti', model: 'QX60', y0: 2022, y1: 2025,
@@ -211,7 +211,7 @@ rows: [
 ],
 companion: '2026 Nissan Murano Owner\'s Manual OM26EA 0Z53U0 (©2025 Nissan North America; official book read via disclosed mirror — Nissan USA manuals selector is dynamic) p.557, AWD cars: <b>Hypoid Super Semi-synthetic API GL-5, SAE 75W-90</b>, with the book\'s warning that any other differential oil may cause malfunctions — a real change from the 2015-2024 book\'s conventional (non-synthetic) 80W-90, so never buy by model habit. No capacity printed. The 2026 schedule (p.543) inspects differential gear oil at 60,000 mi on AWD. Grey rows.'
 }
-], [5956,6129,12810,18324,21852]);
+], [5957,6130,12811,18325,21853]);
 RPF_REGISTER("g|921", [
 {
 partId: 'lug-nuts', make: 'Buick', model: 'Envision', y0: 2019, y1: 2020,
@@ -243,7 +243,7 @@ rows: [
 ],
 companion: '2021 p.389 and 2022 p.395: <b>190 N·m/140 lb-ft</b>, both engines/drivetrains (2024 book reads the same; 2020/2023 tables not read). Compact spare pressure is on the placard/manual tire section — check before a trip. No verified specific listing yet — grey rows.'
 }
-], [9548,9577,9578]);
+], [9549,9578,9579]);
 RPF_REGISTER("g|971", [
 {
 partId: 'windshield', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2024, y1: 2024,
@@ -265,7 +265,7 @@ rows: [
 ],
 companion: '2026 manual pp.318-319: with front camera sensor for Advanced Driver Assistance Systems, <b>a GM replacement windshield is recommended</b>, installed to GM specifications for proper alignment or systems may not work/display messages. Three-wiper upright glass; calibration, HUD/acoustic variants and number HELD. Grey rows.'
 }
-], [11014,11042]);
+], [11015,11043]);
 RPF_REGISTER("g|1055", [
 {
 partId: 'headlight-assembly', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
@@ -297,7 +297,7 @@ rows: [
 ],
 companion: 'Manual p.470: low and high beam headlights are lettered <b>LED type, consult dealer for replacement</b> — no headlight bulb to sell. Aim adjustment p.455. Equipment-level interchange NEEDS CONFIRMATION; numbers/modules HELD. Grey rows.'
 }
-], [11860,11888,11976]);
+], [11861,11889,11977]);
 RPF_REGISTER("g|1085", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
@@ -350,7 +350,7 @@ rows: [
 ],
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Engine Specifications table (Technical Data p.438) prints <b>5.3L V8 (L84), VIN code D</b> — the ONLY 5.3L in the 2024 book (no L82 line) — spark plug gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, gaps preset — re-gapping not recommended; the eighth VIN character is the engine code. <b>Output HELD:</b> the manual prints no horsepower or torque, so none is headlined. Other engines are different designs; interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12045,12191,12608,18194,24973]);
+], [12046,12192,12609,18195,24974]);
 RPF_REGISTER("g|1152", [
 {
 partId: 'serpentine-belt', make: 'Buick', model: 'Encore GX', y0: 2025, y1: 2025,
@@ -412,7 +412,7 @@ rows: [
 ],
 companion: 'Routings <b>verified for 2026, number held</b>: Technical Data (p.298) prints <b>separate Engine Drive Belt Routing diagrams for the 1.2L L3 and the 1.3L L3</b> — separate diagrams do not by themselves prove every pulley differs, and shared appearance would not prove the same belt, so interchange is <b>NEEDS CONFIRMATION</b> by VIN. Belt, tensioner and idler numbers and any inspection interval are HELD. This is the ACCESSORY belt — not the 1.2L\'s internal timing/oil-pump belts (own entry). Grey rows are placeholders only.'
 }
-], [12422,12918,13308,14589,19419,20641]);
+], [12423,12919,13309,14590,19420,20642]);
 RPF_REGISTER("g|1233", [
 {
 partId: 'engine-oil', make: 'Cadillac', model: 'Escalade', engine: '6.2L V8', y0: 2025, y1: 2025,
@@ -454,7 +454,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual (p.313) prints <b>Use SAE 0W-20 viscosity grade engine oil for the 6.2L L87 Engine</b> with full synthetic oils meeting the <b>dexos1</b> specification, and its Capacities table (p.398) prints <b>engine oil with filter 7.6 L / 8.0 qt</b> (one row, both V8s). Check the level every 400 mi; change on the Oil Life System, at least once a year; no additives or flushes. Do not use this dexos1/0W-20 entry for the LT4 — the V takes dexosR 0W-40 (separate entry). Grey rows.'
 }
-], [13286,14297,14298,19389]);
+], [13287,14298,14299,19390]);
 RPF_REGISTER("g|1521", [
 {
 partId: 'engine-oil', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2026, y1: 2026,
@@ -496,7 +496,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2027</b> from Kia\'s official 2027 Telluride Hybrid owner\'s manual (LQ2AH) Recommended lubricants and capacities page on ownersmanual.kia.com (read first-hand): <b>Smartstream G2.5 T-GDi HEV, full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6, 6.13 US qt (5.8 L) drain and refill</b> — identical grade and capacity to the gas car, verified in the Hybrid\'s own book, not assumed from it. Never add oil additives. Confirm the final level on the dipstick. Grey rows.'
 }
-], [16932,17096,17427,17444]);
+], [16933,17097,17428,17445]);
 RPF_REGISTER("g|1538", [
 {
 partId: 'engine-oil', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2026, y1: 2026,
@@ -528,7 +528,7 @@ rows: [
 ],
 companion: '<b>Verified for the 2026 Hybrid:</b> Subaru\'s official 2026 Getting Started Guide — one book covering both cars — prints the single oil specification for the model: <b>only use 0W-16 synthetic engine oil, 4.7 US quarts during an oil and filter change</b>, with 0W-20 conventional allowed for replenishment only; and a Subaru retailer\'s study of the <b>2026 Forester Hybrid owner\'s manual (printed pp.536-539)</b>, read first-hand this run, confirms the Hybrid manual\'s oil entry is <b>identical: 0W-16 synthetic, 4.7 qt with filter, 4.4 qt oil only, 1.1 qt L-to-F</b>. Interval per the 2026 Hybrid booklet: <b>every 6,000 mi or 6 months</b> (3,000 / 3 months severe). The certification marks (GF-6B / GF-6A / API SP Resource Conserving) are the gas manual\'s printed wording (2026 gas book, p.550) — the Hybrid book\'s marks page was not paged, so they are stated as the shared specification, not quoted from the Hybrid book. No verified specific listing yet — grey rows.'
 }
-], [17136,17386,17418]);
+], [17137,17387,17419]);
 RPF_REGISTER("g|1542", [
 {
 partId: 'pcv-valve', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
@@ -600,7 +600,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no pcv valve part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> confirm by VIN; no PCV number or service interval is printed in the 2025 owner manual read first-hand in the batch 1311 run. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [17193,20874,20913,21006,21105,21956,25680]);
+], [17194,20875,20914,21007,21106,21957,25681]);
 RPF_REGISTER("g|1587", [
 {
 partId: 'transmission-fluid', make: 'Ram', model: '1500', y0: 2026, y1: 2026,
@@ -642,7 +642,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s 6.4L Chassis Fluids table (p.352) states for the <b>8-Speed Automatic 8HP75: use only Mopar ZF 8 & 9 Speed ATF, or equivalent</b>, warning the wrong fluid may affect function or performance. <b>Not ATF+4 and not ATF 818</b> — the book assigns ATF 818 to the diesel\'s TorqueFlite (own entry). Capacity, pan and filter numbers HELD. Grey rows.'
 }
-], [19078,19354,19524,19566]);
+], [19079,19355,19525,19567]);
 RPF_REGISTER("g|1644", [
 // Batch 932: GMC Sierra 2500HD 2026 completion layer — built 2026-12-13.
 {
@@ -665,7 +665,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Chevrolet/GMC 6.6L Duramax Diesel Engine Supplement (86595977 C, read first-hand this run) prints at p.65: <b>Engine 6.6L 8-Cylinder Turbo Diesel (L5P Engine), VIN Code Y, Type V8</b>. Output is not printed in the supplement; GM\'s own Powered Solutions L5P specification and GMC\'s 2026 Sierra HD pages rate this engine <b>470 hp at 2,800 rpm and 975 lb-ft at 1,600 rpm</b>, compression 16.0:1, common-rail direct injection, B20 compatible. <b>3500HD capability (GMC\'s own 3500 HD spec highlights, read first-hand this run):</b> with this engine in a <b>Regular Cab long-bed dual-rear-wheel</b> truck, max available gooseneck/fifth-wheel towing is <b>36,000 lb</b> and max available payload <b>7,290 lb</b>; Crew Cab DRW rates 31,440 lb gooseneck and 6,658 lb payload, Double Cab DRW 31,580 lb and 6,820 lb — configuration decides, and the truck\'s own labels govern. <b>Trap:</b> the same 6.6L displacement as the L8T gasoline V8 — a completely different engine. Grey rows.'
 }
-], [19639,19817]);
+], [19640,19818]);
 RPF_REGISTER("g|1942", [
 {
 partId: 'torque-converter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -897,4 +897,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a torque converter IS fitted on every automatic form in this range; no converter number was verified in this build, so none is printed - converter form follows the engine and transmission fitted, and a converter is condemned on proven shudder, lockup or contamination evidence, never on mileage alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28927,29415,29643,29883,30091,30312,30528,30716,30910,31079,31295,31477]);
+], [25899,26184,26336,26828,26982,27199,27408,28059,28250,28476,28713,28928,29416,29644,29884,30092,30313,30529,30717,30911,31080,31296,31478]);

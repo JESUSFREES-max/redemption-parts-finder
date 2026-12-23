@@ -91,7 +91,7 @@ rows: [
 ],
 companion: 'Panel element — Honda/Acura <b>17220-64A-A00</b>, <b>carried</b> from the verified 2023-2025 Integra layer: verified FOR THE INTEGRA BY NAME in maker data — <b>K&N\'s 33-5120</b> product data crosses to this exact OE number and, as recorded in the earlier layer, names the <b>2023-2026 Integra Base / A-Spec 1.5T</b>; that K&N line was not re-read this run, so the entry stays labelled carried. FRAM\'s size cross for this OE number is <b>CA12932</b>. <b>Traps:</b> <b>17220-66V-A00 / K&N 33-5139 is the Type S 2.0T filter</b>, and the 10th-gen Civic filter 17220-5AA-A00 does NOT fit — Civic figures are never Integra verification. Carried from the verified 2023-2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [424,485,568,1397,1482,17056,17791,21301]);
+], [425,486,569,1398,1483,17057,17792,21302]);
 RPF_REGISTER("g|162", [
 {
 partId: 'engine-air-filter', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
@@ -296,7 +296,7 @@ rows: [
 ],
 companion: 'CARRIED from the verified 2022–2024 Santa Cruz entry — <b>labelled carried, not 2026-verified:</b> panel filter in the engine airbox — Hyundai <b>28113-L1000</b> for both Santa Cruz engines. The Hybrid-only sibling element 28113-L5100 does NOT fit — the Santa Cruz has no hybrid version in any year, 2026 included. The 2026 manual’s schedule (replace at 24,000 mi, then every 24,000) is 2026-verified; the part number is carried. No verified specific listing yet — grey rows.'
 }
-], [541,544,584,589,866,871,892,1158,5249,8168,8600,16955,16974,17098,18489,18652,21762]);
+], [542,545,585,590,867,872,893,1159,5250,8169,8601,16956,16975,17099,18490,18653,21763]);
 RPF_REGISTER("g|171", [
 {
 partId: 'spark-plugs', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2025,
@@ -368,7 +368,7 @@ rows: [
 ],
 companion: 'Set of 4, iridium, gap <b>0.03 in. (0.7 mm)</b> — do NOT adjust. The 2025 Hybrid manual\'s Ignition table (§8-1, p.574) specifies <b>NGK DILZKAR8E7H</b> for the 2.4L T24A-FTS, and Toyota\'s Fast Moving Parts chart pairs it with Toyota-box <b>90919-A1008</b> for the T24A Grand Highlander (the same pairing verified for the Crown Hybrid MAX). Turbo plug interval on this engine family is short — about 40,000 miles. <b>Warnings:</b> DENSO makes no OE plug for this engine, and the 2.5L hybrid\'s DENSO FC16HR-Q8 (gap 0.8 mm) does NOT fit the MAX. No verified specific listing yet — grey rows.'
 }
-], [611,631,842,847,856,6503]);
+], [612,632,843,848,857,6504]);
 RPF_REGISTER("g|1134", [
 // Batch 730: Buick Envision 2025 — built 2026-12-11.
 {
@@ -414,7 +414,7 @@ rows: [
 ],
 companion: '2025 GM Cadillac XT6 Owner Manual 87847590 C (GMNA-Localizing-U.S./Canada-18213716, 2024 GM LLC, GM contentdelivery) p.366 lists <b>2.0L L4 (LSY), VIN code 4, Automatic</b>, plug gap 0.65-0.75 mm; p.268 calls it the 2.0L L4 Turbo. P.364: eighth VIN character is the engine code; service-parts barcode on the center pillar or under the cargo floor. Belt routing p.367. Towing p.276: <b>2.0L 1,000 lb (454 kg), GCWR 6,001 lb, tongue 100 lb</b> — no 4,000 lb rating for this engine in the chart. Output, trims, gear count and turbo/seal numbers HELD; 2021-2024 interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12337,12367,12639,12861]);
+], [12338,12368,12640,12862]);
 RPF_REGISTER("g|1156", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '2.0L Turbo', y0: 2025, y1: 2025,
@@ -466,7 +466,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026, wording kept exact</b>: the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s Recommended Fuel (6.2L Engine) section (pp.295-296) states <b>premium unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 91 or greater is recommended</b> — recommended, not inflated to required; if unavailable, 87 may be used with reduced performance and driveability, and heavy knocking on 91+ means service. <b>No E85/FlexFuel, nothing over 15 percent ethanol.</b> TOP TIER recommended, ACDelco Fuel System Cleaner at every oil change or 7,500 mi where TOP TIER is unavailable. Grey rows.'
 }
-], [12437,12587,12618,12871,19278]);
+], [12438,12588,12619,12872,19279]);
 RPF_REGISTER("g|1324", [
 {
 partId: 'tail-light-assembly', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -538,7 +538,7 @@ rows: [
 ],
 companion: 'The bulb chart is <b>verified for 2026</b>: the 2026 Owner\'s Manual (printed pp.430-431, read first-hand this run) prints <b>rear combination light stop/tail W21/5W, turn W21W, side marker W5W; backup assembly backup 921 and tail W5W; trunk light 158; license plate 5 W with no bulb number printed</b>, and notes bulb replacement requires removal of the rear combination light assembly, dealer service recommended. This entry is the ASSEMBLY, whose part numbers are HELD by side and VIN — nothing read this run names one for 2026. The live exterior-light-bulbs entry above covers the bulbs at 2026 scope. Grey rows.'
 }
-], [13922,13956,13989,14012,14158,14193,18787]);
+], [13923,13957,13990,14013,14159,14194,18788]);
 RPF_REGISTER("g|1369", [
 {
 partId: 'key-fob', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
@@ -570,7 +570,7 @@ rows: [
 ],
 companion: 'The 2024 Venza Owner Manual pages read print <b>no electronic key part number, frequency or programming procedure</b> — all HELD by VIN and dealer. The fob cell is covered by the live key-fob-battery entry at 2021-2024 scope (CR2450 — NOT CR2032); that cell type was not re-read in the 2024 book this run, so open the fob on the exact car and read the cell before buying one. Grey rows.'
 }
-], [14392,14768,14826]);
+], [14393,14769,14827]);
 RPF_REGISTER("g|1493", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,
@@ -596,7 +596,7 @@ rows: [
 ],
 companion: 'V8 cars only — a DIFFERENT element from the V6 car\'s. Disclosure: carried forward from this catalog\'s live SQ8 and RS Q8 entries, verified for those cars by name there (MAHLE cross data for <b>LX 3295/8</b> carries the V8 engine codes DCUE for the SQ8 and DHUB for the RS Q8; OE family <b>4M0133843D</b>, exact suffix by VIN). One element, not two. No MANN row is printed — no MANN number for the V8 element was verified by name. <b>Trap (from the live entries):</b> 4M0133843C / MANN C 38 011 is the V6-only element and does NOT fit the V8. Grey rows.'
 }
-], [15734,15735]);
+], [15735,15736]);
 RPF_REGISTER("g|1710", [
 {
 partId: 'fuel-tank', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
@@ -628,7 +628,7 @@ rows: [
 ],
 companion: 'Capacity <b>verified for 2026 twice over</b>: the 2026 manual\'s Capacities (p.296) print <b>fuel tank 50 L / 13.2 gal</b> and Buick Pressroom\'s 2026 sheet prints the same <b>13.2 / 50 for FWD and AWD</b> — one size for both engines and both drives. Tank, pump module and sender numbers are by VIN and HELD. Grey rows are placeholders only.'
 }
-], [20546,20574,20632]);
+], [20547,20575,20633]);
 RPF_REGISTER("g|1865", [
 {
 partId: 'oil-filter', make: 'Cadillac', model: 'CT5', y0: 2026, y1: 2026,
@@ -650,7 +650,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 filter number, so none is headlined and none is carried as a headline. This catalog\'s live 2025 Corvette layer held the filter numbers too — its LT6 and LT7 oil entries state the filter and seal numbers are HELD and LT6 interchange needs confirmation. Earlier-layer context, named ONLY as a do-not-carry warning: the 2020-2025 range entry gives the LT2 a spin-on ACDelco PF64 (its GM number superseded inside that range), and the 2024 Z06 entry gives the LT6 a cartridge ACDelco PF2269G under a removable cap with a new seal ring every change — <b>a spin-on and a cartridge cannot swap, and neither number is carried forward to 2026 on habit</b>; no LT7 filter number appears in the live layer at all. Order by VIN and match the filter removed. Grey rows are placeholders only.'
 }
-], [23308,23318]);
+], [23309,23319]);
 RPF_REGISTER("g|1887", [
 {
 partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2026, y1: 2026,
@@ -672,7 +672,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this spec is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual is absolute: \' <b>Only use a brake fluid according to MB-Freigabe or MB-Approval 331.0</b> approved by Mercedes-Benz\', renewed at the specified intervals at a qualified specialist workshop. The manual never prints a generic DOT grade for this SUV, so this entry does not convert 331.0 into a plain \'any DOT 4\' claim — the bottle must carry the MB 331.0 approval inscription. Brake fluid absorbs moisture continuously, lowering its boiling point — the change interval applies even though regenerative braking does most of the slowing. The approved-fluid list lives in the Mercedes-Benz Specifications for Operating Fluids. No Mercedes-Benz bottle part number is published in the owner\'s literature, so none is printed. Grey rows.'
 }
-], [24094,24144]);
+], [24095,24145]);
 RPF_REGISTER("g|1899", [
 {
 partId: 'engine-air-filter', make: 'Porsche', model: 'Panamera', y0: 2025, y1: 2025,
@@ -704,7 +704,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 element number, so none is headlined — the same hold the live 2026 GLB layer carries for this partId. The earlier-year number is named here only as do-not-carry context: <b>A2600940300</b> is the panel element (277 x 188 x 47 mm, chassis 247.646 / 247.647, engine M260.920) verified in this catalog for the GLB 250 at 2020-2024, with MANN C 28 034, MAHLE LX 4783 and Bosch F 026 400 721 recorded there as maker crosses of that OE number. It is not asserted for 2025. <b>Trap carried from the live layer:</b> A2820940004 is the 1.3L M282 filter (GLB 180 / 200 / 250e) and does NOT fit the 2.0L GLB 250. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
-], [24415,24435,24545]);
+], [24416,24436,24546]);
 RPF_REGISTER("g|1922", [
 {
 partId: 'belt-tensioner', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
@@ -726,7 +726,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no belt tensioner part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. The tensioner follows the belt routing: gas vs Duramax diesel and single- vs dual-generator fitments are separate applications. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 books print belt routings only, with no tensioner specification — carried as corroboration only, never as a 2025 source. Confirm by engine, generator fitment and VIN. Grey rows are placeholders only.'
 }
-], [25743,25763]);
+], [25744,25764]);
 RPF_REGISTER("g|2037", [
 {
 partId: 'oil-drain-plug', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -938,4 +938,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> an oil drain plug with a crush washer IS fitted on every form in this range, and the washer is renewed at every oil change; no plug or washer number was verified in this build, so none is printed - a plug is condemned on proven thread or hex damage, and a reused crush washer is the most common cause of a drain-plug weep. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26612,26746,26943,27160,27377,27594,27808,28020,28275,28438,28641,28840,29044,29238,29573,29990,30209,30623,31242,31377,31598]);
+], [26613,26747,26944,27161,27378,27595,27809,28021,28276,28439,28642,28841,29045,29239,29574,29991,30210,30624,31243,31378,31599]);

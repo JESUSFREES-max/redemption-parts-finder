@@ -278,4 +278,4 @@ rows: [
 ],
 companion: 'Spec entry with an honest flag: oil-spec references assign the GTDi car <b>SAE 5W-20, STJLR.03.5003 family</b>, but that rests on a secondary compilation — the L550 handbook lubricants page was not captured this pass. <b>Check your owner\'s manual before buying</b>; the Ingenium cars take a different oil entirely (0W-20, previous entry). No verified specific listing yet — grey rows.'
 }
-], [2552,2553,2554,2555,2556,2557,2558,2559,2561,2563,2565,2566,2567,2568,2569,2570,2571,2572]);
+], [2553,2554,2555,2556,2557,2558,2559,2560,2562,2564,2566,2567,2568,2569,2570,2571,2572,2573]);

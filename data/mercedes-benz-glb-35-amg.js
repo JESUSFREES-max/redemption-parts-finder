@@ -50,4 +50,4 @@ rows: [
 ],
 companion: 'Set of 4 — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), factory gap <b>0.7 mm</b>, preset — do not re-gap. Verified FOR THE GLB 35 AMG BY NAME: NGK 97566 fitment data lists the GLB (X247) AMG GLB 35 4-matic (247.651, 306 hp), and NGK\'s own catalogue assigns this plug to the <b>M260.920</b> 35 AMG applications — so the AMG-tuned M260 in the SUV takes the SAME plug as the GLB 250, verified for the AMG by name rather than carried over on a guess. <b>The Mercedes OE plug number is held:</b> the only M260-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace listing, so no Mercedes-box number is printed — the same hold as the GLB 250 / CLA 35 / GLA / GLE entries. <b>Traps:</b> NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug; the GLB 45 (M139) plug is different.'
 }
-], [1447,1448,1449,1450]);
+], [1448,1449,1450,1451]);

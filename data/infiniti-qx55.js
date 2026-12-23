@@ -300,4 +300,4 @@ rows: [
 ],
 companion: 'Manual p.481 refrigerant <b>HFO-1234yf (R-1234yf)</b>, oil <b>Genuine NISSAN A/C System Oil Type PAG (ND-OIL12)</b>, capacities dashes. Pp.485-486: any other refrigerant/oil causes severe damage requiring all components replaced; trained/certified SAE J2845 service, only new SAE J2842 evaporators, never salvaged evaporator. Charge weight on hood label p.491, HELD here. Grey rows.'
 }
-], [2173,2174,2175,2176,2177,2178,11814,11815,11816,11817,11818,11819,11820,11821,11822,11823,11824,11825,11826,11827,11828,11829,11830,11831,11832,11833,11834,11835,11836,11837]);
+], [2174,2175,2176,2177,2178,2179,11815,11816,11817,11818,11819,11820,11821,11822,11823,11824,11825,11826,11827,11828,11829,11830,11831,11832,11833,11834,11835,11836,11837,11838]);

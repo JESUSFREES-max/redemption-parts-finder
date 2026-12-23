@@ -414,4 +414,4 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'DRiV/MOOG: <b>EV800896 TLX 2015–2020 2.4L only</b> — V6 inner tie rod not proven, do not cross engines. Outer right ES801000 has overlapping FWD catalog rows and left mate is held, so no outer entry yet. Alignment after. No verified specific listing yet — grey rows.'
 }
-], [683,684,685,686,3762,3763,3764,3765,3766,3767,3768,3769,3770,3771,9494,9495,9496,9497,9498,9499,9500,9501,9502,9503,9504,9505,9506,9507,9508,9509,9510,9511,9512,9513,9514,9515]);
+], [684,685,686,687,3763,3764,3765,3766,3767,3768,3769,3770,3771,3772,9495,9496,9497,9498,9499,9500,9501,9502,9503,9504,9505,9506,9507,9508,9509,9510,9511,9512,9513,9514,9515,9516]);

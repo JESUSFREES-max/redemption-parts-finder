@@ -46,7 +46,7 @@ rows: [
 ],
 companion: 'Verified — panel filter in the engine airbox: Mazda <b>PY8W-13-3A0</b> for the 2.5T, crossed by WIX (WA9790), MANN-FILTER (C 26 028) and FRAM (CA12167, its turbo-only application) in maker catalog data — as verified in this catalog\'s wider 2019–2025 turbo entry and carried here at the exact 2019–2024 scope. <b>Trap:</b> the non-turbo element PE07-13-3A0A / FRAM CA11259 does NOT fit the turbo airbox, however similar the listings look. Inspect sooner on dusty roads and match the element coming out. No verified specific listing in this entry — grey rows.'
 }
-], [250,2805,8102,8326]);
+], [251,2806,8103,8327]);
 RPF_REGISTER("g|136", [
 {
 partId: 'spark-plugs', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2021,
@@ -80,7 +80,7 @@ rows: [
 ],
 companion: 'Set of <b>6</b>, iridium-tipped. The plug type is printed in <b>Nissan\'s own owner\'s-manual spec table</b> for this car (p.10-9): <b>NGK DILKAR8K8G</b> (NGK stock 96008), gap <b>0.031 in (0.8 mm)</b>; Nissan\'s schedule replaces them at 105,000 mi. Nissan\'s 22401-series box number for this plug is <b>not printed yet</b>: the circulating candidate rests on secondary sources whose NGK crosses conflict (one cross table ties it to DILKAR8P8SY — a different plug), so the number waits for a Nissan catalog session rather than a guess, and nothing was imported from the Q50/Q60 on shared-VR30 logic. <b>Trap:</b> one-step-colder tuner plugs (NGK LFR7AIX and the like) are for tuned cars on a tuner\'s gap spec — a stock car takes the DILKAR8K8G at the factory gap.'
 }
-], [410,1510,1511]);
+], [411,1511,1512]);
 RPF_REGISTER("g|271", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q3', y0: 2019, y1: 2021,
@@ -104,7 +104,7 @@ rows: [
 ],
 companion: 'Set of 4 — Audi <b>06K905601L</b> = NGK <b>ILFER7C8EG</b> (stock <b>91898</b>) for the late S3: NGK\'s own catalogue S3 row assigns the 91898 — and only the 91898 — to the S3 DJHA / DNUE cars (production 06/2018–04/2019, the window the US 2019 car was built in), and the 91898 cross names 06K905601L for this plug. Do NOT use the 2015–2017 plug (PLFER7A8EG / 94833) in this car — the late S3 takes a different plug from the early S3 and from the A3. <b>Scope notes:</b> this entry is scoped to 2019 ONLY, the year NGK\'s S3 row verifies; 2018 and 2020 S3 plugs are NOT published yet — no primary S3-by-name source pins those production windows, so they are held rather than guessed — confirm by VIN at an Audi dealer.'
 }
-], [1277,1423]);
+], [1278,1424]);
 RPF_REGISTER("g|288", [
 {
 partId: 'coolant-antifreeze', make: 'Nissan', model: 'Z', y0: 2023, y1: 2025,
@@ -137,7 +137,7 @@ rows: [
 ],
 companion: 'KR15DDT cars only — the VC-Turbo runs a SEPARATE low-temperature cooling circuit for its charge air cooler, with its own reservoir and an electric pump (own entry). The owner\'s manual capacities table gives <b>intercooler coolant 3-1/8 qt (3 L) with reservoir, reservoir alone 1/2 qt (0.5 L)</b>, and the fluid is the SAME <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue), 999MP-L25500P</b>, as the engine circuit — one bottle serves both systems, but they are filled and bled separately; do not top the intercooler reservoir from the engine reservoir\'s level marks. The 2.5L car has no intercooler circuit at all. No verified specific listing yet — grey rows.'
 }
-], [1512,2357,6951]);
+], [1513,2358,6952]);
 RPF_REGISTER("g|304", [
 {
 partId: 'brake-fluid', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
@@ -170,7 +170,7 @@ rows: [
 ],
 companion: 'First-hand 2025 confirmation: the <b>2025 Owner\'s Manual Brake fluid section (read this run)</b> states the brake fluid <b>must meet the standard VW 501 14</b>, and if that fluid is not available an equivalent meeting <b>FMVSS 116 DOT 4, Class 6</b> may be used — that is DOT 4 Low-Viscosity (ISO 4925 Class 6); plain non-LV DOT 4 does NOT meet it. Genuine 1-litre bottle <b>B 000750M3</b> (number stands on this catalog\'s live 2019-2024 Q3 verification). The book sends the change interval to the dealer / Warranty and Maintenance booklet — no interval is headlined here from the owner book alone. Grey rows.'
 }
-], [1668,15629,15775]);
+], [1669,15630,15776]);
 RPF_REGISTER("g|373", [
 {
 partId: 'oil-filter', make: 'Hyundai', model: 'Kona', engine: '2.0L', y0: 2024, y1: 2025,
@@ -193,7 +193,7 @@ rows: [
 ],
 companion: '<b>RESOLVED — this is a CARTRIDGE, not a spin-on.</b> Service kit (element + gasket + cap drain plug + washer) — Hyundai <b>26350-2J000</b>: Premium Guard\'s own fitment for its <b>PG99602EX</b> names the <b>2021–2025 Elantra</b> by name and gives 263502J000 as the OEM number, and ECOGARD\'s maker article puts the 2J000 cartridge on Hyundai\'s 2020+ 2.0L engines (its cross is S11913). It is the same cartridge this catalog publishes for the 2022+ Kona 2.0L, this engine\'s powertrain twin. <b>Major trap:</b> the old spin-on 26300-35505 does NOT fit the CN7 gas car despite cross lists carrying it over from the 2017–2020 Elantra — there is no spin-on can on this engine. Drain the housing cap plug before removing the cap. Oil: 0W-20, 4.54 qt. No verified specific listing yet — grey rows.'
 }
-], [2188,2878]);
+], [2189,2879]);
 RPF_REGISTER("g|485", [
 {
 partId: 'washer-fluid', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2025,
@@ -215,7 +215,7 @@ rows: [
 ],
 companion: 'Spec entry — the Owner\'s Guide (Windshield Washer Fluid — MY2022–2024 guide p.369; MY2025 guide p.374) specifies fluid <b>rated for the season and temperature range where the vehicle is located</b>, and warns cold-weather fluid used in warm weather releases excess VOCs. If the fluid is a concentrate, <b>dilute it in a separate container — never inside the reservoir</b> — and concentrated fluid is highly flammable, so keep it off hot components. The reservoir is under the hood; fill until the foam float rises. The same reservoir feeds the rear washer on this SUV. No Rivian bottle number is published — none is printed here. No verified specific listing yet — grey rows.'
 }
-], [2944,2953]);
+], [2945,2954]);
 RPF_REGISTER("g|675", [
 {
 partId: 'ignition-coils', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
@@ -247,7 +247,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no coil number is printed for this car yet, on purpose:</b> the candidate gas-car number circulating in secondary catalog summaries (with a different number claimed for the Hybrid) was not tied to the RAV4 gas car on any Toyota catalog page, DENSO catalog page or Toyota bulletin retrieved this pass, and retailer coil listings are not primary verification. The A25A-FKS runs four coil-on-plug units over the 90919-01289 / DENSO FC16HR-Q8 plugs (see the spark-plug entry). <b>Read the number off your old coil or confirm by VIN at a Toyota dealer before ordering</b> — do not order a Camry or Hybrid coil for this car on engine-family similarity alone. No verified specific listing yet — grey rows.'
 }
-], [4245,4263,4331]);
+], [4246,4264,4332]);
 RPF_REGISTER("g|692", [
 {
 partId: 'brake-fluid', make: 'Ford', model: 'Escape', y0: 2021, y1: 2024,
@@ -279,7 +279,7 @@ rows: [
 ],
 companion: 'Spec entry — the manuals\' Brake Fluid Specification pages (2022 manual p.347 in its Capacities and Specifications; the same specification section runs through the 2023 and 2024 books) specify <b>Motorcraft DOT 4 LV High Performance Brake Fluid, PM-20, meeting WSS-M6C65-A2 (ISO 4925 Class 6)</b>, quantity <b>fill as required</b> between MIN and MAX on the reservoir (existing unscoped catalog entry). This is the low-viscosity DOT 4 — plain DOT 3 or regular DOT 4 is not the printed spec, and DOT 5 silicone never goes in. Ford\'s schedule calls for a brake fluid change every 3 years regardless of mileage. Keep fluid clean and dry; contamination can damage the system. No verified specific listing — grey rows.'
 }
-], [4363,7452,7612]);
+], [4364,7453,7613]);
 RPF_REGISTER("g|758", [
 {
 partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Colorado', y0: 2023, y1: 2025,
@@ -321,7 +321,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Owner\'s Manual specifies <b>DEXRON-VI Automatic Transmission Fluid</b> for the transfer case (Recommended Fluids, p.317) at <b>1.5 L / 1.6 qt</b> (Capacities, p.320), changed at <b>100,000 mi in Normal service and 50,000 mi in Severe service</b>. Applies to 4WD trucks only — WT, Custom and LT are 2WD-standard with 4WD available; Trail Boss, Z71 and ZR2 are 4WD-only (Chevrolet.com 2026), and the off-road trims carry a 2-speed transfer case. <b>Trap:</b> the transfer case takes DEXRON-VI while the TRANSMISSION takes DEXRON-HP — same shelf, different bottles, not interchangeable. Do not power-wash the transfer case or axle output seals (the manual\'s own warning). Grey rows.'
 }
-], [5147,8335,8355,19036]);
+], [5148,8336,8356,19037]);
 RPF_REGISTER("g|773", [
 {
 partId: 'transmission-fluid', make: 'Audi', model: 'Q5', engine: '3.0L V6 Turbo (SQ5)', y0: 2018, y1: 2025,
@@ -357,7 +357,7 @@ rows: [
 ],
 companion: 'Every US 2025 Q8-family car — V6 and both V8s — runs the <b>ZF 8-speed Tiptronic torque-converter automatic</b> (8HP family); there is no S tronic in this family. Disclosure: the fluid number is carried from this catalog\'s verification for that same ZF 8HP gearbox in the live SQ5 entry — <b>G 060 162, ZF Lifeguard 8</b> — and is stated here as the gearbox-family fluid, to be confirmed by VIN before a service is sold. <b>Disclosure kept from the live entry:</b> Audi\'s own schedule lists <b>no fluid change</b> for this gearbox, while ZF — the box\'s maker — recommends service on high-mileage / hard-use cars; both positions are stated rather than resolved. Never substitute dual-clutch (S tronic) fluid or generic ATF. Grey rows.'
 }
-], [5410,15593,15744]);
+], [5411,15594,15745]);
 RPF_REGISTER("g|1310", [
 {
 partId: 'brake-booster', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
@@ -379,7 +379,7 @@ rows: [
 ],
 companion: 'Braking pp.615-620: ABS/EBD p.620, brake hold p.617; fuse table p.750 lists <b>ABS/VSA MTR 40 A and ABS/VSA FSR 40 A</b>. The book never diagrams the booster, so booster type and master-cylinder integration are <b>NEEDS CONFIRMATION</b> from Honda service information before selling any booster. DOT 3 fluid p.763 (live brake-fluid entry). Grey rows. Grey rows.'
 }
-], [13760,13983]);
+], [13761,13984]);
 RPF_REGISTER("g|1356", [
 {
 partId: 'fog-light', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
@@ -401,7 +401,7 @@ rows: [
 ],
 companion: 'Manual p.414: <b>front fog lights (if equipped)</b> are on the list of lights to be replaced by a Toyota dealer — there is no owner fog bulb in the p.479 table and no wattage printed. Do not sell a fog bulb for this year. Lamp, bezel and switch splits by trim HELD by VIN. Grey rows.'
 }
-], [14314,14390]);
+], [14315,14391]);
 RPF_REGISTER("g|1514", [
 {
 partId: 'headlight-bulb', make: 'Toyota', model: 'GR86', y0: 2025, y1: 2025,
@@ -443,7 +443,7 @@ rows: [
 ],
 companion: 'Verified first-hand this run in the 2026 manual Light bulbs table (p.389): the only serviceable exterior bulb listed is the <b>back-up light, W16W 16W wedge base</b> — there is NO headlight bulb in the table because the headlamps are LED assemblies. Do not order an H11 or 9005-style bulb for this car — none exists. A failed headlamp is an assembly replacement ordered by VIN and trim (Premium and Yuzu cars add adaptive front lighting). Grey rows.'
 }
-], [16360,16400,16476,16750]);
+], [16361,16401,16477,16751]);
 RPF_REGISTER("g|1555", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
@@ -495,7 +495,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 parking-brake actuator number; the existing catalog entry is scoped to <b>2025</b> only. Rear brake work on this car starts with the parking-brake service procedure for the actual car, never with force. Numbers HELD by VIN. Grey rows.'
 }
-], [17511,22416,22496,22536,22576]);
+], [17512,22417,22497,22537,22577]);
 RPF_REGISTER("g|1570", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
@@ -517,7 +517,7 @@ rows: [
 ],
 companion: '<b>Carried context, stated plainly:</b> this catalog\'s live Civic entries document this generation\'s TPMS as an <b>indirect</b> system (wheel-speed based — no in-wheel pressure sensors to buy), carried for 2026 and labelled carried; the 2026 manual material read this run confirms TPMS is standard equipment but does not re-state the sensing method, so <b>confirm on YOUR car</b>: if a tire shop finds no sensor in the wheel, there is none to replace, and the system is recalibrated after rotations and pressure changes per the manual. No sensor part number is printed. Grey rows are placeholders only.'
 }
-], [17814,17970]);
+], [17815,17971]);
 RPF_REGISTER("g|1824", [
 {
 partId: 'serpentine-belt', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
@@ -559,7 +559,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no belt number is printed for the 2026 LGX in any source read this run. Verified context (2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.329): the manual prints a <b>separate Engine Drive Belt Routing diagram for the 3.6L V6 Engine (LGX)</b> — the V6 routing is its own diagram and is never copied from the 2.0L page. Confirm by VIN, compare rib count and length against the belt removed, and inspect the tensioner. Grey rows are placeholders only.'
 }
-], [22750,22786,22826,22827]);
+], [22751,22787,22827,22828]);
 RPF_REGISTER("g|2090", [
 {
 partId: 'oil-pan-sealant', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
@@ -581,4 +581,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this entry carries the sealant specification only: the oil pan and timing cover on this engine family are sealed with the Toyota-specified formed-in-place gasket sealant - no sealant product number is printed in this build because none was verified in a primary Toyota source read here; the service information for the actual engine is the referee, including bead size and assembly time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29792,29992]);
+], [29793,29993]);

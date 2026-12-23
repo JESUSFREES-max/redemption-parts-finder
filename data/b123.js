@@ -21,7 +21,7 @@ rows: [
 ],
 companion: '<b>Verified:</b> Hyundai OE <b>18846-11070</b> = <b>NGK SILZKR7B11</b> (NGK stock 9723, Laser Iridium, the actual OE plug) for the 2011–2016 Elantra 1.8L, per the NGK catalog. <b>Gap 0.044 in (1.1 mm)</b>; set of 4. The Owner\'s Manual prints no plug type or gap — it only directs plugs of the correct heat range. This car was booked for a crank/no-start diagnostic — plugs are a check item, not a confirmed fault. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
-], [181,26072]);
+], [181,26073]);
 RPF_REGISTER("g|381", [
 {
 partId: 'transmission-fluid', make: 'Mazda', model: 'CX-50', y0: 2023, y1: 2024,
@@ -63,7 +63,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2.5T takes <b>Mazda Genuine ATF-FZ in every year of this scope</b>: the 2019 manual\'s Lubricant Quality table specifies ATF-FZ, and the 2024 manual splits the NA car (ATF-A7 / ATF-FZ) while keeping the <b>2.5T on ATF-FZ</b> — <b>the ATF-A7 changeover never applies to the turbo, and A7 and FZ are not interchangeable</b>. Total capacity <b>8.0 L (8.5 US qt)</b> per the 2019 Capacities table (a drain-and-fill takes far less). Bottle <b>0000-FZ-113E-01</b> (1 qt) is the ATF FZ number in Mazda Service Alert SA-079-24 parts data, as verified in this catalog\'s wider turbo entry. Mazda notes periodic ATF replacement is unnecessary and there is no owner dipstick — level check is a shop procedure. Never substitute a generic ATF. No verified specific listing — grey rows.'
 }
-], [2222,2816,2817,8313]);
+], [2223,2817,2818,8314]);
 RPF_REGISTER("g|436", [
 {
 partId: 'coolant-antifreeze', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2024,
@@ -129,7 +129,7 @@ rows: [
 ],
 companion: 'Verified for 2025 from Tesla\'s own book, read first-hand this run: the <b>2025 Model Y Service Manual, Fluids and Capacities</b> names the cooling-system fill as an <b>ethylene-glycol (phosphate and nitrate free)</b> coolant — <b>1029320-00-A, 50/50 mix, 1 Gallon (the G-48 fill, blue)</b> — and, NA only, <b>1734463-00-A HTF-LS 50/50 OAT (orange)</b>, with Tesla\'s own note: <b>Model Y vehicles manufactured in Gigafactory Texas starting October 2024 were filled with HTF-LS</b> — so a 2025 car can carry EITHER fluid and the build plant, not the model year, decides. <b>Do not mix G-48 and HTF-LS</b>; top off only with the fluid already in the car; concentration must stay <b>50–60%</b>; both are pre-mixed — <b>do not add water</b>. Filled-from-dry cooling-system capacities in the same 2025 table: <b>14.6 L (RWD SR LFP60), 16.3 L (RWD 2170 E1), 16.7 L (AWD 2170 E1), 18.4 L (AWD 2170 E3)</b>; structural pack 13.5 L RWD / 16.6 L AWD — factory fills, not service top-up quantities. Tesla\'s DIY guide adds: battery coolant <b>does not need replacement for the life of the vehicle under most circumstances</b>, levels are checked only by Tesla or a professional shop, and damage from opening the coolant reservoir is excluded from warranty — low coolant means contact Tesla; this is a spec entry, not a top-up invitation. Grey rows are placeholders only.'
 }
-], [2545,2546,2652,2653,21156,25001]);
+], [2546,2547,2653,2654,21157,25002]);
 RPF_REGISTER("g|457", [
 {
 partId: 'cabin-air-filter', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
@@ -151,7 +151,7 @@ rows: [
 ],
 companion: 'The big frunk-mounted HEPA filter assembly <b>1750575-00-C</b> (Tesla EPC line; the Palladium Service Manual carries the \'Filter - HEPA\' remove-and-replace procedure) — replace every 3 years per Tesla\'s DIY guide (every year in China). On Model X, Tesla\'s documentation has the activated-carbon filters replaced TOGETHER with the HEPA filter — <b>held:</b> the carbon filters\' own part number was not verified from a Tesla source this pass, and the bare HEPA element number seen in secondary sources is likewise unpublished; only the assembly number is printed. <b>Trap:</b> this is a DIFFERENT service from the in-cabin filter (1688910-00-C) — neither replaces the other. No verified specific listing yet — grey rows.'
 }
-], [2644,2645]);
+], [2645,2646]);
 RPF_REGISTER("g|482", [
 {
 partId: 'sway-bar-link', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
@@ -173,7 +173,7 @@ rows: [
 ],
 companion: 'Front drop link <b>T4A8238</b> — Jaguar\'s Trade Parts Catalogue, E-PACE DROP LINK (front, 2017– All, all engines). One number covers the front axle; order two if replacing the pair. The F-Pace carries this same number on its own catalogue line — each car\'s fitment stands on its own section. No verified specific listing yet — grey rows.'
 }
-], [2889,2899]);
+], [2890,2900]);
 RPF_REGISTER("g|541", [
 {
 partId: 'key-fob-battery', make: 'Mercedes-Benz', model: 'EQS', motor: 'Electric', y0: 2022, y1: 2025,
@@ -215,7 +215,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — no cell type is printed for this car, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2023–2025 Mercedes-Benz EQE sedan entry records that the EQE shares the current Mercedes-Benz key design and its manual\'s replacement procedure (emergency key out, covering lifted, cell fitted with the <b>positive pole facing upwards</b>) — but the EQE sedan manual text retrieved there <b>never names the cell type</b>, and no 2026 primary source read this run names one for the sedan either, so none is printed. <b>Trap — the batch\'s sharpest:</b> the EQE SUV\'s own manual DOES name a CR 2032 3 V cell — that is the SUV\'s book (X294), a different car; it is NOT carried onto this sedan, and third-party key guides assigning CR2032 to \'EQ models\' as a family are a family claim, not a source naming the EQE sedan. Read the code stamped on the cell that comes out of YOUR key and match it exactly. If the key\'s indicator lamp does not light after pressing a button, the battery is weak or discharged — replace it as soon as possible. Grey rows are placeholders only.'
 }
-], [3290,3299,24053,24093]);
+], [3291,3300,24054,24094]);
 RPF_REGISTER("g|640", [
 {
 partId: 'front-brake-rotors', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
@@ -277,7 +277,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no front disc number or diameter is printed for this car yet, on purpose:</b> no primary source names a CX-90 front disc, and even the diameter in non-primary spec tables splits by trim and power output (about 12.9 in vs 13.7 in), so a single size cannot be stated for the model. <b>Confirm the disc number by VIN at a Mazda dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
 }
-], [3928,3938,3948,4005,4017,4067]);
+], [3929,3939,3949,4006,4018,4068]);
 RPF_REGISTER("g|710", [
 {
 "partId": "wiper-blades",
@@ -335,7 +335,7 @@ RPF_REGISTER("g|710", [
 ],
 "companion": "Maker-fitment entry — Bosch's ICON application data names the <b>2022 Lexus NX350h</b> alongside the NX350 for its 16-inch passenger blade, and the AZ20 NX front pair is <b>26 in driver / 16 in passenger</b> in maker fitment data for this car. Measure your old blades before ordering — the Lexus owner's manual does not print blade lengths, so this entry rests on maker catalog fitment, not the manual. No verified specific listing yet — grey rows."
 }
-], [4486,4496]);
+], [4487,4497]);
 RPF_REGISTER("g|731", [
 {
 partId: 'rear-brake-pads', make: 'Subaru', model: 'Outback', y0: 2020, y1: 2025,
@@ -357,7 +357,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no rear pad number is printed for this car yet, on purpose:</b> the front kit on this car is settled (26296AN04A, see the front-pads entry), but no Subaru primary source tying a 26696-series rear pad kit to the 2020–2025 Legacy was retrieved this pass, and the 26696 numbers in circulation belong to older Legacy generations with a different rear caliper and electronic parking brake setup. <b>Confirm the number by VIN at a Subaru parts counter before ordering.</b> No verified specific listing yet — grey rows.'
 }
-], [4643,4652]);
+], [4644,4653]);
 RPF_REGISTER("g|836", [
 {
 partId: 'power-steering-fluid', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2024, y1: 2025,
@@ -439,7 +439,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Sienna is an electric-power-steering car (Toyota\'s 2026 specification material lists electric power-assist steering, and the 2026 book\'s maintenance data lists <b>no power steering fluid</b> anywhere — its steering figure is free play, less than 1.2 in. (30 mm) in the XL40 books). There is no fluid to buy, top up or flush — a low-power-steering-fluid diagnosis on a 2026 Sienna is a wrong diagnosis; heavy steering is EPS electrical/mechanical diagnosis. Rack and motor numbers HELD. Grey rows mark honest absence.'
 }
-], [6388,7079,14868,14949,14969,15025,17825,18982]);
+], [6389,7080,14869,14950,14970,15026,17826,18983]);
 RPF_REGISTER("g|929", [
 {
 partId: 'ac-desiccant', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
@@ -481,7 +481,7 @@ rows: [
 ],
 companion: 'Disclosure: the <b>every-seven-years</b> desiccant interval is carried from this catalog live 2019-2024 XT4 desiccant entry (2024 manual Owner Checks, recorded there); the 2025 schedule extracts read this run did not re-print that line first-hand, so the interval is presented as carried, not as read from the 2025 book. The desiccant or condenser part number was not verified in a GM catalog this run and stays HELD. Do not order a generic receiver-drier by XT4 year alone — confirm whether the service part is separate or condenser-integrated by VIN. Grey rows are placeholders only.'
 }
-], [9980,10113,10203,16195]);
+], [9981,10114,10204,16196]);
 RPF_REGISTER("g|1180", [
 {
 partId: 'front-axle-fluid', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
@@ -513,7 +513,7 @@ rows: [
 ],
 companion: '<b>Held honestly, deferral verified for 2026:</b> the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s Recommended Fluids table (p.390) lists <b>Front Axle (4WD Only) and Rear Axle — See your dealer</b>. No viscosity, spec or capacity is printed in the 2026 book, so none is printed here — the deferral itself is the verified 2026 fact, continuing the hold recorded at 2025 scope. <b>Twin trap:</b> no Tahoe, Yukon or Yukon XL axle figure is borrowed to fill the gap. Get the spec by VIN before draining anything. Grey rows are placeholders only.'
 }
-], [12626,12680,19288]);
+], [12627,12681,19289]);
 RPF_REGISTER("g|1327", [
 {
 partId: 'cv-axle', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
@@ -585,7 +585,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no cv axles part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> EPA lists the 2025 truck in 2WD and 4WD (batch 1311 run, first-hand) — front CV axles exist only on 4WD trucks and split by side; confirm drivetrain, side and VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13977,14002,14043,14151,14173,20591,25670]);
+], [13978,14003,14044,14152,14174,20592,25671]);
 RPF_REGISTER("g|1496", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'E-Class', engine: '2.0L (M264)', y0: 2025, y1: 2025,
@@ -677,7 +677,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 U11 number, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines cartridge kit <b>11428593186</b> (earlier MAHLE-housing cars 11428570590) for the transverse F48 — carried only, never assumed for the U11; order by VIN and match the cartridge removed. <b>Generation trap:</b> the live earlier layer is the F48 (2016-2022) — the 2026 car is the U11 generation (in the US since 2023), a different car; no F48 number is headlined here and every F48 figure below is labelled CARRIED context only, confirm by VIN before buying for a 2026 car. Grey rows are placeholders only.'
 }
-], [15847,15848,16528,16529,22964,22965,23004,23005,23160]);
+], [15848,15849,16529,16530,22965,22966,23005,23006,23161]);
 RPF_REGISTER("g|1557", [
 {
 partId: 'hybrid-battery-fan', make: 'Hyundai', model: 'Palisade', engine: '2.5L Turbo Hybrid', y0: 2026, y1: 2026,
@@ -719,7 +719,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Toyota primary source read this run prints a battery cooling fan number for the 2026 Crown Signia. The related intake FILTER is a verified service item in this catalog (inspected every 5,000 mi, cleaned every 20,000 mi) whose own number is also held — clean/check the filter before condemning a fan, and never borrow the Prius G92DH-series hardware. Fan number HELD by VIN. Grey rows are placeholders only.'
 }
-], [17643,22013,22192,22313]);
+], [17644,22014,22193,22314]);
 RPF_REGISTER("g|1595", [
 {
 partId: 'front-brake-rotors', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
@@ -741,7 +741,7 @@ rows: [
 ],
 companion: 'Fitment entry, <b>verified for 2026</b> on size: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>four-wheel disc with vented Duralife rotors, front 13.5 x 1.2 in (343 x 30.4 mm)</b> for the combined line — the sheet does not split rotor size by wheelbase. No GM rotor number was verified for 2026, so none is printed — confirm by VIN and measure the old disc. Sold each; replace in axle pairs. Grey rows are placeholders only.'
 }
-], [19112,21254]);
+], [19113,21255]);
 RPF_REGISTER("g|1655", [
 {
 partId: 'ac-desiccant', make: 'GMC', model: 'Sierra 2500HD', y0: 2026, y1: 2026,
@@ -763,7 +763,7 @@ rows: [
 ],
 companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 manual\'s Additional Required Services schedule carries <b>Replace Air Conditioning Desiccant every seven years</b> (to help the longevity and efficient operation of the air conditioning system). The desiccant part number is not printed in the book and is HELD — it is serviced with receiver/drier work by VIN. Refrigerant type and charge stay on the underhood label (own entry). Grey rows.'
 }
-], [19673,19837]);
+], [19674,19838]);
 RPF_REGISTER("g|1723", [
 {
 partId: 'fuel-injector', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
@@ -785,7 +785,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no injector number for the 2026 Atlas was verified in a primary source this run. The job quantity on this four-cylinder is a <b>set of 4</b> where injectors are replaced as a set; plan injector seals with the job, all by VIN. Grey rows are placeholders only.'
 }
-], [20762,21002]);
+], [20763,21003]);
 RPF_REGISTER("g|1761", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
@@ -897,7 +897,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no sway bar link part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> links are bought by position (front / rear) and VIN, not by year alone, and are normally replaced in axle pairs — match the link removed for length and stud orientation before ordering; a link listed for a gasoline Toyota or for the platform-mate Solterra is not this car\'s verified part. <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [22006,22054,22105,22179,22216,22255,22299,22333,22419,22455,25724]);
+], [22007,22055,22106,22180,22217,22256,22300,22334,22420,22456,25725]);
 RPF_REGISTER("g|1829", [
 {
 partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
@@ -929,7 +929,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> as on the front entry — held at the 2025 scope, held for 2026, confirm by VIN on the actual car. Rear calipers carry the electric parking brake: use the service procedure / scan tool before pushing pistons back, never force them. Job label <b>axle set</b>. Grey rows are placeholders only.'
 }
-], [22819,22861,22896]);
+], [22820,22862,22897]);
 RPF_REGISTER("g|1898", [
 {
 partId: 'spark-plugs', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '3.3L T-GDI V6', y0: 2025, y1: 2025,
@@ -951,7 +951,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; the gasoline engine headlined in this layer is a V6, and a single plug is never the job). This entry is scoped to the 2.9L V6 only, mirroring Batch 1173 and the live layer\'s engine-split plug entries; the live 2026 (972) layer holds the number too, so there is no 972 number to carry. The earlier-year pairing is named here only as do-not-carry context: <b>9A790560150, paired in the live layer with NGK 93560 / SILKGR9A7ES, Porsche schedule 30,000 miles / 4 years, 14 mm bi-hex thin-wall socket required</b>, verified in this catalog for the 971 V6 cars at 2017-2023. It is not asserted for 2025. <b>Fences:</b> the live layer\'s 4.0L V8 plug (NGK 96220, set of 8) belongs to the 971 V8 variants and is not carried here either — the 2025 GTS is a real 2025 car (see engine-specs), but no 2025 V8 plug source was read this run, so no V8 plug entry is built in this batch; and gap figures were not printed in the live layer (single-source), so none is printed here either. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
-], [24386,24417]);
+], [24387,24418]);
 RPF_REGISTER("g|1950", [
 {
 partId: 'fog-light', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1203,7 +1203,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> fog lamps ARE fitted on many forms in this range (base forms may have none - the bumper fitted to the actual vehicle is the referee); no lamp or bulb number was verified in this build, so none is printed. LED upgrade row owed as De’s Pick behind the best-value gate where a bulb form is fitted. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28986,29387,29520,29719,29925,30140,30361,30562,30758,30944,31009,31214,31528]);
+], [25936,26684,26875,27092,27314,27524,27745,27960,28165,28369,28585,28784,28987,29388,29521,29720,29926,30141,30362,30563,30759,30945,31010,31215,31529]);
 RPF_REGISTER("g|2102", [
 {
 partId: 'inverter-water-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -1235,4 +1235,4 @@ rows: [
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: no hybrid form exists in this 2015-2020 range - there is no traction inverter and no inverter water pump fitted on this range to buy; the hybrid PowerBoost form arrives for 2021 under its own entry. Confirm by VIN before ordering.'
 }
-], [31049,31248,31392]);
+], [31050,31249,31393]);

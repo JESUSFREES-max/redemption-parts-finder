@@ -317,4 +317,4 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no battery group size is claimed here:</b> the 2012 manual Battery section (Sec. 10-23) says only <b>Refer to the replacement number shown on the original battery label when a new battery is needed</b>, and no book checked prints a BCI group size. Copy the number off the battery in the car, and match terminal layout and hold-down before buying — a wrong-group battery that almost fits is the classic Sonic parts-counter mistake. Grey rows are placeholders only.'
 }
-], [750,751,752,753,754,755,756,4939,4940,4941,4942,4943,4944,4945,4946,4947,4948,4949,4950,4951,4952,4953,4954,4955,4956,4957,4958]);
+], [751,752,753,754,755,756,757,4940,4941,4942,4943,4944,4945,4946,4947,4948,4949,4950,4951,4952,4953,4954,4955,4956,4957,4958,4959]);

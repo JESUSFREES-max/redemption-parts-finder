@@ -190,4 +190,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Genesis primary source read this run prints a wheel bolt torque. CARRIED from the live 2023-2025 Electrified G80 entry: this car uses wheel BOLTS, not lug nuts. The Electrified G80 Owner\'s Manual\'s Tires and Wheels give one range for the staggered 19-inch fitment: \'<b>Wheel bolt torque 101~116 lbf·ft (14~16 kgf·m, 137~157 N·m)</b>\'. Note this is a RANGE, not a single figure — set the wrench inside it rather than copying a single-number spec from another Hyundai/Genesis model. The bolt\'s own Genesis part number is not published in the owner\'s literature in the live layer, so none is printed. A 2026 book read is still owed. Grey rows.'
 }
-], [3407,3408,3409,3410,3411,3412,3413,3414,3415,24282,24283,24284,24285,24286,24287,24288,24289,24290,24291]);
+], [3408,3409,3410,3411,3412,3413,3414,3415,3416,24283,24284,24285,24286,24287,24288,24289,24290,24291,24292]);

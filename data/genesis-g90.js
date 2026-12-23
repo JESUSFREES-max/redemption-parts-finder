@@ -441,4 +441,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2023–2025 verification. SOURCE LAYER: the live 2026 G90 layer ABOVE this gap (same generation), whose manual text specifies smart key battery type <b>CR2032</b>. The previous generation\'s live 2017–2022 G90 entry independently names CR2032 as well — noted as agreement, but this figure is carried from THIS generation\'s layer. No 2023–2025 Genesis primary source read this run prints a fob battery type. Digital/card key hardware is separate and is not fixed by a CR2032 by assumption. Fob numbers held, as in the live layers. Grey rows.'
 }
-], [2429,2430,2431,2432,2433,2434,2435,2436,2437,2438,11673,11674,11675,11676,11677,11678,11679,11680,11681,11682,11683,11684,11685,11686,11687,11688,11689,11690,11691,11692,11693,11694,11695,11696,24472,24473,24474,24475,24476,24477,24478,24479,24480,24481]);
+], [2430,2431,2432,2433,2434,2435,2436,2437,2438,2439,11674,11675,11676,11677,11678,11679,11680,11681,11682,11683,11684,11685,11686,11687,11688,11689,11690,11691,11692,11693,11694,11695,11696,11697,24473,24474,24475,24476,24477,24478,24479,24480,24481,24482]);

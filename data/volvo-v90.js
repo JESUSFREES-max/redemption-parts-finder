@@ -169,4 +169,4 @@ rows: [
 ],
 companion: 'Front pair only: <b>24 in driver side, 20 in passenger side</b>, 19 mm push-button arms. TRICO\'s own Exact Fit catalog data for the V90 gives exactly those two sizes against Volvo OE numbers <b>31349377 and 32341610</b> (the same set family carried on the XC90 entry). <b>Washer-jet warning:</b> many of these cars spray washer fluid from nozzles ON the wiper arms — check for spray-nozzle interference and buy blades made for this washer-arm design, not a universal blade that blocks the jets. <b>Held:</b> the rear blade is not in this entry — published sizes conflict (14 vs 15 in) with no primary source to settle it. No verified specific listing yet — grey rows.'
 }
-], [2468,2469,2470,2471,2472,2473,2474,2475,2476,2511,2512,2513]);
+], [2469,2470,2471,2472,2473,2474,2475,2476,2477,2512,2513,2514]);

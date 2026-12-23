@@ -324,4 +324,4 @@ rows: [
 ],
 companion: '2023 manual p.273: <b>replace hood and/or body lift support gas struts every 161 000 km (100,000 mi) or every 10 years, whichever comes first</b>; p.226 inspect for wear, cracks or damage and check hold-open force — if struts are failing, do not operate the hood/liftgate and have it serviced; never tape or hang objects from gas struts. Note the hood itself uses a prop rod in the p.216-217 procedure, so confirm which struts your car actually has before ordering. Numbers/lengths HELD. Grey rows.'
 }
-], [3146,3147,3148,3149,3150,3151,3152,3153,3154,10632,10633,10634,10635,10636,10637,10638,10639,10640,10641,10642,10643,10644,10645,10646,10647,10648,10649,10650,10651,10652,10653,10654]);
+], [3147,3148,3149,3150,3151,3152,3153,3154,3155,10633,10634,10635,10636,10637,10638,10639,10640,10641,10642,10643,10644,10645,10646,10647,10648,10649,10650,10651,10652,10653,10654,10655]);

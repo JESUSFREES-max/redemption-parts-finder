@@ -52,4 +52,4 @@ rows: [
 ],
 companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>. Verified FOR THE M340i BY NAME: NGK fitment data for the <b>3 (G20) M 340 i xDrive, B58 B30 B</b> names this plug family — the earlier NGK stock 95248 (SILZKGR8C8S) is superseded by 96206 for this same BMW number, so 96206 is the buy. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug from the old F30 340i — marketplace listings wrongly attach it to the G20 via copied Gen-1 content; it does NOT fit this car. Cars from 2025 take a different "High Power" plug — this entry covers 2020–2024 only.'
 }
-], [1439,1440,1441,1442]);
+], [1440,1441,1442,1443]);

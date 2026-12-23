@@ -258,4 +258,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification, with the live layer\'s provenance and conflict carried whole: Interstate Batteries\' fitment for the Tonale is a single one — <b>Group 47 (H5), AGM, 650 CCA</b>. An AGM is required (stop-start support — the 2026 stickers confirm the 2.0L carries Stop/Start); do not downgrade to a conventional battery. <b>Conflict disclosed, as in the live layer:</b> one Hornet dealer page claims a Group 51R AGM for the platform twin, but that page contradicts the owner manual and FCA\'s TSB on several other specs and is not trusted over the battery maker\'s fitment — read the group size and CCA off the old battery\'s label before ordering either way. That Hornet page is the ONLY Hornet-sourced battery claim in this entry, and it is carried as a rejected claim, not a spec. <b>Held:</b> the genuine Mopar battery number. Grey rows.'
 }
-], [2632,2633,2634,2635,2636,2637,2638,2639,2640,2641,24172,24173,24174,24175,24176,24177,24178,24179,24180,24181]);
+], [2633,2634,2635,2636,2637,2638,2639,2640,2641,2642,24173,24174,24175,24176,24177,24178,24179,24180,24181,24182]);

@@ -212,7 +212,7 @@ url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 ],
 companion: '<b>Carried, stated plainly:</b> ACDelco <b>CF185</b> (GM 13508023 in the live entries), carried from this catalog live 2019–2024 Sierra 1500 entry, which carries it across all engines — so this 2026 entry is shared and unscoped, labelled carried, confirm by VIN. <b>Trap:</b> CF188 belongs to the previous-generation truck. Grey rows.'
 }
-], [185,238,279,353,656,657,731,922,928,938,944,1179,1189,18223]);
+], [185,239,280,354,657,658,732,923,929,939,945,1180,1190,18224]);
 RPF_REGISTER("g|266", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: 'X7', y0: 2019, y1: 2024,
@@ -373,7 +373,7 @@ rows: [
 ],
 companion: 'CARRIED number / VERIFIED spec — labelled honestly. The specification is verified for 2025 first-hand this run: the 2025 Owner\'s Manual (p.385, read first-hand this run) states <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification, do not mix coolant additives of different colors, and use a 50:50 mixing ratio of water to coolant additive</b>. The canister number is carried from this catalog\'s live 2023–2024 X7 M60i layer: <b>BMW LC-18 / HT-12 (green, Si-OAT)</b> concentrate <b>83192468442</b>, mixed 50/50 with distilled water; <b>Zerex HT-12</b> is the named aftermarket equivalent in BMW service information — the book itself prints no canister number, so the number is not dressed as 2025-book verification. <b>Trap:</b> the older blue LC-87 / G48 coolant (82141467704) must NOT be added to an HT-12-filled car. Grey rows.'
 }
-], [1266,1540,1560,1566,1595,1602,1620,1636,1647,4071,5762,24227,24247,24257,24788]);
+], [1267,1541,1561,1567,1596,1603,1621,1637,1648,4072,5763,24228,24248,24258,24789]);
 RPF_REGISTER("g|441", [
 {
 partId: 'coolant-antifreeze', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2023,
@@ -454,7 +454,7 @@ rows: [
 ],
 companion: 'Spec entry — verified in the Velar Owner Handbook lubricants table (handbook mirror, read first-hand this run): engine coolant for ALL Velar vehicles is a <b>mixture of 50% water and 50% antifreeze meeting Jaguar Land Rover specification STJLR.651.5003</b> — the same long-life OAT spec carried across this catalog Land Rover range. Colour is typically orange/pink — do NOT buy by colour, and never top up with conventional antifreeze. No coolant capacity is printed here: the handbook capacities table read this run does not list one for the Velar, so none is claimed. No verified specific listing yet — grey rows.'
 }
-], [2559,2560,2669,2679,2729,2739,15665,16493]);
+], [2560,2561,2670,2680,2730,2740,15666,16494]);
 RPF_REGISTER("g|446", [
 {
 partId: 'oil-filter', make: 'Alfa Romeo', model: 'Giulia', engine: '2.9L V6 Quadrifoglio', y0: 2017, y1: 2024,
@@ -478,7 +478,7 @@ rows: [
 ],
 companion: 'CARTRIDGE element for the 2.9 Quadrifoglio — Alfa <b>670050200 / 670050201</b> (Mopar 68335191AA), from UFI\'s own product news naming \'Giulia (952) - Stelvio (949)\' for its 25.285.00. <b>Trap:</b> a blog-cited \'68310875AA\' for this filter is corroborated by NO primary source — do not use it. Check cartridge vs spin-on by engine before ordering. No verified specific listing yet — grey rows.'
 }
-], [2581,2582]);
+], [2582,2583]);
 RPF_REGISTER("g|491", [
 // Batch 279: Charger/Challenger 5.7L Hemi + shared service (18) — built 2026-12-08.
 {
@@ -501,7 +501,7 @@ rows: [
 ],
 companion: 'Spin-on can under the engine — the 5.7L Hemi does NOT use the Pentastar cartridge. Mopar <b>04892339AA</b>, sold as <b>MO-339</b> (supersedes 04884900AB), is the Hemi service filter — Hemi sources confirm the 2013-and-later 5.7L cars moved to this smaller can from the earlier MO-899 — and WIX\'s own data crosses it to its <b>57060</b> (M22 x 1.5 thread). <b>Traps:</b> MO-349 / 68191349AC is the 3.6L V6 cartridge for this same car — one digit away and a completely different filter — and the larger MO-899 belongs to pre-2013 Hemis. This engine takes 5W-20, 7 qt with the filter. No verified specific listing yet — grey rows.'
 }
-], [3001,3010]);
+], [3002,3011]);
 RPF_REGISTER("g|514", [
 {
 partId: 'front-brake-pads', make: 'Lucid', model: 'Air', motor: 'Electric', y0: 2022, y1: 2025,
@@ -543,7 +543,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>held honestly: no pad number is printed for this car yet.</b> What Polestar\'s own specifications verify: a <b>brake-by-wire system with Brembo performance brakes — front aluminium 4-piston anodised calipers on ventilated 400 mm discs, rear ventilated 390 mm discs</b>; Performance-pack cars wear Swedish gold calipers on the same disc sizes. No Polestar source retrieved this pass publishes a pad part number, and no pad maker\'s own catalog naming the Polestar 3 was verified this pass. <b>Trap:</b> this car shares Volvo\'s SPA2 platform with the EX90 — EX90 brake listings are NOT verified for the Polestar 3 by any source naming this car, platform sharing notwithstanding, and the Volvo-format part numbers circulating on content-farm guides for this car were not verified from any Polestar or maker source. Regenerative braking does most of the slowing — inspect for corrosion as well as wear. No verified specific listing yet — grey rows.'
 }
-], [3117,3172,3181,3208]);
+], [3118,3173,3182,3209]);
 RPF_REGISTER("g|626", [
 {
 partId: 'front-brake-pads', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2024,
@@ -585,7 +585,7 @@ rows: [
 ],
 companion: 'Held-number entry with verified service specs — Kia\'s specifications give rear pad thickness <b>10 mm (0.39 in)</b> new, service limit <b>2.0 mm (0.079 in)</b>, on a solid rear disc. <b>Held:</b> the OEM pad-set number — cross lists mix parking-brake variants (drum-in-hat vs electric parking brake cars take different rear hardware), and no primary page splitting them was retrieved. <b>Check which parking brake your car has, match the old pads, and confirm by VIN.</b> No verified specific listing yet — grey rows.'
 }
-], [3810,3812,3819,3821]);
+], [3811,3813,3820,3822]);
 RPF_REGISTER("g|748", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Cruze', engine: '1.4L Turbo', y0: 2016, y1: 2017,
@@ -618,7 +618,7 @@ rows: [
 ],
 companion: 'Spec entry — verified across the whole run: the 2012 manual (Sec. 10-10) says <b>SAE 5W-30 is the best viscosity grade for the vehicle</b> and warns against 10W-30, 10W-40 or 20W-50; the 2020 book repeats the same 5W-30 line. Oil must be <b>licensed to the dexos1 specification</b>, and the capacity with filter is <b>4.0 L (4.2 qt)</b> in every book checked — 2012, 2013, 2014, 2015, 2017 and 2020. Below -29 C (-20 F), SAE 0W-30 dexos oil may be used for easier cold starting. <b>Wording drift, disclosed:</b> early books recommend ACDelco dexos1 Synthetic Blend; the 2020 book recommends dexos1 <b>full synthetic</b> — the spec and grade never change, only the blend wording. <b>Trap:</b> the 1.8L car takes MORE oil (4.8 qt) on the same grade — do not swap the capacities. No verified specific listing yet — grey rows.'
 }
-], [4801,4820,4939]);
+], [4802,4821,4940]);
 RPF_REGISTER("g|807", [
 {
 partId: 'rear-differential-fluid', make: 'Subaru', model: 'Impreza', y0: 2024, y1: 2025,
@@ -660,7 +660,7 @@ rows: [
 ],
 companion: '<b>Verified in the 2026 Crosstrek Owner\'s Manual A1630BE-B (North American model, edited 2025/8/28, 560 pp.; genuine book read first-hand this run via disclosed carmanuals2/manuals.ca mirrors, Subaru direct PDF not retrieved) differential table, p.512: rear differential gear oil — API classification GL-5 (75W-90), capacity 0.8 US qt (0.8 L)</b> (the front row\\\'s factory-fill note names SUBARU Extra MT; the rear row prints the GL-5 grade). Quantity is the book\\\'s guideline — check the level after refilling. Applies across the AWD lineup, hybrids included, as printed in the single specifications set. No verified specific listing yet — grey rows.'
 }
-], [5976,6921,8191,16661]);
+], [5977,6922,8192,16662]);
 RPF_REGISTER("g|879", [
 {
 partId: 'transmission-fluid', make: 'Honda', model: 'Accord Hybrid', motor: 'Hybrid', engine: '2.0L Hybrid', y0: 2023, y1: 2025,
@@ -682,7 +682,7 @@ rows: [
 ],
 companion: 'Spec entry — fluid and capacity <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications (read first-hand this run): <b>Honda HEVF-Type 1, change capacity 2.6 US qt (2.5 L)</b>, serviced on Maintenance Minder sub item 3 as dealer service. <b>Held honestly:</b> the HEVF-Type 1 BOTTLE number is still not primary-verified — the same hold as this catalog\'s live 2023–2025 entry — so none is printed; buy by the fluid NAME. <b>Traps:</b> this is NOT the 2018–2022 Hybrid\'s ATF DW-1 and NOT the gas car\'s HCF-2; Honda Newsroom confirms the two-motor system uses no traditional transmission or CVT at all. Grey rows.'
 }
-], [8260,17780]);
+], [8261,17781]);
 RPF_REGISTER("g|1056", [
 // Batch 713: Toyota Tundra 2025 gas — built 2026-12-11.
 {
@@ -706,7 +706,7 @@ rows: [
 ],
 companion: 'Lexus GX 550 Owner Manual, Specifications, viewer p.563 (printed p.560), read first-hand: <b>model 3.5 L V6 (V35A-FTS)</b> — the book name for the engine Lexus markets as 3.4L — <b>6-cylinder V type, 4-cycle, gasoline, with turbocharger; bore and stroke 3.37 x 3.94 in. (85.5 x 100.0 mm); displacement 210.2 cu.in. (3445 cm3); valve clearance automatic adjustment; drive belt tension automatic adjustment</b>. Horsepower and torque are not printed in this table — HELD, not borrowed from press material. Grey rows.'
 }
-], [11862,15062]);
+], [11863,15063]);
 RPF_REGISTER("g|1239", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
@@ -878,7 +878,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> No rear rotor dimension or number was verified for the 2026 Trax in a primary source this run. The rear calipers work with the electric parking brake — use the service procedure, never force a piston. Measure and confirm by VIN. Axle pairs. Grey rows are placeholders only.'
 }
-], [13331,13466,13502,13627,13675,13710,13809,13878,13913,13947,13980,14049,14661,14933,18175,18723,20595]);
+], [13332,13467,13503,13628,13676,13711,13810,13879,13914,13948,13981,14050,14662,14934,18176,18724,20596]);
 RPF_REGISTER("g|1255", [
 {
 partId: 'key-fob', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
@@ -930,7 +930,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 SmartKey or transmitter number, so none is printed — the same hold as the 2025 layer. Book-verified key fact for 2026: the battery is a CR 2032 3 V cell (live 2026 key-fob-battery entry, read in the 2026 book this run). A replacement key is a programming/provisioning job, not just a part sale — confirm by VIN and budget the procedure. Grey rows are placeholders only.'
 }
-], [13449,14464,14699,15012,23065]);
+], [13450,14465,14700,15013,23066]);
 RPF_REGISTER("g|1849", [
 {
 partId: 'headlight-assembly', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
@@ -952,7 +952,7 @@ rows: [
 ],
 companion: 'HELD on the number: no primary source read this run prints a 2026 headlamp assembly number, so none is printed. Verified equipment for 2026 in the Owner\'s Manual (OMF6051U, pp.692-693, read first-hand this run): headlights are LED dealer-replacement units — the assembly splits by side and equipment, so confirm by VIN before ordering. This scope is new in the 2026 layer (the live earlier-year layer carried the lighting entry under headlight-bulb only). Grey rows are placeholders only.'
 }
-], [22994,23157]);
+], [22995,23158]);
 RPF_REGISTER("g|1907", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2021, y1: 2021,
@@ -974,7 +974,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2021: no primary source read this run prints a 2021 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2026 G80 layer carries for this partId (its 2025 layer records \'Filter number HELD\' too). <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
-], [24554,24574]);
+], [24555,24575]);
 RPF_REGISTER("g|1960", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1086,7 +1086,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> turbo oil feed line sealing rings ARE fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such rings; no ring number was verified in this build, so none is printed - feed-line seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25988,28441,28843,29784,30212,30445,30626,30826,31042,31380,31600]);
+], [25989,28442,28844,29785,30213,30446,30627,30827,31043,31381,31601]);
 RPF_REGISTER("g|2014", [
 {
 partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1298,4 +1298,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> inner tie rods ARE fitted on every form in this range inside the steering rack boots; no inner rod number was verified in this build, so none is printed - rod form follows the side and rack fitted, and a rod is condemned on proven play evidence at that joint, with an alignment after renewal. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26391,26586,26776,27020,27237,27446,27653,27866,28094,28296,28496,28688,29087,29450,30040,30260,30481,30665,30865,31230,31427]);
+], [26392,26587,26777,27021,27238,27447,27654,27867,28095,28297,28497,28689,29088,29451,30041,30261,30482,30666,30866,31231,31428]);

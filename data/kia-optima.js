@@ -426,4 +426,4 @@ rows: [
 ],
 companion: '2020 manual lubricants table, drain and refill: <b>1.6 T-GDI 4.75 US qt (4.5 L) SAE 5W-30; 2.0 T-GDI 5.07 qt (4.8 L) 5W-30; 2.4 GDI 5.07 qt (4.8 L) 5W-20</b>, API/ILSAC latest (turbos or ACEA A5/B5). Distinct from the existing 2019 entry; other years held rather than assumed. Theta II cars: keep oil level checked between services. No verified specific listing yet — grey rows.'
 }
-], [384,385,386,3792,3793,3794,3795,3796,3797,3798,3799,3800,3801,3802,9334,9335,9336,9337,9338,9339,9340,9341,9342,9343,9344,9345,9346,9347,9348,9349,9350,9351,9352,9353]);
+], [385,386,387,3793,3794,3795,3796,3797,3798,3799,3800,3801,3802,3803,9335,9336,9337,9338,9339,9340,9341,9342,9343,9344,9345,9346,9347,9348,9349,9350,9351,9352,9353,9354]);

@@ -272,4 +272,4 @@ rows: [
 ],
 companion: 'Spec entry — the W205 books carry washer fluid as an <b>as-required fill with no printed reservoir capacity, so none is claimed</b>. Use automotive windshield washer fluid rated for your region\'s freeze protection. Never put engine coolant in the washer reservoir. No verified specific listing yet — grey rows.'
 }
-], [1224,1225,1226,1227,1228,1229,5297,5298,5299,5300,5301,5302,5303,5304,5305,5306,5307,5308,5309,5310,5311,5312,5313,5314,5315,5316]);
+], [1225,1226,1227,1228,1229,1230,5298,5299,5300,5301,5302,5303,5304,5305,5306,5307,5308,5309,5310,5311,5312,5313,5314,5315,5316,5317]);

@@ -431,4 +431,4 @@ rows: [
 ],
 companion: '2019 Ford manual gasoline section (p.138): <b>87 (R+M)/2 minimum, premium 91 or higher recommended for best overall performance, no diesel, methanol, MMT, leaded fuel, or fuel containing more than 15% ethanol or E85</b>. The E85 section (pp.136–137) is for yellow-identifier Flex Fuel cars only and does not make the SHO an E85 car. No verified specific listing — grey rows.'
 }
-], [4981,4982,4983,4984,4985,4986,4987,4988,4989,4990,4991,4992,4993,4994,4995,4996,4997,4998,4999,5000,5001,5002,9374,9375,9376,9377,9378,9379,9380,9381,9382,9383,9384,9385,9386,9387,9388,9389,9390,9391,9392,9393]);
+], [4982,4983,4984,4985,4986,4987,4988,4989,4990,4991,4992,4993,4994,4995,4996,4997,4998,4999,5000,5001,5002,5003,9375,9376,9377,9378,9379,9380,9381,9382,9383,9384,9385,9386,9387,9388,9389,9390,9391,9392,9393,9394]);

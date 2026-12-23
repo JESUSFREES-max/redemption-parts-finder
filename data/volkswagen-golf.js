@@ -318,4 +318,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this car shipped with halogen reflector headlights on the volume trims and LED units on upper trims, and the owner\'s-manual bulb chart naming each replaceable bulb type was not retrieved and verified this pass — so no bulb codes are headlined rather than guessed from generic \'H7 fits everything\' charts. <b>What is settled:</b> if your car has the LED headlights there are no serviceable bulbs to buy (the unit is serviced as an assembly, the same pattern as this catalog\'s Mk8 Golf R lighting entry); if it has halogens, read the bulb type printed on the back of the fitted bulb before ordering. Grey rows are placeholders only.'
 }
-], [734,735,736,737,738,739,740,6046,6047,6048,6049,6050,6051,6052,6053,6054,6055,6056,6057,6058,6059,6060,6061,6062,6063,6064,6065]);
+], [735,736,737,738,739,740,741,6047,6048,6049,6050,6051,6052,6053,6054,6055,6056,6057,6058,6059,6060,6061,6062,6063,6064,6065,6066]);

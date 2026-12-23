@@ -55,7 +55,7 @@ url: 'https://www.ebay.com/itm/406487065610?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Panel filter in the engine airbox. GM’s Canyon manual table lists <b>94775933 / ACDelco A3195C</b> (all engines) — the same filter verified for the Colorado; the maker catalog table pairs FRAM CA11959 and WIX WA10256 with it.'
 }
-], [241,259,285,289]);
+], [242,260,286,290]);
 RPF_REGISTER("g|259", [
 {
 partId: 'engine-air-filter', make: 'BMW', model: 'X3', y0: 2018, y1: 2024,
@@ -145,7 +145,7 @@ rows: [
 ],
 companion: 'PHEV companion to the existing xDrive40i air-filter entry: a G05 maintenance guide lists the <b>engine air filter application for xDrive40i 2019–2023, sDrive40i 2020–2023 and xDrive45e 2021–2023 as one shared six-cylinder application</b> — the 45e takes the same panel element, <b>13718577171</b> (MANN C 28 038). The 2024+ xDrive50e is a different (LCI) car and is <b>not</b> covered here. No verified specific listing yet — grey rows.'
 }
-], [1231,1247,1262,1355,1591,1598,5381]);
+], [1232,1248,1263,1356,1592,1599,5382]);
 RPF_REGISTER("g|315", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Corsair', motor: 'Plug-In Hybrid', engine: '2.5L Hybrid (Grand Touring)', y0: 2021, y1: 2024,
@@ -170,7 +170,7 @@ url: 'https://www.amazon.com/dp/B009TKP5AW?tag=redemptionm06-20' },
 ],
 companion: 'Set of 4, gap <b>0.049–0.053 in</b> — the WIDE hybrid gap; never cross these with the EcoBoost plugs (0.026–0.031 in). The manuals print <b>SP-530</b> in 2020/2022 and <b>SP-530-X</b> in 2024 for the Hybrid and Plug-In Hybrid: the same plug, the -X being Ford\'s current-packaging form (Ford.com states SP530X is interchangeable with SP 530). The Amazon row reuses the verified SP-530 listing already carried in this catalog on the 2013–2019 Escape 2.5L entry for this exact number. No NGK cross was verified from NGK\'s own catalog for this application — no NGK row. No verified specific eBay listing yet — grey row.'
 }
-], [1795,5602]);
+], [1796,5603]);
 RPF_REGISTER("g|596", [
 {
 partId: 'transmission-fluid', make: 'Jeep', model: 'Gladiator', y0: 2020, y1: 2024,
@@ -212,7 +212,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2023 manual\'s Chassis Fluids table (p.257) says <b>"Use only Mopar ZF 8 & 9 Speed ATF Automatic Transmission Fluid or equivalent"</b> for the automatic transmission, warning the wrong fluid may affect function or performance; the bottle number <b>68218925AB</b> is carried from this catalog\'s existing verified Durango transmission entry (Mopar Lubricant & Chemical Catalog; AA superseded by AB). The level is preset at the factory, there is no dipstick, and the manual directs level checks to a dealer with special tools. <b>Trap:</b> ATF+4 belongs to the TRANSFER CASE on AWD cars (see that entry) — it is not the 8-speed\'s fluid. No verified specific listing yet — grey rows.'
 }
-], [3619,3631,8622,8644]);
+], [3620,3632,8623,8645]);
 RPF_REGISTER("g|650", [
 {
 partId: 'transmission-fluid', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
@@ -334,7 +334,7 @@ rows: [
 ],
 companion: '2021, 2022, 2023 and 2024 genuine manuals all list <b>DEXRON-VI</b> with no engine split (2024 p.330; severe service: change every 45,000 mi). Do NOT apply to 2017 ATF-WS or 2018-19 AW-1 cars. 2020 fluids table not read, so 2020 is excluded. Capacity/filter held — not in owner books. No verified specific listing yet — grey rows.'
 }
-], [4000,4829,4830,5489,5491,7074,7093,7592,8222,8538,8971,9570]);
+], [4001,4830,4831,5490,5492,7075,7094,7593,8223,8539,8972,9571]);
 RPF_REGISTER("g|689", [
 {
 partId: 'water-pump', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
@@ -366,7 +366,7 @@ rows: [
 ],
 companion: 'Held-number entry — the M274 was built with <b>two pump arrangements, constant-operation and vacuum-controlled</b>, and the OE numbers in circulation (among them A2742000307/A2742000900, which Pierburg\'s 7.10942.06.0 crosses for the constant-operation cars) do not settle which pump a given car takes. Fitting the wrong variant is a real risk, so <b>no number is printed: identify the pump type on YOUR car and confirm by VIN before ordering</b>. Grey rows are placeholders only.'
 }
-], [4347,4423,5309]);
+], [4348,4424,5310]);
 RPF_REGISTER("g|713", [
 {
 "partId": "pcv-valve",
@@ -405,7 +405,7 @@ rows: [
 ],
 companion: 'Integrated-assembly entry, carried on the same verified basis as this catalog\'s M240i (same B58 engine) entry: <b>the B58 has no serviceable standalone PCV valve — the crankcase-vent diaphragm is integrated into the valve cover</b>, so a failed diaphragm is a valve-cover job, not a $15 valve swap. Any listing selling a loose \'M340i PCV valve\' without explaining that is not verified for this engine. Oil consumption and a whistling at idle are the classic diaphragm symptoms — diagnose before replacing the cover. No verified specific listing yet — grey rows.'
 }
-], [4509,5276]);
+], [4510,5277]);
 RPF_REGISTER("g|854", [
 {
 partId: 'lug-nuts', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
@@ -427,7 +427,7 @@ rows: [
 ],
 companion: '<b>Verified in the 2026 Crosstrek Owner\'s Manual A1630BE-B (North American model, edited 2025/8/28, 560 pp.; genuine book read first-hand this run via disclosed carmanuals2/manuals.ca mirrors, Subaru direct PDF not retrieved) Tires table, p.513: wheel nut tightening torque 89 lbf·ft (120 N·m, 12 kgf·m)</b>, with the book\\\'s note that this equals roughly 88-110 lbf applied at the end of the wheel wrench and that self-tightened nuts should be torque-checked at a service facility as soon as possible. Torque in a star pattern and recheck after the first miles — AWD Subarus are unforgiving of a loose wheel. No lug-nut part number is printed, so none is stated. Grey rows.'
 }
-], [7161,16677]);
+], [7162,16678]);
 RPF_REGISTER("g|1224", [
 {
 partId: 'washer-fluid', make: 'Ford', model: 'Bronco Sport', y0: 2025, y1: 2025,
@@ -469,7 +469,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant ZC-32-B2, specification WSS-M14P19-A</b>, carried from this catalog\'s live 2025 Bronco Sport entry (2025 manual p.82) and labelled carried for 2026. Dilute per the concentrate label for local freeze protection; the book prints no reservoir capacity and none is claimed. Shared by both engines. Grey rows.'
 }
-], [13168,13337,17297,18423]);
+], [13169,13338,17298,18424]);
 RPF_REGISTER("g|1301", [
 {
 partId: 'evap-canister', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -511,7 +511,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no primary source read this run prints a canister, purge/vent valve or vapor-line part number or a component layout for the 2024 Sportage, and there is <b>no wide-range 2023-2024 evap-canister entry</b> in this catalog — this partId was covered only by the 2025 dedicated layer before this batch. <b>The context is carried, labelled:</b> the live 2025 Sportage entry records the emission control system section and the schedule items — fuel tank air filter, tank/cap and fuel lines — carried across to the same-generation 2024 car; the component layout (canister, valves, filter position) was not diagrammed in the 2025 pages read and stays HELD for Kia service info — do not import a layout from the Tucson or hybrid books. Confirm by VIN before ordering any vapor component. Grey rows are placeholders only.'
 }
-], [13703,13739,13766,25563]);
+], [13704,13740,13767,25564]);
 RPF_REGISTER("g|1366", [
 {
 partId: 'wheel-rim', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
@@ -613,7 +613,7 @@ rows: [
 ],
 companion: 'Both 2025 books print the same wheel sizes, read first-hand (gas pp.391-392, hybrid pp.403-404): <b>17 x 7 1/2J with the 215/55R17, 18 x 8J with the 235/45R18, 19 x 8J with the 235/40R19, and 17 x 4T for the compact spare</b>. Wheel part numbers, offsets, bolt pattern and center bore are NOT printed in either book — HELD by VIN. Match the wheel coming off the exact car; a size match alone is not interchange proof. Grey rows.'
 }
-], [14357,14466,14492,14528,14565,14595,14629,14774,14840,14870]);
+], [14358,14467,14493,14529,14566,14596,14630,14775,14841,14871]);
 RPF_REGISTER("g|1424", [
 {
 partId: 'coolant-antifreeze', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
@@ -635,7 +635,7 @@ rows: [
 ],
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>specified Honda Long Life Antifreeze/Coolant Type 2, ratio 50/50 with distilled water, capacity 1.96 US gal (7.40 L)</b> for a change including the 0.22 US gal (0.82 L) remaining in the reserve tank. The coolant pages: the coolant is premixed 50 percent antifreeze / 50 percent water — add no straight antifreeze or water; a non-silicate major-brand coolant is a temporary replacement only. Coolant is Maintenance Minder sub item 5. Grey rows.'
 }
-], [15140,15172]);
+], [15141,15173]);
 RPF_REGISTER("g|1666", [
 {
 partId: 'complete-transmission', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -657,7 +657,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in Ford Media\'s 2026 Technical Specifications: <b>TorqShift-G 10-speed (10R100)</b> behind the 6.8L and 7.3L gas V8s (ratios 4.70 / 2.99 / 2.15 / 1.77 / 1.52 / 1.28 / 1.00 / 0.85 / 0.69 / 0.64, reverse 4.87, oil capacity 13.2 qt) and <b>Heavy-Duty TorqShift 10-speed (10R140)</b> behind the 7.3L gas and both 6.7L diesels (4.62 / 2.92 / 2.13 / 1.77 / 1.52 / 1.28 / 1.00 / 0.85 / 0.69 / 0.63, reverse 4.70, oil capacity 18.1 qt, SAE 10-bolt PTO opening). <b>The 7.3L is the swing engine — it pairs with EITHER gearbox, so identify the transmission before ordering any transmission part (see the transmission-filter entry).</b> Assembly numbers are held — a complete transmission is priced by VIN and gearbox code. Grey rows.'
 }
-], [19696,19738]);
+], [19697,19739]);
 RPF_REGISTER("g|1746", [
 {
 partId: 'shock-absorber', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
@@ -679,7 +679,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no shock or strut number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Dampers are trim- and drivetrain-sensitive on a heavy EV; confirm by VIN and replace in axle pairs. Grey rows are placeholders only.'
 }
-], [21062,21233]);
+], [21063,21234]);
 RPF_REGISTER("g|1857", [
 {
 partId: 'tire', make: 'Porsche', model: 'Macan', engine: '2.0L Turbo', y0: 2026, y1: 2026,
@@ -711,4 +711,4 @@ rows: [
 ],
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
-], [23099,23100,23242]);
+], [23100,23101,23243]);

@@ -426,4 +426,4 @@ rows: [
 ],
 companion: '<b>2021 2.4L Turbo only as verified.</b> WRF-21 one-time-use list: <b>Throttle Chamber Gasket 16175AA53A, qty 1</b>. Bulletin notes throttle body can be repositioned with pre-heater coolant hoses attached in that recall procedure — still renew disturbed gasket and follow service manual torque/relearn. No 2.5L or other-year claim. No verified specific listing yet — grey rows.'
 }
-], [562,563,564,565,566,2311,2312,2313,2314,2315,2316,2317,2318,4651,4652,4653,4654,4655,4656,4657,4658,9259,9260,9261,9262,9263,9264,9265,9266,9267,9268,9269,9270,9271,9272,9273,9274,9275,9276,9277,9278]);
+], [563,564,565,566,567,2312,2313,2314,2315,2316,2317,2318,2319,4652,4653,4654,4655,4656,4657,4658,4659,9260,9261,9262,9263,9264,9265,9266,9267,9268,9269,9270,9271,9272,9273,9274,9275,9276,9277,9278,9279]);

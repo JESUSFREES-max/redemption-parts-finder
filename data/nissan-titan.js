@@ -367,4 +367,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no Nissan water-pump part number for the 2020–2024 Titan was verified in a Nissan catalog this pass, so none is printed from a secondary listing. <b>Verified context:</b> the pump is <b>belt-driven off the serpentine drive</b> — it appears as a pulley in the manuals\' own belt-routing diagram — not electric and not timing-driven, so a pump job does not open the timing case; budget the belt inspection and the verified 13.4 L blue coolant refill with it. Grey rows are placeholders only.'
 }
-], [281,282,283,2845,2846,2847,2848,2849,2850,2851,2852,2853,2854,2855,2856,8658,8659,8660,8661,8662,8663,8664,8665,8666,8667,8668,8669,8670,8671,8672,8673,8674,8675,8676,8677]);
+], [282,283,284,2846,2847,2848,2849,2850,2851,2852,2853,2854,2855,2856,2857,8659,8660,8661,8662,8663,8664,8665,8666,8667,8668,8669,8670,8671,8672,8673,8674,8675,8676,8677,8678]);

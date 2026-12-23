@@ -32,7 +32,7 @@ url: 'https://www.ebay.com/itm/406487077849?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Behind the glove box — Acura <b>80292-TBA-A11</b> (superseded in Honda\'s chain by 80291-TF3-E01, the same element), verified for the RDX by name in maker catalogs (WIX 49101 and FRAM CF11182 applications name the 2019+ RDX). ECOGARD Amazon row first. <b>Trap:</b> 80292-TZ5-A41 / FRAM CF10134 is the PREVIOUS-generation RDX (and MDX) cabin family — it does NOT fit this car.'
 }
-], [24,575]);
+], [24,576]);
 RPF_REGISTER("g|129", [
 {
 partId: 'engine-air-filter', make: 'Hyundai', model: 'Elantra', y0: 2017, y1: 2020,
@@ -114,7 +114,7 @@ rows: [
 ],
 companion: 'Panel filter in the airbox. <b>28113-F2000</b> is carried from this catalog\'s existing verified Soul air-filter entry and corroborated this pass by WIX application data (WA10420) naming the 2020–2025 Soul 2.0L with OE number 28113F2000; the owner manuals do not print an air-filter number, so none is sourced from them. <b>Traps:</b> 28113-Q5000 is the Seltos\'s headline number for the same physical element — it fits, but F2000 is the Soul\'s own verified number; 28113-L1000 (Sonata/K5) and the 2014–2019 Soul\'s filter (28113-B2000 family) do NOT fit this car. Seat the panel fully and latch the airbox before starting. No verified specific listing yet — grey rows.'
 }
-], [388,392,554,641,8054,8751]);
+], [389,393,555,642,8055,8752]);
 RPF_REGISTER("g|264", [
 // Batch 122 (BMW X7 G07 xDrive40i standard four 2019-2022; Mercedes-Benz S-Class W222 facelift 2018-2020 — S450 M276 + S560 M176 engine-scoped oil/plugs, S450 air, chassis-wide cabin; S560 air HELD, no primary source names its OE number; every number verified for the X7 / S-Class BY NAME in maker catalog + dealer-catalog-grade data (research batch122-research-x7.md / batch122-research-sclass.md); NO verified Amazon ASIN and NO verified eBay item for any part in this batch — every row honestly grey under the verified-listing-only rule, logged in demand-gaps.md) merged 2026-12-04, DEPLOY PENDING.
 // Batch 170 (BMW X7 xDrive40i G07 SUPERSEDE of Batch 122's four X7 entries — same partIds replaced in place, cabin extended to 2024, LCI air + coolant + brake fluid added; research batch170-research-x7.md: the X7's LCI came MY2023, a year BEFORE the X5/X6, so pre-LCI scopes end 2022 and the held window is 2023-2024; oil gains the live MANN Amazon row B07FBVHG3Z reused from the X5/X6 entries; every other row grey nolisting) built 2026-12-06.
@@ -226,7 +226,7 @@ rows: [
 ],
 companion: 'PHEV companion to the existing xDrive40i oil-filter entry (same engine, different car): the 45e\'s combustion engine is the same <b>B58</b>, and the cartridge is the same <b>11428583898</b> (MANN HU 6022 z cross, also carried as 11427826799). <b>Disclosure:</b> a G05 specialist guide warns not to assume 40i filter fitment carries to hybrids without confirmation — the B58 cross data for 11428583898 / HU 6022 z is engine-based, and the 45e is a B58 car, but <b>confirm by VIN before ordering</b>, especially on a late 2023 car. No verified specific listing yet — grey rows.'
 }
-], [1261,1485,1536,1556,1562,1590,1597,5379]);
+], [1262,1486,1537,1557,1563,1591,1598,5380]);
 RPF_REGISTER("g|467", [
 {
 partId: 'engine-oil', make: 'Land Rover', model: 'Range Rover', engine: '3.0L Ingenium I6', y0: 2022, y1: 2025,
@@ -268,7 +268,7 @@ rows: [
 ],
 companion: 'Spec entry — the facelift car\'s 3.0L Ingenium straight-six PETROL (P360 MHEV) takes <b>SAE 0W-20 meeting STJLR.03.5006</b> — the same approval as the Range Rover L460 P400 with this engine family (Batch 261, from the L460 Owner\'s Handbook), and Discovery 5 lubricant tables name .03.5006 for the 3.0 six-cylinder petrol MHEV. Scoped to the 2021 petrol six ONLY: the 3.0 I6 DIESEL (D300, not sold in the US) is held — sources conflict on its spec. <b>Capacity:</b> not printed — fill to the level check. No verified specific listing yet — grey rows.'
 }
-], [2727,2749,2751,2753]);
+], [2728,2750,2752,2754]);
 RPF_REGISTER("g|612", [
 {
 partId: 'transmission-fluid', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
@@ -328,7 +328,7 @@ note: '2023–2026 AWD: HCF-2 change <b>4.1 US qt (3.9 L)</b> per the current ma
 },
 companion: 'Spec entry — the Honda manuals specify <b>Honda HCF-2</b> CVT fluid; the quart bottle is <b>08200-HCF2</b>, named in Honda Service Bulletin 20-125. <b>Never substitute</b> a universal CVT fluid, Honda CVT Type 2.0, or DW-1 ATF — HCF-2 is its own fluid (the same warning this catalog carries on the Accord CVT entry). 2017–2022 2WD change: <b>3.9 US qt (3.7 L)</b>. No verified specific listing yet — grey rows.'
 }
-], [3722,4116]);
+], [3723,4117]);
 RPF_REGISTER("g|1088", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
@@ -430,7 +430,7 @@ rows: [
 ],
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> p.349 prints <b>full synthetic dexos1, SAE 5W-30 for the 2.7L L4</b> (SAE 0W-30 may be used below -29 C / -20 F), and its Capacities table (p.436) prints <b>6.0 qt (5.7 L) with filter</b>. <b>Not the V8s\' 0W-20.</b> Oil-life system: change within 600 mi of the message and at least yearly; no additives or flushes (p.349). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
-], [12048,12194,12370,12579,12642,12671,12864,18196,22801,24976]);
+], [12049,12195,12371,12580,12643,12672,12865,18197,22802,24977]);
 RPF_REGISTER("g|1400", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -513,7 +513,7 @@ rows: [
 ],
 companion: 'A dealer-published 2026 Pacifica Plug-in Hybrid specification summary read first-hand this run (Johnsons of Kingfisher, summarizing the 2026 hybrid book) gives the pack as <b>16 kWh, 96-cell lithium-ion, 360 V nominal</b>, and the 2026 owner\'s manual read this run (p.311) verifies the pack has its own OAT coolant loop (4.5 qt, p.314). Pack, module and service numbers are NOT printed in any source read — HELD. High-voltage work is certified-technician territory. <b>Context:</b> the plug-in hybrid was discontinued during the 2026 model year (multiple 2026 buyer guides read this run) — the 2026 vans built are real, but availability/support planning belongs in the conversation before any pack money moves. Grey rows.'
 }
-], [14765,14813,17326,17452,17534,17585,22012,22163]);
+], [14766,14814,17327,17453,17535,17586,22013,22164]);
 RPF_REGISTER("g|1575", [
 {
 partId: 'oil-filter', make: 'Jeep', model: 'Grand Cherokee', engine: '3.6L', y0: 2026, y1: 2026,
@@ -535,7 +535,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> cartridge element <b>68191349AC</b>, carried from this catalog\'s live 2019–2024 JL 3.6L entries — labelled carried for 2026, confirm by VIN. Note the live 2025 Wrangler entry HELD this number for that year; the number itself is the verified JL Pentastar cartridge from the earlier entries, and the engine is unchanged. <b>Trap:</b> the 2.0L takes a spin-on, not this cartridge. Changed with the oil (5 qt 0W-20, own entry). Grey rows.'
 }
-], [18042,18086]);
+], [18043,18087]);
 RPF_REGISTER("g|1631", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
@@ -557,7 +557,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fuel (p.267) recommends <b>regular unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 87 or greater</b>, TOP TIER Approved Gasoline highly recommended (ACDelco Fuel System Cleaner at every oil change or 7,500 miles where TOP TIER is unavailable). <b>Only a truck with a yellow sticker on the fuel door may use E85/FlexFuel</b> (p.268); all other trucks are capped at 15 percent ethanol, and E85 is unsuitable below -18 degrees C. Grey rows are placeholders only — there is nothing to buy here.'
 }
-], [19601,19769]);
+], [19602,19770]);
 RPF_REGISTER("g|1825", [
 {
 partId: 'tpms-sensor', make: 'Subaru', model: 'BRZ', y0: 2026, y1: 2026,
@@ -579,7 +579,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no 2026 sensor number is printed — held at the 2025 scope in this catalog as well, where the system is a direct Tire Pressure Monitor. Confirm the sensor by VIN before selling one, and reset / relearn the system after a sensor or rotation service per the car\'s manual. A persistent warning with correct placard pressures is a system diagnosis first. Grey rows are placeholders only.'
 }
-], [22791,22906]);
+], [22792,22907]);
 RPF_REGISTER("g|1873", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Aviator', y0: 2026, y1: 2026,
@@ -611,7 +611,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; this is a V6, and a single plug is never the job). The earlier-year pairing is named here only as do-not-carry context: <b>18852-09070 (NGK stock 97976, dealer-only)</b> is verified in this catalog for the G70 3.3T at 2019-2022 ONLY — the live entry itself holds 2023-2024, so it is not asserted for 2026 either. The live entry also records the Genesis schedule interval of <b>42,000 miles</b> for the turbo cars, carried here as schedule context, not 2026 verification. <b>Warnings:</b> do not substitute the 2.0T or 2.5T plugs. Order by VIN and match the number on a plug removed from the car; buy genuine — counterfeit risk is judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
 }
-], [23395,24317,24326]);
+], [23396,24318,24327]);
 RPF_REGISTER("g|1955", [
 {
 partId: 'diverter-valve', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -703,7 +703,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a turbo bypass / diverter function IS fitted on the 1.5L forms only in this range (built into the turbocharger assembly on these engines rather than a separate bolt-on valve on most forms); the 2.4L and hybrid forms have no turbo and no such valve; no number was verified in this build, so none is printed - whether a separate service valve exists follows the turbo fitted to the actual vehicle, which is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25982,28422,28826,30194,30427,30607,30807,31361,31582]);
+], [25983,28423,28827,30195,30428,30608,30808,31362,31583]);
 RPF_REGISTER("g|1985", [
 {
 partId: 'tire-mobility-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -915,7 +915,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a tire mobility kit (compressor / sealant kit in place of a spare) applies only to a form factory-fitted without a spare; most forms in this range carry a fitted spare under the bed, so no mobility kit number was verified in this build and none is printed - the equipment on the actual truck is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29007,29204,29393,29515,29747,29956,30176,30397,31141,31563]);
+], [26039,26910,27127,27340,27550,27763,27989,28201,28404,28608,28804,29008,29205,29394,29516,29748,29957,30177,30398,31142,31564]);
 RPF_REGISTER("g|2040", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1157,4 +1157,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> battery cables ARE fitted on every form in this range; no cable number was verified in this build, so none is printed - cable form follows the engine and battery position fitted, and a cable is condemned on proven voltage-drop or corrosion evidence at that cable. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26620,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28903,29099,29309,29458,29852,30053,30273,30492,30678,30876,31100,31271,31440]);
+], [26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28904,29100,29310,29459,29853,30054,30274,30493,30679,30877,31101,31272,31441]);

@@ -330,4 +330,4 @@ rows: [
 ],
 companion: 'Hyundai USA 2026 IONIQ 9 compare-specs: <b>PMSM; S RWD 160 kW (215 hp), 350 Nm; SE/SEL AWD 226.1 kW (303 hp), 605 Nm; Limited/Calligraphy/Design 314.6 kW (422 hp), 700 Nm</b>; single-speed reduction gear. Hyundai Emergency Response Guide IONIQ 9 2026MY+ (Dec 2024) adds IPMSM, AWD 70+160 kW or 160+160 kW, but prints <b>555 Nm</b> for the 226.1 kW AWD — <b>conflict with Hyundai USA specs 605 Nm disclosed, specs page used in title</b>. No engine oil, plugs, belts or engine air filter. Motor/inverter/reducer numbers HELD. Grey rows.'
 }
-], [3236,3237,3238,3239,3240,3241,3242,3243,3244,11092,11093,11094,11095,11096,11097,11098,11099,11100,11101,11102,11103,11104,11105,11106,11107,11108,11109,11110,11111,11112,11113,11114,11115]);
+], [3237,3238,3239,3240,3241,3242,3243,3244,3245,11093,11094,11095,11096,11097,11098,11099,11100,11101,11102,11103,11104,11105,11106,11107,11108,11109,11110,11111,11112,11113,11114,11115,11116]);

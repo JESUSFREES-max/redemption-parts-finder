@@ -378,4 +378,4 @@ rows: [
 ],
 companion: 'Verified from the 2019 Fusion manual\'s Motorcraft Parts tables: the 2.0L EcoBoost table lists the battery as <b>BXT-90T5-590</b> (footnoted "designed for vehicles with Intelligent Access") with <b>BAGM-48H6-760</b> footnoted for <b>Automatic-Start-Stop</b> cars, and the 2.7L EcoBoost (Sport) table lists <b>BXT-90T5-590</b>. <b>Traps:</b> a start-stop car needs its AGM battery (BAGM), not the standard flooded unit; and the early Hybrid cars take a different battery entirely — the 2014 Hybrid manual lists <b>BXT-99RT4-390</b> — so never carry these numbers into a 2013–2016 Hybrid. Match the battery coming out of YOUR car before ordering. No verified specific listing yet — grey rows.'
 }
-], [313,314,315,316,317,318,319,320,321,322,323,324,325,326,327,328,4839,4840,4841,4842,4843,4844,4845,4846,4847,4848,4849,4850,4851,4852,4853,4854,4855,4856,4857,4858,4859]);
+], [314,315,316,317,318,319,320,321,322,323,324,325,326,327,328,329,4840,4841,4842,4843,4844,4845,4846,4847,4848,4849,4850,4851,4852,4853,4854,4855,4856,4857,4858,4859,4860]);

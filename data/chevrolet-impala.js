@@ -509,4 +509,4 @@ rows: [
 ],
 companion: '2017 GM manual GMNA-9921197 pp.278-281: check the silver band, replace a bad fuse with the <b>identical size and rating</b>; same-amperage borrowing is temporary only. <b>Engine compartment block is on the driver side near the battery</b>, with a separate instrument panel block. Form factor/amperage by your cover and fuse photo — no generic kit claimed. Not the old-body Limited blocks. No verified specific listing yet — grey rows.'
 }
-], [654,655,656,657,658,4721,4722,4723,4724,4725,4726,4727,4728,4729,4730,4731,4732,4733,4734,4735,4736,4737,4738,4739,4740,9294,9295,9296,9297,9298,9299,9300,9301,9302,9303,9304,9305,9306,9307,9308,9309,9310,9311,9312,9313]);
+], [655,656,657,658,659,4722,4723,4724,4725,4726,4727,4728,4729,4730,4731,4732,4733,4734,4735,4736,4737,4738,4739,4740,4741,9295,9296,9297,9298,9299,9300,9301,9302,9303,9304,9305,9306,9307,9308,9309,9310,9311,9312,9313,9314]);

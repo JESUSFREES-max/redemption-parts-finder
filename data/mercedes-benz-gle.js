@@ -359,4 +359,4 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints a lamp or bulb number, and this catalog\'s live GLE layer carries no exterior-light figure to carry — so none is printed and none is borrowed from another Mercedes model or from MBUSA\'s 2027 page. Order the lamp unit by VIN and match the unit removed. Do not order generic \'bulb upgrades\' sold against GLE fitments. Grey rows are placeholders only.'
 }
-], [1346,1347,1348,1349,5417,5418,5419,5420,5421,5422,5423,5424,5425,5426,5427,5428,5429,5430,5431,5432,5433,5434,5435,5436,5437,23236,23237,23238,23239,23240,23241,23242,23243,23244,23245]);
+], [1347,1348,1349,1350,5418,5419,5420,5421,5422,5423,5424,5425,5426,5427,5428,5429,5430,5431,5432,5433,5434,5435,5436,5437,5438,23237,23238,23239,23240,23241,23242,23243,23244,23245,23246]);

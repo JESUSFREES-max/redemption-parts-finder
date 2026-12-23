@@ -97,7 +97,7 @@ url: 'https://www.ebay.com/itm/287406594890?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Cartridge element — VW <b>06K-115-562</b> from the 1.8L sections of VW\'s own Golf charts (engines CXBA/CXBB) — verified for the base Golf itself, not borrowed from the GTI, even though the number coincides. MANN HU 6013 z Amazon first. Oil: VW 502 00 synthetic.'
 }
-], [256,480,517,635,716,717,734]);
+], [257,481,518,636,717,718,735]);
 RPF_REGISTER("g|108", [
 {
 partId: 'oil-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '2.7L EcoBoost', y0: 2015, y1: 2020,
@@ -246,7 +246,7 @@ url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
 ],
 companion: 'Cartridge filter — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Motorcraft Parts - 2.7L table): <b>FL-2062-A</b>, the same cartridge this catalog\'s live 2021-2024 entry carries (the 2021 book printed FL-2062, superseded to FL-2062-A). <b>Trap:</b> every other 2026 F-150 engine takes the spin-on FL-500-S — the 2.7L cartridge does NOT interchange with it. No verified specific listing yet — grey rows.'
 }
-], [267,521,1703,1720,4299,6209,6210,6458,16223,16447,17266,17515]);
+], [268,522,1704,1721,4300,6210,6211,6459,16224,16448,17267,17516]);
 RPF_REGISTER("g|227", [
 {
 partId: 'engine-air-filter', make: 'Ford', model: 'F-250 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
@@ -296,7 +296,7 @@ url: 'https://www.ebay.com/itm/157616430550?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'The diesel airbox takes Motorcraft <b>FA-2031</b> PLUS the <b>FA-1952</b> foam pre-filter, per all three manuals\' (2023, 2024, 2025) 6.7L tables — replace both together. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-550 in its own pages and its Motorcraft tables are keyed by engine with no F-550 exception, so these are the F-550\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. The gas trucks\' FA-1950 does not fit the diesel airbox.'
 }
-], [953,994,1014,1023]);
+], [954,995,1015,1024]);
 RPF_REGISTER("g|247", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Gas', engine: '2.7L Turbo', y0: 2019, y1: 2024,
@@ -322,7 +322,7 @@ rows: [
 ],
 companion: 'Set of 4 — ACDelco <b>41-106-IP</b> (GM 12688094), unchanged 2019–2024 in the GMC Sierra\'s own manual tables (GMNA 11698638 / 13337776 / 14632426 / 15664242 / 15883563 / 16515120 / 17382743). Gap 0.026–0.030 in (0.65–0.75 mm), preset — do not re-gap; 60,000-mile replacement interval (much shorter than the V8s\'). NGK 94956 (ILNFR9B7G) is the maker-catalog cross for this identical GM plug on this same L3B engine (verified in-catalog on the Colorado/Canyon 2.7L entries). The 2024 truck badges this engine \'TurboMax\' — same L3B, same plug. <b>Traps: plain 41-106 (no -IP) is a DIFFERENT plug, and its NGK 92085 cross does not fit here either; 41-114 is the V8 plug, never the 2.7L\'s.</b> No verified Amazon listing for either plug was found, so the store slots are shown grey.'
 }
-], [1182,1192]);
+], [1183,1193]);
 RPF_REGISTER("g|579", [
 {
 partId: 'coolant-antifreeze', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2024, y1: 2025,
@@ -344,7 +344,7 @@ rows: [
 ],
 companion: 'Spec entry — the Wagoneer S book recommends \' <b>Mopar® Antifreeze/Coolant 10 Year/150,000 Mile (240,000 km) Formula OAT (Organic Additive Technology)</b>\', and its Fluid Capacities table gives the cooling system at <b>14.5 qt (13.9 L)</b> in both years. The Maintenance Plan: \' <b>Flush and replace the coolant at 10 years or 150,000 miles (240,000 km) whichever comes first</b>\'. The caution is part of the spec: \' <b>Mixing of coolant (antifreeze) other than specified Organic Additive Technology (OAT) coolant (antifreeze), may result in vehicle damage</b>\' — OAT must not be mixed with HOAT or any \'globally compatible\' coolant, a non-OAT emergency fill must be drained, flushed and refilled with OAT conforming to <b>MS.90032</b> as soon as possible, and propylene glycol-based coolant is not recommended for this vehicle. The manual also warns that continued loss of coolant can damage the high-voltage battery and create a fire risk — a dropping coolant level on this car is a stop-and-check item, not a top-up-and-forget one. No verified specific listing yet — grey rows.'
 }
-], [3454,3463]);
+], [3455,3464]);
 RPF_REGISTER("g|741", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Acadia', engine: '3.6L V6', y0: 2017, y1: 2023,
@@ -412,7 +412,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Canyon manual specifies <b>SAE 5W-30 viscosity grade</b> (Engine Oil section; SAE 0W-30 below -29 C / -20 F), <b>engine oil meeting the dexos1 specification, ACDelco dexos1 full synthetic recommended</b> (Recommended Fluids, p.319), and <b>engine oil with filter 5.7 L / 6.0 qt</b> (Capacities, p.323). Change on the Oil Life System, at least once a year. Turbo bearings live on this oil — dexos1 is not a formality. The oil FILTER is the live 2023-2026 PF66 entry and is not rebuilt here. Grey rows.'
 }
-], [4691,4862,5143,8331,19011,20270]);
+], [4692,4863,5144,8332,19012,20271]);
 RPF_REGISTER("g|915", [
 {
 partId: 'transmission-fluid', make: 'Dodge', model: 'Charger', y0: 2020, y1: 2020,
@@ -434,7 +434,7 @@ rows: [
 ],
 companion: '2020 Challenger owner manual 20_LA_OM_EN_USC pp.301/304 (non-SRT and SRT): <b>8-speed automatic — Mopar ZF 8&amp;9 Speed ATF or equivalent only</b>. <b>Not ATF+4</b> — on this car ATF+4 is the 6-speed MANUAL fluid (separate entry), a real mix-up risk. No capacity printed in the manual, so none guessed; pan/filter not verified here. Scoped to the 2020 book read. No verified specific listing yet — grey rows.'
 }
-], [9329,9489]);
+], [9330,9490]);
 RPF_REGISTER("g|1087", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Diesel', engine: '3.0L Diesel', y0: 2025, y1: 2025,
@@ -466,7 +466,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the 2026 main manual sends every diesel engine, fuel, fluid and capacity question to the <b>separate Duramax diesel supplement, which was NOT obtained this run</b> — so the diesel engine code, output and specs are HELD, never borrowed from the 2020–2024 diesel entries, the Silverado, or dealer pages. The main book proves only the tank split (2WD diesel 22.0 gal — fuel-tank entry). Engine string 3.0L Diesel and motor Diesel are the live catalog existing labels. Grey rows.'
 }
-], [12047,12193,18226]);
+], [12048,12194,18227]);
 RPF_REGISTER("g|1174", [
 {
 partId: 'cooling-fan', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
@@ -718,7 +718,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no fan, motor, module or shroud part number naming the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed. Diagnose the fan circuit and module before condemning the assembly, and confirm by VIN. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Capacities, p.411), read first-hand this run, gives the system this fan serves — <b>engine cooling system 5.3L V8 14.8 L (15.6 qt); 6.2L V8 14.3 L (15.1 qt)</b> — and the live 2025 coolant-antifreeze entries carry the DEX-COOL 50/50 (GMW3420) spec from the same book. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same fan number on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
-], [12557,13487,13694,13728,13868,13896,13930,13995,14030,14065,14143,14164,17624,17751,17929,20581,20739,20830,20860,20900,20996,21066,22190,25550,25629]);
+], [12558,13488,13695,13729,13869,13897,13931,13996,14031,14066,14144,14165,17625,17752,17930,20582,20740,20831,20861,20901,20997,21067,22191,25551,25630]);
 RPF_REGISTER("g|1175", [
 {
 partId: 'ac-desiccant', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
@@ -750,7 +750,7 @@ rows: [
 ],
 companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s schedule (p.387) states <b>replace the Air Conditioning Desiccant every seven years</b> — the system requires this maintenance for longevity and efficiency, and the book calls the service complex and dealer-level. No desiccant part number or form (separate vs condenser-integral) was verified in a 2026 GM source this run, so none is printed; seals and form are by VIN, <b>NEEDS CONFIRMATION</b>. This is scheduled maintenance, not a failure part. Grey rows are placeholders only.'
 }
-], [12559,12633,19293]);
+], [12560,12634,19294]);
 RPF_REGISTER("g|1191", [
 {
 partId: 'transmission-fluid', make: 'Cadillac', model: 'XT6', y0: 2025, y1: 2025,
@@ -772,7 +772,7 @@ rows: [
 ],
 companion: 'Verified first-hand this run in the 2025 manual Recommended Fluids table (p.309): <b>DEXRON-VI Automatic Transmission Fluid</b> for the Hydra-Matic 9T50 nine-speed (Cadillac Pressroom 2025). This matches this catalog live 2019-2024 XT4 transmission entry exactly. <b>Trap, carried:</b> DEXRON ULV (GM 10-speed and Ford co-developed 8-speed logic) does not transfer here. Severe-service change every 45,000 miles per the live schedule record. <b>Capacity HELD</b> — no drain or total capacity was verified in GM primary data for 2025; set the level by the service procedure, do not buy by a chart guess. Grey rows.'
 }
-], [12877,16190]);
+], [12878,16191]);
 RPF_REGISTER("g|1563", [
 {
 partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
@@ -794,7 +794,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications, Air Conditioning (Honda TechInfo, read first-hand this run): refrigerant <b>HFO-1234yf (R-1234yf), charge 15.3–17.1 oz (435–485 g)</b>, lubricant <b>ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)</b>. The hybrid\'s electric compressor is why its oil differs from the gas car\'s ND-OIL 14 — wrong oil in an electric compressor is a compressor failure, not a shortcut. Grey rows.'
 }
-], [17782,17950]);
+], [17783,17951]);
 RPF_REGISTER("g|1649", [
 {
 partId: 'intercooler-coolant', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
@@ -816,7 +816,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement (pp.53-54) explains this second circuit — it <b>maintains the correct working temperature for the diesel fuel and the diesel exhaust fluid (DEF) injector</b> — is filled with the same <b>DEX-COOL 50/50 mixture</b>, and its Capacities table (p.64) prints <b>Low Temperature Cooling Circuit 1.9 L / 2.0 qt</b>. It is a SEPARATE circuit from the 29.0 qt engine system — do not lump the two capacities together. Grey rows.'
 }
-], [19646,19824]);
+], [19647,19825]);
 RPF_REGISTER("g|1733", [
 {
 partId: 'cv-axle', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
@@ -838,7 +838,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> front CV axles exist only on <b>4WD models</b> — Ford\'s 2026 Order Guide (read first-hand this run) sells the Active in <b>4x2 and 4x4</b>, with 4x4 standard on the upper series; a 4x2 Expedition has no front axles. No axle number was verified for 2026 — confirm by side and VIN and match the axle removed. Grey rows are placeholders only.'
 }
-], [20883,20922]);
+], [20884,20923]);
 RPF_REGISTER("g|1891", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
@@ -870,4 +870,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong; the underhood sticker on the individual car is the final word on the standard. The 2026 car keeps the same 4.0L twin-turbo V8 at the Performance tune (verified for 2026 in the engine-specs entry), but the oil standard and capacity are still carried, not 2026-verified. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
 }
-], [24123,24133,24163]);
+], [24124,24134,24164]);

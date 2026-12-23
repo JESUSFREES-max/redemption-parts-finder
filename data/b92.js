@@ -23,7 +23,7 @@ url: 'https://www.ebay.com/itm/324192817648?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Cartridge element — VW <b>03H 115 562</b>. Volkswagen\'s own ServiceXpress charts are titled \'Atlas / Atlas Cross Sport\' for 2020 and 2021 and list this number for the 3.6L — verified FOR THE CROSS SPORT BY NAME, not assumed from the Atlas. MANN HU 8009 z first pick (same verified row as the Atlas entry).'
 }
-], [467,514]);
+], [468,515]);
 RPF_REGISTER("g|193", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Trax', engine: '1.4L Turbo (LE2)', y0: 2019, y1: 2019,
@@ -54,7 +54,7 @@ rows: [
 ],
 companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-153</b> (GM 12673527) from the genuine Terrain manuals for the 1.5L. OEM row only — no maker cross was verified for this plug by name. <b>Traps:</b> 2020–2024 1.5L cars take 41-156, and the 2.0L takes 41-125 with a wider gap.'
 }
-], [762,771,777]);
+], [763,772,778]);
 RPF_REGISTER("g|478", [
 {
 partId: 'transmission-fluid', make: 'Nissan', model: 'Titan', y0: 2017, y1: 2019,
@@ -106,7 +106,7 @@ rows: [
 ],
 companion: 'Spec entry — the Q60 Owner\'s Manual (p.10-2) specifies <b>Genuine Nissan Matic S ATF ONLY</b> for the 7-speed automatic: do not mix, and non-equivalent fluid may damage the transmission. The manual states no ATF capacity. <b>Same table, AWD cars:</b> transfer case takes <b>Genuine Nissan Matic J ATF only</b> (Matic J is NOT the transmission fluid), front differential <b>Hypoid Super GL-5 80W-90</b> conventional, rear differential <b>Differential Oil Hypoid Super-S GL-5 synthetic 75W-90</b> — the manual states no capacities for these units either. No verified specific listing yet — grey rows.'
 }
-], [2847,2859,3140,4194,5746]);
+], [2848,2860,3141,4195,5747]);
 RPF_REGISTER("g|771", [
 {
 partId: 'transmission-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2017, y1: 2023,
@@ -128,7 +128,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> on the 725.0 the filter service is a pan/filter kit job, and no primary-source kit number for the V167 was verified this pass — the same hold as this catalog\'s E-Class and GLC 725.0 entries. Confirm the kit number by VIN in the Mercedes EPC before ordering, and pair the service with MB 236.17 fluid (entry above). Grey rows are placeholders only.'
 }
-], [5369,5430]);
+], [5370,5431]);
 RPF_REGISTER("g|794", [
 {
 partId: 'lug-nuts', make: 'Honda', model: 'Pilot', y0: 2023, y1: 2025,
@@ -191,7 +191,7 @@ rows: [
 ],
 companion: '2025 Honda Ridgeline Owner\'s Manual, flat-tire section, printed p.524, read first-hand: <b>wheel nut torque 94 lbf-ft (127 Nm, 13 kgf-m)</b>, tightened evenly in a crisscross sequence; the same figure stands in the live 2017-2025 entry. Do not borrow full-size body-on-frame truck figures (140 lbf-ft class) for this unibody truck, and do not finish with an impact gun alone. Grey rows.'
 }
-], [5866,6188,6242,8133,15151,15183]);
+], [5867,6189,6243,8134,15152,15184]);
 RPF_REGISTER("g|802", [
 {
 partId: 'spark-plugs', make: 'Subaru', model: 'Impreza', y0: 2024, y1: 2025,
@@ -213,7 +213,7 @@ rows: [
 ],
 companion: 'Set of 4, Laser Iridium. The 2024 Crosstrek owner\'s manual\'s Electrical System table (Specifications, p.507) specifies <b>DILKAR7Q8 (NGK)</b> for BOTH the 2.0L and the 2.5L engine models — one plug for the whole GU range, so this entry is not engine-split. NGK stock number <b>91899</b>, factory gap 0.032 in (0.8 mm) per NGK application data. <b>Generation trap:</b> the GK 2.0L plug <b>DILKAR7B8 / 22401AA880</b> does NOT carry over — on the old car DILKAR7B8 was the 2.0L plug and DILKAR7Q8 the 2.5L plug; the GU unified on Q8. The Subaru-box number for this plug was not pinned from a Subaru dealer catalog this pass, so only the manual-verified NGK number is headlined. No verified specific listing yet — grey rows.'
 }
-], [5968,6915]);
+], [5969,6916]);
 RPF_REGISTER("g|820", [
 {
 partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
@@ -255,7 +255,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in BOTH genuine 2026 owner\'s manuals (gas OM0C084U Light bulbs, printed p.562; hybrid OM0C085U Light bulbs, printed p.575, read first-hand this run): <b>front turn signal / parking lights — 7444NA, 28/8 W, wedge base, type A (amber)</b>; the hybrid manual\'s bulb-replacement section (printed p.517) covers changing this bulb through the fender liner on bulb-type lamps. The tables print no rear turn-signal bulb number for this truck, so none is claimed for the rear. Match the number on the old bulb before buying. Grey rows.'
 }
-], [6179,19866,19868,20004]);
+], [6180,19867,19869,20005]);
 RPF_REGISTER("g|970", [
 {
 partId: 'wheel-rim', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2024, y1: 2024,
@@ -287,7 +287,7 @@ rows: [
 ],
 companion: '2025 manual pp.368-370: each new wheel same <b>load-carrying capacity, diameter, width, offset</b>, mounted same way; <b>new GM original equipment</b> wheels/bolts/nuts/TPMS, used wheel warned against; loose nuts = wheel+bolts+nuts. <b>Chain trap: LT275/50R24 — do not use tire chains, not enough clearance; textile traction devices only, proper size, rear axle only.</b> Bolt pattern/offset/numbers HELD. Grey rows.'
 }
-], [11009,11036,11053]);
+], [11010,11037,11054]);
 RPF_REGISTER("g|1060", [
 {
 partId: 'cabin-air-filter', make: 'Lincoln', model: 'Navigator', y0: 2025, y1: 2025,
@@ -399,7 +399,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a cabin air filter IS fitted behind the glove box on forms in this range; no Motorcraft filter number was verified first-hand in this build, so none is printed. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11895,11943,11972,12078,12123,12162,12298,19084,25858,30110,31497]);
+], [11896,11944,11973,12079,12124,12163,12299,19085,25859,30111,31498]);
 RPF_REGISTER("g|1130", [
 {
 partId: 'timing-belt-kit', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
@@ -431,7 +431,7 @@ rows: [
 ],
 companion: 'Interval <b>verified for 2026</b>: the 2026 manual\'s schedule (p.289) states, for the <b>1.2L L3 LBP engine only</b>, <b>replace the oil pump drive belt and timing belt every 150,000 mi or 15 years</b> — this wet-belt engine HAS a timing belt, and no such line is printed for the 1.3L. Note the year limits differ by job: belts are 15 years, coolant is six. <b>Held:</b> belt, tensioner, seal and one-time-hardware numbers, and any LBP-vs-LIH kit commonality — a complete kit hunt is owed and no sibling kit is borrowed. Grey rows.'
 }
-], [12263,20533,20617]);
+], [12264,20534,20618]);
 RPF_REGISTER("g|1183", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -645,7 +645,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 oil-filter number for any GLC variant, so none is printed — the same hold as the 2025 layer. The 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) warns: do not use engine oils or oil filters other than those which meet the specifications necessary for the prescribed service intervals, and its printed filling quantities refer to an oil change with replacement of the oil filter. Do not carry the 2016-2022 GLC 300 cartridge number (A2701800109 family) forward to the X254 car — that number was verified for the X253 engines only. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [12703,12766,12799,12831,12832,12865,12866,13787,14017,14536,14678,17428,17445,17560,17576,18709,18710,20961,21371,21840,23044]);
+], [12704,12767,12800,12832,12833,12866,12867,13788,14018,14537,14679,17429,17446,17561,17577,18710,18711,20962,21372,21841,23045]);
 RPF_REGISTER("g|1211", [
 {
 partId: 'steering-rack', make: 'Volkswagen', model: 'Atlas', y0: 2025, y1: 2025,
@@ -677,7 +677,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no steering gear part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. The partId name is the catalog registry name: <b>carried, labelled</b> — the live 2026 layer records that its manual does not describe a rack-and-pinion unit for this HD truck and instead covers power steering as a fluid system, and the live 2025 layer\'s power-steering-fluid entry verifies for 2025 a <b>hydraulic system using GM Power Steering Fluid, 2.1 qt (2.0 L)</b>, checked only when a leak or unusual noise is suspected. Both carried as context only, never as a 2025 gear source. The actual gear type and number are held by VIN rather than asserted; an alignment follows any gear replacement. Grey rows are placeholders only.'
 }
-], [13038,21064,25813]);
+], [13039,21065,25814]);
 RPF_REGISTER("g|1246", [
 {
 partId: 'fuses-relays', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
@@ -709,7 +709,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> fuse and relay ratings live in the manual\'s Power Distribution Center charts, by cavity — the live 2025 entry\'s rule stands: <b>the PDC cover is the map</b>. No fuse-box or relay number was verified this run, so none is printed. Always replace a fuse with the chart\'s rating for that cavity, never a higher-rated fuse. Grey rows are placeholders only.'
 }
-], [13374,18061,18108]);
+], [13375,18062,18109]);
 RPF_REGISTER("g|1393", [
 {
 partId: 'transmission-fluid', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
@@ -761,7 +761,7 @@ rows: [
 ],
 companion: 'Verified for 2026: every US 2026 GLC configuration listed by the EPA runs a <b>9-speed automatic</b> (EPA FuelEconomy.gov 2026 Mercedes-Benz GLC-Class listings (fueleconomy.gov, read first-hand this run): Automatic 9-spd on the GLC 300, GLC 300 4MATIC and AMG GLC 43 listings read this run). <b>Held honestly:</b> no source read this run prints the X254 fluid approval or capacity for 2026, so neither is printed — the same hold as the 2025 layer, whose book printed none either. Do not carry the 2016-2022 GLC transmission-fluid entry (X253 9G-Tronic practice, MB 236.17) forward to 2026 on a shared gearbox name. Fluid service is by VIN-specified fluid only. Grey rows are placeholders only.'
 }
-], [14692,15856,16538,22973,23058]);
+], [14693,15857,16539,22974,23059]);
 RPF_REGISTER("g|1446", [
 {
 partId: 'spark-plugs', make: 'Porsche', model: 'Macan', engine: '2.9L V6', y0: 2025, y1: 2025,
@@ -783,7 +783,7 @@ rows: [
 ],
 companion: 'Set of 6. Porsche <b>9A790560150</b> (VAG 06M905606F) — NGK <b>93560 / SILKGR9A7ES</b>. Disclosure: the number stands on this catalog\'s earlier CAYENNE-BY-NAME verification (live 2019-2024 spark-plug entry: NGK application data names the Cayenne (9YA) 3.0 against both numbers there); the 2025 sources read this run print no plug number. A 14 mm bi-hex thin-wall socket is required. Plugs are pre-gapped — no gap figure is printed because none was verified for this car. Grey rows.'
 }
-], [15437,15509]);
+], [15438,15510]);
 RPF_REGISTER("g|1486", [
 {
 partId: 'wiper-blades', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
@@ -814,7 +814,7 @@ rows: [
 ],
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar handbook sections read this run print no front or rear blade lengths and no Land Rover blade numbers, so none are headlined rather than guessed from a retailer fitment chart. Measure the blades on the car (driver, passenger and rear are three different lengths on most SUVs) and order by VIN. Grey rows are placeholders only.'
 }
-], [15676,15801,16509]);
+], [15677,15802,16510]);
 RPF_REGISTER("g|1525", [
 {
 partId: 'oil-filter', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
@@ -856,7 +856,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> the 2026 manual prints no filter number; <b>26350-2M000</b> is carried from this catalog\'s live 2024-2025 Santa Fe Hybrid entry, where WIX\'s WL10473 application data names the Santa Fe Hybrid year by year for 2024 and 2025 — labelled carried for 2026, confirm by VIN. Cartridge service kit — drain the housing cap first; the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine. Grey rows.'
 }
-], [16944,16985,17028,17111]);
+], [16945,16986,17029,17112]);
 RPF_REGISTER("g|1668", [
 {
 partId: 'headlight-bulb', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -888,7 +888,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>low-series headlamp H11L/9005LL, 62/69 W; fog lamp H11 62 W or LED; mid/high-series headlamps are LED assemblies, not a bulb swap</b>. Headlamp bulbs must carry an authorized D.O.T. marking per the book. Confirm your truck\'s series first — most higher-trim 2026 trucks have no replaceable headlight bulb at all. Grey rows.'
 }
-], [19698,19740,19908]);
+], [19699,19741,19909]);
 RPF_REGISTER("g|1951", [
 {
 partId: 'auxiliary-water-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1070,4 +1070,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> an electric auxiliary water pump IS fitted on the Hybrid forms in this range for the inverter / heater circuits; whether one exists on a gasoline form follows the trim fitted; no pump number was verified in this build, so none is printed - the powertrain fitted to the actual vehicle is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25952,26101,28032,28449,28652,28851,29055,29269,29430,29584,30002,30222,30453,30635,30833,31051,31389,31610]);
+], [25953,26102,28033,28450,28653,28852,29056,29270,29431,29585,30003,30223,30454,30636,30834,31052,31390,31611]);

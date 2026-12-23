@@ -40,7 +40,7 @@ rows: [
 ],
 companion: 'CARTRIDGE element (service kit with O-rings) — not a spin-on can. Purflux\'s own catalog confirms a cartridge element for the "KIA Stinger 3.3 T-Gdi" (engine G6DP), and the OE number <b>26320-3LTA0</b> with the WIX <b>WL10237</b> cross is the pair carried in verified listing spec data naming the Stinger 2018–2023 — graded in the research file; a direct Kia EPC hit is still wanted, so confirm by VIN if anything on the listing disagrees. <b>Traps:</b> the 2.0T\'s spin-on 26300-35505 does NOT fit this engine, and the transverse 2.5 cars\' cartridge must not be carried over to any Stinger. No verified specific listing yet — grey rows.'
 }
-], [2040,2088,2429,3562]);
+], [2041,2089,2430,3563]);
 RPF_REGISTER("g|357", [
 {
 partId: 'cabin-air-filter', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
@@ -82,7 +82,7 @@ rows: [
 ],
 companion: 'The filter sits behind the glove box. MANN-FILTER\'s own <b>CUK 34 003</b> page lists its main application as <b>S90 II / V90 II / V90 II Cross Country</b> (337 × 238 × 41 mm), and the OE family for that filter is <b>31404470 / 31407747</b> — the number headlined here; maker data fits the same filter to the V90 II Estate and Cross Country by name. <b>Trap — do NOT copy the XC60/XC90 number:</b> <b>31407748</b> is the multi filter published for the XC60 and XC90; it appears in no V90-named OE list, so it is not published for this car. No verified specific listing yet — grey rows.'
 }
-], [2078,2124,2459,2470]);
+], [2079,2125,2460,2471]);
 RPF_REGISTER("g|390", [
 {
 partId: 'brake-fluid', make: 'Kia', model: 'Niro', y0: 2023, y1: 2025,
@@ -124,7 +124,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live MX5 entries, verified there from both US MX5 manuals: genuine brake fluid conforming to <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b>, filled as required (no system capacity — the reservoir is topped to the line); schedule: <b>inspect every 8,000 mi / 12 months, replace every 48,000 mi or 48 months</b>. Labelled carried for 2026. <b>Conflict disclosed:</b> Hyundai\'s global 2026 MX5 webhelp read this run prints plain \'DOT-4\' in its lubricants table — the fuller US-book DOT-4 LV classification is headlined for the US car, and the LV grade matters for the ABS/ESC unit. Use a fresh sealed bottle — brake fluid absorbs water from the air. <b>Trap:</b> plain DOT 3 from older Hyundais is NOT the spec. Grey rows.'
 }
-], [2269,3586,6874,17119]);
+], [2270,3587,6875,17120]);
 RPF_REGISTER("g|451", [
 {
 partId: 'transmission-fluid', make: 'Alfa Romeo', model: 'Giulia', y0: 2017, y1: 2024,
@@ -146,7 +146,7 @@ rows: [
 ],
 companion: 'Spec entry — the ZF 8-speed takes the manual\'s specified synthetic ATF for the ZF 8HP family (the Mopar ZF 8 & 9 Speed ATF / ZF LifeguardFluid 8 family). <b>Traps:</b> (a) the manual lumps both engines under \'8HP50\' wording, but the Quadrifoglio hardware is the 8HP75 — same fluid family; (b) the Mopar bottle number was NOT confirmed in a primary source this pass and is held; (c) NEVER ATF+4. Capacities (2.0): 9.9 qt RWD / 9.8 qt AWD per the 2023 manual. No verified specific listing yet — grey rows.'
 }
-], [2593,2594]);
+], [2594,2595]);
 RPF_REGISTER("g|814", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'IS', y0: 2021, y1: 2025,
@@ -168,7 +168,7 @@ rows: [
 ],
 companion: 'Spec entry — OM10569U p.467: <b>SAE J1703 or FMVSS No.116 DOT 3; SAE J1704 or FMVSS No.116 DOT 4</b>, brake pad wear limit <b>0.04 in (1.0 mm)</b>, pedal free play 1-5 mm. This car has an electric parking brake — rear pad service needs caliper-motor retraction (see the live rear-pads entry and its <b>June 2018 production split</b>, unchanged here). Keep fluid sealed/dry, never reuse bled fluid. No verified specific listing yet — grey rows.'
 }
-], [6034,9087]);
+], [6035,9088]);
 RPF_REGISTER("g|881", [
 {
 partId: 'tire', make: 'Honda', model: 'Accord Hybrid', motor: 'Hybrid', engine: '2.0L Hybrid', y0: 2023, y1: 2025,
@@ -190,7 +190,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> the hybrid\'s two factory fitments are carried from this catalog\'s live 2023–2025 Accord Hybrid entry (that car\'s manual Tire table): <b>225/50R17 94V</b> (EX-L) at 33 psi front / 32 psi rear cold, and <b>235/40R19 96V</b> (Sport / Sport-L / Touring) at 35 psi front / 32 psi rear — the front pressure follows the size. The 17-inch pressures are consistent with the 2026 hybrid manual material read this run, and Honda Newsroom confirms the same four hybrid trims for 2026; the full table is still labelled carried for 2026 — <b>the tire pressure label on YOUR car governs</b>. There is NO compact spare on this car (tire repair kit instead, own entry). Grey rows.'
 }
-], [8264,17799]);
+], [8265,17800]);
 RPF_REGISTER("g|888", [
 {
 partId: 'spark-plugs', make: 'Jeep', model: 'Gladiator', engine: '3.6L', y0: 2020, y1: 2024,
@@ -212,7 +212,7 @@ rows: [
 ],
 companion: 'Set of 6 — one per cylinder, the quantity the job needs. Disclosure: plug <b>SP225755AB</b> is carried from this catalog’s live 2022-2024 ProMaster plug entry — ProMaster owner-manual maintenance tables name it for the 2022-on vans (the next-generation Pentastar with the 9-speed), the NGK equivalent recorded there is <b>7751 (ILZKR7B11)</b>, the plug FCA TSB 09-013-20 assigns the upgraded Pentastar, at a 100,000-mile interval — and the 2025 Owner’s Manual maintenance plan, read first-hand this run, still schedules plug replacement on a mileage-only basis for this same engine. Confirm by VIN before ordering. Buy genuine — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. <b>The 2019-2021 plug stays unpublished, exactly as the live entry holds it</b> — the earlier engine takes a different plug. Grey rows.'
 }
-], [8629,16068]);
+], [8630,16069]);
 RPF_REGISTER("g|899", [
 {
 partId: 'transmission-fluid', make: 'GMC', model: 'Canyon', y0: 2023, y1: 2024,
@@ -234,7 +234,7 @@ rows: [
 ],
 companion: '2024 GMC Savana manual GMNA-17498911 (85140586 B) Recommended Fluids p.247: a single Automatic Transmission line, DEXRON-HP — the 6-speed DEXRON-VI line present in 2019 and 2022 is gone. <b>Changeover year held</b> (2023 not read); do not pour HP into an earlier 6-speed on this entry alone. Capacity not printed. No verified specific listing yet — grey rows.'
 }
-], [9103,9960]);
+], [9104,9961]);
 RPF_REGISTER("g|949", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2027, y1: 2027,
@@ -276,7 +276,7 @@ rows: [
 ],
 companion: 'Schedule p.293: <b>replace Air Conditioning Desiccant every seven years</b>; system requires maintenance every seven years, desiccant helps longevity and efficient operation, service can be complex — see dealer. This loop also supports HV battery cooling (p.240), so refrigerant work is not cabin-only. Location, seals, oil and number HELD. Grey rows.'
 }
-], [10767,11026,11147,11198]);
+], [10768,11027,11148,11199]);
 RPF_REGISTER("g|981", [
 {
 partId: 'transmission-fluid', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
@@ -308,7 +308,7 @@ rows: [
 ],
 companion: 'Manual p.371: automatic transmission <b>DEXRON ULV</b> — not DEXRON-VI, not DEXRON-HP, and emphatically not the DEXRON III the same table assigns to the manual gearbox. P.296: no dipstick, a leak is the only reason for fluid loss, a special check/change procedure, wrong fluid may damage the vehicle. P.368 severe service: <b>fluid and filter every 45,000 mi</b>; no normal-service automatic interval was read in the pp.366-368 normal list, so none is claimed. Which automatics sit behind LSY, LGY and LT4 (Blackwing plate says 10-speed, p.374), capacities, filter form and seals HELD by VIN. Grey rows.'
 }
-], [11167,11730,12443]);
+], [11168,11731,12444]);
 RPF_REGISTER("g|1022", [
 {
 partId: 'spark-plugs', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
@@ -330,7 +330,7 @@ rows: [
 ],
 companion: 'Manual p.443, LC500 column: <b>DENSO FK20HBR-J8</b>, gap <b>0.031 in. (0.8 mm)</b>; <b>iridium-tipped only, do not adjust the gap</b>. Price a set of 8. <b>Trap in the same table:</b> LC500h is FK20HBR8 without the -J, same gap — easy to cross, different plug. Toyota-box number and interval HELD. Counterfeit floor on any hunt. Grey rows.'
 }
-], [11603,11841]);
+], [11604,11842]);
 RPF_REGISTER("g|1232", [
 // Batch 761: Cadillac Escalade 2025 — built 2026-12-11.
 {
@@ -353,7 +353,7 @@ rows: [
 ],
 companion: 'Manual p.412: <b>6.2L V8 L87, VIN code L, spark plug gap 0.95-1.10 mm (0.037-0.043 in)</b> — the same gap as the 5.3L in this book, preset, do not re-gap. The 6.2L has its own fuel page (premium recommended, see the live fuel entry) and its own coolant capacity (15.1 qt, split entry below). Diesel fenced to the Duramax supplement. Grey rows.'
 }
-], [13284,14296]);
+], [13285,14297]);
 RPF_REGISTER("g|1359", [
 // Batch 792: Honda HR-V 2025 — built 2026-12-11.
 {
@@ -386,7 +386,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no Honda catalog or brake-maker line pinning a rear pad set number to the Prologue was verified in any year. The rear calipers integrate the electric parking brake — put the EPB in service mode before pushing pistons back. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [14330,21044,21216]);
+], [14331,21045,21217]);
 RPF_REGISTER("g|1370", [
 {
 partId: 'spark-plugs', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2.0L EcoBoost', y0: 2025, y1: 2025,
@@ -428,7 +428,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> Motorcraft <b>SP-597-X</b> and the gap <b>0.65-0.75 mm (0.026-0.030 in)</b> are carried from this catalog\'s live 2025 Maverick EcoBoost entry (2025 manual Motorcraft Parts table p.370 and Engine Specifications p.368) — the 2026 book\'s parts table (p.375) and engine-specification pages (pp.373-374) were located in its table of contents this run but their contents were not read first-hand, so both number and gap are labelled carried for 2026, confirm by VIN. Job quantity is a <b>set of 4</b>. <b>Trap:</b> the 2022-2024 EcoBoost plug was SP-594. Counterfeit caution applies to iridium plugs — buy traceable. Grey rows.'
 }
-], [14407,14717,16451,18250]);
+], [14408,14718,16452,18251]);
 RPF_REGISTER("g|1376", [
 {
 partId: 'cooling-fan', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
@@ -460,7 +460,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no cooling fan part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the 2025 book (p.405) splits cooling capacity by tow duty — <b>15.5 qt standard / 15.85 qt heavy duty trailer tow</b> — so fan and shroud hardware is confirmed by tow equipment and VIN, never by model name alone. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [14522,14555,25669]);
+], [14523,14556,25670]);
 RPF_REGISTER("g|1408", [
 {
 partId: 'headlight-bulb', make: 'Lexus', model: 'ES', y0: 2025, y1: 2025,
@@ -502,7 +502,7 @@ rows: [
 ],
 companion: '2025 Sorento gas Owner Manual, Specifications Bulb wattage table, read first-hand: on <b>both lamp types (Type A and Type B), high beam, low beam, position/daytime running lamps and front fog lamps are all LED</b> — there is no replaceable headlight bulb on the 2025 gas car, and no H11, 9005 or similar bulb should be bought for it. The only front bulb on the car is the Type A turn signal (see the exterior-light-bulbs entry). A failed headlight is a lamp-unit diagnosis by VIN — assembly numbers HELD. Grey rows.'
 }
-], [14877,14940,14981,15015]);
+], [14878,14941,14982,15016]);
 RPF_REGISTER("g|1529", [
 {
 partId: 'oil-filter', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
@@ -524,7 +524,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> the 2026 owner\'s manual prints no oil-filter part number, so this entry carries <b>26350-2S000</b> (current kit 26350-2S001) from this catalog\'s live 2024-2025 Santa Fe entry, where WIX / Premium Guard application data for this filter family names the Santa Fe 2.5L through 2026 — labelled carried for this entry, confirm by VIN. Cartridge service kit — drain the housing cap first. <b>Trap:</b> the Hybrid takes a different cartridge, 26350-2M000 (own entry), and no spin-on fits this generation. Changed with the oil at every service. No verified specific listing yet — grey rows.'
 }
-], [16973,17097]);
+], [16974,17098]);
 RPF_REGISTER("g|1737", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
@@ -546,7 +546,7 @@ rows: [
 ],
 companion: 'System <b>verified for 2026, hardware held</b>: 2026 Expedition specification data read this run lists <b>4-wheel disc brakes with an electric parking brake</b> as standard equipment across the trims — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand (rear pads are held in their own live entry). Actuator, caliper and switch numbers and the service procedure are HELD for Ford service information. Grey rows are placeholders only.'
 }
-], [20897,20938]);
+], [20898,20939]);
 RPF_REGISTER("g|1764", [
 {
 partId: 'inverter-water-pump', make: 'Toyota', model: 'Tacoma', motor: 'Hybrid', engine: '2.4L Hybrid', y0: 2026, y1: 2026,
@@ -568,7 +568,7 @@ rows: [
 ],
 companion: 'The power control unit has its own coolant circuit and reservoir under the hood (motor-compartment layout verified in the Solterra manual\'s component list) and an electric pump serving it, but <b>no pump number or 2026 circuit capacity was read in a Subaru primary source this run</b> — HELD. The outgoing car\'s PCU figures are not carried into this new-platform car.'
 }
-], [22015,22089]);
+], [22016,22090]);
 RPF_REGISTER("g|1776", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
@@ -600,7 +600,7 @@ rows: [
 ],
 companion: 'Kia Media 2026 K4 Hatchback Specifications (read first-hand this run) and Kia.com sedan material (search-read this run) agree: <b>front suspension is a MacPherson strut design on every 2026 trim</b>, and Kia.com adds that GT-Line cars run a <b>sport-tuned suspension</b> — a GT-Line strut is not assumed identical to a base car strut. Strut numbers HELD by trim/VIN. Job label <b>pair</b> where both sides are replaced. Grey rows.'
 }
-], [22052,22103,22250]);
+], [22053,22104,22251]);
 RPF_REGISTER("g|1815", [
 {
 partId: 'engine-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
@@ -622,7 +622,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 air-filter number, so none is printed. The 2026 Getting Started Guide (Subaru of America, read first-hand this run) shows the air cleaner element in the engine-compartment layout but prints no number. This catalog headlines <b>Subaru 16546AA170</b> at the <b>2025</b> scope, carried there from the live 2022-2024 BRZ entry — that scope is pointed at, not stretched: confirm the 2026 number by VIN or by matching the element removed. <b>Traps, carried as warnings:</b> 16546AA16A is the Outback / Forester / Ascent element — NOT the BRZ — and 15208AA170 is this car oil filter, not its air filter. Grey rows are placeholders only.'
 }
-], [22641,22762]);
+], [22642,22763]);
 RPF_REGISTER("g|1956", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -844,7 +844,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> an oil filter bracket / housing sealing gasket IS fitted on forms in this range; no gasket number was verified in this build, so none is printed - gasket form follows the engine fitted, and this joint is a documented oil-leak point to rule out before a pan or rear-main call is made. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25983,26353,26605,26719,26936,27153,27370,27587,27801,28013,28268,28431,28634,28833,29037,29231,29566,29983,30202,30616,31370,31591]);
+], [25984,26354,26606,26720,26937,27154,27371,27588,27802,28014,28269,28432,28635,28834,29038,29232,29567,29984,30203,30617,31371,31592]);
 RPF_REGISTER("g|1990", [
 {
 partId: 'breather-flange-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -916,7 +916,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> crankcase breather sealing IS fitted on both engines in this range (form follows the engine and its PCV / breather arrangement); no gasket number was verified in this build, so none is printed - a breather joint leak is proven by cleaning and smoke evidence before parts are ordered, because oil mist at the joint is often a restricted PCV symptom, not a gasket failure. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26099,29788,29998,30450,30831,31047,31186]);
+], [26100,29789,29999,30451,30832,31048,31187]);
 RPF_REGISTER("g|2010", [
 {
 partId: 'clutch-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1018,7 +1018,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a clutch kit IS fitted on manual-transmission forms in this range only (automatic forms have no clutch kit); no kit number was verified in this build, so none is printed - a clutch is condemned on proven slip, release or disc-thickness evidence, and the kit is renewed as a set with the release bearing, never as a disc alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26181,26825,26979,27196,27405,28056,29249,29414,29881,31294]);
+], [26182,26826,26980,27197,27406,28057,29250,29415,29882,31295]);
 RPF_REGISTER("g|2032", [
 {
 partId: 'inverter-coolant-hoses', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1080,7 +1080,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> inverter coolant hoses ARE fitted on the 2020-2022 Hybrid forms only in this range; the gasoline forms have no inverter circuit and no such hoses; no hose number was verified in this build, so none is printed - the powertrain fitted to the actual vehicle is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26567,29062,29593,30011,30231,31619]);
+], [26568,29063,29594,30012,30232,31620]);
 RPF_REGISTER("g|2051", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1202,4 +1202,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: no Ford brake-fluid specification line was verified first-hand in this build, so no DOT grade is printed as settled for this vehicle - the reservoir cap and owner manual on the actual vehicle are the referees. House rule (De, 2026-12-20): DOT 4 is the preferred pick on cars that call for DOT 3 - one way only; never put DOT 3 in a system that specifies DOT 4. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26648,26853,27007,27224,27433,27672,27885,28351,29690,30119,30340,31507]);
+], [26649,26854,27008,27225,27434,27673,27886,28352,29691,30120,30341,31508]);

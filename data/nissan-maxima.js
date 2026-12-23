@@ -394,4 +394,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no filter/strainer number printed. <b>Verified:</b> CVT fluid is <b>Genuine Nissan CVT Fluid NS-3 only, do not mix</b> (2016 9-3; 2023 table), capacity dashes in manuals. Manuals do not name a serviceable pan filter or seal set; do not buy ATF, NS-2, or a generic Jatco kit by resemblance. Confirm unit, filter, pan gasket/O-rings and level procedure by VIN before draining. Grey rows are placeholders only.'
 }
-], [708,709,710,711,3740,3741,3742,3743,3744,3745,3746,3747,3748,3749,9180,9181,9182,9183,9184,9185,9186,9187,9188,9189,9190,9191,9192,9193,9194,9195,9196,9197,9198,9199]);
+], [709,710,711,712,3741,3742,3743,3744,3745,3746,3747,3748,3749,3750,9181,9182,9183,9184,9185,9186,9187,9188,9189,9190,9191,9192,9193,9194,9195,9196,9197,9198,9199,9200]);

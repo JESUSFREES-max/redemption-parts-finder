@@ -287,7 +287,7 @@ rows: [
 ],
 companion: 'Disclosure: carried from this catalog live 2022-2024 Golf GTI brake-fluid entry: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), verified BY NAME for the GTI in the US 2022 Golf GTI / Golf R owner manual — the manual fallback wording is DOT 4 <b>Class 6</b>, NOT plain DOT 4. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine bottle <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number (both per the live entry). Only new fluid from a sealed container — brake fluid absorbs moisture. Grey rows.'
 }
-], [1112,1156,1257,1260,1279,1285,1314,1324,1330,1382,1391,1426,1457,1472,1497,1504,1518,1523,1550,1589,1642,5844,15329,15591,15743,16150]);
+], [1113,1157,1258,1261,1280,1286,1315,1325,1331,1383,1392,1427,1458,1473,1498,1505,1519,1524,1551,1590,1643,5845,15330,15592,15744,16151]);
 RPF_REGISTER("g|499", [
 {
 partId: 'brake-fluid', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2024, y1: 2025,
@@ -419,7 +419,7 @@ rows: [
 ],
 companion: '2026 manual p.314: master-cylinder reservoir filled with <b>GM approved DOT 4</b> as indicated on cap; use only that fluid from a clean sealed container (pp.314-315), replace <b>every five years</b> (p.384). <b>Traps:</b> do not top off low fluid to mask lining wear/leak, add only when hydraulic work is done; never DOT 5 silicone. Bottle number HELD. Grey rows.'
 }
-], [3049,3058,3067,3156,3165,3174,3246,3255,3264,3502,8539,10782,11022]);
+], [3050,3059,3068,3157,3166,3175,3247,3256,3265,3503,8540,10783,11023]);
 RPF_REGISTER("g|643", [
 {
 partId: 'engine-oil', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
@@ -451,7 +451,7 @@ rows: [
 ],
 companion: 'Spec entry — verified FOR THE CROSS SPORT BY NAME: the VW Atlas oil application guide lists <b>\'2024–2026 VW Atlas Cross Sport 2.0T — VW 508 00, SAE 0W-20\'</b> verbatim; capacity <b>5.7 L (6.0 US qt)</b> with filter, unchanged from the earlier 2.0L car. The 2024 redesign changed the oil standard, not the quantity — and there is <b>no VR6 from 2024</b>: the Cross Sport is 2.0L only. A generic 0W-20 without the printed VW 508 00 approval is not enough; if 508 00 is unavailable, VW\'s guidance allows a VW 504 00 0W-30 oil as the fallback — confirm in your manual. <b>Also held for this car:</b> its spark plugs — no NGK primary application naming the DRKB Cross Sport was verified, so no Gen4 plug entry is printed; match the old plugs and confirm by VIN. No verified specific listing yet — grey rows.'
 }
-], [3944,5440,5828]);
+], [3945,5441,5829]);
 RPF_REGISTER("g|1050", [
 {
 partId: 'headlight-bulb', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -473,7 +473,7 @@ rows: [
 ],
 companion: 'Manual p.460: low-series headlamp <b>H11L/9005LL 62/69 W</b>, fog H11 62 W or LED; <b>mid/high headlamp LED</b>, not a bulb swap. DOT-marked correct bulbs only; right access remove air intake pipe, diesel left remove washer filler tube (p.462). Confirm series first. Grey rows.'
 }
-], [11718,11766]);
+], [11719,11767]);
 RPF_REGISTER("g|1263", [
 {
 partId: 'steering-rack', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
@@ -525,7 +525,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 steering gear number or type, so none is claimed. There is no power steering fluid to sell for this electric-steering car — the live catalog power-steering-fluid entry is a <b>2025</b>-scoped explainer, not a 2026 fluid spec. Gear number and calibration HELD by VIN. Grey rows.'
 }
-], [13500,13677,14091,14176,22587]);
+], [13501,13678,14092,14177,22588]);
 RPF_REGISTER("g|1283", [
 {
 partId: 'steering-rack', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2025, y1: 2025,
@@ -607,7 +607,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no steering rack/gear, motor, tie-rod or boot part number for the 2025 Yukon was verified from a primary GM source naming the 2025 Yukon in this run, so no number is headlined. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Electric Power Steering, p.185), read first-hand this run, states verbatim in substance: <b>the vehicle is equipped with an electric power steering system, it does not have power steering fluid, and regular maintenance is not required</b> — there is no hydraulic pump, reservoir or fluid to service on this truck (the live 2025 power-steering-fluid entry carries the same book fact), so heavy steering or lost assist here is an electrical diagnosis, never a fluid top-up. <b>Carried, labelled:</b> the live 2026 Yukon layer records the steering type as electric power-assisted rack-and-pinion from GMC Pressroom\'s 2026 specifications and holds the rack number on that basis; the rack-and-pinion wording and that hold are carried here as corroboration only, NOT as a 2025-verified type claim — the 2025 book itself verifies electric assist, and no more is claimed from it. Confirm by VIN, and expect a steering learn/calibration procedure after replacement per GM service information (procedure HELD). Grey rows are placeholders only.'
 }
-], [13601,13708,13744,20772,21191,25101,25568,25638]);
+], [13602,13709,13745,20773,21192,25102,25569,25639]);
 RPF_REGISTER("g|1360", [
 {
 partId: 'brake-caliper', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
@@ -659,7 +659,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no caliper number and no front/rear or left/right split was verified for 2026 this run, mirroring the held live 2025 entry. Calipers are by side, position and VIN. Any caliper job is finished with DOT 3 or DOT 4 fluid (own entry) and a full bleed. Grey rows are placeholders only.'
 }
-], [14333,14468,14549,14578,18176]);
+], [14334,14469,14550,14579,18177]);
 RPF_REGISTER("g|1384", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
@@ -691,7 +691,7 @@ rows: [
 ],
 companion: '2025 Sienna Owner Manual pp.586-587, read first-hand: the air conditioning filter must be changed regularly to maintain air conditioning efficiency — power off, open the glove box, slide off the damper, disconnect the claws, detach the glove box, unlock and remove the filter cover and case, and fit the new filter with the <b>UP marks on the filter pointing up</b>; inspect and replace per the maintenance schedule, earlier in dusty or heavy-traffic use, and a dramatic drop in vent airflow means check the filter first; never run the system without a filter. The 2025 book prints <b>no cabin filter part number</b> — HELD by VIN for 2025; numbers in other entries come from other sources and are not extended by this book. Grey rows.'
 }
-], [14618,14875,14984]);
+], [14619,14876,14985]);
 RPF_REGISTER("g|1490", [
 {
 partId: 'fuses-relays', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
@@ -742,7 +742,7 @@ rows: [
 ],
 companion: 'Spec entry — no Audi primary source read this run verifies the 2026 fuse assignments or ratings as a publishable universal table, so <b>no fuse rating or location is published here</b>. Replace a fuse only with the rating printed on the fuse-box diagram for the actual car, and treat a repeatedly blowing fuse as a fault to diagnose, not a rating to increase. Grey rows are placeholders only.'
 }
-], [15686,15802,16517,22876,23194]);
+], [15687,15803,16518,22877,23195]);
 RPF_REGISTER("g|1501", [
 {
 partId: 'front-brake-rotors', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
@@ -784,7 +784,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a disc number or diameter to the 2026 U11, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front disc <b>34116865713</b> at 330 mm (cross-reference level there) — carried only. Discs split by trim and brake option: measure the disc diameter and thickness on the car (minimum thickness is stamped on the disc) and order by VIN. Rotors are replaced in <b>pairs</b>. Grey rows are placeholders only.'
 }
-], [15871,22988,23016,23170]);
+], [15872,22989,23017,23171]);
 RPF_REGISTER("g|1804", [
 {
 partId: 'key-fob-battery', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
@@ -856,7 +856,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 fob cell, so none is printed as 2026 verification — the 2026 sources do confirm every 2026 BRZ uses the access key fob with push-button start (press kit and compare sheet, read first-hand this run), so a fob cell exists on every car. This catalog carries <b>CR2032</b> at the <b>2025</b> scope from the live 2022-2024 BRZ manual record (button battery CR2032 or equivalent, positive side facing upward) — that scope is pointed at, not stretched. Match the cell stamped in the fob in hand: the stamp on the cell removed is the final word, and a thinner cell sits loose while a thicker one must never be forced. No reprogramming is needed after a battery change. Grey rows.'
 }
-], [22489,22529,22569,22616,22656,22702,22776]);
+], [22490,22530,22570,22617,22657,22703,22777]);
 RPF_REGISTER("g|1816", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
@@ -878,7 +878,7 @@ rows: [
 ],
 companion: 'Verified for 2026 first-hand this run: the 2026 BRZ Getting Started Guide (Subaru of America, MSA5B2606A) first-service table lists <b>Replace HVAC System A/C filter</b> as a scheduled service item on the 2026 car — the element is a real replacement part on this year, not an if-equipped guess. <b>Number HELD:</b> no source read this run prints the 2026 element number. This catalog headlines <b>Subaru 72880AJ010</b> at the <b>2025</b> scope, carried there from the live 2022-2024 BRZ entry — that scope is pointed at, not stretched: confirm by VIN or by matching the filter behind the glove box. <b>Warning, carried:</b> the Impreza / Forester / Outback cabin filters (72880FG000 / FL00A / FL000 families) do NOT fit this car. Grey rows.'
 }
-], [22642,22763]);
+], [22643,22764]);
 RPF_REGISTER("g|1892", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
@@ -910,7 +910,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>G12evo</b> coolant (VW TL 774-L) for every year of this car — Audi TSB 19-19-98 puts model year 2019+ on G12evo and the RS Q8 starts in 2020, so there is no G13 split year here; genuine premix gallon <b>G12E0501GRTU</b> (50/50, ready to use), concentrate G12E100M2. <b>Capacity HELD:</b> no RS Q8 coolant capacity is printed in the live layer, and none is printed here — top up to the reservoir mark. <b>Trap, carried:</b> Zerex G40 is rated TL 774-G (G12++), NOT TL 774-L, so it is not presented as the exact G12evo equivalent. Grey rows.'
 }
-], [24127,24137,24167]);
+], [24128,24138,24168]);
 RPF_REGISTER("g|2091", [
 {
 partId: 'coolant-flange-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
@@ -952,4 +952,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> coolant flange sealing gaskets / O-rings ARE fitted on every form in this range and are renewed whenever the flange is disturbed; no seal number was verified in this build, so none is printed - a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29816,30850,31198,31624]);
+], [29817,30851,31199,31625]);

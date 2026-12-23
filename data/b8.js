@@ -61,7 +61,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> cabin filter <b>68301863AA</b>, carried from this catalog\'s live JL entries — labelled carried for 2026, confirm by VIN. <b>Open point kept from the live 2025 entry:</b> one-piece vs two-piece fitment was not settled there, so check what comes out before ordering a second piece. The JK Wrangler\'s cabin filter is a different part. Grey rows.'
 }
-], [111,496,500,8307,18092]);
+], [111,497,501,8308,18093]);
 RPF_REGISTER("g|109", [
 {
 partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '2.7L EcoBoost', y0: 2015, y1: 2020,
@@ -290,7 +290,7 @@ url: 'https://www.amazon.com/dp/B010QU2D9O?tag=redemptionm06-20' },
 ],
 companion: 'Filter number <b>verified for 2026</b> in Ford\'s 2026 Super Duty maintenance schedule as published by Ford dealers (read first-hand this run): <b>Motorcraft FP-92, replaced every 20,000 miles</b>. The genuine 2026 manual covers the job itself — What Is the Cabin Air Filter / Replacing the Cabin Air Filter, p.156 — the same cab serves the chassis cab, so the pickup-cab filter carries to the F-550. Grey rows.'
 }
-], [269,932,948,950,989,991,1016,1018,1025,1027,1172,3028,10665,17543,19703,19745,19913,20063]);
+], [270,933,949,951,990,992,1017,1019,1026,1028,1173,3029,10666,17544,19704,19746,19914,20064]);
 RPF_REGISTER("g|119", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Tiguan', y0: 2021, y1: 2021,
@@ -323,7 +323,7 @@ rows: [
 ],
 companion: 'Behind the glove box — VW <b>5Q0 819 669</b>, the charcoal / electronic-regulation element: the only cabin filter in the VWGoA Taos document, listed for the A7 Jetta, and the MANN CUK 26 009 cross is listed for the 2024 Jetta. <b>Note:</b> carryover of the 1.4T car\'s 5Q0 819 644 A to 2022–24 is unverified, so it is not presented as this car\'s standard filter. No verified specific listing yet — grey rows.'
 }
-], [312,1665,2360]);
+], [313,1666,2361]);
 RPF_REGISTER("g|175", [
 {
 partId: 'engine-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2021,
@@ -378,7 +378,7 @@ rows: [
 ],
 companion: 'Disclosure: panel element <b>5QM 129 620</b> (no suffix) is carried from this catalog live 2022-2024 Golf GTI air-filter entry — the line VW own Golf/GTI charts print for the GTI in every year read there; the same charts also print 5Q0 129 620 B and maker crosses treat the two as the same physical element. Maker cross <b>MANN C 30 005</b> names the Golf VIII in MANN applications. The 2025 powertrain is carryover — confirm by VIN. <b>Warnings from the live entry:</b> 5QM 129 620 B is the base Golf 1.4T / Jetta filter (the suffix matters) and MANN C 30 004 belongs to the diesel numbers and does NOT fit. This is the GTI element — do not substitute the Golf R suffix debate for it. Grey rows.'
 }
-], [637,735,1515,16145]);
+], [638,736,1516,16146]);
 RPF_REGISTER("g|228", [
 {
 partId: 'fuel-filter', make: 'Ford', model: 'F-250 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
@@ -420,7 +420,7 @@ url: 'https://www.ebay.com/itm/407042317740?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Frame + engine-mounted filter kit. All three manuals\' (2023, 2024, 2025) diesel tables list <b>FD-4625AA</b>. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-550 in its own pages and its Motorcraft tables are keyed by engine with no F-550 exception, so these are the F-550\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. <b>Trap:</b> a dealer page and aftermarket kits citing FD-4647 for this truck contradict both Ford manuals — do not use it.'
 }
-], [954,995,1015,1024]);
+], [955,996,1016,1025]);
 RPF_REGISTER("g|245", [
 {
 partId: 'engine-air-filter', make: 'Nissan', model: 'Kicks', y0: 2021, y1: 2024,
@@ -454,7 +454,7 @@ rows: [
 ],
 companion: 'Panel filter in the engine airbox. <b>16546-5RB1A</b> is carried from this catalog\'s existing verified 2020–2025 Versa air-filter entry (Batch 110; WIX WA10908 is the maker cross named for this car); the owner manuals do not print an air-filter number, so none is sourced from them. <b>Trap:</b> the older Versa (2012–2019) uses a different element — do not carry its number over to this generation. Seat the panel fully and latch the airbox before starting. No verified specific listing yet — grey rows.'
 }
-], [1161,1164,8775]);
+], [1162,1165,8776]);
 RPF_REGISTER("g|340", [
 {
 partId: 'cabin-air-filter', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
@@ -486,7 +486,7 @@ rows: [
 ],
 companion: 'Volvo <b>multi filter 31407748</b> (activated carbon) — already verified for the XC90 by name in this catalog (live 2016-2024 entry, dealer catalog data on XC90 2016+; the standard particle filter for the same housing is 31407747, and dealer sites show 31407748 superseded by 32462532). Disclosure: the 2025 books print no cabin filter number, so the number stands on the catalog\'s earlier XC90-by-name verification. <b>Trap:</b> cars with Volvo\'s Advanced Air Cleaner use a DIFFERENT filter — the 2025 books describe that air-cleaning system, so order by VIN if the car has it. Grey rows.'
 }
-], [2018,2056,15358]);
+], [2019,2057,15359]);
 RPF_REGISTER("g|353", [
 {
 partId: 'differential-fluid', make: 'Genesis', model: 'G70', y0: 2024, y1: 2024,
@@ -558,7 +558,7 @@ rows: [
 ],
 companion: '<b>Carried — verified for the 2021–2025 GV80 only, NOT verified for 2026:</b> the GV80 manual specifies <b>hypoid gear oil API GL-5, SAE 75W/85</b> (SK HK SYN GEAR OIL 75W85 FM PLUS or equivalent), <b>1.37 ± 0.05 US qt (1.3 ± 0.05 L)</b> for the rear differential. Cars with the electronic limited-slip differential take a separate e-LSD fill — see its own entry in this layer; do not mix the two. Grey rows are placeholders only.'
 }
-], [2048,2094,2345,2346,4231,21541,21542]);
+], [2049,2095,2346,2347,4232,21542,21543]);
 RPF_REGISTER("g|399", [
 {
 partId: 'engine-air-filter', make: 'Dodge', model: 'Hornet', motor: 'Plug-In Hybrid', engine: '1.3L Turbo PHEV', y0: 2024, y1: 2025,
@@ -580,7 +580,7 @@ rows: [
 ],
 companion: 'Panel filter, Mopar <b>68377763AA</b> — the 1.3L FireFly element: a Mopar dealer table names this number for the 1.3L (in the Dodge Hornet 1.3L application, whose research is in this catalog), the same element serving the Jeep Renegade / Fiat 500X 1.3L, and manufacturer cross data for the ECOGARD XA11799 family replaces this Mopar number. <b>Trap:</b> the 2.4L Renegade takes 68247339AA (the existing entry) — a different element; the 1.3L does NOT use it. No verified specific listing yet — grey rows.'
 }
-], [2293,3614]);
+], [2294,3615]);
 RPF_REGISTER("g|788", [
 {
 partId: 'water-pump', make: 'Ford', model: 'Escape', engine: '2.0L EcoBoost', y0: 2020, y1: 2025,
@@ -602,7 +602,7 @@ rows: [
 ],
 companion: 'Ford.com names this application directly: <b>"Ford Engine Auxiliary Water Pump 2.0L Bronco Sport/Escape/Maverick — LX6Z18D473P."</b> Read the title carefully: this is the <b>auxiliary (electric) pump</b> — it circulates coolant for the turbocharger after shutdown and supports heater-core flow — not the main belt-driven water pump (Motorcraft PW609, own entry). The two pumps fail independently; a truck can need either, or both, and neither substitutes for the other. <b>Scope disclosure:</b> the Ford.com listing names model and engine, not years — the 2022–2025 scope is this generation\'s run; confirm by VIN. No verified specific listing yet — grey rows.'
 }
-], [5617,6861]);
+], [5618,6862]);
 RPF_REGISTER("g|1049", [
 {
 partId: 'spare-tire', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -624,7 +624,7 @@ rows: [
 ],
 companion: 'Manual Changing a Road Wheel, section headed <b>F-250 and F-350 Single Rear Wheel Vehicles</b> (pp.513-515): spare valve stem <b>facing outward front, and outward for single-rear-wheel rear position</b>; dual-rear-wheel flip in the shared book not applied to F-250. Winch stow minimum three clicks, tire flat against frame. Tire/wheel size, load rating, TPMS HELD to door label/VIN. Grey rows.'
 }
-], [11716,11764]);
+], [11717,11765]);
 RPF_REGISTER("g|1195", [
 {
 partId: 'engine-oil', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
@@ -656,7 +656,7 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, from the VW USA Warranty and Maintenance booklet 25VWGASWMUSENV3 (05.2025) pp.29–30: <b>engine oil and filter at every Minor and Standard service — 10,000 miles or one year</b>, sooner under severe conditions. <b>Spec HELD honestly:</b> no US primary read prints the standard for this generation — VW 508 00 0W-20 is a dealer-reported lead only and <b>NEEDS CONFIRMATION</b> against the underhood/filler label, which governs; secondary capacity figures conflict (5.7–6.3 qt) and none is printed. Grey rows.'
 }
-], [12926,14264,21890]);
+], [12927,14265,21891]);
 RPF_REGISTER("g|1205", [
 {
 partId: 'ac-desiccant', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -708,7 +708,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: Owner Checks in the 2026 book (p.392) print <b>replace Air Conditioning Desiccant every seven years</b> — a complex service, see dealer. Location (separate vs condenser-integrated), seals and number HELD — confirm the integrated assembly by VIN before selling a loose part. Grey rows.'
 }
-], [12975,13307,13441,14309,19418]);
+], [12976,13308,13442,14310,19419]);
 RPF_REGISTER("g|1640", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
@@ -730,7 +730,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s remote key section (p.17) instructs: insert the new battery positive side facing up and <b>replace with a CR2450 Lithium or equivalent battery</b>; pull the seal by its tab, do not use a metal object to remove the old cell, and reseat the seal in its groove so liquids cannot enter. <b>Trap:</b> CR2450 is larger than the common CR2032 — do not force the common cell in. Fob number HELD. Grey rows.'
 }
-], [19617,19785]);
+], [19618,19786]);
 RPF_REGISTER("g|1969", [
 {
 partId: 'pump-union-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -972,7 +972,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a water pump union O-ring IS fitted on engines in this range where the pump meets its union/pipe joint; no O-ring number was verified in this build, so none is printed - a disturbed union seal is renewed, never reused, and dielectric-appropriate coolant-side sealing practice applies at reassembly. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26001,26574,26756,26973,27190,27498,27624,27838,28050,28242,28467,28670,28868,29071,29282,29694,29820,30020,30240,30468,30848,31062,31196,31407]);
+], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,28869,29072,29283,29695,29821,30021,30241,30469,30849,31063,31197,31408]);
 RPF_REGISTER("g|2027", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1114,4 +1114,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: the front (4WD) and rear differentials in this range take gear fluid whose grade and any friction-modifier need follow the axle fitted (the electronic locking rear axle has its own guidance); no Ford specification line was verified first-hand in this build, so no grade figure is printed as settled - the owner manual and the axle tag on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26533,26830,26984,27201,27410,27634,27847,28061,28252,28715,29254,30315,31111,31480]);
+], [26534,26831,26985,27202,27411,27635,27848,28062,28253,28716,29255,30316,31112,31481]);

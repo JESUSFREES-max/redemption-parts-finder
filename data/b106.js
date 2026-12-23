@@ -40,7 +40,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> spin-on filter <b>15208-65F1E</b>, carried from this catalog\'s live 2021-2025 Rogue (T33) entry — labelled carried for 2026, confirm by VIN. <b>Trap, fenced:</b> the older T32 Rogue and much of Nissan\'s lineup take <b>15208-65F0E</b> — a different filter that Nissan bulletins treat as NOT interchangeable with the 65F1-family filters; do not substitute on \'all Nissans take the same filter\' logic, and match the filter that comes off YOUR car. Changed with the oil at every service (2026 schedule: 7,500 mi / 12 months standard). No verified specific listing yet — grey rows.'
 }
-], [406,2165,2173,17179]);
+], [407,2166,2174,17180]);
 RPF_REGISTER("g|172", [
 {
 partId: 'engine-air-filter', make: 'Nissan', model: 'Armada', y0: 2017, y1: 2024,
@@ -67,7 +67,7 @@ rows: [
 ],
 companion: 'Panel filter — Nissan <b>16546-1LA0A</b>: K&N\'s own application data names the QX80 (2010–2024) for its 33-2456 with OEM equivalent 16546-1LA0A, and WIX <b>WA10298</b> carries the same OE number (MAHLE LX 5249 also names the QX80). <b>Big warning:</b> the Titan\'s 16546-EZ31A does NOT fit — same engine, different airbox. 16546-7S000 is the old 2005–2015 truck filter. No verified specific listing yet — grey rows.'
 }
-], [621,2696]);
+], [622,2697]);
 RPF_REGISTER("g|447", [
 {
 partId: 'spark-plugs', make: 'Alfa Romeo', model: 'Giulia', engine: '2.0L Turbo', y0: 2017, y1: 2024,
@@ -89,7 +89,7 @@ rows: [
 ],
 companion: 'Set of 4. NGK <b>ILZKR7G7G</b> (stock 90219, Laser Iridium) — NGK\'s own 2024 catalogue application table names the Alfa Romeo 2.0 (2017 on) for it. <b>Held:</b> the Mopar plug number (a circulating \'68310344AA\' appears only on SEO-spam pages that conflate the 2.0 and 2.9 into one plug — rejected). Gap/torque figures from blogs are not from a primary source and are not printed. No verified specific listing yet — grey rows.'
 }
-], [2585,2586]);
+], [2586,2587]);
 RPF_REGISTER("g|464", [
 {
 partId: 'engine-air-filter', make: 'Land Rover', model: 'Range Rover Sport', y0: 2018, y1: 2022,
@@ -113,7 +113,7 @@ rows: [
 ],
 companion: 'Element <b>LR011593</b> for ALL Discovery 5 engines — Land Rover\'s Trade Parts Catalogue lists \'2017- All LR011593\' for this car, noting the <b>3.0 Twin Turbo diesel has 2 fitted</b> (order two for that engine; one for the others). No maker cross was verified to standard this pass — OEM rows only. No verified specific listing yet — grey rows.'
 }
-], [2676,2735]);
+], [2677,2736]);
 RPF_REGISTER("g|660", [
 {
 partId: 'rear-brake-pads', make: 'BMW', model: 'X3', y0: 2018, y1: 2024,
@@ -155,7 +155,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no rear pad number is printed yet, on purpose:</b> the same primary-source gap as the front pads (no Nissan/Brembo/Akebono catalog page retrieved for the T33 rear pad this pass). This car has an electric parking brake — rear pad service needs the parking brake put in service mode per the factory procedure, never forced back. Rogue Sport and T32 rear pads must not be borrowed. <b>Confirm by VIN and match the pad shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
 }
-], [4079,4089,4111,4392]);
+], [4080,4090,4112,4393]);
 RPF_REGISTER("g|734", [
 {
 partId: 'ac-refrigerant', make: 'Subaru', model: 'Outback', y0: 2020, y1: 2025,
@@ -217,7 +217,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the Tahoe/Suburban manual prints <b>no refrigerant type or charge figure</b> in its Capacities table — it states, verbatim (2021 manual): <b>"For the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood."</b> Charge also differs between standard and rear-A/C-equipped trucks, and Suburbans are rear-A/C trucks. No type or gram figure is printed here rather than guessed from a pickup or another model year — <b>read the underhood label on your truck</b>. Grey rows are placeholders only.'
 }
-], [4650,4658,5376,5437,5458,5500]);
+], [4651,4659,5377,5438,5459,5501]);
 RPF_REGISTER("g|829", [
 {
 partId: 'engine-oil', make: 'Toyota', model: 'RAV4', motor: 'Plug-In Hybrid', engine: '2.5L Plug-In Hybrid', y0: 2026, y1: 2026,
@@ -239,7 +239,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1): <b>ILSAC GF-6B multigrade, recommended viscosity SAE 0W-16, capacity 4.5 US qt (4.3 L) with filter, 4.2 qt without</b>. If 0W-16 is unavailable, 0W-20 may be used once and must be replaced with 0W-16 at the next change. <b>Conflict disclosed:</b> secondary guides printing 4.8 qt for this car repeat an older figure — the 2026 book\'s 4.5 qt is headlined. <b>Trap:</b> the gas car takes 0W-20 / GF-6A — never cross the grades. Grey rows.'
 }
-], [6287,17318]);
+], [6288,17319]);
 RPF_REGISTER("g|953", [
 {
 partId: 'windshield', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2025, y1: 2025,
@@ -271,7 +271,7 @@ rows: [
 ],
 companion: '<b>Carried — verified for the 2025 Lyriq only, NOT verified for 2026:</b> the 2025 manual (p.275) states <b>the vehicle is equipped with an acoustic and Heated Wiper Park (HWP) windshield</b> — use a GM compatible acoustic and HWP windshield to retain features, and with a front camera sensor a GM replacement installed to GM specifications is recommended or ADAS may error or not work. <b>Trap:</b> plain glass silently deletes acoustic/heated-park features and can upset camera alignment. Glass number and calibration procedure stay HELD. Grey rows are placeholders only.'
 }
-], [10778,11058,21579]);
+], [10779,11059,21580]);
 RPF_REGISTER("g|955", [
 {
 partId: 'spare-tire', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2024,
@@ -303,7 +303,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>carried</b> from the verified 2024–2025 Prologue layer, in Honda\'s own words: <b>the vehicle has no spare tire, no tire changing equipment, and no place to store a tire</b>. With 255/60R19 or 275/45R21 tires, <b>only textile traction devices, such as tire snow socks</b>, proper size, drive axle only — steel chains are not the book answer. <b>Trap:</b> a donut-spare listing for this car has no factory well, jack or lug wrench behind it, and load rating matters on a heavy EV. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [10869,10940,21204]);
+], [10870,10941,21205]);
 RPF_REGISTER("g|1065", [
 {
 partId: 'fuel', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2025, y1: 2025,
@@ -345,7 +345,7 @@ rows: [
 ],
 companion: 'Manual pp.378-380 and p.384: <b>87 octane, 0-15% ethanol, do not use E-85</b>, no methanol/MMT, TOP TIER recommended, no CNG/LP conversions. No premium requirement printed. Grey rows.'
 }
-], [11926,12108,12285,12466]);
+], [11927,12109,12286,12467]);
 RPF_REGISTER("g|1409", [
 {
 partId: 'tpms-sensor', make: 'Lexus', model: 'ES', y0: 2025, y1: 2025,
@@ -387,7 +387,7 @@ rows: [
 ],
 companion: 'The 2025 Sorento gas Owner Manual sections read print <b>no TPMS sensor number or frequency</b> — 2025 sensor fitment is HELD, not extended from a maker catalog by one model year on inference. The book does put tire pressure on the Owner maintenance schedule (check all tires including the spare at least monthly, pressures per the Specifications tire table in the tire entry). Confirm the sensor by VIN before ordering; a sensor for another market or generation is not interchangeable on this evidence. Grey rows.'
 }
-], [14881,14939,14980,15024]);
+], [14882,14940,14981,15025]);
 RPF_REGISTER("g|1423", [
 {
 partId: 'ignition-coils', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
@@ -409,7 +409,7 @@ rows: [
 ],
 companion: 'Coil-on-plug, one coil per cylinder, sold singly. Honda <b>30520-5G0-A01, superseded by 30520-5G0-S01</b> — the number already verified for the 2017-2025 Ridgeline in this catalog\'s depth build; the 2025 Owner\'s Manual prints no coil number (disclosed), so this 2025-scope entry carries the catalog\'s existing Ridgeline verification forward at the new year scope and adds nothing new. Swap-test a suspect coil to another cylinder and see whether the misfire follows it before buying. Grey rows.'
 }
-], [15139,15192]);
+], [15140,15193]);
 RPF_REGISTER("g|1451", [
 {
 partId: 'ac-refrigerant', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
@@ -431,4 +431,4 @@ rows: [
 ],
 companion: 'Spec entry — a 2025 US car is on the <b>R1234yf</b> side of the industry change (R134a and R1234yf systems use different components and service ports and are NOT interchangeable or convertible). <b>Held:</b> the charge amount — no Porsche 2025 source read this run prints one, so none is published. The underhood refrigerant label on YOUR car states both the refrigerant type and the charge and governs over any general guide: match it exactly, and never charge an R134a system with R1234yf or the reverse. Grey rows.'
 }
-], [15458,15530]);
+], [15459,15531]);
