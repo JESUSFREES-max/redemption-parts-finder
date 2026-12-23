@@ -541,7 +541,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read first-hand this run prints an air element number for either 2021 engine, so none is headlined — the same hold the live 2018, 2019 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2021; how many elements a 2021 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. <b>Facelift note:</b> 2021\'s redesigned front fascia and intakes are styling/airflow changes documented in the pressroom release; no 2021 source read this run states an airbox or element change, so none is claimed either way. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24555,24766]);
-RPF_REGISTER("g|1961", [
+RPF_REGISTER("g|1958", [
 {
 partId: 'electrical-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Electrical Connector / Housing — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -775,7 +775,7 @@ rows: [
 companion: '<b>Held honestly:</b> electrical connectors and housings ARE fitted throughout this range; no connector number was verified in this build, so none is printed - connector form follows the exact harness position, and a connector is condemned on proven terminal, seal or heat evidence at that connector. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25973,26624,26793,27062,27298,27508,27729,27971,28111,28312,28566,28705,28907,29103,29462,29856,30057,30277,30496,30682,30879,31069,31444]);
-RPF_REGISTER("g|2128", [
+RPF_REGISTER("g|2121", [
 {
 partId: 'spark-plug-wires', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Spark Plug Wire Set - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

@@ -5299,5 +5299,413 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electronic throttle body IS fitted on every form in this range; no throttle body number was verified in this build, so none is printed - bore and connector form follow the engine fitted, and a throttle body is condemned on proven motor, position-sensor or deposit evidence at that unit, never cleaned or condemned on mileage alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1904 entries - 2015-2020 Ford F-150 ONLY. Whole-car build (CURRENT CAR). Grey only unless noted.
+
+{
+partId: 'ignition-coils', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Ignition Coils - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ignition coils ARE fitted on every gasoline form in this range (one coil-on-plug coil per cylinder; the diesel form has no ignition coils); no coil number was verified in this build, so none is printed - coil form follows the engine fitted, and a coil is condemned on proven primary/secondary or swap-test evidence at that cylinder, never on a misfire code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Fuel (Specification) - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel (Specification) - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel (Specification) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel (Specification) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: the fuel grade and ethanol limits for this range follow the engine fitted (the EcoBoost and 5.0L forms carry their own octane guidance in the owner literature, and the diesel form takes ultra-low-sulfur diesel only - gasoline in a diesel tank is a stop-and-drain fault); no Ford specification line was verified first-hand in this build, so no grade figure is printed as settled - the fuel filler label and the owner manual for the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Mass Air Flow (MAF) Sensor - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an air-flow metering sensor IS fitted on forms in this range (mass-air or speed-density strategy by engine); no sensor number was verified in this build, so none is printed - sensor form and whether a MAF element exists at all follow the engine fitted to the actual vehicle, which is the referee, and a sensor is condemned on proven signal evidence, never cleaned or condemned on a code alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Fuel Level Sending Unit - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sender IS fitted in the tank module on every form in this range; no sender number was verified in this build, so none is printed - sender form follows the tank and wheelbase fitted, and a sender is condemned on proven sweep/resistance evidence at that sender, never on a gauge reading alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Fuel Tank - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted on every form in this range (capacity and form by cab, bed and tank option); no tank number was verified in this build, so none is printed - tank form follows the wheelbase and tank option fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'High-Pressure Fuel Pump - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on the direct-injection forms in this range (the EcoBoost engines and the dual-injection 3.3L/5.0L forms; the diesel carries its own high-pressure pump); no pump number was verified in this build, so none is printed - pump form follows the engine fitted, and a pump is condemned on proven rail-pressure evidence, never on a pressure code alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'HPFP Cam Follower - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the high-pressure fuel pump on the direct-injection forms in this range is cam-driven and its follower/ tappet interface is a wear surface worth inspecting whenever the pump is off; no follower number was verified in this build, so none is printed - follower form follows the engine and pump fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Fuel Injector Seal Kit - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> direct injectors in this range seal with single-use seals that must be renewed whenever an injector is removed; no seal-kit number was verified in this build, so none is printed - kit contents follow the engine and injector fitted, and reused direct-injector seals are a known leak path - never reuse them. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'HPFP Mounting Seal - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the high-pressure fuel pump mounts with a sealing gasket/O-ring that is renewed whenever the pump is removed on the direct-injection forms; no seal number was verified in this build, so none is printed - seal form follows the engine and pump fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Fuel Pump Flange Seal - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the in-tank fuel pump module seals to the tank with a flange O-ring/lock-ring seal that is renewed whenever the module is removed; no seal number was verified in this build, so none is printed - seal form follows the tank fitted, and a disturbed flange seal is never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1905 entries - 2015-2020 Ford F-150 ONLY. Whole-car build (CURRENT CAR). Grey only unless noted.
+
+{
+partId: 'catalytic-converter', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Catalytic Converter - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted on every form in this range (bank count and position by engine; the diesel form carries its own oxidation catalyst and aftertreatment); no converter number was verified in this build, so none is printed - converter form follows the engine and emissions package fitted, and a converter is condemned on proven efficiency, restriction or damage evidence, never on an efficiency code alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Oxygen (O2) Sensor - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oxygen / air-fuel sensors ARE fitted in the exhaust in this range (upstream air-fuel and downstream oxygen sensors by bank); no sensor number was verified in this build, so none is printed - sensor form follows the position and engine fitted, and a sensor is condemned on proven signal evidence at that position. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Oxygen Sensor - Upstream (Air/Fuel) - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> upstream air-fuel sensors ARE fitted ahead of the converters on the gasoline forms in this range; no sensor number was verified in this build, so none is printed - sensor form follows the bank and engine fitted, and a sensor is condemned on proven signal evidence at that bank. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Oxygen Sensor - Downstream - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oxygen Sensor - Downstream - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> downstream oxygen sensors ARE fitted behind the converters on the gasoline forms in this range; no sensor number was verified in this build, so none is printed - sensor form follows the bank and engine fitted, and a downstream sensor is condemned on proven signal evidence, never used alone to condemn a converter. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Muffler - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler IS fitted on every form in this range; no muffler number was verified in this build, so none is printed - muffler form follows the engine, cab and bed fitted, and a muffler is condemned on proven corrosion, baffle or restriction evidence at that unit. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Exhaust Manifold - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust manifolds ARE fitted on every form in this range (the EcoBoost forms carry integrated turbo manifolds; the diesel its own manifold); no manifold number was verified in this build, so none is printed - manifold form follows the engine and side fitted, and a manifold is condemned on proven crack, warp or stud evidence at that manifold - warped EcoBoost manifolds with broken studs are the documented pattern on high-mileage turbo forms. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Exhaust Pipe / Resonator - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust pipes and a resonator section ARE fitted on every form in this range; no pipe number was verified in this build, so none is printed - pipe form follows the engine, cab and bed fitted, and a section is condemned on proven corrosion or damage evidence at that section. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'EGR Valve - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust gas recirculation in this range is engine-specific: the 3.0L Power Stroke diesel carries a serviced EGR valve/cooler circuit, while the gasoline forms manage EGR internally through variable cam timing with no separate service EGR valve; no valve number was verified in this build, so none is printed - whether a valve exists at all follows the engine fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Exhaust Manifold Gasket - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Exhaust Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust manifold gaskets ARE fitted on every form in this range and are renewed whenever a manifold is removed; no gasket number was verified in this build, so none is printed - gasket form follows the engine and side fitted, and a disturbed manifold gasket is never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Turbo-to-Catalyst Gasket - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Turbo-to-Catalyst Gasket - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a turbo-to-catalyst gasket IS fitted on the turbocharged forms only in this range (EcoBoost and diesel); the naturally aspirated forms have no turbo and no such gasket; no gasket number was verified in this build, so none is printed - gasket form follows the engine fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1906 entries - 2015-2020 Ford F-150 ONLY. Whole-car build (CURRENT CAR). Grey only unless noted.
+
+{
+partId: 'cv-axle', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'CV Axle - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front CV half-shafts ARE fitted on 4WD forms in this range (2WD forms have no front drive axles); no axle number was verified in this build, so none is printed - axle form follows the side and drive fitted, and an axle is condemned on proven boot, joint-play or noise evidence at that axle. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Half Shaft / Drive Axle - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front half-shafts ARE fitted on 4WD forms in this range, and the rear axle shafts service inside the rear axle housing; no shaft number was verified in this build, so none is printed - shaft form follows the position and drive fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Clutch Kit - 2015-2020 Ford F-150 (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Clutch Kit - NOT EQUIPPED on 2015-2020 Ford F-150',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Clutch Kit - NOT EQUIPPED on 2015-2020 Ford F-150', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Clutch Kit - NOT EQUIPPED on 2015-2020 Ford F-150', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no manual transmission was offered on the US-market 2015-2020 F-150 - every form in this range is an automatic (6-speed or 10-speed) - so there is no clutch kit, clutch disc or release bearing to service. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Verified negative for the 2015-2020 Ford F-150 range catalogued here (the 2026-12-23 whole-car research for batches 1904-1907): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'transmission-filter', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Transmission Filter - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter / screen IS serviced inside the pan on the automatic forms in this range (form differs 6-speed vs 10-speed); no filter number was verified in this build, so none is printed - filter form follows the transmission fitted, and the filter and pan gasket are renewed together at a fluid service. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Torque Converter - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted on every automatic form in this range; no converter number was verified in this build, so none is printed - converter form follows the engine and transmission fitted, and a converter is condemned on proven shudder, lockup or contamination evidence, never on mileage alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Complete Transmission - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> complete automatic transmissions (6-speed and 10-speed forms) ARE the service assembly for this range when a unit is beyond repair; no assembly number was verified in this build, so none is printed - the assembly number follows the engine, drive and transmission fitted and must be confirmed by VIN before ordering, exactly as this entry states. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Universal Joint (U-Joint) - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> universal joints ARE fitted in the propeller shaft(s) in this range (count and form by cab, bed and drive); no joint number was verified in this build, so none is printed - joint size follows the shaft fitted, measured at the joint coming off, and a joint is condemned on proven play, rust-dust or notch evidence at that joint. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Differential Fluid - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: the front (4WD) and rear differentials in this range take gear fluid whose grade and any friction-modifier need follow the axle fitted (the electronic locking rear axle has its own guidance); no Ford specification line was verified first-hand in this build, so no grade figure is printed as settled - the owner manual and the axle tag on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Front Differential Fluid - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: 4WD forms in this range carry a front differential with its own fluid (2WD forms have no front differential); no Ford specification line was verified first-hand in this build, so no grade or capacity figure is printed as settled - the owner manual for the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Rear Differential Fluid - LSD - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Rear Differential Fluid - LSD - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: rear axles in this range are open or electronic-locking forms rather than a clutch-pack limited-slip on most builds, and whether any friction modifier is called for follows the axle fitted; no Ford specification line was verified first-hand in this build, so no modifier call is printed as settled - the axle tag and owner manual on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1907 entries - 2015-2020 Ford F-150 ONLY. Whole-car build (CURRENT CAR). Grey only unless noted.
+
+{
+partId: 'rear-transaxle-fluid', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Rear Transaxle / e-Motor Fluid - 2015-2020 Ford F-150 (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on 2015-2020 Ford F-150',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on 2015-2020 Ford F-150', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on 2015-2020 Ford F-150', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this range has no rear transaxle and no e-motor - the rear drive is a conventional live axle on every form (there is no hybrid form in this range), so there is no rear transaxle or e-motor fluid to service. Rear axle fluid lives in the rear-axle-fluid entry. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Verified negative for the 2015-2020 Ford F-150 range catalogued here (the 2026-12-23 whole-car research for batches 1904-1907): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'front-axle-fluid', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Front Axle Fluid - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: 4WD forms in this range carry a front axle with its own fluid specification (2WD forms have no front axle); no Ford specification line was verified first-hand in this build, so no grade or capacity figure is printed as settled - the owner manual for the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Rear Axle Fluid - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: every form in this range carries a live rear axle with its own fluid specification, and the grade follows the axle fitted; no Ford specification line was verified first-hand in this build, so no grade or capacity figure is printed as settled - the owner manual and axle tag on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Rear Differential Fluid - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: the rear differential fluid grade and service call follow the rear axle fitted (open or electronic-locking); no Ford specification line was verified first-hand in this build, so no grade figure is printed as settled - the owner manual and axle tag on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Transfer Case Fluid - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Transfer Case Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: 4WD forms in this range carry a transfer case with its own fluid specification (2WD forms have no transfer case); no Ford specification line was verified first-hand in this build, so no grade or capacity figure is printed as settled - the owner manual for the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'e-LSD Fluid - 2015-2020 Ford F-150 (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'e-LSD Fluid - NOT EQUIPPED on 2015-2020 Ford F-150',
+rows: [
+{ brand: 'Ford (OEM)', part: 'e-LSD Fluid - NOT EQUIPPED on 2015-2020 Ford F-150', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'e-LSD Fluid - NOT EQUIPPED on 2015-2020 Ford F-150', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no electronically controlled limited-slip differential with its own fluid circuit in this range - the available electronic locker is a locking live rear axle that shares the rear axle fluid, so there is no separate e-LSD fluid to service. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Verified negative for the 2015-2020 Ford F-150 range catalogued here (the 2026-12-23 whole-car research for batches 1904-1907): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'transmission-mount', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Transmission Mount - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted on every form in this range; no mount number was verified in this build, so none is printed - mount form follows the transmission and drive fitted, and a mount is condemned on proven separation, sag or fluid-soak evidence at that mount. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Shift Cable / Linkage - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Shift Cable / Linkage - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Shift Cable / Linkage - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Shift Cable / Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shift actuation in this range is by cable or electronic rotary shifter by year and trim (later forms are shift-by-wire with no service cable run to the transmission); no cable number was verified in this build, so none is printed - whether a cable exists at all follows the shifter form fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Transmission Axle Seal (Front Diff) - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> axle seals ARE fitted where the front half-shafts meet the front differential on 4WD forms in this range; no seal number was verified in this build, so none is printed - seal form follows the side fitted, and a seal is condemned on proven leak evidence at that seal after the vent is checked clear. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Transmission Output Shaft Seal - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission output shaft seal IS fitted on every form in this range (tail-housing form on 2WD, transfer-case mating form on 4WD); no seal number was verified in this build, so none is printed - seal form follows the drive fitted, and a seal is condemned on proven leak evidence at that seal. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [13,14,15,47,70,71,72,73,144,145,267,268,269,270,271,292,293,294,295,300,301,302,303,1167,1168,1169,1170,1171,1172,1173,1174,1175,7470,7471,7472,7473,7474,7475,7476,7477,7478,7479,7480,7481,7482,7483,7484,7485,7486,7487,7488,7489,7920,7921,7922,7923,7924,7925,7926,7927,7928,7929,7930,7931,7932,7933,7934,7935,7936,7937,7938,7939,8269,8270,8271,8272,8273,8274,8275,8276,8277,8278,8279,8280,8281,8282,8283,8284,8285,8286,8287,8288,8289,8477,8478,8479,8480,8481,8482,8483,8484,8485,8486,8487,8488,8489,8490,8491,8492,8493,8494,8495,8496,12016,12017,12018,12019,12020,12021,12022,12023,12024,12025,12026,12027,12028,12029,12030,12031,12032,12033,12034,12035,12036,12037,12038,12039,12040,12041,12042,12043,17513,17514,17515,17516,17517,17518,17519,17520,17521,17522,17523,17524,17525,17526,17527,17528,17529,17530,17531,17532,17533,17534,17535,17536,17537,17538,17539,17540,17541,17542,17543,17544,17545,17546,17547,17548,17549,17550,17551,17552,17553,17554,17555,17556,17557,30177,30178,30179,30180,30181,30182,30183,30184,30185,30186,30187,30188,30189,30190,30191,30192,30193,30194,30195,30196,30197,30198,30199,30200,30201,30202,30203,30204,30205,30206,30207,30208,30209,30210,30211,30212,30213,30214,30215,30216,30217,30218,30219,30220,30221,30222,30223,30224,30225,30226,30227,30228,30229,30230,30231,30232,30233,30234,30235,30236,30237,30238,30239,30240,30241,30242,30243,30244,30245,30246,30247,30248,30249,30250,30251,30252,30253,30254,30255,30256,30257,30258,30259,30260,30261,30262,30263,30264,30265,30266,30267,30268,30269,30270,30271,30272,30273,30274,30275,30276,30277,30278,30279,30280,30281,30282,30283,30284,30285,30286,30287,30288,30289,30290,30291,30292,30293,30294,30295,30296,30297,30298,30299,30300,30301,30302,30303,30304,30305,30306,30307,30308,30309,30310,30311,30312,30313,30314,30315,30316,30317,30318,30319,30320,30321,30322,30323,30324,30325,30326,30327,30328,30329,30330,30331,30332,30333,30334,30335,30336,30337,30338,30339,30340,30341,30342,30343,30344,30345,30346,30347,30348,30349,30350,30351,30352,30353,30354,30355,30356,30357,30358,30359,30360,30361,30362,30363,30364,30365,30366,30367,30368,30369,30370,30371,30372,30373,30374,30375,30376,30377,30378,30379,30380,30381,30382,30383,30384,30385,30386,30387,30388,30389,30390,30391,30392,30393,30394,30395,30396,30397,31343,31344,31345,31346,31347,31348,31349,31350,31351,31352,31353,31354,31355,31356,31357,31358,31359,31360,31361,31362,31363,31364,31365,31366,31367,31368,31369,31370,31371,31372,31373,31374,31375,31376,31377,31378,31379,31380,31381,31382,31383,31384,31385,31386,31387,31388,31389,31390,31391,31392,31393,31394,31395,31396,31397,31398,31399,31400,31401,31402,31403,31404,31405,31406,31407,31408,31409,31410,31411,31412,31413,31414,31415,31416,31417,31418,31419,31420,31421,31422,31423,31424,31425,31426,31427,31428,31429,31430,31431,31432,31433,31434,31435,31436,31437,31438,31439,31440,31441,31442,31443,31444,31445,31446,31447,31448,31449,31450,31451,31452]);
+], [13,14,15,47,70,71,72,73,144,145,267,268,269,270,271,292,293,294,295,300,301,302,303,1167,1168,1169,1170,1171,1172,1173,1174,1175,7470,7471,7472,7473,7474,7475,7476,7477,7478,7479,7480,7481,7482,7483,7484,7485,7486,7487,7488,7489,7920,7921,7922,7923,7924,7925,7926,7927,7928,7929,7930,7931,7932,7933,7934,7935,7936,7937,7938,7939,8269,8270,8271,8272,8273,8274,8275,8276,8277,8278,8279,8280,8281,8282,8283,8284,8285,8286,8287,8288,8289,8477,8478,8479,8480,8481,8482,8483,8484,8485,8486,8487,8488,8489,8490,8491,8492,8493,8494,8495,8496,12016,12017,12018,12019,12020,12021,12022,12023,12024,12025,12026,12027,12028,12029,12030,12031,12032,12033,12034,12035,12036,12037,12038,12039,12040,12041,12042,12043,17513,17514,17515,17516,17517,17518,17519,17520,17521,17522,17523,17524,17525,17526,17527,17528,17529,17530,17531,17532,17533,17534,17535,17536,17537,17538,17539,17540,17541,17542,17543,17544,17545,17546,17547,17548,17549,17550,17551,17552,17553,17554,17555,17556,17557,30177,30178,30179,30180,30181,30182,30183,30184,30185,30186,30187,30188,30189,30190,30191,30192,30193,30194,30195,30196,30197,30198,30199,30200,30201,30202,30203,30204,30205,30206,30207,30208,30209,30210,30211,30212,30213,30214,30215,30216,30217,30218,30219,30220,30221,30222,30223,30224,30225,30226,30227,30228,30229,30230,30231,30232,30233,30234,30235,30236,30237,30238,30239,30240,30241,30242,30243,30244,30245,30246,30247,30248,30249,30250,30251,30252,30253,30254,30255,30256,30257,30258,30259,30260,30261,30262,30263,30264,30265,30266,30267,30268,30269,30270,30271,30272,30273,30274,30275,30276,30277,30278,30279,30280,30281,30282,30283,30284,30285,30286,30287,30288,30289,30290,30291,30292,30293,30294,30295,30296,30297,30298,30299,30300,30301,30302,30303,30304,30305,30306,30307,30308,30309,30310,30311,30312,30313,30314,30315,30316,30317,30318,30319,30320,30321,30322,30323,30324,30325,30326,30327,30328,30329,30330,30331,30332,30333,30334,30335,30336,30337,30338,30339,30340,30341,30342,30343,30344,30345,30346,30347,30348,30349,30350,30351,30352,30353,30354,30355,30356,30357,30358,30359,30360,30361,30362,30363,30364,30365,30366,30367,30368,30369,30370,30371,30372,30373,30374,30375,30376,30377,30378,30379,30380,30381,30382,30383,30384,30385,30386,30387,30388,30389,30390,30391,30392,30393,30394,30395,30396,30397,31343,31344,31345,31346,31347,31348,31349,31350,31351,31352,31353,31354,31355,31356,31357,31358,31359,31360,31361,31362,31363,31364,31365,31366,31367,31368,31369,31370,31371,31372,31373,31374,31375,31376,31377,31378,31379,31380,31381,31382,31383,31384,31385,31386,31387,31388,31389,31390,31391,31392,31393,31394,31395,31396,31397,31398,31399,31400,31401,31402,31403,31404,31405,31406,31407,31408,31409,31410,31411,31412,31413,31414,31415,31416,31417,31418,31419,31420,31421,31422,31423,31424,31425,31426,31427,31428,31429,31430,31431,31432,31433,31434,31435,31436,31437,31438,31439,31440,31441,31442,31443,31444,31445,31446,31447,31448,31449,31450,31451,31452,31453,31454,31455,31456,31457,31458,31459,31460,31461,31462,31463,31464,31465,31466,31467,31468,31469,31470,31471,31472,31473,31474,31475,31476,31477,31478,31479,31480,31481,31482,31483,31484,31485,31486,31487,31488,31489,31490,31491,31492]);

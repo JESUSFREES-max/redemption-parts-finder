@@ -973,8 +973,20 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted on both engines in this range (one per cylinder, form follows the engine fitted); no coil number was verified in this build, so none is printed - a coil is condemned on proven swap-test evidence that moves the misfire with the coil, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1880-1883). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1904 entries - 2015-2020 Ford F-150 ONLY. Whole-car build (CURRENT CAR). Grey only unless noted.
+
+{
+partId: 'ignition-coils', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Ignition Coils - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ignition coils ARE fitted on every gasoline form in this range (one coil-on-plug coil per cylinder; the diesel form has no ignition coils); no coil number was verified in this build, so none is printed - coil form follows the engine fitted, and a coil is condemned on proven primary/secondary or swap-test evidence at that cylinder, never on a misfire code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [21359,26151,26320,26626,26795,27064,27340,27557,27771,27950,28113,28314,28568,28707,28909,29314,29633,29858,30059,30280,30684,30900,31273]);
+], [21359,26151,26320,26626,26795,27064,27340,27557,27771,27950,28113,28314,28568,28707,28909,29314,29633,29858,30059,30280,30684,30900,31273,31453]);
 RPF_REGISTER("g|1880", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,
@@ -997,7 +1009,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 Niro plug type, so none is headlined. This catalog\'s Niro research HELD the plugs for BOTH generations on the same evidence gap, and nothing read this run settles it: no Kia dealer-catalog or NGK-catalog application naming the Niro has been retrieved. <b>Lead, aggregator-tier only (disclosed, NOT headlined):</b> DENSO cross data lists the 18846-11070 plug family (= NGK SILZKR7B11 family) among Niro/Ioniq fitments, but 18846-11070 is a generic Hyundai/Kia number shared across many engines, and the twin Ioniq Hybrid\'s plugs were held on exactly this evidence. The job quantity is a <b>set of 4</b> — a single plug is never the job. CARRIED CONTEXT (labelled): the SG2 replacement interval recorded in the live research is 96,000 mi (the DE car\'s is 105,000 mi) — intervals carried, the plug number still owed a Kia dealer VIN-catalog or NGK Part Finder read. Buy the genuine plug when the number is confirmed for your VIN — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [23485,23505]);
-RPF_REGISTER("g|1959", [
+RPF_REGISTER("g|1956", [
 {
 partId: 'rear-cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Cabin Air Filter — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (NOT EQUIPPED)',
@@ -1029,7 +1041,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range has a single front cabin air filter behind the glove box - there is no separate rear cabin air filter fitted on this range to buy; the front filter is listed under its own cabin-air-filter entry. Confirm by VIN before ordering.'
 }
 ], [25964,31125,31311]);
-RPF_REGISTER("g|2086", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1121,7 +1133,7 @@ rows: [
 companion: '<b>Held honestly:</b> engine coolant IS used on every form in this range (the gasoline/hybrid forms cool the engine; the PowerBoost and Lightning forms run additional electric-drive / battery cooling loops on the same Ford coolant family); no coolant product number, chemistry or capacity figure was verified in this build, so none is printed - never mix coolant chemistries, and the specification for the actual truck is the referee. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26848,27002,27219,27428,28346,29688,29903,30114,30335]);
-RPF_REGISTER("g|2091", [
+RPF_REGISTER("g|2084", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',

@@ -736,259 +736,7 @@ rows: [
 companion: '<b>Held honestly:</b> no refrigerant type or charge weight naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed, and no R-1234yf/R-134a name or gram figure is borrowed from secondary guides or another model year. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records that the 2026 manual\'s Capacities table defers refrigerant type and charge to <b>the refrigerant label under the hood</b> — carried as corroboration of the label-governs rule only, never as a 2025 source. Read the label on YOUR truck before any A/C service; do not top up from a generic chart. Grey rows are placeholders only.'
 }
 ], [25700,25740,25760]);
-RPF_REGISTER("g|1945", [
-{
-partId: 'complete-transmission', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Complete Transmission — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Complete Transmission — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Complete Transmission — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Complete Transmission — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no complete-transmission assembly or remanufactured (RM) number was verified in a primary Ford source read this run. <b>Verified application split:</b> this truck was offered with two transmissions — the <b>4R100 4-speed automatic</b> and the <b>ZF 6-speed manual</b> — and they are not interchangeable; the Diesel Supplement prints a 6-speed manual shift-speed chart and a manual refill capacity of 5.5L (5.8 quarts), while the Owner Guide (p.224) lists the automatic at 16.7L (17.7 quarts) approximate dry fill. A complete unit further splits by 2WD vs 4WD, PTO provision (automatic), and build/tag code, so the transmission tag and VIN must referee any assembly number. Assembly/tag leads gathered this run stay in the research file, unverified and NOT printed. Grey rows are placeholders only.'
-},
-{
-partId: 'complete-transmission', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Complete Transmission — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Complete Transmission — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Complete Transmission — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Complete Transmission — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the complete transmission on this car is one of two 6-speed transaxles — the automatic is the A6GF1 6-speed (MD service manual Automatic Transaxle specifications: transmission type A6GF1, torque converter 3-element 1-stage 2-phase Ø225 mm, oil filter 1EA, ATF SK/MICHANG/NOCA/Hyundai Genuine ATF SP-IV) and the manual is the M6CF3-1 6-speed (Hyundai\'s 2013 Elantra releases); the car is front-wheel drive. The sources read in this build print no part number for a complete unit, and automatic vs manual, and the car\'s exact identification code, must be confirmed by VIN before ordering any complete transaxle — ordering by model year alone is how the wrong unit arrives. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Complete Transmission - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission IS fitted - exactly one type on every 2016 trim: a Continuously Variable Transmission (CVT) with Sport Mode (Honda Newsroom 2016 CR-V Specifications & Features; gear ratios 2.645~0.405, final drive 5.048), running Honda HCF-2 fluid per the Owners Manual. Honda services this CVT as an assembly, but no Honda dealer catalog page tying a complete transmission assembly number to the 2016 CR-V 2.4L was read in this build, and FWD and AWD CVT assemblies are not assumed to be the same part - so no assembly number is printed. Confirm FWD vs AWD and VIN before ordering anything; a used/reman unit must be matched to this exact CVT, never to the 2012-2014 5-speed automatic. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Complete Transmission - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the complete unit on this car is the Lexus Hybrid Drive power-split transaxle (planetary gear set with MG1 and MG2 motor-generators integrated; AWD adds the separate rear MGR unit) - it is not interchangeable with the non-hybrid RX 350\'s conventional automatic. FWD and AWD front transaxles must also be distinguished. No assembly number was verified, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Complete Transmission - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the complete transmission (Lineartronic CVT or 6MT by trim) carries no verified assembly number in this build, and the entry states so honestly - a transmission is sourced by VIN and transmission code, never by a guessed assembly number. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Complete Transmission - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a complete transmission assembly IS fitted (CVT form as catalogued); its assembly number was not verified in this build - confirm the exact assembly by VIN before ordering, and a complete unit is condemned only after internal-fault evidence rules out external/control causes. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Complete Transmission - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a complete CVT assembly is the replacement form if the unit fails beyond repair; its assembly number was not verified in this build - confirm by VIN before ordering, and price used/reman routes before new. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Complete Transmission - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a complete transmission assembly IS fitted (CVT or manual by car); its assembly number was not verified in this build - confirm by VIN before ordering, and never order an assembly on a code alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Complete Transmission - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a complete automatic transmission assembly IS the unit in this car; its assembly number was not verified in this build - a complete unit is scoped only after transmission diagnosis proves it, and is confirmed by VIN and transmission code before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Complete Transmission - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a complete transmission IS fitted (automatic or manual by car); its assembly number was not verified in this build - confirm the transmission type and code on the car before ordering, and a transmission fault is proven by diagnosis before a complete unit is condemned. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Complete Transmission - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a complete transaxle assembly number was not verified in this build - an assembly is sourced by the transaxle code and VIN on this car, and a used or remanufactured unit is never ordered from a generic listing alone. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Complete Transmission - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a complete transmission assembly number was not verified in this build - a transmission is condemned only on proven internal failure after fluid, control and circuit testing first; confirm the exact assembly by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Complete Transmission - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a complete 62TE transaxle assembly IS fitted; its assembly number was not verified in this build - confirm by VIN before ordering any complete unit. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Complete Transmission - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the complete automatic transmission assembly number was not verified in this build - the transmission is identified by its unit tag and VIN before any assembly is ordered. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Complete Transmission — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a complete hybrid transaxle IS fitted; its number was not verified in this build - a transaxle is condemned only on proven internal failure after fluid, electrical and hybrid-system causes are ruled out first, and the unit fitted to the specific car is matched by VIN before ordering. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Complete Transmission - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the complete transaxle IS a fitted assembly (6-speed dual-clutch hybrid transaxle); its assembly number was not verified in this build and a unit is never ordered from a general listing - internal faults are diagnosed first, and a replacement unit is ordered by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1669-1673). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Complete Transmission - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> complete transmissions for this car differ by type (8-speed automatic quattro, CVT front-wheel-drive, 6-speed manual) and by code; no transmission code or assembly number was verified in this build - a complete unit is sourced by the transmission code off the actual car\'s data sticker/VIN, never by model name alone. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Complete Transmission - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> complete transmissions ARE service items (8-speed automatic on gas models, hybrid transaxle on Hybrid models - the two are entirely different units); their assembly numbers were not verified in this build - confirm the exact unit by VIN before ordering, and a transmission is condemned on proven internal-failure evidence, not on a shift complaint alone. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Complete Transmission - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> complete transmission assemblies exist for this car in CVT, 6-speed manual and Type R forms - three completely different units; no assembly number was verified in this build because an assembly is identified by the transmission code on the actual unit and the VIN, never by model name alone. A complete unit is condemned only on proven internal-failure evidence after fluid, wiring and control causes are proven out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Complete Transmission - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> complete transmission / transaxle assemblies ARE the service route for a major internal failure (the form differs completely by powertrain - automatic versus hybrid eCVT); no assembly number was verified in this build, so none is printed - confirm by VIN, and an assembly is condemned only on proven internal-failure evidence after the fluid, control and wiring are proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Complete Transmission - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the automatic transmissions in this range are form- and engine-specific assemblies (the Lightning uses electric drive units instead); no transmission assembly number was verified in this build, so none is printed - a complete unit is a last resort after diagnosis proves an internal failure, and any used / reman unit is matched by the tag on the actual transmission, never by year alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Complete Transmission - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> complete transmission assemblies ARE the service form for a failed unit in this range (6, 8 and 10-speed automatics differ and are not interchangeable); no assembly number was verified in this build, so none is printed - a complete unit is condemned only on proven internal-failure evidence after fluid, circuit, calibration and converter causes are ruled out, and programming follows installation. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Complete Transmission - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> complete 8-speed automatic assemblies apply in this range (unit follows the engine - 8HP forms differ); no assembly number was verified in this build, so none is printed - confirm by VIN before ordering. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Complete Transmission - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the complete transaxle on every form in this range is the CVT automatic (there is no manual or conventional automatic option in this US range); no assembly number was verified in this build, so none is printed - a complete unit is condemned only on proven internal-failure evidence (pressure, ratio and debris evidence) after fluid, control and wiring causes are ruled out, because most CVT complaints on this range trace to fluid or control first. Confirm the exact unit by VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'complete-transmission', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Complete Transmission - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Complete Transmission - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a complete transmission IS fitted on every form in this range (automatic and manual forms differ - the transmission fitted to the actual vehicle is the referee); no assembly number was verified in this build, so none is printed - a complete unit is considered only on proven internal failure evidence after fluid, control and external causes are ruled out. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713,28928,29116,29252,29416,29644,29884,30092,30313,30529,30717,31110,31296]);
-RPF_REGISTER("g|1982", [
+RPF_REGISTER("g|1979", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose Connector & Clip — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1200,7 +948,7 @@ rows: [
 companion: '<b>Held honestly:</b> heater hose connectors and clips ARE fitted on every form in this range in the heater coolant run; no connector number was verified in this build, so none is printed - connector form follows the hose run fitted, and a connector is condemned on proven brittleness or leak evidence at that connector. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28470,28673,28871,29074,29285,29441,29697,30023,30243,30511,31144,31410]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2017", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1400,9 +1148,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oxygen sensors ARE fitted in the exhaust in this range (positions follow the engine and bank fitted); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven response evidence at that position after wiring, heater-circuit and exhaust-leak causes are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Oxygen (O2) Sensor - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oxygen / air-fuel sensors ARE fitted in the exhaust in this range (upstream air-fuel and downstream oxygen sensors by bank); no sensor number was verified in this build, so none is printed - sensor form follows the position and engine fitted, and a sensor is condemned on proven signal evidence at that position. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26170,26630,26814,27069,27274,27705,27917,28131,28332,28535,28730,28956,29143,29332,29474,30299,30518,30703,30895,31289]);
-RPF_REGISTER("g|2097", [
+], [26170,26630,26814,27069,27274,27705,27917,28131,28332,28535,28730,28956,29143,29332,29474,30299,30518,30703,30895,31289,31464]);
+RPF_REGISTER("g|2090", [
 {
 partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Radiator Hoses (general view) - 2018-2024 Toyota Camry (HELD)',
