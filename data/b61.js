@@ -230,7 +230,7 @@ rows: [
 companion: '<b>Verified for 2026: the owner\'s manual specifies unleaded gasoline with a pump octane number of 87 or higher, and Honda\'s 2026 specifications sheet lists regular unleaded as the recommended fuel with a 14.0 US gal (53 L) tank</b> — no premium requirement for 2026 (a 2025 sheet\'s 91-octane recommendation does not carry into the 2026 book). Towing is rated at 1,500 lb with the accessory towing equipment. Grey rows.'
 }
 ], [8416,17063]);
-RPF_REGISTER("g|1096", [
+RPF_REGISTER("g|1095", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 Chevrolet Silverado 1500 (6.2L V8, DEX-COOL, 13.3 qt)',
@@ -252,7 +252,7 @@ rows: [
 companion: 'Manual 87855280 B p.353 only <b>50/50 DEX-COOL meeting GMW3420</b> and clean drinkable water; p.431 repeats; p.435 entire system <b>13.3 qt (12.6 L)</b>. Pp.354-355 gasoline-except-L3B fill. <b>Less than 5.3L</b> — do not copy 5.3L figure. <b>Conflict disclosed:</b> p.353 designed to remain 5 years or 150,000 mi vs p.428 drain/fill every 150,000 mi <b>or six years</b> — follow schedule/dealer, do not silently pick one. Surge tank driver side p.353; numbers HELD. Grey rows.'
 }
 ], [12056,12202]);
-RPF_REGISTER("g|1121", [
+RPF_REGISTER("g|1120", [
 {
 partId: 'ac-desiccant', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
 title: 'A/C Desiccant — 2025 GMC Terrain (Every Seven Years)',
@@ -304,7 +304,7 @@ rows: [
 companion: 'Service <b>verified for 2026</b>: the 2026 manual schedule states <b>replace Air Conditioning Desiccant every seven years</b> — the service can be complex, see your dealer. Whether the desiccant is a separate bag/cartridge or part of the condenser is NOT stated in the owner book — NEEDS CONFIRMATION in GM catalog data; numbers and seals HELD. Grey rows.'
 }
 ], [12239,12360,12421,20459,20496]);
-RPF_REGISTER("g|1328", [
+RPF_REGISTER("g|1327", [
 {
 partId: 'exhaust-pipe', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Exhaust Pipe — 2025 Subaru Crosstrek 2.0L Base AWD',
@@ -406,7 +406,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust pipe section, gasket or hanger part number for the 2025 Yukon was verified from a primary GM source naming the 2025 Yukon in this run, so no number is headlined. Order by section and VIN and match the pipes removed; wheelbase (Yukon vs Yukon XL length) changes sections, so no section call carries across that split. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Engine Exhaust, p.205), read first-hand this run, warns that <b>engine exhaust contains carbon monoxide (CO), which cannot be seen or smelled</b>, and that exhaust may enter the vehicle if <b>the exhaust system leaks due to corrosion or damage, or has been modified, damaged, or improperly repaired</b> — a leaking or damaged pipe on this truck is a repair-now safety item, not a wait-and-see item. <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same pipe numbers on this same basis; that hold is carried as corroboration only. Do NOT borrow a Tahoe/Suburban or earlier-generation pipe number for this truck until a GM source ties it to the 2025 Yukon by VIN. Grey rows are placeholders only.'
 }
 ], [13942,14000,14041,14181,20589,20747,20837,20880,20919,25632]);
-RPF_REGISTER("g|1502", [
+RPF_REGISTER("g|1501", [
 {
 partId: 'differential-fluid', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Differential / 4MATIC Fluid — 2025 Mercedes-Benz E-Class (Numbers HELD, Order by VIN)',
@@ -438,7 +438,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints 2026 final-drive oil grades or capacities, so none are printed — the same hold as the 2025 layer. Verified drivetrain context for 2026 (Mercedes-Benz USA\'s own 2026 E-Class sedan page (mbusa.com, read first-hand this run)): the E 350 is rear-wheel drive with 4MATIC available, while the E 450 and AMG E 53 are 4MATIC cars — a RWD E 350 has no front final drive to service. Confirm grades and capacities by VIN. Grey rows are placeholders only.'
 }
 ], [15858,16540,22975]);
-RPF_REGISTER("g|1525", [
+RPF_REGISTER("g|1524", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Transfer Case Oil — 2026 Kia Sorento 2.5L AWD (HYPOID GEAR OIL API GL-5 SAE 75W/85 — 0.62-0.68 L, Verified in the 2026 Owner\'s Manual)',
@@ -460,7 +460,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> transfer case oil <b>0.65–0.72 US qt (0.62–0.68 L)</b> of HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) is carried from this catalog’s live 2023–2025 Sportage entry (NQ5 manual table; Kia’s NQ5 webhelp table read this run prints the same 0.62–0.68 L range for the automatic car). AWD cars only — FWD Sportages have no transfer case. Fill to the level plug. Grey rows.'
 }
 ], [16937,17020]);
-RPF_REGISTER("g|1606", [
+RPF_REGISTER("g|1605", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Yukon', engine: '3.0L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 GMC Yukon (3.0L Duramax Diesel — dexosD SAE 0W-20, 7.0 qt With Filter, CARRIED From the Catalog\'s Verified Duramax Record)',
@@ -502,7 +502,7 @@ rows: [
 companion: 'Spec entry, <b>carried</b> and labelled carried: <b>SAE 0W-20 meeting dexosD, 7.0 US qt (6.6 L) with filter</b> — verified for the Yukon XL itself at 2025 in this catalog from GM\'s Duramax supplement record. It is NOT dressed as 2026-verified: the base 2026 owner\'s manual defers every diesel figure to the Duramax supplement, which was not read this run. <b>Never</b> use gasoline dexos1 oil in this engine — dexosD is a different, low-ash specification made for the DPF. Carried from the verified 2025 Yukon XL layer of this same vehicle. Grey rows are placeholders only.'
 }
 ], [19133,19223,19265,21259]);
-RPF_REGISTER("g|1662", [
+RPF_REGISTER("g|1661", [
 {
 partId: 'coolant-antifreeze', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Ford F-250 Super Duty (Motorcraft Yellow VC-13DL-G WSS-M97B57-A2; Gas 22.5 qt; Diesel Primary 31.7 qt + Secondary System, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -524,7 +524,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Cooling System Capacity and Specification sections (printed pp.469-470), engine-stated: every engine takes <b>Motorcraft Yellow Prediluted VC-13DL-G, WSS-M97B57-A2</b>. <b>Gas (6.8L shown, 7.3L same system family): 22.5 qt (21.3 L), variant All. Diesel: TWO systems — primary 31.7 qt (30 L), 33.3 qt (31.5 L) with auxiliary radiator; secondary 8.2 qt (7.8 L) with urea-injector cooling, 10.0 qt (9.5 L) with cooled compressor</b> — never quote one diesel total blindly. Ford Media\'s 2026 sheet prints the same figures. Yellow coolant darkening over time is normal per the book. Never mix colors or chemistries. Grey rows.'
 }
 ], [19685,19727]);
-RPF_REGISTER("g|1785", [
+RPF_REGISTER("g|1784", [
 {
 partId: 'key-fob', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob / Smart Key — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -566,7 +566,7 @@ rows: [
 companion: 'Genesis Motor North America press release, Nov. 20, 2024 (read first-hand this run): the 2026 car is <b>available with Digital Key</b>, and <b>Smart Key access has been extended to the second row</b> for 2026. Fob, transmitter and provisioning numbers HELD by VIN; a replacement key is a programming job, not just a part sale. (The fob BATTERY is its own entry in this batch.) Grey rows.'
 }
 ], [22076,22203,22377,22528]);
-RPF_REGISTER("g|1875", [
+RPF_REGISTER("g|1874", [
 {
 partId: 'oil-filter', make: 'Lincoln', model: 'Aviator', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Lincoln Aviator (Cartridge — Number HELD For 2026, Order By VIN)',
@@ -608,7 +608,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 F66/F65 filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>11428570590</b> is a cartridge element verified in this catalog for the 2014-2024 F56 Cooper Hardtop from MINI Service Information bulletin SI M11 01 17 (B36/B38/B46/B48 cars), with its later supersession 11428593186 already held in the live layer on secondary compilations only. The F66/F65 is a new generation and that bulletin does not name it, so the number is NOT asserted for 2026. The R56-era filter 11427512446 is a different, older part. Housing is separate. Match the cartridge removed or confirm by VIN at a MINI parts counter. Grey rows are placeholders only.'
 }
 ], [23388,23558,23598,24294]);
-RPF_REGISTER("g|1900", [
+RPF_REGISTER("g|1899", [
 {
 partId: 'spark-plugs', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '2.5L T-GDI', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Genesis G70 (2.5L T-GDI / 2.5T — Number HELD For 2025 — Set Of 4, Order By VIN)',
@@ -640,7 +640,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 4</b>; this is a four-cylinder engine, and a single plug is never the job) — the same hold the live 2026 GLB layer carries for this partId. The earlier-year pairing is named here only as do-not-carry context: <b>NGK SILZKFR8F7S (stock 97566), factory gap 0.7 mm preset — do not re-gap</b> — is the plug NGK\'s catalogue assigns to the M260.920 applications and the plug verified in this catalog for the GLB 250 at 2020-2024. It is not asserted for 2025. <b>Holds and traps carried from the live layer:</b> the Mercedes OE plug number is held there too (the only GLB-by-name source for A0001590500 is a secondary marketplace listing, so no Mercedes-box number is printed); NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24385,24437,24547]);
-RPF_REGISTER("g|2056", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',

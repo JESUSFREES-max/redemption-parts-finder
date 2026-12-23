@@ -653,7 +653,7 @@ rows: [
 companion: 'Spec entry — every Terrain manual in this run (2018–2024, Capacities and Specifications) prints the same wheel nut torque: <b>140 N·m (100 lb-ft)</b>, tightened in a crisscross / star pattern. <b>Trap:</b> the previous-generation Terrain (2011–2017) torqued to 140 lb-ft — carrying that figure forward over-torques this car\'s studs by 40%. Re-check torque after the first miles on a refitted wheel. No lug-nut part number is printed — match thread and seat off the nut coming off. No verified specific listing yet — grey rows.'
 }
 ], [4808,4836,4950,7078,7094]);
-RPF_REGISTER("g|1088", [
+RPF_REGISTER("g|1087", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Chevrolet Silverado 1500 (6.2L V8 L87, VIN L, Premium Fuel)',
@@ -705,7 +705,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Engine Specifications table (Technical Data p.438) prints <b>6.2L V8 (L87), VIN code L</b>, spark plug gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, gaps preset — re-gapping not recommended; the eighth VIN character is the engine code. <b>Output HELD:</b> the manual prints no horsepower or torque, so none is headlined. Other engines are different designs; interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12046,12192,12609,18195,24974]);
-RPF_REGISTER("g|1396", [
+RPF_REGISTER("g|1395", [
 {
 partId: 'ac-compressor', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'A/C Compressor — 2025 Mercedes-Benz GLC (By Variant/VIN) — HELD',
@@ -747,7 +747,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 compressor number, so none is printed — the same hold as the 2025 layer. What is verified for any compressor job on this car: refrigerant is R-1234yf only, charges split 21.2 oz vs 22.2 oz by variant and PAG oil splits 2.8 oz vs the AMG case (live 2026 ac-refrigerant and ac-compressor-oil entries), and the system should only be serviced by trained technicians certified to SAE Standard J2845. Compressor, clutch and seal numbers stay HELD. Grey rows are placeholders only.'
 }
 ], [14696,15875,22992,23062]);
-RPF_REGISTER("g|1412", [
+RPF_REGISTER("g|1411", [
 {
 partId: 'radiator', make: 'Acura', model: 'RDX', engine: '2.0L Turbo (K20C4)', y0: 2025, y1: 2025,
 title: 'Radiator — 2025 Acura RDX — Number HELD; Cap/Level Procedure In Companion',
@@ -779,7 +779,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a radiator number to the 2025 Hybrid</b>, so none is printed rather than borrowed. The live 2025 Gas layer holds its radiator number the same way, and the only other Highlander radiator entry is a held 2020-2022 gas record — neither scopes onto the Hybrid. <b>Trap:</b> the Hybrid’s cooling system has two circuits (engine circuit 10.5 US qt and power control unit circuit 2.0 US qt, both verified live at this scope) — confirm the radiator’s circuit and its fan/shroud fitment by VIN before ordering, and never substitute the gas car’s radiator on a part-number guess. Grey rows are placeholders only.'
 }
 ], [14952,25237,25248]);
-RPF_REGISTER("g|1487", [
+RPF_REGISTER("g|1486", [
 {
 partId: 'key-fob-battery', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Key Fob (Smart Key) Battery — 2025 Land Rover Defender (CR2032, Positive Side UP)',
@@ -800,7 +800,7 @@ rows: [
 companion: 'Verified in Land Rover own handbook text (JLR Topix, read first-hand this run — the same smart-key battery procedure carried in the live 2025 Defender entry from its handbook): when the <b>SMART KEY BATTERY LOW</b> message shows, fit a <b>new and unused CR2032 battery with the positive (+) side upward</b>; use the emergency key blade to separate the smart key body, avoid touching the new battery (finger moisture and oil reduce life and corrode contacts), and if the low-battery warning does not clear, the replacement battery was not new. No verified specific listing yet — grey rows.'
 }
 ], [15675,16508]);
-RPF_REGISTER("g|1609", [
+RPF_REGISTER("g|1608", [
 {
 partId: 'engine-specs', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 Ram 2500 (6.7L Cummins High-Output Turbo Diesel — 430 hp / 1,075 lb-ft, TorqueFlite HD 8-Speed, Verified for 2026 in Ram Primary Sources)',
@@ -822,7 +822,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Ram\'s own 2026 Ram 3500 Capability material (ramtrucks.com, read first-hand this run) rates the <b>available High-Output 6.7L Cummins Turbo Diesel at 430 maximum horsepower and 1,075 lb-ft</b>, with <b>maximum diesel towing 36,610 lb and maximum diesel payload 6,050 lb, properly equipped</b> — the towing figure no other Ram reaches. The genuine 2026 Owner\'s Manual (E5) carries full 6.7L diesel sections — fuel and biodiesel rules (pp.347-348), fluids (pp.350-351), capacities (p.354) and its own diesel Maintenance Plan (pp.291-293) — <b>the HD book integrates the diesel; no separate Cummins supplement was needed or used</b>. The HO is the only diesel in the 2026 3500 material read — the lower-output chassis-cab diesel tune is a different truck and is never scoped here. Grey rows.'
 }
 ], [19514,19556]);
-RPF_REGISTER("g|1919", [
+RPF_REGISTER("g|1918", [
 {
 partId: 'rear-brake-pads', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Volkswagen Golf R (Axle Set — Number HELD, Confirm By VIN)',
@@ -844,7 +844,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its rear pad number the same way and records that the 2025 car’s parking brake is <b>electric</b> — the caliper service mode must come from Toyota service information before rear calipers are touched, never forced. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records rear pad kit 04466-02430 on the same FMPC joint row (shim kit 04946-02160, fit kit 04948-02180); its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only.'
 }
 ], [25205,25243]);
-RPF_REGISTER("g|1962", [
+RPF_REGISTER("g|1960", [
 {
 partId: 'tie-rod-inner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod Inner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -876,7 +876,7 @@ rows: [
 companion: '<b>Held honestly:</b> inner tie rods ARE fitted inside the steering rack boots; their numbers were not verified in this build - an inner rod is condemned on proven play measurement with the outer end disconnected, by side, and the boot is renewed if it is split. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25918,26132,29839]);
-RPF_REGISTER("g|2100", [
+RPF_REGISTER("g|2097", [
 {
 partId: 'spare-tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Spare Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1078,7 +1078,7 @@ rows: [
 companion: '<b>Held honestly:</b> the temporary spare differs by trim and equipment in this range (the 2025 single-year entry records three temporary sizes for its year); no spare size or number was verified for the full range in this build, so none is printed - match the spare by the size on the tire placard / the spare itself, and check its inflation (temporary spares run high pressure) before relying on it. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29513,29745,29954,30174,30395,30587,30787,30973,31139]);
-RPF_REGISTER("g|2109", [
+RPF_REGISTER("g|2106", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Headlight Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',

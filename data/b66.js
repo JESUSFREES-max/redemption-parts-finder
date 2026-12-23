@@ -417,7 +417,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the diesel book itself</b>: the genuine 2026 Duramax supplement\'s fluids table (p.61) specifies <b>DEXRON ULV Automatic Transmission Fluid</b> — verified in the supplement, not carried over from the gas truck\'s table. The supplement\'s schedule (p.60) points to the owner\'s manual for other services, so no diesel-specific fluid interval is claimed here. Capacity, filter number and unit code HELD. Transfer case remains DEXRON-VI. Grey rows.'
 }
 ], [11000,11044,19612,19780]);
-RPF_REGISTER("g|1027", [
+RPF_REGISTER("g|1026", [
 {
 partId: 'cabin-air-filter', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Lexus IS 500 (Glove Box, UP Marks; Number HELD)',
@@ -459,7 +459,7 @@ rows: [
 companion: 'Manual pp.499-500: switch off, glove box open, panel out, unlock cover claws, filter case out, <b>UP marks on filter and case pointing up</b>; earlier in dusty/heavy-traffic use; never run the system without a filter. No part number printed and the file entry ends 2024 — no number carried over. Grey rows.'
 }
 ], [11620,11780,11858,11885]);
-RPF_REGISTER("g|1054", [
+RPF_REGISTER("g|1053", [
 {
 partId: 'fuses-relays', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Fuses — 2024 Ford F-350 (Under-Hood + Interior; Gas/Diesel Ratings Differ)',
@@ -481,7 +481,7 @@ rows: [
 companion: 'Manual pp.429-438 shared Super Duty fuse charts: under-hood and interior boxes; types Micro 2, Micro 3, Maxi, Mini, M Case, J Case, J Case Low Profile, Slotted M Case. Engine traps e.g. vehicle power 2 <b>20 A gas / 10 A diesel</b>, power 5 10 A gas / 20 A diesel; DEF tank/line heaters 15 A each, glow plug/dosing 15 A. Equipment-dependent slots may be absent on your F-250 — match your box. Never higher amperage; disconnect battery for high-current fuses. Relay numbers HELD. Grey rows.'
 }
 ], [11720,11768]);
-RPF_REGISTER("g|1110", [
+RPF_REGISTER("g|1109", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Front Brake Pads — 2025 Subaru Forester 2.5L (Axle Set; Number HELD)',
@@ -523,7 +523,7 @@ rows: [
 companion: 'Ford 2026 brake table (Technical Specifications): <b>power anti-lock disc, 12.1 in outer / 6.5 in inner rotor, caliper configuration printed as two calipers 1.89 in diameter, 163 sq in axle swept area</b> — wording reproduced as Ford prints it, piston count not reinterpreted. The Order Guide adds two 2026 changes: <b>brake pad wear indicators are now included</b> (they warn on the cluster) and Ford claims pad life up to 50 percent improved depending on habits and configuration. T-150 through 350HD, standard vs heavy-duty front axle, SRW/DRW: no pad number headlined — this catalog has never verified a Transit pad number at any scope. Axle set, HELD by VIN. Grey rows, hunts owed.'
 }
 ], [12082,12167,12335,22713]);
-RPF_REGISTER("g|1117", [
+RPF_REGISTER("g|1116", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Terrain', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 GMC Terrain (DEX-COOL GMW3420, 6.4 qt)',
@@ -555,7 +555,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual (Cooling System pp.223-224) allows <b>only a mix of DEX-COOL coolant meeting GM Standard GMW3420 and clean, drinkable water</b> — anything else can damage the system and void coverage — and Capacities (p.288) prints the entire cooling system at <b>6.4 qt (6.1 L)</b> for the LSD, with no FWD/AWD split for coolant (unlike oil). The schedule (p.282) drains and fills <b>every 150,000 mi or every six years</b>, whichever first. The surge tank sits on the driver side; fill to the mark following the book\'s specific fill procedure or the engine can overheat; if coolant is not visible in the tank, contact the dealer. Cap and bottle numbers HELD. Grey rows.'
 }
 ], [12224,12734,20441]);
-RPF_REGISTER("g|1174", [
+RPF_REGISTER("g|1173", [
 {
 partId: 'coolant-reservoir', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'Coolant Surge Tank — 2025 Buick Envista (Level Mark; No Coolant Visible Means Dealer)',
@@ -587,7 +587,7 @@ rows: [
 companion: '2025 Chevrolet Blazer Owner Manual 87844715 B p.261: the coolant surge tank is in the engine compartment on the driver side, coolant must be visible in it, and the level is filled to the indicated mark with 50/50 DEX-COOL; capacities are 11.0 qt (2.0L) and 13.7 qt (V6) p.330 and <b>include the surge tank as part of the system</b>. Tank, cap and hose numbers HELD by VIN. Grey rows.'
 }
 ], [12555,14326,14554]);
-RPF_REGISTER("g|1436", [
+RPF_REGISTER("g|1435", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'A4', engine: '2.0L TFSI 40', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Audi A4 40 TFSI (VW 508 00, SAE 0W-20, 5.2 L With Filter)',
@@ -609,7 +609,7 @@ rows: [
 companion: 'FY CAR. Carried forward from this catalog\'s live Q5 verification with disclosure: Audi\'s own 2021 service / fluid-capacity data for the Q5 (FY) lists the 2.0L at <b>VW 508 00 (0W-20), 5.2 L (5.5 qt) with filter</b>, and the live 2021-2025 Q5 entry already scopes that spec to 2025 — the facelift B-cycle engine is built around this oil, and the <b>55 TFSI e plug-in hybrid uses the same 2.0L and the same spec</b>. The 2025 sources read this run confirm the FY powertrains carry over unchanged. <b>Traps:</b> do NOT substitute the pre-facelift VW 502 00 5W-40; a generic 0W-20 without the VW 508 00 approval is NOT this oil; one secondary guide prints 5.9 qt — Audi\'s table says 5.2 L and the table governs. The underhood approval sticker is the final word. Grey rows.'
 }
 ], [15319,15580]);
-RPF_REGISTER("g|1524", [
+RPF_REGISTER("g|1523", [
 {
 partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Kia Sorento 2.5L (8-Speed Automatic — ATF SP4M-1, 6.5 L — Verified in the 2026 Owner\'s Manual)',
@@ -631,7 +631,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> the 8-speed automatic’s fluid — <b>SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1, 6.87 US qt (6.5 L)</b> total fill — is carried from this catalog’s live 2023–2025 Sportage entry (NQ5 manual table; the same fluid family and 6.5 L appear in Kia’s NQ5 webhelp table read this run). The printed figure is a total fill, not a drain amount. The book warns a non-specified fluid, even one marked compatible, can cause shift deterioration and transmission failure. SP-IV fluid from the older Sportage is a different spec. Grey rows.'
 }
 ], [16935,17019]);
-RPF_REGISTER("g|1777", [
+RPF_REGISTER("g|1776", [
 {
 partId: 'brake-caliper', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Calipers — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -743,7 +743,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Calipers vary by position, single- vs dual-rear-wheel and brake package; confirm by position and VIN, with seal/hardware audit owed on any caliper listing. <b>Carried, labelled:</b> the existing 2025 front-brake-pads entry records the pad life system and axle-set service from the 2025 manual, and the live 2026 Sierra 3500HD layer holds calipers on this same held basis with DOT 4 fluid — carried as labelled context only, never as a 2025 caliper number. GMC Pressroom\'s 2025 specifications (read first-hand this run) confirm four-wheel disc brakes. Grey rows are placeholders only.'
 }
 ], [22046,22097,22130,22209,22292,22409,22495,22535,25704,25746,25766]);
-RPF_REGISTER("g|2030", [
+RPF_REGISTER("g|2027", [
 {
 partId: 'control-arm', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Control Arm — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -933,5 +933,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> control arms ARE fitted on every form in this range (upper and lower, front - stamped, cast and forged forms differ by suspension package and are NOT interchangeable); no arm number was verified in this build, so none is printed - the material / form on the actual truck is the referee, and an arm is condemned on proven bushing, ball-joint or damage evidence. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Control Arm - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front control arms ARE fitted on every form in this range (upper and lower forms differ by drive and trim fitted); no arm number was verified in this build, so none is printed - an arm is condemned on proven ball-joint, bushing or damage evidence at that corner. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1880-1883). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26129,26511,26773,27017,27234,27443,27650,27863,28091,28293,28493,28685,28888,29084,29298,30257,30478,30662,30862]);
+], [26129,26511,26773,27017,27234,27443,27650,27863,28091,28293,28493,28685,28888,29084,29298,30257,30478,30662,30862,31262]);

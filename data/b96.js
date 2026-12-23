@@ -583,7 +583,7 @@ rows: [
 companion: '2020 GMNA 12984300 p.339 and 2024 GMNA 17373255 p.354 fluids tables, both engines, one line: <b>DEXRON-VI</b>. 2024 p.352 severe service change every 45,000 miles; p.289 leak is only reason for fluid loss, incorrect fluid may damage. <b>Trap:</b> GM 10-speed DEXRON ULV does not transfer. Drain/total capacity, transmission RPO split by engine and filter serviceability not verified in GM primary data this pass — <b>capacity HELD, set level by service procedure</b>. No verified specific listing yet — grey rows.'
 }
 ], [9976,10110]);
-RPF_REGISTER("g|1287", [
+RPF_REGISTER("g|1286", [
 {
 partId: 'front-control-arm', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Front Control Arms — 2025 Toyota Tacoma (Lift Kit / Package Splits)',
@@ -675,7 +675,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a control arm number for the 2026 car. Verified architecture only (press release): the front is a double-joint spring strut axle — which uses paired links rather than one classic lower arm per side — and the rear is a five-link axle, so arm/link buys split by side and position and are confirmed from the car / by VIN. Grey rows are placeholders only.'
 }
 ], [13603,20891,20930,21057,21228,22504,22544,22584,22627]);
-RPF_REGISTER("g|1315", [
+RPF_REGISTER("g|1314", [
 {
 partId: 'heater-core', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Heater Core — 2025 Honda Pilot (Rear Blower Separate)',
@@ -747,7 +747,7 @@ rows: [
 companion: '<b>Held honestly:</b> no heater core part number for the 2025 Yukon was verified from a primary GM source naming the 2025 Yukon in this run, so no number is headlined — confirm which core the job needs, front or rear, by VIN before ordering. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154), read first-hand this run, prints <b>a Dual Automatic Climate Control System in front (p.176) and a Rear Climate Control System located on the rear of the center console (p.178)</b> — this truck carries front and rear climate systems, so a no-heat complaint must be pinned to the right end of the truck before a core is sold; and the system the core(s) sit in is sized at <b>engine cooling system 5.3L V8 14.8 L (15.6 qt); 6.2L V8 14.3 L (15.1 qt)</b> (Capacities, p.411), filled with DEX-COOL 50/50 (p.331). <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same core number on this same basis and likewise records front and rear climate systems; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [13777,17627,20768,20854,21950,22307,25633]);
-RPF_REGISTER("g|1317", [
+RPF_REGISTER("g|1316", [
 {
 partId: 'engine-air-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Toyota Corolla 2.0L Gas (Number HELD)',
@@ -769,7 +769,7 @@ rows: [
 companion: 'The Scheduled Maintenance chart (p.9-6) carries an <b>air filter replacement line (R at the 4th and 8th maintenance visits)</b>, but <b>no filter part number is printed anywhere in the owner book</b> — the number is HELD by VIN. This scoped entry exists because the live 2.5L air-filter entry stops at 2024 while the turbo entry already covers 2025; a number verified for the 2023-2024 car is not republished here as 2025-verified, and the Hybrid\'s filter is a different powertrain scope. Grey rows.'
 }
 ], [13788,14245]);
-RPF_REGISTER("g|1407", [
+RPF_REGISTER("g|1406", [
 {
 partId: 'ignition-coils', make: 'Toyota', model: 'Venza', engine: '2.5L', motor: 'Hybrid', y0: 2024, y1: 2024,
 title: 'Ignition Coils — 2024 Toyota Venza (Set Of 4, A25A-FXS) — HELD',
@@ -801,7 +801,7 @@ rows: [
 companion: '<b>Held honestly:</b> no coil number for the 2026 car was verified in any source read this run — HELD by VIN; coils were held at 2025 scope too. The verified ignition side of this engine family is the plug, and for 2026 that lives in the live 2021-2026 spark-plugs entry (DENSO FC16HR-Q8 scope), not repeated here. Job quantity is four, one per cylinder. Swap-test a suspect coil to another cylinder and see whether the misfire follows before ordering, and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14822,14959,19006]);
-RPF_REGISTER("g|1429", [
+RPF_REGISTER("g|1428", [
 {
 partId: 'transfer-case-fluid', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Transfer Assembly Fluid — 2025 Honda Passport AWD (Honda HGO-1, 0.45 US qt Change)',
@@ -823,7 +823,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>specified Honda HGO-1, capacity change 0.45 US qt (0.43 L)</b>. Transfer fluid is replaced with the transmission fluid at Maintenance Minder sub item 3. HGO-1 is a hypoid gear oil for the transfer assembly — it is NOT the rear differential\'s DPSF-II; the two units take different products. Grey rows.'
 }
 ], [15143,15175]);
-RPF_REGISTER("g|1442", [
+RPF_REGISTER("g|1441", [
 {
 partId: 'key-fob-battery', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Key Fob Battery — 2025 Volvo XC90 (CR2032 3 V — Key Tag Battery Not Replaceable)',
@@ -875,7 +875,7 @@ rows: [
 companion: 'Volvo Support US XC40 key battery article (Volvo Support US, read first-hand this run via search index): <b>use batteries with the designation CR2032, 3 V</b>, positive side facing upward — the same cell verified in this car\'s own 2025 book and carried at the 2025 scope; no 2026-book key section was read this run, so the cell is carried with that disclosure rather than re-dressed. <b>Trap, unchanged:</b> the slim buttonless Key Tag\'s battery <b>cannot be replaced</b> — a discharged Key Tag goes back to a Volvo workshop to be deleted from the car\'s system, so do not pry one open looking for a coin cell. No reprogramming is needed after a battery change. Grey rows.'
 }
 ], [15374,15549,15895,21615,22735]);
-RPF_REGISTER("g|1585", [
+RPF_REGISTER("g|1584", [
 {
 partId: 'washer-fluid', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Windshield Washer Fluid — 2026 Chevrolet Colorado (Automotive Washer Fluid Meeting Regional Freeze Protection, Verified for 2026 — Reservoir Capacity HELD)',
@@ -967,7 +967,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b> on the fluid wording: the 2026 combined Yukon/Yukon XL manual specifies <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>. No reservoir capacity was read in a 2026 GM source, so none is printed. Grey rows are placeholders only.'
 }
 ], [19020,19100,19240,19621,20279,20552,20575,20637,21250]);
-RPF_REGISTER("g|1708", [
+RPF_REGISTER("g|1707", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Fuel — 2026 Chevrolet Trailblazer (1.2L, Regular 87 — E85 Only If Yellow Cap/Sticker, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -989,7 +989,7 @@ rows: [
 companion: 'Fuel <b>verified for 2026</b>: the 2026 manual\'s Recommended Fuel (1.2L L3 Engine) section (p.203) recommends <b>regular unleaded ASTM D4814, posted octane 87 or greater, TOP TIER preferred</b>, and states <b>if the vehicle has a yellow fuel cap or a yellow sticker on the fuel door, E85 or FlexFuel can be used</b>; without the yellow marker, <b>never over 15% ethanol</b>. The E85 section (p.204) adds ASTM D5798, unsuitable below -20 C (-4 F), one gasoline tank every 6,000 mi on E85-capable cars, and only the GM-approved FlexFuel additive. Prohibited: methanol, methylal, ferrocene, aniline, MMT (p.203). Equipment on the exact car is read off the cap/sticker — never assumed from the trim. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [20531,20615]);
-RPF_REGISTER("g|1866", [
+RPF_REGISTER("g|1865", [
 {
 partId: 'brake-fluid', make: 'BMW', model: '7 Series', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 BMW 7 Series (DOT 4 LV, 83132405977 CARRIED From The Live 2025 Layer — See Companion)',
@@ -1011,7 +1011,7 @@ rows: [
 companion: 'CARRIED honestly for 2026: no 2026 BMW primary source read this run prints a brake-fluid grade or bottle number. CARRIED CONTEXT (labelled): this catalog\'s live 2025 X6 layer records <b>DOT 4 LV (low-viscosity DOT 4, ISO 4925 Class 6), bottle BMW 83132405977</b> (current use-number 83135A82511 per the live X6 M60i entry), identified there from BMW AG\'s own part table as the 1-litre DOT 4 LV bottle for this DSC generation; the 2025 book itself prints no grade and verifies brake fluid only as a Condition Based Service item. <b>Traps:</b> plain non-LV DOT 4 is not the carried spec for this car\'s DSC/ABS hydraulics, and silicone DOT 5 is never acceptable. Only new fluid from a sealed container. Confirm by VIN before buying. Grey rows.'
 }
 ], [23273,23350]);
-RPF_REGISTER("g|1975", [
+RPF_REGISTER("g|1971", [
 {
 partId: 'strut-mount', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Strut / Shock Mount — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD, strut side not equipped)',

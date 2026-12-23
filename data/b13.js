@@ -264,7 +264,7 @@ rows: [
 companion: 'Verified for 2025 from Tesla\'s own book, read first-hand this run: the Model X Owner\'s Manual (2021+ book, Subsystems — Brakes) prints <b>front brake pad thickness new 0.41 in / 10.5 mm, service limit 0.09 in / 2.3 mm (excluding back plate)</b>, and the same table prints the rear pads at <b>new 0.33 in / 8.5 mm, service limit 0.11 in / 2.7 mm</b> (published here as a note, as in the live layer; no standalone rear-pad entry exists in the live layer either). CARRIED from the live layer: front caliper four-piston FIXED (Brembo), and dual-motor and Plaid use the SAME brakes. <b>Both-designs warning:</b> the Model X front rotor is 395 mm where the Model S is 380 mm — do NOT order Model S front brake parts for this car on a shared-platform assumption. <b>Held:</b> the Tesla pad-kit part number — no Tesla source read this run publishes it. Grey rows.'
 }
 ], [2654,2655,24749]);
-RPF_REGISTER("g|982", [
+RPF_REGISTER("g|981", [
 {
 partId: 'tpms-sensor', make: 'Buick', model: 'Envista', y0: 2026, y1: 2026,
 title: 'TPMS Sensors — 2026 Buick Envista (Direct, Spare Has None, Relearn Tool)',
@@ -286,7 +286,7 @@ rows: [
 companion: 'Pp.263-265: non-approved sealant can damage sensors and is not warranty — <b>GM approved tire sealant only</b>; malfunction light flashes about one minute then stays on. Each sensor has a unique ID matched after rotation/replacement with a <b>TPMS relearn tool</b>, order driver-front, passenger-front, passenger-rear, driver-rear; <b>two minutes for first position, five overall</b>. Tire Fill Alert if equipped: one honk at pressure, multiple honks if over by more than 35 kPa (5 psi). Number/frequency HELD. Grey rows.'
 }
 ], [11153,11201]);
-RPF_REGISTER("g|1567", [
+RPF_REGISTER("g|1566", [
 {
 partId: 'front-brake-pads', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'Front Brake Pads — 2026 Honda Accord (Axle Set, By VIN — Number HELD)',
@@ -338,7 +338,7 @@ rows: [
 companion: '<b>Held honestly:</b> JL front pads split by brake package (the live entries document a heavy-duty package number for 2019–2023 and hold the rest), and no Mopar line pinning a pad number to the 2026 car was verified this run — so none is printed. Pads are an <b>axle set</b>. Confirm package and number by VIN and compare the shape against the pads coming off. Grey rows are placeholders only.'
 }
 ], [17804,17933,17974,18018,18104]);
-RPF_REGISTER("g|1628", [
+RPF_REGISTER("g|1627", [
 {
 partId: 'fuel-filler-cap', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filler — 2026 Ram 2500 6.7L Cummins (Capless Diesel Filler, Separate DEF Cap — Carried From the Verified 2025 Layer, Numbers HELD)',
@@ -360,7 +360,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the capless diesel filler and separate DEF cap are carried from this catalog\'s verified 2025 Ram 3500 diesel layer. What IS 2026-verified in this batch: the DEF fluid standard (ISO 22241) and the 7.5 gal DEF tank (fuel and fuel-tank entries). The 2026 book\'s filler section was not read first-hand this run, so the hardware fact stays labelled carried. Never put the gasoline cap or a diesel nozzle guard from another Ram line on this filler by analogy. Grey rows.'
 }
 ], [19541,19585]);
-RPF_REGISTER("g|1664", [
+RPF_REGISTER("g|1663", [
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Transmission Filter — 2026 Ford F-250 Super Duty (FT-202 TorqShift-G 10R100 / FT-221 Heavy-Duty TorqShift 10R140, Verified for 2026 in the 2026 Owner\'s Manual Motorcraft Tables)',
@@ -382,7 +382,7 @@ rows: [
 companion: 'Numbers <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Motorcraft Parts tables (printed pp.491-493), engine-stated: <b>6.8L table: transmission fluid filter FT-202. Diesel table: ten-speed automatic transmission fluid filter (10R140) FT-221. 7.3L table lists BOTH — FT-221 for its 10R140 fitment and FT-202 for its 10R100 fitment</b> — because Ford Media\'s 2026 sheet pairs the 7.3L with either gearbox (TorqShift-G 10R100 or Heavy-Duty TorqShift 10R140) while the 6.8L takes the 10R100 and the diesels take the 10R140. <b>Identify the gearbox before ordering — never order FT-221 for every F-350.</b> Pan gasket and bolts HELD; fluid MERCON ULV. Grey rows.'
 }
 ], [19687,19729]);
-RPF_REGISTER("g|1857", [
+RPF_REGISTER("g|1856", [
 {
 partId: 'fuel', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Fuel — 2026 BMW 5 Series (Premium Gasoline — EPA 31 Combined 530i / 30 xDrive / 28 540i / 25 + 68 MPGe 550e)',
@@ -404,7 +404,7 @@ rows: [
 companion: 'EPA FuelEconomy.gov 2026 BMW X1 listings (fueleconomy.gov, read first-hand this run): <b>every 2026 X1 runs Premium Gasoline</b> — xDrive28i <b>28 MPG combined (25 city / 34 hwy), 400-mile total range</b>; M35i <b>27 MPG combined (24 city / 32 hwy), 386-mile total range</b>. No tank capacity or octane number is printed in the EPA pages read this run, so neither is headlined here — do not borrow the F48 tank figure or another BMW model\'s octane line. <b>Trap:</b> the X2 and X3 EPA figures are different cars and never transfer. Grey rows.'
 }
 ], [23018,23175]);
-RPF_REGISTER("g|2042", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Catalytic Converter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -656,7 +656,7 @@ rows: [
 companion: '<b>Held honestly:</b> a catalytic converter IS fitted in the exhaust on every form in this range; no converter number was verified in this build, so none is printed - a converter is condemned on proven efficiency / restriction evidence after upstream engine, sensor and exhaust-leak causes are proven, never on a P0420 code alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26169,26415,26520,26813,27068,27273,27482,27704,27916,28130,28331,28534,28729,28955,29142,29331,29473,29674,29871,30077,30298,30517,30702,30894,30986]);
-RPF_REGISTER("g|2080", [
+RPF_REGISTER("g|2077", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rack & Pinion Steering Gear - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -876,9 +876,19 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electric power steering rack IS fitted on every form in this range (there is no hydraulic pump - see the power-steering-pump entry); no rack number was verified in this build, so none is printed - a rack is condemned on proven internal play, binding or assist-motor evidence after tie rods, column and wiring are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Rack & Pinion Steering Gear - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rack and pinion steering gear IS fitted on every form in this range; no steering gear number was verified in this build, so none is printed - a rack is condemned on proven internal play, leakage or assist evidence after tie rods, pump and hoses are ruled out. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1880-1883). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698,28900,29096,29306,29457,29849,30050,30270,30491,30675,30875,31099]);
-RPF_REGISTER("g|2082", [
+], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698,28900,29096,29306,29457,29849,30050,30270,30491,30675,30875,31099,31268]);
+RPF_REGISTER("g|2079", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuses & Relays - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1088,5 +1098,15 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the engine-room and cabin boxes on every form in this range (ratings and relay forms follow the box and option fitted - the box lid diagram on the actual vehicle is the referee); no fuse or relay number was verified in this build, so none is printed - a blown fuse is a symptom, and its circuit is proven for shorts before a like-rated fuse is fitted; never fit a higher rating. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Fuses & Relays - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the engine-bay and cabin fuse blocks in this range (ratings follow the circuit fitted); no fuse or relay number was verified in this build, so none is printed - a fuse is renewed only after the cause of its failure is found, at the rating printed on the fuse-block cover, never uprated. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1880-1883). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26623,26792,27061,27297,27507,27728,27940,28110,28311,28565,28808,28906,29102,29461,29630,29855,30056,30276,30495,30681,31101]);
+], [26623,26792,27061,27297,27507,27728,27940,28110,28311,28565,28808,28906,29102,29461,29630,29855,30056,30276,30495,30681,31101,31272]);

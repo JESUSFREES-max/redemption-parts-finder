@@ -550,7 +550,7 @@ rows: [
 companion: 'Manual pp.300-304: sensors on each road tire/wheel, <b>excluding the spare</b>; unique ID codes; <b>Auto Learn</b> — stationary about 20 minutes, then relearn up to 10 minutes driving at least 20 km/h (12 mph). Tire Fill Alert if equipped pp.303-304. Non-approved sealant can damage sensors p.302. Frequency/number HELD; do not assume older Acadia sensor. Price set of 4. Grey rows.'
 }
 ], [11068,11099,12041,12136]);
-RPF_REGISTER("g|1002", [
+RPF_REGISTER("g|1001", [
 {
 partId: 'fuel', make: 'Lexus', model: 'TX 500h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Fuel \u2014 2025 Lexus TX 500h (91 Octane Premium Required, E15 Max)',
@@ -572,7 +572,7 @@ rows: [
 companion: 'Manual pp.406 and 412-413: unleaded only, premium <b>91 octane (RON 96) or higher required</b> for optimum performance; <b>below 91 engine damage may occur and may void warranty</b>. Up to <b>15% ethanol</b> only, no E30/E50/E85, no leaded, methanol and MMT not recommended, Top Tier strongly recommended. Light brief knock accelerating/uphill can be normal, persistent heavy knock is not. This is not an 87-octane regular Corolla. Grey rows.'
 }
 ], [11430,11500]);
-RPF_REGISTER("g|1072", [
+RPF_REGISTER("g|1071", [
 {
 partId: 'key-fob-battery', make: 'Ram', model: '2500', y0: 2025, y1: 2025,
 title: 'Key Fob Battery — 2025 Ram 2500 (One CR2032)',
@@ -604,7 +604,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Durango in this catalog\'s Batch 717 from the 2025 manual 25_WD_OM_EN_E2, same WD generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book keys section: <b>recommended replacement battery is one CR2032</b> per fob. (A 2026-manual Q&A summary read this run also states CR2032 for the 2026 fob, but the batch keeps the stricter CARRIED label since the 2026 book page itself was not opened.) Fob/emergency-key numbers HELD. Grey rows.'
 }
 ], [11947,13885,21991]);
-RPF_REGISTER("g|1138", [
+RPF_REGISTER("g|1137", [
 {
 partId: 'radiator-cap', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Coolant Surge-Tank Pressure Cap — 2025 Buick Envision (Either of Two Caps — Verify)',
@@ -646,7 +646,7 @@ rows: [
 companion: 'Disclosure: the service context here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual pp.230-234: DEX-COOL system, never turn the cap hot, and the <b>automatic coolant service fill procedure if equipped</b>), the cooling system and capacities are verified unchanged for 2026 in the 2026 book (pp.293/296), and no 2026 page read this run prints a cap number or a change — carried, not re-verified for 2026. Cap rating and number HELD; engine interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12342,12415,20504,20625]);
-RPF_REGISTER("g|1289", [
+RPF_REGISTER("g|1288", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Wiper Blade Rubbers — 2025 Honda Accord 1.5L Turbo (Maintenance Position First)',
@@ -668,7 +668,7 @@ rows: [
 companion: 'Manual pp.528-530: maintenance position before lifting, then the <b>rubber slides out of the holder and end cap</b>; flat side down, holder locks back on, one MIST cycle returns the arms. Do not drop an arm on the windshield. Lengths/numbers not printed and HELD; gas-car sameness <b>NEEDS CONFIRMATION</b>, not assumed. Grey rows.'
 }
 ], [13633,13647]);
-RPF_REGISTER("g|1582", [
+RPF_REGISTER("g|1581", [
 {
 partId: 'fuel-tank', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Nissan Sentra (12.4 US gal, Verified for 2026 in Nissan Specifications)',
@@ -690,7 +690,7 @@ rows: [
 companion: 'Capacity <b>verified for 2026</b>: Hyundai USA\'s 2026 Kona specifications list <b>fuel tank capacity 12.4 gal for the 2.0L trims (SE, SEL Sport)</b>, FWD and AWD alike. The genuine 2026 global book\'s single fuel line (47 L / 12.4 US gal) agrees with this figure but does not describe the turbo cars. Tank, pump module and sender numbers are by VIN and HELD. Grey rows are placeholders only.'
 }
 ], [18854,20701]);
-RPF_REGISTER("g|1601", [
+RPF_REGISTER("g|1600", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 GMC Yukon (5.3L V8 L84 — SAE 0W-20 dexos1 Full Synthetic, 8.0 qt With Filter, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -742,7 +742,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL owner\'s manual specifies the same gasoline-V8 fill for the 6.2L as for the 5.3L — <b>full-synthetic SAE 0W-20 meeting dexos1, 8.0 US qt (7.6 L) with filter</b>, printed by engine, not by wheelbase. Never substitute a heavier grade on a forum\'s say-so. Grey rows are placeholders only.'
 }
 ], [19123,19128,19264,21238,21239]);
-RPF_REGISTER("g|1644", [
+RPF_REGISTER("g|1643", [
 {
 partId: 'exterior-light-bulbs', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Exterior Bulbs — 2026 Chevrolet Silverado 2500HD (Base Bulbs Serviceable, Uplevel Tail Lamps LED — Structure Verified for 2026 in the 2026 Owner\'s Manual, Bulb Numbers HELD)',
@@ -764,7 +764,7 @@ rows: [
 companion: 'Lamp structure <b>verified for 2026</b> in the genuine 2026 manual\'s lighting chapter (pp.300-303): the <b>base headlight assembly has serviceable turn signal, low-beam and high-beam bulbs</b> (owner replacement procedure printed); <b>midlevel headlight and uplevel turn signal replacement are dealer service</b>; the <b>uplevel taillights, turn signals, stoplights and back-up lights are LEDs</b> (dealer replacement), while the base taillight assembly has serviceable bulbs; and the book warns <b>do not replace incandescent bulbs with aftermarket LED replacement bulbs</b>. The 2026 book prints <b>no bulb part numbers</b>, so none are headlined — match the bulb coming out and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19622,19790]);
-RPF_REGISTER("g|1724", [
+RPF_REGISTER("g|1723", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Upstream Oxygen Sensor — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -786,7 +786,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Toyota catalog line pinning an upstream sensor number to the 2026 Tacoma was verified this run. Upstream and downstream sensors are different parts on this truck and are never swapped by connector similarity; confirm position and number from the old sensor\'s label or by VIN. Other T24A applications\' sensors are <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
 ], [20750,22029]);
-RPF_REGISTER("g|1865", [
+RPF_REGISTER("g|1864", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: '7 Series', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 BMW 7 Series (LC-18 / HT-12 Green, 83192468442 CARRIED From The Live 2025 Layer — See Companion)',
@@ -808,7 +808,7 @@ rows: [
 companion: 'CARRIED honestly for 2026: no 2026 BMW primary source read this run prints a coolant spec or canister number. CARRIED CONTEXT (labelled): this catalog\'s live 2025 X6 layer records from the 2025 Owner\'s Manual (p.369) — <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification; do not mix coolant additives of different colors; use a 50:50 mixing ratio of water to coolant additive</b>, level just below the max mark in the reservoir filler neck, checked cold — with the green HT-12 canister <b>83192468442</b> standing on earlier X6-by-name verification in that layer. <b>Rule, unchanged:</b> blue G48 (82141467704) must NOT be added to an HT-12-filled car. Total system capacity was printed in neither layer and stays HELD. Confirm the colour in your reservoir before any fill. Grey rows.'
 }
 ], [23272,23349]);
-RPF_REGISTER("g|1957", [
+RPF_REGISTER("g|1955", [
 {
 partId: 'timing-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Cover Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1050,7 +1050,7 @@ rows: [
 companion: '<b>Held honestly:</b> the timing cover on both engines in this range is sealed to the block and heads (seal form follows the engine fitted - formed-in-place sealant joints are renewed with the correct sealant, not a cut gasket); no seal number or sealant specification was verified in this build, so none is printed - a cover leak is proven by cleaning and dye / visual trace evidence at the cover joint before the cover is condemned. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1868-1870). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25910,26344,26541,26705,26922,27139,27356,27573,27786,28001,28211,28417,28620,28820,29023,29217,29552,29969,30189,30422,30602,30802,31026,31158]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2119", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Control Arm (general view) - 2018-2024 Toyota Camry (HELD)',

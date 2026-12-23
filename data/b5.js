@@ -354,7 +354,7 @@ rows: [
 companion: 'Disclosure: <b>PW620 (Ford LB5Z-8501-A)</b> is carried from this catalog\'s live 2021–2025 Bronco entry, where Ford\'s own parts catalog sells the pump under the title \'Motorcraft Engine Water Pump 2.3L Bronco/Explorer/Ranger — PW620\' — the Bronco application is in Ford\'s product name, not a retailer cross. No 2026-specific Ford line was read this run, so the carry is stated plainly; confirm by VIN before ordering. Refill with Motorcraft Yellow VC-13DL-G coolant only (own entry). <b>Trap:</b> the V6 engines take a DIFFERENT pump (PW661, own entry) — the Bronco engines do not share a water pump, and the Ranger/Explorer sharing here is only within the same 2.3L engine. No verified specific listing yet — grey rows.'
 }
 ], [6738,7323,16466]);
-RPF_REGISTER("g|1006", [
+RPF_REGISTER("g|1005", [
 {
 partId: 'transfer-case-fluid', make: 'GMC', model: 'Sierra 2500HD', motor: 'Gas', engine: '6.6L V8 (L8T)', y0: 2026, y1: 2026,
 title: 'Transfer Case Fluid — 2026 Sierra 2500HD 4WD Gas (DEXRON-VI, 2.4 qt; 50,000 mi Normal, 25,000 Severe)',
@@ -386,7 +386,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in both books</b>: the genuine 2026 owner\'s manual\'s Recommended Fluids table (p.374) specifies <b>DEXRON-VI Automatic Transmission Fluid</b> for the transfer case and its Capacities table (p.377) prints <b>Transfer Case Fluid 2.3 L / 2.4 qt</b>; the 2026 Duramax supplement\'s Capacities table (p.64) prints the same 2.4 qt for diesel trucks. <b>Trap:</b> the transmission takes DEXRON ULV; the transfer case takes DEXRON-VI — do not swap them. 4WD trucks only. Grey rows.'
 }
 ], [11460,19648,19831]);
-RPF_REGISTER("g|1065", [
+RPF_REGISTER("g|1064", [
 {
 partId: 'lug-nuts', make: 'Lincoln', model: 'Navigator', y0: 2025, y1: 2025,
 title: 'Wheel Nuts — 2025 Lincoln Navigator (Torque HELD From Primary; Manual p.489)',
@@ -418,7 +418,7 @@ rows: [
 companion: 'Held entry: the 2026 manual carries a <b>Wheel Nuts</b> section, but it was <b>not directly read this run</b>. Secondary pages quote M14 x 1.5 at 150 lb-ft for this generation, but that stays <b>NEEDS CONFIRMATION</b> in the Ford book before it is published here as a torque spec — safety figures do not ride on blogs, exactly as this catalog treated the 2025 entry. Grey rows are placeholders only.'
 }
 ], [11913,12039,21516]);
-RPF_REGISTER("g|1131", [
+RPF_REGISTER("g|1130", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Chevrolet Trailblazer (1.2L Turbo, Set of 3, Gap 0.6-0.7 mm)',
@@ -500,7 +500,7 @@ rows: [
 companion: 'Gap and interval <b>verified for 2026</b>: 2026 manual p.297 prints gap <b>0.65-0.75 mm (0.025-0.030 in), preset — do not re-gap</b> (a DIFFERENT gap window from the 1.2L — do not merge the two engines\' plug jobs), and p.289 sets replacement at <b>60,000 mi</b>. Job quantity <b>set of 3</b>. <b>Held:</b> the plug number — none is printed in the 2026 book and none is carried from 2020-2024. Order by VIN and match a plug removed. Grey rows.'
 }
 ], [12257,12258,12403,12404,20527,20528,20611,20612]);
-RPF_REGISTER("g|1247", [
+RPF_REGISTER("g|1246", [
 {
 partId: 'transmission-filter', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Jeep Grand Cherokee (Contamination/Teardown Only Per Book)',
@@ -522,7 +522,7 @@ rows: [
 companion: 'Book names ZF 8 and 9 Speed ATF p.266 but <b>no transmission filter, pan, gasket or ATF interval</b> in pp.216-218. Serviceability and pan integration <b>NEEDS CONFIRMATION</b> from FCA service info before selling a kit. Seals and one-time hardware audited with any job. Grey rows.'
 }
 ], [13370,13865]);
-RPF_REGISTER("g|1304", [
+RPF_REGISTER("g|1303", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Catalytic Converter — 2025 Hyundai Tucson 2.5L Gas',
@@ -704,7 +704,7 @@ rows: [
 companion: '<b>Held honestly:</b> no catalyst part number for the 2025 Yukon was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual (GMNA-17942154) prints no catalyst data — so none is printed. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov, read first-hand this run, lists the 2025 Yukon\'s gasoline configurations as the 5.3L (Regular Gasoline) and 6.2L (Premium Gasoline) V8s with the 10-speed automatic — the exhaust/emissions hardware in this entry serves those two engines only; the EPA-listed 3.0L diesel Yukon is fenced out (its aftertreatment belongs to a diesel entry built from the Duramax supplement, not this book). <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same catalyst on this same basis and records the caution carried here — converters are emissions-label parts, confirmed by VIN and the underhood emissions label (federal vs California), never by engine size alone. Grey rows are placeholders only.'
 }
 ], [13704,13740,13804,13873,13907,13941,13974,13999,14040,14149,14180,20588,20746,20836,20878,20917,25564,25627]);
-RPF_REGISTER("g|1528", [
+RPF_REGISTER("g|1527", [
 {
 partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Kia Sorento Hybrid & Plug-In Hybrid (6-Speed Automatic — ATF SP4M-1, 6.0 L, Verified in the (P)HEV Manual)',
@@ -726,7 +726,7 @@ rows: [
 companion: '<b>Verified in the genuine US 2026 Sportage Hybrid owner’s manual: the hybrid 6-speed automatic takes 6.34 US qt (6.0 L) total of SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1</b> — a conventional stepped automatic with the traction motor integrated, NOT a CVT or dual-clutch; never substitute CVT or DCT fluid. The book warns a non-specified fluid can cause shift deterioration and transmission failure. The printed figure is a total fill, not a drain amount. Grey rows.'
 }
 ], [16946,17030]);
-RPF_REGISTER("g|1757", [
+RPF_REGISTER("g|1756", [
 {
 partId: 'engine-air-filter', make: 'Lexus', model: 'ES', engine: 'ES 350h Hybrid', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Lexus ES 350h — Number HELD',
@@ -758,7 +758,7 @@ rows: [
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no engine air filter number or change interval</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. Do not borrow the air filter number from the UX 200 gas car, the Corolla M20A applications, or the NX/RX hybrid entries in this catalog: none was verified for the MXGH15 hybrid installation. Grey rows.'
 }
 ], [21734,23084,23744]);
-RPF_REGISTER("g|1792", [
+RPF_REGISTER("g|1791", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Tire Mobility Kit — 2026 Toyota bZ4X (Verified on Toyota sources)',
@@ -780,7 +780,7 @@ rows: [
 companion: '<b>HELD honestly:</b> companion to the mobility-kit entry — the factory fitment is <b>self-sealing tires (285/45R21 / 295/40R22 / 305/35R23)</b> per US specs read this run, and no GM source read this run prints a repair-kit number. Plug/patch repair on a self-sealing/noise-foam tire follows the tire maker and GM guidance for the actual tire, HELD here. Grey rows.'
 }
 ], [22231,22351]);
-RPF_REGISTER("g|1839", [
+RPF_REGISTER("g|1838", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Audi Q3 (2026 Number HELD)',
@@ -822,7 +822,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22842,22920,22942,23180]);
-RPF_REGISTER("g|1992", [
+RPF_REGISTER("g|1988", [
 {
 partId: 'coolant-pipe', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Pipe — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1074,7 +1074,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant pipes (bypass / crossover metal and moulded pipes) ARE fitted on both engines in this range (pipe form follows the engine fitted); no pipe number was verified in this build, so none is printed - a pipe is condemned on proven corrosion, pinhole or joint leakage evidence, never on coolant loss alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239,28464,28667,28865,29068,29279,29691,29817,30017,30237,30509,30851,31143,31199]);
-RPF_REGISTER("g|2105", [
+RPF_REGISTER("g|2102", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',

@@ -993,7 +993,7 @@ rows: [
 companion: '<b>Verified for 2026</b>: the genuine 2026 Terrain manual\'s Remote Key battery procedure (Keys section, read first-hand this run) states: <b>insert the new battery with the positive side facing up; replace with a CR2450 Lithium or equivalent battery</b>. <b>Trap:</b> the CR2032 habit from other GM fobs does not apply — this fob takes the larger CR2450. Confirm against the cell that comes out of YOUR fob. No programming is needed after the swap. Grey rows.'
 }
 ], [10750,19019,19107,20278,20473]);
-RPF_REGISTER("g|1026", [
+RPF_REGISTER("g|1025", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
 title: 'Brake Fluid — 2025 Lexus IS 500 (DOT 3 or DOT 4; Pad and Parking Limit 1 mm)',
@@ -1015,7 +1015,7 @@ rows: [
 companion: 'Manual p.445: <b>SAE J1703 or FMVSS No.116 DOT 3, SAE J1704 or FMVSS No.116 DOT 4</b>; pad wear limit <b>1.0 mm</b>, parking lining 1.0 mm, pedal free play 1.0-6.0 mm, clearance 5.2 in. minimum at 500 N. Disclosed tension: the DIY list p.346 names DOT 3 and <b>DOT 4 (Convertible)</b> — match body style and reservoir cap before a flush. Newly opened fluid only; never DOT 5 silicone. Pad/rotor/caliper hardware and packages HELD. Grey rows.'
 }
 ], [11610,11848]);
-RPF_REGISTER("g|1038", [
+RPF_REGISTER("g|1037", [
 {
 partId: 'fuel', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Fuel — 2024 Ford F-350 (6.8L Flex E85, 7.3L E15 Max, Diesel ULSD B20 Max)',
@@ -1037,7 +1037,7 @@ rows: [
 companion: 'Manual Fuel Quality pp.209-213, engine-stated: <b>6.8L flex-fuel 87 minimum or up to 85% ethanol E85</b> (yellow identifiers); <b>7.3L 87 minimum, NO more than 15% ethanol, no E85</b> — the big gas trap. 91+ recommended best performance/towing both. Diesel: <b>ultra-low sulfur 1-D/2-D, 15 ppm max, up to B20</b> ASTM D975/D7467; DEF complete vehicle 7.5 gal WSS-M99C130-A PM-27-GAL/JUG. No methanol/MMT, no alcohol diesel additives. Grey rows.'
 }
 ], [11699,11747]);
-RPF_REGISTER("g|1203", [
+RPF_REGISTER("g|1202", [
 {
 partId: 'complete-transmission', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Transmission — 2025 Buick Enclave (Automatic; Speed Count Not Printed)',
@@ -1131,7 +1131,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Cadillac Pressroom 2026 Escalade specifications print the <b>Hydra-Matic 10-speed automatic</b> with final drive ratio <b>3.23</b> for the 6.2L (the V pressroom page prints the same 10-speed for the LT4). The 2026 owner manual itself says automatic and prints no speed count — the count here rests on Pressroom, stated openly. No dipstick; dealer check/change procedure. Assembly by VIN; L87/LT4 and 2WD/4WD interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12963,13123,13295,13326,13420,14024,14303,18908,19403]);
-RPF_REGISTER("g|1216", [
+RPF_REGISTER("g|1215", [
 {
 partId: 'fuel', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Fuel \u2014 2025 Nissan Frontier (87 AKI Regular, Max 15% Ethanol)',
@@ -1153,7 +1153,7 @@ rows: [
 companion: 'Manual pp.518-520: <b>87 AKI (91 RON) regular; do NOT use E-15 or E-85</b> — no more than 10% oxygenate (MTBE to 15%), methanol max 5%, no MMT/leaded, aftermarket additives not recommended. Stricter than many 15%-ethanol cars. Grey rows.'
 }
 ], [13088,13254]);
-RPF_REGISTER("g|1433", [
+RPF_REGISTER("g|1432", [
 {
 partId: 'spare-tire', make: 'Toyota', model: 'Grand Highlander', y0: 2025, y1: 2025,
 title: 'Spare Tire — 2025 Toyota Grand Highlander (Compact T165/90D18 107M, 60 psi)',
@@ -1175,7 +1175,7 @@ rows: [
 companion: '2025 Toyota Grand Highlander Hybrid Owner\'s Manual (hybrid book OM0E112U, covering the 2.5L Hybrid and the 2.4L Hybrid MAX), Specifications, printed p.577, read first-hand: the hybrid book\'s tire table lists the <b>compact spare T165/90D18 107M at 60 psi (420 kPa)</b> on an 18 x 4T wheel alongside the 255/65R18 fitment; the gas book (printed p.526) lists the same spare for both its 18-inch and 20-inch fitments. The live 2025 Hybrid MAX tire entry carries the road tires and stands unchanged — this entry adds the spare scope it does not carry. Grey rows.'
 }
 ], [15258,15278]);
-RPF_REGISTER("g|1464", [
+RPF_REGISTER("g|1463", [
 {
 partId: 'cabin-air-filter', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 BMW X7 (Activated-Charcoal Set of 2, BMW 64115A1BDB6)',
@@ -1197,7 +1197,7 @@ rows: [
 companion: 'Cabin microfilter SET of TWO activated-charcoal cartridges — BMW <b>64115A1BDB6</b> (maker cross MANN CUK 23 014-2, verified in the live entry). Disclosure: the number stands on this catalog\'s earlier X6-BY-NAME verification (live 2020-2024 cabin entry: febi and MANN data name the X6 G06 for this set, and BMW ETK fitment runs a single row <b>X6 40iX (B58C/B58N) 2019-2028</b> under this set — spanning the 2025 car on its face — and the live X6 M60i entry carries the same set, verified with literal G06N M60iX ETK rows); the 2025 book confirms the interior filter as a service item but prints no number. Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 in the same housing — check by VIN. <b>Trap:</b> single-filter listings for older BMWs do NOT fit — this car takes the 2-piece set, and 64119382886 is the X3/X4/3 Series set. Grey rows.'
 }
 ], [15474,15695]);
-RPF_REGISTER("g|1466", [
+RPF_REGISTER("g|1465", [
 {
 partId: 'spark-plugs', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 BMW X7 M60i (S68, Set of 8, BMW 12120057704)',
@@ -1229,7 +1229,7 @@ rows: [
 companion: 'Disclosure first: the number <b>12120057704</b> rests on this catalog\'s live <b>2023-2024 X7 M60i verification</b> — ETK-derived catalog data lists the plug FOR THE X7 M60i BY NAME (X7 M60iX S68T / G07N M60iX rows), and that verified scope <b>includes model year 2024 itself</b>, so the number is not carried in from 2023 or 2025: its own scope covers this car. It is counted CARRIED in this batch\'s disclosure because no 2024 primary source was re-read for the plug this run (the 2024 book prints no plug number). The job quantity on any hunt is a <b>set of 8</b> — a single plug is never the job. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. <b>Fences:</b> the B58 six takes a different plug (held in its own entry below — the pre-LCI 12122455258 never scopes onto the LCI six, and neither six-cylinder number scopes onto this V8). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [15476,15697,25013]);
-RPF_REGISTER("g|1579", [
+RPF_REGISTER("g|1578", [
 {
 partId: 'fuel-filter', make: 'Toyota', model: 'Grand Highlander', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Toyota Grand Highlander (Number HELD — No Primary Source Read This Run)',
@@ -1461,257 +1461,3 @@ rows: [
 companion: '<b>Held honestly:</b> fuel filtration IS fitted in this range as an in-tank filter as part of the fuel pump module on the trucks catalogued here (there is no separate inline service filter to change on this range); no separate filter number was verified in this build, so none is printed - fuel pressure and volume are proven before any module part is ordered, and a filter is never sold as a routine service item for this range. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28911,29109,29319,29535,29662,29864,30065,30286,30690,31102,31217]);
-RPF_REGISTER("g|1964", [
-{
-partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'ABS Wheel Speed Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'ABS Wheel Speed Sensor — number HELD',
-rows: [
-{ brand: 'Ford', part: 'ABS Wheel Speed Sensor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'ABS Wheel Speed Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no ABS wheel speed sensor number was verified in a primary Ford source read this run, and the sensor layout itself splits: Ford\'s 2000 Super Duty specifications list the standard anti-lock system as <b>rear wheel</b> anti-lock, and the Owner Guide describes the Rear Anti-lock Brake System (RABS) detecting rear wheel lockup — on that system the speed signal comes from a single sensor at the rear axle/differential, which also feeds the speedometer. Trucks with optional four-wheel ABS use separate front wheel sensors as well. So front-left, front-right and rear/differential sensors are different parts, and which system the truck has must be established first. Confirm the system and the sensor position by VIN in the Ford catalog. Grey rows are placeholders only.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'ABS Wheel Speed Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'ABS Wheel Speed Sensor — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'ABS Wheel Speed Sensor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'ABS Wheel Speed Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the MD service manual ESC specifications prove the sensor type — a 4-channel, 4-sensor system with ACTIVE wheel speed sensors (supply voltage DC 4.5 ~ 20 V; tone wheel front 46 teeth, rear 47 teeth; air gap 0.4 ~ 1.0 mm) (Hyundai Elantra MD service manual, Brake System Specifications (ESC), read in this build) — but the manual prints no part numbers, and front vs rear (and left vs right) sensor numbers were not verified in a primary source. Confirm position and side by VIN before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'ABS Wheel Speed Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted, one at each wheel - the 2011 Lexus RX brochure specifications describe a four-sensor, four-channel Anti-lock Braking System (ABS), and the Lexus Pressroom release states VDIM governs ABS, Brake Assist, VSC and TRAC, all of which read wheel speed. The four sensors split by corner and by harness length/routing, and on this AWD hybrid the rear sensors also serve the rear motor drive control, so front and rear sensors are not interchangeable and there is no one sensor number for this car. Sensor numbers circulating in secondary/aftermarket sources were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm corner (front/rear, left/right) and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'ABS Wheel Speed Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at the wheels and also feed the stability/traction systems; their numbers by corner were not verified in this build - a sensor code is proven by signal testing and tone-ring inspection before a sensor is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'ABS Wheel Speed Sensor - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at the wheels; their numbers by position were not verified in this build - a sensor fault is proven by scan-data drop-out and resistance/signal testing, and by ruling out the tone ring / hub bearing first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'ABS Wheel Speed Sensor - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at the wheels; their numbers by position were not verified in this build - a sensor fault is proven by scan-data drop-out and signal testing, and by ruling out the tone ring / hub bearing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'ABS Wheel Speed Sensor - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted; their numbers by corner were not verified in this build - a sensor fault is proven by scan data and signal testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'ABS Wheel Speed Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted; their numbers by corner were not verified in this build - a sensor fault is proven by live wheel-speed data and wiring inspection before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'ABS Wheel Speed Sensor - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted; their numbers by corner were not verified in this build - a sensor fault is proven by scan and signal testing and the corner identified first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'ABS Wheel Speed Sensor - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this specific car is fitted with ABS was not verified in this build, so the wheel speed sensor number is held - confirm ABS on the car first, and a sensor fault is proven by signal testing before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'ABS Wheel Speed Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted; their numbers by position were not verified in this build - a sensor fault is proven by signal and circuit testing first, and on this car the sensor may be integral with the hub assembly (see the wheel hub entry). When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'ABS Wheel Speed Sensor - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted; their numbers by corner were not verified in this build - the corner is matched to the sensor removed before ordering, and a sensor fault is proven by live wheel-speed data and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'ABS Wheel Speed Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted; their numbers by corner were not verified in this build - a sensor fault is proven by live scan data and circuit testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'ABS Wheel Speed Sensor - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted; their numbers by corner were not verified in this build - a sensor fault is proven by signal, circuit and tone-ring testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'ABS Wheel Speed Sensor — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted; their numbers by corner were not verified in this build - a sensor fault is proven by signal and circuit testing, and harness faults are ruled out before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'ABS Wheel Speed Sensor - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted (positions differ); their numbers by position were not verified in this build - a sensor fault is proven by signal/wiring testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'ABS Wheel Speed Sensor - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at each corner (front/rear forms differ); their numbers were not verified in this build - a sensor is condemned on proven signal testing and harness checks, not on an ABS light alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'ABS Wheel Speed Sensor - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at each corner (forms differ by corner); their numbers were not verified in this build - a sensor is condemned on proven signal and wiring testing, not on an ABS code alone, by corner. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'ABS Wheel Speed Sensor - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at each corner; their numbers were not verified in this build - a sensor is condemned on proven signal testing with scan data against the other corners, after its tone ring and wiring are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'ABS Wheel Speed Sensor - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at each wheel (forms differ by position); their numbers were not verified in this build - a sensor is condemned on proven signal testing with scan data or a scope after its wiring and the tone ring / bearing are proven, by position. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'ABS Wheel Speed Sensor - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at every wheel (form and harness routing differ by corner and drive); no sensor number was verified in this build - a sensor is condemned on proven signal testing against the tone ring / bearing encoder, and a damaged encoder on the hub is ruled out before a second sensor is fitted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'ABS Wheel Speed Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at the wheels in this range; no sensor number was verified in this build - a sensor is condemned on proven signal evidence during a driven scan test after wiring and tone-ring causes are ruled out, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'ABS Wheel Speed Sensor - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at the wheels in this range; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal evidence at the sensor with tone-ring, bearing-play and harness causes ruled out first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'abs-wheel-speed-sensor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'ABS Wheel Speed Sensor - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at every wheel in this range (front sensors on some forms are part of the hub assembly harness); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal evidence against the tone ring / hub bearing after wiring is proven, never on an ABS code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-// Batch1846 entries - 2021-2025 Nissan Rogue ONLY. Whole-car build. Grey only unless noted.
-
-{
-partId: 'abs-wheel-speed-sensor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'ABS Wheel Speed Sensor - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at the wheels on every form in this range; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal-dropout or circuit evidence with a scan tool / scope after tone-ring and wiring are proven, never on an ABS lamp alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25921,26118,26508,26769,27054,27271,27480,27702,27914,28084,28289,28558,28681,28884,29080,29294,29447,29607,29832,30033,30253,30475,30658,30859,30976]);

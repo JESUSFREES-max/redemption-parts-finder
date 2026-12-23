@@ -966,7 +966,7 @@ rows: [
 companion: '<b>Held honestly on the capacity:</b> no Lexus manual or primary source stating a washer reservoir capacity for the RX 350 was verified in any year — this entry is new to the RX 350 in this catalog — so no capacity is printed. Use an appropriate non-abrasive windshield washer fluid, fill to the neck and stop, and never run the pump dry. Generic capacity sites print RX washer numbers with no manual citation — not verification. Grey rows are placeholders only.'
 }
 ], [6382,21130,21131,21132,21133,21134,21135,21136,21137,21138,21139,21140,21141,21142,21143,21144,21145,21146,21147,21148,21149,21150]);
-RPF_REGISTER("g|1021", [
+RPF_REGISTER("g|1020", [
 {
 partId: 'fuel-filler-cap', make: 'Lexus', model: 'RX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Fuel Filler Cap — 2025 Lexus RX 350h (Screw Cap, Click; Pressurized Tank)',
@@ -988,7 +988,7 @@ rows: [
 companion: 'Owner manual contents p.163: <b>opening the fuel tank cap p.205</b> — this car is documented with a cap section, not sold as capless. Guide p.48: fuel tank cap gasket visually inspect for <b>cracks, deterioration and damage</b>, replace if necessary; charts inspect cap gasket with fuel system. Cap/gasket numbers and tether HELD; no universal cap claim. Grey rows.'
 }
 ], [11580,12179]);
-RPF_REGISTER("g|1037", [
+RPF_REGISTER("g|1036", [
 {
 partId: 'engine-oil', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Engine Oil — 2024 Ford F-350 (Gas 5W-30 8.0 qt; Diesel 10W-30 WSS-M2C171-F1 15.0 qt)',
@@ -1010,7 +1010,7 @@ rows: [
 companion: 'Manual engine-oil sections pp.526-531, variant All for each stated engine: 6.8L and 7.3L gas each <b>8.0 qt (7.57 L) with filter, SAE 5W-30 WSS-M2C961-A1</b> XO-5W30-Q1SP/Q1FS, 0W-30 WSS-M2C963-A1 extreme cold only. 6.7L diesel <b>15.0 qt (14.2 L), SAE 10W-30 WSS-M2C171-F1</b> XO-10W30-QSDF; 5W-40 severe duty/B20, 15W-40 B20 alternative, 0W-40 extreme cold, all F1. No supplemental additives. Grey rows.'
 }
 ], [11698,11746]);
-RPF_REGISTER("g|1061", [
+RPF_REGISTER("g|1060", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Navigator', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Lincoln Navigator (Set of 6; Number and Gap HELD)',
@@ -1062,7 +1062,7 @@ rows: [
 companion: '<b>Held honestly:</b> spark plugs ARE fitted on every gasoline/hybrid engine in this range (the Lightning EV form has none); per-engine numbers are covered in the engine-scoped entries for this truck family (for example SP-578 for the 3.5L EcoBoost in its scoped entry) - no additional blanket 2021-2024 number was verified in this build, so none is printed here; the engine fitted to the actual truck and its scoped entry are the referee, and a plug is condemned on proven wear / fouling evidence, gapped and torqued to the scoped specification. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [11893,27770,27949,29313,30279]);
-RPF_REGISTER("g|1319", [
+RPF_REGISTER("g|1318", [
 {
 partId: 'transmission-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Toyota Corolla CVT (Serviceability Not Printed)',
@@ -1084,7 +1084,7 @@ rows: [
 companion: 'The 2025 book covers CVT fluid at pp.511 and 454 and inspects CVT fluid in the schedule (pp.495-507) but <b>names no owner-serviceable CVT filter, strainer, pan or gasket</b> — internal and external filter serviceability is <b>NEEDS CONFIRMATION</b> from Nissan service information before any filter kit is sold for this car. Do not confuse this with the in-tank fuel filter, which the book calls maintenance-free at p.492. Grey rows.'
 }
 ], [13793,14129]);
-RPF_REGISTER("g|1370", [
+RPF_REGISTER("g|1369", [
 {
 partId: 'coolant-reservoir', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Coolant Reservoir — 2025 Toyota Highlander 2.4L Turbo (FULL / LOW Lines)',
@@ -1186,7 +1186,7 @@ rows: [
 companion: '<b>Held honestly:</b> no coolant reservoir part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the genuine 2025 Owner Manual (p.405-406, read first-hand in the batch 1311 run) gives the system this reservoir serves — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b>, Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14368,14454,14487,14520,14575,14647,14815,17620,22189,25668]);
-RPF_REGISTER("g|1979", [
+RPF_REGISTER("g|1975", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Cam Adjuster Magnet Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1390,7 +1390,7 @@ rows: [
 companion: '<b>Held honestly:</b> camshaft adjuster (phaser) solenoid / magnet sealing applies to the engines in this range with variable valve timing hardware at the front cover (form follows the engine); no seal number was verified in this build, so none is printed - an adjuster-area leak is proven by trace evidence pinpointed to the seal before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25984,26609,26743,26940,27157,27374,27591,27805,28017,28435,28638,28837,29041,29235,29570,29987,30206,30439,30620,30820]);
-RPF_REGISTER("g|2006", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'transmission-output-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Output Shaft Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

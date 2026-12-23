@@ -260,7 +260,7 @@ rows: [
 companion: 'Spec <b>carried</b> from the verified 2023–2025 layer: <b>Toyota Genuine ATF WS</b> only for the 8-speed automatic, reference capacity <b>7.5 qt (7.1 L)</b> per the 2024 RX manual. Reference quantities are totals, not a drain-and-fill amount. No dipstick; level is set by the factory overflow procedure at the specified fluid temperature. The 2026 Lexus release confirms the RX 350 keeps an eight-speed automatic — it prints no fluid spec, so the spec stays carried. Carried from the verified 2023–2025 layer of this same vehicle and generation (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
 ], [3752,4035,4036,4045,4161,5626,21116]);
-RPF_REGISTER("g|1382", [
+RPF_REGISTER("g|1381", [
 {
 partId: 'power-steering-fluid', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
 title: 'Power Steering — 2025 Mazda3 (Electric — No Steering Fluid)',
@@ -292,7 +292,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> this car\'s steering is <b>electric power steering with no fluid to buy, top up or flush</b>, carried from this catalog\'s live 2025 Mazda3 entry — and consistent with the genuine 2026 book read this run, whose Lubricant Quality table (p.10-64) lists <b>no power steering fluid</b> for this car while its U.S. chart (p.9-7) still inspects steering operation and linkages at every service. Any steering assist fault is a motor, rack or control diagnosis by VIN, HELD. Grey rows are placeholders only.'
 }
 ], [14603,14637,18135]);
-RPF_REGISTER("g|1437", [
+RPF_REGISTER("g|1436", [
 {
 partId: 'fuel', make: 'Audi', model: 'A4', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Audi A4 (Premium Unleaded, 91 AKI)',
@@ -324,7 +324,7 @@ rows: [
 companion: 'EPA / FuelEconomy.gov 2025 listings read this run certify all three variants (Q8, SQ8, RS Q8 Performance) on <b>Premium Gasoline</b>, and the 2025 owner\'s manual fuel section recommends <b>premium gasoline with minimum 91 AKI / 95 RON to achieve the rated horsepower and torque</b>, with the grade on your car\'s filler-door label governing. Unleaded only (the catalytic converter is destroyed by leaded fuel), ethanol up to E15 permitted, E30-E100 and methanol fuels prohibited — all per the manual. Audi recommends TOP TIER detergent gasoline. Grey rows.'
 }
 ], [15330,15595,15746]);
-RPF_REGISTER("g|1548", [
+RPF_REGISTER("g|1547", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Pilot', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Honda Pilot (Sizes HELD — Source Conflict)',
@@ -346,7 +346,7 @@ rows: [
 companion: '<b>Held honestly:</b> no blade lengths or Toyota blade numbers for the 2026 truck were verified from a primary source this run — the same hold as the live 2024-2025 entry, whose manuals print no sizes and whose secondary size guides disagree. Measure the blades on YOUR truck until a Toyota catalog or a wiper maker\'s own application guide pins the 2026 sizes. Grey rows are placeholders only.'
 }
 ], [17259,17837]);
-RPF_REGISTER("g|1555", [
+RPF_REGISTER("g|1554", [
 {
 partId: 'lug-nuts', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Wheel Lug Nuts & Torque — 2026 Chevrolet Traverse (140 lb-ft / 190 Nm — Verified in the 2026 Manual; Thread Size Not Printed)',
@@ -368,7 +368,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Capacities table (p.402) prints <b>wheel nut torque 190 Nm / 140 lb-ft</b>, and its rotation service (p.393) requires evenly tightening the nuts in the proper sequence to that specification — re-verified in THIS book rather than assumed from 2025. The manual does <b>not</b> print the nut thread size or hex, so neither is claimed here — match the nuts on the truck before ordering replacements. Grey rows are placeholders only.'
 }
 ], [17348,17505]);
-RPF_REGISTER("g|1709", [
+RPF_REGISTER("g|1708", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2026, y1: 2026,
 title: 'Fuel — 2026 Chevrolet Trailblazer (1.3L, Regular 87, No E85, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -390,7 +390,7 @@ rows: [
 companion: 'Fuel <b>verified for 2026</b>: the 2026 manual\'s Recommended Fuel (1.3L L3 Engine) section (pp.202-203) states <b>regular unleaded ASTM D4814, 87 or greater</b> and, in the same section, <b>do not use any fuel labeled E85 or FlexFuel and do not use gasoline with ethanol levels greater than 15% by volume</b>. The 1.2L\'s yellow-cap E85 rule does NOT transfer to this engine. TOP TIER recommended; without it, ACDelco Fuel System Treatment Plus – Gasoline at every oil change or 9,000 mi (p.203). Below-87 octane, methanol, methylal, ferrocene, aniline and MMT fuels are prohibited. Tank 13.2 gal (fuel-tank entry). Grey rows are placeholders only.'
 }
 ], [20532,20616]);
-RPF_REGISTER("g|1804", [
+RPF_REGISTER("g|1803", [
 {
 partId: 'cooling-fan', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Cooling Fan — 2026 Chevrolet Equinox EV',
@@ -412,7 +412,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a cooling-fan number for the 2026 N car. The N thermal package (N Battery conditioning, upgraded coolant heater — Hyundai North America, read this run) is reworked hardware; fan numbers HELD by VIN, never borrowed from the standard car or the Ioniq 5 N. Grey rows are placeholders only.'
 }
 ], [22434,22472]);
-RPF_REGISTER("g|1922", [
+RPF_REGISTER("g|1921", [
 {
 partId: 'ac-condenser', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'A/C Condenser — 2025 Toyota Camry Hybrid (Number HELD, Confirm By VIN)',
@@ -434,7 +434,7 @@ rows: [
 companion: 'Held honestly — first A/C condenser coverage for the Highlander Hybrid in this catalog (the partId is live for Highlander only in the 2025 Gas layer): <b>no Toyota primary source read this run pins a condenser number to the 2025 Hybrid</b>, and the Gas layer holds its own number the same way, so none is printed rather than borrowed across powertrains. Condenser fitment follows the car’s A/C system and front-end build — confirm by VIN and match the condenser removed, including its receiver/drier arrangement. Grey rows are placeholders only.'
 }
 ], [25238,25249]);
-RPF_REGISTER("g|1960", [
+RPF_REGISTER("g|1958", [
 {
 partId: 'oil-drain-plug', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Drain Plug — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -486,7 +486,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil drain plug IS fitted on every engine in this range (thread and form follow the engine and pan - the V8 pans differ from the 2.7L and diesel pans); no plug number or thread size was verified in this build, so none is printed - the pan on the actual truck is the referee, and a plug is condemned on proven thread or sealing-face damage, never reused with a crushed washer. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25915,26092,29773,30442,30823]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2050", [
 {
 partId: 'mass-air-flow-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Mass Air Flow Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',

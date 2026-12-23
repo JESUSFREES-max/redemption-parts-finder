@@ -191,7 +191,7 @@ rows: [
 companion: '2025 manual p.392: <b>replace Air Conditioning Desiccant every seven years</b>; system requires maintenance every seven years, desiccant helps longevity/efficient operation, service can be complex, see dealer. Matters beyond cabin: A/C compressor also cools HV battery coolant (p.330). Location/number/seals HELD — no Hummer EV, Silverado EV or ICE Escalade part borrowed. Grey rows.'
 }
 ], [10935,11001,11045]);
-RPF_REGISTER("g|1388", [
+RPF_REGISTER("g|1387", [
 {
 partId: 'front-suspension-strut', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Front Struts — 2025 Volkswagen ID.4 (By Side/VIN) — HELD',
@@ -213,7 +213,7 @@ rows: [
 companion: 'The 2024 Venza Owner Manual prints <b>no strut, spring or mount number</b> — all HELD by VIN and side. Steering datum that is verified (p.487): steering free play <b>less than 1.2 in (30 mm)</b> — excess play is a rack/tie-rod diagnosis before struts are condemned. Replace struts in pairs and align the car afterwards. Grey rows.'
 }
 ], [14635,14842]);
-RPF_REGISTER("g|1427", [
+RPF_REGISTER("g|1426", [
 {
 partId: 'transmission-fluid', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Honda Passport (3.5L V6, ZF 9-Speed, Honda ATF Type 3.1, 3.5 US qt Change)',
@@ -235,7 +235,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>specified Honda ATF-TYPE 3.1 or higher, capacity change 3.7 US qt (3.5 L)</b>. The transmission-fluid page: have a dealer check the level and replace if necessary — do not attempt to check or change it yourself, and never mix Type 3.1 with other fluids. Transmission and transfer fluid are Maintenance Minder sub item 3; towing or low-speed mountain driving means a change every 30,000 miles or 2 years. <b>Trap:</b> 3.7 qt is this truck\'s figure — the Passport\'s 3.5 qt and the 2017-2019 Ridgeline\'s DW-1 6-speed fluid do NOT apply here. Grey rows.'
 }
 ], [15141,15173]);
-RPF_REGISTER("g|1556", [
+RPF_REGISTER("g|1555", [
 {
 partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Chevrolet Silverado 1500 5.3L V8 (DEXRON ULV — 10-Speed Automatic, Verified for 2026; Severe Service 45,000 mi)',
@@ -287,7 +287,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual\'s Recommended Fluids table names <b>DEXRON ULV Automatic Transmission Fluid</b> for this truck\'s 10-speed automatic — the only ATF the book names for it. <b>Traps:</b> DEXRON ULV is NOT interchangeable with DEXRON-VI or DEXRON-HP, and the manual prints <b>no transmission capacity</b>, so none is claimed — fill is by the transmission\'s own level procedure. Grey rows are placeholders only.'
 }
 ], [17490,17491,19097,19273,21245]);
-RPF_REGISTER("g|1593", [
+RPF_REGISTER("g|1592", [
 {
 partId: 'fuel-filler-cap', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Fuel Filler Cap — 2026 GMC Yukon (NONE — Capless Refueling System, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -319,7 +319,7 @@ rows: [
 companion: 'There is <b>no fuel cap to buy</b> on this truck, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual describes a <b>capless refueling system</b> with a funnel adapter for portable containers. A loose-cap warning or a missing cap is not a diagnosis this truck can have — an evaporative fault here is a filler-neck/valve diagnosis. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19108,19281,21257]);
-RPF_REGISTER("g|1616", [
+RPF_REGISTER("g|1615", [
 {
 partId: 'coolant-antifreeze', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Ram 2500 6.4L HEMI (Mopar OAT 10-Year MS.90032 — 18.5 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -341,7 +341,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual specifies <b>Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT</b> (p.348) conforming to <b>MS.90032</b>, and prints <b>Cooling System — 6.4L Engine: 18.5 qt (17.5 L)</b> (p.354). Flush and replace at <b>10 years or 150,000 miles</b> (gas Maintenance Plan, p.289). Never mix HOAT, \'global\' or propylene-glycol coolant into OAT. Bottle numbers (concentrate vs 50/50) are this catalog\'s older HD lines and are not headlined at 2026 scope. Grey rows.'
 }
 ], [19522,19564]);
-RPF_REGISTER("g|1879", [
+RPF_REGISTER("g|1878", [
 {
 partId: 'spark-plugs', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Mazda MX-5 Miata 2.0L (Number HELD For 2026 — Set Of 4, Order By VIN)',

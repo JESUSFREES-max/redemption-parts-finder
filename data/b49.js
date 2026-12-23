@@ -618,7 +618,7 @@ rows: [
 companion: '<b>System finding, carried from the live catalog\'s verified 2023-2025 CR-V entries and consistent with the 2026 books, which list no power steering fluid anywhere:</b> the sixth-generation CR-V uses electric power steering — there is no power steering pump, reservoir or fluid to buy or change. Any listing selling power steering fluid for this car is selling a fluid the car does not use. Grey rows mark the honest absence.'
 }
 ], [4340,7442,7563,17086]);
-RPF_REGISTER("g|988", [
+RPF_REGISTER("g|987", [
 {
 partId: 'coolant-reservoir', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Coolant Surge Tank / Reservoir — 2025 Dodge Charger Daytona (OAT MS.90032, Special Fill Tools)',
@@ -640,7 +640,7 @@ rows: [
 companion: 'Manual pp.273-275: <b>coolant surge tank in engine compartment on driver side</b>, check level on level surface, fill 50/50 DEX-COOL to <b>top rib on middle of tank</b> when cool; if coolant not visible, contact dealer per book. P.341 whole cooling system 16.9 L (17.9 qt). Tank, sensor and hoses HELD. Grey rows.'
 }
 ], [11232,12143]);
-RPF_REGISTER("g|1108", [
+RPF_REGISTER("g|1107", [
 {
 partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant and Desiccant — 2025 Chevrolet Silverado 1500 (Label Under Hood; Desiccant 7 Years)',
@@ -842,7 +842,7 @@ rows: [
 companion: 'Deferral <b>verified for 2026</b>: the 2026 manual Capacities section (p.295) states <b>for the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood</b> — so neither R-1234yf nor any charge weight is claimed here from Equinox, Terrain or earlier Envision data. Compressor oil and seal numbers HELD. Grey rows.'
 }
 ], [12071,12217,12238,12275,12359,12390,12420,12456,12558,12606,12663,12689,12721,12750,12796,12884,17914,18213,20458,20495]);
-RPF_REGISTER("g|1455", [
+RPF_REGISTER("g|1454", [
 {
 partId: 'power-steering-fluid', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Power Steering — 2025 Porsche Macan (Electric Power Steering — No Hydraulic Fluid)',
@@ -864,7 +864,7 @@ rows: [
 companion: 'Spec entry — US specification data for the 2025 car, read this run, lists <b>electric power-assist speed-sensing steering</b>: this car has <b>no hydraulic power-steering pump, no reservoir and no power-steering fluid to buy or top up</b>. Heavy steering or a steering warning on a 2025 Cayenne is an electrical/sensor diagnosis, not a fluid top-up — do not add hydraulic fluid anywhere on the strength of an older car\'s layout. Grey rows.'
 }
 ], [15460,15538]);
-RPF_REGISTER("g|1669", [
+RPF_REGISTER("g|1668", [
 {
 partId: 'exterior-light-bulbs', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Exterior Light Bulbs — 2026 Ford F-250 Super Duty Pickup (Series Split Chart Verified for 2026 in the 2026 Owner\'s Manual Bulb Chart)',
@@ -896,259 +896,7 @@ rows: [
 companion: 'Bulb chart <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Exterior Bulb Specification Chart, printed pp.480-481), pickup lines: <b>front side marker W5W low series (LED mid/high); reverse WT21W low series; license 168 low series (LED high); pickup rear brake/tail/side-marker 3157K and rear turn 3175K low/mid series (high series all-LED); cargo lamp 912 or LED; clearance and identification lamps LED</b>. Chassis-cab combined lines in the shared book are not applied to this pickup. <b>LED lamps are not serviceable items</b> per the book. Assembly numbers HELD. Grey rows.'
 }
 ], [19697,19739,19907]);
-RPF_REGISTER("g|1963", [
-{
-partId: 'rear-shock-absorber', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Rear Shock Absorber — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Rear Shock Absorber — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Rear Shock Absorber — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Rear Shock Absorber — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no rear shock absorber number was verified in a primary Ford source read this run. <b>Verified specification (Ford\'s 2000 Super Duty specifications, Shock Absorber Specifications table):</b> rear shocks on Super Duty Pickup/Chassis Cab models — 2 used, 1.38-inch piston diameter, gas-pressurized type (the standard-equipment pages likewise list gas-type 1.38-inch shock absorbers). That spec describes the design, not a purchasable part number: the OE number still splits by wheelbase, cab, drive (2WD vs 4WD) and suspension package, and shocks are serviced as a pair — price the job quantity (pair) when live rows are hunted. Confirm by VIN in the Ford catalog. Grey rows are placeholders only.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Rear Shock Absorber — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Rear Shock Absorber — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Rear Shock Absorber — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Rear Shock Absorber — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted — the 2013 Elantra (MD) Hyundai service manual\'s Suspension System specifications list the rear suspension as a Torsion Beam Axle with a Mono tube shock absorber type (separate from the coil spring, unlike the front MacPherson struts), and its Rear Suspension tightening torques give Shock absorber to body 98.1 ~ 117.7 Nm (10.0 ~ 12.0 kgf.m, 72.3 ~ 86.8 lb-ft) and Shock absorber to torsion beam axle 98.1 ~ 117.7 Nm (10.0 ~ 12.0 kgf.m, 72.3 ~ 86.8 lb-ft) — the shocks are serviced as a left/right pair, one per side. But that manual prints no part number for the shock, and no Hyundai catalog number was verified for the 2013 sedan 1.8L in this build. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) — Electric Power Steering / MDPS, Ignition Switch, Battery and Fuses sections including both fuse-panel tables — the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and tightening torques, Electric Power Steering (EPS) Description and Operation, and Engine Electrical System general information — and Hyundai TSB 19-ST-001H on column-mounted MDPS, cited on the face of each entry where it applies) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Rear Shock Absorber - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted on the multi-link rear suspension, serviced as a pair for the job. Only non-US catalog numbers were read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Rear Shock Absorber - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted, separate from the rear springs; no number was verified in this build, and a sagging or leaking rear shock on this car is confirmed by inspection before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Rear Shock Absorber - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted on the double-wishbone rear suspension; their number was not verified in this build - a shock is condemned on leak/damping evidence, then ordered by VIN as a pair. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Rear Shock Absorber - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the rear-position listing overlapping the shock absorber entry in batch 1444; no separate number is printed here, so the same unit is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Rear Shock Absorber - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the rear-position listing overlapping the shock absorber entry in batch 1466; no separate number is printed here, so the same unit is not double-bought under two names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Rear Shock Absorber - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the rear-specific listing for the shock absorbers covered by the shock absorber entry in the previous batch - do not buy the same unit twice under two names; see that entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Rear Shock Absorber - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - shocks are replaced in pairs and condemned on leak/damping evidence. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Rear Shock Absorber - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this position-view part type is counted separately in the coverage tree; rear shock absorbers ARE fitted and their numbers were not verified in this build - see also the shock-absorber entry for this car. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Rear Shock Absorber - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - see also the shock absorber entry for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Rear Shock Absorber - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - see also the shock absorber entry for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Rear Shock Absorber - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - the form is matched to the unit removed before ordering, and shocks are replaced in axle pairs. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Rear Shock Absorber - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this duplicate-view part type is counted separately in the coverage tree; rear shock absorbers ARE fitted and their number was not verified in this build - see also the shock absorber entry for this car. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Rear Shock Absorber - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - a shock is condemned on proven leakage or damping loss, tested in pairs. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Rear Shock Absorber — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - a shock is condemned on proven leakage or loss of damping after the mounts are proven first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Rear Shock Absorber - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the rear shock listing for the same rear shocks covered in the shock absorber entry in this batch - order once, by position and VIN; no second number is printed here. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Rear Shock Absorber - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the rear damper is covered in the shock-absorber entry - order from that entry after matching the damper version (standard vs sport suspension) on the car. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Rear Shock Absorber - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted (the rear suspension is a multi-link design with separate shocks and springs); their numbers were not verified in this build - a shock is condemned on proven leak or damping evidence, renewed in pairs where condition matches. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Rear Shock Absorber - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted (forms differ by body - sedan, coupe and hatchback differ); their numbers were not verified in this build - a shock is condemned on proven leak, damping or damage evidence and renewed in axle pairs. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Rear Shock Absorber - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted; their numbers were not verified in this build - a shock is condemned on proven damping-loss or leak evidence by side and renewed in pairs. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Rear Shock Absorber - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted on every form in this range (standard and electronically controlled forms exist - the units fitted to the actual truck are the referee and are never mixed side to side); no shock number was verified in this build - a shock is condemned on proven damping, leak or control evidence, replaced in axle pairs. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Rear Shock Absorber - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: the rear shock absorbers for this truck are covered in the shock-absorber entry - order from that entry. This general view exists so the shocks are findable under either tree name; shocks are replaced in axle pairs on proven evidence. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Rear Shock Absorber - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: rear shock absorbers for this truck are also covered in the shock-absorber entry - order from that entry where a verified row exists. This view exists so the shocks are findable under either tree name; air-suspension forms differ. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-absorber', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Rear Shock Absorber - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Rear Shock Absorber - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: the rear shock absorbers for this truck are covered in the shock-absorber entry - order from that entry. This general view exists so the rear shocks are findable under either tree name; adaptive / magnetic dampers are not interchangeable with standard shocks. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25919,26139,26328,26592,26783,27027,27244,27453,27660,27873,28101,28303,28503,28695,28897,29093,29303,29454,29621,29846,30047,30267,30488,30672,30872]);
-RPF_REGISTER("g|2058", [
+RPF_REGISTER("g|2055", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {
 partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

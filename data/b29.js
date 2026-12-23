@@ -266,7 +266,7 @@ rows: [
 companion: 'Spec entry — the 2024 Crosstrek owner\'s manual (Specifications, Engine Oil, p.505) states <b>0W-16 synthetic oil is the required oil</b>, grade <b>ILSAC GF-6B</b> (Shield mark; GF-6A / API SP Resource Conserving also listed). Capacity is a SINGLE line for this car — <b>4.7 US qt (4.4 L) changing oil and filter; 4.4 US qt oil only</b>; L-to-F on the dipstick is 1.1 US qt — so the oil entry is not engine-split. A dealer invoice for a 2024 Crosstrek Limited confirms the fill in practice: Subaru <b>SOA635335</b> 0W-16 synthetic. <b>GENERATION TRAP:</b> the GK car (2018–2023) took 0W-20 — the GU does NOT; 0W-20 conventional is allowed only as a top-up when 0W-16 is unavailable and must be changed back to 0W-16 at the next oil change. Ignore third-party pages still listing 0W-20 / 5.1 qt / 5.9 qt for this generation — those are GK figures. No verified specific listing yet — grey rows.'
 }
 ], [5969,5970,6916]);
-RPF_REGISTER("g|1000", [
+RPF_REGISTER("g|999", [
 {
 partId: 'lug-nuts', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2024, y1: 2024,
 title: 'Wheel Nuts — 2024 Grand Highlander Hybrid (103 ft-lbf, Not The Old Toyota 76)',
@@ -328,7 +328,7 @@ rows: [
 companion: 'Manual p.643: <b>wheel bolt torque 103 ft-lbf (140 N·m, 14.3 kgf·m)</b> — the 2025 book says BOLT, so do not order lug nuts on older-LS habit or catalog category name. Thread, seat design, length and number were not on pages retrieved and are HELD; match the factory wheel design by VIN. Grey rows.'
 }
 ], [11419,11443,11569,11595,11616,11786]);
-RPF_REGISTER("g|1168", [
+RPF_REGISTER("g|1167", [
 {
 partId: 'cabin-air-filter', make: 'Ram', model: '3500', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Ram 3500 (Every 12,000 mi, Behind Glovebox)',
@@ -380,7 +380,7 @@ rows: [
 companion: '<b>Interval verified for 2026, number HELD:</b> the 2026 schedule (read this run) replaces the cabin filter every <b>30,000 mi / 24 months</b> (U.S. schedule). The number is not printed in any 2026 source read this run; BDGF-61-J6X from the 2020-2024 entry is not carried forward unverified, and the KD45-61-J6X CX-5 trap from that entry still stands. <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12473,12502,12841,18138,18715]);
-RPF_REGISTER("g|1222", [
+RPF_REGISTER("g|1221", [
 {
 partId: 'tire', make: 'Toyota', model: '4Runner', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
 title: 'Tires — 2025 Toyota 4Runner Hybrid (265/70R18 / 265/55R20, 33 psi)',
@@ -412,7 +412,7 @@ rows: [
 companion: 'Manual p.524: <b>205/60R16, 215/50R17, 215/45R18</b>; p.525 S/SV 16 in, SV 17 in, SR 18 in rows. Pressures on Tire and Loading label p.528 — not invented here. Specified size all four wheels p.401. Grey rows.'
 }
 ], [13127,13245,13278]);
-RPF_REGISTER("g|1237", [
+RPF_REGISTER("g|1236", [
 {
 partId: 'exterior-light-bulbs', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
 title: 'Exterior Lamps — 2025 Cadillac Escalade (ALL Exterior LED, No Bulbs)',
@@ -454,7 +454,7 @@ rows: [
 companion: 'Held entry — <b>no bulb numbers exist for this year</b>: the 2026 manual LED Lighting section states <b>this vehicle is equipped with LED light sources for all exterior lights; the light assemblies do not contain any serviceable light sources (e.g., incandescent bulbs); for replacement of any LED lighting assembly, contact your dealer</b>. Never sell a bulb list for this year. Assembly numbers by VIN/trim HELD. Grey rows.'
 }
 ], [13310,13375,14311,19421]);
-RPF_REGISTER("g|1313", [
+RPF_REGISTER("g|1312", [
 {
 partId: 'heater-hose', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Heater Hoses — 2025 Honda Pilot (Front And Rear Climate)',
@@ -496,7 +496,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — the 2025 Owner Manual p.8-17 directs checking the condition and connections of <b>all cooling system hoses and heater hoses</b>, replacing any that are swollen or deteriorated — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book heater-hose page was read first-hand this run</b>. Routing, diameters, quick-connect designs and numbers were not printed in that book — HELD by position and VIN here too. Heater hoses are part of the cooling job audit, not an afterthought: clamps, connectors and every disturbed seal join it. The coolant is verified for 2024 in the 2024 manual table read this run: <b>phosphate-based ethylene glycol</b> (system 9.62 US qt / 9.1 L). Grey rows.'
 }
 ], [13762,13966,14207,25553]);
-RPF_REGISTER("g|1423", [
+RPF_REGISTER("g|1422", [
 {
 partId: 'engine-oil', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Honda Passport (3.5L V6, 0W-20, 5.7 US qt With Filter / 5.4 US qt Without)',
@@ -518,7 +518,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>recommended Honda Genuine Motor Oil 0W-20, or API service SN or higher grade 0W-20</b>; capacity <b>change 5.4 US qt (5.1 L)</b>, <b>change including filter 5.7 US qt (5.4 L)</b>. The oil-change procedure (printed pp.479-480) repeats 5.7 US qt including filter. Maintenance Minder main item A is oil only, B is oil and filter; if no message appears within 12 months, change the oil every year. Grey rows.'
 }
 ], [15134,15170]);
-RPF_REGISTER("g|1537", [
+RPF_REGISTER("g|1536", [
 {
 partId: 'wiper-blades-rear', make: 'Hyundai', model: 'Santa Fe', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Hyundai Santa Fe (Rear Wiper With Washer Standard — Size HELD)',
@@ -540,7 +540,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear-blade sources for the 2026 car conflict — one fitment family lists a 14 in rear blade for a set it extends to 2026, while the 2020-2025 car\'s rear blade in this catalog\'s sources is 16 in — and no Subaru primary source settles the seventh-generation size, so none is printed. Measure the blade coming off YOUR liftgate before ordering. Grey rows are placeholders only.'
 }
 ], [17129,17169]);
-RPF_REGISTER("g|1915", [
+RPF_REGISTER("g|1914", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2023, y1: 2023,
 title: 'Engine Air Filter — 2023 Mercedes-Benz S-Class (Number HELD For 2023, By Engine/VIN — See Companion)',
@@ -562,256 +562,3 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read first-hand this run prints an air element number for either 2023 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2023; how many elements a 2023 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24635,24806]);
-RPF_REGISTER("g|1945", [
-{
-partId: 'cooling-fan', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Cooling Fan — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Cooling Fan — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Cooling Fan — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Cooling Fan — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no fan or fan-clutch number was verified in a primary Ford source read this run. The fan blade assembly and the fan clutch are separate service parts — secondary leads exist for both (1999-2003 application) but neither was read in a Ford catalog, and the 1994-97 fan numbers belong to the earlier trucks. Confirm which part is needed, then verify by VIN in the Ford catalog. Grey rows are placeholders only.'
-},
-{
-partId: 'cooling-fan', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Cooling Fan — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Cooling Fan — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Cooling Fan — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Cooling Fan — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an electric cooling fan is fitted (2013 Owner\'s Manual), but the manual prints no part number. Note: on the 2011–2013 sedan the coolant reservoir is reported integrated with the fan shroud — confirm on the car before ordering a separate reservoir. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Cooling Fan - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> cooling fans ARE fitted - TWO electric fans (radiator fan and A/C condenser fan), each a motor + shroud assembly, per Honda service information for this car (fan motor test / fan, motor and shroud removal procedures). Secondary cross sources conflict and mix the two sides assemblies, and no Honda dealer catalog page confirming one number for the 2016 car was read in this build, so no fan number is printed - confirm which fan (radiator vs condenser) before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Cooling Fan - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric cooling fans ARE fitted - there is no engine-driven fan clutch on this car. The Lexus RX 450h Owners Manual engine-compartment list names Electric cooling fans, and the 2011 RX 450h Service Manual (Operation CHARM, DTC P0A93-346) names the cooling fan as one of the monitored components of the independent inverter cooling system as well as serving the engine radiator/condenser stack. Lexus catalogues the fan blade, the fan motor and the shroud/assembly as separate parts, and secondary sources split this generation further by towing equipment, so there is no one cooling-fan number for this entry. Fan, motor and shroud numbers circulating in secondary/aftermarket sources were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed. Confirm whether the blade, the motor or the complete shroud assembly is being replaced, and confirm by VIN, before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Cooling Fan - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric cooling fan(s) with shroud ARE fitted; their numbers and single/dual form for this car were not verified in this build - a fan fault is diagnosed to motor vs relay vs control signal before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Cooling Fan - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric cooling fan(s) ARE fitted; their numbers by position were not verified in this build - a fan fault is proven by command/power testing before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Cooling Fan - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an electric radiator/condenser cooling fan arrangement IS fitted; the fan/motor/shroud numbers by position were not verified in this build - a fan fault is proven by command/power testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Cooling Fan - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an electric cooling fan assembly IS fitted; its number was not verified in this build - a fan fault is proven by command/scan and direct-power testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Cooling Fan - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an electric cooling fan assembly IS fitted; its number was not verified in this build - a fan fault is proven by command/voltage testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Cooling Fan - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric cooling fans ARE fitted; their numbers by position were not verified in this build - a fan fault is proven by power, ground and signal testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Cooling Fan - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cooling fan IS fitted; its number was not verified in this build - a fan fault is proven by power, ground and relay testing before the fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Cooling Fan - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an electric cooling fan assembly IS fitted; its number was not verified in this build - a fan fault is proven by power, ground and relay testing, and by ruling out the temperature sensor circuit, before the fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Cooling Fan - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cooling fan IS fitted; its number was not verified in this build - a fan fault is proven by power, ground and control testing before the fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Cooling Fan - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cooling fan assembly IS fitted; its number was not verified in this build - a fan fault is proven by command, circuit and temperature testing before the fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-// Batches 1634-1638: 2019 Infiniti Q50 3.0L VR30DDTT whole-car continuation x50 — built 2026-12-20.
-{
-partId: 'cooling-fan', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Cooling Fan - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cooling fan IS fitted; its number was not verified in this build - a fan fault is proven by power, ground, command and current testing before a fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Cooling Fan — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an electric cooling fan IS fitted; its number was not verified in this build - a fan fault is proven by command, circuit and temperature testing before a fan is condemned; the engine and inverter cooling fans are not interchangeable. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Cooling Fan - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric cooling fan(s) in a shroud module ARE fitted (fan/motor/control forms by version differ); their numbers were not verified in this build - a fan is condemned on proven power/ground/command testing before the module is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Cooling Fan - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric cooling fan(s) with shroud ARE fitted (form differs by engine and Hybrid layout); their numbers were not verified in this build - a fan is condemned on proven power/ground and motor testing, never on an overheat complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Cooling Fan - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric cooling fans ARE fitted (fan and shroud forms differ by engine); their numbers were not verified in this build - a fan is condemned on proven command-versus-run testing after its relay, fuse and coolant-temperature signal are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Cooling Fan - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric cooling fan(s) ARE fitted (count and form differ by powertrain); no number was verified in this build - a fan is condemned on proven command-versus-rotation testing after its fuse, relay/control and wiring are proven. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Cooling Fan - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric cooling fans ARE fitted on every form in this range (count, size and control differ by engine, tow package and form); no fan number was verified in this build - a fan is condemned on proven command, power, ground and current testing, and the grille shutters and relays / modules are proven before the fan motor. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Cooling Fan - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an engine cooling fan IS fitted on every form in this range (electric fan form follows the cooling package); no fan number was verified in this build - a fan is condemned on proven circuit and motor evidence after power, ground and command are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Cooling Fan - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an electric cooling fan IS fitted on every form in this range (fan and module form follow the engine / tow package); no fan number was verified in this build, so none is printed - a fan is condemned on proven power, ground and module-command evidence at the fan, never on an overheat symptom alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Cooling Fan - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an engine cooling fan IS fitted on every form in this range (electric fan form follows the cooling package); no fan number was verified in this build - a fan is condemned on proven circuit and motor evidence after power, ground and command are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'cooling-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Cooling Fan - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Cooling Fan - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an electric cooling fan assembly IS fitted on every form in this range; no fan number was verified in this build, so none is printed - a fan is condemned on proven power, ground, control and motor evidence after fuse/relay/module checks, never on overheating alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25871,26064,26375,26498,26734,26963,27180,27397,27614,27828,28040,28232,28457,28660,28860,29061,29438,29592,29804,30010,30230,30460,30643,30840,30987]);

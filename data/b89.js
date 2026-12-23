@@ -316,7 +316,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Fuel Requirements (pp.281-282) and Fluids table (p.283) state the 3.6L is designed for <b>high-quality unleaded regular gasoline, 87 octane (R+M)/2, 0-15% ethanol</b>; <b>premium provides no benefit</b> in this engine; <b>do NOT use E-85, gasoline containing methanol, or blends over 15% ethanol</b>; TOP TIER Detergent Gasoline is recommended and MMT is not recommended. Heavy knock means a dealer visit immediately. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [9200,19067,19349]);
-RPF_REGISTER("g|1413", [
+RPF_REGISTER("g|1412", [
 {
 partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Kia Sorento 2.5L (Replace Every 96,000 Miles) — Number HELD From The Book',
@@ -358,7 +358,7 @@ rows: [
 companion: 'Set of 4 — the quantity the job needs. Schedule reporting of the 2027 books (read this run) puts Hybrid plug replacement at the same <b>48,000 mi</b> as the gas car. <b>Held honestly:</b> no plug number or gap for the G2.5 T-GDi HEV was verified from a Kia primary source this run, so none is printed, and the gas car\'s held status is not borrowed as a number. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [14999,15000,17429,17446]);
-RPF_REGISTER("g|1435", [
+RPF_REGISTER("g|1434", [
 {
 partId: 'washer-fluid', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Windshield Washer Fluid — 2025 Toyota Grand Highlander Hybrid (Washer Fluid Only — Capacity HELD)',
@@ -400,7 +400,7 @@ rows: [
 companion: 'Washer fluid only in the washer reservoir (under the hood, item 6 in the 2025 manual\'s engine-compartment overview) — never engine coolant additive or antifreeze. The manual covers the windshield washer system and its heated jets but prints no tank capacity for the 2025 car in the sections read this run, so the capacity stays HELD rather than borrowed from secondary web figures. Fill to the neck and check whenever the oil level is checked. Grey rows.'
 }
 ], [15274,15348,15608,15761]);
-RPF_REGISTER("g|1476", [
+RPF_REGISTER("g|1475", [
 {
 partId: 'headlight-bulb', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Headlights / Exterior Lights — 2025 BMW X7 (All LED, Book p.392 — No Replaceable Bulb)',
@@ -442,7 +442,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X7 Owner\'s Manual (part no. 01405A7B198 - II/23), Lights and bulbs, p.381</b> — <b>all headlights and other lights use at least LED technology</b>, and in the event of a fault the manufacturer recommends having the work performed by an authorized or qualified service partner — there is <b>no replaceable bulb</b> to order for this car. The same section covers the headlight glass: the inside can fog in cool or humid weather and clears with the lights on; persistent water droplets mean the headlight needs checking, not a bulb. Do not order a halogen or HID capsule for this car on the strength of a generic bulb guide. Assembly numbers stay held (see the headlight-assembly entry), order by VIN. Grey rows are placeholders only.'
 }
 ], [15499,15720,16598,25115]);
-RPF_REGISTER("g|1561", [
+RPF_REGISTER("g|1560", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Pilot', y0: 2026, y1: 2026,
 title: 'TPMS Sensor — 2026 Honda Pilot (Number HELD)',
@@ -464,7 +464,7 @@ rows: [
 companion: 'Held honestly: the live 2025 CX-5 entry held the TPMS sensor number and this run verified none for the 2026 car, so none is printed. One sensor per wheel; stems, seals and nuts are serviced with the sensor, and a sensor swap is finished with the car\'s relearn procedure. A light that flashes at start-up before staying on is a system/sensor fault, not low pressure. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17719,17898]);
-RPF_REGISTER("g|1762", [
+RPF_REGISTER("g|1761", [
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Brake Hoses — 2026 Toyota Tacoma 2.4L Turbo (DOT 3 / DOT 4 System — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
@@ -566,7 +566,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake hose part number, routing or length naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Hoses are position-specific (front/rear, left/right) — confirm by position and VIN. <b>Carried, labelled:</b> the existing 2025 brake-fluid entry records <b>GM approved DOT 4</b> fluid from the 2025 manual — the fluid this hose carries — and the live 2026 Sierra 3500HD layer holds hoses on this same held basis; both carried as labelled context only, never as a 2025 hose number. Grey rows are placeholders only.'
 }
 ], [22003,22049,22087,22131,22174,22249,22293,22320,25747,25767]);
-RPF_REGISTER("g|1938", [
+RPF_REGISTER("g|1937", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

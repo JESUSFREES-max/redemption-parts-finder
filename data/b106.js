@@ -304,7 +304,7 @@ rows: [
 companion: 'Spec entry, <b>carried</b> from the verified 2024–2025 Prologue layer, in Honda\'s own words: <b>the vehicle has no spare tire, no tire changing equipment, and no place to store a tire</b>. With 255/60R19 or 275/45R21 tires, <b>only textile traction devices, such as tire snow socks</b>, proper size, drive axle only — steel chains are not the book answer. <b>Trap:</b> a donut-spare listing for this car has no factory well, jack or lug wrench behind it, and load rating matters on a heavy EV. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
 ], [10869,10940,21204]);
-RPF_REGISTER("g|1067", [
+RPF_REGISTER("g|1066", [
 {
 partId: 'fuel', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Ram 2500 6.4L HEMI (87 Octane, E15 Max, No E-85)',
@@ -346,7 +346,7 @@ rows: [
 companion: 'Manual pp.378-380 and p.384: <b>87 octane, 0-15% ethanol, do not use E-85</b>, no methanol/MMT, TOP TIER recommended, no CNG/LP conversions. No premium requirement printed. Grey rows.'
 }
 ], [11926,12108,12285,12466]);
-RPF_REGISTER("g|1411", [
+RPF_REGISTER("g|1410", [
 {
 partId: 'tpms-sensor', make: 'Lexus', model: 'ES', y0: 2025, y1: 2025,
 title: 'TPMS Sensor — 2025 Lexus ES — HELD (2025 Fitment Not Verified This Run)',
@@ -388,7 +388,7 @@ rows: [
 companion: 'The 2025 Sorento gas Owner Manual sections read print <b>no TPMS sensor number or frequency</b> — 2025 sensor fitment is HELD, not extended from a maker catalog by one model year on inference. The book does put tire pressure on the Owner maintenance schedule (check all tires including the spare at least monthly, pressures per the Specifications tire table in the tire entry). Confirm the sensor by VIN before ordering; a sensor for another market or generation is not interchangeable on this evidence. Grey rows.'
 }
 ], [14881,14939,14980,15024]);
-RPF_REGISTER("g|1425", [
+RPF_REGISTER("g|1424", [
 {
 partId: 'ignition-coils', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Honda Passport (3.5L V6, Honda 30520-5G0-A01, Superseded by 30520-5G0-S01)',
@@ -410,7 +410,7 @@ rows: [
 companion: 'Coil-on-plug, one coil per cylinder, sold singly. Honda <b>30520-5G0-A01, superseded by 30520-5G0-S01</b> — the number already verified for the 2017-2025 Ridgeline in this catalog\'s depth build; the 2025 Owner\'s Manual prints no coil number (disclosed), so this 2025-scope entry carries the catalog\'s existing Ridgeline verification forward at the new year scope and adds nothing new. Swap-test a suspect coil to another cylinder and see whether the misfire follows it before buying. Grey rows.'
 }
 ], [15139,15192]);
-RPF_REGISTER("g|1453", [
+RPF_REGISTER("g|1452", [
 {
 partId: 'ac-refrigerant', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Porsche Macan (R1234yf Class — Charge Amount HELD, Read the Underhood Label)',

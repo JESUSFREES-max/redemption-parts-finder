@@ -247,7 +247,7 @@ rows: [
 companion: 'There is <b>no standalone thermostat to order for this engine</b>: on the A25A-FKS the thermostat function lives in the <b>water inlet housing serviced as one assembly with the electric water pump under PNC 16032</b> — the design verified in this catalog for this same engine in the RAV4 (AISIN WPT-207 / OEM family 16032-25010 and successors). The NX-specific housing suffix was not separately pinned, so the design is headlined rather than a guessed suffix. Listings selling a loose wax thermostat for this car should be treated with suspicion; a temperature-control fault is diagnosed at the pump/housing assembly and its control circuit. Grey rows are placeholders for the housing assembly only.'
 }
 ], [4333,5539,5786]);
-RPF_REGISTER("g|1045", [
+RPF_REGISTER("g|1044", [
 {
 partId: 'power-steering-fluid', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Power Steering Fluid — 2024 Ford F-350 (Hydraulic, MERCON LV XT-10-QLVC)',
@@ -269,7 +269,7 @@ rows: [
 companion: 'Manual Hydraulic Power Steering section, variant All fill as required: <b>MERCON LV WSS-M2C938-A, XT-10-QLVC</b>. Same LV as transfer case, NOT transmission ULV and not generic power-steering fluid by assumption. Pump/gear/hoses HELD. Grey rows.'
 }
 ], [11708,11756]);
-RPF_REGISTER("g|1060", [
+RPF_REGISTER("g|1059", [
 {
 partId: 'wiper-blades', make: 'Toyota', model: 'Tundra', y0: 2025, y1: 2025,
 title: 'Wiper Blades — 2025 Toyota Tundra Gas (Sizes HELD; No DIY Blade Line)',
@@ -291,7 +291,7 @@ rows: [
 companion: 'Guide charts pp.40-44: wiper blades <b>I at every 5,000-mile column</b>; p.49 no cracking, splitting, wear, contamination or deformation, clear windshield without streaking or skipping. Manual contents p.163 wipers and washer p.200. Lengths, connector, beam vs conventional HELD. Grey rows.'
 }
 ], [11889,12187]);
-RPF_REGISTER("g|1157", [
+RPF_REGISTER("g|1156", [
 {
 partId: 'oil-filter', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Cadillac CT5 (Three Engines — Numbers HELD by VIN)',
@@ -313,7 +313,7 @@ rows: [
 companion: 'Book requires oil <b>and filter</b> together, with-filter capacities p.379, but <b>2025 book prints no replacement-part numbers at all</b> (no PF numbers in text). HELD for GM catalog by VIN: LSY K / L3B L / LF4 P not assumed shared, 2020-2024 PF66/PF63 catalog entries not carried forward on habit — interchange <b>NEEDS CONFIRMATION</b>. Drain-plug seal audit owed. Grey rows.'
 }
 ], [12431,12581]);
-RPF_REGISTER("g|1405", [
+RPF_REGISTER("g|1404", [
 {
 partId: 'belt-tensioner', make: 'Nissan', model: 'Armada', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Drive Belt Auto Tensioner — 2025 Nissan Armada 3.5L — HELD',
@@ -335,7 +335,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tensioner number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2022-2025 entry — so none is printed. A weak tensioner takes the new belt with it: check bearing play and tensioner travel whenever the belt is off, and confirm the part by VIN. Grey rows are placeholders only.'
 }
 ], [14801,17188]);
-RPF_REGISTER("g|1892", [
+RPF_REGISTER("g|1891", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wheel Bolts / Lug Torque — 2026 Mercedes-Benz EQE Sedan (150 Nm / 111 lb-ft, After 80 Nm First Pass — CARRIED From The Live 2023–2025 Layer)',
@@ -357,7 +357,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this torque is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s wheel-change procedure states: slide the wheel onto the centering pin, tighten the bolts evenly in a diagonal pattern in the order 1 to 5, first to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This SUV uses wheel BOLTS, not lug nuts. Never oil or grease the threads; tighten fully only with the vehicle on the ground, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap carried from the live layer:</b> 150 Nm was verified in the EQE SUV\'s own manual — it was not assumed from the EQS SUV, even though the bigger SUV\'s book prints the same figure. <b>Held:</b> the bolt\'s own Mercedes-Benz part number — not published in the owner\'s literature, in the live layer or this run. Grey rows.'
 }
 ], [24098,24146]);
-RPF_REGISTER("g|1994", [
+RPF_REGISTER("g|1990", [
 {
 partId: 'thermostat-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Thermostat O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -600,7 +600,7 @@ rows: [
 companion: '<b>Held honestly:</b> a thermostat O-ring / seal IS fitted at the thermostat housing on both engines in this range (seal form follows the engine fitted); no seal number was verified in this build, so none is printed - the seal is renewed whenever the housing is opened, never reused. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26000,26121,26381,26573,26755,26972,27189,27497,27623,27837,28049,28241,28466,28669,28867,29070,29281,29693,30019,30239,30467,30847,31061,31195]);
-RPF_REGISTER("g|2037", [
+RPF_REGISTER("g|2034", [
 {
 partId: 'fuel-pump', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Pump — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
