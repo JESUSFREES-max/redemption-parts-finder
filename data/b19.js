@@ -392,7 +392,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a front pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its front pad number the same way and records the 2025 book’s brake limits — <b>pad wear limit 0.04 in (1 mm)</b>, pedal free play 1-6 mm — which are vehicle-level figures for the 2025 car. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records front pad kit 04465-02530 on Toyota’s FMPC joint AXUH/GSU row (hybrid and gas shared front brakes in that layer, with shim kit 04945-02311 and fit kit 04947-0E010); whether that number carries to 2025 is <b>NEEDS CONFIRMATION by VIN</b> — it is not printed here as the 2025 number. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [25204,25242]);
-RPF_REGISTER("g|1982", [
+RPF_REGISTER("g|1981", [
 {
 partId: 'key-fob', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Key Fob / Smart Key — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -632,8 +632,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a remote key fob IS fitted on every form in this range (fob form follows the trim - remote-start and passive-entry forms differ; the fob battery is covered in the key-fob-battery entry); no fob number was verified in this build, so none is printed - a fob is condemned on proven battery and signal evidence first, and a replacement fob needs programming to the truck, planned into the same job. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Key Fob / Smart Key - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Intelligent Key differs by button count and trim in this range, and a new key is a programming job, not just a part; no key number was verified for the full range in this build, so none is printed - the key is matched by VIN and button count, and programming is priced with the job. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25961,26235,26657,26886,27103,27325,27535,27748,27974,28177,28380,28594,28792,28996,29178,29369,29493,29728,29936,30153,30374,30571,30768,30954]);
+], [25961,26235,26657,26886,27103,27325,27535,27748,27974,28177,28380,28594,28792,28996,29178,29369,29493,29728,29936,30153,30374,30571,30768,30954,31133]);
 RPF_REGISTER("g|2002", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -846,7 +856,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant flange sealing applies to the engines in this range (seal form follows the engine); no seal size or number was verified in this build, so none is printed - every disturbed flange gets a new seal, and a seep at the flange is proven by pressure-test trace evidence first. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25997,26109,26378,26570,26740,26969,27186,27494,27620,27834,28046,28238,28463,28666,28864,29067,29278,29684,30016,30236,30508]);
-RPF_REGISTER("g|2140", [
+RPF_REGISTER("g|2139", [
 {
 partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Half Shaft / Drive Axle (general view) - 2018-2024 Toyota Camry (HELD)',

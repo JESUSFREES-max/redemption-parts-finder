@@ -1229,8 +1229,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: roadside tire repair on this truck is by the fitted spare (see the spare-tire entry) - a plug / sealant kit is an owner-carried extra, not factory fitted equipment with a GM number. No kit product was verified in this build, so none is printed; a plug repair is a get-home measure only, and the tire is inspected inside at the first shop visit. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Tire Repair Kit - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a tire repair (sealant) kit is fitted only on forms without a spare, and equipment differs by trim in this range; no kit number was verified in this build, so none is printed - check whether the actual vehicle carries a spare or a kit before ordering, and note sealant has an expiry date. Confirm by VIN / equipment before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29006,29203,29392,29514,29746,30175,30396,30588,30788,30974]);
+], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29006,29203,29392,29514,29746,30175,30396,30588,30788,30974,31140]);
 RPF_REGISTER("g|1533", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
@@ -1319,7 +1329,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
 ], [22909,23174]);
-RPF_REGISTER("g|1983", [
+RPF_REGISTER("g|1982", [
 {
 partId: 'battery-terminal-ends', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Battery Terminal Ends — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1791,9 +1801,19 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> chassis lubrication specification for this range is largely sealed-for-life joints with service points following the form fitted; no figure was verified in this build, so none is printed as settled - the owner manual is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Chassis Lubrication (Spec) - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> chassis lubrication on this range is a specification, not a stocked part: the grease type follows the owner manual / factory service information for the actual vehicle (the 2025 single-year entry in this catalog carries its own verified grease spec); no product number was verified for the full range in this build, so none is printed. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28949,29157,29347,29487,29702,29908,30121,30342,30547,30739]);
-RPF_REGISTER("g|2080", [
+], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28949,29157,29347,29487,29702,29908,30121,30342,30547,30739,31124]);
+RPF_REGISTER("g|2079", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1943,9 +1963,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> liftgate support struts ARE fitted (powered-liftgate forms use a different spindle drive arrangement - the tailgate form on the actual car is the referee); no strut number was verified in this build - struts are renewed in pairs on proven holding evidence, and a liftgate is never propped as a repair. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Liftgate Support Strut - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> liftgate support differs between manual and power liftgate forms in this range (gas struts vs the power drive unit); no strut or drive number was verified for the full range in this build, so none is printed - struts are replaced in pairs on manual gates. Confirm gate type and VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26451,26655,26860,27014,27231,27679,27970,28150,28533,28749,29195,29352,29490,29911,30126]);
-RPF_REGISTER("g|2091", [
+], [26451,26655,26860,27014,27231,27679,27970,28150,28533,28749,29195,29352,29490,29911,30126,31128]);
+RPF_REGISTER("g|2090", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -304,7 +304,7 @@ rows: [
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
 ], [22390,22456]);
-RPF_REGISTER("g|1971", [
+RPF_REGISTER("g|1970", [
 {
 partId: 'door-lock-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Door Lock Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -556,7 +556,7 @@ rows: [
 companion: '<b>Held honestly:</b> door lock actuators ARE fitted in each door on every form in this range (form follows the door and latch fitted); no actuator number was verified in this build, so none is printed - an actuator is condemned on proven power/ground at the latch and failed motor evidence after switch and wiring are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25924,26147,26400,26622,26791,27060,27296,27506,27727,27939,28109,28564,28703,28905,29101,29311,29460,29629,29854,30055,30275,30494,30680,30878,30989]);
-RPF_REGISTER("g|1975", [
+RPF_REGISTER("g|1974", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Headlight Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1112,7 +1112,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: rear differential fluid for this truck rides with the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; the automatic locking differential (G80) fitted to many forms in this range is a mechanical locker, and whether its fluid differs is decided by the fluid entry and the axle fitted, never assumed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26013,27636,27849,28479,28931,29419,30096,30317,30532,30720,30913]);
-RPF_REGISTER("g|2136", [
+RPF_REGISTER("g|2135", [
 {
 partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Coolant Flange / Outlet - 2018-2024 Toyota Camry (HELD)',
@@ -1134,7 +1134,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant outlet/flange IS fitted at the cylinder-head coolant joint (form differs by engine); its number was not verified in this build - a flange is condemned on proven leak evidence at its joint after its seal is proven, and a plastic flange that has heat-cycled is renewed with its seal, never resealed alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29597,29815]);
-RPF_REGISTER("g|2151", [
+RPF_REGISTER("g|2150", [
 {
 partId: 'front-axle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Front Axle Fluid (general view) - 2016-2021 Honda Civic (HELD)',

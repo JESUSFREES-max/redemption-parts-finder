@@ -822,7 +822,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a radiator part number to the 2026 BRZ — the 2026 Getting Started Guide (read first-hand this run) shows the radiator cap in the engine-compartment layout but prints no radiator number. None is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
 }
 ], [22748,22797]);
-RPF_REGISTER("g|2084", [
+RPF_REGISTER("g|2083", [
 {
 partId: 'inverter-water-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Water Pump - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -874,7 +874,7 @@ rows: [
 companion: '<b>Held honestly:</b> an inverter / power-electronics coolant pump IS fitted on the electrified forms only (PowerBoost hybrid and Lightning; gasoline-only forms have no inverter circuit); no pump number was verified in this build - the pump is condemned on proven command, power, ground and flow testing, and air-lock after coolant work is ruled out first. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26501,29272,29587,30005,30225]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2105", [
 {
 partId: 'engine-specs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Specifications - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1044,5 +1044,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine specifications for this range follow the engine fitted; no figure was verified in a primary Mopar source read in this build, so none is printed as settled - the factory service information for the actual engine is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Engine Specifications - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine specifications (torque, clearances, capacities) differ between the two engines in this range and are taken from the factory service information for the exact engine at the time of the job; no specification figures are printed in this build rather than risk a wrong figure - a spec is only as good as its source, and the engine fitted to the actual vehicle is the referee. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28944,29343,29531,29902,30113,30334,30734]);
+], [26644,26847,27001,27218,27427,27667,27880,28345,28523,28741,28944,29343,29531,29902,30113,30334,30734,31122]);

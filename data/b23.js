@@ -641,7 +641,7 @@ rows: [
 companion: '<b>Held honestly:</b> washer pump(s) ARE fitted - this car washes both the windshield and the rear window (Honda Newsroom 2016 CR-V Specifications & Features lists a Reverse-Linked Intermittent Rear Window Wiper/Washer on every trim, and the 2016 CR-V Owners Manual covers refilling window washer fluid and the washer controls). Trap, stated so it is not misread: the one Honda dealer catalog washer pump page read in full in this build via AutoNation Parts catalogues its pump generically as CR-V/Civic with no model-year tie at all - that pump belongs to earlier cars and does NOT verify a 2016 CR-V number, so it is not printed here. No Honda dealer catalog page tying a washer pump number to the US 2016 CR-V was read. Confirm front vs rear feed and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25437,26465]);
-RPF_REGISTER("g|2032", [
+RPF_REGISTER("g|2031", [
 {
 partId: 'purge-control-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Purge Control Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -883,7 +883,7 @@ rows: [
 companion: '<b>Held honestly:</b> an EVAP purge control valve IS fitted on both engines in this range; no valve number was verified in this build, so none is printed - a purge valve is condemned on proven stuck-open / stuck-closed or coil evidence (a stuck-open valve impersonates a vacuum leak and a tank-pressure fault). (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26058,26348,26547,26712,26929,27146,27363,27580,27794,28008,28217,28424,28627,28828,29030,29224,29405,29559,29976,30195,30428,30609,30809,31029]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2038", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oil Filter Housing Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -438,7 +438,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no 2026 rear blade size or number was primary-verified this run. <b>Body-style trap:</b> the E-Class sedan has no rear wiper — a rear blade belongs to the wagon cars (the E 450 4MATIC All-Terrain and, new for 2026 in EPA listings, the AMG E 53 wagon) only; a sedan listing for a rear blade is wrong. Match the blade coming off the car or confirm by VIN. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [22829,22875,22997]);
-RPF_REGISTER("g|1976", [
+RPF_REGISTER("g|1975", [
 {
 partId: 'tail-light-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tail Light Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -678,5 +678,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tail light assemblies ARE fitted on every form in this range (left and right forms differ); no assembly number was verified in this build, so none is printed - an assembly is condemned on proven lens or internal-circuit evidence after bulbs, sockets and wiring are proven, because socket corrosion impersonates a dead assembly. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Tail Light Assembly - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Tail Light Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the tail lamps on this range are separate body-side and liftgate pieces, and left differs from right; no lamp assembly number was verified for the full range in this build, so none is printed - order the piece and side actually damaged, confirmed by VIN. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25933,26221,26460,26680,26871,27088,27310,27520,27741,27956,28161,28581,28780,28983,29197,29384,29517,29716,29922,30137,30358,30559,30755,30941]);
+], [25933,26221,26460,26680,26871,27088,27310,27520,27741,27956,28161,28581,28780,28983,29197,29384,29517,29716,29922,30137,30358,30559,30755,30941,31131]);

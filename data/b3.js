@@ -457,7 +457,7 @@ rows: [
 companion: 'Ford 2026 Transit Order Guide (Ford media site, fromtheroad.ford.com, 04/01/26 and 04/30/26 updates, read first-hand this run) Major Product Changes: <b>Keyless push button Start standard on all models</b> for 2026, and the standard-equipment pages list Push-Button Start on every series (Intelligent Access with push-button start on Passenger Van XLT). No 2026 fob or transmitter number was read first-hand this run, so none is printed. A replacement fob is a programming job, not just a part sale — budget the provisioning procedure and confirm by VIN. (The fob BATTERY is its own entry in this batch.) Grey rows, hunts owed.'
 }
 ], [22568,22655,22701]);
-RPF_REGISTER("g|1953", [
+RPF_REGISTER("g|1952", [
 {
 partId: 'wheel-hub-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wheel Hub Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -509,7 +509,7 @@ rows: [
 companion: '<b>Held honestly:</b> wheel hub/bearing assemblies ARE fitted (front and rear forms differ); their numbers were not verified in this build - a hub is condemned on proven play or roughness evidence by corner, after tire and brake causes are proven out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25882,26135,26394,29617,29842]);
-RPF_REGISTER("g|2058", [
+RPF_REGISTER("g|2057", [
 {
 partId: 'fuel-tank', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Tank — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
