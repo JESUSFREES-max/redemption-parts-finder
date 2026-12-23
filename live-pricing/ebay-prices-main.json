@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T06:12:43.224Z",
+ "generatedAt": "2026-12-23T09:40:15.635Z",
  "source": "ebay-browse-api",
  "dryRun": false,
  "marketplace": "EBAY_US",
@@ -17,7 +17,7 @@
    "itemUrl": "https://www.ebay.com/itm/206756614481?_skw=XTOOL+D7+bidirectional+scan+tool&hash=item3023a79151%3Ag%3A5oQAAeSwkrhrGK9E&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
    "listingsConsidered": 11,
    "listingsRejectedByGuard": 39,
-   "fetchedAt": "2026-12-22T21:26:52.345Z"
+   "fetchedAt": "2026-12-23T09:40:15.635Z"
   },
   "Mityvac MV8000 vacuum brake bleeder kit": {
    "fromPrice": 56.55,
@@ -27,9 +27,9 @@
    "itemId": "v1|880209644259|0",
    "title": "Mityvac MV8000 Automotive Test & Bleed Kit Vacuum Pump Brake Bleeder NEW SEALED",
    "itemUrl": "https://www.ebay.com/itm/880209644259?_skw=Mityvac+MV8000&hash=itemccf0954ae3%3Ag%3AbXIAAeSwozxrIajy&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
-   "listingsConsidered": 29,
-   "listingsRejectedByGuard": 20,
-   "fetchedAt": "2026-12-22T21:26:52.345Z"
+   "listingsConsidered": 28,
+   "listingsRejectedByGuard": 21,
+   "fetchedAt": "2026-12-23T09:40:15.635Z"
   },
   "Gloveworks HD 8 mil nitrile gloves": {
    "fromPrice": 21.99,
@@ -40,8 +40,8 @@
    "title": "Gloveworks 8 mil Disposable HD Nitrile Gloves, Pack of 100, XLarge, Green",
    "itemUrl": "https://www.ebay.com/itm/176936659689?_skw=Gloveworks+HD+8+mil+nitrile+gloves&hash=item29323f2ae9%3Ag%3AvuAAAeSwTTNpCPKC&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
    "listingsConsidered": 29,
-   "listingsRejectedByGuard": 14,
-   "fetchedAt": "2026-12-22T21:26:52.345Z"
+   "listingsRejectedByGuard": 12,
+   "fetchedAt": "2026-12-23T09:40:15.635Z"
   },
   "itm:406791747456": {
    "fromPrice": 149.99,
@@ -52,7 +52,7 @@
    "title": "HERCULES 20V Brushless 1/2\" Impact Wrench 1200 FT LBS (Tool Only) HCB86B2 New!!",
    "itemUrl": "https://www.ebay.com/itm/406791747456?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050",
    "condition": "New",
-   "fetchedAt": "2026-12-22T21:26:52.345Z"
+   "fetchedAt": "2026-12-23T09:40:15.635Z"
   },
   "itm:197038409385": {
    "fromPrice": 197.99,
@@ -63,7 +63,7 @@
    "title": "US Seller - More savings inside Thermal Master P2 Thermal Imaging Camera",
    "itemUrl": "https://www.ebay.com/itm/197038409385?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050",
    "condition": "New",
-   "fetchedAt": "2026-12-22T21:26:52.345Z"
+   "fetchedAt": "2026-12-23T09:40:15.635Z"
   },
   "itm:266563967601": {
    "fromPrice": 69.99,
@@ -74,7 +74,7 @@
    "title": "TOMLOV DM9 7\" LCD Digital Coin Microscope 1200X 12MP Soldering Microscope Camera",
    "itemUrl": "https://www.ebay.com/itm/266563967601?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050",
    "condition": "New",
-   "fetchedAt": "2026-12-22T21:26:52.345Z"
+   "fetchedAt": "2026-12-23T09:40:15.635Z"
   },
   "itm:285197283354": {
    "fromPrice": 389.9,
@@ -83,21 +83,21 @@
    "shipping": 0,
    "itemId": "v1|285197283354|0",
    "title": "VEVOR Portable 3/4 HP Refrigerant Recovery Machine for Vapor Liquid Refrigerant",
-   "itemUrl": "https://www.ebay.com/itm/285197283354?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8vfxvE%2FUVHSaadTmplIRtkyMqpuvhYAX9q%2B%2B5h62lqhGS6oUmhqKnE9sIvjbuu7JOekJjiD3i0XXPqO4ck3CTDVDyRhBNs0r9ff7THaT1JfTjA5%2BJx4ucPSjoHE3TQruYDRmyijjADvkomorF8dSUpH261GOQZAnT3rSN81nZoV9X3OF9a5EfQcvXTxqYo3gE%3D",
+   "itemUrl": "https://www.ebay.com/itm/285197283354?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8vfxvE%2FUVHSaadTmplIRtkyMqpuvhYAX9q%2B%2B5h62lqhDglcJfq1dQ4k6BBRTbowYf1nFKXZbfGJZE%2BeLFyElKe4kXeLYxcZ0N7vKrBXlIK%2Fo4RZzwj646%2FErqalJn05CyJ8sHlvTHOa35iTCUfc%2B2dhjrJHZ58wbML7cxmeqEfqOSf6XCc8ulbXCDNwELluWY%3D",
    "condition": "New",
-   "fetchedAt": "2026-12-22T21:26:52.345Z"
+   "fetchedAt": "2026-12-23T09:40:15.635Z"
   }
  },
  "missing": {
-  "16pt business cards 200 full color both sides": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
-  "TOPDON BT200 battery tester alternator": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
-  "Fluke 87V industrial multimeter": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
-  "NOCO Boost X GBX155 4250A jump starter": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
-  "Hercules 20V cordless inflator Harbor Freight": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
-  "Hercules 20V LED work light Harbor Freight": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
-  "Hercules 20V brushless high torque impact wrench 1/2 inch Harbor Freight": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
-  "Daytona 3 ton low profile super duty floor jack": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
-  "GearWrench 80944 master mechanics tool set": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
-  "itm:176617318970": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }"
+  "16pt business cards 200 full color both sides": "no new Buy-It-Now listing with known shipping returned",
+  "TOPDON BT200 battery tester alternator": "search returned 50 listing(s) but none passed the product-title guard — no product-true price",
+  "Fluke 87V industrial multimeter": "search returned 50 listing(s) but none passed the product-title guard — no product-true price",
+  "NOCO Boost X GBX155 4250A jump starter": "search returned 50 listing(s) but none passed the product-title guard — no product-true price",
+  "Hercules 20V cordless inflator Harbor Freight": "no new Buy-It-Now listing with known shipping returned",
+  "Hercules 20V LED work light Harbor Freight": "search returned 21 listing(s) but none passed the product-title guard — no product-true price",
+  "Hercules 20V brushless high torque impact wrench 1/2 inch Harbor Freight": "no new Buy-It-Now listing with known shipping returned",
+  "Daytona 3 ton low profile super duty floor jack": "search returned 3 listing(s) but none passed the product-title guard — no product-true price",
+  "GearWrench 80944 master mechanics tool set": "search returned 1 listing(s) but none passed the product-title guard — no product-true price",
+  "itm:176617318970": "Browse API returns 404 at both getItem and getItemByLegacyId — API cannot see this listing, so no price is shown"
  }
 }
