@@ -917,7 +917,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971129620</b> (revisions A / B) is the one long panel element verified in this catalog for every 971 engine at 2017-2023, with MAHLE LX 6118 / LX 6232 recorded there as the maker crosses for the same element class. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s element (97011022001) is a different, smaller filter and will not fit the 971 airbox; do not assume it fits the 972 either. Porsche\'s schedule in the live layer replaces the element at 80,000 miles / 4 years — carried as schedule context only. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23414,23444,23454,23464,23524,23564,23604,23614,24265,24295,24305,24315]);
-RPF_REGISTER("g|2018", [
+RPF_REGISTER("g|2014", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electric Parking Brake Actuator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (NOT EQUIPPED)',
@@ -939,7 +939,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: the parking brake on this range is a conventional cable-operated system on the rear drum brakes - there is no electric parking brake actuator fitted on this range to buy. Confirm by VIN before ordering.'
 }
 ], [26126,31261]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2035", [
 {
 partId: 'ac-compressor-oil', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'A/C Compressor Oil — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1191,7 +1191,7 @@ rows: [
 companion: '<b>Held honestly:</b> A/C compressor oil IS fitted in the air conditioning system in this range (oil type and quantity follow the compressor fitted and the factory service information); no oil specification was verified in this build, so none is printed - oil is added only in the quantity the factory procedure states for the component replaced, never by guesswork. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394,28551,28774,28979,29192,29381,29507,29741,29949,30167,30388,30584,30781,30967,31136,31241]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2062", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Brake Shoes - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1353,7 +1353,7 @@ rows: [
 companion: '<b>Held honestly:</b> the rear service brakes on this range are ventilated discs with an electronic parking brake (parking-brake pad/shoe arrangement follows the caliper fitted); no shoe/pad number was verified in this build, so none is printed - do not order drum-style rear shoes for this car without VIN confirmation of the exact rear brake fitted. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1855-1857). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26616,26762,27047,27264,27473,27696,27907,28077,28284,28674,28879,29075,29287,30026,30470,31064]);
-RPF_REGISTER("g|2129", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'inverter-radiator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Inverter Radiator - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

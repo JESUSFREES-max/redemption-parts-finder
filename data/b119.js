@@ -773,7 +773,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and states the split that governs it — the gas L8T runs a gasoline fuel system, while the Duramax supplement covers <b>diesel fuel, biodiesel limits, water-in-fuel and a replaceable fuel filter on a Fuel Filter Life system</b>, so a high-pressure diesel injection supply is not a gasoline in-tank pump application — and the live 2025 layer\'s fuel-tank entry records tank sizes splitting by cab, bed and engine; both carried as context only, never as a 2025 pump source. Pump fitment follows engine, tank and VIN; never cross L8T and L5P fuel parts. Grey rows are placeholders only.'
 }
 ], [25781,25799]);
-RPF_REGISTER("g|1957", [
+RPF_REGISTER("g|1955", [
 {
 partId: 'power-steering-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Power Steering Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -865,7 +865,7 @@ rows: [
 companion: '<b>Held honestly:</b> a hydraulic power steering pump IS fitted on both engines in this range (form follows the engine fitted); no pump number was verified in this build, so none is printed - a pump is condemned on proven pressure / flow evidence after fluid, belt and hose causes are ruled out, never on noise alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25917,27662,27875,28103,28305,28697,28899,29456,31231]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1007,7 +1007,7 @@ rows: [
 companion: '<b>Held honestly:</b> universal joints ARE fitted in the propeller shaft(s) in this range (count follows the drive fitted); no joint number was verified in this build, so none is printed - a joint is condemned on proven play, stiffness or rust-bleed evidence at that joint, measured at the shaft. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26426,26829,26983,27633,27846,28477,28929,29417,30093,30314,30530,30718,30911,31297]);
-RPF_REGISTER("g|2090", [
+RPF_REGISTER("g|2086", [
 {
 partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Light Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 air-filter number, so none is printed. The 2026 Getting Started Guide (Subaru of America, read first-hand this run) shows the air cleaner element in the engine-compartment layout but prints no number. This catalog headlines <b>Subaru 16546AA170</b> at the <b>2025</b> scope, carried there from the live 2022-2024 BRZ entry — that scope is pointed at, not stretched: confirm the 2026 number by VIN or by matching the element removed. <b>Traps, carried as warnings:</b> 16546AA16A is the Outback / Forester / Ascent element — NOT the BRZ — and 15208AA170 is this car oil filter, not its air filter. Grey rows are placeholders only.'
 }
 ], [22641,22762]);
-RPF_REGISTER("g|1968", [
+RPF_REGISTER("g|1966", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Filter Bracket Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -823,9 +823,19 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oil filter housing / adapter sealing applies on every engine in this range (the Pentastar carries the well-known oil-filter-and-cooler housing under the intake - its seals and the housing itself are the referee on that engine); no gasket number was verified in this build, so none is printed - a leak in the valley is proven at the housing seals before the housing is condemned. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Oil Filter Bracket Gasket - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil filter bracket / housing seal IS fitted on engines in this range so equipped; no seal number was verified in this build, so none is printed - a leak is proven at that bracket before it is condemned, never on a generic underbody oil film. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; all are chain-driven; turbocharged forms are the EcoBoost and diesel engines only; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1892-1895). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25983,26353,26605,26719,26936,27153,27370,27587,27801,28013,28268,28431,28634,28833,29037,29231,29566,29983,30202,30616]);
-RPF_REGISTER("g|2014", [
+], [25983,26353,26605,26719,26936,27153,27370,27587,27801,28013,28268,28431,28634,28833,29037,29231,29566,29983,30202,30616,31370]);
+RPF_REGISTER("g|2010", [
 {
 partId: 'breather-flange-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Breather Flange Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -897,7 +907,7 @@ rows: [
 companion: '<b>Held honestly:</b> crankcase breather sealing IS fitted on both engines in this range (form follows the engine and its PCV / breather arrangement); no gasket number was verified in this build, so none is printed - a breather joint leak is proven by cleaning and smoke evidence before parts are ordered, because oil mist at the joint is often a restricted PCV symptom, not a gasket failure. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26099,29788,29998,30450,30831,31047,31186]);
-RPF_REGISTER("g|2037", [
+RPF_REGISTER("g|2033", [
 {
 partId: 'clutch-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Clutch Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -999,7 +1009,7 @@ rows: [
 companion: '<b>Held honestly:</b> a clutch kit IS fitted on manual-transmission forms in this range only (automatic forms have no clutch kit); no kit number was verified in this build, so none is printed - a clutch is condemned on proven slip, release or disc-thickness evidence, and the kit is renewed as a set with the release bearing, never as a disc alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26181,26825,26979,27196,27405,28056,29249,29414,29881,31294]);
-RPF_REGISTER("g|2060", [
+RPF_REGISTER("g|2056", [
 {
 partId: 'inverter-coolant-hoses', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Coolant Hoses - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1051,7 +1061,7 @@ rows: [
 companion: '<b>Held honestly:</b> inverter coolant hoses ARE fitted on the electrified forms only (PowerBoost hybrid and Lightning low-temperature circuit; gasoline-only forms have none); no hose number was verified in this build - a hose is condemned on proven leak / deterioration evidence traced to the hose itself. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26567,29062,29593,30011,30231]);
-RPF_REGISTER("g|2079", [
+RPF_REGISTER("g|2075", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

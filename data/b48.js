@@ -380,7 +380,7 @@ rows: [
 companion: 'HELD honestly for 2026 — blade lengths and part numbers are held, exactly as the live prior-year layer holds them. Carried context, labelled: the live 2022–2025 BMW i4 entry records the replacement procedure the i4 Owner\'s Manual verifies: bring the wipers into the <b>fold-out position</b>, fold out and hold the arm firmly, <b>squeeze the retaining spring and fold up the wiper blade</b>, remove it forward from the detent, and insert the new blade in reverse order until it locks in place — never fold in or switch on a wiper with no blade installed, and make sure folded-out wipers are back on the windshield before opening the hood. No BMW source behind the live layer publishes the blade lengths, and no 2026 primary source read this run does either, so wiper-size aggregator figures are NOT printed here as fact — measure the blades coming off the car before ordering. Grey rows are placeholders only.'
 }
 ], [23633,23968]);
-RPF_REGISTER("g|2006", [
+RPF_REGISTER("g|2004", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -620,5 +620,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a PCV valve IS fitted on both engines in this range (valve form follows the engine fitted); no valve number was verified in this build, so none is printed - a valve is condemned on proven flow / rattle and oil-consumption evidence, because a restricted PCV pressurizes seals and gaskets and mimics gasket failures. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1868-1870). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'PCV Valve - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted on the gasoline engines in this range (form and location follow the engine fitted); no valve number was verified in this build, so none is printed - a valve is condemned on proven rattle/flow or oil-consumption evidence traced to that valve. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; all are chain-driven; turbocharged forms are the EcoBoost and diesel engines only; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1892-1895). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26057,26309,26492,26711,26928,27145,27362,27579,27790,28007,28216,28423,28626,28827,29029,29223,29558,29768,29975,30217,30406,30608,30808,31165]);
+], [26057,26309,26492,26711,26928,27145,27362,27579,27790,28007,28216,28423,28626,28827,29029,29223,29558,29768,29975,30217,30406,30608,30808,31165,31362]);

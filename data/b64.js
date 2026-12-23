@@ -736,7 +736,7 @@ rows: [
 companion: '<b>Held honestly:</b> no refrigerant type or charge weight naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed, and no R-1234yf/R-134a name or gram figure is borrowed from secondary guides or another model year. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records that the 2026 manual\'s Capacities table defers refrigerant type and charge to <b>the refrigerant label under the hood</b> — carried as corroboration of the label-governs rule only, never as a 2025 source. Read the label on YOUR truck before any A/C service; do not top up from a generic chart. Grey rows are placeholders only.'
 }
 ], [25700,25740,25760]);
-RPF_REGISTER("g|1950", [
+RPF_REGISTER("g|1948", [
 {
 partId: 'complete-transmission', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Complete Transmission — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -988,7 +988,7 @@ rows: [
 companion: '<b>Held honestly:</b> a complete transmission IS fitted on every form in this range (automatic and manual forms differ - the transmission fitted to the actual vehicle is the referee); no assembly number was verified in this build, so none is printed - a complete unit is considered only on proven internal failure evidence after fluid, control and external causes are ruled out. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25899,26184,26425,26528,26828,26982,27199,27408,27632,28059,28250,28476,28713,28928,29116,29252,29416,29644,29884,30092,30313,30529,30717,31110,31296]);
-RPF_REGISTER("g|1988", [
+RPF_REGISTER("g|1986", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose Connector & Clip — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1190,7 +1190,7 @@ rows: [
 companion: '<b>Held honestly:</b> the heater hose quick-connectors and clips on this range are the brittle point when hoses are disturbed; no connector number was verified in this build, so none is printed - connectors and clips are priced with any heater-hose job because they often do not survive removal. Confirm by VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batch 1867). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28470,28673,28871,29074,29285,29441,29697,30023,30243,30511,31144]);
-RPF_REGISTER("g|2030", [
+RPF_REGISTER("g|2026", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1392,7 +1392,7 @@ rows: [
 companion: '<b>Held honestly:</b> oxygen sensors ARE fitted in the exhaust in this range (positions follow the engine and bank fitted); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven response evidence at that position after wiring, heater-circuit and exhaust-leak causes are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26170,26630,26814,27069,27274,27705,27917,28131,28332,28535,28730,28956,29143,29332,29474,30299,30518,30703,30895,31289]);
-RPF_REGISTER("g|2105", [
+RPF_REGISTER("g|2101", [
 {
 partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Radiator Hoses (general view) - 2018-2024 Toyota Camry (HELD)',
