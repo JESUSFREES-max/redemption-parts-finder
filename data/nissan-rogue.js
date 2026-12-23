@@ -3305,5 +3305,245 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> 12V battery terminal ends ARE fitted on every form in this range (terminal form follows the battery and cable fitted, and the current-sensor-equipped negative cable is engine-management hardware, not a plain clamp); no terminal number was verified in this build, so none is printed - a terminal is condemned on proven voltage-drop evidence under load after cleaning and tightening are proven, and dielectric grease is added when assembling the connection. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Valve Cover Gasket - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a valve cover gasket IS fitted on both engines in this range (gasket form and spark-plug tube seals follow the engine fitted); no gasket number was verified in this build, so none is printed - an oil leak is proven to the cover gasket by cleaning, dye / visual trace evidence at the cover rail after PCV function is proven, because a restricted PCV pressurizes good gaskets. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Turbocharger - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Turbocharger - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Turbocharger - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a turbocharger IS fitted on the 1.5L VC-Turbo KR15DDT (2022-2025); the 2021 2.5L PR25DD is naturally aspirated and has NO turbocharger - the engine fitted is the referee. No turbo number was verified in this build, so none is printed - a turbo is condemned on proven boost-vs-command, shaft-play, oil-feed/return and actuator evidence after intake leaks and wastegate control are ruled out, never on a noise or underboost code alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Radiator Hoses - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hoses as a set follow the engine and cooling layout fitted in this range (the upper and lower hoses are also catalogued individually in this range); no set number was verified in this build, so none is printed - a hose is condemned on proven swelling, cracking, softness or leak evidence at the hose, and clamps are renewed when they no longer hold tension. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Electric Parking Brake Actuator - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electric parking brake actuators ARE fitted on the rear calipers of every form in this range; no actuator number was verified in this build, so none is printed - an actuator is condemned on proven apply/release current and position evidence after wiring, connector and caliper mechanical causes are ruled out, and the EPB is placed in service mode before rear brake work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Tie Rod End - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted on both sides in this range (thread and taper follow the steering rack fitted); no end number was verified in this build, so none is printed - an end is condemned on proven play evidence at the joint with the suspension loaded correctly, and toe is reset on an alignment after renewal. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rack & Pinion Steering Gear - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric power steering rack IS fitted on every form in this range (there is no hydraulic pump - see the power-steering-pump entry); no rack number was verified in this build, so none is printed - a rack is condemned on proven internal play, binding or assist-motor evidence after tie rods, column and wiring are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Battery Cables - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> 12V battery cables ARE fitted on every form in this range (the negative cable carries the battery current sensor and is engine-management hardware, not a plain cable); no cable number was verified in this build, so none is printed - a cable is condemned on proven voltage-drop evidence under load, section by section, after terminals are cleaned and tightened. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Fuses & Relays - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the engine-room and cabin boxes on every form in this range (ratings and relay forms follow the box and option fitted - the box lid diagram on the actual vehicle is the referee); no fuse or relay number was verified in this build, so none is printed - a blown fuse is a symptom, and its circuit is proven for shorts before a like-rated fuse is fitted; never fit a higher rating. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Fuel Filter - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel filter on this range is the in-tank filter built into the fuel pump module (there is no separate inline service filter on US forms); no filter number was verified in this build, so none is printed - a filter is condemned on proven fuel-pressure / volume evidence under load after the pump itself is proven, because the module is serviced as an assembly in most cases. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Fuel Level Sending Unit - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted in the tank module on every form in this range; no sender number was verified in this build, so none is printed - a sender is condemned on proven sweep / resistance evidence across its travel after wiring and cluster causes are ruled out, never on one erratic gauge reading alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Fuel Injector Seal Kit - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> injector seals ARE required whenever injectors are disturbed on both engines in this range (the direct injectors use combustion seals that are one-time-use and need the correct sizing tool); no seal-kit number was verified in this build, so none is printed - disturbed direct-injector seals are renewed as a rule, not on condition, because a reused combustion seal leaks combustion gas. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'HPFP Mounting Seal - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mounting seal IS fitted under the cam-driven high-pressure fuel pump on the direct-injected engines in this range; no seal number was verified in this build, so none is printed - the seal is renewed whenever the pump is disturbed, and a leak at the pump base is proven by cleaning and re-inspection before the pump itself is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Fuel Pump Flange Seal - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a flange / lock-ring seal IS fitted at the in-tank pump module on every form in this range; no seal number was verified in this build, so none is printed - the seal is renewed whenever the module is disturbed, and an EVAP or fuel smell complaint at the tank is proven by smoke / visual evidence at the flange before parts are ordered. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Exhaust Pipe / Resonator - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust front / intermediate pipes and a resonator ARE fitted on both engines in this range (pipe form follows the engine and driveline fitted); no pipe number was verified in this build, so none is printed - a pipe is condemned on proven rust-through, cracking or leak evidence by visual and pressure / smoke testing, and hangers and gaskets disturbed in the work are renewed. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Turbo-to-Catalyst Gasket - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Turbo-to-Catalyst Gasket - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a turbo-to-catalyst gasket IS fitted on the 1.5L VC-Turbo KR15DDT (2022-2025); the 2021 2.5L PR25DD has no turbocharger and uses a manifold-to-catalyst joint instead - the engine fitted is the referee. No gasket number was verified in this build, so none is printed - the gasket is renewed whenever the joint is disturbed, and a leak is proven by soot trace and ticking evidence at the joint on a cold start. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Half Shaft / Drive Axle - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front half shafts ARE fitted on every form in this range, and a propeller / rear drive arrangement serves the rear differential on AWD forms (shaft form follows the side and driveline fitted); no shaft number was verified in this build, so none is printed - a shaft is condemned on proven boot, joint-play or vibration-under-load evidence traced to that shaft, never on a click complaint alone before the wheel bearing is ruled out. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Complete Transmission - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the complete transaxle on every form in this range is the CVT automatic (there is no manual or conventional automatic option in this US range); no assembly number was verified in this build, so none is printed - a complete unit is condemned only on proven internal-failure evidence (pressure, ratio and debris evidence) after fluid, control and wiring causes are ruled out, because most CVT complaints on this range trace to fluid or control first. Confirm the exact unit by VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Differential Fluid - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> differential fluid serves the rear differential on AWD forms in this range (FWD forms have no rear differential); no fluid specification was verified in a primary Nissan source read in this build, so none is printed - fluid type and capacity follow the differential fitted and are confirmed by VIN / the owner manual for the actual vehicle before any fill. Do not substitute a fluid on a generic recommendation. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Front Differential Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Front Differential Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Front Differential Fluid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Front Differential Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: the front differential on this range is integrated inside the CVT transaxle and shares the CVT fluid - there is no separate front-differential fill or fluid to buy; use only the CVT fluid catalogued for this range, confirmed by VIN. Confirm by VIN before ordering.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Differential Fluid - LSD - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Rear Differential Fluid - LSD - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: the rear differential fitted to AWD forms in this range is an open differential, not a limited-slip unit, so there is no LSD-specific fluid for this car; the rear differential fluid slot for the open unit is the differential-fluid entry, confirmed by VIN. Confirm by VIN before ordering.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Transaxle / e-Motor Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: this range is gasoline-only with a mechanical AWD coupling - there is no rear e-motor or rear transaxle, so there is no rear transaxle / e-motor fluid to buy. Confirm by VIN before ordering.'
+},
+{
+partId: 'front-axle-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Front Axle Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Front Axle Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Front Axle Fluid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Front Axle Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: there is no separate front axle housing on this range - the front drive is integrated in the CVT transaxle and shares its fluid, so there is no separate front-axle fluid to buy; use only the CVT fluid catalogued for this range, confirmed by VIN. Confirm by VIN before ordering.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Axle Fluid - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear axle (differential) fluid serves the rear differential on AWD forms in this range and is the same service as the differential-fluid entry (FWD forms have no rear axle); no fluid specification was verified in a primary Nissan source read in this build, so none is printed - fluid type and capacity are confirmed by VIN / the owner manual for the actual vehicle before any fill. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'e-LSD Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM)', oemPart: 'e-LSD Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: no electronic limited-slip differential is fitted in this range (the AWD rear differential is an open unit with an electronic coupling), so there is no e-LSD fluid to buy. Confirm by VIN before ordering.'
 }
-], [166,167,168,169,406,407,408,409,410,411,4375,4376,4377,4378,4379,4380,4381,4382,4383,4384,4385,4386,4387,4388,4389,4390,4391,4392,4393,4394,5541,5542,5543,5544,5545,5546,5547,5548,5549,5550,5551,5552,5553,5554,5555,5556,5557,5558,5559,6951,6952,6953,6954,6955,6956,6957,6958,6959,6960,6961,6962,6963,6964,6965,6966,6967,6968,6969,6970,6971,7570,7571,7572,7573,7574,7575,7576,7577,7578,7579,7580,7581,7582,7583,7584,7585,7586,7587,7588,7589,13485,13486,13487,13488,13489,13490,13491,13492,13493,13494,13495,13496,13497,13498,13499,13500,13501,13502,13503,13504,13505,13506,13507,13508,13509,13510,13511,13512,13513,13514,13515,13516,13517,17177,17178,17179,17180,17181,17182,17183,17184,17185,17186,17187,17188,17189,17190,17191,17192,17193,17194,17195,17196,17197,17198,17199,17200,17201,17202,17203,17204,17205,17206,17207,17208,17209,17210,17211,17212,17213,17214,17215,17216,17217,17218,17730,17731,17732,17733,17734,17735,17736,17737,17738,17739,17740,17741,17742,17743,17744,17745,17746,17747,17748,17749,17750,17751,17752,17753,17754,17755,17756,17757,17758,17759,17760,17761,17762,17763,17764,17765,17766,17767,17768,17769,17770,17771,17772,30976,30977,30978,30979,30980,30981,30982,30983,30984,30985,30986,30987,30988,30989,30990,30991,30992,30993,30994,30995,30996,30997,30998,30999,31000,31001,31002,31003,31004,31005,31006,31007,31008,31009,31010,31011,31012,31013,31014,31015,31016,31017,31018,31019,31020,31021,31022,31023,31024,31025,31026,31027,31028,31029,31030,31031,31032,31033,31034,31035,31036,31037,31038,31039,31040,31041,31042,31043,31044,31045,31046,31047,31048,31049,31050,31051,31052,31053,31054,31055,31056,31057,31058,31059,31060,31061,31062,31063,31064,31065,31066,31067,31068,31069,31070,31071,31072,31073,31074,31075,31076,31077,31078,31079,31080,31081,31082,31083,31084,31085,31086,31087,31088,31089,31090,31091,31092,31093]);
+], [166,167,168,169,406,407,408,409,410,411,4375,4376,4377,4378,4379,4380,4381,4382,4383,4384,4385,4386,4387,4388,4389,4390,4391,4392,4393,4394,5541,5542,5543,5544,5545,5546,5547,5548,5549,5550,5551,5552,5553,5554,5555,5556,5557,5558,5559,6951,6952,6953,6954,6955,6956,6957,6958,6959,6960,6961,6962,6963,6964,6965,6966,6967,6968,6969,6970,6971,7570,7571,7572,7573,7574,7575,7576,7577,7578,7579,7580,7581,7582,7583,7584,7585,7586,7587,7588,7589,13485,13486,13487,13488,13489,13490,13491,13492,13493,13494,13495,13496,13497,13498,13499,13500,13501,13502,13503,13504,13505,13506,13507,13508,13509,13510,13511,13512,13513,13514,13515,13516,13517,17177,17178,17179,17180,17181,17182,17183,17184,17185,17186,17187,17188,17189,17190,17191,17192,17193,17194,17195,17196,17197,17198,17199,17200,17201,17202,17203,17204,17205,17206,17207,17208,17209,17210,17211,17212,17213,17214,17215,17216,17217,17218,17730,17731,17732,17733,17734,17735,17736,17737,17738,17739,17740,17741,17742,17743,17744,17745,17746,17747,17748,17749,17750,17751,17752,17753,17754,17755,17756,17757,17758,17759,17760,17761,17762,17763,17764,17765,17766,17767,17768,17769,17770,17771,17772,30976,30977,30978,30979,30980,30981,30982,30983,30984,30985,30986,30987,30988,30989,30990,30991,30992,30993,30994,30995,30996,30997,30998,30999,31000,31001,31002,31003,31004,31005,31006,31007,31008,31009,31010,31011,31012,31013,31014,31015,31016,31017,31018,31019,31020,31021,31022,31023,31024,31025,31026,31027,31028,31029,31030,31031,31032,31033,31034,31035,31036,31037,31038,31039,31040,31041,31042,31043,31044,31045,31046,31047,31048,31049,31050,31051,31052,31053,31054,31055,31056,31057,31058,31059,31060,31061,31062,31063,31064,31065,31066,31067,31068,31069,31070,31071,31072,31073,31074,31075,31076,31077,31078,31079,31080,31081,31082,31083,31084,31085,31086,31087,31088,31089,31090,31091,31092,31093,31094,31095,31096,31097,31098,31099,31100,31101,31102,31103,31104,31105,31106,31107,31108,31109,31110,31111,31112,31113,31114,31115,31116,31117]);

@@ -312,8 +312,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Turbocharger - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a turbocharger IS fitted on the 2.7L Turbo gasoline engine and on the 3.0L Duramax diesel in this range (the V6 and V8 gasoline engines are naturally aspirated and have no turbocharger); no turbo number was verified in this build - a turbo is condemned on proven shaft-play, oil-feed / return and boost-control evidence after intake leaks are ruled out, never on a boost code alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Turbocharger - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Turbocharger - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Turbocharger - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a turbocharger IS fitted on the 1.5L VC-Turbo KR15DDT (2022-2025); the 2021 2.5L PR25DD is naturally aspirated and has NO turbocharger - the engine fitted is the referee. No turbo number was verified in this build, so none is printed - a turbo is condemned on proven boost-vs-command, shaft-play, oil-feed/return and actuator evidence after intake leaks and wastegate control are ruled out, never on a noise or underboost code alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11475,12131,25513,25850,28421,28825,29780,30193,30426,30606,30806]);
+], [11475,12131,25513,25850,28421,28825,29780,30193,30426,30606,30806,31095]);
 RPF_REGISTER("g|1158", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2025, y1: 2025,
@@ -508,7 +518,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
 }
 ], [25780,25798]);
-RPF_REGISTER("g|2019", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'transmission-pump-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Front Pump Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -740,7 +750,7 @@ rows: [
 companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted on the automatic transmissions in this range (it seals the converter hub at the pump); no seal number was verified in this build, so none is printed - a front pump seal is only reached with the transmission out, so it is renewed whenever the converter is out for another job, and a front leak is proven to the seal before the transmission comes out. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341,28490,28728,28942,29131,29267,29659,29899,30107,30328,30540,30730,30923]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2044", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',
@@ -782,7 +792,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: radiator hose sealing for this truck rides with the upper- and lower-radiator-hose entries - the hoses seal on their barbs with clamps, there is no separate hose seal to order apart from a hose on most forms. This general view exists so the seal is findable under either tree name. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26124,26384,29822,30852]);
-RPF_REGISTER("g|2112", [
+RPF_REGISTER("g|2111", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

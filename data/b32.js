@@ -981,7 +981,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, and this merged scope includes the OCTA, whose element was expressly NOT asserted in this catalog\'s live 2025 layer, so no number is headlined here. CARRIED CONTEXT (labelled, not a 2026 headline): the live 2025 layer carries <b>LR129322</b> for the Ingenium cars and the 5.0L V8 (OCTA excluded) — named here only so the carried context is auditable; it is not asserted for 2026 and never for the OCTA. <b>Trap:</b> the OCTA\'s uprated intake/cooling hardware means a standard Defender element must never be assumed for it. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [23344,23374]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2034", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Rear Brake Pads — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1133,7 +1133,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear brake pads ARE fitted on every form in this range (rear disc brakes); no pad number was verified in this build, so none is printed - pads are condemned on proven thickness evidence, and the electric parking brake is placed in service mode before the caliper pistons are retracted. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26068,26761,27046,27263,27472,27695,27906,28076,28877,29286,29599,29824,30025,30245,30650]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2065", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Exhaust Pipe / Resonator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1353,5 +1353,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust pipes and resonators ARE fitted on every form in this range (layout follows the engine, cab and bed form); no pipe number was verified in this build, so none is printed - a pipe section is condemned on proven corrosion, leak or damage evidence pinpointed to that section, and the whole layout on the actual truck is the referee. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Exhaust Pipe / Resonator - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Exhaust Pipe / Resonator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust front / intermediate pipes and a resonator ARE fitted on both engines in this range (pipe form follows the engine and driveline fitted); no pipe number was verified in this build, so none is printed - a pipe is condemned on proven rust-through, cracking or leak evidence by visual and pressure / smoke testing, and hangers and gaskets disturbed in the work are renewed. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26175,26633,26819,27074,27279,27710,27922,28136,28337,28540,28735,28961,29148,29337,29479,29680,29877,30083,30304,30521,30708,30902]);
+], [26175,26633,26819,27074,27279,27710,27922,28136,28337,28540,28735,28961,29148,29337,29479,29680,29877,30083,30304,30521,30708,30902,31107]);

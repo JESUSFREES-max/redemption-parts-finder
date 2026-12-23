@@ -1638,7 +1638,7 @@ rows: [
 companion: '<b>Held honestly:</b> fuel pressure regulation IS fitted on both engines in this range (in-tank / rail form follows the engine and injection system fitted - the PR25DD runs port + direct injection and the KR15DDT is direct-injected); no regulator number was verified in this build, so none is printed - a regulator is condemned on proven fuel-pressure evidence (key-on, idle and under load) against specification, never on a drivability complaint alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25927,26159,26594,26803,27035,27252,27461,27684,27895,28120,28321,28511,28699,28913,29132,29321,29469,29664,29866,30067,30288,30503,30692,30886,31075]);
-RPF_REGISTER("g|2070", [
+RPF_REGISTER("g|2069", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1750,7 +1750,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: the wiper blades for this truck are covered in the wiper-blades-front entry - order from that entry (this range has no rear wiper; see wiper-blades-rear, NOT EQUIPPED). This general view exists so the blades are findable under either tree name; blade length follows the windshield on the actual truck. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26227,26462,26877,27094,27316,27526,28167,28404,29169,29361,30364]);
-RPF_REGISTER("g|2126", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',

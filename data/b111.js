@@ -612,7 +612,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 remote key or transmitter number, so none is printed. A replacement remote is a programming / provisioning job, not just a part sale — confirm by VIN and budget the procedure. (The fob BATTERY is its own entry in this batch, held for 2026 with the 2025 CR2032 figure pointed at, not stretched.) Grey rows are placeholders only.'
 }
 ], [22832,22859,22915]);
-RPF_REGISTER("g|1992", [
+RPF_REGISTER("g|1991", [
 {
 partId: 'dipstick-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Dipstick Tube O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

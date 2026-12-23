@@ -962,7 +962,7 @@ rows: [
 companion: '<b>Held honestly:</b> idler / guide pulleys ARE fitted in the accessory drive on both engines in this range (count and position follow the engine fitted); no pulley number was verified in this build, so none is printed - a pulley is condemned on proven bearing roughness, wobble or noise evidence with the belt off, spun by hand, never on belt noise alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25856,26217,26676,26866,27083,27305,27515,27736,27946,28156,28362,28576,28755,28970,29358,29711,29917,30132,30353,30554,30750,30936,31007]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',

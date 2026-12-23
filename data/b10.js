@@ -794,7 +794,7 @@ rows: [
 companion: '<b>Held honestly:</b> a sway bar (stabilizer) link IS fitted front and rear on every form in this range (link form follows the axle and driveline fitted); no link number was verified in this build, so none is printed - a link is condemned on proven play or torn-boot evidence at the joint, never on a clunk alone, because strut mounts and control-arm bushings make the same noise. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25880,26133,26392,26512,26777,27021,27238,27447,27654,27867,28095,28297,28497,28689,28891,29088,29615,29840,30041,30261,30482,30666,30866,31000]);
-RPF_REGISTER("g|2154", [
+RPF_REGISTER("g|2153", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Wiper Blades (general view) - 2016-2021 Honda Civic (HELD)',

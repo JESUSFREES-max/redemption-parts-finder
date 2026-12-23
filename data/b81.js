@@ -1439,8 +1439,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel filtration differs by engine in this range (gasoline forms use an in-tank filter serviced with the module; the EcoDiesel carries a serviceable diesel fuel filter) - the engine fitted is the referee; no filter number was verified in this build, so none is printed. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Fuel Filter - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel filter on this range is the in-tank filter built into the fuel pump module (there is no separate inline service filter on US forms); no filter number was verified in this build, so none is printed - a filter is condemned on proven fuel-pressure / volume evidence under load after the pump itself is proven, because the module is serviced as an assembly in most cases. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28911,29109,29319,29535,29662,29864,30065,30286,30690]);
+], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28911,29109,29319,29535,29662,29864,30065,30286,30690,31102]);
 RPF_REGISTER("g|1970", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

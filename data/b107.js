@@ -517,7 +517,7 @@ rows: [
 companion: '<b>Held honestly:</b> crankshaft seals ARE fitted front (and rear, see the rear-main-seal entry) on both engines in this range; no seal number was verified in this build, so none is printed - a seal is condemned on proven leak evidence at the seal lip by dye / trace after PCV and overfill causes are ruled out, and the sealing surface is inspected before a new seal is blamed for a repeat leak. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25912,26087,31022]);
-RPF_REGISTER("g|2011", [
+RPF_REGISTER("g|2010", [
 {
 partId: 'maf-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Mass Air Flow (MAF) Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -729,7 +729,7 @@ rows: [
 companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted on both engines in this range; no sensor number was verified in this build, so none is printed - a MAF sensor is condemned on proven signal evidence against intake, vacuum-leak and wiring checks, and cleaning is tried before replacement when contamination is the evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26006,26595,26805,27037,27254,27463,27686,27897,28122,28323,28513,28915,29134,29323,29471,29666,30290,30504,30694,30887,30998]);
-RPF_REGISTER("g|2054", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
