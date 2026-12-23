@@ -726,7 +726,7 @@ rows: [
 companion: '<b>Verified in the genuine US 2026 Sportage Hybrid owner’s manual: the hybrid 6-speed automatic takes 6.34 US qt (6.0 L) total of SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1</b> — a conventional stepped automatic with the traction motor integrated, NOT a CVT or dual-clutch; never substitute CVT or DCT fluid. The book warns a non-specified fluid can cause shift deterioration and transmission failure. The printed figure is a total fill, not a drain amount. Grey rows.'
 }
 ], [16946,17030]);
-RPF_REGISTER("g|1756", [
+RPF_REGISTER("g|1755", [
 {
 partId: 'engine-air-filter', make: 'Lexus', model: 'ES', engine: 'ES 350h Hybrid', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Lexus ES 350h — Number HELD',
@@ -758,7 +758,7 @@ rows: [
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no engine air filter number or change interval</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. Do not borrow the air filter number from the UX 200 gas car, the Corolla M20A applications, or the NX/RX hybrid entries in this catalog: none was verified for the MXGH15 hybrid installation. Grey rows.'
 }
 ], [21734,23084,23744]);
-RPF_REGISTER("g|1791", [
+RPF_REGISTER("g|1790", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Tire Mobility Kit — 2026 Toyota bZ4X (Verified on Toyota sources)',
@@ -780,7 +780,7 @@ rows: [
 companion: '<b>HELD honestly:</b> companion to the mobility-kit entry — the factory fitment is <b>self-sealing tires (285/45R21 / 295/40R22 / 305/35R23)</b> per US specs read this run, and no GM source read this run prints a repair-kit number. Plug/patch repair on a self-sealing/noise-foam tire follows the tire maker and GM guidance for the actual tire, HELD here. Grey rows.'
 }
 ], [22231,22351]);
-RPF_REGISTER("g|1838", [
+RPF_REGISTER("g|1837", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Audi Q3 (2026 Number HELD)',
@@ -822,259 +822,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22842,22920,22942,23180]);
-RPF_REGISTER("g|1980", [
-{
-partId: 'coolant-pipe', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Coolant Pipe — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Coolant Pipe — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Coolant Pipe — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Coolant Pipe — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no coolant pipe number was verified in a primary Ford source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Coolant Pipe — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Coolant Pipe — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Coolant Pipe — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Coolant Pipe — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a coolant pipe run is fitted on the 1.8L Nu, but no Hyundai catalog diagram read in this build settled which pipe (or its seal) is the service part for the 2013 sedan, and retailer listings read in this build were for other generations/engines. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Coolant Pipe - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes/hoses ARE fitted (the water passage, heater pipes and the radiator hoses verified as part types in batch 1374). A claim found in a non-Honda article presenting a later-generation water-pipe number as this cars pipe is not primary-Honda-verified and is not carried. No specific PIPE COMP. number for the US 2016 K24W9 was read on a Honda dealer page in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Coolant Pipe - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> metal coolant pipes ARE fitted in the engine and inverter circuits (including the under-engine and heater piping); each pipe run is a separate molded/formed part and no pipe number was verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Coolant Pipe - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipe / crossover plumbing IS fitted between the engine and radiator/heater circuits; its form and number were not verified in this build - a pipe leak is located by pressure test, then the exact section is ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Coolant Pipe - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipe(s) / crossover ARE fitted; their numbers were not verified in this build - a pipe leak is proven by pressure testing and clean-and-retest before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Coolant Pipe - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes/passages ARE fitted on this engine; their numbers were not verified in this build - a pipe is condemned on corrosion/leak evidence at its O-ring joints. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Coolant Pipe - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes/passages ARE fitted on this engine; their numbers were not verified in this build - a pipe is condemned on corrosion/leak evidence at its O-ring joints. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Coolant Pipe - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes/tubes ARE fitted on this engine; their numbers by position were not verified in this build - a pipe is ordered by position and matched off the removed pipe. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Coolant Pipe - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes ARE fitted on this engine; their numbers and routing were not verified in this build - a pipe leak is pressure-proven and the pipe identified by position before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1524-1528). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Coolant Pipe - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a coolant pipe IS fitted; its number was not verified in this build - a pipe leak is proven by pressure testing and ruling out its seals first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Coolant Pipe - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes ARE fitted; their numbers by run were not verified in this build - a pipe is matched by shape and diameter to the pipe removed, and a corroded pipe is replaced, not patched. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1569-1573, Monte Carlo cooling/transmission/engine). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Coolant Pipe - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a coolant pipe IS fitted; its number was not verified in this build - pipe form is matched to the pipe removed before ordering, and a pipe is replaced on proven leakage or corrosion first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Coolant Pipe - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a coolant pipe form for this engine was not verified in this build - the pipe form is matched to the pipe removed before ordering, and a pipe is replaced on proven corrosion or leakage first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Coolant Pipe - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes ARE fitted; their numbers by position were not verified in this build - a pipe is replaced on proven corrosion or leakage, and the pipe removed is matched before buying. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Coolant Pipe — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes ARE fitted; their numbers by position were not verified in this build - a pipe is replaced on proven corrosion or leakage, and the removed pipe is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Coolant Pipe - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipe(s) ARE fitted; their forms/numbers were not verified in this build - a pipe is matched by its shape/routing on the car and ordered by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Coolant Pipe - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes ARE fitted in the cooling circuit (forms differ by engine and joint); their numbers were not verified in this build - a pipe is condemned on proven corrosion or leak evidence at its joints, and its seals are renewed whenever it comes off. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Coolant Pipe - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes (including the heater and bypass runs) ARE fitted; their numbers were not verified in this build - a pipe is condemned on proven corrosion or leak evidence, by run. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Coolant Pipe - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes / bypass passages ARE fitted on this engine family (forms differ by position); no number was verified in this build - a pipe is condemned on proven leak or corrosion evidence at its joint, with its O-rings renewed at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Coolant Pipe - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes / tubes ARE fitted (heater and crossover plumbing differs by engine - metal and formed-plastic sections both exist in this family); no pipe number was verified in this build - a pipe leak is proven by cleaned-down tracing, and a plastic section that has gone brittle is renewed as a section, not patched. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Coolant Pipe - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes / crossover tubes ARE fitted in this range (routing and material follow the engine); no pipe number was verified in this build, so none is printed - a pipe is condemned on proven corrosion or leak evidence pinpointed by pressure test. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Coolant Pipe - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rigid coolant pipes / crossover tubes ARE fitted on the engines in this range (routing and form follow the engine); no pipe number was verified in this build, so none is printed - a pipe is condemned on proven corrosion or leak evidence at its seals first, because the seals fail long before the pipe does. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Coolant Pipe - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the coolant pipe(s) on this range differ by engine and position; no pipe number was verified in this build, so none is printed - pipes are matched by engine and position, and their O-rings are replaced with the pipe. Confirm by VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batch 1867). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'coolant-pipe', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Coolant Pipe - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Coolant Pipe - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coolant pipes (bypass / crossover metal and moulded pipes) ARE fitted on both engines in this range (pipe form follows the engine fitted); no pipe number was verified in this build, so none is printed - a pipe is condemned on proven corrosion, pinhole or joint leakage evidence, never on coolant loss alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239,28464,28667,28865,29068,29279,29691,29817,30017,30237,30509,30851,31143,31199]);
-RPF_REGISTER("g|2088", [
+RPF_REGISTER("g|2085", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1194,9 +942,19 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front brake pads ARE fitted on every form in this range (pad form follows the brake package / tow form); no pad number was verified in this build, so none is printed - pads are condemned on proven thickness / wear evidence measured at the pad, and rotors are measured with them. DOT 4 is the preferred brake fluid on this truck where a fluid choice is made. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Front Brake Pads - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted on every form in this range; no pad number was verified in this build, so none is printed - pad shape follows the brake package and drive fitted, pads are renewed by axle pair, and a pad set is condemned on proven thickness, taper or contamination evidence. BRAKE FLUID NOTE: where a fluid service follows brake work, DOT 4 is the preferred pick on cars that call for DOT 3 (one-way rule - never DOT 3 where DOT 4 is specified). (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26760,27045,27262,27471,27694,27905,28075,29598,29823,30024,30244,30649]);
-RPF_REGISTER("g|2134", [
+], [26760,27045,27262,27471,27694,27905,28075,29598,29823,30024,30244,30649,31411]);
+RPF_REGISTER("g|2131", [
 {
 partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'e-LSD Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1218,7 +976,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: the rear differential lock and traction control on this range work through the standard differential and the brake system - there is no separate electronic limited-slip unit with its own fluid fitted on this range, so there is no e-LSD fluid to buy. Confirm by VIN before ordering.'
 }
 ], [31117,31304]);
-RPF_REGISTER("g|2135", [
+RPF_REGISTER("g|2132", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Reduction Gear Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

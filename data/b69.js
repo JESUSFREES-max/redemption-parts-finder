@@ -406,7 +406,7 @@ rows: [
 companion: '<b>Routing verified for 2026, number held:</b> the genuine 2026 manual\'s Engine Drive Belt Routing pages (pp.378-379) print <b>6.6L Engine (Single Generator) and 6.6L Engine (Dual Generator)</b> routings — check which fitment YOUR truck has before ordering, because the belts differ. No belt part number is printed in the 2026 book, so none is headlined. The Duramax runs a different two-belt arrangement (own entry). Grey rows.'
 }
 ], [19661,19816]);
-RPF_REGISTER("g|1833", [
+RPF_REGISTER("g|1832", [
 {
 partId: 'wiper-blades-rear', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Chevrolet Blazer (2026 Size and Number HELD)',

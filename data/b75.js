@@ -1119,7 +1119,7 @@ rows: [
 companion: 'Split <b>verified for 2026</b>: the 2026 manual\'s Recommended Fluids (p.293) list <b>CVT — High Performance CVT Fluid, see your dealer</b> and <b>9-Speed — DEXRON VI Automatic Transmission Fluid</b> as separate lines, and Buick Pressroom\'s 2026 sheet fixes the pairings: <b>CVT on 1.2L and 1.3L FWD (final drive 5.45), 9-speed on 1.3L AWD only (final drive 3.17)</b> — the gearbox mapping the 2025 layer had to hold is verified for 2026. Severe service at 45,000 mi changes CVT fluid AND filter, 9-speed fluid only (schedule codes MRG / M3F, p.290). <b>Never put DEXRON VI in the CVT</b> — the two fluids are not interchangeable and the wrong one kills the box. Capacities HELD. Grey rows.'
 }
 ], [20536,20621]);
-RPF_REGISTER("g|1736", [
+RPF_REGISTER("g|1735", [
 {
 partId: 'ball-joint', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Ball Joints — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -1192,7 +1192,7 @@ rows: [
 companion: '<b>Held honestly:</b> no ball joints part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> upper and lower joints are different parts and side/position matters: confirm by position and VIN and match the joint removed; no suspension figure from the 2026 layer is asserted for 2025. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20892,20931,21058,21187,21229,25099,25659]);
-RPF_REGISTER("g|1810", [
+RPF_REGISTER("g|1809", [
 {
 partId: 'cv-axle', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Half-Shafts — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -1234,7 +1234,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a half-shaft number. Verified drive layout (bmwusa.com / press release, read this run): <b>xDrive all-wheel drive is standard on both 2026 models</b>, so the car carries front and rear drive shafts through the transfer case — buy by axle, side and VIN, and never by a rear-drive BMW listing. Grey rows are placeholders only.'
 }
 ], [22509,22549,22589,22631]);
-RPF_REGISTER("g|1841", [
+RPF_REGISTER("g|1840", [
 {
 partId: 'brake-fluid', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Audi Q3 (2026 Standard and Bottle Number HELD)',
@@ -1266,7 +1266,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 brake-fluid standard or a bottle number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2024 A6 C8 layer verifies <b>VW 501 14 (DOT 4 LV), genuine bottle B 000750M3, replaced every 2 years</b> for the earlier car — confirm the standard for the actual 2026 car by VIN/book and use only sealed fluid. Grey rows are placeholders only.'
 }
 ], [22845,23183,23254]);
-RPF_REGISTER("g|1905", [
+RPF_REGISTER("g|1904", [
 {
 partId: 'transmission-fluid', make: 'Mercedes-Benz', model: 'GLC', y0: 2024, y1: 2024,
 title: 'Transmission Fluid — 2024 Mercedes-Benz GLC (9-Speed Automatic Verified For 2024 — Fluid Spec And Capacity HELD)',
@@ -1288,7 +1288,7 @@ rows: [
 companion: 'Verified for 2024: the gearbox itself — Mercedes-Benz USA\'s 2024 guide names the <b>9G-TRONIC 9-speed automatic</b> on both 2024 sedans and the EPA certifies every 2024 E-Class configuration as <b>Automatic 9-spd</b>. <b>HELD honestly:</b> no source read this run prints the W214 fluid approval or capacity for 2024, so neither is printed — the same hold the live 2025 and 2026 W214 layers carry for this partId. <b>Do-not-carry:</b> the W213 transmission-fluid entry (9G-Tronic 725.0 practice, MB 236.17) must not be carried forward to 2024 on a shared gearbox name — the live W214 layers refuse the same carry. Fluid service is by VIN-specified fluid only. Grey rows are placeholders only.'
 }
 ], [24490,24500]);
-RPF_REGISTER("g|1949", [
+RPF_REGISTER("g|1947", [
 {
 partId: 'crank-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crank Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1320,7 +1320,7 @@ rows: [
 companion: '<b>Held honestly:</b> a crank position sensor IS fitted on both engines in this range - this is the short-name view of the same sensor catalogued under crankshaft-position-sensor; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal loss on a scope or a verified no-signal test, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25908,31032,31171]);
-RPF_REGISTER("g|1950", [
+RPF_REGISTER("g|1948", [
 {
 partId: 'cam-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Cam Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1352,7 +1352,7 @@ rows: [
 companion: '<b>Held honestly:</b> cam position sensors ARE fitted on both engines in this range - this is the short-name view of the sensors catalogued under camshaft-position-sensor (the V6 carries sensors for its variable-valve-timing cams); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal evidence, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25909,31033,31172]);
-RPF_REGISTER("g|2081", [
+RPF_REGISTER("g|2078", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

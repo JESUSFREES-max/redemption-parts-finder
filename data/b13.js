@@ -382,7 +382,7 @@ rows: [
 companion: 'Numbers <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Motorcraft Parts tables (printed pp.491-493), engine-stated: <b>6.8L table: transmission fluid filter FT-202. Diesel table: ten-speed automatic transmission fluid filter (10R140) FT-221. 7.3L table lists BOTH — FT-221 for its 10R140 fitment and FT-202 for its 10R100 fitment</b> — because Ford Media\'s 2026 sheet pairs the 7.3L with either gearbox (TorqShift-G 10R100 or Heavy-Duty TorqShift 10R140) while the 6.8L takes the 10R100 and the diesels take the 10R140. <b>Identify the gearbox before ordering — never order FT-221 for every F-350.</b> Pan gasket and bolts HELD; fluid MERCON ULV. Grey rows.'
 }
 ], [19687,19729]);
-RPF_REGISTER("g|1856", [
+RPF_REGISTER("g|1855", [
 {
 partId: 'fuel', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Fuel — 2026 BMW 5 Series (Premium Gasoline — EPA 31 Combined 530i / 30 xDrive / 28 540i / 25 + 68 MPGe 550e)',
@@ -404,7 +404,7 @@ rows: [
 companion: 'EPA FuelEconomy.gov 2026 BMW X1 listings (fueleconomy.gov, read first-hand this run): <b>every 2026 X1 runs Premium Gasoline</b> — xDrive28i <b>28 MPG combined (25 city / 34 hwy), 400-mile total range</b>; M35i <b>27 MPG combined (24 city / 32 hwy), 386-mile total range</b>. No tank capacity or octane number is printed in the EPA pages read this run, so neither is headlined here — do not borrow the F48 tank figure or another BMW model\'s octane line. <b>Trap:</b> the X2 and X3 EPA figures are different cars and never transfer. Grey rows.'
 }
 ], [23018,23175]);
-RPF_REGISTER("g|2063", [
+RPF_REGISTER("g|2060", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rack & Pinion Steering Gear - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -636,7 +636,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rack and pinion steering gear IS fitted on every form in this range; no steering gear number was verified in this build, so none is printed - a rack is condemned on proven internal play, leakage or assist evidence after tie rods, pump and hoses are ruled out. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1880-1883). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26618,26786,27030,27247,27456,27663,27876,28104,28306,28506,28698,28900,29096,29306,29457,29849,30050,30270,30491,30675,30875,31099,31268]);
-RPF_REGISTER("g|2065", [
+RPF_REGISTER("g|2062", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuses & Relays - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

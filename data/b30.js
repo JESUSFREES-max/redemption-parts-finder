@@ -251,7 +251,7 @@ rows: [
 companion: 'One element for BOTH engines. Disclosure: <b>A3228C / GM 84612001</b> is carried from this catalog live 2023-2024 Savana air-filter entry — the 2023 and 2024 GMC manuals read there print a single air-filter row for both engines, and the 2023 book single six-screw housing procedure confirms the housings unified for 2023 on. The 2025 schedule, read first-hand this run, still calls for engine air filter replacement every 45,000 miles or 48 months. <b>Trap: do not carry the 2021-2022 6.6L element A3221C forward — from 2023 the 6.6L converged on A3228C.</b> Confirm by VIN and match the element coming out if there is any doubt. Grey rows.'
 }
 ], [16107,16265]);
-RPF_REGISTER("g|1727", [
+RPF_REGISTER("g|1726", [
 // Batch 960: GMC Yukon 2026 second layer — built 2026-12-13.
 {
 partId: 'transmission-filter', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
@@ -274,7 +274,7 @@ rows: [
 companion: 'Service entry, <b>verified for 2026</b> on the service: the 2026 combined Yukon/Yukon XL manual\'s severe-service schedule calls for an <b>automatic transmission fluid AND filter change at 45,000 mi</b>. No GM filter number was verified for 2026, so none is printed — confirm by VIN. The fluid is DEXRON ULV (see the transmission-fluid entry). Grey rows are placeholders only.'
 }
 ], [20815,21258]);
-RPF_REGISTER("g|1907", [
+RPF_REGISTER("g|1906", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2024, y1: 2024,
 title: 'Engine Air Filter — 2024 Mercedes-Benz E-Class (Each, By Engine/VIN) — HELD',
@@ -306,7 +306,7 @@ rows: [
 companion: 'HELD honestly for 2024: no primary source read first-hand this run prints an air element number for either 2024 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2024; how many elements a 2024 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24495,24645,24816]);
-RPF_REGISTER("g|1957", [
+RPF_REGISTER("g|1955", [
 {
 partId: 'injector-seal-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Injector Seal Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

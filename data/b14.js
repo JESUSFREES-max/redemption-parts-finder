@@ -675,7 +675,7 @@ rows: [
 companion: '<b>Routing verified for 2026, numbers held:</b> the genuine 2026 Duramax supplement\'s Engine Drive Belt Routing page (p.65) prints <b>single-generator and dual-generator routings plus a separate Fan Drive Belt Routing</b> — this diesel runs TWO belts, and which engine belt a truck takes depends on its generator fitment. No belt part number is printed in the supplement or the owner\'s manual, so none is headlined. Match generator count and belt length off YOUR truck and confirm by VIN. Grey rows.'
 }
 ], [19655,19828]);
-RPF_REGISTER("g|1744", [
+RPF_REGISTER("g|1743", [
 {
 partId: 'front-brake-rotors', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Kia EV9 (14.2 in Vented Disc — Rotor Number HELD)',

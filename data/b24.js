@@ -822,7 +822,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Ram\'s own 2026 Ram 3500 Capability material (ramtrucks.com, read first-hand this run) rates the <b>available High-Output 6.7L Cummins Turbo Diesel at 430 maximum horsepower and 1,075 lb-ft</b>, with <b>maximum diesel towing 36,610 lb and maximum diesel payload 6,050 lb, properly equipped</b> — the towing figure no other Ram reaches. The genuine 2026 Owner\'s Manual (E5) carries full 6.7L diesel sections — fuel and biodiesel rules (pp.347-348), fluids (pp.350-351), capacities (p.354) and its own diesel Maintenance Plan (pp.291-293) — <b>the HD book integrates the diesel; no separate Cummins supplement was needed or used</b>. The HO is the only diesel in the 2026 3500 material read — the lower-output chassis-cab diesel tune is a different truck and is never scoped here. Grey rows.'
 }
 ], [19514,19556]);
-RPF_REGISTER("g|1918", [
+RPF_REGISTER("g|1917", [
 {
 partId: 'rear-brake-pads', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Volkswagen Golf R (Axle Set — Number HELD, Confirm By VIN)',
@@ -844,7 +844,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its rear pad number the same way and records that the 2025 car’s parking brake is <b>electric</b> — the caliper service mode must come from Toyota service information before rear calipers are touched, never forced. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records rear pad kit 04466-02430 on the same FMPC joint row (shim kit 04946-02160, fit kit 04948-02180); its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only.'
 }
 ], [25205,25243]);
-RPF_REGISTER("g|1956", [
+RPF_REGISTER("g|1954", [
 {
 partId: 'tie-rod-inner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod Inner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -876,7 +876,7 @@ rows: [
 companion: '<b>Held honestly:</b> inner tie rods ARE fitted inside the steering rack boots; their numbers were not verified in this build - an inner rod is condemned on proven play measurement with the outer end disconnected, by side, and the boot is renewed if it is split. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25918,26132,29839]);
-RPF_REGISTER("g|2083", [
+RPF_REGISTER("g|2080", [
 {
 partId: 'spare-tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Spare Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1088,7 +1088,7 @@ rows: [
 companion: '<b>Held honestly:</b> a spare tire IS carried under the bed on forms in this range so equipped (size follows the vehicle fitted); no spare number was verified in this build, so none is printed - the spare, its carrier and its pressure are checked on evidence at the spare itself, and a space-saver is never mixed with a full-size road set. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29513,29745,29954,30174,30395,30587,30787,30973,31139,31340]);
-RPF_REGISTER("g|2092", [
+RPF_REGISTER("g|2089", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Headlight Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',

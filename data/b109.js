@@ -834,7 +834,7 @@ rows: [
 companion: '<b>Held honestly:</b> key and remote part numbers and programming are not printed in the owner\'s book and no 2026 Ford line pinning a remote number was verified this run — HELD by VIN / dealer; a replacement remote is never sold as a self-program part on this book. The fob battery is the key-fob-battery entry (CR2450, carried). Grey rows.'
 }
 ], [14324,14567,18440]);
-RPF_REGISTER("g|1919", [
+RPF_REGISTER("g|1918", [
 {
 partId: 'rear-brake-rotors', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Toyota Camry Hybrid (Pair — Diameter, Thickness And Number HELD, Confirm By VIN)',
@@ -866,7 +866,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear rotor diameter, thickness or number to the 2025 Hybrid</b>, so none is printed. The live 2025 Gas layer holds its rear rotor the same way and flags the rear <b>electric parking brake</b> — its service mode stays held for Toyota service data before rear brake work, and front and rear rotors are never assumed shared. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records rear rotor 42431-0E070; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle. Grey rows are placeholders only.'
 }
 ], [25206,25232,25245]);
-RPF_REGISTER("g|1939", [
+RPF_REGISTER("g|1938", [
 {
 partId: 'belt-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Belt Tensioner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1088,7 +1088,7 @@ rows: [
 companion: '<b>Held honestly:</b> an automatic belt tensioner IS fitted on both engines in this range - shown here under this part name as well as in the Belts & Hoses entries; no tensioner number was verified in this build, so none is printed - a tensioner is condemned on proven bearing, spring or pulley evidence, never on belt noise alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25855,26215,26454,26674,26864,27081,27303,27513,27734,27944,28154,28574,28753,28968,29356,29709,29915,30130,30351,30748,30980,31321]);
-RPF_REGISTER("g|2129", [
+RPF_REGISTER("g|2126", [
 {
 partId: 'hybrid-battery-pack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Pack - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

@@ -390,7 +390,7 @@ rows: [
 companion: 'Fuel <b>verified for 2026</b>: the 2026 manual\'s Recommended Fuel (1.3L L3 Engine) section (pp.202-203) states <b>regular unleaded ASTM D4814, 87 or greater</b> and, in the same section, <b>do not use any fuel labeled E85 or FlexFuel and do not use gasoline with ethanol levels greater than 15% by volume</b>. The 1.2L\'s yellow-cap E85 rule does NOT transfer to this engine. TOP TIER recommended; without it, ACDelco Fuel System Treatment Plus – Gasoline at every oil change or 9,000 mi (p.203). Below-87 octane, methanol, methylal, ferrocene, aniline and MMT fuels are prohibited. Tank 13.2 gal (fuel-tank entry). Grey rows are placeholders only.'
 }
 ], [20532,20616]);
-RPF_REGISTER("g|1803", [
+RPF_REGISTER("g|1802", [
 {
 partId: 'cooling-fan', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Cooling Fan — 2026 Chevrolet Equinox EV',
@@ -412,7 +412,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a cooling-fan number for the 2026 N car. The N thermal package (N Battery conditioning, upgraded coolant heater — Hyundai North America, read this run) is reworked hardware; fan numbers HELD by VIN, never borrowed from the standard car or the Ioniq 5 N. Grey rows are placeholders only.'
 }
 ], [22434,22472]);
-RPF_REGISTER("g|1921", [
+RPF_REGISTER("g|1920", [
 {
 partId: 'ac-condenser', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'A/C Condenser — 2025 Toyota Camry Hybrid (Number HELD, Confirm By VIN)',
@@ -434,7 +434,7 @@ rows: [
 companion: 'Held honestly — first A/C condenser coverage for the Highlander Hybrid in this catalog (the partId is live for Highlander only in the 2025 Gas layer): <b>no Toyota primary source read this run pins a condenser number to the 2025 Hybrid</b>, and the Gas layer holds its own number the same way, so none is printed rather than borrowed across powertrains. Condenser fitment follows the car’s A/C system and front-end build — confirm by VIN and match the condenser removed, including its receiver/drier arrangement. Grey rows are placeholders only.'
 }
 ], [25238,25249]);
-RPF_REGISTER("g|1954", [
+RPF_REGISTER("g|1952", [
 {
 partId: 'oil-drain-plug', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Drain Plug — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -486,7 +486,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil drain plug IS fitted on every engine in this range (thread and form follow the engine and pan - the V8 pans differ from the 2.7L and diesel pans); no plug number or thread size was verified in this build, so none is printed - the pan on the actual truck is the referee, and a plug is condemned on proven thread or sealing-face damage, never reused with a crushed washer. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25915,26092,29773,30442,30823]);
-RPF_REGISTER("g|2036", [
+RPF_REGISTER("g|2033", [
 {
 partId: 'mass-air-flow-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Mass Air Flow Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -728,7 +728,7 @@ rows: [
 companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted on the gasoline engines in this range; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven airflow-signal evidence after air leaks and a dirty element are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; all are chain-driven; turbocharged forms are the EcoBoost and diesel engines only; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1892-1895). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26343,26517,26704,26921,27138,27355,27572,27785,28000,28210,28416,28819,29022,29216,29402,29551,29766,29968,30188,30421,30601,30801,31157,31354]);
-RPF_REGISTER("g|2136", [
+RPF_REGISTER("g|2133", [
 {
 partId: 'water-pump-drive-belt', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Water Pump Drive Belt - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

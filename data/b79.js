@@ -233,7 +233,7 @@ rows: [
 companion: 'Set of 6. The plug TYPE is <b>verified for 2026</b>: <b>NGK DILZKR7B11G</b> is printed for the 2026 Ridgeline in Honda dealer service material reproducing the 2026 Owner\'s Manual (read first-hand this run). The Honda-box number <b>12290-R9P-A01</b> and the factory gap <b>0.044 in</b> are <b>carried</b> from this catalog\'s live 2017-2025 Ridgeline entries (DENSO cross-reference / owner\'s manuals there) and labelled carried for 2026. Maintenance Minder sub item 4, with the timing belt. <b>Trap:</b> 12290-R70-A01 / NGK ILZKR7B11 (7751) is the 2006-2014 first-generation plug — it does not fit. Counterfeit caution on iridium plugs — buy traceable. Grey rows.'
 }
 ], [18449,18528]);
-RPF_REGISTER("g|1742", [
+RPF_REGISTER("g|1741", [
 {
 partId: 'rear-brake-rotors', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Infiniti QX80 — HELD (No Number Verified for 2026)',
@@ -355,7 +355,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or minimum-thickness figure naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> regenerative braking does much of the rear braking work on this EV, so rear rotors corrode as often as they wear — inspect before selling — and the rear axle carries the electric parking brake (the live 2023-2026 rear-brake-pads entry records the service-mode rule before the rear pistons are pushed back). <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source — a 2026 or Subaru Solterra rear rotor is <b>NEEDS CONFIRMATION</b> for this car, never assumed. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20968,22045,22096,22129,22171,22208,22408,22494,22534,22676,22716,25717]);
-RPF_REGISTER("g|1755", [
+RPF_REGISTER("g|1754", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'ES', engine: 'ES 350h Hybrid', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Lexus ES 350h — Number HELD',
@@ -377,7 +377,7 @@ rows: [
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no oil filter part number</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. The Toyota cartridge/spin-on numbers carried in this catalog for the sibling NX 350h and RX 350h hybrids are <b>not extended to the UX 300h</b> here, however likely they look — the M20A-FXS installation has not been verified against a primary catalog. Confirm by VIN before ordering. Grey rows.'
 }
 ], [21733,23738]);
-RPF_REGISTER("g|2069", [
+RPF_REGISTER("g|2066", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -519,7 +519,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear axle (rear differential) fluid IS used on every form in this range; no fluid specification was verified in this build, so none is printed - the grade and capacity are taken from the owner manual for the actual vehicle, and this is the same sump as the rear differential entry, never double-filled under two names. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26639,26835,26989,27639,27852,28482,28934,29422,30320,30399,30723,30916,31116,31302]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2093", [
 {
 partId: 'intercooler-coolant', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Coolant - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -561,7 +561,7 @@ rows: [
 companion: '<b>Held honestly:</b> intercooler coolant applies only to forms with a liquid charge-air cooling circuit in this range; no specification was verified in this build, so none is printed - the circuit on the actual truck is the referee. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28451,28853,30455,30835]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2119", [
 {
 partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Coolant Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',

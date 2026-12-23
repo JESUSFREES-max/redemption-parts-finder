@@ -989,7 +989,7 @@ rows: [
 companion: 'Fuel <b>verified for 2026</b>: the 2026 manual\'s Recommended Fuel (1.2L L3 Engine) section (p.203) recommends <b>regular unleaded ASTM D4814, posted octane 87 or greater, TOP TIER preferred</b>, and states <b>if the vehicle has a yellow fuel cap or a yellow sticker on the fuel door, E85 or FlexFuel can be used</b>; without the yellow marker, <b>never over 15% ethanol</b>. The E85 section (p.204) adds ASTM D5798, unsuitable below -20 C (-4 F), one gasoline tank every 6,000 mi on E85-capable cars, and only the GM-approved FlexFuel additive. Prohibited: methanol, methylal, ferrocene, aniline, MMT (p.203). Equipment on the exact car is read off the cap/sticker — never assumed from the trim. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [20531,20615]);
-RPF_REGISTER("g|1865", [
+RPF_REGISTER("g|1864", [
 {
 partId: 'brake-fluid', make: 'BMW', model: '7 Series', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 BMW 7 Series (DOT 4 LV, 83132405977 CARRIED From The Live 2025 Layer — See Companion)',
@@ -1011,7 +1011,7 @@ rows: [
 companion: 'CARRIED honestly for 2026: no 2026 BMW primary source read this run prints a brake-fluid grade or bottle number. CARRIED CONTEXT (labelled): this catalog\'s live 2025 X6 layer records <b>DOT 4 LV (low-viscosity DOT 4, ISO 4925 Class 6), bottle BMW 83132405977</b> (current use-number 83135A82511 per the live X6 M60i entry), identified there from BMW AG\'s own part table as the 1-litre DOT 4 LV bottle for this DSC generation; the 2025 book itself prints no grade and verifies brake fluid only as a Condition Based Service item. <b>Traps:</b> plain non-LV DOT 4 is not the carried spec for this car\'s DSC/ABS hydraulics, and silicone DOT 5 is never acceptable. Only new fluid from a sealed container. Confirm by VIN before buying. Grey rows.'
 }
 ], [23273,23350]);
-RPF_REGISTER("g|1963", [
+RPF_REGISTER("g|1961", [
 {
 partId: 'strut-mount', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Strut / Shock Mount — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD, strut side not equipped)',

@@ -891,7 +891,7 @@ rows: [
 companion: 'Part <b>verified for 2026, rating held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.287-288) covers the <b>coolant surge tank pressure cap</b> in detail — never turn it hot, turn slowly about one full turn, wait out a hiss, and refit it tightly or coolant loss and engine damage may occur. The book prints <b>no cap pressure rating or part number</b>, so none is claimed. This truck uses a surge-tank cap, not an old-style radiator-neck cap. Held by VIN. Grey rows.'
 }
 ], [20197,20232]);
-RPF_REGISTER("g|1897", [
+RPF_REGISTER("g|1896", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Audi SQ8 (4M — MANN CUK 31 003 — CARRIED From The Live 2020–2024 Layer)',

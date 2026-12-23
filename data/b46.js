@@ -776,7 +776,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Fuel Quality (printed pp.210-213) and Diesel Exhaust Fluid Capacity and Specification (p.228): <b>GASOLINE — regular unleaded, minimum pump octane 87; premium 91 or higher recommended for best performance and towing; do NOT use diesel, kerosene/paraffin fuels, methanol, metallic additives, leaded fuel, or fuel over 15 percent ethanol (E15) or E85.</b> <b>2026 CHANGE FLAG: the 2024 book\'s 6.8L flex-fuel E85 provision does NOT appear in the 2026 book — its single gasoline section lists E85 in the do-not-use list for gasoline trucks, so no E85 claim is made at 2026 scope; the fuel cap and filler identifiers on the individual truck govern.</b> <b>DIESEL — ultra-low sulfur 1-D or 2-D, 15 ppm sulfur maximum, up to 20 percent biodiesel (B20) meeting ASTM D975 or ASTM D7467; never blend used oil or gasoline into diesel.</b> <b>DEF (diesel only): Motorcraft Diesel Exhaust Fluid PM-27-GAL/PM-27-JUG to WSS-M99C130-A; complete-vehicle tank 7.5 gal (28.4 L)</b> (incomplete vehicle 7.2 gal). Gas trucks have no DEF system. Grey rows.'
 }
 ], [19683,19725]);
-RPF_REGISTER("g|2001", [
+RPF_REGISTER("g|1998", [
 {
 partId: 'ac-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'A/C O-Ring (by Size) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1008,7 +1008,7 @@ rows: [
 companion: '<b>Held honestly:</b> A/C O-rings are sized per joint - there is no single O-ring number for the car; no size or kit number was verified in this build, so none is printed - O-rings are replaced (never reused) at every joint opened, matched by size, and lubricated with the system oil at assembly. Confirm by VIN / joint before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26033,26250,26561,26901,27118,27291,27556,27722,27934,28192,28395,28552,28775,28980,29193,29382,29742,29950,30168,30389,30585,30782,31137]);
-RPF_REGISTER("g|2127", [
+RPF_REGISTER("g|2124", [
 {
 partId: 'inverter-coolant-hoses', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Coolant Hoses - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1028,5 +1028,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: no hybrid or electric-drive variant is catalogued in this range - there is no inverter, no separate inverter cooling circuit and no inverter coolant hoses fitted and none to buy. Confirm by VIN before ordering.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Inverter Coolant Hoses - 2015-2020 Ford F-150 (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: no hybrid form exists in this 2015-2020 range - there are no inverter coolant hoses fitted on this range to buy; engine coolant hoses live under their own radiator-hose entries. Confirm by VIN before ordering.'
 }
-], [31050,31187]);
+], [31050,31187,31398]);

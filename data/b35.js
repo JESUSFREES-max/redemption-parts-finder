@@ -629,7 +629,7 @@ rows: [
 companion: 'Capacity <b>verified for 2026 twice over</b>: the 2026 manual\'s Capacities (p.296) print <b>fuel tank 50 L / 13.2 gal</b> and Buick Pressroom\'s 2026 sheet prints the same <b>13.2 / 50 for FWD and AWD</b> — one size for both engines and both drives. Tank, pump module and sender numbers are by VIN and HELD. Grey rows are placeholders only.'
 }
 ], [20546,20574,20632]);
-RPF_REGISTER("g|1867", [
+RPF_REGISTER("g|1866", [
 {
 partId: 'oil-filter', make: 'Cadillac', model: 'CT5', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Cadillac CT5 (Numbers HELD For 2026, Order By VIN — See Companion)',
@@ -651,7 +651,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 filter number, so none is headlined and none is carried as a headline. This catalog\'s live 2025 Corvette layer held the filter numbers too — its LT6 and LT7 oil entries state the filter and seal numbers are HELD and LT6 interchange needs confirmation. Earlier-layer context, named ONLY as a do-not-carry warning: the 2020-2025 range entry gives the LT2 a spin-on ACDelco PF64 (its GM number superseded inside that range), and the 2024 Z06 entry gives the LT6 a cartridge ACDelco PF2269G under a removable cap with a new seal ring every change — <b>a spin-on and a cartridge cannot swap, and neither number is carried forward to 2026 on habit</b>; no LT7 filter number appears in the live layer at all. Order by VIN and match the filter removed. Grey rows are placeholders only.'
 }
 ], [23308,23318]);
-RPF_REGISTER("g|1889", [
+RPF_REGISTER("g|1888", [
 {
 partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Mercedes-Benz EQE Sedan (MB-Approval 331.0 Only — CARRIED From The Live 2023–2025 Layer)',
@@ -673,7 +673,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this spec is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual is absolute: \' <b>Only use a brake fluid according to MB-Freigabe or MB-Approval 331.0</b> approved by Mercedes-Benz\', renewed at the specified intervals at a qualified specialist workshop. The manual never prints a generic DOT grade for this SUV, so this entry does not convert 331.0 into a plain \'any DOT 4\' claim — the bottle must carry the MB 331.0 approval inscription. Brake fluid absorbs moisture continuously, lowering its boiling point — the change interval applies even though regenerative braking does most of the slowing. The approved-fluid list lives in the Mercedes-Benz Specifications for Operating Fluids. No Mercedes-Benz bottle part number is published in the owner\'s literature, so none is printed. Grey rows.'
 }
 ], [24094,24144]);
-RPF_REGISTER("g|1901", [
+RPF_REGISTER("g|1900", [
 {
 partId: 'engine-air-filter', make: 'Porsche', model: 'Panamera', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Porsche Panamera (Number HELD For 2025, Order By VIN)',
@@ -705,7 +705,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 element number, so none is headlined — the same hold the live 2026 GLB layer carries for this partId. The earlier-year number is named here only as do-not-carry context: <b>A2600940300</b> is the panel element (277 x 188 x 47 mm, chassis 247.646 / 247.647, engine M260.920) verified in this catalog for the GLB 250 at 2020-2024, with MANN C 28 034, MAHLE LX 4783 and Bosch F 026 400 721 recorded there as maker crosses of that OE number. It is not asserted for 2025. <b>Trap carried from the live layer:</b> A2820940004 is the 1.3L M282 filter (GLB 180 / 200 / 250e) and does NOT fit the 2.0L GLB 250. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [24415,24435,24545]);
-RPF_REGISTER("g|1924", [
+RPF_REGISTER("g|1923", [
 {
 partId: 'belt-tensioner', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Drive Belt Tensioner — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Tensioner Follows Engine and Belt Routing)',
@@ -727,7 +727,7 @@ rows: [
 companion: '<b>Held honestly:</b> no belt tensioner part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. The tensioner follows the belt routing: gas vs Duramax diesel and single- vs dual-generator fitments are separate applications. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 books print belt routings only, with no tensioner specification — carried as corroboration only, never as a 2025 source. Confirm by engine, generator fitment and VIN. Grey rows are placeholders only.'
 }
 ], [25743,25763]);
-RPF_REGISTER("g|2061", [
+RPF_REGISTER("g|2058", [
 {
 partId: 'oil-drain-plug', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Oil Drain Plug & Washer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

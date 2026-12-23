@@ -652,7 +652,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b> — the same fill as the gas car, because the hybrid\'s engine is the same 1,993 cc block in Atkinson tune. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). Service is Maintenance Minder driven (codes A/B). Grey rows.'
 }
 ], [17776,17943,17944]);
-RPF_REGISTER("g|1780", [
+RPF_REGISTER("g|1779", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',

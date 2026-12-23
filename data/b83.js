@@ -636,7 +636,7 @@ rows: [
 companion: 'Routing <b>verified for 2026, belt number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Drive Belt Routing, pp.373-374) prints separate routings for the gas 6.6L with a <b>single generator and with dual generators</b>; the 6.6L Duramax supplement (86595977 C, read first-hand this run) (p.65) prints the <b>L5P single-generator and dual-generator routings plus a separate fan drive belt routing</b>. <b>A gas single-generator belt, a gas dual-generator belt and a diesel belt are different applications.</b> No belt number or length is printed — held by VIN, engine and generator fitment. Grey rows.'
 }
 ], [20218,20237]);
-RPF_REGISTER("g|1782", [
+RPF_REGISTER("g|1781", [
 {
 partId: 'heater-core', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Heater Core — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -658,7 +658,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a heater-core number, and cabin heat on this EV involves separate coolant circuits including 3rd-row heating (live coolant entry context) — <b>do not sell a gas-car heater core for this car</b>. What the car carries is service data by VIN, HELD here. Grey rows.'
 }
 ], [22070,22342]);
-RPF_REGISTER("g|1926", [
+RPF_REGISTER("g|1925", [
 {
 partId: 'cooling-fan', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Engine Cooling Fan — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Fan and Clutch Follow Engine)',
@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cooling fan or fan clutch part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed; hold by VIN and engine (gas vs Duramax fitments are not assumed to share a fan or clutch). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records, from both 2026 books, that the truck has a <b>clutched engine cooling fan</b> whose clutch engages under heavy loading, towing or high outside temperatures — carried as corroboration of fan type only, never as a 2025 source or number, and not a basis for an electric-fan conversion. Grey rows are placeholders only.'
 }
 ], [25753,25772]);
-RPF_REGISTER("g|1938", [
+RPF_REGISTER("g|1937", [
 {
 partId: 'serpentine-belt', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Serpentine Belt — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -852,7 +852,7 @@ rows: [
 companion: '<b>Held honestly:</b> a serpentine drive belt IS fitted on every engine in this range (eTorque forms drive the belt starter-generator from it - belt form follows the engine); no belt number or length was verified in this build, so none is printed - condemned on proven cracking / glazing / noise evidence, and the tensioner is checked with it. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25854,26212,26861,27078,27300,27510,27731,27941,28151,28750,28965,29353,29706,29912,30127,30348,30745]);
-RPF_REGISTER("g|2029", [
+RPF_REGISTER("g|2026", [
 {
 partId: 'exhaust-manifold', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Exhaust Manifold — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -1030,7 +1030,7 @@ rows: [
 companion: 'Verified for 2026: Mercedes-Benz USA\'s own GLC SUV page (mbusa.com, read first-hand this run) — <b>LED headlamps and LED taillamps are this car\'s lighting, also available with DIGITAL LIGHT technology</b> — and the 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) carries a full DIGITAL LIGHT section of its own, so the LED fitment is a 2026 book fact, not a carry. Service is at the lamp-unit level, by side and equipment, confirmed by VIN. <b>Held:</b> the assembly number — no source read this run prints one. <b>Trap:</b> there is no replaceable halogen or HID bulb to buy for an LED lamp. This scope is new in the 2026 layer (the 2025 layer carried no lighting entry). Grey rows are placeholders only.'
 }
 ], [15262,15342,15611,15648,15764,15797,15876,20382,22868,22993,23066]);
-RPF_REGISTER("g|1746", [
+RPF_REGISTER("g|1745", [
 {
 partId: 'water-pump', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant Pump (Electric Water Pump) — 2026 Kia EV9 — HELD',
@@ -1062,7 +1062,7 @@ rows: [
 companion: '<b>Held honestly:</b> the Model Y has no belt-driven water pump — coolant is moved by electric pump(s) in the thermal system — but no Tesla catalog line pinning an electric coolant pump number to the Model Y was verified in any year, in either neighbouring layer or this run, so no number is printed. This partId is new to the 2025 Model Y layer in this catalog (it exists previously only in the 2026 layer, held the same way). System context verified for 2025 in batch 1257: one G-48 / HTF-LS coolant spec serves the thermal system (see the coolant entry — never mix the two, and the build plant decides which is in the car); Tesla directs owners not to open the coolant reservoir — pump diagnosis is scan-tool, professional work. Confirm any pump number by VIN. Grey rows are placeholders only.'
 }
 ], [21048,21192,25029]);
-RPF_REGISTER("g|1769", [
+RPF_REGISTER("g|1768", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Control Arms — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — Trim / Package Splits)',
@@ -1154,7 +1154,7 @@ rows: [
 companion: '<b>Held honestly:</b> no control arm part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Upper vs lower, left vs right and 2WD vs 4WD are separate parts, and whether a ball joint services separately from its arm is service-manual data held with the numbers. The 2025 truck\'s front suspension is an independent short/long-arm design with torsion bars (GMC Pressroom specifications, read first-hand this run). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Confirm by position, side and VIN. Grey rows are placeholders only.'
 }
 ], [22023,22055,22213,22252,22296,22328,25705,25751,25770]);
-RPF_REGISTER("g|1943", [
+RPF_REGISTER("g|1941", [
 {
 partId: 'tie-rod-end', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod End — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1346,7 +1346,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted at the steering rack on every form in this range; no tie-rod end number was verified in this build, so none is printed - an end is condemned on proven play evidence at that joint, and alignment follows any replacement. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1880-1883). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25879,26131,26775,27019,27236,27445,27652,27865,28093,28295,28495,28687,28890,30259,30480,30664,30864,31098,31264]);
-RPF_REGISTER("g|2082", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Lug Nuts - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

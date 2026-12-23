@@ -820,7 +820,7 @@ rows: [
 companion: 'Fitment entry, <b>verified for 2026</b> on size: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the <b>rear disc at 13.6 x 1.0 in (345 x 20.0 mm), vented Duralife</b>. No GM rotor number was verified for 2026, so none is printed. The rear calipers carry the electric parking brake — put them in service mode before piston work. Grey rows are placeholders only.'
 }
 ], [19113,21255]);
-RPF_REGISTER("g|1809", [
+RPF_REGISTER("g|1808", [
 {
 partId: 'rear-shock-absorber', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Ford Mustang Mach-E (Integral link; numbers HELD)',
@@ -862,7 +862,7 @@ rows: [
 companion: 'BMW Group U.S. press release (June 18, 2024, read first-hand this run): the rear axle is a <b>five-link axle in lightweight aluminum/steel construction</b> on both models, with M-specific elastokinematics and electronically controlled Adaptive M dampers on the M50. Damper numbers HELD by model, suspension option and VIN — never sell an M50 electronic damper as a 30 part or the reverse. Job label <b>pair</b> where both sides are replaced. Grey rows.'
 }
 ], [22502,22542,22582,22625]);
-RPF_REGISTER("g|1872", [
+RPF_REGISTER("g|1871", [
 {
 partId: 'oil-filter', make: 'BMW', model: 'X6', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 BMW X6 (Cartridge, By Engine/VIN — Numbers HELD For 2026, Order By VIN)',
@@ -884,7 +884,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cartridge number for any engine in this merged scope, and the V8 / OCTA numbers were HELD in this catalog\'s live 2025 layer too, so no number is headlined here. CARRIED CONTEXT (labelled, not 2026 headlines): the live layer carries the Ingenium cartridges <b>LR073669</b> for the 2.0L P300 (90/110) and <b>LR133455</b> for the 3.0L I6 (P400 AND the six-cylinder 130 P300) — named here only so the carried context is auditable; neither is asserted for 2026, and neither fits a V8 car. The filter CAP LR133514 is a separate service part, not the filter. <b>Trap:</b> the two Ingenium elements do not interchange — a 130 P300 ordered as a 2.0L car gets the wrong cartridge. Order by VIN and match the number on the element removed. Grey rows are placeholders only.'
 }
 ], [23348,23368]);
-RPF_REGISTER("g|2070", [
+RPF_REGISTER("g|2067", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -996,3 +996,25 @@ rows: [
 companion: '<b>Held honestly:</b> whether this car carries a separate rear cabin air filter in addition to the front cabin filter was not verified in this build, so no form or number is printed - confirm on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26642,26845,26999,27665,27878,28140,28522,28740,28943,29152,29342]);
+RPF_REGISTER("g|2134", [
+{
+partId: 'intercooler-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Intercooler Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: both engines in this range are naturally aspirated with no intercooler fitted, so there is no intercooler water pump fitted on this range to buy. Confirm by VIN before ordering.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Intercooler Water Pump - 2015-2020 Ford F-150 (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: the turbocharged engines in this range use an AIR-TO-AIR charge-air cooler - there is no intercooler coolant circuit and no intercooler water pump fitted on this range to buy. Confirm by VIN before ordering.'
+}
+], [31246,31390]);

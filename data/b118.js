@@ -657,7 +657,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Transfer Case Fluid Capacity and Specification section: <b>variant All 1.9 qt (1.8 L) of Motorcraft MERCON LV, XT-10-QLVC, WSS-M2C938-A</b>. Trap carried from the earlier layers and still true: the automatic transmission takes MERCON ULV, the transfer case takes MERCON LV — different fluids. 4WD only; a 4x2 F-450 has no transfer case. Case model and plug numbers HELD. Grey rows.'
 }
 ], [19688,19730,19898]);
-RPF_REGISTER("g|1830", [
+RPF_REGISTER("g|1829", [
 {
 partId: 'front-brake-pads', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Front Brake Pads — 2026 Chevrolet Blazer (Axle Set; 2026 Number HELD)',
@@ -709,7 +709,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared pad entry, narrowed to the only 2026 2.0L trim: no Subaru primary source read this run pins a pad number to the <b>2026 Sport</b>, so none is printed, and the GK car’s pad family is not carried over. Note the 2026 Sport’s standard wheel/brake package differs from the 2024–2025 Sport’s (18-inch fitment line-wide for 2026, subaru.com 2026 Impreza model page (Features / Specs & Trims), read first-hand this run) — match the old pads by shape, note the rotor diameter, and confirm the kit by VIN. Axle set with wear hardware. Grey rows are placeholders only.'
 }
 ], [22818,22860,22895,22937,22957]);
-RPF_REGISTER("g|1832", [
+RPF_REGISTER("g|1831", [
 {
 partId: 'wiper-blades-front', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Chevrolet Blazer (2026 Sizes and Numbers HELD)',

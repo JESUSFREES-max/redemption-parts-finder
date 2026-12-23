@@ -597,7 +597,7 @@ rows: [
 companion: 'Unit <b>verified for 2026, number held</b>: Toyota\'s 2026 Tundra release material (read in search extract this run) describes the i-FORCE MAX hybrid\'s <b>10-speed automatic with the motor generator within the bell housing between the twin-turbo engine and the transmission</b> — a conventional automatic, not an e-CVT; the genuine 2026 hybrid manual (OM0C085U) verifies its fluid as Toyota Genuine ATF WS, 12.4 qt. reference (printed p.572) — the hybrid figure, not the gas book\'s 11.7 qt. <b>Held honestly: no primary source read this run printed a complete-transmission assembly number for the 2026 hybrid Tundra, so none is printed — a complete unit is priced by VIN.</b> The gas truck\'s complete transmission has its own live entry. Grey rows.'
 }
 ], [19865,19977]);
-RPF_REGISTER("g|1767", [
+RPF_REGISTER("g|1766", [
 {
 partId: 'inverter-radiator', make: 'Toyota', model: 'Tacoma', motor: 'Hybrid', engine: '2.4L Hybrid', y0: 2026, y1: 2026,
 title: 'Inverter / Power Control Unit Radiator — 2026 Toyota Tacoma Hybrid i-FORCE MAX (Separate PCU Circuit — Number HELD) (CARRIED — Verified for 2026 in Batch 886, Same Generation)',
@@ -619,7 +619,7 @@ rows: [
 companion: 'The PCU cooling circuit rejects its heat through its own low-temperature radiator, distinct from the heater-circuit radiator — but the 2026 car sits on a <b>new platform</b> (Subaru U.S. Media Center 2026 Solterra press kit (read first-hand this run)) and no PCU radiator number was verified from a Subaru catalog line this run: HELD by VIN. Hoses and seals in the audit with any listing.'
 }
 ], [22016,22090]);
-RPF_REGISTER("g|1922", [
+RPF_REGISTER("g|1921", [
 {
 partId: 'washer-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Windshield Washer Pump — 2010–2015 Toyota Prius (Number HELD)',
@@ -641,7 +641,7 @@ rows: [
 companion: '<b>Held honestly:</b> washer pump(s) ARE fitted - this car washes both the windshield and the rear window (Honda Newsroom 2016 CR-V Specifications & Features lists a Reverse-Linked Intermittent Rear Window Wiper/Washer on every trim, and the 2016 CR-V Owners Manual covers refilling window washer fluid and the washer controls). Trap, stated so it is not misread: the one Honda dealer catalog washer pump page read in full in this build via AutoNation Parts catalogues its pump generically as CR-V/Civic with no model-year tie at all - that pump belongs to earlier cars and does NOT verify a 2016 CR-V number, so it is not printed here. No Honda dealer catalog page tying a washer pump number to the US 2016 CR-V was read. Confirm front vs rear feed and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25437,26465]);
-RPF_REGISTER("g|2007", [
+RPF_REGISTER("g|2004", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oil Filter Housing Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

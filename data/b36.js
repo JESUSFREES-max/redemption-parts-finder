@@ -689,7 +689,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.30: <b>windshield wiper/washer system freeze protection and filling fluid checked</b> at every 20,000-mile Standard service; the 2026 guide again lists heated washer nozzles. Reservoir capacity and any VW fluid number unprinted: <b>HELD</b>. Use proper washer fluid rated for your winter temperatures, never plain water in freezing weather. Grey rows.'
 }
 ], [12944,14282,21903]);
-RPF_REGISTER("g|1794", [
+RPF_REGISTER("g|1793", [
 {
 partId: 'wiper-motor', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Wiper Motor — 2026 Toyota Crown Signia (2.5L Hybrid)',
@@ -711,7 +711,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a wiper-motor number for the 2026 car. The 2026 owner book\'s fuse list (read this run) shows a dedicated <b>Rear Wiper</b> circuit, confirming front and rear motors are separate service questions, each HELD by VIN and position. A gas-Equinox motor never applies. Grey rows are placeholders only.'
 }
 ], [22308,22427]);
-RPF_REGISTER("g|1807", [
+RPF_REGISTER("g|1806", [
 {
 partId: 'brake-hose', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Hoses — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -753,7 +753,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake hoses part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> hose length and fittings split by position and corner; confirm by position and VIN and match the hose removed — never substitute a hose by approximate length. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22497,22537,22577,25663]);
-RPF_REGISTER("g|1857", [
+RPF_REGISTER("g|1856", [
 {
 partId: 'tire', make: 'BMW', model: '5 Series', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Tires — 2026 BMW 530i (2026 Sizes And Pressures HELD — See Companion)',
@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints 2026 U11 tire sizes or pressures, so none is headlined and none is carried — the live F48 layer carries no tire entry to carry from, and no X2/X3 size is borrowed. The governing source for YOUR car is the <b>tire pressure label on the driver\'s door pillar</b>: read the size and pressures there before ordering or inflating, and check whether the fitment is staggered before ordering four identical tires. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [23019,23020,23021,23176]);
-RPF_REGISTER("g|1877", [
+RPF_REGISTER("g|1876", [
 {
 partId: 'engine-air-filter', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Mazda MX-5 Miata (Replace Every 37,500 Miles / 3 Years Carried — Mazda Element Number HELD For 2026)',
@@ -917,7 +917,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971129620</b> (revisions A / B) is the one long panel element verified in this catalog for every 971 engine at 2017-2023, with MAHLE LX 6118 / LX 6232 recorded there as the maker crosses for the same element class. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s element (97011022001) is a different, smaller filter and will not fit the 971 airbox; do not assume it fits the 972 either. Porsche\'s schedule in the live layer replaces the element at 80,000 miles / 4 years — carried as schedule context only. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23414,23444,23454,23464,23524,23564,23604,23614,24265,24295,24305,24315]);
-RPF_REGISTER("g|2014", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electric Parking Brake Actuator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (NOT EQUIPPED)',
@@ -939,7 +939,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: the parking brake on this range is a conventional cable-operated system on the rear drum brakes - there is no electric parking brake actuator fitted on this range to buy. Confirm by VIN before ordering.'
 }
 ], [26126,31261]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'ac-compressor-oil', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'A/C Compressor Oil — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1191,7 +1191,7 @@ rows: [
 companion: '<b>Held honestly:</b> A/C compressor oil IS fitted in the air conditioning system in this range (oil type and quantity follow the compressor fitted and the factory service information); no oil specification was verified in this build, so none is printed - oil is added only in the quantity the factory procedure states for the component replaced, never by guesswork. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26249,26560,26900,27117,27290,27555,27721,27933,28191,28394,28551,28774,28979,29192,29381,29507,29741,29949,30167,30388,30584,30781,30967,31136,31241]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2059", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Brake Shoes - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1351,9 +1351,19 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear service brakes on this range are ventilated discs with an electronic parking brake (parking-brake pad/shoe arrangement follows the caliper fitted); no shoe/pad number was verified in this build, so none is printed - do not order drum-style rear shoes for this car without VIN confirmation of the exact rear brake fitted. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1855-1857). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Rear Brake Shoes - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Rear Brake Shoes - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> parking-brake shoe forms are catalogued for the drum-in-hat parking brake used on forms in this range, while other forms use an electric parking brake actuator with no shoes; no shoe number was verified in this build, so none is printed - whether shoes are fitted at all follows the parking-brake form on the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26616,26762,27047,27264,27473,27696,27907,28077,28284,28674,28879,29075,29287,30026,30470,31064]);
-RPF_REGISTER("g|2125", [
+], [26616,26762,27047,27264,27473,27696,27907,28077,28284,28674,28879,29075,29287,30026,30470,31064,31413]);
+RPF_REGISTER("g|2122", [
 {
 partId: 'inverter-radiator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Inverter Radiator - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1373,5 +1383,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: no hybrid system is fitted in this range - both engines are conventional gasoline only, so there is no inverter and no inverter radiator fitted on this range to buy. Confirm by VIN before ordering.'
+},
+{
+partId: 'inverter-radiator', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Hybrid Inverter Radiator - 2015-2020 Ford F-150 (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: no hybrid form exists in this 2015-2020 range - there is no traction inverter and no separate inverter cooling circuit or radiator fitted on this range to buy; the hybrid PowerBoost form arrives for 2021 under its own entry. Confirm by VIN before ordering.'
 }
-], [31048,31245]);
+], [31048,31245,31387]);

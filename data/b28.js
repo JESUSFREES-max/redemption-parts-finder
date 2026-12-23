@@ -1152,7 +1152,7 @@ rows: [
 companion: 'P.780 3,471 cm3 V6 displacement and plugs; p.691 sub item 4 timing belt and water pump inspection, with footnote <b>60,000 miles in very high/low temperatures or towing</b>. The book prints no gasket material, head-bolt reuse rule or set contents — a complete set vs base set plus missing seals is priced only after Honda contents are confirmed, never two overlapping sets. Grey rows.'
 }
 ], [13535,13781]);
-RPF_REGISTER("g|1908", [
+RPF_REGISTER("g|1907", [
 {
 partId: 'engine-air-filter', make: 'Buick', model: 'Envision', y0: 2024, y1: 2024,
 title: 'Engine Air Filter — 2024 Buick Envision (Number HELD For 2024, Order By VIN, See Companion)',
@@ -1174,7 +1174,7 @@ rows: [
 companion: 'HELD honestly for 2024 on the number and on the interval: no Audi primary source read first-hand this run prints an air element number or a 2024 interval for the 8Y car, so neither is headlined — the same hold the live 2026 A3 layer carries for this partId. <b>SECONDARY (labelled, not 2024 verification):</b> a dealer-compiled reproduction of the MY2024 Audi schedule prints the air filter at 60,000 miles for all models except the RS 6 / RS 7 — the same interval the live 2022 layer verified from the MY2022 schedule — recorded here as a lead only, not as a verified 2024 fact. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies panel element <b>5Q0129620B</b> for the 8V cars — a different airbox generation; do not assume it fits the 8Y car. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24515,24826]);
-RPF_REGISTER("g|1912", [
+RPF_REGISTER("g|1911", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2022, y1: 2022,
 title: 'Engine Air Filter — 2022 Mercedes-Benz S-Class (Number HELD For 2022, By Engine/VIN — See Companion)',
@@ -1196,7 +1196,7 @@ rows: [
 companion: 'HELD honestly for 2022: no primary source read first-hand this run prints an air element number for either 2022 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2022; how many elements a 2022 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24595,24796]);
-RPF_REGISTER("g|1973", [
+RPF_REGISTER("g|1971", [
 {
 partId: 'turbo-coolant-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Coolant Banjo Washer (14 mm) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1246,9 +1246,19 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> turbo coolant banjo washers apply ONLY where the EcoDiesel turbo coolant lines use them in this range; no washer number was verified in this build, so none is printed - the joint on the actual truck is the referee, and crush washers are renewed, never reused. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Turbo Coolant Banjo Washer (14 mm) - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turbo coolant banjo washers ARE fitted only on the water-cooled turbocharged engines in this range; no washer number was verified in this build, so none is printed - coolant banjo washers are one-time-use crush seals and their bore follows the banjo bolt fitted. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25990,28443,28845,30214,30628]);
-RPF_REGISTER("g|2111", [
+], [25990,28443,28845,30214,30628,31382]);
+RPF_REGISTER("g|2108", [
 {
 partId: 'drive-belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt Tensioner (general view) - 2018-2024 Toyota Camry (HELD)',

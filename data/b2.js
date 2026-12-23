@@ -973,7 +973,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a sway (stabilizer) bar link number for the 2026 car, or separates link part numbers by axle. Verified architecture only: double-joint spring strut front / five-link rear (press release) — links are bought by axle and VIN, and M50 chassis tuning is not assumed to share the 30 link. Grey rows are placeholders only.'
 }
 ], [20604,22503,22543,22583,22626]);
-RPF_REGISTER("g|1953", [
+RPF_REGISTER("g|1951", [
 {
 partId: 'oil-cooler-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Cooler Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

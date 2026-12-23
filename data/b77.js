@@ -658,7 +658,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in Ford Media\'s 2026 Technical Specifications: <b>TorqShift-G 10-speed (10R100)</b> behind the 6.8L and 7.3L gas V8s (ratios 4.70 / 2.99 / 2.15 / 1.77 / 1.52 / 1.28 / 1.00 / 0.85 / 0.69 / 0.64, reverse 4.87, oil capacity 13.2 qt) and <b>Heavy-Duty TorqShift 10-speed (10R140)</b> behind the 7.3L gas and both 6.7L diesels (4.62 / 2.92 / 2.13 / 1.77 / 1.52 / 1.28 / 1.00 / 0.85 / 0.69 / 0.63, reverse 4.70, oil capacity 18.1 qt, SAE 10-bolt PTO opening). <b>The 7.3L is the swing engine — it pairs with EITHER gearbox, so identify the transmission before ordering any transmission part (see the transmission-filter entry).</b> Assembly numbers are held — a complete transmission is priced by VIN and gearbox code. Grey rows.'
 }
 ], [19696,19738]);
-RPF_REGISTER("g|1748", [
+RPF_REGISTER("g|1747", [
 {
 partId: 'shock-absorber', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Shock Absorbers / Struts — 2026 Kia EV9 — HELD (No Numbers Verified for 2026)',
@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> no shock or strut number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Dampers are trim- and drivetrain-sensitive on a heavy EV; confirm by VIN and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [21062,21233]);
-RPF_REGISTER("g|1859", [
+RPF_REGISTER("g|1858", [
 {
 partId: 'tire', make: 'Porsche', model: 'Macan', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Tires — 2026 Porsche Macan / Macan T (2.0L — 2026 Sizes HELD, See Companion)',

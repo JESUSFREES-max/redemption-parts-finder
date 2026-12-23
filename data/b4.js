@@ -622,7 +622,7 @@ rows: [
 companion: 'Torque <b>verified for 2026</b> in the genuine 2026 Canyon manual (Capacities and Specifications, p.323): <b>Wheel Nut Torque 190 Nm / 140 lb ft</b>. That figure applies to road wheels and the spare alike. The manual prints no lug nut part number, so none is headlined — confirm thread and seat by VIN / the fitted wheel before ordering a set. Grey rows.'
 }
 ], [20110,20297]);
-RPF_REGISTER("g|1728", [
+RPF_REGISTER("g|1727", [
 {
 partId: 'oxygen-sensor', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Oxygen Sensors — 2026 GMC Yukon — HELD (No Number Verified for 2026)',
@@ -654,7 +654,7 @@ rows: [
 companion: '<b>Held honestly:</b> no oxygen sensor part number for the 2025 Expedition was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual prints no sensor data — so no number is printed for any position. Upstream and downstream sensors are different parts, and bank matters: confirm by bank, position and VIN; never order by engine size alone. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov, read first-hand this run, lists the 2025 Expedition\'s only configurations as the 3.5 L 6-cyl Turbo on Regular Gasoline with the Automatic (S10) (2WD 19 combined mpg; 4WD 18 combined) — the exhaust/emissions hardware below serves that one engine family, in both its standard and High-Output forms, and no other. <b>Carried, labelled:</b> the live 2026 Expedition layer holds these same sensor numbers on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [20848,25621,25655]);
-RPF_REGISTER("g|1765", [
+RPF_REGISTER("g|1764", [
 {
 partId: 'tail-light-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Tail Light Assemblies — 2026 Toyota Tacoma 2.4L Turbo (LED Assembly, No Bulb in the 2026 Chart — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
@@ -787,7 +787,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tail light assembly part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Verified context for 2025:</b> Toyota USA Newsroom\'s 2025 bZ4X release, read first-hand this run, lists <b>LED taillights and stop lights as standard equipment on every grade (XLE grade-by-grade list)</b> — rear lamps on this car are LED assemblies, not bulb holders, so never sell incandescent bulbs for it by habit from older Toyotas. Assembly numbers are held by side and VIN. <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on the same verified-context basis; carried as corroboration only, never as a 2025 source — never borrow a Solterra rear lamp on platform similarity. Grey rows are placeholders only.'
 }
 ], [22008,22062,22114,22151,22205,22290,22318,22375,22405,22468,22511,22633,25725]);
-RPF_REGISTER("g|1808", [
+RPF_REGISTER("g|1807", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'ABS Wheel Speed Sensors — 2026 Ford Mustang Mach-E (Numbers HELD)',

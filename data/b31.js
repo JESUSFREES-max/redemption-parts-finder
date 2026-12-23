@@ -646,7 +646,7 @@ rows: [
 companion: 'The 2024 Venza parks with an electric parking brake with an automatic mode (the towing procedure, p.440, has the driver release the parking brake and turn automatic mode off before a tow). The book prints <b>no actuator number and no rear-pad service-mode procedure</b> in the pages read — HELD by VIN and side. Put the EPB in service mode before rear pad work; forcing the pistons back damages the actuators. Grey rows.'
 }
 ], [14808,14837]);
-RPF_REGISTER("g|1774", [
+RPF_REGISTER("g|1773", [
 {
 partId: 'lug-nuts', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Lug Nuts — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -688,7 +688,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Ford primary source read this run prints a lug-nut part number, thread size or torque for the 2026 car, so none is printed — the 2021 figures in the existing catalog entry (M14 x 1.5, 150 lb-ft) are scoped to 2021 and are NOT carried onto a 2026 car without the 2026 owner book. Read torque from the book for the actual car. Grey rows are placeholders only.'
 }
 ], [22040,22200,22440,22480]);
-RPF_REGISTER("g|1814", [
+RPF_REGISTER("g|1813", [
 {
 partId: 'cabin-air-filter', make: 'Genesis', model: 'Electrified GV70', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Genesis Electrified GV70 (2026 number HELD)',
@@ -710,7 +710,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 cabin filter number. The existing catalog verifies <b>1EA819669</b> for <b>2021-2024</b> cars (with a separate 2025 entry) — neither scope is stretched to 2026 here, and the standing traps from those entries still apply: Chinese-market ID.4 X / Crozz filter numbers are not the US-car filter, and two-filter kits pair the element with a pre-filter. There is NO engine air filter on this car. Grey rows.'
 }
 ], [22530,22570]);
-RPF_REGISTER("g|1935", [
+RPF_REGISTER("g|1934", [
 {
 partId: 'starter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Starter Motor — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -732,7 +732,7 @@ rows: [
 companion: '<b>Held honestly:</b> no starter motor part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer records that its manual lists only the starter switch among inspection checks, and that the Duramax supplement adds a <b>wait-to-start / glow-plug system the gas L8T does not have, so cranking parts are not interchangeable between L8T and L5P</b>; the live 2025 layer\'s engine-specs entry identifies the gas engine as the <b>6.6L V8 (L8T), VIN code 7</b>, and holds the diesel details to the Duramax supplement. Both carried as context only, never as a 2025 starter source. Confirm by VIN and engine before ordering; test the battery, cables and grounds before condemning the starter. Grey rows are placeholders only.'
 }
 ], [25796,25812]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2025", [
 {
 partId: 'oxygen-sensor-downstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Downstream — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -524,7 +524,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Cooling System Capacity and Specification sections (printed pp.469-470), engine-stated: every engine takes <b>Motorcraft Yellow Prediluted VC-13DL-G, WSS-M97B57-A2</b>. <b>Gas (6.8L shown, 7.3L same system family): 22.5 qt (21.3 L), variant All. Diesel: TWO systems — primary 31.7 qt (30 L), 33.3 qt (31.5 L) with auxiliary radiator; secondary 8.2 qt (7.8 L) with urea-injector cooling, 10.0 qt (9.5 L) with cooled compressor</b> — never quote one diesel total blindly. Ford Media\'s 2026 sheet prints the same figures. Yellow coolant darkening over time is normal per the book. Never mix colors or chemistries. Grey rows.'
 }
 ], [19685,19727]);
-RPF_REGISTER("g|1784", [
+RPF_REGISTER("g|1783", [
 {
 partId: 'key-fob', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob / Smart Key — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -566,7 +566,7 @@ rows: [
 companion: 'Genesis Motor North America press release, Nov. 20, 2024 (read first-hand this run): the 2026 car is <b>available with Digital Key</b>, and <b>Smart Key access has been extended to the second row</b> for 2026. Fob, transmitter and provisioning numbers HELD by VIN; a replacement key is a programming job, not just a part sale. (The fob BATTERY is its own entry in this batch.) Grey rows.'
 }
 ], [22076,22203,22377,22528]);
-RPF_REGISTER("g|1874", [
+RPF_REGISTER("g|1873", [
 {
 partId: 'oil-filter', make: 'Lincoln', model: 'Aviator', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Lincoln Aviator (Cartridge — Number HELD For 2026, Order By VIN)',
@@ -608,7 +608,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 F66/F65 filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>11428570590</b> is a cartridge element verified in this catalog for the 2014-2024 F56 Cooper Hardtop from MINI Service Information bulletin SI M11 01 17 (B36/B38/B46/B48 cars), with its later supersession 11428593186 already held in the live layer on secondary compilations only. The F66/F65 is a new generation and that bulletin does not name it, so the number is NOT asserted for 2026. The R56-era filter 11427512446 is a different, older part. Housing is separate. Match the cartridge removed or confirm by VIN at a MINI parts counter. Grey rows are placeholders only.'
 }
 ], [23388,23558,23598,24294]);
-RPF_REGISTER("g|1899", [
+RPF_REGISTER("g|1898", [
 {
 partId: 'spark-plugs', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '2.5L T-GDI', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Genesis G70 (2.5L T-GDI / 2.5T — Number HELD For 2025 — Set Of 4, Order By VIN)',
@@ -640,7 +640,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 4</b>; this is a four-cylinder engine, and a single plug is never the job) — the same hold the live 2026 GLB layer carries for this partId. The earlier-year pairing is named here only as do-not-carry context: <b>NGK SILZKFR8F7S (stock 97566), factory gap 0.7 mm preset — do not re-gap</b> — is the plug NGK\'s catalogue assigns to the M260.920 applications and the plug verified in this catalog for the GLB 250 at 2020-2024. It is not asserted for 2025. <b>Holds and traps carried from the live layer:</b> the Mercedes OE plug number is held there too (the only GLB-by-name source for A0001590500 is a secondary marketplace listing, so no Mercedes-box number is printed); NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24385,24437,24547]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2036", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',

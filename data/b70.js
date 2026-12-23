@@ -624,7 +624,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Chevrolet\'s own 2026 Silverado 3500 HD material (chevrolet.com, read first-hand this run) rates the <b>6.6L V8 gas engine at 401 horsepower and 464 lb-ft of torque</b>, paired with the <b>10-speed Allison automatic transmission</b>. The genuine 2026 Owner\'s Manual (86595931 C, GMNA-19457873, read first-hand this run) identifies the engine in its Engine Specifications table (p.373) as <b>6.6L V8 (L8T), VIN code 7</b> (eighth VIN character), with a preset spark plug gap of 0.95-1.10 mm. <b>3500HD capability, from the same Chevrolet 2026 source — never borrow the 2500HD\'s lower maxima:</b> max available payload <b>7,329 lb</b> (the gas Regular Cab chassis cab tops the range; Crew Cab tops at 6,777 lb), max GVWR <b>14,000 lb</b>, max available GCWR <b>40,000 lb</b>. The 3500HD is the HD truck offered with <b>dual rear wheels and as a chassis cab</b> — both get their own entries below. <b>Two engines only for 2026</b> — this L8T gas V8 and the Duramax diesel (own entry). <b>Trap:</b> same 6.6L displacement as the diesel, a completely different engine; and no Silverado 1500 figure is used anywhere in this batch. Grey rows.'
 }
 ], [19597,19765]);
-RPF_REGISTER("g|1849", [
+RPF_REGISTER("g|1848", [
 {
 partId: 'fuel-tank', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Mercedes-Benz E-Class (2026 Capacity HELD — See Companion; Tank Number HELD)',
@@ -646,7 +646,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> the 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) tank tables print All models (not plug-in hybrid) at 16.4 gal, the GLC 350 e at 12.9 gal, and an AMG table naming only the <b>Mercedes-AMG GLC 53 4MATIC+ at 16.4 gal, reserve 1.8 gal</b> — <b>no GLC 63 S E PERFORMANCE tank figure is printed in the 2026 book</b>, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live 2025 layer reports the 2025 book\'s AMG E PERFORMANCE table at <b>17.2 gal (65.0 liters), reserve 2.6 gal (10.0 liters)</b> — labelled carried; do not plan range or order tank hardware off it without confirming by VIN. Part numbers HELD. Grey rows.'
 }
 ], [22979,23056]);
-RPF_REGISTER("g|2031", [
+RPF_REGISTER("g|2028", [
 {
 partId: 'cv-axle', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'CV Axle — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

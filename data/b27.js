@@ -465,7 +465,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints 2026 front blade lengths or numbers, so neither is printed — the same hold as the 2025 layer, which printed the replacement-position procedure but no lengths. Match the blades coming off the car (length per side and connector type) or confirm by VIN. Blades are a <b>pair</b> — the two sides are not assumed to be the same length. Grey rows are placeholders only.'
 }
 ], [14667,14706,23073]);
-RPF_REGISTER("g|1793", [
+RPF_REGISTER("g|1792", [
 {
 partId: 'front-suspension-strut', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Front Struts — 2026 Toyota Crown Signia (2.5L Hybrid)',
@@ -487,7 +487,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a front strut number for the 2026 car. Chevrolet Canada verifies only the trim-level context — <b>\'Ride and Handling suspension\'</b> — so strut valving may split by trim/wheel package and is bought by VIN. This is a heavy EV; gas-Equinox struts are a different car and never apply. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
 }
 ], [22294,22417]);
-RPF_REGISTER("g|1840", [
+RPF_REGISTER("g|1839", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Coolant — 2026 Audi Q3 (2026 Additive and Capacity HELD)',
@@ -519,7 +519,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 coolant additive standard or system capacity, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2024 A6 C8 layer verifies <b>G12evo (TL 774 L)</b>, genuine premix jug G12E0501GRTU, from that car\'s manual — do not stretch that verification to the new-generation 2026 car; top up only with the additive named for the actual car, and never mix chemistries. Grey rows are placeholders only.'
 }
 ], [22844,23182,23253]);
-RPF_REGISTER("g|1910", [
+RPF_REGISTER("g|1909", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2021, y1: 2021,
 title: 'Engine Air Filter — 2021 Mercedes-Benz S-Class (Number HELD For 2021, By Engine/VIN — See Companion)',
@@ -541,7 +541,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read first-hand this run prints an air element number for either 2021 engine, so none is headlined — the same hold the live 2018, 2019 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2021; how many elements a 2021 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. <b>Facelift note:</b> 2021\'s redesigned front fascia and intakes are styling/airflow changes documented in the pressroom release; no 2021 source read this run states an airbox or element change, so none is claimed either way. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24555,24766]);
-RPF_REGISTER("g|1964", [
+RPF_REGISTER("g|1962", [
 {
 partId: 'electrical-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Electrical Connector / Housing — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -763,7 +763,7 @@ rows: [
 companion: '<b>Held honestly:</b> electrical connectors and housings are application-specific on this range (the connector fitted to the circuit is the referee); no generic connector number was verified in this build, so none is printed - a connector is condemned on proven pin-fit / corrosion / continuity evidence, and dielectric grease is added when assembling an electrical connection. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1855-1857). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25973,26624,26793,27062,27298,27508,27729,27971,28111,28312,28566,28705,28907,29103,29462,29856,30057,30277,30496,30682,30879,31069]);
-RPF_REGISTER("g|2132", [
+RPF_REGISTER("g|2129", [
 {
 partId: 'spark-plug-wires', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Spark Plug Wire Set - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

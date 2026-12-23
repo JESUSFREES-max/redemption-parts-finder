@@ -354,7 +354,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2024:</b> the 2024 Kia Sportage Owner Manual specifications chapter, read first-hand this run via its published transcription, lists <b>one gas engine — Smartstream G2.5 GDi, 2,497 cc (152.3 cu in), bore x stroke 88.5 x 101.5 mm, firing order 1-3-4-2, 4 cylinders inline</b>; the book prints the displacement as 2,497 (152.3) under a [cu in (cc)] heading — the unit labels are reversed in the book (the same quirk the live 2025 layer disclosed), values left as the car actually is. Same chapter: <b>wheelbase 108.5 in, GVW 4,674 lb FWD / 4,850 lb AWD</b>. EPA FuelEconomy.gov independently confirms the 2024 US gas car: 2.5 L, 4 cyl, Automatic (S8), Regular Gasoline (FWD 28/25/33 mpg, AWD 25/23/26). <b>Fence:</b> Hybrid/PHEV (1.6 T-GDi, separate book, inverter coolant) never sells here; global 2.0/1.6T/diesel cars are not US gas Sportages, and the 2017-2022 QL car (2.4L/2.0T) is a different generation. Engine code/output are not printed in the specifications table read this run and stay HELD. Tucson and 2023/2025 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13687,13721,25544]);
-RPF_REGISTER("g|1722", [
+RPF_REGISTER("g|1721", [
 {
 partId: 'exhaust-manifold', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Exhaust Manifold — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -376,7 +376,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Atlas was verified this run. The manifold feeds the turbocharger — order by VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20749,21011]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2014", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -438,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26136,26395,29618,29843,31002,31226]);
-RPF_REGISTER("g|2080", [
+RPF_REGISTER("g|2077", [
 {
 partId: 'battery-charger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Charger / Maintainer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -670,7 +670,7 @@ rows: [
 companion: '<b>Held honestly:</b> a battery charger / maintainer is a shop accessory used with this range, not a part fitted to the vehicle - no vehicle-specific number is printed here; charger capacity is chosen for the 12V battery actually fitted, and charging follows the battery maker instructions. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26663,26892,27109,27331,27541,27754,27980,28183,28386,28600,28798,29002,29184,29375,29499,29734,29942,30159,30380,30577,30774,30961,31334]);
-RPF_REGISTER("g|2130", [
+RPF_REGISTER("g|2127", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

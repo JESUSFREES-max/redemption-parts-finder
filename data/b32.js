@@ -917,7 +917,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) locates the <b>brake fluid reservoir in the engine compartment overview</b>, specifies <b>GM-approved DOT 4 brake fluid from a clean, sealed container</b> (Brake Fluid; Recommended Fluids, p.368: DOT 4 Hydraulic Brake Fluid) and requires brake fluid replacement <b>every five years</b>. No master cylinder number is printed — held by VIN and brake package. <b>Do not borrow a GMC Sierra 3500HD figure as Chevrolet verification.</b> Grey rows.'
 }
 ], [20189,20227]);
-RPF_REGISTER("g|1868", [
+RPF_REGISTER("g|1867", [
 {
 partId: 'cabin-air-filter', make: 'Cadillac', model: 'CT5', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Cadillac CT5 (Number HELD For 2026 — 22,500 mi / 24 Months Carried In Companion)',
@@ -959,7 +959,7 @@ rows: [
 companion: 'HELD honestly for 2026: no 2026 Ford primary source read this run prints a cabin filter number, so none is headlined. This is the part where carrying forward has already burned this catalog once: the live entries run <b>FP-89 for 2020-2022</b> and <b>FP-103 for 2023-2024</b>, and the 2025 book CHANGED the number again to <b>FP-90</b> — FP-90 is named here only as labelled 2025-only context, never as a 2026 headline, because a number that has changed twice in six years is not carried a third time unexamined. A Ford service-content HTML page titled as a PHEV Motorcraft Parts table also prints FP-90, but its year could not be attributed and no 2026 Aviator PHEV exists, so it is not 2026 evidence. No aftermarket cross is published for 2026. Order by VIN and match the filter removed. Grey rows are placeholders only.'
 }
 ], [23313,23323,23383,23393]);
-RPF_REGISTER("g|1871", [
+RPF_REGISTER("g|1870", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Mercedes-Benz S-Class (Number HELD For 2026, By Engine/VIN — See Companion)',
@@ -981,7 +981,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, and this merged scope includes the OCTA, whose element was expressly NOT asserted in this catalog\'s live 2025 layer, so no number is headlined here. CARRIED CONTEXT (labelled, not a 2026 headline): the live 2025 layer carries <b>LR129322</b> for the Ingenium cars and the 5.0L V8 (OCTA excluded) — named here only so the carried context is auditable; it is not asserted for 2026 and never for the OCTA. <b>Trap:</b> the OCTA\'s uprated intake/cooling hardware means a standard Defender element must never be assumed for it. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [23344,23374]);
-RPF_REGISTER("g|2006", [
+RPF_REGISTER("g|2003", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Rear Brake Pads — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1131,9 +1131,19 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake pads ARE fitted on every form in this range (rear disc brakes); no pad number was verified in this build, so none is printed - pads are condemned on proven thickness evidence, and the electric parking brake is placed in service mode before the caliper pistons are retracted. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Rear Brake Pads - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake pads ARE fitted on every form in this range (rear disc brakes across the range); no pad number was verified in this build, so none is printed - pad shape follows the brake and parking-brake form fitted, and pads are renewed by axle pair. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26068,26761,27046,27263,27472,27695,27906,28076,28877,29286,29599,29824,30025,30245,30650]);
-RPF_REGISTER("g|2030", [
+], [26068,26761,27046,27263,27472,27695,27906,28076,28877,29286,29599,29824,30025,30245,30650,31412]);
+RPF_REGISTER("g|2027", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Exhaust Pipe / Resonator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

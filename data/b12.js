@@ -544,7 +544,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Chevrolet\'s own 2026 Silverado 3500 HD material (chevrolet.com, read first-hand this run) rates the <b>available Duramax 6.6L Turbo-Diesel V8 at 470 horsepower and 975 lb-ft of torque</b>, paired with the <b>10-speed Allison automatic</b>, with an exhaust brake and an available Power Take-Off Package on the chassis cab. The genuine 2026 6.6L Duramax Diesel Supplement (86595977 C, GMNA-19458018, read first-hand this run) identifies it at p.65 as the <b>6.6L 8-Cylinder Turbo Diesel (L5P Engine), VIN code Y, V8</b>. Truck-level capability for this model (Chevrolet 2026 material): max GVWR <b>14,000 lb</b> and max available GCWR <b>40,000 lb</b> — 3500HD figures, not the 2500HD\'s. The supplement is a combined Chevrolet/GMC book — it is the Duramax engine\'s own GM book and names Silverado on its cover material; no GMC Sierra HD truck figure is used as Chevrolet verification anywhere in this batch. Grey rows.'
 }
 ], [19598,19766]);
-RPF_REGISTER("g|1802", [
+RPF_REGISTER("g|1801", [
 // ===== BATCH 999 (2026-12-13 growth run) =====
 {
 partId: 'tire', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2026, y1: 2026,
@@ -567,7 +567,7 @@ rows: [
 companion: 'GM Chevrolet Pressroom (pressroom.chevrolet.ca) 2026 Chevrolet Blazer Specifications, read first-hand this run: tire sizes are <b>P235/65R18 all-season, P235/55R20 all-season and P265/45R21 all-season</b>, on 18-in., 20-in. and 21-in. aluminum wheels respectively. chevrolet.com 2026 Blazer model page, read first-hand this run: RS carries <b>standard 20-inch wheels</b> with available 21-inch high-gloss machine wheels, and the Midnight/Sport Edition (2LT/3LT) carries 18-inch high-gloss Black wheels. <b>Trim trap:</b> the pressroom specification sheet still lists a Premier trim in its wheel table — chevrolet.com\'s US 2026 lineup is <b>2LT, 3LT and RS only</b>, so Premier is NOT carried here as a US 2026 trim; the tire sizes themselves are the same set on both GM sources. Buy the size and load rating on the door-jamb placard for the car in hand; pressures are read off that placard, checked cold — no pressure figure is printed here because no placard was read. Brand/model beyond size HELD. Grey rows.'
 }
 ], [22398,22833]);
-RPF_REGISTER("g|1882", [
+RPF_REGISTER("g|1881", [
 {
 partId: 'ev-system-coolant', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Cooling System Capacity — 2026 Tesla Model 3 (Dry-Fill Capacity HELD For 2026)',

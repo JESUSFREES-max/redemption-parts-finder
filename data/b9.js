@@ -219,7 +219,7 @@ rows: [
 companion: 'Mazda\'s 2025 CX-50 Specification Deck names the gearbox a <b>SKYACTIV-Drive 6-speed automatic</b>; the owner book gives the turbo transaxle its own fluid and fill — <b>Mazda Genuine ATF FZ, 8.0 L (8.5 US qt)</b> at pp.10-64/10-65 (see the scoped transmission-fluid entry). <b>No assembly or converter number is printed</b> — no assembly number is published, and turbo/non-turbo assemblies are never assumed interchangeable: the 2025 non-turbo car takes a different fluid (ATF A7) and Mazda sells separate converters across that split. An assembly sale is a failure diagnosis by VIN. <b>Fence:</b> the Hybrid\'s e-CVT is a different powertrain. Grey rows.'
 }
 ], [14096,14113,14231,14249]);
-RPF_REGISTER("g|1934", [
+RPF_REGISTER("g|1933", [
 {
 partId: 'shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Front Shock Absorber — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -241,7 +241,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that front shocks differ by drive (2WD/4WD), cab and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, drive and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25795,25811]);
-RPF_REGISTER("g|1977", [
+RPF_REGISTER("g|1975", [
 {
 partId: 'radiator-hoses', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Hoses — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -481,9 +481,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> upper and lower radiator hoses ARE fitted on both engines in this range (form follows the engine fitted); no hose number was verified in this build, so none is printed - a hose is condemned on proven swelling, cracking, softness or leakage evidence at the hose itself, with clamps checked at the same time. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1880-1883). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Radiator Hoses - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hoses ARE fitted on every form in this range as a set of moulded coolant hoses; no hose-set number was verified in this build, so none is printed - each hose shape follows the engine and radiator fitted. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826,28038,28230,28455,28658,28858,29059,29274,29436,30228,30458,30641,30838,31096,31250]);
-RPF_REGISTER("g|2054", [
+], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826,28038,28230,28455,28658,28858,29059,29274,29436,30228,30458,30641,30838,31096,31250,31395]);
+RPF_REGISTER("g|2051", [
 {
 partId: 'rear-transaxle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Transaxle / e-Motor Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
