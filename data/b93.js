@@ -1336,7 +1336,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted on both sides in this range (thread and taper follow the steering rack fitted); no end number was verified in this build, so none is printed - an end is condemned on proven play evidence at the joint with the suspension loaded correctly, and toe is reset on an alignment after renewal. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25879,26131,26775,27019,27236,27445,27652,27865,28093,28295,28495,28687,28890,30259,30480,30664,30864,31098]);
-RPF_REGISTER("g|2103", [
+RPF_REGISTER("g|2102", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Lug Nuts - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

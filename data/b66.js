@@ -743,7 +743,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Calipers vary by position, single- vs dual-rear-wheel and brake package; confirm by position and VIN, with seal/hardware audit owed on any caliper listing. <b>Carried, labelled:</b> the existing 2025 front-brake-pads entry records the pad life system and axle-set service from the 2025 manual, and the live 2026 Sierra 3500HD layer holds calipers on this same held basis with DOT 4 fluid — carried as labelled context only, never as a 2025 caliper number. GMC Pressroom\'s 2025 specifications (read first-hand this run) confirm four-wheel disc brakes. Grey rows are placeholders only.'
 }
 ], [22046,22097,22130,22209,22292,22409,22495,22535,25704,25746,25766]);
-RPF_REGISTER("g|2034", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'control-arm', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Control Arm — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

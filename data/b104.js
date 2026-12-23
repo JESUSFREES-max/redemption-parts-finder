@@ -971,7 +971,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant outlet / flange sealing follows the engine fitted in this range (the housing form differs by engine); no flange number was verified in this build, so none is printed - a flange or housing leak is proven by pressure-testing the cooling system and tracing the dried coolant path, never guessed from coolant loss alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25996,26108,26377,26569,26739,26968,27185,27402,27619,27833,28045,28237,28462,28665,28863,29066,29277,30015,30235,30465,30648,30845,31059,31193]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2113", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',

@@ -1182,5 +1182,15 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fog lights are fitted on many trims in this range and absent on others - the trim fitted to the actual vehicle is the referee; no lamp number was verified in this build, so none is printed - a lamp is condemned on proven lens, housing or internal LED evidence after bulb (where serviceable), power and ground are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Fog Light - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fog lamps ARE fitted on equipped trims in this range (not every truck carries them - fitment follows the trim and bumper fitted); no lamp or bulb number was verified in this build, so none is printed - a lamp is condemned on proven lens, housing or bulb evidence after power and ground are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matching this bulb size is the De’s Pick target for this entry - the LED pick leads once a verified tracked listing passes the best-value gate; the stock bulb stays listed below it. Hunt owed. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28986,29387,29520,29719,29925,30140,30361,30562,30758,30944,31009]);
+], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28986,29387,29520,29719,29925,30140,30361,30562,30758,30944,31009,31214]);

@@ -866,7 +866,7 @@ rows: [
 companion: '<b>Held honestly:</b> the coolant flange O-ring seals the coolant outlet/flange joints on this range and differs by engine; no seal number was verified in this build, so none is printed - the O-ring is replaced (never reused) whenever the flange is opened, on clean faces with the correct coolant and no sealant unless the factory procedure calls for it. Confirm by VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batch 1867). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25997,26109,26378,26570,26740,26969,27186,27494,27620,27834,28046,28238,28463,28666,28864,29067,29278,29684,30016,30236,30508,31142]);
-RPF_REGISTER("g|2127", [
+RPF_REGISTER("g|2126", [
 {
 partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Half Shaft / Drive Axle (general view) - 2018-2024 Toyota Camry (HELD)',

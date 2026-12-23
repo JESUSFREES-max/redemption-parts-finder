@@ -1100,7 +1100,7 @@ rows: [
 companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted for the direct-injection system on both engines in this range (pump form follows the engine fitted); no pump number was verified in this build, so none is printed - a pump is condemned on proven rail-pressure evidence against commanded pressure after the in-tank supply pump, filter and wiring are proven, never on a code alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26007,26410,27257,27466,27689,27900,28516,28918,29326,29669,29778,30072,30293,30507,30697,30889,31076]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2037", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Starter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1122,7 +1122,7 @@ rows: [
 companion: '<b>Held honestly:</b> a starter motor IS fitted on gas models (Hybrid models are started by the hybrid motor-generator through the transaxle - there is no conventional starter to buy on a Hybrid); its number was not verified in this build - a starter is condemned on proven power/ground and draw testing. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26144,29626]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2044", [
 {
 partId: 'injector-seal-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector Seal Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

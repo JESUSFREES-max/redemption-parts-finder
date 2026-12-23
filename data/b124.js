@@ -936,7 +936,7 @@ rows: [
 companion: '<b>Held honestly:</b> the washer reservoir differs by level-sensor equipment (two sizes, per the 2025 single-year entry pattern in this catalog); no reservoir number was verified for the full range in this build, so none is printed - confirm sensor equipment and VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26021,26209,26653,26858,27012,27229,27438,27677,27890,28148,28356,28531,28747,28952,29160,29350,29488,29703,29909,30124,30345,30548,30742,30931,31126]);
-RPF_REGISTER("g|2020", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'tire-mobility-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tire Mobility Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1138,7 +1138,7 @@ rows: [
 companion: '<b>Held honestly:</b> the tire mobility kit (sealant + compressor) is equipment-dependent in this range - forms with a temporary spare do not carry it; no kit number was verified in this build, so none is printed - sealant is replaced on its expiry date, and the kit fitted to the actual vehicle is confirmed by equipment / VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29007,29204,29393,29515,29747,29956,30176,30397,31141]);
-RPF_REGISTER("g|2085", [
+RPF_REGISTER("g|2084", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Cables - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -855,7 +855,7 @@ rows: [
 companion: '<b>Held honestly:</b> DESIGN SPLIT caution: earlier B8 cars use a hydraulic rack with an engine-driven pump, while later B8.5 cars use an electromechanical rack with NO pump at all. Which form a given car takes is decided by its year and build - check the actual car before ordering anything for this part type. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25917,27662,27875,28103,28305,28697,28899,29456]);
-RPF_REGISTER("g|2064", [
+RPF_REGISTER("g|2062", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -987,7 +987,7 @@ rows: [
 companion: '<b>Held honestly:</b> universal joints ARE fitted in the propeller (drive) shaft on every form in this range (joint size follows the shaft form; some shafts service the joint only with the shaft); no joint size or number was verified in this build, so none is printed - the shaft on the actual truck is the referee, and a joint is condemned on proven play, stiffness or rust-dust evidence at the caps. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26426,26829,26983,27633,27846,28477,28929,29417,30093,30314,30530,30718,30911]);
-RPF_REGISTER("g|2107", [
+RPF_REGISTER("g|2106", [
 {
 partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Light Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1217,5 +1217,15 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake-light bulbs follow the rear lamp form fitted in this range (LED lamp forms have no serviceable bulb); no bulb number was verified in this build, so none is printed - a bulb is condemned on proven filament / power-and-ground evidence at the socket. When assembling any electrical connection, add dielectric grease to prevent corrosion. Per De’s 2026-12-22 LED-everything standard, a verified LED upgrade in the correct bulb size/base is the DE PICK target for this slot and its hunt is owed; the stock bulb stays listed below it once verified. LED caveats for this position (CANbus bulb-out warnings / decoders where they apply) will be stated on the entry when the LED row lands. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Brake Light Bulb - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Light Bulb - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake light bulbs ARE fitted at the rear lamps in this range (bulb size follows the lamp fitted); no bulb number / size was verified in this build, so none is printed - a bulb is condemned on proven filament evidence after power and ground at the lamp are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matching this bulb size is the De’s Pick target for this entry - the LED pick leads once a verified tracked listing passes the best-value gate; the stock bulb stays listed below it. Hunt owed. CANbus caveat: an LED swap can trigger a bulb-out warning on monitored circuits - a decoder may be needed. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26682,26873,27090,27312,27522,27743,27958,28163,28367,28583,28782,28985,29199,29386,29519,29718,29924,30139,30360,30561,30757,30943,31088]);
+], [26682,26873,27090,27312,27522,27743,27958,28163,28367,28583,28782,28985,29199,29386,29519,29718,29924,30139,30360,30561,30757,30943,31088,31211]);

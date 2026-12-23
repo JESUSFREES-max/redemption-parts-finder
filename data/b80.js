@@ -1009,7 +1009,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range has a single cabin air filter at the front HVAC case only - there is no separate rear cabin air filter to buy; the front filter is catalogued under the cabin-air-filter entry for this range, confirmed by VIN. Confirm by VIN before ordering.'
 }
 ], [25964,31125]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2110", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1101,7 +1101,7 @@ rows: [
 companion: '<b>Held honestly:</b> engine coolant IS used on every form in this range (the gasoline/hybrid forms cool the engine; the PowerBoost and Lightning forms run additional electric-drive / battery cooling loops on the same Ford coolant family); no coolant product number, chemistry or capacity figure was verified in this build, so none is printed - never mix coolant chemistries, and the specification for the actual truck is the referee. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26848,27002,27219,27428,28346,29688,29903,30114,30335]);
-RPF_REGISTER("g|2116", [
+RPF_REGISTER("g|2115", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',

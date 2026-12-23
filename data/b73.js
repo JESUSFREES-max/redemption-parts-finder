@@ -1150,7 +1150,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo outlet / charge-pipe sealing applies ONLY on the 3.0L EcoDiesel form in this range (charge-air form follows the year); no O-ring number was verified in this build, so none is printed - a boost leak is proven by pressure / smoke test pinpointed to the joint before a pipe or the turbo is condemned. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25992,28445,28847,30216,30630]);
-RPF_REGISTER("g|2073", [
+RPF_REGISTER("g|2072", [
 {
 partId: 'front-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -1050,7 +1050,7 @@ rows: [
 companion: '<b>Held honestly:</b> the timing cover on both engines in this range is sealed to the block and heads (seal form follows the engine fitted - formed-in-place sealant joints are renewed with the correct sealant, not a cut gasket); no seal number or sealant specification was verified in this build, so none is printed - a cover leak is proven by cleaning and dye / visual trace evidence at the cover joint before the cover is condemned. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1868-1870). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25910,26344,26541,26705,26922,27139,27356,27573,27786,28001,28211,28417,28620,28820,29023,29217,29552,29969,30189,30422,30602,30802,31026,31158]);
-RPF_REGISTER("g|2126", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Control Arm (general view) - 2018-2024 Toyota Camry (HELD)',

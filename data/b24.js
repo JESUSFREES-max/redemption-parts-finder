@@ -876,7 +876,7 @@ rows: [
 companion: '<b>Held honestly:</b> inner tie rods ARE fitted inside the steering rack boots; their numbers were not verified in this build - an inner rod is condemned on proven play measurement with the outer end disconnected, by side, and the boot is renewed if it is split. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25918,26132,29839]);
-RPF_REGISTER("g|2104", [
+RPF_REGISTER("g|2103", [
 {
 partId: 'spare-tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Spare Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1078,7 +1078,7 @@ rows: [
 companion: '<b>Held honestly:</b> the temporary spare differs by trim and equipment in this range (the 2025 single-year entry records three temporary sizes for its year); no spare size or number was verified for the full range in this build, so none is printed - match the spare by the size on the tire placard / the spare itself, and check its inflation (temporary spares run high pressure) before relying on it. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29513,29745,29954,30174,30395,30587,30787,30973,31139]);
-RPF_REGISTER("g|2113", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Headlight Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1268,5 +1268,15 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight bulbs / LED headlamp units follow the trim fitted in this range (many trims use sealed LED headlamps with no serviceable bulb - the lamp fitted to the actual vehicle is the referee); no bulb number was verified in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Per De’s 2026-12-22 LED-everything standard, a verified LED upgrade in the correct bulb size/base is the DE PICK target for this slot and its hunt is owed; the stock bulb stays listed below it once verified. LED caveats for this position (CANbus bulb-out warnings / decoders where they apply) will be stated on the entry when the LED row lands. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Headlight Bulb - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight bulbs ARE fitted on every form in this range (bulb size follows the headlamp fitted - halogen and LED factory lamps differ); no bulb number / size was verified in this build, so none is printed - a bulb is condemned on proven filament / output evidence after power and ground at the lamp are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matching this bulb size is the De’s Pick target for this entry - the LED pick leads once a verified tracked listing passes the best-value gate; the stock bulb stays listed below it. Hunt owed. Headlight caveat: an LED swap in a halogen housing can change the beam pattern - the housing and aim are checked after any swap. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28981,29714,29920,30135,30356,30557,30753,30939,31087]);
+], [26869,27086,27308,27518,27739,27954,28159,28365,28579,28778,28981,29714,29920,30135,30356,30557,30753,30939,31087,31210]);

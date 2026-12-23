@@ -1199,7 +1199,7 @@ rows: [
 companion: '<b>Held honestly:</b> shock absorbers ARE fitted on this range (rear shocks are catalogued in detail under rear-shock-absorber); no number for this general entry was verified in this build, so none is printed - a shock is condemned on proven damping / leak evidence, replaced in axle pairs. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1855-1857). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25877,26127,26388,26583,26771,27015,27232,27441,27648,27861,28089,28291,28491,28683,28886,29082,29296,30255,30476,30660,30860,31065]);
-RPF_REGISTER("g|2087", [
+RPF_REGISTER("g|2086", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

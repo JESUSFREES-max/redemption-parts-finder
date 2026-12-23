@@ -473,7 +473,7 @@ rows: [
 companion: '<b>Held honestly:</b> radiator hoses as a set follow the engine and cooling layout fitted in this range (the upper and lower hoses are also catalogued individually in this range); no set number was verified in this build, so none is printed - a hose is condemned on proven swelling, cracking, softness or leak evidence at the hose, and clamps are renewed when they no longer hold tension. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25994,26105,26316,26566,26732,26961,27178,27395,27612,27826,28038,28230,28455,28658,28858,29059,29274,29436,30228,30458,30641,30838,31096]);
-RPF_REGISTER("g|2075", [
+RPF_REGISTER("g|2074", [
 {
 partId: 'rear-transaxle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Transaxle / e-Motor Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

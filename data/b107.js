@@ -729,7 +729,7 @@ rows: [
 companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted on both engines in this range; no sensor number was verified in this build, so none is printed - a MAF sensor is condemned on proven signal evidence against intake, vacuum-leak and wiring checks, and cleaning is tried before replacement when contamination is the evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26006,26595,26805,27037,27254,27463,27686,27897,28122,28323,28513,28915,29134,29323,29471,29666,30290,30504,30694,30887,30998]);
-RPF_REGISTER("g|2040", [
+RPF_REGISTER("g|2038", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -761,3 +761,25 @@ rows: [
 companion: '<b>Held honestly:</b> 12V battery cables ARE fitted (positive and negative forms differ, and Hybrid 12V battery location differs by model); their numbers were not verified in this build - cables are condemned on proven voltage-drop testing, and corroded ends are not hidden by cleaning alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26145,26398,29627]);
+RPF_REGISTER("g|2065", [
+{
+partId: 'washer-reservoir', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Windshield Washer Reservoir - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Windshield Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Windshield Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Windshield Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted - it is the tank the washer fluid above is checked and refilled into, feeding both the windshield washers and the reverse-linked rear window washer (Honda Newsroom 2016 CR-V Specifications & Features; Refilling Window Washer Fluid, P. 461, in the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 read in this build). But no reservoir part number for this car was read on a Honda dealer catalog page in this build: AutoNation Parts was searched for this part in this build and the reservoir and reservoir-cap pages surfaced tied their numbers to other Honda models and years, not to the 2016 CR-V, and reservoir numbers in aftermarket interchange lists are discovery only - so no number is printed rather than guessed. Confirm the reservoir (and whether the filler neck and cap are serviced with it) by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Windshield Washer Reservoir - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Windshield Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Windshield Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Windshield Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted on every form in this range; no reservoir number was verified in this build, so none is printed - a reservoir is condemned on proven cracking or leakage, and the pump grommet seal is renewed with it. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26449,31209]);
