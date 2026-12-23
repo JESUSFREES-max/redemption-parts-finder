@@ -283,259 +283,7 @@ rows: [
 companion: '<b>Held honestly:</b> no NGK primary application naming the <b>2024+ DRKB Atlas</b> was verified this pass, so no plug number is printed — the 2018–2021 car\'s ILFER7B8EG in this catalog belongs to the earlier 2.0T and must not be carried forward to the Gen4 engine on family resemblance. Four plugs are required. <b>Match the number on the old plugs and confirm by VIN.</b> Grey rows are placeholders only.'
 }
 ], [5364,5424,5425,5445]);
-RPF_REGISTER("g|944", [
-{
-partId: 'license-plate-bulb', make: 'Chevrolet', model: 'Bolt EV', motor: 'Electric', y0: 2019, y1: 2019,
-title: 'License Plate Lamp Bulb — 2019 Chevrolet Bolt EV (Spring-Clip Assembly; Number Held)',
-oemBrand: 'GM spec', oemPart: 'License plate bulb — number HELD',
-rows: [
-{ brand: 'GM spec', part: 'License plate bulb (match old)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM spec', part: 'License plate bulb (match old)', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '2019 manual p.271: press the <b>spring clip on the right end to the left</b>, pull the assembly down from the fascia, turn socket counterclockwise and pull the bulb straight out; reinstall left side first and push the clip home. No bulb number is printed, so the common wedge numbers in retailer charts are HELD rather than asserted — match base and wattage off the old bulb. Grey rows.'
-},
-{
-partId: 'license-plate-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'License Plate Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted above the rear plate; their size was not verified in a primary source read in this build, so no size is printed - match the number on the removed bulb exactly. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'License Plate Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; their bulb type was not verified in this build - match the bulb off the removed one before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'License Plate Bulb - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; their type was not verified in this build - no bulb type is printed here; match the bulb off the removed one. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'License Plate Bulb - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Honda', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; their bulb type was not verified in this build, so no type is printed - match the type marked on the removed bulb. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'License Plate Bulb - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Honda', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; their bulb type was not verified in this build, so no type is printed - match the type marked on the removed bulb. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'License Plate Bulb - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Kia', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; their bulb type was not verified in this build - match the removed bulb exactly. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'License Plate Bulb - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Kia', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; their bulb type and number were not verified in this build - the type marked on the bulb removed from this car governs. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'License Plate Bulb - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a license plate bulb form was not verified in this build - the bulb type is read off the bulb removed from this car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'License Plate Bulb - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a license plate bulb IS fitted; its bulb type and number were not verified in this build - a bulb is matched by type to the bulb removed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'License Plate Bulb - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a license plate bulb form was not verified in this build - the bulb type is read off the bulb removed before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'License Plate Bulb - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; their bulb type was not verified in this build - the bulb type is read from the bulb removed before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'License Plate Bulb - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; their number was not verified in this build - a bulb fault is proven by power and ground testing at the socket first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'License Plate Bulb — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; their bulb number was not verified in this build - the removed bulb is read for its type marking and matched exactly before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'License Plate Bulb - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted (bulb size not verified in this build) - match by the number printed on the removed bulb; both bulbs are renewed together. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'License Plate Bulb - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs are a bulb-type item: the bulb type is read from the removed bulb or the bulb chart in the owner\'s manual for the actual car - that chart was not read in this build, so no bulb type is printed here. LED-equipped cars have no replaceable bulb for this position. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'License Plate Bulb - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted (bulb-type on this generation); no bulb form is printed here because it was not verified in this build - the bulb on the actual car is the referee, and both bulbs are renewed together. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'License Plate Bulb - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted (count and form differ by body); no bulb type was verified in this build, so none is printed - the lamp on the actual car is the referee, and both bulbs are checked before wiring is blamed for a plate-light fault. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'License Plate Bulb - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; no bulb number was verified in this build, so none is printed - the bulb type is read from the lamp and the owner manual, and both bulbs are renewed together so their brightness matches. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'License Plate Bulb - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a license plate lamp IS fitted on every form in this range; no bulb type or number was verified in this build, so none is printed - the lamp on the actual truck (and its owner-manual bulb chart) is the referee, and a dead lamp is proven for power / ground before the bulb is condemned. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'License Plate Bulb - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate light sources ARE fitted on every form in this range (replaceable-bulb and LED forms differ); no bulb number was verified in this build, so none is printed - the lamp form on the actual truck is the referee, and an outage is proven at power and ground before a bulb is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'License Plate Bulb - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted in this range; no bulb number was verified in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'License Plate Bulb - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate lamps ARE fitted on every form in this range; no bulb number was verified in this build, so none is printed - a plate lamp fault is proven at the socket first, because the rear bumper sockets live in road spray and corrode long before the bulb fails. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'License Plate Bulb - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license-plate bulbs ARE fitted on every form in this range (bulb form follows the lamp fitted); no bulb number was verified in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Per De’s 2026-12-22 LED-everything standard, a verified LED upgrade in the correct bulb size/base is the DE PICK target for this slot and its hunt is owed; the stock bulb stays listed below it once verified. LED caveats for this position (CANbus bulb-out warnings / decoders where they apply) will be stated on the entry when the LED row lands. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'license-plate-bulb', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'License Plate Bulb - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'License Plate Bulb - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> license plate bulbs ARE fitted at the rear plate lamps in this range; no bulb number / size was verified in this build, so none is printed - a bulb is condemned on proven filament evidence after power and ground are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matching this bulb size is the De’s Pick target for this entry - the LED pick leads once a verified tracked listing passes the best-value gate; the stock bulb stays listed below it. Hunt owed. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [10636,26684,26875,27092,27314,27524,27745,27960,28165,28369,28585,28784,28987,29200,29388,29521,29720,29926,30141,30362,30563,30759,30945,31090,31213]);
-RPF_REGISTER("g|1070", [
+RPF_REGISTER("g|1069", [
 {
 partId: 'engine-air-filter', make: 'Ram', model: '2500', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Ram 2500 (Gas Dry Only, Diesel Separate Procedure; Number HELD)',
@@ -557,7 +305,7 @@ rows: [
 companion: 'Manual p.287 non-SRT: spring clips, inspection surface down, high-quality Mopar certified; p.288 SRT: <b>loosen fasteners</b>, do not overtighten lid screws — different cover procedure, interchange <b>NEEDS CONFIRMATION</b>. No numbers printed; 2014-2024 airbox entries not carried into 2025 or across engines. Grey rows.'
 }
 ], [11942,11998]);
-RPF_REGISTER("g|1446", [
+RPF_REGISTER("g|1445", [
 {
 partId: 'headlight-bulb', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Headlight — 2025 Tesla Model 3 (LED Assembly — No Replaceable Bulb)',
@@ -579,7 +327,7 @@ rows: [
 companion: 'Verified-negative entry: the Model Y headlights are <b>sealed LED assemblies</b> — Tesla\'s service information services the headlight as an assembly (Headlight - LH Remove and Replace, followed by a headlight adjustment procedure), and there is <b>no replaceable bulb and no bulb size</b> for this car, so any listing selling a headlight bulb for a 2025 Model Y by bulb size is guessing. A failed lamp is an assembly diagnosis, ordered by side and VIN. <b>2025 split:</b> pre-refresh and refreshed (Juniper) 2025 cars carry different lamp designs (the Juniper car\'s light-bar styling is recorded in the exterior-light-bulbs entry) — never order one design\'s lamp for the other on model year alone. Assembly numbers are HELD: no Tesla catalog page read this run publishes them. Grey rows by design.'
 }
 ], [15425,25484]);
-RPF_REGISTER("g|1570", [
+RPF_REGISTER("g|1569", [
 {
 partId: 'complete-transmission', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Hybrid Transmission (Direct Drive Unit) — 2026 Honda Accord Hybrid (2.0L Hybrid: HEVF-Type 1 — Assembly Number HELD)',
@@ -601,7 +349,7 @@ rows: [
 companion: '<b>Held honestly:</b> no assembly number for the 2026 hybrid drive unit was verified this run, so none is printed. <b>Verified context for 2026:</b> Honda Newsroom states the two-motor system makes 200 hp total with no traditional transmission or CVT — so a listing selling a belt-CVT for this car is a wrong part on its face. Its fluid is HEVF-Type 1 (own entry, verified for 2026), dealer-serviced on Minder sub item 3. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17810,17979]);
-RPF_REGISTER("g|1630", [
+RPF_REGISTER("g|1629", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Chevrolet Silverado 2500HD 6.6L Gas (5W-30 dexos1 Full Synthetic, 8.0 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -633,7 +381,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fluids table (pp.373-374) requires <b>engine oil meeting the dexos1 specification</b> (ACDelco dexos1 full synthetic recommended), its Engine Oil section specifies SAE 5W-30 (0W-30 below -29 C), and its Capacities table (p.377) prints <b>Engine Oil with Filter 7.6 L / 8.0 qt</b>. Change on the Oil Life System, at least once a year. No additives or flushes. <b>Trap:</b> the Duramax takes 15W-40 CK-4/CJ-4 diesel oil — a different oil entirely (own entry). Grey rows.'
 }
 ], [19599,19767,19808]);
-RPF_REGISTER("g|1687", [
+RPF_REGISTER("g|1686", [
 {
 partId: 'spark-plugs', make: 'Buick', model: 'Enclave', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Buick Enclave (Gap 0.026-0.030 in Verified for 2026 in the 2026 Owner\'s Manual; Plug Number HELD)',
@@ -655,7 +403,7 @@ rows: [
 companion: 'Gap <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Engine Specifications, printed p.313): <b>0.65-0.75 mm (0.026-0.030 in.)</b> for the 2.5L L4 Turbo (LK0), and <b>spark plug gaps are preset by the manufacturer — re-gapping is not recommended and can damage the plug</b>. <b>Held honestly: the manual read this run prints no spark plug part number, so none is printed — do not borrow an Enclave or Traverse plug number without a GMC primary source.</b> Grey rows.'
 }
 ], [20103,20145]);
-RPF_REGISTER("g|1739", [
+RPF_REGISTER("g|1738", [
 {
 partId: 'coolant-reservoir', make: 'Ford', model: 'Expedition', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Ford Expedition — HELD (No Number Verified for 2026)',
@@ -677,7 +425,7 @@ rows: [
 companion: '<b>Held honestly:</b> no reservoir tank number was verified for 2026 this run. Order by VIN and match the tank removed; fill only with G12evo coolant at the specified mix (live coolant entry). Grey rows are placeholders only.'
 }
 ], [20902,20998]);
-RPF_REGISTER("g|1757", [
+RPF_REGISTER("g|1756", [
 {
 partId: 'fuses-relays', make: 'Nissan', model: 'Murano', y0: 2026, y1: 2026,
 title: 'Fuses and Relays — 2026 Nissan Murano (HELD — Ratings Not Read in a Nissan Primary Source)',
@@ -709,7 +457,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no fuse rating, box layout or relay number for the 2026 Tacoma was read in a Toyota primary source this run, so none is printed. Ratings live on the fuse-box cover diagram of the actual truck and in Toyota service information — read the cover before replacing anything, and never up-rate a fuse. Grey rows are placeholders only.'
 }
 ], [21876,21931,22037]);
-RPF_REGISTER("g|1822", [
+RPF_REGISTER("g|1821", [
 {
 partId: 'fuel-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Volkswagen Golf GTI — HELD (No Serviceable Filter Verified in Sources Read)',
@@ -741,7 +489,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no source read this run lists a fuel filter as a service item for the 2026 XC40 or prints a filter part number — the fuel sources reached cover grade, tank volume and refuelling only. No in-line filter number is printed rather than borrowed from an older Volvo or a universal listing; on cars of this design filtration typically lives with the in-tank fuel delivery module, so treat any screw-on filter sold for this car with suspicion and confirm the fuel-system layout by VIN before ordering anything. Grey rows are placeholders only.'
 }
 ], [22671,22712,22751]);
-RPF_REGISTER("g|1846", [
+RPF_REGISTER("g|1845", [
 {
 partId: 'key-fob-battery', make: 'BMW', model: 'X7', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 BMW X7 (2026 Cell HELD)',
@@ -773,7 +521,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared fob-battery entry — no 2026 cell was primary-verified this run. Keyless Access with Push-Button Start is standard on the 2026 Sport (Subaru U.S. Media Center (media.subaru.com) 2026 Subaru Impreza press release, read first-hand this run; subaru.com 2026 Impreza model page (Features / Specs & Trims), read first-hand this run), so the access-key fob is fitted line-wide. This catalog carries <b>CR2032 (access key)</b> at the <b>2024–2025</b> scope only, pointed at and not stretched — open the fob and match the cell fitted. Grey rows are placeholders only.'
 }
 ], [22908,22931,22949]);
-RPF_REGISTER("g|1882", [
+RPF_REGISTER("g|1881", [
 {
 partId: 'oil-filter', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Toyota Crown (Number HELD For 2026, Order By VIN — One Spin-On Serves Both Powertrains In The Live Layer)',
@@ -805,7 +553,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Toyota primary source read this run prints a 2026 filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>90915-YZZN1</b> is a SPIN-ON filter verified in this catalog for the Crown Hybrid MAX at 2023-2025 — the SAME filter as the 2.5L Hybrid, unlike the air filter and plugs, which split — with WIX WL10332 recorded there as the correct cross. It is not asserted for 2026 until a 2026 Toyota source is read. <b>Warnings carried from the live layer:</b> the 04152-YZZA1 cartridge does NOT fit this engine, and WIX 51394 is the WRONG WIX. Oil for this car is SAE 0W-20, 5.6 qt with filter (own entry, carried). Match the filter removed or confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
 }
 ], [23578,23608,24264]);
-RPF_REGISTER("g|2047", [
+RPF_REGISTER("g|2044", [
 {
 partId: 'wheel-hub-assembly', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Wheel Bearing & Hub Assembly - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -997,7 +745,7 @@ rows: [
 companion: '<b>Held honestly:</b> front wheel bearing and hub assemblies ARE fitted on every form in this range (rear bearings service separately in the axle); no hub number was verified in this build, so none is printed - hub form follows the drive fitted (2WD and 4WD hubs differ), and a hub is condemned on proven bearing play, roughness or ABS-signal evidence at that corner. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26588,26779,27023,27240,27449,27656,27869,28097,28299,28499,28691,28893,29090,30043,30263,30484,30668,30868,31430]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2093", [
 {
 partId: 'differential-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Differential Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1019,7 +767,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the differential fluids on this car are covered in the front-differential-fluid and rear-differential-fluid entries - order from those entries. This general view exists so the fluids are findable under either tree name; nothing separate is bought. The fluid specification for the actual drivetrain is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29646,30094]);
-RPF_REGISTER("g|2128", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'intercooler-coolant', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Coolant - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

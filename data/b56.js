@@ -278,7 +278,7 @@ rows: [
 companion: '<b>CR2450 is carried</b> from this catalog\'s live Tundra entries — verified there from the 2022-2024 manuals and printed again in the live 2025 entry from the 2025 book (CR2450, plus terminal up); the 2026 key-battery page was not paged first-hand this run, so the cell is labelled carried, confirm against the cell coming out of YOUR key. <b>Trap:</b> not the CR2032 most Toyota fob listings assume — the cells do not interchange. Grey rows.'
 }
 ], [6472,17289,17337,17464,17595]);
-RPF_REGISTER("g|1188", [
+RPF_REGISTER("g|1187", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Malibu', y0: 2025, y1: 2025,
 title: 'Power Steering Fluid — 2025 Chevrolet Malibu (NONE: Electric EPS)',
@@ -520,7 +520,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.418: <b>electric power steering</b>, and the capacities table carries no steering fluid at all — a change from the 2015-2024 Murano, whose books specified Genuine NISSAN E-PSF. <b>Do not sell E-PSF for this car.</b> Heavy steering is an electrical diagnosis. Rack/column type and numbers HELD. Grey rows are placeholders only.'
 }
 ], [12725,12755,12795,12822,12887,12920,12979,13037,13136,13175,13195,13241,13309,13335,13474,17296,17339,17356,17466,17510,17549,17905,19420,21867]);
-RPF_REGISTER("g|1499", [
+RPF_REGISTER("g|1498", [
 {
 partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'E-Class', engine: '3.0L I6 (M256)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Mercedes-Benz E 450 4MATIC (Set of 6 — Plug Number HELD, Order by VIN)',
@@ -592,7 +592,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 number, so none is printed or gap for the 2026 B58 cars, so neither is printed — the same hold as the 2025 layer, which refused to carry the pre-LCI B58 plug across generations or models. Job quantity <b>set of 6</b>; this entry serves both B58 cars. Order by VIN and match a plug removed. Grey rows.'
 }
 ], [15852,15853,16532,21970,22969,22970,23009]);
-RPF_REGISTER("g|1730", [
+RPF_REGISTER("g|1729", [
 {
 partId: 'valve-cover-gasket', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Valve Cover Gaskets — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -614,7 +614,7 @@ rows: [
 companion: '<b>Held honestly:</b> no valve cover gasket number for either bank of the 2026 Expedition\'s V6 was verified this run. The job quantity is a <b>pair — one gasket per bank</b> — plus plug-tube seals where fitted, all by VIN; a seal audit is owed with the job. Grey rows are placeholders only.'
 }
 ], [20875,20914]);
-RPF_REGISTER("g|1731", [
+RPF_REGISTER("g|1730", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Turbochargers — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -636,7 +636,7 @@ rows: [
 companion: '<b>Held honestly:</b> the <b>twin-turbo 3.5L EcoBoost application is verified for 2026</b> (live engine-specs entry: standard <b>400 hp / 480 lb-ft</b>, High-Output <b>440 hp / 510 lb-ft</b>), but no turbocharger number for either side was verified this run. Left and right are separate numbers — confirm by side and VIN, and plan feed/return seals and gaskets with the job. Grey rows are placeholders only.'
 }
 ], [20877,20916]);
-RPF_REGISTER("g|1964", [
+RPF_REGISTER("g|1963", [
 {
 partId: 'oil-pan-sealant', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Pan Sealant — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -868,7 +868,7 @@ rows: [
 companion: '<b>Held honestly:</b> formed-in-place oil pan sealant IS used on the engines in this range whose pans seal without a conventional gasket (engine by engine - the factory procedure for the actual engine is the referee); no sealant number was verified in this build, so none is printed - sealant type and cure follow that factory procedure, never a generic tube. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; all are chain-driven; turbocharged forms are the EcoBoost and diesel engines only; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1892-1895). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25987,26614,26748,26945,27162,27379,27596,27810,28022,28277,28440,28643,28842,29046,29240,29574,30211,30444,30625,30825,31041,31180,31379]);
-RPF_REGISTER("g|2088", [
+RPF_REGISTER("g|2085", [
 {
 partId: 'crank-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Crankshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -900,7 +900,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the crankshaft position sensor on this car is covered in the crankshaft-position-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29409,29563,29980]);
-RPF_REGISTER("g|2089", [
+RPF_REGISTER("g|2086", [
 {
 partId: 'cam-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Camshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',

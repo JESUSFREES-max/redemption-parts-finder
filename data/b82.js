@@ -159,7 +159,7 @@ rows: [
 companion: 'Held entry — maker catalog data confirms the Soul has <b>TWO distinct front-pad applications (Turbo vs naturally aspirated are separate listings)</b>, matching the two rotor sizes in the rotor entry — but the FMSI shape, OEM pad number and maker numbers could NOT be settled this pass: the cross data conflicts (one cross chain ties a Kia 58101K0A00/K0A50 pad family to Brembo P30126 / FMSI D2285, while a Brembo PRIME listing for the 2020 1.6L carries a different WVA family, 26224–26226), and none of it was confirmed on Brembo\'s, Akebono\'s or PowerStop\'s own catalog. A guessed D1856 shape was checked and NOT confirmed — it is not used. No pad number is printed rather than guessed: confirm by VIN / maker catalog before ordering, and measure the front rotor (280 mm vs 305 mm) to identify which application your car takes. No verified specific listing yet — grey rows.'
 }
 ], [3704,3714]);
-RPF_REGISTER("g|1122", [
+RPF_REGISTER("g|1121", [
 {
 partId: 'wiper-blades-rear', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
 title: 'Rear Wiper Blade — 2025 GMC Terrain (Each, Cover-and-Hook; Length HELD)',
@@ -191,7 +191,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026, length held</b>: the genuine 2026 manual (p.232) gives the rear blade its own procedure — slide a tool under the <b>cover</b>, unhook it, lift the arm, push the <b>release lever</b> to disengage the hook — different from the front J-hook latch, so front and rear blades are not interchangeable on this evidence. Length and number not printed in the book, HELD. Grey rows.'
 }
 ], [12245,12977,20465]);
-RPF_REGISTER("g|1300", [
+RPF_REGISTER("g|1299", [
 {
 partId: 'belt-tensioner', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Belt Tensioner — 2025 Hyundai Tucson 2.5L Gas',
@@ -323,7 +323,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tensioner part number for the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, p.412), read first-hand this run, prints the <b>Engine Drive Belt Routing as one diagram headed \'5.3L and 6.2L Engines\'</b> — and the live 2025 drive-belt entry, from the same page, records that the book prints no belt length, rib count or tensioner detail, and that one shared diagram does not prove one shared tensioner part number: 5.3L/6.2L tensioner interchange is <b>NEEDS CONFIRMATION</b>. Replace by VIN and match the unit removed; a chirping belt is diagnosed, not assumed to be the tensioner. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same tensioner on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [13698,13733,13799,13901,13935,13969,14035,20584,20742,20832,20903,25557,25624]);
-RPF_REGISTER("g|1332", [
+RPF_REGISTER("g|1331", [
 {
 partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Trax', motor: 'Gas', engine: '1.2L Turbo', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Chevrolet Trax 1.2L Turbo (Axle Set, EPB)',
@@ -575,7 +575,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear brake pad part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer warns that a dual-rear-wheel truck\'s rear brakes serve a rear axle rated far above the single-rear-wheel truck\'s — never order SRW rear pads for a dually, or the reverse, on model name alone — and the live 2025 layer\'s front-brake-pads entry records the 2025 system rules: <b>pads are replaced as complete axle sets with wear sensors, the Brake Pad Life system resets front and rear separately, and sensor-less aftermarket pads force that system off</b>. Both carried as context only, never as a 2025 rear-pad source. Pads split by SRW vs DRW and brake package; match by VIN and by the pads coming off. Grey rows are placeholders only.'
 }
 ], [14047,14074,14134,14423,14659,14760,14931,14966,15022,16553,16970,17460,18268,18798,18980,20967,21386,22127,22169,22492,22532,22618,22674,25790,25808]);
-RPF_REGISTER("g|1348", [
+RPF_REGISTER("g|1347", [
 {
 partId: 'tie-rod-end', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Tie Rod Ends — 2025 Chevrolet Equinox 1.5L Turbo LSD (Outer, By Side)',
@@ -737,7 +737,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tie rod ends part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> inner and outer ends are different parts and side matters; confirm by side, position and VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14179,14201,20847,20893,20932,21059,21188,21230,22506,22546,22586,22628,25103,25586,25641,25690]);
-RPF_REGISTER("g|1572", [
+RPF_REGISTER("g|1571", [
 {
 partId: 'ac-refrigerant', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Toyota Tacoma (2.4L Turbo, Charge HELD — Underhood Label Controls)',
@@ -759,7 +759,7 @@ rows: [
 companion: '<b>Held honestly:</b> the Ascent owner manuals read for the live entries print NO refrigerant type and NO charge quantity, and no Subaru primary source naming the 2026 car\'s refrigerant was verified this run, so neither is stated. The authority for YOUR car is its <b>underhood A/C label</b> — read it before any service, because R-134a and R-1234yf fittings and oils do not interchange. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
 }
 ], [17838,18171]);
-RPF_REGISTER("g|1577", [
+RPF_REGISTER("g|1576", [
 {
 partId: 'complete-transmission', make: 'Mazda', model: 'Mazda3', y0: 2026, y1: 2026,
 title: 'Complete Transmission — 2026 Mazda3 (Assembly Number HELD)',
@@ -791,7 +791,7 @@ rows: [
 companion: '<b>Held honestly:</b> assembly numbers are by drivetrain (FWD/AWD), build and VIN, and none was verified this run — HELD. What IS on record for this car is the fluid (own entry, carried): Toyota Genuine ATF WS, 7.7 qt reference, for the 8-speed automatic. Never substitute the Hybrid MAX 6-speed or the 2.5L Hybrid eCVT unit or their figures. Grey rows.'
 }
 ], [18150,18233,18315]);
-RPF_REGISTER("g|1767", [
+RPF_REGISTER("g|1766", [
 {
 partId: 'ball-joint', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Ball Joints — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — No Toyota Catalog Line Verified)',

@@ -230,7 +230,7 @@ rows: [
 companion: 'Spec entry — the WRX owner\'s manual (2024 manual read from Subaru\'s own TechInfo server, Specifications) states <b>0W-20 synthetic oil is the required oil</b>, grade <b>API classification SP with the words RESOURCE CONSERVING, or ILSAC GF-6A</b> with the certification mark. Capacity <b>4.8 US qt (4.5 L) changing oil and filter</b>; 4.5 US qt changing oil only; 1.1 US qt from low to full. If 0W-20 is not available, 5W-30 conventional may be used for replenishment only and must be changed back to 0W-20 synthetic at the next oil change. The 2022 manual carries the same figures. No verified specific listing yet — grey rows.'
 }
 ], [3668,3914,3924]);
-RPF_REGISTER("g|1459", [
+RPF_REGISTER("g|1458", [
 {
 partId: 'engine-oil', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 BMW X7 xDrive40i (BMW Longlife-01 FE / Longlife-22 FE++ — Capacity HELD, Grade on Engine-Compartment Sign)',
@@ -272,7 +272,7 @@ rows: [
 companion: '2025 Owner\'s Manual, printed pp.368-369, read first-hand this run (mirror — see batch header): for topping up, <b>the following oil specifications apply — Gasoline engine: BMW Longlife-01 FE, BMW Longlife-22 FE++</b>; if no oil suitable for continuous use is available, up to 1 US quart of API SL / SM / SN oil may be added, and <b>the suitable viscosity grade is indicated on a sign in the engine compartment</b> — the 2025 book prints NO viscosity list and NO oil capacity, so both stay off this headline: fill and top up by the electronic oil-level measurement (pp.366-368), never to a printed litre figure. No oil additives (p.368). The 750e\'s gasoline engine is the B58 six, and the book prints ONE gasoline top-up list for the whole book — no separate PHEV oil specification and no capacity for any car, so neither is published here. <b>Service note:</b> a plug-in hybrid\'s engine can run far fewer miles than the odometer shows — service follows the car\'s Condition Based Service display and the calendar, not engine hours guessed from mileage. Grey rows.'
 }
 ], [15468,15689,16565,16566]);
-RPF_REGISTER("g|1623", [
+RPF_REGISTER("g|1622", [
 {
 partId: 'ac-refrigerant', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Ram 2500 (R-134a — NOT the Ram 1500\'s R-1234yf — Charge From the Underhood Label, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -294,7 +294,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Air Conditioner Maintenance chapter carries a <b>\'Refrigerant Recovery And Recycling — R-134a\'</b> section (pp.301-302) and requires <b>only manufacturer-approved PAG compressor oil and refrigerants</b>, with no chemical flushes. <b>Change flagged honestly:</b> this catalog\'s live 2025 Ram 3500 entry prints R-1234yf from the 2025 book — the 2026 book prints R-134a, so 2026 scope follows the 2026 book and the <b>underhood label on the actual truck governs before any charge</b>. <b>Twin trap:</b> the Ram 1500 runs R-1234yf — never charge on analogy either way. No charge weight is printed in the pages read. Grey rows.'
 }
 ], [19536,19579]);
-RPF_REGISTER("g|1642", [
+RPF_REGISTER("g|1641", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'A/C Desiccant — 2026 Chevrolet Silverado 2500HD (Replace Every Seven Years, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -316,7 +316,7 @@ rows: [
 companion: 'Service fact <b>verified for 2026, number held</b>: the genuine 2026 manual\'s schedule (p.366) reads <b>Replace Air Conditioning Desiccant every seven years</b> to help the longevity and efficient operation of the system, and calls the service complex (dealer). The 2026 books print no desiccant part number, so none is headlined. Plan it with proper refrigerant recovery — never vent refrigerant. Grey rows are placeholders only.'
 }
 ], [19618,19786]);
-RPF_REGISTER("g|1672", [
+RPF_REGISTER("g|1671", [
 {
 partId: 'washer-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Washer Fluid — 2026 Ford F-250 Super Duty (Motorcraft ZC-32-B2, WSS-M14P19-A, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -348,7 +348,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 owner\'s manual\'s Cleaning Products materials table (printed p.493) lists <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant ZC-32-B2, specification WSS-M14P19-A</b>. Fill as required — no reservoir capacity is printed in the sources read. Grey rows.'
 }
 ], [19702,19744,19912]);
-RPF_REGISTER("g|1712", [
+RPF_REGISTER("g|1711", [
 {
 partId: 'lug-nuts', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'Wheel Nuts — 2026 Chevrolet Trailblazer (100 lb ft / 140 Nm, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -370,7 +370,7 @@ rows: [
 companion: 'Torque <b>verified for 2026</b>: the 2026 manual\'s Capacities (p.296) print <b>Wheel Nut Torque 140 Nm / 100 lb ft</b> — road wheels and spare alike, tightened evenly in sequence (uneven torque is a brake-pulsation cause). The book prints no nut part number, thread or seat, so none is headlined — confirm by VIN and the fitted wheel before ordering a set. Grey rows.'
 }
 ], [20549,20634]);
-RPF_REGISTER("g|1916", [
+RPF_REGISTER("g|1915", [
 {
 partId: 'front-brake-pads', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
 title: 'Front Brake Pads — 2025 Volkswagen Golf R (Axle Set — Number HELD, Confirm By VIN)',
@@ -392,7 +392,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a front pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its front pad number the same way and records the 2025 book’s brake limits — <b>pad wear limit 0.04 in (1 mm)</b>, pedal free play 1-6 mm — which are vehicle-level figures for the 2025 car. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records front pad kit 04465-02530 on Toyota’s FMPC joint AXUH/GSU row (hybrid and gas shared front brakes in that layer, with shim kit 04945-02311 and fit kit 04947-0E010); whether that number carries to 2025 is <b>NEEDS CONFIRMATION by VIN</b> — it is not printed here as the 2025 number. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [25204,25242]);
-RPF_REGISTER("g|1973", [
+RPF_REGISTER("g|1972", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Flange O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -624,7 +624,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant flange O-ring seals ARE fitted on engines in this range at the coolant flange/outlet joints; no seal number was verified in this build, so none is printed - a disturbed flange seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25997,26109,26378,26570,26740,26969,27186,27494,27620,27834,28046,28238,28463,28666,28864,29067,29278,29684,30016,30236,30508,31142,31403]);
-RPF_REGISTER("g|2095", [
+RPF_REGISTER("g|2092", [
 {
 partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Half Shaft / Drive Axle (general view) - 2018-2024 Toyota Camry (HELD)',

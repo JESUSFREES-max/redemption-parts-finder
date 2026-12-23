@@ -1020,7 +1020,7 @@ rows: [
 companion: 'Verified-context entry — do not buy power steering fluid for this car. Chevrolet pressroom 2024 specifications list <b>electric power-assisted rack-and-pinion</b> steering, and the manual fluids table carries no steering fluid line. Heavy steering is electrical/alignment/tire/rack diagnosis — check the AGM battery and tires first. <b>Trap:</b> GMT360 TrailBlazer hydraulic steering fluid/pumps belong to a different vehicle. No verified specific listing — grey rows.'
 }
 ], [8854,9068]);
-RPF_REGISTER("g|1031", [
+RPF_REGISTER("g|1030", [
 {
 partId: 'front-differential-fluid', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
 title: 'Front Differential Oil — 2026 Genesis G90 AWD (GL-5 75W/85, 0.67 L)',
@@ -1042,7 +1042,7 @@ rows: [
 companion: 'Manual p.2-16: front differential (AWD) <b>0.71 ± 0.026 US qt (0.67 ± 0.025 L), Hypoid Gear Oil API GL-5 SAE 75W/85 (SK HK SYN Gear Oil 75W-85 FM plus or equivalent)</b>. Under one quart — 75W-90 is not what the book prints. P.9-14 severe: front/rear differential oil every <b>72,000 miles</b>; p.2-17: submerged means replace. Normal-schedule inspection columns HELD (alignment not legible). Plugs/washers HELD. Grey rows.'
 }
 ], [11680,11798]);
-RPF_REGISTER("g|1258", [
+RPF_REGISTER("g|1257", [
 {
 partId: 'radiator-cap', make: 'Subaru', model: 'Outback', y0: 2025, y1: 2025,
 title: 'Radiator Cap — 2025 Subaru Outback (Pressure Not Printed)',
@@ -1064,7 +1064,7 @@ rows: [
 companion: 'Specifications: <b>Honda Long Life Type 2, 50/50, 1.56 US gal (5.91 L) including 0.16 gal in reserve tank</b> (hybrid 1.51/0.19 differs). Cap pressure and number not printed in topics read, HELD — no generic pressure guessed. Grey rows.'
 }
 ], [13476,13530]);
-RPF_REGISTER("g|1306", [
+RPF_REGISTER("g|1305", [
 {
 partId: 'wheel-hub-assembly', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Wheel Hubs / Bearings — 2025 Hyundai Tucson Gas',
@@ -1206,7 +1206,7 @@ rows: [
 companion: '<b>Held honestly:</b> no wheel hub or bearing part number for any corner of the 2025 Yukon was verified from a primary GM/ACDelco catalog source in this run, so no number is printed for any corner. Hubs are sold <b>each, by corner</b> — never quote a single-corner price as a pair or axle job. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Capacities, p.411), read first-hand this run, prints <b>wheel nut torque 140 lb ft (190 N·m)</b> — the torque every hub job on this truck finishes at, in a star sequence (the wide-range 2021-2025 lug-nuts entry carries the same figure live). <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same hub numbers on this same basis and records, carried here as corroboration only, that front and rear hubs are different parts and 2WD/4WD fronts differ — confirm by corner, drivetrain and VIN and match the hub removed, including the ABS sensor provision. Do NOT borrow a Tahoe/Suburban or Silverado/Sierra hub number for this truck. Grey rows are placeholders only.'
 }
 ], [13715,13814,13883,13918,13952,13986,14054,20597,20841,20888,20927,21050,21226,25645]);
-RPF_REGISTER("g|1338", [
+RPF_REGISTER("g|1337", [
 {
 partId: 'ac-refrigerant', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Mazda CX-5 2.5L (Type And Charge On Underhood Label Only)',
@@ -1248,7 +1248,7 @@ rows: [
 companion: 'P.9-41 Air Conditioner Maintenance: <b>refrigerant specifications are on a label inside the engine compartment; the wrong type could result in a serious malfunction, and service requires a professional, government certified repairer with a special device</b>. The book prints <b>no type and no charge weight for either engine</b> — both are <b>HELD to the label on the car</b>, never carried forward from earlier CX-50 years as 2025-verified. Grey rows.'
 }
 ], [14098,14115,14234,14252]);
-RPF_REGISTER("g|1443", [
+RPF_REGISTER("g|1442", [
 {
 partId: 'headlight-bulb', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Headlights — 2025 Volvo XC90 (LED Lamp Units, No Replaceable Bulb — Assembly by VIN)',
@@ -1340,7 +1340,7 @@ rows: [
 companion: 'Volvo Car USA 2026 XC40 Specifications page (volvocars.com/us/cars/xc40/specifications, read first-hand this run) lists <b>Pixel Technology Headlights</b> and fog lights among the 2026 car\'s features first-hand, and Volvo Car USA 2026 XC40 model page (volvocars.com/us/cars/xc40, read first-hand this run) shows <b>LED headlights</b> — there is no owner bulb to sell for these lamps; service is at the lamp-unit level, exactly as this catalog\'s live XC40 headlight entries found (low beam, high beam, daytime running lights and fog lamps all LED). Assembly numbers split by side and equipment and stay HELD by VIN. <b>Trap:</b> a halogen bulb bought for an LED car fits nothing. Note the REAR of this car is different — see the exterior bulbs entry. Grey rows are placeholders only.'
 }
 ], [15381,15556,15902,15973,16017,16048,16166,21624,22742]);
-RPF_REGISTER("g|1458", [
+RPF_REGISTER("g|1457", [
 {
 partId: 'engine-specs', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 BMW X7 M60i (4.4L Twin-Turbo V8, S68, 4,395 cm3, 523 hp, 553 lb-ft)',
@@ -1372,7 +1372,7 @@ rows: [
 companion: 'BMW Canada (bmw.ca) BMW X7 (G07) technical data page, read first-hand this run: <b>gasoline 48 Volt mild-hybrid, 523 hp, 553 lb-ft, 8-speed automatic, all-wheel drive, 8 cylinders, 4,395 cm3, tank 83 L</b>. bmwusa.com All BMW Models page, read first-hand this run lists the 2026 X7 M60i alongside the xDrive40i. <b>Trap:</b> the M60i is a separate picker model (\'X7 M60i\') elsewhere in this catalog for its service parts — this entry sits under model X7 per this depth build\'s convention, and the engine field is what separates it. Grey rows, reference entry.'
 }
 ], [15466,15688,22879]);
-RPF_REGISTER("g|1505", [
+RPF_REGISTER("g|1504", [
 {
 partId: 'serpentine-belt', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Drive Belt / Timing — 2025 Mercedes-Benz E-Class (Timing Chain Engines — Belt Number HELD, Order by VIN)',
@@ -1404,7 +1404,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run ties a belt number to the 2026 G60, so none is printed — the same hold as the 2025 layer. Routing and length follow the engine (B48 four and B58 six are two different front-end layouts). Carried G60 context from the 2025 layer: timing is by chain on these engines — there is no timing belt on this car. Order by VIN and engine, and compare the new belt\'s length and rib count against the belt removed before fitting. Grey rows.'
 }
 ], [15877,22995,23034]);
-RPF_REGISTER("g|1675", [
+RPF_REGISTER("g|1674", [
 {
 partId: 'fuel-filler-cap', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuel Filler Cap — 2026 Ford F-250 Super Duty (Conventional Screw Cap Verified in the 2026 Owner\'s Manual; Gasoline Lifetime In-Tank Fuel Filter; Number HELD)',
@@ -1436,7 +1436,7 @@ rows: [
 companion: 'Filler fact <b>verified for 2026</b>: the genuine 2026 owner\'s manual\'s Refueling procedure is written around a removable <b>fuel filler cap — turn it to remove, turn it clockwise until it clicks to replace</b> — a conventional tethered screw cap, not a capless filler. This diesel truck\'s cap seals a DIESEL tank (ULSD/B20 — see the fuel entry); the DEF filler is a separate, smaller filler and takes DEF only. Cap and tether part numbers HELD by VIN. Grey rows.'
 }
 ], [19709,19751,19917]);
-RPF_REGISTER("g|1838", [
+RPF_REGISTER("g|1837", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Audi Q3 (Set of 4; 2026 Number and Gap HELD)',
@@ -1458,7 +1458,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run names a plug, gap or interval for the 2026 car, so none is headlined. This catalog held even the 2019-2020 A3 plugs for lack of an A3-by-name primary source — that hold continues. CARRIED CONTEXT (labelled, not 2026 verification): the live 2015-2018 A3 layer verifies NGK PLFER7A8EG for the 8V cars only. Job quantity <b>set of 4</b>, never a single headline. Order by VIN and match a plug removed. Counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [22843,23181]);
-RPF_REGISTER("g|1879", [
+RPF_REGISTER("g|1878", [
 {
 partId: 'cabin-air-filter', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Honda Civic Si (Number HELD For 2026, Order By VIN)',
@@ -1500,7 +1500,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined. The live 2025 entry is held on the same discipline and is named here only as context: the 2025 GMC Savana owner manual (GMNA-18528035) mentions a passenger compartment air filter only in its inspection list as <b>if equipped</b> and prints no part number, and no live Savana entry in this catalog names one for this van — so no number is headlined and no absence is asserted as fact. Dealer service pages that speak generically of a cabin filter if equipped are template copy, not a GMC fitment. Confirm by VIN whether the actual van is fitted before ordering anything. Grey rows are placeholders only.'
 }
 ], [23453,23523,23533,23543]);
-RPF_REGISTER("g|1910", [
+RPF_REGISTER("g|1909", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2022, y1: 2022,
 title: 'Oil Filter — 2022 Mercedes-Benz S-Class (Number HELD For 2022, Order By VIN — See Companion)',

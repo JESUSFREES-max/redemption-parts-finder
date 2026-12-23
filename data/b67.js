@@ -180,7 +180,7 @@ rows: [
 companion: 'Disclosure: the equipment split and pressure are carried from this catalog live 2019-2024 XT4 spare entry — the car may come with jack and spare OR with the sealant and compressor kit; the manuals recorded there give the compact spare at <b>420 kPa (60 psi)</b>, temporary use only, one at a time, no TPMS sensor, do not include in rotation. The 2025 spare pages were not independently extracted this run. <b>Size HELD, as in the live entry:</b> owner books read do not print the spare size, and dealer order-guide reproductions were not GM-primary verified — check what is under the load floor of the actual car before ordering anything. Grey rows are placeholders only.'
 }
 ], [10120,16202]);
-RPF_REGISTER("g|979", [
+RPF_REGISTER("g|978", [
 {
 partId: 'coolant-reservoir', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
 title: 'Coolant Reservoir — 2024–2025 Tesla Cybertruck (Do Not Open Casually; Lifetime Coolant)',
@@ -202,7 +202,7 @@ rows: [
 companion: 'Held honestly: no Tesla catalog line pinning a reservoir or cap number to the 2025 Model Y was verified this run. <b>Verified owner-book context (2025 Model Y Owner\'s Manual, read first-hand):</b> battery coolant <b>does not need to be replaced for the life of the vehicle under most circumstances</b>, levels should only be checked by Tesla or a professional shop, and <b>any damage caused by opening the battery coolant reservoir is excluded from the warranty</b> — do not remove the filler cap and do not add fluid; a low-level touchscreen warning means stop and contact Tesla. The coolant spec itself (G-48 vs Texas-built HTF-LS) is in the coolant-antifreeze entry and governs here. Grey rows.'
 }
 ], [11087,25481]);
-RPF_REGISTER("g|1008", [
+RPF_REGISTER("g|1007", [
 {
 partId: 'turbocharger', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Turbocharger — 2025 Honda Civic Si (Oil Lubricated/Cooled, Over 100,000 rpm; Number HELD)',
@@ -334,7 +334,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbochargers ARE fitted on the turbocharged engines in this range only (2.7L and 3.5L EcoBoost - twin turbos; 3.0L diesel - single turbo); the naturally aspirated 3.3L/3.5L V6 and 5.0L V8 have no turbocharger. No turbo number was verified in this build, so none is printed - a turbo is condemned on proven shaft-play, oil-passage or boost evidence at that turbo. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; all are chain-driven; turbocharged forms are the EcoBoost and diesel engines only; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1892-1895). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [11475,12131,25513,25850,28421,28825,29780,30193,30426,30606,30806,31095,31360]);
-RPF_REGISTER("g|1158", [
+RPF_REGISTER("g|1157", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Cadillac CT5 3.0L LGY (91+ Premium REQUIRED)',
@@ -376,7 +376,7 @@ rows: [
 companion: 'Manual pp.279-280: LF4 shares L3B requirement — <b>91+ premium required</b>, no regular fallback, no E85/over 15% ethanol. Track octane not in pages read, HELD not borrowed. Grey rows.'
 }
 ], [12438,12439,12588,12589]);
-RPF_REGISTER("g|1220", [
+RPF_REGISTER("g|1219", [
 {
 partId: 'hybrid-battery-pack', make: 'Toyota', model: '4Runner', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
 title: 'Hybrid Battery Pack — 2025 Toyota 4Runner i-FORCE MAX (288 V NiMH)',
@@ -408,7 +408,7 @@ rows: [
 companion: '<b>Verified in part, carried in part:</b> that the 2026 car stores energy in a <b>sealed nickel-metal hydride (NiMH) traction battery</b> is verified for 2026 in Toyota\'s 2026 Sienna specification material read this run — there is no lithium version and no plug. <b>Carried in-field:</b> the module figures — <b>7.2 V per module, 6.5 Ah (3HR), 40 modules, 288 V nominal</b> — are carried from the 2025 book (p.689) on the unchanged hybrid system; the 2026 book\'s hybrid battery section sits at the same place in its specifications (contents read this run) but its table was not read line by line this run. Pack and module part numbers are not printed — HELD by VIN. High-voltage work is qualified-workshop work. Grey rows.'
 }
 ], [13125,14971,18994]);
-RPF_REGISTER("g|1372", [
+RPF_REGISTER("g|1371", [
 {
 partId: 'spark-plugs', make: 'Ford', model: 'Maverick', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Ford Maverick 2.5L Hybrid (SP-530-X, Set of 4)',
@@ -440,7 +440,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> Motorcraft <b>SP-530-X</b> and the gap <b>1.25-1.35 mm (0.049-0.053 in)</b> are carried from this catalog\'s live 2025 Maverick hybrid entry (2025 manual pp.369-370) and labelled carried for 2026, confirm by VIN. The hybrid gap is roughly DOUBLE the EcoBoost gap — never gap hybrid plugs to the EcoBoost figure, or the reverse. Job quantity is a <b>set of 4</b>. Grey rows.'
 }
 ], [14408,14718,18251]);
-RPF_REGISTER("g|1438", [
+RPF_REGISTER("g|1437", [
 {
 partId: 'ev-system-coolant', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Traction Battery Coolant — 2025 Volvo XC90 T8 Plug-in Hybrid (Separate Container, Workshop Only — Fluid HELD)',
@@ -462,7 +462,7 @@ rows: [
 companion: '2025 XC60 Plug-in Hybrid User Manual, printed p.369, read first-hand this run: <b>there is a separate container in the engine compartment for the traction battery cooling system, and refilling the traction battery cooling fluid should only be done by authorised technicians</b>; section 13.6.1.2 describes the system actively regulating battery temperature while parked, charging or driving. <b>Held honestly:</b> the book prints no fluid type or capacity for this circuit, so neither is guessed and it is NOT assumed to be the engine coolant — workshop service only. T8 cars only; the mild cars have no such circuit. Grey rows are placeholders only.'
 }
 ], [15361,15542]);
-RPF_REGISTER("g|1733", [
+RPF_REGISTER("g|1732", [
 {
 partId: 'oxygen-sensor', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Oxygen Sensors — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -484,7 +484,7 @@ rows: [
 companion: '<b>Held honestly:</b> no sensor number for any position on the 2026 Expedition was verified this run. Upstream air-fuel and downstream oxygen sensors are different parts — order by bank and position, confirmed by VIN. Grey rows are placeholders only.'
 }
 ], [20882,20921]);
-RPF_REGISTER("g|1776", [
+RPF_REGISTER("g|1775", [
 {
 partId: 'brake-booster', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Booster — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -506,7 +506,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a booster type or number. Brake actuation on this dual-motor EV is integrated with the regenerative/ABS system — never substitute a vacuum booster from a gas Cadillac. HELD by VIN. Grey rows.'
 }
 ], [22047,22322]);
-RPF_REGISTER("g|1927", [
+RPF_REGISTER("g|1926", [
 {
 partId: 'fuel-injector', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Fuel Injector — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -528,259 +528,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
 }
 ], [25780,25798]);
-RPF_REGISTER("g|1986", [
-{
-partId: 'transmission-pump-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Transmission Front Pump Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Transmission Front Pump Seal — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Transmission Front Pump Seal — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Transmission Front Pump Seal — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no front pump seal number was verified in a primary Ford source read in this build, so none is printed. This applies to the automatic application only and must be confirmed by transmission model in the Ford catalog. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Transmission Front Pump Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Transmission Front Pump Seal — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Transmission Front Pump Seal — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Transmission Front Pump Seal — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a front pump seal IS fitted on the A6GF1 automatic (the seal behind the torque converter, batch 1362) — automatic-transaxle cars only; the M6CF3-1 manual has no front pump. The sources read in this build print no part number for the seal, so none is printed. ATF at the bellhousing weep hole with a confirmed converter-seal leak is the failure this seal answers; it is a transaxle-out job, so the leak source is confirmed before teardown. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Transmission Front Pump Seal - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this hybrid transaxle carries a separately serviced front pump seal of the conventional-automatic kind, and under what number, was not verified in a primary source read in this build - the unit\'s internal oil pump arrangement is part of the hybrid transaxle, and no conventional pump-seal number is carried onto it. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Transmission Front Pump Seal - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a front pump/output seal area IS fitted on the transmission; whether this seal services separately on the Lineartronic CVT in the form this part type assumes, and its number, were not verified in this build - a leak there is proven by clean-and-retest before the transmission is opened. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Transmission Front Pump Seal - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted on the automatic form catalogued here; its number was not verified in this build - a pump-seal leak is proven by clean-and-retest, and replacement needs the transmission out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Transmission Front Pump Seal - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a front pump/converter seal IS fitted behind the torque converter; its number was not verified in this build - replacement is a transmission-out job, proven by leak evidence first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Transmission Front Pump Seal - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a front pump/converter seal arrangement IS fitted inside the transmission; its number was not verified in this build - replacement is a transmission-out job, proven by leak evidence first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Transmission Front Pump Seal - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted behind the torque converter; its number was not verified in this build - replacement is a transmission-out job, proven by leak evidence first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Transmission Front Pump Seal - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a front pump seal IS fitted inside this automatic; its number was not verified in this build - replacing it means transaxle removal, so the leak is proven to be the pump seal and not the converter or pan first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Transmission Front Pump Seal - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission front pump seal is fitted only on the automatic version of this car; that split and its number were not verified in this build - confirm the transmission on the car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1549-1553). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Transmission Front Pump Seal - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted; its number was not verified in this build - a leak is proven by cleaning and inspection first, and the seal is renewed when the transaxle or torque converter is removed for a seal job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Transmission Front Pump Seal - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission front pump seal form was not verified in this build - the seal is matched to the one removed during converter or pump service, and it is replaced on proven leakage at that joint. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Transmission Front Pump Seal - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted; its number was not verified in this build - this seal is normally reached only with the transaxle removed, and leakage is proven first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Transmission Front Pump Seal - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted; its number was not verified in this build - a seal is replaced on proven leakage after the leak source is traced. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Transmission Front Pump Seal — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transaxle front pump seal IS fitted; its number was not verified in this build - a seal is replaced on proven leakage at the seal line when the transaxle is opened, and the removed seal is matched by size before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Transmission Front Pump Seal - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this dual-clutch transaxle carries a separate front pump seal in this form was not verified in this build, so no form or number is printed - confirm the arrangement during transaxle work before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Transmission Front Pump Seal - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission front pump (converter) seal IS fitted on the 8-speed automatic; its number was not verified in this build - the seal is accessible only with the transmission removed, is condemned on proven leak evidence at the converter housing, and is renewed whenever the converter is out. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Transmission Front Pump Seal - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a front pump / input seal arrangement IS fitted on the CVT forms (the manual cars carry an input shaft seal instead); no number was verified in this build - the seal form on the actual transmission is the referee, confirmed by VIN, and a seal is condemned on proven leak evidence at its joint, never on mileage alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Transmission Front Pump Seal - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a front pump / input seal IS fitted on the gasoline automatic forms (the Hybrid and Prime eCVT forms have no conventional front pump - the powertrain on the actual car is the referee); no seal number was verified in this build - the seal is renewed whenever the transmission and converter separate, never reused. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Transmission Front Pump Seal - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted inside the automatic transmission on the gasoline/hybrid forms in this range (the Lightning has no automatic transmission pump seal); no seal number was verified in this build - this seal is renewed when the transmission is out for converter or pump work, and a front leak is proven to the pump seal before the transmission comes out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Transmission Front Pump Seal - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted on the automatic forms in this range; no seal number was verified in this build, so none is printed - a seal is condemned on proven leak evidence at the bellhousing after converter and pump causes are separated, a job that follows transmission removal. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Transmission Front Pump Seal - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted on the 8-speed automatic in this range; no number was verified in this build, so none is printed - proven by a leak at the bellhousing with engine rear-main causes ruled out. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Transmission Front Pump Seal - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted on the automatic transmissions in this range (it seals the converter hub at the pump); no seal number was verified in this build, so none is printed - a front pump seal is only reached with the transmission out, so it is renewed whenever the converter is out for another job, and a front leak is proven to the seal before the transmission comes out. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Transmission Front Pump Seal - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the CVT front pump seal is an internal transaxle seal reached only with the unit opened or removed; no seal number was verified in this build, so none is printed - this seal is priced with a transaxle job, never as a first guess for a fluid leak. Confirm by VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-pump-seal', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Transmission Front Pump Seal - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Front Pump Seal - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a front pump seal IS fitted on automatic-transmission forms in this range only; no seal number was verified in this build, so none is printed - the seal is renewed whenever the pump / converter is disturbed, on proven leakage evidence. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26016,26260,26539,26843,26997,27214,27423,27647,27860,28074,28341,28490,28728,28942,29131,29267,29659,29899,30107,30328,30540,30730,30923,31120,31309]);
-RPF_REGISTER("g|2004", [
+RPF_REGISTER("g|2001", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',
@@ -832,7 +580,7 @@ rows: [
 companion: '<b>Held honestly:</b> radiator hose joints in this range are sealed by the hose and its clamp at the radiator and engine necks (there is no separate replaceable hose seal catalogued apart from the hose joint); no separate seal number was verified in this build, so none is printed - a joint weep is proven by pressure test, and the neck surface and clamp are inspected before a hose is blamed. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26124,26384,29822,30852,31200]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2063", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -569,7 +569,7 @@ rows: [
 companion: 'Spec entry — the 2019 Encore manual: do not forget the compact spare, if the vehicle has one; <b>cold compact spare pressure 420 kPa (60 psi)</b>, temporary use only, and on AWD the system detects the compact spare and disables AWD to protect itself. The 2022 book carries the same 420 kPa (60 psi) figure. <b>Traps:</b> equipment varies — check under your load floor before ordering; the spare has no TPMS sensor, so nobody warns you it went flat; one compact spare at a time and observe the manual speed limit. No spare size is printed in the sections read — read the size molded on YOUR spare. No verified specific listing yet — grey rows.'
 }
 ], [8850,8974]);
-RPF_REGISTER("g|952", [
+RPF_REGISTER("g|951", [
 {
 partId: 'headlight-bulb', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Headlights and Bulbs — 2025 Cadillac Lyriq (LED All Exterior; No Serviceable Bulbs)',
@@ -631,7 +631,7 @@ rows: [
 companion: '<b>Carried — verified for the 2025 Lyriq only, NOT verified for 2026:</b> the 2025 manual (pp.276-277) states <b>LED light sources for all exterior lamps; the lamp assemblies do not contain any serviceable light sources (e.g. incandescent bulbs)</b>, with headlamp aim preset at the factory. There is no H11/7443-style bulb chart to order from — a bulb listing for this car is a red flag. Assembly numbers by side/option stay HELD. Grey rows are placeholders only.'
 }
 ], [10776,10871,10916,10942,21205,21577]);
-RPF_REGISTER("g|997", [
+RPF_REGISTER("g|996", [
 {
 partId: 'fuel-tank', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2024, y1: 2024,
 title: 'Fuel Tank — 2024 Grand Highlander Hybrid (17.2 gal / 65 L Reference)',
@@ -653,7 +653,7 @@ rows: [
 companion: 'Manual p.531 and back reference: fuel tank capacity <b>17.2 gal. (65 L, 14.3 Imp. gal.)</b>, labeled reference. Pp.217-219: filler door opens by switch within about 10 seconds after internal valve progress message; if over 30 minutes passes the internal valve closes and fuel may overflow \u2014 press the opener again. Tank, pump and sender numbers HELD by VIN. Not the TX 350 tank by assumption. Grey rows.'
 }
 ], [11408,11431]);
-RPF_REGISTER("g|1117", [
+RPF_REGISTER("g|1116", [
 {
 partId: 'fuel', make: 'GMC', model: 'Terrain', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 GMC Terrain (87 Octane, No E85; FWD 14.8 gal / AWD 15.6 gal)',
@@ -685,7 +685,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fuel section (p.209) states <b>regular unleaded gasoline meeting ASTM specification D4814 with a posted octane rating (R+M)/2 of 87 or greater is recommended</b>; below 87 reduces performance and driveability, and heavy knocking on 87 or greater means the engine needs service. <b>Do not use any fuel labeled E85 or FlexFuel, and no gasoline over 15 percent ethanol</b>; methanol, methylal, ferrocene, aniline and MMT fuels are prohibited (p.210). TOP TIER Approved Gasoline is highly recommended; where it is unavailable, the book directs <b>ACDelco Fuel System Cleaner at every oil change or 12,000 km (7,500 mi)</b>. EPA for 2026 (GM Pressroom spec sheet): <b>Elevation FWD 26/28/27, Elevation AWD 24/28/25, Denali/AT4 AWD 24/26/25 mpg</b>. Tank sizes are the fuel-tank entry. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [12225,12262,20442]);
-RPF_REGISTER("g|1191", [
+RPF_REGISTER("g|1190", [
 {
 partId: 'headlight-bulb', make: 'Nissan', model: 'Murano', y0: 2025, y1: 2025,
 title: 'Headlights — 2025 Nissan Murano (LED Assembly, No Owner Bulb)',
@@ -717,7 +717,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.498: <b>LED headlight bulb replacement is dealer service</b>, and the bulb table p.499 prints dashes for headlight high, low and side marker — no wattage, no bulb number, nothing owner-serviceable to sell as a bulb. Trim/equipment splits and assembly numbers <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12823,13041,21868]);
-RPF_REGISTER("g|1217", [
+RPF_REGISTER("g|1216", [
 {
 partId: 'timing-chain', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Timing Chain \u2014 2025 Frontier VQ38DD (Chain, No Belt Interval)',
@@ -789,7 +789,7 @@ rows: [
 companion: '<b>Held honestly:</b> no timing chain, guide, tensioner or sprocket number for the 2026 Atlas was verified in a primary source this run. Order the set by VIN and plan the cover seals and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [13095,13822,18331,18831,20876,20915,21008]);
-RPF_REGISTER("g|1222", [
+RPF_REGISTER("g|1221", [
 {
 partId: 'ignition-coils', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Toyota 4Runner 2.4L Turbo (Set of 4)',
@@ -811,7 +811,7 @@ rows: [
 companion: 'Manual p.419 coil on plug, four cylinders, firing order 1-3-4-2. No coil number in the Motorcraft table p.423 (filters, battery, plugs, wipers only), so number, boots and seals HELD by VIN; 2020-2024 2.3L coil interchange <b>NEEDS CONFIRMATION</b> — plugs changed for 2025, so do not assume coils carried over. Grey rows.'
 }
 ], [13145,13320]);
-RPF_REGISTER("g|1239", [
+RPF_REGISTER("g|1238", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Front Brake Rotors — 2025 Ford Explorer (Pair, Diameter HELD)',
@@ -974,7 +974,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> the deciding figure is carried, labelled: the catalog\'s live engine-less 2023-2024 Sportage entry for this partId records <b>Kia factory specification data giving a front brake rotor diameter of 12.6 in (about 320 mm), vented</b> for this generation — carried across to this dedicated 2024 2.5L entry; <b>no 2024-book brake-spec page printing a diameter was read first-hand this run, so the diameter is NOT promoted to verified-2024 here</b>. <b>Verified for 2024, noted:</b> the 2024 book\'s maintenance explanation (read this run) does verify the inspection duty — check the pads for excessive wear, <b>discs for run out and wear</b>, calipers for fluid leakage. <b>Carried, labelled:</b> the live 2025 Sportage entry holds diameter/thickness/trim splits as not printed in the 2025 book and treats the 2023-2024 12.6-in context as <b>NEEDS CONFIRMATION</b> for its year — the same caution applies in reverse: measure the rotor coming off. <b>Trap:</b> the 305 mm front disc of the 2017-2022 QL car does not fit this generation. <b>Held honestly:</b> the rotor part number and minimum thickness stay HELD. Replace rotors as an axle pair; pads and hardware audited per axle. Grey rows are placeholders only.'
 }
 ], [13330,13465,13626,13674,13746,13755,13877,14048,14613,14660,14761,14932,18173,18722,20594,25570]);
-RPF_REGISTER("g|1419", [
+RPF_REGISTER("g|1418", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Lexus GX 550 — HELD (Type And Charge Not Printed In Pages Read)',
@@ -996,7 +996,7 @@ rows: [
 companion: 'Held entry: the 2026 manual\'s Air Conditioning System Refrigerant section exists, but no 2026 charge quantity or refrigerant-oil figure was <b>read first-hand this run</b>, so none is printed. The 2018-2022 figure in this catalog (R-1234yf 37 oz, PAG 180 ml) is <b>not</b> carried into the redesigned generation on habit. Service by the underhood label only, by qualified personnel. Grey rows are placeholders only.'
 }
 ], [15088,21510]);
-RPF_REGISTER("g|1496", [
+RPF_REGISTER("g|1495", [
 // Batch 834: Mercedes-Benz E-Class 2025 — built 2026-12-12.
 {
 partId: 'engine-specs', make: 'Mercedes-Benz', model: 'E-Class', engine: '2.0L (M264)', y0: 2025, y1: 2025,
@@ -1031,7 +1031,7 @@ rows: [
 companion: 'Mercedes-Benz USA\'s own GLC SUV page (mbusa.com, read first-hand this run): the <b>GLC 300 and GLC 300 4MATIC run 255 hp at 5,800 rpm and 295 lb-ft at 2,000-3,200 rpm, 0-60 mph in 5.9 seconds (RWD) and 6.0 seconds (4MATIC)</b>. EPA FuelEconomy.gov 2026 Mercedes-Benz GLC-Class listings (fueleconomy.gov, read first-hand this run): <b>2.0 L, 4 cyl, Automatic 9-spd, Turbo, Premium Gasoline</b> on both drivetrains. This is the X254 car and the M254 engine in this catalog\'s live GLC convention (engine-family label carried from the 2025 layer). <b>Trap:</b> the X253 GLC 300 (2016-2022, M274/M264) is a different generation — no X253 figure or part is borrowed here. Grey rows.'
 }
 ], [15841,22958,23038]);
-RPF_REGISTER("g|1513", [
+RPF_REGISTER("g|1512", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Aviator', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Lincoln Aviator (Motorcraft SP-594, Set of 6 — Verified in the 2025 Book)',
@@ -1055,7 +1055,7 @@ url: 'https://www.amazon.com/dp/B084T7SFG3?tag=redemptionm06-20' },
 companion: 'Set of 6 — one per cylinder, the quantity the job needs, for BOTH V6 engines. Disclosure: <b>SP-594</b> is carried from this catalog\'s live 2025 entries, where the 2025 manual\'s 2.7L table and its Motorcraft Parts – 3.0L, Raptor table both list it, unchanged from 2022–2024; the 2026 book\'s tables were not read first-hand this run, so the carry is stated plainly. Gap <b>0.028–0.031 in</b> (the Raptor figure verified in the 2025 book per the live entry; the 2.3L/2.7L figure carried in the engine-specs entry). <b>Trap:</b> SP-597-X belongs to the 2025–2026 2.3L only — do not cross the engines\' plugs in either direction. No NGK row, consistent with the standing Bronco hold (retailer-tier only). Buy genuine — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. No verified specific listing yet — grey rows.'
 }
 ], [16226,16452]);
-RPF_REGISTER("g|1568", [
+RPF_REGISTER("g|1567", [
 {
 partId: 'front-brake-rotors', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Honda Accord (Pair, By VIN — Numbers HELD)',
@@ -1097,7 +1097,7 @@ rows: [
 companion: '<b>Held honestly:</b> rotor diameter follows the brake package/trim and no 2026 primary source read this run pins a diameter or Mopar number, so none is printed. Rotors are a <b>pair</b> for the job. Wheel torque is 130 ft-lb (own entry). Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17806,17976,18020,18106]);
-RPF_REGISTER("g|1709", [
+RPF_REGISTER("g|1708", [
 {
 partId: 'transmission-fluid', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Chevrolet Trailblazer (FWD CVT High Performance CVT Fluid vs AWD 9-Speed DEXRON VI, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -1119,7 +1119,7 @@ rows: [
 companion: 'Split <b>verified for 2026</b>: the 2026 manual\'s Recommended Fluids (p.293) list <b>CVT — High Performance CVT Fluid, see your dealer</b> and <b>9-Speed — DEXRON VI Automatic Transmission Fluid</b> as separate lines, and Buick Pressroom\'s 2026 sheet fixes the pairings: <b>CVT on 1.2L and 1.3L FWD (final drive 5.45), 9-speed on 1.3L AWD only (final drive 3.17)</b> — the gearbox mapping the 2025 layer had to hold is verified for 2026. Severe service at 45,000 mi changes CVT fluid AND filter, 9-speed fluid only (schedule codes MRG / M3F, p.290). <b>Never put DEXRON VI in the CVT</b> — the two fluids are not interchangeable and the wrong one kills the box. Capacities HELD. Grey rows.'
 }
 ], [20536,20621]);
-RPF_REGISTER("g|1735", [
+RPF_REGISTER("g|1734", [
 {
 partId: 'ball-joint', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Ball Joints — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -1192,7 +1192,7 @@ rows: [
 companion: '<b>Held honestly:</b> no ball joints part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> upper and lower joints are different parts and side/position matters: confirm by position and VIN and match the joint removed; no suspension figure from the 2026 layer is asserted for 2025. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20892,20931,21058,21187,21229,25099,25659]);
-RPF_REGISTER("g|1809", [
+RPF_REGISTER("g|1808", [
 {
 partId: 'cv-axle', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Half-Shafts — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -1234,7 +1234,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a half-shaft number. Verified drive layout (bmwusa.com / press release, read this run): <b>xDrive all-wheel drive is standard on both 2026 models</b>, so the car carries front and rear drive shafts through the transfer case — buy by axle, side and VIN, and never by a rear-drive BMW listing. Grey rows are placeholders only.'
 }
 ], [22509,22549,22589,22631]);
-RPF_REGISTER("g|1840", [
+RPF_REGISTER("g|1839", [
 {
 partId: 'brake-fluid', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Audi Q3 (2026 Standard and Bottle Number HELD)',
@@ -1266,7 +1266,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 brake-fluid standard or a bottle number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2024 A6 C8 layer verifies <b>VW 501 14 (DOT 4 LV), genuine bottle B 000750M3, replaced every 2 years</b> for the earlier car — confirm the standard for the actual 2026 car by VIN/book and use only sealed fluid. Grey rows are placeholders only.'
 }
 ], [22845,23183,23254]);
-RPF_REGISTER("g|1904", [
+RPF_REGISTER("g|1903", [
 {
 partId: 'transmission-fluid', make: 'Mercedes-Benz', model: 'GLC', y0: 2024, y1: 2024,
 title: 'Transmission Fluid — 2024 Mercedes-Benz GLC (9-Speed Automatic Verified For 2024 — Fluid Spec And Capacity HELD)',
@@ -1288,7 +1288,7 @@ rows: [
 companion: 'Verified for 2024: the gearbox itself — Mercedes-Benz USA\'s 2024 guide names the <b>9G-TRONIC 9-speed automatic</b> on both 2024 sedans and the EPA certifies every 2024 E-Class configuration as <b>Automatic 9-spd</b>. <b>HELD honestly:</b> no source read this run prints the W214 fluid approval or capacity for 2024, so neither is printed — the same hold the live 2025 and 2026 W214 layers carry for this partId. <b>Do-not-carry:</b> the W213 transmission-fluid entry (9G-Tronic 725.0 practice, MB 236.17) must not be carried forward to 2024 on a shared gearbox name — the live W214 layers refuse the same carry. Fluid service is by VIN-specified fluid only. Grey rows are placeholders only.'
 }
 ], [24490,24500]);
-RPF_REGISTER("g|1944", [
+RPF_REGISTER("g|1943", [
 {
 partId: 'crank-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crank Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1320,7 +1320,7 @@ rows: [
 companion: '<b>Held honestly:</b> a crank position sensor IS fitted on both engines in this range - this is the short-name view of the same sensor catalogued under crankshaft-position-sensor; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal loss on a scope or a verified no-signal test, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25908,31032,31171]);
-RPF_REGISTER("g|1945", [
+RPF_REGISTER("g|1944", [
 {
 partId: 'cam-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Cam Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1352,7 +1352,7 @@ rows: [
 companion: '<b>Held honestly:</b> cam position sensors ARE fitted on both engines in this range - this is the short-name view of the sensors catalogued under camshaft-position-sensor (the V6 carries sensors for its variable-valve-timing cams); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal evidence, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25909,31033,31172]);
-RPF_REGISTER("g|2070", [
+RPF_REGISTER("g|2067", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

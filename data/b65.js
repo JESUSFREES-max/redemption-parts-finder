@@ -136,7 +136,7 @@ rows: [
 companion: 'Fuel filter — ACDelco <b>TP1015 (GM 23304096)</b>, <b>carried</b> from the verified 2021-2025 Duramax record in this catalog. <b>Flagged open, as in the Yukon entries:</b> this catalog notes the TP1015 application against the updated LZ0 diesel as an open flag — the number is carried, not settled for the LZ0, so confirm by VIN before ordering. Diesel trucks only; the gasoline V8s have no service fuel filter entry here. Grey rows are placeholders only.'
 }
 ], [1788,5883,6110,19135,19236,21263]);
-RPF_REGISTER("g|1423", [
+RPF_REGISTER("g|1422", [
 {
 partId: 'cabin-air-filter', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Honda Passport (3.5L V6, Honda Service Part 80292-SDA-407)',
@@ -168,7 +168,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>80292-SDA-407</b> (service part; factory element 80292-TZ5-A41), carried from this catalog\'s live 2017-2025 / 2025 Ridgeline entries, where the Honda dealer-catalog supersession was verified for the Ridgeline by name — the 2026 book read this run confirms the dust and pollen filter is still a Maintenance Minder sub item 2 service (15,000 mi in heavy-soot urban use) but prints no element number, so the number is labelled carried for 2026, confirm by VIN. Grey rows.'
 }
 ], [15137,15171,18541]);
-RPF_REGISTER("g|1704", [
+RPF_REGISTER("g|1703", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 Chevrolet Trailblazer (1.3L L3 L3T, VIN L — 155 hp / 174 lb-ft Verified for 2026 in Chevrolet Pressroom and the 2026 Manual)',
@@ -190,7 +190,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Buick Pressroom\'s 2026 specifications rate the <b>ECOTEC 1.3L Turbo I-3 at 155 hp @ 5600 rpm and 174 lb-ft @ 1600 rpm</b> (79 x 91 mm), and the genuine <b>2026 manual (p.297)</b> names it <b>1.3L L3 Gas Engine (L3T), VIN code L</b>, plug gap <b>0.65-0.75 mm</b>. Pressroom\'s transmission table fixes the pairings: <b>CVT on FWD cars (1.2L and 1.3L), 9-speed automatic on 1.3L AWD only</b> — so engine alone never picks a transmission fluid, and AWD means the 1.3L/9-speed car. Same RPO code as earlier years does NOT prove part interchange — <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [20522,20606]);
-RPF_REGISTER("g|1897", [
+RPF_REGISTER("g|1896", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Audi SQ8 (4M, 4.0L V8 TFSI — 4M0133843D Family — CARRIED From The Live 2025 Entry)',

@@ -239,7 +239,7 @@ rows: [
 companion: '<b>Verified from the 2016 CR-V Owners Manual:</b> <b>Honda Long Life Antifreeze/Coolant Type 2</b>, used 50/50 with distilled water. Change capacity <b>1.66 US gal (6.3 L)</b> including the 0.16 US gal remaining in the reserve tank. Do not substitute generic green coolant. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [4548,26266]);
-RPF_REGISTER("g|1017", [
+RPF_REGISTER("g|1016", [
 {
 partId: 'tpms-sensor', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'TPMS Sensors \u2014 2025 Lexus NX 350h (ID Registration + Wheel Position)',
@@ -301,7 +301,7 @@ rows: [
 companion: 'Manual pp.494, 499: tire pressure warning <b>valves and transmitters</b>, ID code registration normally within about 30 minutes of driving at about 25 mph or more after being parked about 20 minutes, reversing during registration resets it, and a <b>second wheel set</b> (winter set) can be registered and selected. Buy valves/transmitters at a Toyota dealer per the book; non-genuine wheels may stop them working properly. Number/frequency HELD. Grey rows.'
 }
 ], [11571,11597,11618,11787,11855,11882]);
-RPF_REGISTER("g|1169", [
+RPF_REGISTER("g|1168", [
 {
 partId: 'fuel-filler-cap', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
 title: 'Fuel Filler Cap — 2025 Mazda3 (Real Threaded Cap — Genuine Only per Book)',
@@ -463,7 +463,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — on the maintenance schedule the <b>fuel tank and fuel cap are inspected</b>, and the explanation requires the correct replacement: <b>this car has a real cap, not a capless filler</b> — across to the 2024 car of the same generation and labelled carried; there is <b>no wide-range 2023-2024 fuel-filler-cap entry</b> in this catalog, and <b>no 2024-book cap page was read first-hand this run</b>. <b>Held honestly:</b> tether/seal construction, door splits and the cap part number stay HELD by VIN — no primary source read this run prints them for the 2024 car. A loose/incorrect cap is an evaporative-emissions fault suspect before it is a parts order. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [12500,12853,13702,13738,13906,13940,13998,14479,14825,14975,18182,18707,18996,20745,20978,25562]);
-RPF_REGISTER("g|1229", [
+RPF_REGISTER("g|1228", [
 {
 partId: 'fuel-tank', make: 'Hyundai', model: 'Sonata', engine: '2.5L / 2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel Tank — 2025 Hyundai Sonata Gas (15.9 US gal / 60 L)',
@@ -485,7 +485,7 @@ rows: [
 companion: 'Capacity reference <b>14.5 gal (55 L)</b> p.498, unleaded 87+ only pp.508-510. FWD and two AWD systems exist in this book (pp.500-502), so tank shape, straps, shields and sender are not assumed common. Hybrid/Plug-in tanks are out of scope. Numbers HELD. Grey rows.'
 }
 ], [13226,13563]);
-RPF_REGISTER("g|1330", [
+RPF_REGISTER("g|1329", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Elantra', motor: 'Gas', engine: '1.6L Turbo', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Hyundai Elantra N Line 1.6L Turbo (Set Of 4, 48,000 Mi)',
@@ -617,7 +617,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 U11 plug number or gap, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines BMW <b>12120040551 / 12120041666</b> with NGK SILZKGR8B8S (94201) for the B46 — carried only; the xDrive28i and the higher-output M35i may not share one plug, so order by VIN and trim and match a plug removed. Job quantity <b>set of 4</b>, never a single headline. Counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [14018,15851,18364,18387,18395,18711,18712,20988,21374,22968,23008,23086,23163]);
-RPF_REGISTER("g|1616", [
+RPF_REGISTER("g|1615", [
 {
 partId: 'coolant-antifreeze', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Ram 2500 6.7L Cummins (Mopar OAT 10-Year MS.90032 — 22 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -639,7 +639,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s diesel fluids table</b> (p.350: same Mopar OAT 10 Year/150,000 Mile recommendation) and capacities (p.354): <b>Cooling System — 6.7L Engine: 22 qt (21 L)</b>. The OAT mixing cautions printed with the diesel table (p.351) match the gas book: a non-OAT emergency fill means drain, flush and refill with OAT conforming to MS.90032. Grey rows.'
 }
 ], [19523,19565]);
-RPF_REGISTER("g|1728", [
+RPF_REGISTER("g|1727", [
 {
 partId: 'idler-pulley', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Idler Pulley — 2026 Toyota Sequoia — HELD (No Number Verified for 2026)',
@@ -671,7 +671,7 @@ rows: [
 companion: '<b>Held honestly:</b> no idler pulley number or count for the 2026 Atlas was verified in a primary source this run. Confirm the pulley layout on the car and order by VIN. Grey rows are placeholders only.'
 }
 ], [20864,20904,20992]);
-RPF_REGISTER("g|2093", [
+RPF_REGISTER("g|2090", [
 {
 partId: 'strut-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Strut Assembly (general view) - 2018-2024 Toyota Camry (HELD)',

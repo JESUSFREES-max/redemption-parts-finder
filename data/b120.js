@@ -332,7 +332,7 @@ rows: [
 companion: 'Set of 4 — one per cylinder, the quantity the job needs. <b>Mazda USA CX-50 owner manuals (2023 and 2025, Specifications / Electrical System) name PY8V-18-110 for SKYACTIV-G 2.5T</b>, and the turbo engine is unchanged for 2026 in Mazda\'s release — the number is carried with that disclosed; confirm by VIN. <b>Traps:</b> NGK ILKAR7L11 (94124) belongs to the non-turbo PE5R family and does NOT fit the turbo; the current non-turbo plug is P5SP-18-110 and the Hybrid\'s is CWA1-18-110 — three powertrains, three plugs; an NGK DILKAR7M8 lead for this car is retailer-only and is held, not published. Buy genuine — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. No verified specific listing yet — grey rows.'
 }
 ], [8100,16697]);
-RPF_REGISTER("g|1187", [
+RPF_REGISTER("g|1186", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Malibu', y0: 2025, y1: 2025,
 title: 'A/C Desiccant — 2025 Chevrolet Malibu (Every Seven Years)',
@@ -444,7 +444,7 @@ rows: [
 companion: '<b>Held honestly:</b> no A/C desiccant part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed; the desiccant is serviced with receiver/drier work by VIN. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records, from the 2026 manual\'s Additional Required Services schedule, <b>replace air conditioning desiccant every seven years</b> — carried as the nearest book evidence for the service interval only, never as a 2025 source and never as a 2025 part number. Refrigerant type and charge stay on the underhood label (own entry). Grey rows are placeholders only.'
 }
 ], [12722,12751,14354,14524,14560,20867,20907,21053,21221,25658,25759]);
-RPF_REGISTER("g|1376", [
+RPF_REGISTER("g|1375", [
 {
 partId: 'radiator-cap', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
 title: 'Coolant Reservoir Cap — 2025 Nissan Versa (1.6L, Pressure Type, Genuine Only) — HELD',
@@ -466,7 +466,7 @@ rows: [
 companion: '2025 BMW X3 Owner Manual (Online Edition for Part no. 01405B45FC2 - VI/24, 416 pp) p.370 gives the cap procedure (turn slightly counterclockwise to bleed excess pressure before opening, engine cooled down first, p.369) but prints <b>no cap pressure rating and no part number</b> — both HELD; match the rating printed on the cap coming off the exact car. With up to two reservoirs (p.370) there may be two caps; do not assume they interchange — <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [14519,14648]);
-RPF_REGISTER("g|1403", [
+RPF_REGISTER("g|1402", [
 {
 partId: 'washer-fluid', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Windshield Washer Fluid — 2025 Lexus UX 300h (Washer Fluid Only; Dilute Per Bottle Freezing Temperatures)',
@@ -488,7 +488,7 @@ rows: [
 companion: '2025 ES gas Owner Manual p.316 (hybrid book washer tank p.324), read first-hand: add washer fluid when the Windshield Washer Fluid Low message shows or a washer does not work; <b>do not add washer fluid when the engine is hot or running, as washer fluid contains alcohol</b>; <b>do not use soapy water or engine antifreeze instead of washer fluid</b> — antifreeze in the washer tank damages paint and the pump; dilute concentrate with water per the freeze-protection temperatures on the bottle label. No reservoir capacity is printed — none claimed. Grey rows.'
 }
 ], [14770,14876]);
-RPF_REGISTER("g|1647", [
+RPF_REGISTER("g|1646", [
 {
 partId: 'fuel', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Fuel and DEF — 2026 GMC Sierra 2500HD Duramax (Ultra Low Sulfur Diesel, B20 Maximum, DEF ISO 22241, DEF Tank 7.0 gal, Verified for 2026 in the 2026 Duramax Supplement)',

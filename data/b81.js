@@ -914,7 +914,7 @@ rows: [
 companion: 'Spec entry — the Tires table in the 2024 Impreza manual (Specifications) prints <b>wheel nut tightening torque 89 lbf·ft (120 N·m, 12 kgf·m)</b> for this car. The manual\'s footnote equates it to roughly 88–110 lbf applied at the end of the wheel nut wrench and directs you to have the torque checked at a service facility as soon as possible after tightening by hand. Tighten evenly in a star sequence. The lug nut\'s own Subaru part number is not published in the owner manuals, so none is printed — match thread, seat style and length to the nut and wheel coming off. No verified specific listing yet — grey rows.'
 }
 ], [7751,8710,8812]);
-RPF_REGISTER("g|947", [
+RPF_REGISTER("g|946", [
 // Batch 663 entries — Cadillac CT4 depth: 23 entries, all NEW (existing Batch 181 x7: 2020-2024 PF66 oil filter, A3245C air, CF185 cabin, 2.0/2.7 plugs, coolant, brake fluid — untouched; picker labels '2.0L Turbo'/'2.7L Turbo' only, Blackwing scoped by title, no new engine label). Single years READ: 2020 x4 + 2024 x19 — see research. Not stretched.
 // VERIFIED: 2020 GM CT4 manual GMNA 13183937 / 84186799 A pp.313-319 + 2024 GM manual GMNA 17287300 / 85525037 B (GM contentdelivery PDF) pp.12,182-185,275,294-297,309-321,329-332,342-347,369-377. KEY TRAPS: 8-speed DEXRON-HP vs 10-speed DEXRON ULV vs Blackwing manual DEXRON III; LSY 0W-20/91-recommended vs L3B+LF4 5W-30/91-required; M12 100 lb-ft vs Blackwing M14 140; CR2450 not CR2032; PF63/A3235C x2/41-147 Blackwing vs PF66/A3245C fours; high-speed tire pressures are NOT placard pressures; LSY VIN K (2020) vs 4 (2024).
 // CORRECTION FLAG (not duplicated here): 2020 manual p.313 prints DOT 3 brake fluid, contradicting existing 'DOT 4 2020-2024 all years' entry (2024 book pp.309/369 is DOT 4). Existing entry needs year-split fix by integrator.
@@ -941,7 +941,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2025 GMC Savana owner manual (GMNA-18528035) Recommended Fluids table (p.244): a single Automatic Transmission line, <b>DEXRON-HP Automatic Transmission Fluid</b> — the same position as this catalog live 2024 Savana entry, now confirmed for 2025 itself. Both 2025 engines pair with an 8-speed automatic (MTH behind the V6, N8X behind the V8, per the GM Authority 2025 table). <b>Flag:</b> two secondary spec grids pair the 6.6L with a 6-speed — treated as stale copy against GMC own fluids table and the 8-speed evidence, and flagged here rather than followed; do not pour DEXRON-VI into a 2025 van on that copy. <b>Capacity HELD</b> — no drain or total capacity is printed in the 2025 capacities table; set the level by the service procedure. Grey rows.'
 }
 ], [10700,16273]);
-RPF_REGISTER("g|949", [
+RPF_REGISTER("g|948", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Remote Key Battery — 2025 Chevrolet Equinox EV (CR2450 Lithium, Not CR2032)',
@@ -993,7 +993,7 @@ rows: [
 companion: '<b>Verified for 2026</b>: the genuine 2026 Terrain manual\'s Remote Key battery procedure (Keys section, read first-hand this run) states: <b>insert the new battery with the positive side facing up; replace with a CR2450 Lithium or equivalent battery</b>. <b>Trap:</b> the CR2032 habit from other GM fobs does not apply — this fob takes the larger CR2450. Confirm against the cell that comes out of YOUR fob. No programming is needed after the swap. Grey rows.'
 }
 ], [10750,19019,19107,20278,20473]);
-RPF_REGISTER("g|1025", [
+RPF_REGISTER("g|1024", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
 title: 'Brake Fluid — 2025 Lexus IS 500 (DOT 3 or DOT 4; Pad and Parking Limit 1 mm)',
@@ -1015,7 +1015,7 @@ rows: [
 companion: 'Manual p.445: <b>SAE J1703 or FMVSS No.116 DOT 3, SAE J1704 or FMVSS No.116 DOT 4</b>; pad wear limit <b>1.0 mm</b>, parking lining 1.0 mm, pedal free play 1.0-6.0 mm, clearance 5.2 in. minimum at 500 N. Disclosed tension: the DIY list p.346 names DOT 3 and <b>DOT 4 (Convertible)</b> — match body style and reservoir cap before a flush. Newly opened fluid only; never DOT 5 silicone. Pad/rotor/caliper hardware and packages HELD. Grey rows.'
 }
 ], [11610,11848]);
-RPF_REGISTER("g|1037", [
+RPF_REGISTER("g|1036", [
 {
 partId: 'fuel', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Fuel — 2024 Ford F-350 (6.8L Flex E85, 7.3L E15 Max, Diesel ULSD B20 Max)',
@@ -1037,7 +1037,7 @@ rows: [
 companion: 'Manual Fuel Quality pp.209-213, engine-stated: <b>6.8L flex-fuel 87 minimum or up to 85% ethanol E85</b> (yellow identifiers); <b>7.3L 87 minimum, NO more than 15% ethanol, no E85</b> — the big gas trap. 91+ recommended best performance/towing both. Diesel: <b>ultra-low sulfur 1-D/2-D, 15 ppm max, up to B20</b> ASTM D975/D7467; DEF complete vehicle 7.5 gal WSS-M99C130-A PM-27-GAL/JUG. No methanol/MMT, no alcohol diesel additives. Grey rows.'
 }
 ], [11699,11747]);
-RPF_REGISTER("g|1202", [
+RPF_REGISTER("g|1201", [
 {
 partId: 'complete-transmission', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Transmission — 2025 Buick Enclave (Automatic; Speed Count Not Printed)',
@@ -1131,7 +1131,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Cadillac Pressroom 2026 Escalade specifications print the <b>Hydra-Matic 10-speed automatic</b> with final drive ratio <b>3.23</b> for the 6.2L (the V pressroom page prints the same 10-speed for the LT4). The 2026 owner manual itself says automatic and prints no speed count — the count here rests on Pressroom, stated openly. No dipstick; dealer check/change procedure. Assembly by VIN; L87/LT4 and 2WD/4WD interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12963,13123,13295,13326,13420,14024,14303,18908,19403]);
-RPF_REGISTER("g|1215", [
+RPF_REGISTER("g|1214", [
 {
 partId: 'fuel', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Fuel \u2014 2025 Nissan Frontier (87 AKI Regular, Max 15% Ethanol)',
@@ -1153,7 +1153,7 @@ rows: [
 companion: 'Manual pp.518-520: <b>87 AKI (91 RON) regular; do NOT use E-15 or E-85</b> — no more than 10% oxygenate (MTBE to 15%), methanol max 5%, no MMT/leaded, aftermarket additives not recommended. Stricter than many 15%-ethanol cars. Grey rows.'
 }
 ], [13088,13254]);
-RPF_REGISTER("g|1432", [
+RPF_REGISTER("g|1431", [
 {
 partId: 'spare-tire', make: 'Toyota', model: 'Grand Highlander', y0: 2025, y1: 2025,
 title: 'Spare Tire — 2025 Toyota Grand Highlander (Compact T165/90D18 107M, 60 psi)',
@@ -1175,7 +1175,7 @@ rows: [
 companion: '2025 Toyota Grand Highlander Hybrid Owner\'s Manual (hybrid book OM0E112U, covering the 2.5L Hybrid and the 2.4L Hybrid MAX), Specifications, printed p.577, read first-hand: the hybrid book\'s tire table lists the <b>compact spare T165/90D18 107M at 60 psi (420 kPa)</b> on an 18 x 4T wheel alongside the 255/65R18 fitment; the gas book (printed p.526) lists the same spare for both its 18-inch and 20-inch fitments. The live 2025 Hybrid MAX tire entry carries the road tires and stands unchanged — this entry adds the spare scope it does not carry. Grey rows.'
 }
 ], [15258,15278]);
-RPF_REGISTER("g|1463", [
+RPF_REGISTER("g|1462", [
 {
 partId: 'cabin-air-filter', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 BMW X7 (Activated-Charcoal Set of 2, BMW 64115A1BDB6)',
@@ -1197,7 +1197,7 @@ rows: [
 companion: 'Cabin microfilter SET of TWO activated-charcoal cartridges — BMW <b>64115A1BDB6</b> (maker cross MANN CUK 23 014-2, verified in the live entry). Disclosure: the number stands on this catalog\'s earlier X6-BY-NAME verification (live 2020-2024 cabin entry: febi and MANN data name the X6 G06 for this set, and BMW ETK fitment runs a single row <b>X6 40iX (B58C/B58N) 2019-2028</b> under this set — spanning the 2025 car on its face — and the live X6 M60i entry carries the same set, verified with literal G06N M60iX ETK rows); the 2025 book confirms the interior filter as a service item but prints no number. Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 in the same housing — check by VIN. <b>Trap:</b> single-filter listings for older BMWs do NOT fit — this car takes the 2-piece set, and 64119382886 is the X3/X4/3 Series set. Grey rows.'
 }
 ], [15474,15695]);
-RPF_REGISTER("g|1465", [
+RPF_REGISTER("g|1464", [
 {
 partId: 'spark-plugs', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 BMW X7 M60i (S68, Set of 8, BMW 12120057704)',
@@ -1229,7 +1229,7 @@ rows: [
 companion: 'Disclosure first: the number <b>12120057704</b> rests on this catalog\'s live <b>2023-2024 X7 M60i verification</b> — ETK-derived catalog data lists the plug FOR THE X7 M60i BY NAME (X7 M60iX S68T / G07N M60iX rows), and that verified scope <b>includes model year 2024 itself</b>, so the number is not carried in from 2023 or 2025: its own scope covers this car. It is counted CARRIED in this batch\'s disclosure because no 2024 primary source was re-read for the plug this run (the 2024 book prints no plug number). The job quantity on any hunt is a <b>set of 8</b> — a single plug is never the job. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. <b>Fences:</b> the B58 six takes a different plug (held in its own entry below — the pre-LCI 12122455258 never scopes onto the LCI six, and neither six-cylinder number scopes onto this V8). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [15476,15697,25013]);
-RPF_REGISTER("g|1578", [
+RPF_REGISTER("g|1577", [
 {
 partId: 'fuel-filter', make: 'Toyota', model: 'Grand Highlander', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Toyota Grand Highlander (Number HELD — No Primary Source Read This Run)',
@@ -1459,5 +1459,17 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel filtration IS fitted in this range as an in-tank filter as part of the fuel pump module on the trucks catalogued here (there is no separate inline service filter to change on this range); no separate filter number was verified in this build, so none is printed - fuel pressure and volume are proven before any module part is ordered, and a filter is never sold as a routine service item for this range. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1909 entries - 2015-2020 Ford F-150 ONLY. Whole-car build (CURRENT CAR). Grey only unless noted.
+
+{
+partId: 'fuel-filter', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Fuel Filter - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel filtration in this range differs by fuel: gasoline forms use an in-tank filter that is not a scheduled service item, while the 3.0L Power Stroke diesel (2018-2020) carries serviceable fuel filter elements; no filter number was verified first-hand in this build, so none is printed - the fuel system fitted to the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28911,29109,29319,29535,29662,29864,30065,30286,30690,31102,31217]);
+], [18317,26157,26801,27033,27250,27459,27682,27893,28118,28319,28509,28676,28911,29109,29319,29535,29662,29864,30065,30286,30690,31102,31217,31503]);
