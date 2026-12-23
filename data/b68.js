@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
 ], [22371,22413]);
-RPF_REGISTER("g|2061", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Upstream (Air/Fuel) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -825,7 +825,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: the upstream air/fuel sensors for this truck are covered in the oxygen-sensor entry - order from that entry. This general view exists so the upstream sensor is findable under either tree name. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26171,26815,27070,27275,27706,27918,28132,28333,28536,28731,28957,29144,29333,29475,29676,29873,30079,30300,30704,30896]);
-RPF_REGISTER("g|2156", [
+RPF_REGISTER("g|2148", [
 {
 partId: 'oil-gallery-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
 title: 'Oil Gallery Gasket - 2019-2024 GMC Sierra 1500 (HELD)',
@@ -845,5 +845,15 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oil gallery sealing IS present inside both engines in this range (form follows the engine fitted); no gasket number was verified in this build, so none is printed - gallery sealing is renewed when the front cover / gallery plate is disturbed, and an oil-pressure fault is proven by mechanical gauge before teardown. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Oil Gallery Gasket - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil gallery sealing IS fitted inside the timing cover area on the V6 in this range (gallery plate seals follow the engine fitted); no gasket number was verified in this build, so none is printed - gallery seals disturbed in a timing job are renewed as a rule, because a reused gallery seal is an internal oil-pressure leak that cannot be seen from outside. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1868-1870). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [30955,31027]);
+], [30955,31027,31159]);

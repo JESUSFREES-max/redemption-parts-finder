@@ -596,7 +596,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), read in the Q8 family owner\'s manual with Audi\'s all-model 501 14 wording behind it; genuine 1-litre bottle <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number; change every <b>2 years</b> (carried, not 2026-verified). Plain non-LV DOT 4 does NOT meet it — the LV fluid matters for the ABS/ESP pump, especially in the cold. Grey rows.'
 }
 ], [24128,24138,24168]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'transmission-axle-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Axle Seal (Front Diff) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -818,7 +818,7 @@ rows: [
 companion: '<b>Held honestly:</b> front differential / axle seals apply to the 4WD forms in this range (seal form follows the front differential and the axle shaft side); no seal number was verified in this build, so none is printed - a seal is condemned on proven leak evidence traced to the seal lip after the vent is proven clear, because a blocked vent pushes new seals out too. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26014,26197,26532,26841,26995,27212,27421,27645,27858,28072,28263,28488,28726,28940,29129,29265,29897,30105,30326,30538,30728,30921]);
-RPF_REGISTER("g|2020", [
+RPF_REGISTER("g|2015", [
 {
 partId: 'clutch-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Clutch Fluid — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -900,7 +900,7 @@ rows: [
 companion: '<b>Held honestly:</b> on the manual cars the clutch hydraulics share the brake fluid reservoir system - there is no separate clutch fluid product to buy for this car; fluid condition is judged with the brake fluid, and a clutch release fault is proven in the master/slave cylinders and line before fluid is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26019,26854,27008,27225,27434,28144,29486,29907]);
-RPF_REGISTER("g|2081", [
+RPF_REGISTER("g|2073", [
 {
 partId: 'ac-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'A/C O-Ring - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -922,3 +922,25 @@ rows: [
 companion: '<b>Held honestly:</b> A/C line O-rings ARE fitted at every refrigerant joint on every form in this range (sizes follow the joint - a disturbed joint always gets a new O-ring of the exact size and refrigerant-compatible material); no O-ring size or number was verified in this build, so none is printed - O-rings are renewed, lightly oiled with the system oil, every time a joint is opened, and a joint is proven the leak point by dye / trace evidence before it is opened. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26482,30968]);
+RPF_REGISTER("g|2149", [
+{
+partId: 'timing-belt-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Timing Belt Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: neither engine in this range uses a timing belt - both the PR25DD and the KR15DDT are timing-CHAIN engines (see the timing-chain entries), so there is no belt kit to buy for a 2021-2025 Rogue; a seller offering a timing belt kit for this car is offering the wrong part. Confirm by VIN before ordering.'
+},
+{
+partId: 'timing-belt-kit', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Timing Belt Kit - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: both engines fitted in this range (2.7L 2TR-FE and 3.5L 2GR-FKS) are timing-CHAIN driven - there is no timing belt and no belt kit to buy; the chain slots are the timing-chain and timing-chain-kit entries. Confirm by VIN before ordering.'
+}
+], [31024,31146]);
