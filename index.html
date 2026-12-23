@@ -387,6 +387,8 @@ border-radius: 10px; padding: 11px 14px; font-size: 13.5px; color: #7f1d1d;
 
 <div class="container">
 
+<div id="rmsPortalBar"></div>
+
 <div class="card">
 <div class="card-head"><span>How it works</span><span>We don't sell parts — we find them, you buy, De installs</span></div>
 <div class="card-body">
@@ -1982,7 +1984,30 @@ if (r.nolisting) return tealSearchUrl(r, partName);
 if (r.url && isStoreSearchUrl(r.url)) return tealSearchUrl(r, partName);
 return '';
 }
-function rowsTableHtml(rows, partName) {
+function rmsEscAttr(s) {
+return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+// PORTAL SAVE HOOK (De, 2026-12-23): verified listing rows carry the
+// data-rms-save hook so a signed-in customer can file the part in their
+// free garage notebook (rms-portal.js, loaded at the end of this page,
+// injects the ☆ Save button and runs the save). The row's own buy URL
+// is Redemption's tracked link — it rides along as tracked_url and the
+// save is recorded with source 'finder', per the monetization rule.
+function rmsSaveAttrs(r, partName, oePart) {
+var title = (partName ? partName + ' — ' : '') + (r.brand || '') + ' ' + (r.part || '');
+var a = ' data-rms-save="part"' +
+' data-title="' + rmsEscAttr(title.replace(/\s+/g, ' ').trim()) + '"' +
+' data-aftermarket="' + rmsEscAttr(r.part || '') + '"' +
+' data-store-name="' + rmsEscAttr(r.where || '') + '"' +
+' data-store-url="' + rmsEscAttr(r.url || '') + '"' +
+' data-tracked-url="' + rmsEscAttr(r.url || '') + '"' +
+' data-url="' + rmsEscAttr(r.url || '') + '"';
+if (oePart) a += ' data-oe="' + rmsEscAttr(oePart) + '"';
+var p = String(r.price || '').replace(/[$,]/g, '').trim();
+if (/^\d+(\.\d{1,2})?$/.test(p)) a += ' data-price="' + p + '"';
+return a;
+}
+function rowsTableHtml(rows, partName, oePart) {
 // GOLD PICK (De, 2026-12-07): a row whose Amazon listing is a part De
 // has personally bought, installed and proven gets a gold highlight +
 // badge. Evidence-backed ASINs only — see the GOLD PICK rule in
@@ -2072,7 +2097,7 @@ h += '<tr' + (gold ? ' class="gold-pick"' : '') + '><td>' + esc(r.brand) +
 (gold ? '<br><span class="gold-badge">★ De\'s Personal Pick — I buy this one myself</span>' : '') +
 (r.dePick ? '<br><span class="pick-badge">\u2605 De\'s Pick</span>' : '') +
 '</td><td>' + esc(r.part) +
-'</td><td class="where"><a class="' + cls + '" href="' + r.url + '" target="_blank" rel="noopener sponsored">' +
+'</td><td class="where"><a class="' + cls + '" href="' + r.url + '" target="_blank" rel="noopener sponsored"' + rmsSaveAttrs(r, partName, oePart) + '>' +
 'Order on ' + esc(r.where) + ' →</a>' + ebayPriceSpan(r) + '</td></tr>';
 }
 }
@@ -2102,7 +2127,7 @@ var h = '';
 if (part) {
 h += headlineHtml(brand, part, rows);
 }
-if (rows && rows.length) h += rowsTableHtml(rows, (PARTS[e.partId] ? PARTS[e.partId].name : ''));
+if (rows && rows.length) h += rowsTableHtml(rows, (PARTS[e.partId] ? PARTS[e.partId].name : ''), part);
 if (opt && opt.note) h += '<p class="variant-note">' + opt.note + '</p>';
 return h;
 }
@@ -3019,5 +3044,15 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 else rpfLoadEbayPrices();
 })();
 </script>
+
+<script>
+  window.RMS_PORTAL_CONFIG = {
+    supabaseUrl: 'https://eolxznhihtycmtpfkuta.supabase.co',
+    /* Anon (public) key — Row-Level Security guards the data. See portal SETUP.md. */
+    supabaseAnonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVvbHh6bmhpaHR5Y210cGZrdXRhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgwMzk0MjYsImV4cCI6MjExMzYxNTQyNn0.qOLZHN-7S67ibz0E2mKjrX3_FVS73WhwIEKdlCfkiEs',
+    portalUrl: 'https://jesusfrees-max.github.io/portal.html'
+  };
+</script>
+<script src="https://jesusfrees-max.github.io/rms-portal.js"></script>
 </body>
 </html>
