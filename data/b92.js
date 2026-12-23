@@ -879,7 +879,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>low-series headlamp H11L/9005LL, 62/69 W; fog lamp H11 62 W or LED; mid/high-series headlamps are LED assemblies, not a bulb swap</b>. Headlamp bulbs must carry an authorized D.O.T. marking per the book. Confirm your truck\'s series first — most higher-trim 2026 trucks have no replaceable headlight bulb at all. Grey rows.'
 }
 ], [19698,19740,19908]);
-RPF_REGISTER("g|1983", [
+RPF_REGISTER("g|1982", [
 {
 partId: 'auxiliary-water-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Auxiliary Water Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1029,5 +1029,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> auxiliary electric coolant pumping applies to some forms in this range (form follows the engine and cooling package); no pump number was verified in this build, so none is printed - a pump is condemned on proven flow / circuit evidence after power and ground are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Auxiliary Water Pump - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an auxiliary / secondary coolant pump function follows the engine fitted (the turbocharged KR15DDT cooling and intercooler circuits differ from the PR25DD); no pump number was verified in this build, so none is printed - a pump is condemned on proven no-flow / electrical evidence, never on a code alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1855-1857). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25952,26101,28032,28449,28652,28851,29055,29269,29430,29584,30002,30222,30453,30635,30833]);
+], [25952,26101,28032,28449,28652,28851,29055,29269,29430,29584,30002,30222,30453,30635,30833,31051]);

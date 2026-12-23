@@ -1326,7 +1326,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted on every form in this range; no end number was verified in this build, so none is printed - an end is condemned on proven play evidence, renewed in pairs where wear matches, and an alignment follows any tie-rod work. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25879,26131,26775,27019,27236,27445,27652,27865,28093,28295,28495,28687,28890,30259,30480,30664,30864]);
-RPF_REGISTER("g|2119", [
+RPF_REGISTER("g|2118", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Lug Nuts - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

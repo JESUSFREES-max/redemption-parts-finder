@@ -1186,7 +1186,7 @@ rows: [
 companion: '<b>Held honestly:</b> no coolant reservoir part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the genuine 2025 Owner Manual (p.405-406, read first-hand in the batch 1311 run) gives the system this reservoir serves — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b>, Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14368,14454,14487,14520,14575,14647,14815,17620,22189,25668]);
-RPF_REGISTER("g|1982", [
+RPF_REGISTER("g|1981", [
 {
 partId: 'timing-chain-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Chain Tensioner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1438,7 +1438,7 @@ rows: [
 companion: '<b>Held honestly:</b> timing chain tensioners ARE fitted on both engines in this range (form follows the engine fitted); no tensioner number was verified in this build, so none is printed - a tensioner is condemned on proven plunger-extension, bleed-down or rattle evidence with oil pressure and oil condition proven first, because low or dirty oil impersonates a failed tensioner. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25945,26042,26303,26485,26696,26913,27130,27347,27564,27778,27992,28203,28408,28611,28811,29014,29208,29543,29750,29960,30180,30413,30593,30793,31021]);
-RPF_REGISTER("g|1991", [
+RPF_REGISTER("g|1990", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Cam Adjuster Magnet Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1642,7 +1642,7 @@ rows: [
 companion: '<b>Held honestly:</b> camshaft adjuster (phaser) solenoid / magnet sealing applies to the engines in this range with variable valve timing hardware at the front cover (form follows the engine); no seal number was verified in this build, so none is printed - an adjuster-area leak is proven by trace evidence pinpointed to the seal before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25984,26609,26743,26940,27157,27374,27591,27805,28017,28435,28638,28837,29041,29235,29570,29987,30206,30439,30620,30820]);
-RPF_REGISTER("g|2019", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'transmission-output-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Output Shaft Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

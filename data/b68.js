@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
 ], [22371,22413]);
-RPF_REGISTER("g|2065", [
+RPF_REGISTER("g|2064", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Upstream (Air/Fuel) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -825,7 +825,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: the upstream air/fuel sensors for this truck are covered in the oxygen-sensor entry - order from that entry. This general view exists so the upstream sensor is findable under either tree name. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26171,26815,27070,27275,27706,27918,28132,28333,28536,28731,28957,29144,29333,29475,29676,29873,30079,30300,30704,30896]);
-RPF_REGISTER("g|2160", [
+RPF_REGISTER("g|2159", [
 {
 partId: 'oil-gallery-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
 title: 'Oil Gallery Gasket - 2019-2024 GMC Sierra 1500 (HELD)',

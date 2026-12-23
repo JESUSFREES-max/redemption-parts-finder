@@ -855,7 +855,7 @@ rows: [
 companion: '<b>Held honestly:</b> DESIGN SPLIT caution: earlier B8 cars use a hydraulic rack with an engine-driven pump, while later B8.5 cars use an electromechanical rack with NO pump at all. Which form a given car takes is decided by its year and build - check the actual car before ordering anything for this part type. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25917,27662,27875,28103,28305,28697,28899,29456]);
-RPF_REGISTER("g|2080", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -987,7 +987,7 @@ rows: [
 companion: '<b>Held honestly:</b> universal joints ARE fitted in the propeller (drive) shaft on every form in this range (joint size follows the shaft form; some shafts service the joint only with the shaft); no joint size or number was verified in this build, so none is printed - the shaft on the actual truck is the referee, and a joint is condemned on proven play, stiffness or rust-dust evidence at the caps. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26426,26829,26983,27633,27846,28477,28929,29417,30093,30314,30530,30718,30911]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2122", [
 {
 partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Light Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

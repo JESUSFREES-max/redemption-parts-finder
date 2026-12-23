@@ -868,7 +868,7 @@ rows: [
 companion: '<b>Held honestly:</b> a torque converter IS fitted on every automatic form in this range (converter form follows the transmission and engine); no converter number was verified in this build, so none is printed - a converter is condemned on proven shudder / lockup evidence after fluid condition and software causes are ruled out, never on a shift complaint alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28927,29415,29643,29883,30091,30312,30528,30716,30910]);
-RPF_REGISTER("g|2060", [
+RPF_REGISTER("g|2059", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

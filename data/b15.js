@@ -1149,7 +1149,7 @@ rows: [
 companion: '<b>Held honestly:</b> the oil pan joint IS sealed on both engines in this range (formed gasket or formed-in-place sealant follows the engine fitted - the engine fitted is the referee); no gasket or sealant number was verified in this build, so none is printed - a pan leak is proven to the joint by dye / trace evidence after the drain plug, filter and sender causes are ruled out, because most "pan leaks" on these engines start higher and run down. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28822,29024,29218,29403,29553,29757,29970,30190,30423,30603,30803,31019]);
-RPF_REGISTER("g|2049", [
+RPF_REGISTER("g|2048", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
