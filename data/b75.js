@@ -1352,7 +1352,7 @@ rows: [
 companion: '<b>Held honestly:</b> cam position sensors ARE fitted on both engines in this range - this is the short-name view of the sensors catalogued under camshaft-position-sensor (the V6 carries sensors for its variable-valve-timing cams); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal evidence, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25909,31033,31172]);
-RPF_REGISTER("g|2067", [
+RPF_REGISTER("g|2065", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1512,5 +1512,15 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tire size follows the trim and wheel fitted in this range (the door-jamb placard on the actual vehicle is the referee for size and pressure); no tire listing was verified in this build, so none is printed - tires are condemned on proven tread-depth, age, damage or uneven-wear evidence, and uneven wear is diagnosed to its alignment / suspension cause before new tires are blamed. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Tire - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tires ARE fitted on every form in this range; no tire size was verified first-hand in this build, so no size is printed as settled - size, load and speed ratings follow the tire label on the driver door jamb for the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26664,26902,27119,27332,27542,27755,27981,28193,28396,28601,29508,30169,30390,30783,30969,31092]);
+], [26664,26902,27119,27332,27542,27755,27981,28193,28396,28601,29508,30169,30390,30783,30969,31092,31556]);

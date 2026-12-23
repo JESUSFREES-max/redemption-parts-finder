@@ -749,7 +749,7 @@ rows: [
 companion: '<b>Held honestly:</b> an air-flow metering sensor IS fitted on forms in this range (mass-air or speed-density strategy by engine); no sensor number was verified in this build, so none is printed - sensor form and whether a MAF element exists at all follow the engine fitted to the actual vehicle, which is the referee, and a sensor is condemned on proven signal evidence, never cleaned or condemned on a code alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26006,26595,26805,27037,27254,27463,27686,27897,28122,28323,28513,28915,29134,29323,29471,29666,30290,30504,30694,30887,30998,31280,31455]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2009", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -781,7 +781,7 @@ rows: [
 companion: '<b>Held honestly:</b> 12V battery cables ARE fitted (positive and negative forms differ, and Hybrid 12V battery location differs by model); their numbers were not verified in this build - cables are condemned on proven voltage-drop testing, and corroded ends are not hidden by cleaning alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26145,26398,29627]);
-RPF_REGISTER("g|2031", [
+RPF_REGISTER("g|2029", [
 {
 partId: 'washer-reservoir', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Reservoir - 2016 Honda CR-V 2.4L K24W9 (HELD)',

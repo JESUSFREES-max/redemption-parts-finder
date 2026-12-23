@@ -1358,7 +1358,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted on every form in this range (electric power steering rack); no end number was verified in this build, so none is printed - end form follows the side fitted, and an end is condemned on proven play evidence at that joint, with an alignment after renewal. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25879,26131,26775,27019,27236,27445,27652,27865,28093,28295,28495,28687,28890,30259,30480,30664,30864,31098,31264,31426]);
-RPF_REGISTER("g|2068", [
+RPF_REGISTER("g|2066", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Lug Nuts - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1478,5 +1478,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> lug nuts ARE fitted on every form in this range (thread and seat form follow the wheel on the actual truck and are never mixed); no thread size, seat form or torque figure was verified in this build, so none is printed - the Ford specification for the actual truck is the referee, and nuts are condemned on proven thread, seat or swelling evidence (the two-piece nuts on these trucks are known to swell - a socket that no longer fits is the evidence). (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lug-nuts', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Lug Nuts - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Lug Nuts - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> lug nuts ARE fitted on every form in this range; no lug nut number was verified in this build, so none is printed - thread and seat form follow the wheel and stud fitted, and lug nuts are torqued to the figure in the owner manual for the actual vehicle. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26666,26904,27121,27334,27544,27757,27983,28195,28398,29510,30171,30392]);
+], [26666,26904,27121,27334,27544,27757,27983,28195,28398,29510,30171,30392,31558]);
