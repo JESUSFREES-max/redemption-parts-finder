@@ -870,7 +870,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 cabin filter number, so none is headlined — the same hold the live 2026 GLB layer carries for this partId. The earlier-year number is named here only as do-not-carry context: <b>A2478300800</b> (later Mercedes numbers A2478301702 and A2478307203 are supersessions of the same filter) is the activated-charcoal element verified in this catalog for the GLB (247) at 2020-2024, with MANN CUK 28 013 / FP 28 013 and Hengst E5965LC recorded there as maker crosses. It is not asserted for 2025 until a 2025 Mercedes source is read. The element sits below the glove compartment. <b>Fence:</b> this filter family is shared across the MFA2 platform in the live layer (A-Class / GLA / EQB entries record the same OE family) — that sharing is live-layer context, not a 2025 verification, and no sibling model\'s entry is a substitute for confirming this car by VIN. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [24416,24546]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2048", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Fluid - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1050,5 +1050,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> windshield washer fluid is a universal consumable for this truck; no Mopar number was verified in this build, so none is printed - freeze protection follows the season. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Windshield Washer Fluid - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> windshield washer fluid is a generic consumable used on every form in this range; there is no vehicle-specific Toyota number for it printed here - freeze protection is chosen for the climate the vehicle actually works in. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28951,29159,29349,29533,30123,30344,30741]);
+], [26448,26652,26857,27011,27228,27437,27676,27889,28147,28355,28530,28951,29159,29349,29533,30123,30344,30741,31316]);

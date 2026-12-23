@@ -1076,5 +1076,37 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a drive-belt tensioner IS fitted on both engines in this range; no tensioner number was verified in this build, so none is printed - a tensioner is condemned on proven weak spring, pulley bearing or alignment evidence, and the belt is renewed with it when worn. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'belt-tensioner', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Belt Tensioner - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an automatic belt tensioner IS fitted on both engines in this range - shown here under this part name as well as in the Belts & Hoses entries; no tensioner number was verified in this build, so none is printed - a tensioner is condemned on proven bearing, spring or pulley evidence, never on belt noise alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25855,26215,26454,26674,26864,27081,27303,27513,27734,27944,28154,28574,28753,28968,29356,29709,29915,30130,30351,30748,30980]);
+], [25855,26215,26454,26674,26864,27081,27303,27513,27734,27944,28154,28574,28753,28968,29356,29709,29915,30130,30351,30748,30980,31321]);
+RPF_REGISTER("g|2133", [
+{
+partId: 'hybrid-battery-pack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Hybrid Battery Pack - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: the 2021-2025 Rogue in this range has no hybrid traction battery - it is gasoline-only; the 12V battery is catalogued separately. Confirm by VIN before ordering.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Hybrid Battery Pack - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: this range is gasoline-only with no hybrid system fitted in the US range catalogued here - there is no hybrid traction battery pack fitted on this range to buy; the 12V battery is listed under its own car-battery entry. Confirm by VIN before ordering.'
+}
+], [31053,31331]);

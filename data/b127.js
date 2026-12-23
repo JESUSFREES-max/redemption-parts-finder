@@ -868,8 +868,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tire pressure monitoring sensors ARE fitted in every road wheel on every form in this range; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven no-transmit or battery-dead evidence with a TPMS tool after a relearn attempt, and valve-stem service parts are renewed whenever a tire is dismounted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'TPMS Sensor - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in the wheels on every form in this range - the sensor is also covered in the Wheels entries, shown here under this part name; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven no-transmit or battery evidence at that wheel after a relearn is ruled out, and sensors are relearned after replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29004,29390,29511,29744,30172,30393,30409,30785,30971]);
+], [15079,26254,26667,26905,27122,27335,27545,27758,27984,28603,29004,29390,29511,29744,30172,30393,30409,30785,30971,31339]);
 RPF_REGISTER("g|1493", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,
@@ -1142,7 +1152,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: CARTRIDGE element <b>MANN HU 7049 z</b> (Audi <b>06M115561H</b> family, kit <b>06M198405F</b>), verified FOR THE RS Q8 BY NAME there — MAHLE application data for the <b>OX 1184D</b> names the Q8 (4MN) RS Mild Hybrid quattro, 3996, and gives OE refs 06M115561E / 06M115561H with the HU 7049 z as its cross. <b>Conflicts already disclosed in the live entries and kept:</b> MAHLE North America\'s OX1348 listing and the FRAM cross conflict with the TecDoc-verified OX 1184D, so neither is printed. <b>Traps:</b> 079-prefix numbers are the old 4.2 V8, 06E is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24134,24164]);
-RPF_REGISTER("g|1949", [
+RPF_REGISTER("g|1948", [
 // Batches 1336-1339: 2000 Ford F-250 Super Duty 7.3L Power Stroke whole-car layer x40 (third whole-car run) — built 2026-12-17.
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1395,7 +1405,7 @@ rows: [
 companion: '<b>Held honestly:</b> an automatic transmission filter / strainer IS fitted inside the pan on the automatic trucks in this range (manual trucks have no such filter); no filter number was verified in this build, so none is printed - the filter and pan seal are renewed at a fluid service done to the factory procedure, and shift faults are never condemned to a filter alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25897,26182,26334,26526,26826,26980,27197,27406,27631,27845,28057,28248,28474,28711,28926,29114,29250,29642,29882,30090,30311,30404,30715,30909,31215]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2038", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1507,7 +1517,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: the wiper blades for this truck are covered in the wiper-blades-front entry - order from that entry (this range has no rear wiper; see wiper-blades-rear, NOT EQUIPPED). This general view exists so the blades are findable under either tree name; blade length follows the windshield on the actual truck. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26227,26462,26877,27094,27316,27526,28167,28404,29169,29361,30364]);
-RPF_REGISTER("g|2100", [
+RPF_REGISTER("g|2095", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',

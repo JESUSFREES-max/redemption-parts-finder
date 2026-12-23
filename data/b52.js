@@ -1277,7 +1277,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a rear shock number for the 2026 car. Buy by VIN; trim and wheel package (19-in. LT vs 21-in. RS) may split the tuning. A Blazer EV shock on the shared Ultium platform is <b>NEEDS CONFIRMATION</b>, never an assumption. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
 }
 ], [22178,22295,22418]);
-RPF_REGISTER("g|1962", [
+RPF_REGISTER("g|1960", [
 {
 partId: 'exhaust-manifold-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Exhaust Manifold Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1529,7 +1529,7 @@ rows: [
 companion: '<b>Held honestly:</b> exhaust manifold gaskets ARE fitted on both engines in this range (form follows the engine fitted); no gasket number was verified in this build, so none is printed - the gasket is renewed whenever the manifold is removed, and a leak is proven by soot tracing and tick evidence at the joint. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25931,26177,26635,26821,27076,27281,27490,27712,27924,28138,28339,28542,28737,28963,29149,29339,29682,29756,30085,30306,30523,30710,30904,31018,31221]);
-RPF_REGISTER("g|2077", [
+RPF_REGISTER("g|2072", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1721,7 +1721,7 @@ rows: [
 companion: '<b>Held honestly:</b> front axle (front differential) fluid IS used on 4WD forms in this range only; no fluid specification was verified in this build, so none is printed - the grade and capacity are taken from the owner manual for the actual vehicle, and this is the same sump as the front differential entry, never double-filled under two names. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26638,26834,26988,27205,27414,27638,27851,28065,28256,28481,28719,28933,29258,29421,29650,30319,30722,30915,31301]);
-RPF_REGISTER("g|2127", [
+RPF_REGISTER("g|2122", [
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Exterior Light Bulbs (general view) - 2016-2021 Honda Civic (HELD)',

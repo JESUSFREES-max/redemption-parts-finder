@@ -304,259 +304,7 @@ rows: [
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
 ], [22390,22456]);
-RPF_REGISTER("g|1963", [
-{
-partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Headlight Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Headlight Assembly — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Headlight Assembly — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Headlight Assembly — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Assembly number held honestly:</b> no headlight assembly number was verified in a primary Ford source read this run. <b>Verified split (2000 Owner Guide bulb chart, p.217, read first-hand this run):</b> this truck was built two ways — <b>aerodynamic (composite) headlamps take bulb trade number 9007 (2 bulbs)</b>, and <b>sealed-beam headlamps are trade number H6054 (2 units)</b>. The two housings are not interchangeable: identify which front end the truck has (removable 9007 capsule vs whole sealed-beam unit) before buying an assembly, and confirm the assembly number and side (left vs right) by VIN in the Ford catalog. Grey rows are placeholders only.'
-},
-{
-partId: 'headlight-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Headlight Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Headlight Assembly — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Headlight Assembly — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Headlight Assembly — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (left and right are different parts — confirm the side). The bulbs they take are verified from the Owner’s Manual Bulb Wattage table (p.366): <b>low beam H11 55W, high beam H1 55W</b> — the H1 high beam matters: the Elantra GT hatchback takes a different high beam (H7L) and its lamps do not interchange with the sedan’s. The sources read in this build print no assembly part number, so none is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Headlight Assembly - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted, left and right, but there is no one headlight number for a 2016 CR-V - the assemblies split by SIDE, by TRIM and by BUILD PLANT. Honda Newsroom 2016 CR-V Specifications & Features proves the trim split on its face: Multi-Reflector Halogen Headlights on LX/SE/EX/EX-L, Projector-Beam Halogen Headlights on Touring only. Honda dealer catalog pages via AutoNation Parts read in this build confirm the split in the catalog itself - the 2015-16 EX/EX-L US/Mexico-built assembly and the 2015-16 Touring US-built assembly are different catalog items, before the left/right and Japan-built variants are even counted. Because this generic entry cannot settle on one of those variant numbers without knowing the cars trim, side and build plant, no number is printed here - confirm all three by VIN before ordering. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - the catalog pages read split the part by trim, side and build plant, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Headlight Assembly - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (left and right are different parts, and this model year was offered with different lamp equipment, so the assembly form matters); no assembly number for either side was verified in this build - a damaged assembly is matched by side and by the car\'s lamp equipment, then ordered by VIN. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Headlight Assembly - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side and trim (halogen vs LED, steering-responsive on some trims) were not verified in this build - an assembly is ordered by side, trim and VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Headlight Assembly - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted by side; their numbers by side/trim were not verified in this build - an assembly is replaced on damage, lens or adjuster failure evidence, matched by side and trim (bulb type differs by form). Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Headlight Assembly - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side were not verified in this build - an assembly is replaced on damage, lens or internal reflector evidence and ordered by side; confirm trim/lamp form first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Headlight Assembly - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side were not verified in this build - an assembly is replaced on damage, lens or internal reflector evidence and ordered by side; confirm trim/lamp form first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Headlight Assembly - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted, left and right; their numbers by side were not verified in this build - an assembly is replaced on proven damage, lens or internal reflector evidence, and the aim is checked after fitting. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Headlight Assembly - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side were not verified in this build - an assembly is replaced on proven lens or housing damage, and bulbs and aiming are counted with the job. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Headlight Assembly - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a headlight assembly IS fitted; its number was not verified in this build by side - an assembly is replaced on proven damage or lens failure, and aim is checked after replacement. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Headlight Assembly - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side and by lamp option were not verified in this build - the side and option are matched to the assembly removed before ordering, and an assembly is replaced on proven damage or internal failure first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Headlight Assembly - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side were not verified in this build - the side and form are matched to the assembly removed before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Headlight Assembly - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side were not verified in this build - an assembly is replaced on proven damage, moisture failure or internal fault after the circuit is proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Headlight Assembly — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted; their numbers by side and lamp type were not verified in this build - the assembly fitted to the specific car is matched by side and option before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Headlight Assembly - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (halogen vs LED forms by trim/year differ, left/right differ); their numbers were not verified in this build - an assembly is ordered by side, year and lamp form from the actual car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Headlight Assembly - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (halogen and xenon/LED forms differ by equipment and are NOT interchangeable); their numbers were not verified in this build - an assembly is matched by lamp technology and side on the car, and renewed on proven lens, reflector or internal-fault evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Headlight Assembly - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (left/right forms differ, and forms differ by trim); their numbers were not verified in this build - an assembly is condemned on proven lens, reflector or internal-LED failure evidence after power and ground at the connector are proven, by side. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Headlight Assembly - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (halogen and LED forms differ completely, by side and trim); their numbers were not verified in this build - an assembly is condemned on proven lens, reflector or LED-driver evidence after its wiring and aim are proven, by side, and aim is set after renewal. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Headlight Assembly - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (forms differ by side, trim and lamp type - the lamp on the actual car is the referee); no assembly number was verified in this build - an assembly is condemned on proven lens, reflector, adjuster or internal LED evidence by side, and its aim is proven after any renewal. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Headlight Assembly - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a headlight assembly IS fitted on every form in this range (lamp design follows the trim - halogen, LED reflector and LED projector assemblies are not interchangeable); no assembly number was verified in this build - an assembly is condemned on proven lamp failure, lens or housing damage, or moisture evidence after power, ground and module causes are ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Headlight Assembly - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted on every form in this range (form follows trim and model-year facelift); no assembly number was verified in this build, so none is printed - an assembly is condemned on proven damage, moisture or internal lamp failure evidence after circuit causes are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Headlight Assembly - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted in this range (form follows trim / lamp technology); no number was verified in this build, so none is printed - condemned on proven lens / internal / adjuster evidence, and aim is set after replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Headlight Assembly - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted on every form in this range (left and right forms differ, and form follows the trim lighting package); no assembly number was verified in this build, so none is printed - the trim package on the actual truck is the referee, and an assembly is condemned on proven lens, reflector or internal-module evidence after the bulb / module and wiring are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'headlight-assembly', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Headlight Assembly - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Headlight Assembly - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> headlight assemblies ARE fitted left and right on every form in this range (form follows the trim and lighting package fitted); no assembly number was verified in this build, so none is printed - an assembly is condemned on proven lens, housing, adjuster or internal LED/module evidence, after bulb/power/ground are proven where serviceable. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25932,26220,26459,26679,26870,27087,27309,27519,27740,27955,28160,28580,28779,28982,29196,29383,29516,29715,29921,30136,30357,30558,30754,30940,30995]);
-RPF_REGISTER("g|1992", [
+RPF_REGISTER("g|1987", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Hose O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -758,7 +506,7 @@ rows: [
 companion: '<b>Held honestly:</b> radiator hose O-rings seal the quick-connect hose joints on this range and are sized per joint; no size or number was verified in this build, so none is printed - O-rings are replaced (never reused) whenever a hose joint is opened. Confirm by VIN / joint before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batch 1867). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469,28672,28870,29073,29284,29696,30022,30242,30510,31145]);
-RPF_REGISTER("g|1998", [
+RPF_REGISTER("g|1993", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Differential Fluid — LSD — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -880,7 +628,7 @@ rows: [
 companion: '<b>Held honestly:</b> limited-slip rear differential fluid applies only to forms fitted with a limited-slip rear differential in this range; no fluid specification was verified in this build, so none is printed - whether the axle is limited-slip is proven from the vehicle build record before any friction-modified fluid is chosen. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26013,27636,27849,28479,28931,29419,30096,30317,30532,30720,30913,31299]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2106", [
 {
 partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Coolant Flange / Outlet - 2018-2024 Toyota Camry (HELD)',
@@ -902,7 +650,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant outlet/flange IS fitted at the cylinder-head coolant joint (form differs by engine); its number was not verified in this build - a flange is condemned on proven leak evidence at its joint after its seal is proven, and a plastic flange that has heat-cycled is renewed with its seal, never resealed alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29597,29815]);
-RPF_REGISTER("g|2126", [
+RPF_REGISTER("g|2121", [
 {
 partId: 'front-axle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Front Axle Fluid (general view) - 2016-2021 Honda Civic (HELD)',

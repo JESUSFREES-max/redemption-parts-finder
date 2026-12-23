@@ -376,259 +376,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Atlas was verified this run. The manifold feeds the turbocharger — order by VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20749,21011]);
-RPF_REGISTER("g|1948", [
-{
-partId: 'ac-condenser', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'A/C Condenser — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'A/C Condenser — number HELD',
-rows: [
-{ brand: 'Ford', part: 'A/C Condenser — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'A/C Condenser — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no condenser number was verified in a primary Ford source read this run — the Diesel Supplement and Owner Guide print none, and the Ford.com Motorcraft condenser pages read carried numbers for other applications only, with no 2000 7.3L fitment. No credible secondary lead was sourced for this truck either, so nothing is printed. Applies only to A/C-equipped trucks (a heater-only system was offered); confirm by VIN in the Ford catalog. Grey rows are placeholders only.'
-},
-{
-partId: 'ac-condenser', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'A/C Condenser — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'A/C Condenser — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'A/C Condenser — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'A/C Condenser — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator. The sources read in this build print no part number for it, so none is printed. Bent fins and road-stone leaks at the lower condenser are the common failure; confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'A/C Condenser - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted at the front of the car as part of the air conditioning system fitted to every 2016 CR-V trim (Honda Newsroom 2016 CR-V Specifications & Features, as above). Condenser numbers circulating in secondary sources for the 2012-2016 cars were not read on a Honda dealer catalog page tying them to the US 2016 CR-V 2.4L in this build, and no American Honda bulletin read in this build names a condenser number for this car - the condenser warranty extensions in the sources read cover other models/years, not this car. So no number is printed. Confirm by VIN before ordering, and note the receiver/drier arrangement for this generation before ordering a condenser alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'A/C Condenser - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the refrigerant A/C condenser IS fitted at the front of the car. Trap, stated plainly: Lexus\'s release also uses the word \'condenser\' for a component inside the hybrid power control unit (the boost-converter/inverter enclosure) - that electrical condenser is NOT the A/C condenser and the two must never be confused when ordering. No A/C condenser number was verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'A/C Condenser - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator; its number was not verified in this build - a condenser is replaced on leak/restriction evidence proven by pressure and temperature testing, not on a warm-A/C complaint alone. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1437: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'A/C Condenser - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator; its number was not verified in this build - a condenser is replaced on leak/restriction evidence proven by pressure and temperature testing, not on a warm-A/C complaint alone. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'A/C Condenser - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is condemned on leak or proven airflow/restriction evidence, found by leak testing, not by age. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'A/C Condenser - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - condemned on leak evidence proven by dye/electronic leak testing. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'A/C Condenser - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Kia', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator; its number was not verified in this build - a condenser is condemned on proven leak/restriction evidence, and its receiver-drier element is renewed with it where the design requires. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'A/C Condenser - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Kia', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is replaced on proven leakage or blockage, and seals are renewed with the job. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'A/C Condenser - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is replaced on proven leakage or blockage, proven by pressure and leak testing first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'A/C Condenser - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is replaced on proven leakage or blockage, proven by pressure and leak testing first. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'A/C Condenser - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is replaced on proven leakage, proven by dye or electronic leak testing first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'A/C Condenser - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is replaced on proven leakage or blockage, and the receiver-drier/desiccant is renewed with it. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'A/C Condenser - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is replaced on proven leakage or airflow blockage after the system is proven first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'A/C Condenser — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted; its number was not verified in this build - a condenser is replaced on proven leakage or restriction traced to it, and the removed condenser is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'A/C Condenser - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator; its number was not verified in this build - a condenser is renewed on proven leak or restriction evidence, and the desiccant is renewed with it whenever the system is opened. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'A/C Condenser - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted (the receiver/drier arrangement is integrated in detail on this generation); its number was not verified in this build - a condenser is condemned on proven leak or restriction evidence, and its seals are renewed whenever a joint is opened. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'A/C Condenser - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator (on many forms the receiver-drier is integrated with the condenser); its number was not verified in this build - a condenser is condemned on proven leak or blockage evidence with dye/electronic leak testing, and bent fins alone are straightened, not condemned. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'A/C Condenser - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator (forms differ by powertrain); no condenser number was verified in this build - a condenser is condemned on proven leak or restriction evidence, its receiver / desiccant arrangement is serviced as the service information directs for the actual unit, and airflow through the stack is proven before cooling complaints are blamed on the compressor. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'A/C Condenser - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted on every form in this range (form follows the form and cooling package on the actual truck); no condenser number was verified in this build - a condenser is condemned on proven leak or restriction / fin-damage evidence, and a system opened for a condenser gets its desiccant renewed with it. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'A/C Condenser - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted on every form in this range; no condenser number was verified in this build, so none is printed - a condenser is condemned on proven leak or restriction / fin-damage evidence pinpointed by leak detection, and the cooling-stack airflow is proven first. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'A/C Condenser - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted on every form in this range; no number was verified in this build, so none is printed - condemned on proven leak / restriction evidence pinpointed at the condenser. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'A/C Condenser - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted on every form in this range; no condenser number was verified in this build, so none is printed - a condenser is condemned on proven leak or restriction evidence (dye / electronic leak trace, temperature split across the core), and bent fins alone are straightened, not condemned. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ac-condenser', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'A/C Condenser - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'A/C Condenser - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an A/C condenser IS fitted at the front of every form in this range; no condenser number was verified in this build, so none is printed - a condenser is condemned on proven leak or restriction evidence, and A/C O-rings and desiccant are renewed whenever the system is opened. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545,28769,28974,29186,29501,29736,29944,30161,30382,30579,30776,30963,30978]);
-RPF_REGISTER("g|2026", [
+RPF_REGISTER("g|2021", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -690,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26136,26395,29618,29843,31002,31226]);
-RPF_REGISTER("g|2089", [
+RPF_REGISTER("g|2084", [
 {
 partId: 'battery-charger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Charger / Maintainer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -910,5 +658,37 @@ rows: [
 { brand: 'GM (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW: a battery charger / maintainer is a shop tool used on this truck, not a fitted part - any quality smart charger / maintainer rated for the 12V battery chemistry fitted to the actual truck is the honest buy. No charger product was verified in this build, so none is printed; the fitted battery entry (car-battery-12v) is the referee for chemistry. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-charger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Battery Charger / Maintainer - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a battery charger / maintainer is a shop accessory used with this range, not a part fitted to the vehicle - no vehicle-specific number is printed here; charger capacity is chosen for the 12V battery actually fitted, and charging follows the battery maker instructions. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26663,26892,27109,27331,27541,27754,27980,28183,28386,28600,28798,29002,29184,29375,29499,29734,29942,30159,30380,30577,30774,30961]);
+], [26663,26892,27109,27331,27541,27754,27980,28183,28386,28600,28798,29002,29184,29375,29499,29734,29942,30159,30380,30577,30774,30961,31334]);
+RPF_REGISTER("g|2134", [
+{
+partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: with no hybrid traction battery on the gasoline-only 2021-2025 Rogue, there is no hybrid battery cooling fan. Confirm by VIN before ordering.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Hybrid Battery Cooling Fan - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: with no hybrid traction battery fitted on this range, there is no hybrid battery cooling fan fitted on this range to buy. Confirm by VIN before ordering.'
+}
+], [31054,31332]);

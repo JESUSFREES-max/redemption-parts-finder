@@ -820,7 +820,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a wheel-speed-sensor number. Sensors split by corner and are HELD by VIN; the Genesis US window sticker read this run verifies only the driver-assist context these sensors feed (Forward Collision-Avoidance Assist, Blind-Spot Collision Avoidance-Assist, Parking Distance Warning). Grey rows are placeholders only.'
 }
 ], [22026,22059,22100,22135,22183,22323,22372]);
-RPF_REGISTER("g|2002", [
+RPF_REGISTER("g|1997", [
 {
 partId: 'transmission-fluid-manual', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Manual Transmission Fluid — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -910,5 +910,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> manual transmission fluid IS specified for the 6-speed cars (the standard cars and the Type R take their own specified fluid); no product number or capacity was verified in this build, so none is printed - the fluid for the actual transmission is the referee, confirmed by VIN, and fluid is renewed at the service interval or on proven shift-quality evidence after the clutch hydraulics are proven. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Manual Transmission Fluid - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Manual Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> manual transmission fluid IS used on manual-transmission forms in this range only - this is the same fluid covered under the manual transmission fluid entry, shown here under this part name; no fluid specification was verified in this build, so none is printed - the grade and capacity are taken from the owner manual for the actual vehicle. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26018,26851,27005,27222,27431,28142,29345,29484,29905]);
+], [26018,26851,27005,27222,27431,28142,29345,29484,29905,31313]);

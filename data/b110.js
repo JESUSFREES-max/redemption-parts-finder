@@ -721,8 +721,18 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a serpentine drive belt IS fitted on both engines in this range (routing and length follow the engine fitted); no belt number was verified in this build, so none is printed - a belt is condemned on proven cracking, glazing, stretch or contamination evidence, and pulleys/tensioner are checked whenever a belt is renewed. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Drive Belt - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a single serpentine drive belt IS fitted on both engines in this range - this is the same belt covered under the serpentine-belt entry, shown here under this part name; no belt number was verified in this build, so none is printed - a belt is condemned on proven cracking, glazing, stretch or noise evidence traced to the belt. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11973,12005,21515,26213,26672,26862,27079,27301,27511,27732,27942,28152,28359,28572,28751,28966,29354,29491,30349,30551,30746,30933,30990]);
+], [11973,12005,21515,26213,26672,26862,27079,27301,27511,27732,27942,28152,28359,28572,28751,28966,29354,29491,30349,30551,30746,30933,30990,31319]);
 RPF_REGISTER("g|1143", [
 {
 partId: 'wiper-blades-front', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
@@ -1170,7 +1180,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar is AWD with a single-speed transfer box, but no Land Rover primary source read this run prints its fluid specification or capacity, so none is headlined. Secondary compilations print workshop fluid codes for earlier Velars, but those are not primary evidence and are not carried here. Confirm the specification by VIN at a Land Rover retailer before any service. Grey rows are placeholders only.'
 }
 ], [15684,16496]);
-RPF_REGISTER("g|2007", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'ac-desiccant', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'A/C Desiccant / Receiver-Drier — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
