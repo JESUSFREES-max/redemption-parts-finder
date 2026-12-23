@@ -416,8 +416,8 @@ note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MAN
 companion: 'Below the glove compartment — Audi <b>4M0819439</b> family for the 4M SQ7, the same headline as the Q5/SQ5 (the cabin filter is platform-, not engine-, specific). Stated honestly: the verification this pass is at 4M platform level — the same evidentiary basis as the live Q5/SQ5 cabin entries, on the same housing — and the exact US suffix (A vs B vs C) as the current service part is held, as on those entries; the verified MANN numbers lead instead. Maker-verified basic cross: <b>MANN CU 31 003</b> (311 × 220 × 31 mm).'
 },
 {
-partId: 'cabin-air-filter', make: 'Audi', model: 'RS 6 Avant', y0: 2020, y1: 2024,
-title: 'Cabin Air Filter — 2020–2024 Audi RS 6 Avant (C8)',
+partId: 'cabin-air-filter', make: 'Audi', model: 'RS 6 Avant', y0: 2021, y1: 2024,
+title: 'Cabin Air Filter — 2021–2024 Audi RS 6 Avant (C8)',
 oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
 rows: [
 { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
@@ -835,7 +835,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23), washer fluid, pp.369-370</b> — <b>all spray nozzles are supplied from one tank</b>; use a <b>mixture of tap water and windshield washer concentrate</b>, and if desired a concentrate containing antifreeze can be used; <b>use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended</b>; <b>recommended minimum fill quantity 0.4 US gal / 2 liters</b>; and the book warns that undiluted concentrate or alcohol-based antifreeze can cause incorrect level readings below +5 °F / -15 °C. <b>HELD inside this entry — total reservoir capacity:</b> the pages read print a minimum fill quantity, NOT a total capacity, so no gallon total is headlined. <b>Not carried, disclosed:</b> the live 2024 X7 layer headlines the same minimum-fill figure from the X7\'s own book — the figure here rests on the X5 book itself, and this entry replaces the live 2026 layer\'s held washer record for the 2024 car only. US mixture ratios are EPA/state regulated — follow the container. Grey rows by design — this entry exists so the spec is on the record.'
 }
 ], [25078,25107]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2025", [
 {
 partId: 'inverter-radiator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Inverter Radiator - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -875,9 +875,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> power-electronics cooling IS fitted on the electrified forms only - the PowerBoost hybrid and the Lightning carry a separate low-temperature cooling circuit for the inverter / power electronics (the gasoline-only forms have no inverter and nothing to buy here); no radiator number was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Hybrid Inverter Radiator - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hybrid Inverter Radiator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a separate inverter radiator IS fitted on the 2020-2022 Hybrid forms only in this range, cooling the two-motor hybrid inverter circuit; the gasoline forms have no inverter and no such radiator; no number was verified in this build, so none is printed - whether one exists follows the powertrain fitted to the actual vehicle, which is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26494,29054,29582,30220]);
-RPF_REGISTER("g|2055", [
+], [26494,29054,29582,30220,31608]);
+RPF_REGISTER("g|2052", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Key Fob Battery - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1019,7 +1029,7 @@ rows: [
 companion: '<b>Held honestly:</b> a key fob battery IS fitted in every fob in this range; no battery size was verified first-hand in this build, so no size is printed as settled - the size printed inside the fob for the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26656,26885,27102,27324,27534,27747,27973,28176,28379,29177,29492,30152,30373,31539]);
-RPF_REGISTER("g|2068", [
+RPF_REGISTER("g|2065", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Electric Parking Brake Actuator - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1199,5 +1209,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> electric parking brake actuators are fitted on forms in this range with the electric parking brake, while other forms use a manual parking brake with no actuator; no actuator number was verified in this build, so none is printed - whether an actuator is fitted at all follows the parking-brake form on the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Electric Parking Brake Actuator - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric parking brake actuator IS fitted on the rear calipers of every form in this range; no actuator number was verified in this build, so none is printed - an actuator is condemned on proven motor or gear evidence at that corner, and the EPB service mode is used before rear pad work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26770,27055,27272,27481,27703,27915,28559,28885,29295,29448,29608,29833,30034,30254,30512,30659,31097,31421]);
+], [26770,27055,27272,27481,27703,27915,28559,28885,29295,29448,29608,29833,30034,30254,30512,30659,31097,31421,31635]);

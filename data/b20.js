@@ -606,7 +606,7 @@ rows: [
 companion: 'Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run): <b>GTI S models come standard with performance LED headlights, with Daytime Running Lights (DRLs) and mechanical Adaptive Front-lighting System (AFS) with dynamic cornering lights and integrated static cornering lights</b> — there is no owner bulb to sell for these lamps; service is at the lamp-unit level. Assembly numbers split by side and equipment and are HELD by VIN. <b>Trap:</b> a halogen or HID bulb bought for an LED car fits nothing. Grey rows.'
 }
 ], [22467,22632,22663]);
-RPF_REGISTER("g|2034", [
+RPF_REGISTER("g|2031", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'A/C Refrigerant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -758,7 +758,7 @@ rows: [
 companion: '<b>Held honestly:</b> refrigerant IS used on every form in this range; the refrigerant type was not verified first-hand in this build, so no type is printed as settled - the type and charge on the underhood label for the actual vehicle are the referee, and refrigerant types are never mixed. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26559,26899,27116,27289,27554,27720,27932,28190,28393,28550,29191,29506,30166,30387,31553]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2036", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuel (Spec) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

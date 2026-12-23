@@ -704,7 +704,7 @@ rows: [
 companion: '<b>Held honestly:</b> a turbo bypass / diverter function IS fitted on the 1.5L forms only in this range (built into the turbocharger assembly on these engines rather than a separate bolt-on valve on most forms); the 2.4L and hybrid forms have no turbo and no such valve; no number was verified in this build, so none is printed - whether a separate service valve exists follows the turbo fitted to the actual vehicle, which is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25982,28422,28826,30194,30427,30607,30807,31361,31582]);
-RPF_REGISTER("g|1987", [
+RPF_REGISTER("g|1985", [
 {
 partId: 'tire-mobility-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tire Mobility Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -916,7 +916,7 @@ rows: [
 companion: '<b>Held honestly:</b> a tire mobility kit (compressor / sealant kit in place of a spare) applies only to a form factory-fitted without a spare; most forms in this range carry a fitted spare under the bed, so no mobility kit number was verified in this build and none is printed - the equipment on the actual truck is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26038,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29007,29204,29393,29515,29747,29956,30176,30397,31141,31563]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Cables - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

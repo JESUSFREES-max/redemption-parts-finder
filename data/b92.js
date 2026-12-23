@@ -1059,5 +1059,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an auxiliary coolant pump form is catalogued for some cooling packages in this class; no auxiliary pump number was verified in this build, so none is printed - whether an auxiliary pump is fitted at all follows the engine and cooling package on the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Auxiliary Water Pump - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric auxiliary water pump IS fitted on the Hybrid forms in this range for the inverter / heater circuits; whether one exists on a gasoline form follows the trim fitted; no pump number was verified in this build, so none is printed - the powertrain fitted to the actual vehicle is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25952,26101,28032,28449,28652,28851,29055,29269,29430,29584,30002,30222,30453,30635,30833,31051,31389]);
+], [25952,26101,28032,28449,28652,28851,29055,29269,29430,29584,30002,30222,30453,30635,30833,31051,31389,31610]);

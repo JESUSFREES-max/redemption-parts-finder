@@ -210,8 +210,8 @@ companion: 'CARTRIDGE element — verified FOR THE RS Q8 BY NAME: MAHLE applicat
 },
 // Batch 175 (Audi RS 6 Avant (C8) 2020-2024 x5 — NEW picker model 'RS 6 Avant' (Audi; merger: add 'RS 6 Avant' to the Audi list in MAKES_MODELS); research in batch175-research-rs6avant.md: oil OE 06M115561E/H + kit 06M198405F with MANN HU 7049 z / MAHLE OX 1184D verified FOR THE RS 6 BY NAME — MAHLE application data names 'A6 Avant (4A5, C8) RS6 Mild Hybrid quattro, 2019-09–, 3996 cc' and AUTODOC's HU 7049 z compatibility names the RS6 600 hp car; air OE 4K0133843G verified by two independent maker sources naming the RS 6 Avant (APR OEM PN data + 034Motorsport direct-replacement statement), regular-A6 4K0133844A trap rejected; cabin 4M0819439 qualifier family CU 31 003 / CUK 31 003 at A6 C8 platform level with caveat stated, as on the live A6/SQ7 entries; coolant G12evo all years (RS 6 launches after the TSB 19-19-98 MY19 changeover — no G13 split); brake fluid VW 501 14 / B 000750M3 on the A6-manual basis as on the live A6 entry. HELD ENTIRELY: spark plugs (no NGK/Audi primary catalog names the RS 6 Avant — retailer leads only; the RS Q8 precedent applies, plugs are NOT published on sibling evidence); MAHLE OX1348 (conflicts with TecDoc-verified OX 1184D, as disclosed on SQ8/RS Q8); FRAM oil cross (CH12288 vs CH12129ECO conflict); RS 6 oil spec/capacity (sources conflict — not printed). Live rows reuse ONLY verified listings already in-catalog: HU 7049 z Amazon B09X37ZCDQ, OX 1184D eBay itm/127989634526, G12evo Amazon B0GZ4XNX32 + eBay itm/406192844454. All other rows grey nolisting, ZERO new search links) built 2026-12-07.
 {
-partId: 'oil-filter', make: 'Audi', model: 'RS 6 Avant', y0: 2020, y1: 2024,
-title: 'Oil Filter — 2020–2024 Audi RS 6 Avant (C8, 4.0L V8 TFSI, EA825)',
+partId: 'oil-filter', make: 'Audi', model: 'RS 6 Avant', y0: 2021, y1: 2024,
+title: 'Oil Filter — 2021–2024 Audi RS 6 Avant (C8, 4.0L V8 TFSI, EA825)',
 oemBrand: 'MANN-FILTER', oemPart: 'HU 7049 z',
 rows: [
 { brand: 'MANN-FILTER', part: 'HU 7049 z', price: 'See today\'s price', where: 'Amazon',

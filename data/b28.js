@@ -1256,9 +1256,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> turbo coolant banjo washers ARE fitted only on the water-cooled turbocharged engines in this range; no washer number was verified in this build, so none is printed - coolant banjo washers are one-time-use crush seals and their bore follows the banjo bolt fitted. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Turbo Coolant Banjo Washer (14 mm) - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> turbo coolant banjo washers are fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25990,28443,28845,30214,30628,31382]);
-RPF_REGISTER("g|2090", [
+], [25990,28443,28845,30214,30628,31382,31603]);
+RPF_REGISTER("g|2087", [
 {
 partId: 'drive-belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt Tensioner (general view) - 2018-2024 Toyota Camry (HELD)',

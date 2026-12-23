@@ -845,7 +845,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil filter bracket / housing sealing gasket IS fitted on forms in this range; no gasket number was verified in this build, so none is printed - gasket form follows the engine fitted, and this joint is a documented oil-leak point to rule out before a pan or rear-main call is made. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25983,26353,26605,26719,26936,27153,27370,27587,27801,28013,28268,28431,28634,28833,29037,29231,29566,29983,30202,30616,31370,31591]);
-RPF_REGISTER("g|1993", [
+RPF_REGISTER("g|1990", [
 {
 partId: 'breather-flange-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Breather Flange Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -917,7 +917,7 @@ rows: [
 companion: '<b>Held honestly:</b> crankcase breather sealing IS fitted on both engines in this range (form follows the engine and its PCV / breather arrangement); no gasket number was verified in this build, so none is printed - a breather joint leak is proven by cleaning and smoke evidence before parts are ordered, because oil mist at the joint is often a restricted PCV symptom, not a gasket failure. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26099,29788,29998,30450,30831,31047,31186]);
-RPF_REGISTER("g|2013", [
+RPF_REGISTER("g|2010", [
 {
 partId: 'clutch-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Clutch Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1019,7 +1019,7 @@ rows: [
 companion: '<b>Held honestly:</b> a clutch kit IS fitted on manual-transmission forms in this range only (automatic forms have no clutch kit); no kit number was verified in this build, so none is printed - a clutch is condemned on proven slip, release or disc-thickness evidence, and the kit is renewed as a set with the release bearing, never as a disc alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26181,26825,26979,27196,27405,28056,29249,29414,29881,31294]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'inverter-coolant-hoses', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Coolant Hoses - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1069,9 +1069,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> inverter coolant hoses ARE fitted on the electrified forms only (PowerBoost hybrid and Lightning low-temperature circuit; gasoline-only forms have none); no hose number was verified in this build - a hose is condemned on proven leak / deterioration evidence traced to the hose itself. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Inverter Coolant Hoses - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Inverter Coolant Hoses - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inverter coolant hoses ARE fitted on the 2020-2022 Hybrid forms only in this range; the gasoline forms have no inverter circuit and no such hoses; no hose number was verified in this build, so none is printed - the powertrain fitted to the actual vehicle is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26567,29062,29593,30011,30231]);
-RPF_REGISTER("g|2054", [
+], [26567,29062,29593,30011,30231,31619]);
+RPF_REGISTER("g|2051", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -884,7 +884,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cartridge number for any engine in this merged scope, and the V8 / OCTA numbers were HELD in this catalog\'s live 2025 layer too, so no number is headlined here. CARRIED CONTEXT (labelled, not 2026 headlines): the live layer carries the Ingenium cartridges <b>LR073669</b> for the 2.0L P300 (90/110) and <b>LR133455</b> for the 3.0L I6 (P400 AND the six-cylinder 130 P300) — named here only so the carried context is auditable; neither is asserted for 2026, and neither fits a V8 car. The filter CAP LR133514 is a separate service part, not the filter. <b>Trap:</b> the two Ingenium elements do not interchange — a 130 P300 ordered as a 2.0L car gets the wrong cartridge. Order by VIN and match the number on the element removed. Grey rows are placeholders only.'
 }
 ], [23348,23368]);
-RPF_REGISTER("g|2049", [
+RPF_REGISTER("g|2046", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -996,7 +996,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether this car carries a separate rear cabin air filter in addition to the front cabin filter was not verified in this build, so no form or number is printed - confirm on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26642,26845,26999,27665,27878,28140,28522,28740,28943,29152,29342]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2114", [
 {
 partId: 'intercooler-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

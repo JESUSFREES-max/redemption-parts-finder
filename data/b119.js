@@ -865,7 +865,7 @@ rows: [
 companion: '<b>Held honestly:</b> a hydraulic power steering pump IS fitted on both engines in this range (form follows the engine fitted); no pump number was verified in this build, so none is printed - a pump is condemned on proven pressure / flow evidence after fluid, belt and hose causes are ruled out, never on noise alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25917,27662,27875,28103,28305,28697,28899,29456,31231]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1017,7 +1017,7 @@ rows: [
 companion: '<b>Held honestly:</b> universal joints ARE fitted in the propeller shaft(s) in this range (count and form by cab, bed and drive); no joint number was verified in this build, so none is printed - joint size follows the shaft fitted, measured at the joint coming off, and a joint is condemned on proven play, rust-dust or notch evidence at that joint. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26426,26829,26983,27633,27846,28477,28929,29417,30093,30314,30530,30718,30911,31297,31479]);
-RPF_REGISTER("g|2065", [
+RPF_REGISTER("g|2062", [
 {
 partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Light Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1154,9 +1154,9 @@ title: 'Brake Light Bulb - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)
 oemBrand: 'Hyundai', oemPart: 'Brake Light Bulb - number HELD',
 rows: [
 { brand: 'Hyundai', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'SYLVANIA', part: '1157RLED.BP2 (ZEVO 1157 Red LED, 2-pack)', dePick: true, price: 'See today\'s price', where: 'eBay', url: 'https://www.ebay.com/itm/335736697774?campid=5339257663' },
 ],
-companion: '<b>Held honestly:</b> brake/tail bulbs are fitted where the lamp form is bulb-type (LED forms have no serviceable bulb); the bulb size by position/year was not verified in this build - match by the number printed on the removed bulb. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Held honestly:</b> brake/tail bulbs are fitted where the lamp form is bulb-type (LED forms have no serviceable bulb); the bulb size by position/year was not verified in this build - match by the number printed on the removed bulb. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Stocked 2026-12-23 with a verified tracked row above (dated value record in the stocking batch); the remaining grey rows are placeholders only. The ZEVO 1157R eBay row is value-flagged in the best-value remediation queue (beaten ~27% by non-tracked stores), so it is not a best-value claim.'
 },
 {
 partId: 'brake-light-bulb', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,

@@ -14,8 +14,8 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10775+Cabin+Air+Filter&mkcid=1
 companion: 'Behind the glove box. GM <b>13271190</b> / ACDelco <b>CF181</b> from the Sonic owner manuals for 2012–2015, with WIX 24191 and FRAM CF10775 as the crosses for this GM number. <b>Trap:</b> from 2016 the Sonic takes CF184 instead — listings that show one cabin filter for all 2012–2020 Sonics blur a real split.'
 },
 {
-partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Trax', y0: 2013, y1: 2022,
-title: 'Cabin Air Filter — 2013–2022 Chevrolet Trax',
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Trax', y0: 2015, y1: 2022,
+title: 'Cabin Air Filter — 2015–2022 Chevrolet Trax',
 oemBrand: 'GM (OEM)', oemPart: '13271190 / ACDelco CF181',
 rows: [
 { brand: 'GM (OEM)', part: '13271190', price: 'See today\'s price', where: 'eBay',
@@ -1219,7 +1219,7 @@ rows: [
 companion: '<b>Held honestly:</b> shock absorbers ARE fitted front and rear on every form in this range (front coil-over design, rear separate shocks with leaf springs); no shock number was verified in this build, so none is printed - shock form follows the drive, cab and suspension package fitted, and a shock is condemned on proven damping, leak or mount evidence at that corner. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25877,26127,26388,26583,26771,27015,27232,27441,27648,27861,28089,28291,28491,28683,28886,29082,29296,30255,30476,30660,30860,31065,31228,31422]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

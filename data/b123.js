@@ -1204,7 +1204,7 @@ rows: [
 companion: '<b>Held honestly:</b> fog lamps ARE fitted on many forms in this range (base forms may have none - the bumper fitted to the actual vehicle is the referee); no lamp or bulb number was verified in this build, so none is printed. LED upgrade row owed as De’s Pick behind the best-value gate where a bulb form is fitted. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28986,29387,29520,29719,29925,30140,30361,30562,30758,30944,31009,31214,31528]);
-RPF_REGISTER("g|2105", [
+RPF_REGISTER("g|2102", [
 {
 partId: 'inverter-water-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Water Pump - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

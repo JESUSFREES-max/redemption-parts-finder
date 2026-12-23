@@ -220,8 +220,8 @@ rows: [
 companion: 'Spec: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), read in the Q8 family owner\'s manual — the RS Q8\'s own model family — with Audi\'s all-model 501 14 wording behind it. Genuine 1-litre bottle <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number. Change every <b>2 years</b>. All rows grey — no verified specific listing for this bottle yet.'
 },
 {
-partId: 'brake-fluid', make: 'Audi', model: 'RS 6 Avant', y0: 2020, y1: 2024,
-title: 'Brake Fluid (DOT 4 LV) — 2020–2024 Audi RS 6 Avant (C8)',
+partId: 'brake-fluid', make: 'Audi', model: 'RS 6 Avant', y0: 2021, y1: 2024,
+title: 'Brake Fluid (DOT 4 LV) — 2021–2024 Audi RS 6 Avant (C8)',
 oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
 rows: [
 { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
@@ -911,7 +911,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>G12evo</b> coolant (VW TL 774-L) for every year of this car — Audi TSB 19-19-98 puts model year 2019+ on G12evo and the RS Q8 starts in 2020, so there is no G13 split year here; genuine premix gallon <b>G12E0501GRTU</b> (50/50, ready to use), concentrate G12E100M2. <b>Capacity HELD:</b> no RS Q8 coolant capacity is printed in the live layer, and none is printed here — top up to the reservoir mark. <b>Trap, carried:</b> Zerex G40 is rated TL 774-G (G12++), NOT TL 774-L, so it is not presented as the exact G12evo equivalent. Grey rows.'
 }
 ], [24127,24137,24167]);
-RPF_REGISTER("g|2094", [
+RPF_REGISTER("g|2091", [
 {
 partId: 'coolant-flange-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Coolant Flange Seal - 2016-2021 Honda Civic (HELD)',
@@ -941,5 +941,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Coolant Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a coolant flange / outlet seal IS fitted on both engines in this range (seal form follows the engine and housing fitted); no seal number was verified in this build, so none is printed - a flange leak is proven by pressure-testing and tracing the dried coolant path. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Coolant Flange Seal - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Coolant Flange Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Coolant Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Coolant Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant flange sealing gaskets / O-rings ARE fitted on every form in this range and are renewed whenever the flange is disturbed; no seal number was verified in this build, so none is printed - a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29816,30850,31198]);
+], [29816,30850,31198,31624]);

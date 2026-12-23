@@ -555,7 +555,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
 ], [22385,22432]);
-RPF_REGISTER("g|2002", [
+RPF_REGISTER("g|1999", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -767,7 +767,7 @@ rows: [
 companion: '<b>Held honestly:</b> an alternator IS fitted on every form in this range; no alternator number was verified in this build, so none is printed - output rating follows the engine and electrical package fitted (towing and auxiliary loads differ), and an alternator is condemned on proven charge-output or diode evidence, never on a battery light alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28901,29307,29625,29850,30051,30271,30676,31269,31438]);
-RPF_REGISTER("g|2064", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -903,10 +903,10 @@ partId: 'turn-signal-bulb', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybr
 title: 'Turn Signal Bulb - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
 oemBrand: 'Hyundai', oemPart: 'Turn Signal Bulb - number HELD',
 rows: [
-{ brand: 'Hyundai', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'SYLVANIA', part: '1157ALED.BP2 (ZEVO 1157 Amber LED, 2-pack)', dePick: true, price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B01A77TQ2S?tag=redemptionm06-20' },
 { brand: 'Hyundai', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '<b>Held honestly:</b> turn signal bulbs are fitted where the lamp form is bulb-type (LED forms have no serviceable bulb); the bulb size by position/year was not verified in this build - match the bulb by the number printed on the removed bulb. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Held honestly:</b> turn signal bulbs are fitted where the lamp form is bulb-type (LED forms have no serviceable bulb); the bulb size by position/year was not verified in this build - match the bulb by the number printed on the removed bulb. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Stocked 2026-12-23 with a verified tracked row above (dated value record in the stocking batch); the remaining grey rows are placeholders only. The ZEVO LED row is the De\'s Pick LED lead; an LED turn signal can hyperflash — an LED-rated flasher or load equalizers may be needed.'
 },
 {
 partId: 'turn-signal-bulb', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,

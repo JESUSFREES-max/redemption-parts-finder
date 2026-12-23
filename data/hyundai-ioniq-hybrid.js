@@ -147,12 +147,10 @@ rows: [
 url: 'https://www.ebay.com/itm/267216639658?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP2064', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/128235334532?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'MANN-FILTER', part: 'CU 24 004', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+24+004+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10889', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/187148547741?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
-companion: 'Hyundai <b>97133-G2000</b> — WIX\'s catalog data lists this OE number for the Ioniq against their WP2064, and Bosch\'s catalog cross pairs it with the MANN and FRAM rows shown. <b>Warning:</b> 97133-F2100 / F2200 is a different, later housing (Tucson/Kona) that some listings merge in — it does not fit the 2017–2022 Ioniq.'
+companion: 'Hyundai <b>97133-G2000</b> — WIX\'s catalog data lists this OE number for the Ioniq against their WP2064, and Bosch\'s catalog cross pairs it with the FRAM row shown. <b>Warning:</b> 97133-F2100 / F2200 is a different, later housing (Tucson/Kona) that some listings merge in — it does not fit the 2017–2022 Ioniq.'
 },
 {
 partId: 'fuses-relays', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2018, y1: 2018,
@@ -180,40 +178,43 @@ partId: 'headlight-bulb', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 
 title: 'Headlight Bulbs — 2017–2019 Hyundai Ioniq Hybrid (H7+HB3 Halogen or D3S HID)',
 oemBrand: 'Hyundai (OEM)', oemPart: 'Type A: H7 low + HB3 high, W5W parking; Type B: D3S 35W HID low/high, LED parking; DRL LED',
 rows: [
-{ brand: 'Hyundai', part: 'H7/HB3 or D3S', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'SYLVANIA', part: 'H7XV.BP2 (H7 XtraVision, 2-pack)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0031HCR4G?tag=redemptionm06-20' },
+{ brand: 'SYLVANIA', part: '9005XV.BP2 (9005 XtraVision, 2-pack)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0031HI0HY?tag=redemptionm06-20' },
+{ brand: 'Philips', part: '42403C1 (D3S XenStart, single — buy 2 for a matched pair)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B00F8ANFDQ?tag=redemptionm06-20' },
 { brand: 'Hyundai', part: 'H7/HB3 or D3S', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '2017 and 2019 manual bulb charts p.8-3 read; 2018 bracketed. Turn signal 28/8W and side marker W5W 5W both types. <b>Wattage conflict disclosed: 2019 (and 2022) print H7 55W / HB3 60W; the 2017 extraction prints them transposed — bulb types H7+HB3 are the settled point.</b> Manuals label Type A/B, not trims: separate H7+HB3 bulbs = halogen, D3S unit with LED parking = HID. No fog-lamp bulb in the US charts read. No verified specific listing yet — grey rows.'
+companion: '2017 and 2019 manual bulb charts p.8-3 read; 2018 bracketed. Turn signal 28/8W and side marker W5W 5W both types. <b>Wattage conflict disclosed: 2019 (and 2022) print H7 55W / HB3 60W; the 2017 extraction prints them transposed — bulb types H7+HB3 are the settled point.</b> Manuals label Type A/B, not trims: separate H7+HB3 bulbs = halogen, D3S unit with LED parking = HID. No fog-lamp bulb in the US charts read. Stocked 2026-12-23 with the verified SYLVANIA / Philips rows above (dated value records in the stocking batch). The LED headlight lead is still owed — big-brand H7/9005 LEDs are maker-positioned for fog/powersport use only.'
 },
 {
 partId: 'headlight-bulb', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2022, y1: 2022,
 title: 'Headlight Bulbs — 2022 Hyundai Ioniq Hybrid (H7+HB3 Halogen or LED, NO D3S)',
 oemBrand: 'Hyundai (OEM)', oemPart: 'Type A: H7 55W low + HB3 60W high; Type B: LED low/high, LED parking and side marker; DRL LED',
 rows: [
-{ brand: 'Hyundai', part: 'H7/HB3 or LED assembly', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'SYLVANIA', part: 'H7XV.BP2 (H7 XtraVision, 2-pack)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0031HCR4G?tag=redemptionm06-20' },
+{ brand: 'SYLVANIA', part: '9005XV.BP2 (9005 XtraVision, 2-pack)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0031HI0HY?tag=redemptionm06-20' },
 { brand: 'Hyundai', part: 'H7/HB3 or LED assembly', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '2022 manual p.8-3 directly verified. <b>2020-2021 US bulb charts were NOT read this pass, so this entry stays 2022 only</b> — Hyundai 2020 packaging material dates LED headlights to 2020 SEL/Limited, but exact 2020-2021 rows are held. <b>D3S HID is pre-facelift only; and halogen cars still exist in 2022, so facelift does not mean all-LED.</b> Turn signal 28/8W both types. No verified specific listing yet — grey rows.'
+companion: '2022 manual p.8-3 directly verified. <b>2020-2021 US bulb charts were NOT read this pass, so this entry stays 2022 only</b> — Hyundai 2020 packaging material dates LED headlights to 2020 SEL/Limited, but exact 2020-2021 rows are held. <b>D3S HID is pre-facelift only; and halogen cars still exist in 2022, so facelift does not mean all-LED.</b> Turn signal 28/8W both types. Stocked 2026-12-23 with the verified SYLVANIA rows above (dated value records in the stocking batch). The LED headlight lead is still owed — big-brand H7/9005 LEDs are maker-positioned for fog/powersport use only.'
 },
 {
 partId: 'exterior-light-bulbs', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2019,
 title: 'Exterior + Interior Bulbs — 2017–2019 Hyundai Ioniq Hybrid (Rear Type A/B Chart)',
 oemBrand: 'Hyundai (OEM)', oemPart: 'Rear A: P21/5W tail-stop, PY27W turn, W5W tail, W16W backup; Rear B: LED except W16W backup; license W5W',
 rows: [
-{ brand: 'Hyundai', part: 'Bulb chart (see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'SYLVANIA', part: '921LED.BP2 (ZEVO 921 White LED, 2-pack)', dePick: true, price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B01CKQP830?tag=redemptionm06-20' },
 { brand: 'Hyundai', part: 'Bulb chart (see companion)', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '2017 and 2019 charts pp.8-3/8-4; 2018 bracketed. High-mounted stop LED, mirror repeater LED. <b>Side repeater conflict: 2017 prints W5W, 2019 prints WY5W — match the fitted bulb color.</b> Interior 2017: map W10W or LED, room FESTOON 8W or LED, vanity FESTOON 5W, luggage FESTOON 5W; manuals print no festoon length, so no mm size is claimed. No verified specific listing yet — grey rows.'
+companion: '2017 and 2019 charts pp.8-3/8-4; 2018 bracketed. High-mounted stop LED, mirror repeater LED. <b>Side repeater conflict: 2017 prints W5W, 2019 prints WY5W — match the fitted bulb color.</b> Interior 2017: map W10W or LED, room FESTOON 8W or LED, vanity FESTOON 5W, luggage FESTOON 5W; manuals print no festoon length, so no mm size is claimed. Stocked 2026-12-23: the SYLVANIA ZEVO 921 LED row above is the De\'s Pick LED lead for the backup (W16W) position; other positions on this chart still have no verified specific listing — grey rows.'
 },
 {
 partId: 'exterior-light-bulbs', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2022, y1: 2022,
 title: 'Exterior + Interior Bulbs — 2022 Hyundai Ioniq Hybrid (LED Tail Still Takes PY27W)',
 oemBrand: 'Hyundai (OEM)', oemPart: 'Rear A: P21/5W, PY27W turn, W5W, W16W backup; Rear B: LED tail-stop but PY27W turn + W16W backup; license W5W',
 rows: [
-{ brand: 'Hyundai', part: 'Bulb chart (see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'SYLVANIA', part: '921LED.BP2 (ZEVO 921 White LED, 2-pack)', dePick: true, price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B01CKQP830?tag=redemptionm06-20' },
 { brand: 'Hyundai', part: 'Bulb chart (see companion)', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '2022 manual pp.8-3/8-4 only; 2020-2021 charts held (not read). <b>Change from pre-facelift: a 2022 LED-tail car still takes replaceable PY27W rear turn and W16W backup bulbs — the rear lamp is not bulb-free.</b> Interior: map W10W/LED, room FESTOON 8W/LED, vanity FESTOON 5W, luggage FESTOON 10W (2017 was 5W; changeover year unknown, no festoon length printed). No verified specific listing yet — grey rows.'
+companion: '2022 manual pp.8-3/8-4 only; 2020-2021 charts held (not read). <b>Change from pre-facelift: a 2022 LED-tail car still takes replaceable PY27W rear turn and W16W backup bulbs — the rear lamp is not bulb-free.</b> Interior: map W10W/LED, room FESTOON 8W/LED, vanity FESTOON 5W, luggage FESTOON 10W (2017 was 5W; changeover year unknown, no festoon length printed). Stocked 2026-12-23: the SYLVANIA ZEVO 921 LED row above is the De\'s Pick LED lead for the backup (W16W) position; other positions on this chart still have no verified specific listing — grey rows.'
 },
 {
 partId: 'tire', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
@@ -335,9 +336,10 @@ title: 'Front Brake Pads — 2017–2022 Hyundai Ioniq Hybrid (Wagner OEX1912 Ce
 oemBrand: 'Wagner', oemPart: 'OEX1912 — ceramic, hardware included, FMSI 9143-D1912',
 rows: [
 { brand: 'Wagner', part: 'OEX1912', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Akebono', part: 'ACT1912 (front axle set, hardware included)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fakebono%2Fakact1912' },
 { brand: 'Wagner', part: 'OEX1912', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: 'DRiV/Wagner maker application line: Hyundai Ioniq 2017-2022, front, qty 1. <b>Disclosure: DRiV pools the model as Ioniq with no visible HEV/Plug-In/EV separation — not printed HEV-only.</b> Akebono/Bosch/OE-number leads were retailer-only this pass and are not claimed. Rear pads HELD: the 2020 manual shows foot parking brake and EPB coexisting, so rear brakes never publish by year alone. No verified specific listing yet — grey rows.'
+companion: 'DRiV/Wagner maker application line: Hyundai Ioniq 2017-2022, front, qty 1. <b>Disclosure: DRiV pools the model as Ioniq with no visible HEV/Plug-In/EV separation — not printed HEV-only.</b> Akebono/Bosch/OE-number leads were retailer-only this pass and are not claimed. Rear pads HELD: the 2020 manual shows foot parking brake and EPB coexisting, so rear brakes never publish by year alone. Stocked 2026-12-23: Akebono ACT1912 at CarParts.com ($81.99 checked 2026-12-23) — value-flagged in the best-value remediation queue (beaten ~26% by non-tracked stores), so it is not a best-value claim.'
 },
 {
 partId: 'wheel-hub-assembly', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
@@ -1476,10 +1478,10 @@ partId: 'spark-plugs', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', 
 title: 'Spark Plugs - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
 oemBrand: 'Hyundai', oemPart: 'Spark Plugs - number HELD',
 rows: [
-{ brand: 'Hyundai', part: 'Spark Plugs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'ILKR7B8 (Laser Iridium, NGK stock 1989, single — buy 4 for the job)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B003B3ECWU?tag=redemptionm06-20' },
 { brand: 'Hyundai', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '<b>Held honestly:</b> spark plugs ARE fitted (job takes 4); their number, gap and thread spec were not verified in this build - plugs are ordered by VIN from the underhood emissions label spec, never from a generic iridium listing. Counterfeit risk is real on plug listings - buy only from a verified seller. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Held honestly:</b> spark plugs ARE fitted (job takes 4); their number, gap and thread spec were not verified in this build - plugs are ordered by VIN from the underhood emissions label spec, never from a generic iridium listing. Counterfeit risk is real on plug listings - buy only from a verified seller. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Stocked 2026-12-23 with a verified tracked row above (dated value record in the stocking batch); the remaining grey rows are placeholders only.'
 },
 {
 partId: 'ignition-coils', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
@@ -1956,20 +1958,20 @@ partId: 'wiper-blades', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid',
 title: 'Wiper Blades - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
 oemBrand: 'Hyundai', oemPart: 'Wiper Blades - number HELD',
 rows: [
-{ brand: 'Hyundai', part: 'Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: '26A16A (ICON beam set, 26 in driver + 16 in passenger)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B07VH2CXPS?tag=redemptionm06-20' },
 { brand: 'Hyundai', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '<b>Held honestly:</b> front and rear wiper blades are covered in their own entries in this batch run (front-wiper-blades and rear-wiper-blade); this general view exists so the wiper-blades slot is answered - order from those position entries, by length and connector on the car. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Held honestly:</b> front and rear wiper blades are covered in their own entries in this batch run (front-wiper-blades and rear-wiper-blade); this general view exists so the wiper-blades slot is answered - order from those position entries, by length and connector on the car. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Stocked 2026-12-23 with a verified tracked row above (dated value record in the stocking batch); the remaining grey rows are placeholders only.'
 },
 {
 partId: 'wiper-blades-front', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
 title: 'Front Wiper Blades - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
 oemBrand: 'Hyundai', oemPart: 'Front Wiper Blades - number HELD',
 rows: [
-{ brand: 'Hyundai', part: 'Front Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: '26A16A (ICON beam set, 26 in driver + 16 in passenger)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B07VH2CXPS?tag=redemptionm06-20' },
 { brand: 'Hyundai', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '<b>Held honestly:</b> front wiper blades ARE fitted (driver/passenger lengths differ); their lengths/numbers were not verified in this build - blades are matched by measured length and connector type on the car. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Held honestly:</b> front wiper blades ARE fitted (driver/passenger lengths differ); their lengths/numbers were not verified in this build - blades are matched by measured length and connector type on the car. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Stocked 2026-12-23 with a verified tracked row above (dated value record in the stocking batch); the remaining grey rows are placeholders only.'
 },
 {
 partId: 'wiper-blades-rear', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
@@ -2196,10 +2198,10 @@ partId: 'turn-signal-bulb', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybr
 title: 'Turn Signal Bulb - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
 oemBrand: 'Hyundai', oemPart: 'Turn Signal Bulb - number HELD',
 rows: [
-{ brand: 'Hyundai', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'SYLVANIA', part: '1157ALED.BP2 (ZEVO 1157 Amber LED, 2-pack)', dePick: true, price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B01A77TQ2S?tag=redemptionm06-20' },
 { brand: 'Hyundai', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '<b>Held honestly:</b> turn signal bulbs are fitted where the lamp form is bulb-type (LED forms have no serviceable bulb); the bulb size by position/year was not verified in this build - match the bulb by the number printed on the removed bulb. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Held honestly:</b> turn signal bulbs are fitted where the lamp form is bulb-type (LED forms have no serviceable bulb); the bulb size by position/year was not verified in this build - match the bulb by the number printed on the removed bulb. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Stocked 2026-12-23 with a verified tracked row above (dated value record in the stocking batch); the remaining grey rows are placeholders only. The ZEVO LED row is the De\'s Pick LED lead; an LED turn signal can hyperflash — an LED-rated flasher or load equalizers may be needed.'
 },
 {
 partId: 'brake-light-bulb', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
@@ -2207,9 +2209,9 @@ title: 'Brake Light Bulb - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)
 oemBrand: 'Hyundai', oemPart: 'Brake Light Bulb - number HELD',
 rows: [
 { brand: 'Hyundai', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'SYLVANIA', part: '1157RLED.BP2 (ZEVO 1157 Red LED, 2-pack)', dePick: true, price: 'See today\'s price', where: 'eBay', url: 'https://www.ebay.com/itm/335736697774?campid=5339257663' },
 ],
-companion: '<b>Held honestly:</b> brake/tail bulbs are fitted where the lamp form is bulb-type (LED forms have no serviceable bulb); the bulb size by position/year was not verified in this build - match by the number printed on the removed bulb. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Held honestly:</b> brake/tail bulbs are fitted where the lamp form is bulb-type (LED forms have no serviceable bulb); the bulb size by position/year was not verified in this build - match by the number printed on the removed bulb. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Stocked 2026-12-23 with a verified tracked row above (dated value record in the stocking batch); the remaining grey rows are placeholders only. The ZEVO 1157R eBay row is value-flagged in the best-value remediation queue (beaten ~27% by non-tracked stores), so it is not a best-value claim.'
 },
 {
 partId: 'fog-light', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,

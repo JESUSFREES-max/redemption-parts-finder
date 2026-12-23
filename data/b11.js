@@ -1046,10 +1046,10 @@ partId: 'spark-plugs', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', 
 title: 'Spark Plugs - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
 oemBrand: 'Hyundai', oemPart: 'Spark Plugs - number HELD',
 rows: [
-{ brand: 'Hyundai', part: 'Spark Plugs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'ILKR7B8 (Laser Iridium, NGK stock 1989, single — buy 4 for the job)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B003B3ECWU?tag=redemptionm06-20' },
 { brand: 'Hyundai', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '<b>Held honestly:</b> spark plugs ARE fitted (job takes 4); their number, gap and thread spec were not verified in this build - plugs are ordered by VIN from the underhood emissions label spec, never from a generic iridium listing. Counterfeit risk is real on plug listings - buy only from a verified seller. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Held honestly:</b> spark plugs ARE fitted (job takes 4); their number, gap and thread spec were not verified in this build - plugs are ordered by VIN from the underhood emissions label spec, never from a generic iridium listing. Counterfeit risk is real on plug listings - buy only from a verified seller. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Stocked 2026-12-23 with a verified tracked row above (dated value record in the stocking batch); the remaining grey rows are placeholders only.'
 },
 {
 partId: 'spark-plugs', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,

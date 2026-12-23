@@ -467,8 +467,8 @@ note: 'The UFI-housing element — ribbed element with O-ring seal and the bypas
 companion: 'Cartridge element — answer the cap question above first. The Hengst-housing element is ACDelco <b>PF2257G</b> (GM 55594651; the 2012–2013 manuals print the earlier GM number 93185674), with WIX 57674 and FRAM CH10246 as the maker crosses. GM\'s manuals list PF2257G alone for 2012–2017 and PF2263G alone for 2018–2019, and both for 2020 — but the cap, not the year, decides. <b>Warning:</b> the two elements are not interchangeable and the wrong one can be bypassed entirely.'
 },
 {
-partId: 'oil-filter', make: 'Chevrolet', model: 'Trax', engine: '1.4L Turbo (LUV)', y0: 2013, y1: 2022,
-title: 'Oil Filter — 2013–2022 Chevrolet Trax (1.4L Turbo LUV)',
+partId: 'oil-filter', make: 'Chevrolet', model: 'Trax', engine: '1.4L Turbo (LUV)', y0: 2015, y1: 2022,
+title: 'Oil Filter — 2015–2022 Chevrolet Trax (1.4L Turbo LUV)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF2257G (GM 55594651)',
 rows: [
 { brand: 'ACDelco (OEM)', part: 'PF2257G', price: 'See today\'s price', where: 'Amazon',

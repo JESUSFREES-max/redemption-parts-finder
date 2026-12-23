@@ -1,7 +1,7 @@
 RPF_REGISTER("chevrolet|trax", [
 {
-partId: 'oil-filter', make: 'Chevrolet', model: 'Trax', engine: '1.4L Turbo (LUV)', y0: 2013, y1: 2022,
-title: 'Oil Filter — 2013–2022 Chevrolet Trax (1.4L Turbo LUV)',
+partId: 'oil-filter', make: 'Chevrolet', model: 'Trax', engine: '1.4L Turbo (LUV)', y0: 2015, y1: 2022,
+title: 'Oil Filter — 2015–2022 Chevrolet Trax (1.4L Turbo LUV)',
 oemBrand: 'ACDelco (OEM)', oemPart: 'PF2257G (GM 55594651)',
 rows: [
 { brand: 'ACDelco (OEM)', part: 'PF2257G', price: 'See today\'s price', where: 'Amazon',
@@ -45,8 +45,8 @@ url: 'https://www.ebay.com/itm/357418715582?mkcid=1&mkrid=711-53200-19255-0&site
 companion: 'Spin-on filter — ACDelco <b>PF64</b> from the genuine Trax manuals for the direct-injected LE2 engine (VIN 8th digit M); the GM number supersedes across the years (12683286, then 12696048, then 12706595) while the ACDelco number stays PF64. WIX WL10290 is WIX\'s own Trax application. <b>Traps:</b> FRAM PH10060 looks identical but bypasses at a much lower pressure — the LE2 takes PH12060; and the LUV engine\'s cartridge filters do not fit this engine at all. (The 2020 manual omits the LE2 row — this entry is keyed to the engine, so check your VIN digit.)'
 },
 {
-partId: 'engine-air-filter', make: 'Chevrolet', model: 'Trax', y0: 2013, y1: 2022,
-title: 'Engine Air Filter — 2013–2022 Chevrolet Trax',
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Trax', y0: 2015, y1: 2022,
+title: 'Engine Air Filter — 2015–2022 Chevrolet Trax',
 oemBrand: 'GM (OEM)', oemPart: '95021102 / ACDelco A3184C',
 rows: [
 { brand: 'GM (OEM)', part: '95021102', price: 'See today\'s price', where: 'eBay',
@@ -55,8 +55,8 @@ url: 'https://www.ebay.com/itm/327336123759?mkcid=1&mkrid=711-53200-19255-0&site
 companion: 'Panel filter — GM <b>95021102</b> / ACDelco <b>A3184C</b>, identical in every genuine Trax manual read (2016–2022), both engines. OEM row only: the FRAM and MANN numbers circulating for this filter rest on secondary sources, and no WIX number was verified for the Trax, so no aftermarket row is published yet.'
 },
 {
-partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Trax', y0: 2013, y1: 2022,
-title: 'Cabin Air Filter — 2013–2022 Chevrolet Trax',
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Trax', y0: 2015, y1: 2022,
+title: 'Cabin Air Filter — 2015–2022 Chevrolet Trax',
 oemBrand: 'GM (OEM)', oemPart: '13271190 / ACDelco CF181',
 rows: [
 { brand: 'GM (OEM)', part: '13271190', price: 'See today\'s price', where: 'eBay',
@@ -67,8 +67,8 @@ url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP9356+Cabin+Air+Filter&mkcid=1&m
 companion: 'Behind the glove box. GM <b>13271190</b> / ACDelco <b>CF181</b> from the genuine Trax manuals, all years and both engines; WIX WP9356 is from WIX\'s own catalog page naming the Trax. <b>Trap:</b> FRAM CF11819 is not a Trax filter despite appearing in platform-sibling listings.'
 },
 {
-partId: 'spark-plugs', make: 'Chevrolet', model: 'Trax', engine: '1.4L Turbo (LUV)', y0: 2013, y1: 2022,
-title: 'Spark Plugs — 2013–2022 Chevrolet Trax (1.4L Turbo LUV)',
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Trax', engine: '1.4L Turbo (LUV)', y0: 2015, y1: 2022,
+title: 'Spark Plugs — 2015–2022 Chevrolet Trax (1.4L Turbo LUV)',
 oemBrand: 'ACDelco (OEM)', oemPart: '41-121',
 rows: [
 { brand: 'NGK', part: '91039 (IFR7X7G)', price: 'See today\'s price', where: 'eBay',
