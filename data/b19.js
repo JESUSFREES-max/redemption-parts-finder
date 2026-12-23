@@ -854,8 +854,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant flange sealing applies to the engines in this range (seal form follows the engine); no seal size or number was verified in this build, so none is printed - every disturbed flange gets a new seal, and a seep at the flange is proven by pressure-test trace evidence first. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Coolant Flange O-Ring - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Coolant Flange O-Ring - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the coolant flange O-ring seals the coolant outlet/flange joints on this range and differs by engine; no seal number was verified in this build, so none is printed - the O-ring is replaced (never reused) whenever the flange is opened, on clean faces with the correct coolant and no sealant unless the factory procedure calls for it. Confirm by VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batch 1867). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25997,26109,26378,26570,26740,26969,27186,27494,27620,27834,28046,28238,28463,28666,28864,29067,29278,29684,30016,30236,30508]);
+], [25997,26109,26378,26570,26740,26969,27186,27494,27620,27834,28046,28238,28463,28666,28864,29067,29278,29684,30016,30236,30508,31142]);
 RPF_REGISTER("g|2139", [
 {
 partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,

@@ -1168,8 +1168,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hose connectors and clips ARE fitted in this range (quick-connect forms are a known age-failure point on GM trucks); no connector number was verified in this build, so none is printed - a connector is condemned on proven brittleness / leak evidence, and both ends are inspected whenever a hose is disturbed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Heater Hose Connector & Clip - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the heater hose quick-connectors and clips on this range are the brittle point when hoses are disturbed; no connector number was verified in this build, so none is printed - connectors and clips are priced with any heater-hose job because they often do not survive removal. Confirm by VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batch 1867). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28470,28673,28871,29074,29285,29441,29697,30023,30243,30511]);
+], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28470,28673,28871,29074,29285,29441,29697,30023,30243,30511,31144]);
 RPF_REGISTER("g|2060", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
