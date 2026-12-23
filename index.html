@@ -1703,14 +1703,35 @@ line.innerHTML = 'The VIN decoder didn\'t answer just now — use the year / mak
 }
 
 // ================= CATEGORIES =================
+// ALPHABETICAL DISPLAY (De, 2026-12-23 — "alphabetical organization for
+// user friendliness"): categories render A–Z and the parts inside each
+// category render A–Z. The sort runs HERE, at render time, on COPIES —
+// the CATEGORIES source arrays keep their build order, so no future
+// batch can silently break the ordering by appending to a list.
+// refreshCatalogMarks() re-appends buttons in live / in-catalog / plain
+// groups after a vehicle pick; each group preserves this A–Z order, and
+// the per-category part counts are untouched.
+function alphaByName(a, b) {
+var an = a.name.toLowerCase(), bn = b.name.toLowerCase();
+if (an < bn) return -1;
+if (an > bn) return 1;
+if (a.name < b.name) return -1;
+if (a.name > b.name) return 1;
+var ai = a.id || '', bi = b.id || '';
+if (ai < bi) return -1;
+if (ai > bi) return 1;
+return 0;
+}
 function buildCategories() {
 var wrap = document.getElementById('categoryList');
 var h = '';
-for (var i = 0; i < CATEGORIES.length; i++) {
-var c = CATEGORIES[i];
+var cats = CATEGORIES.slice().sort(alphaByName);
+for (var i = 0; i < cats.length; i++) {
+var c = cats[i];
 h += '<details class="cat"><summary>' + esc(c.name) + ' <span class="count" data-orig="(' + c.parts.length + ' parts)">(' + c.parts.length + ' parts)</span></summary><div class="part-grid">';
-for (var j = 0; j < c.parts.length; j++) {
-var p = c.parts[j];
+var parts = c.parts.slice().sort(alphaByName);
+for (var j = 0; j < parts.length; j++) {
+var p = parts[j];
 PARTS[p.id] = { name: p.name, cat: c.name, aka: p.aka || [] };
 h += '<button type="button" class="part-btn" data-part="' + p.id + '" onclick="selectPart(\'' + p.id + '\', this)">' + esc(p.name) + '<span class="incat" hidden>\u2713 In catalog</span><span class="res-badge" hidden>FULL RESEARCH</span></button>';
 }
