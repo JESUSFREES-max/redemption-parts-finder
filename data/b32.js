@@ -981,7 +981,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, and this merged scope includes the OCTA, whose element was expressly NOT asserted in this catalog\'s live 2025 layer, so no number is headlined here. CARRIED CONTEXT (labelled, not a 2026 headline): the live 2025 layer carries <b>LR129322</b> for the Ingenium cars and the 5.0L V8 (OCTA excluded) — named here only so the carried context is auditable; it is not asserted for 2026 and never for the OCTA. <b>Trap:</b> the OCTA\'s uprated intake/cooling hardware means a standard Defender element must never be assumed for it. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [23344,23374]);
-RPF_REGISTER("g|2003", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Rear Brake Pads — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1143,7 +1143,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear brake pads ARE fitted on every form in this range (rear disc brakes across the range); no pad number was verified in this build, so none is printed - pad shape follows the brake and parking-brake form fitted, and pads are renewed by axle pair. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26068,26761,27046,27263,27472,27695,27906,28076,28877,29286,29599,29824,30025,30245,30650,31412]);
-RPF_REGISTER("g|2027", [
+RPF_REGISTER("g|2026", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Exhaust Pipe / Resonator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -555,7 +555,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
 ], [22385,22432]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2015", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -755,9 +755,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an alternator IS fitted on both engines in this range (output rating follows the engine and equipment fitted); no alternator number was verified in this build, so none is printed - an alternator is condemned on proven charging-output and diode evidence after battery, cable and belt causes are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1880-1883). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Alternator - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator IS fitted on every form in this range; no alternator number was verified in this build, so none is printed - output rating follows the engine and electrical package fitted (towing and auxiliary loads differ), and an alternator is condemned on proven charge-output or diode evidence, never on a battery light alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28901,29307,29625,29850,30051,30271,30676,31269]);
-RPF_REGISTER("g|2082", [
+], [26143,26294,26787,27056,27292,27502,27723,27935,28105,28307,28560,28807,28901,29307,29625,29850,30051,30271,30676,31269,31438]);
+RPF_REGISTER("g|2081", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

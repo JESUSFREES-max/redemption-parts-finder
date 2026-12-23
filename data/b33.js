@@ -832,7 +832,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> <b>Motorcraft PAG refrigerant oil YN-12-D, WSH-M1C231-B</b> is carried from this catalog\'s verified 2024 Super Duty layer, where the 2024 book printed it paired with this truck line\'s R-134a system. No 2026 primary source read this run prints a compressor-oil change — and none prints a 2026 system quantity either, so the 2024 layer\'s system figure is NOT headlined at 2026 scope: oil quantity follows the service procedure for the component being replaced, and the under-hood label governs the refrigerant side. Grey rows.'
 }
 ], [19717,19759,19925]);
-RPF_REGISTER("g|1966", [
+RPF_REGISTER("g|1965", [
 {
 partId: 'vacuum-pump-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Vacuum Pump Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1084,7 +1084,7 @@ rows: [
 companion: '<b>Held honestly:</b> a cam-driven vacuum pump and its gasket ARE fitted on the EcoBoost engines in this range; no gasket number was verified in this build, so none is printed - the gasket is renewed whenever the pump is removed, on proven leakage evidence at that pump. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; all are chain-driven; turbocharged forms are the EcoBoost and diesel engines only; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1892-1895). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25985,26090,26610,26744,26941,27158,27375,27592,27806,28018,28436,28639,28838,29042,29236,29571,29796,29988,30207,30440,30621,30821,31039,31178,31375]);
-RPF_REGISTER("g|2002", [
+RPF_REGISTER("g|2001", [
 {
 partId: 'radiator-cap', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Cap — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1336,7 +1336,7 @@ rows: [
 companion: '<b>Held honestly:</b> a pressure cap IS fitted on this range at the coolant degas/reservoir bottle rather than on the radiator itself; no cap number was verified in this build, so none is printed - pressure rating follows the cap fitted to the actual vehicle, and a cap is condemned on proven pressure-hold or seal evidence. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26065,26312,26496,26737,26966,27183,27400,27617,27831,28043,28235,28460,28663,28861,29064,29275,29595,29805,30013,30233,30463,30646,30843,31252,31400]);
-RPF_REGISTER("g|2005", [
+RPF_REGISTER("g|2004", [
 {
 partId: 'cam-adjuster-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Cam Adjuster Seal (CVVT) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1368,7 +1368,7 @@ rows: [
 companion: '<b>Held honestly:</b> cam adjuster / VVT sealing IS present on both engines in this range (form follows the engine fitted); no seal number was verified in this build, so none is printed - adjuster sealing is renewed when the adjuster or cover is disturbed, and a VVT fault is proven by commanded-versus-actual cam evidence first. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26089,29789,31038]);
-RPF_REGISTER("g|2056", [
+RPF_REGISTER("g|2055", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Control Arm - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1598,9 +1598,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front control arms ARE fitted on every form in this range (this is the front-position entry for the same arm family); no arm number was verified in this build, so none is printed - an arm is condemned on proven ball-joint, bushing or damage evidence at that corner. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1880-1883). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Front Control Arm - 2015-2020 Ford F-150 (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front control arms ARE fitted on every form in this range (upper and lower, per side); no arm number was verified in this build, so none is printed - arm form follows the side, position and drive fitted, and an arm is condemned on proven bushing, ball-joint or damage evidence at that arm. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28895,29091,29452,29619,29844,30045,30265,30486,30670,30870,31066,31266]);
-RPF_REGISTER("g|2118", [
+], [26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28895,29091,29452,29619,29844,30045,30265,30486,30670,30870,31066,31266,31432]);
+RPF_REGISTER("g|2117", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Feed Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',

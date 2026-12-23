@@ -972,7 +972,7 @@ rows: [
 companion: '<b>Held honestly:</b> idler / guide pulleys ARE fitted in the drive belt run on forms in this range (count and position follow the engine fitted); no pulley number was verified in this build, so none is printed - a pulley is condemned on proven bearing roughness, play or wobble evidence at that pulley. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25856,26217,26676,26866,27083,27305,27515,27736,27946,28156,28362,28576,28755,28970,29358,29711,29917,30132,30353,30554,30750,30936,31007,31323]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2009", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',
