@@ -191,9 +191,10 @@ font-size: 15px; font-weight: 800; letter-spacing: 0.02em;
 table.compare td.where a.order-btn { display: inline-block; font-weight: 900; padding: 8px 14px; border-radius: 9px; text-decoration: none; font-size: 13.5px; white-space: nowrap; }
 table.compare td.where a.order-btn.amz { background: #e0a966; color: #1a1206; }
 table.compare td.where a.order-btn.ebay { background: #0f2439; color: #fff; border: 1px solid #334155; }
-table.compare td.where a.order-btn.teal { background: #0f766e; color: #ffffff; }
-table.compare tr.teal-search td { background: #f0fdfa; }
-.teal-key { display: inline-block; width: 11px; height: 11px; border-radius: 3px; background: #0f766e; vertical-align: -1px; margin-right: 5px; }
+table.compare td.where a.order-btn.search { background: #dbeafe; color: #0f2439; border: 1.5px solid #0f766e; }
+table.compare td.where a.order-btn.search:hover { background: #bfdbfe; }
+table.compare tr.search-row td { background: #eff6ff; }
+.search-key { display: inline-block; width: 11px; height: 11px; border-radius: 3px; background: #dbeafe; border: 1.5px solid #0f766e; vertical-align: -1px; margin-right: 5px; }
 table.compare td.where .ebay-price { display: block; margin-top: 6px; font-size: 12.5px; font-weight: 700; color: #9fd3a8; }
 table.compare td.where a.order-btn.best-price { outline:3px solid #5b21b6; outline-offset:2px; box-shadow:0 0 12px 2px rgba(139,92,246,.65), 0 0 3px 1px rgba(196,181,253,.9); background-image:linear-gradient(135deg, rgba(255,255,255,.28), rgba(255,255,255,0) 45%); }
 .order-hint { font-size: 13.5px; color: #92400e; font-weight: 700; margin: 10px 0 0; }
@@ -897,40 +898,47 @@ return '<div class="cta-box"><b>Want it installed?</b> De comes to you — $65 s
 // diagram-integration-research-2026-11-25.md). One routing table keyed
 // on the picked vehicle’s make, three doors:
 //   Door 1 — PartSouq: one genuine-parts catalog (VIN or make/model
-//     path) covering the Japanese/Korean makes.
+//     path) covering the Japanese/Korean makes. Make-level doors land
+//     on the make’s own PartSouq catalog page (partsouq.com/catalogs/
+//     <make>/, fetch-verified 2026-12-23) — never the bare homepage.
 //   Door 2 — the PartsGiant-family dealer storefronts (GM / Ford /
 //     Mopar): one operator pattern, full illustrated OEM catalogs.
-//   Door 3 — catcar.info: the European makes (VW / BMW / Mercedes).
+//     Make-level doors land on the make’s own parts page (fetch-
+//     verified 2026-12-23); Ford has no make page, so Ford deepens
+//     per model via FORD_MODELS below.
+//   Door 3 — catcar.info brand pages: BMW / Mercedes (fetch-verified
+//     2026-12-23). Volkswagen’s Catcar door is DEAD (Catcar dropped
+//     VW/Audi) — Volkswagen routes to PartSouq instead (2026-12-23).
 // A make with no verified destination gets NO diagram link. The panel
 // is informational only — it never blocks or gates a search, and it
 // renders nothing until a vehicle is picked.
 var DIAGRAM_ROUTES = {
-'Toyota':        { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Lexus':         { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Honda':         { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Acura':         { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Nissan':        { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Infiniti':      { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Subaru':        { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Mazda':         { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Mitsubishi':    { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Suzuki':        { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Isuzu':         { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Hyundai':       { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Genesis':       { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Kia':           { name: 'PartSouq', url: 'https://partsouq.com/' },
-'Chevrolet':     { name: 'GM Parts Giant', url: 'https://www.gmpartsgiant.com/' },
-'GMC':           { name: 'GM Parts Giant', url: 'https://www.gmpartsgiant.com/' },
-'Buick':         { name: 'GM Parts Giant', url: 'https://www.gmpartsgiant.com/' },
-'Cadillac':      { name: 'GM Parts Giant', url: 'https://www.gmpartsgiant.com/' },
+'Toyota':        { name: 'PartSouq', url: 'https://partsouq.com/catalogs/toyota/' },
+'Lexus':         { name: 'PartSouq', url: 'https://partsouq.com/catalogs/lexus/' },
+'Honda':         { name: 'PartSouq', url: 'https://partsouq.com/catalogs/honda/' },
+'Acura':         { name: 'PartSouq', url: 'https://partsouq.com/catalogs/acura/' },
+'Nissan':        { name: 'PartSouq', url: 'https://partsouq.com/catalogs/nissan/' },
+'Infiniti':      { name: 'PartSouq', url: 'https://partsouq.com/catalogs/infiniti/' },
+'Subaru':        { name: 'PartSouq', url: 'https://partsouq.com/catalogs/subaru/' },
+'Mazda':         { name: 'PartSouq', url: 'https://partsouq.com/catalogs/mazda/' },
+'Mitsubishi':    { name: 'PartSouq', url: 'https://partsouq.com/catalogs/mitsubishi/' },
+'Suzuki':        { name: 'PartSouq', url: 'https://partsouq.com/catalogs/suzuki/' },
+'Isuzu':         { name: 'PartSouq', url: 'https://partsouq.com/catalogs/isuzu/' },
+'Hyundai':       { name: 'PartSouq', url: 'https://partsouq.com/catalogs/hyundai/' },
+'Genesis':       { name: 'PartSouq', url: 'https://partsouq.com/catalogs/genesis/' },
+'Kia':           { name: 'PartSouq', url: 'https://partsouq.com/catalogs/kia/' },
+'Chevrolet':     { name: 'GM Parts Giant', url: 'https://www.gmpartsgiant.com/chevrolet-parts.html' },
+'GMC':           { name: 'GM Parts Giant', url: 'https://www.gmpartsgiant.com/gmc-parts.html' },
+'Buick':         { name: 'GM Parts Giant', url: 'https://www.gmpartsgiant.com/buick-parts.html' },
+'Cadillac':      { name: 'GM Parts Giant', url: 'https://www.gmpartsgiant.com/cadillac-parts.html' },
 'Ford':          { name: 'Ford Parts Giant', url: 'https://www.fordpartsgiant.com/' },
-'Ram':           { name: 'Mopar Parts Giant', url: 'https://www.moparpartsgiant.com/' },
-'Dodge':         { name: 'Mopar Parts Giant', url: 'https://www.moparpartsgiant.com/' },
-'Jeep':          { name: 'Mopar Parts Giant', url: 'https://www.moparpartsgiant.com/' },
-'Chrysler':      { name: 'Mopar Parts Giant', url: 'https://www.moparpartsgiant.com/' },
-'Volkswagen':    { name: 'Catcar', url: 'https://www.catcar.info/' },
-'BMW':           { name: 'Catcar', url: 'https://www.catcar.info/' },
-'Mercedes-Benz': { name: 'Catcar', url: 'https://www.catcar.info/' }
+'Ram':           { name: 'Mopar Parts Giant', url: 'https://www.moparpartsgiant.com/ram-parts.html' },
+'Dodge':         { name: 'Mopar Parts Giant', url: 'https://www.moparpartsgiant.com/dodge-parts.html' },
+'Jeep':          { name: 'Mopar Parts Giant', url: 'https://www.moparpartsgiant.com/jeep-parts.html' },
+'Chrysler':      { name: 'Mopar Parts Giant', url: 'https://www.moparpartsgiant.com/chrysler-parts.html' },
+'Volkswagen':    { name: 'PartSouq', url: 'https://partsouq.com/catalogs/volkswagen/' },
+'BMW':           { name: 'Catcar', url: 'https://www.catcar.info/bmw/' },
+'Mercedes-Benz': { name: 'Catcar', url: 'https://www.catcar.info/mercedes/' }
 };
 function diagramRoute(make) {
 return DIAGRAM_ROUTES[make] || null;
@@ -956,12 +964,24 @@ var GIANT_DEEP = { // Parts Giant family vehicle-page templates (year interpolat
 'jeep|wrangler': function (y) { return 'https://www.moparpartsgiant.com/' + y + '-jeep-wrangler-parts.html'; },
 'ram|1500':    function (y) { return y >= 2019 ? 'https://www.moparpartsgiant.com/' + y + '-ram-1500-parts.html' : null; }
 };
+var FORD_MODELS = { // Ford Parts Giant model pages, no-year pattern
+// ford-<slug>-parts.html (fetch-verified 2026-12-23). Ford has no
+// make-level parts page (ford-parts.html 404s — Ford-only store), so
+// Ford deepens per model here, ahead of the make fallback. Slug =
+// model name lowercased, spaces/hyphens collapsed to underscores.
+'f_150': 1, 'f_150_lightning': 1, 'f_250_super_duty': 1,
+'f_350_super_duty': 1, 'f_450_super_duty': 1, 'f_550_super_duty': 1,
+'bronco': 1, 'bronco_sport': 1, 'edge': 1, 'escape': 1,
+'expedition': 1, 'explorer': 1, 'fiesta': 1, 'focus': 1, 'fusion': 1,
+'maverick': 1, 'mustang': 1, 'mustang_mach_e': 1, 'ranger': 1,
+'taurus': 1, 'transit': 1
+};
 function diagramUrlFor() {
 var r = diagramRoute(vehicle.make);
 if (!r) return null;
 var y = parseInt(vehicle.year, 10);
 var mk = vehicle.make.toLowerCase(), md = (vehicle.model || '').toLowerCase();
-if (vehicle.make === 'Toyota' && decodedVinInfo && decodedVinInfo.vin &&
+if (r.name === 'PartSouq' && decodedVinInfo && decodedVinInfo.vin &&
 String(decodedVinInfo.year) === String(vehicle.year) &&
 decodedVinInfo.make.toLowerCase() === mk &&
 decodedVinInfo.model.toLowerCase() === md) {
@@ -975,6 +995,12 @@ return { url: 'https://partsouq.com/en/catalog/toyota/vehicle/NA/' + v.sy + '/' 
 }
 var g = GIANT_DEEP[mk + '|' + md];
 if (g) { var gu = g(y); if (gu) return { url: gu, kind: 'vehicle' }; }
+if (mk === 'ford') {
+var fslug = md.replace(/[\s-]+/g, '_');
+if (FORD_MODELS[fslug]) {
+return { url: 'https://www.fordpartsgiant.com/ford-' + fslug + '-parts.html', kind: 'vehicle' };
+}
+}
 return { url: r.url, kind: 'make' };
 }
 // SPECIFIC-DIAGRAM STANDARD (De, 2026-12-04 — standing rule, see
@@ -1995,14 +2021,17 @@ for (var i = 0; i < rows.length; i++) {
 var r = rows[i];
 var teal = tealUrlFor(r, partName);
 if (teal) {
-// TEAL RULE (De, 2026-12-21): no verified listing at this store —
-// the slot is a TEAL prefilled search, labeled as a search, with the
+// SEARCH-BUTTON RULE (De, 2026-12-21; recolored 2026-12-23): no
+// verified listing at this store — the slot is a prefilled search
+// rendered as a LIGHT-BLUE button with a teal edge (De, 2026-12-23:
+// the old teal fill read as a green verified listing), labeled as a
+// search, with the
 // query built by tealSearchUrl() from this row’s own brand + part
 // number + the part’s name. Never dressed as a listing.
-h += '<tr class="teal-search"><td>' + esc(r.brand) +
+h += '<tr class="search-row"><td>' + esc(r.brand) +
 (r.dePick ? '<br><span class="pick-badge">\u2605 De\'s Pick</span>' : '') +
 '</td><td>' + esc(r.part) +
-'</td><td class="where"><a class="order-btn teal" href="' + teal + '" target="_blank" rel="noopener sponsored">' +
+'</td><td class="where"><a class="order-btn search" href="' + teal + '" target="_blank" rel="noopener sponsored">' +
 'Search ' + esc(r.where) + ' for this part →</a>' +
 (r.where === 'eBay' ? ebayPriceSpan({ where: 'eBay', url: teal }) : '') + '</td></tr>';
 } else if (r.nolisting) {
@@ -2033,7 +2062,7 @@ if (anyBest) {
 h += '<p class="order-note">\u{1F49C} <strong>Purple outline + glow</strong> = the best verified price we found across these stores \u2014 price first, best shipping breaks a tie.</p>';
 }
 if (anyTeal) {
-h += '<p class="order-note"><span class="teal-key"></span><strong>Teal button</strong> = we have not verified a listing at that store yet — it opens the store with this exact part already searched (part number + description), so you can check the live results yourself. It is a search, not a listing.</p>';
+h += '<p class="order-note"><span class="search-key"></span><strong>Light-blue button (teal edge)</strong> = we have not verified a listing at that store yet — it opens the store with this exact part already searched (part number + description), so you can check the live results yourself. It is a search, not a listing — only a green button means a verified live listing.</p>';
 }
 if (anyListing || anyTeal) {
 h += '<p class="order-note">Ordering through these links may earn Redemption a small commission — at no extra cost to you. Thank you for supporting Redemption Mobile Service. 🙏</p>';
