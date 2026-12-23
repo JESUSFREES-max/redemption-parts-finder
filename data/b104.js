@@ -729,7 +729,7 @@ rows: [
 companion: 'HELD honestly for 2026 — and held in the live layer too: this catalog\'s live ZE1 cabin-air-filter entry verifies the item itself (Replace in-cabin microfilter is a standing item in the ZE1 Service and Maintenance Guide schedules, and Nissan USA maintains a dedicated in-cabin microfilter page for the car) but holds its Nissan part number, because no Nissan parts-catalog source retrieved for this catalog publishes it for the ZE1. The 2026 car has an all-new cabin, so there is no earlier Leaf number to carry even if one existed. This is the ONLY air filter this car has — there is no engine-air-filter on a Leaf in any year of this catalog, because there is no engine intake. <b>Traps:</b> the ZE0 and ZE1 filters are different generations\' parts and are NOT verified for the 2026 car by any source naming it; and in-cabin microfilter is Nissan\'s lineup-wide name, so a same-named listing for another Nissan proves nothing about 2026 Leaf fitment. Match the element removed or confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
 }
 ], [23333,23623,23644]);
-RPF_REGISTER("g|1996", [
+RPF_REGISTER("g|1992", [
 {
 partId: 'coolant-flange', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Flange — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -959,9 +959,19 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant outlet / flange sealing follows the engine fitted; no flange number was verified in this build, so none is printed - a flange leak is proven to the joint by dye/trace. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1855-1857). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Coolant Flange - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant outlet / flange sealing follows the engine fitted in this range (the housing form differs by engine); no flange number was verified in this build, so none is printed - a flange or housing leak is proven by pressure-testing the cooling system and tracing the dried coolant path, never guessed from coolant loss alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25996,26108,26377,26569,26739,26968,27185,27402,27619,27833,28045,28237,28462,28665,28863,29066,29277,30015,30235,30465,30648,30845,31059]);
-RPF_REGISTER("g|2118", [
+], [25996,26108,26377,26569,26739,26968,27185,27402,27619,27833,28045,28237,28462,28665,28863,29066,29277,30015,30235,30465,30648,30845,31059,31193]);
+RPF_REGISTER("g|2114", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',

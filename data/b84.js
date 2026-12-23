@@ -1122,7 +1122,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant surge tank / reservoir IS fitted on every form in this range; no tank number was verified in this build, so none is printed - a tank is condemned on proven cracking or leak evidence at its seams and hose necks first. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25868,26066,26313,26497,26738,26967,27184,27401,27618,27832,28044,28236,28461,28664,28862,29065,29276,29596,29806,30014,30234,30464,30647,30844]);
-RPF_REGISTER("g|2063", [
+RPF_REGISTER("g|2059", [
 {
 partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Crankshaft Front Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1332,5 +1332,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted on every engine in this range; no seal number was verified in this build - a front seal is condemned on proven leak evidence after the balancer and PCV / ventilation causes are ruled out, because excess crankcase pressure pushes oil past a new seal the same way. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Crankshaft Front Seal - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front crankshaft seal IS fitted behind the crank pulley on both engines in this range (seal form follows the engine fitted); no seal number was verified in this build, so none is printed - a seal is condemned on proven oil leakage at the front of the crank, not on age alone, and the pulley bolt and seal seating are renewed to the factory procedure when it is changed. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26355,26607,26721,26938,27155,27372,27589,27803,28015,28270,28433,28636,28835,29039,29233,29568,29985,30204,30437,30618,30818]);
+], [26355,26607,26721,26938,27155,27372,27589,27803,28015,28270,28433,28636,28835,29039,29233,29568,29985,30204,30437,30618,30818,31170]);

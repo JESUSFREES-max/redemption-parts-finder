@@ -666,7 +666,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Chevrolet/GMC 6.6L Duramax Diesel Engine Supplement (86595977 C, read first-hand this run) prints at p.65: <b>Engine 6.6L 8-Cylinder Turbo Diesel (L5P Engine), VIN Code Y, Type V8</b>. Output is not printed in the supplement; GM\'s own Powered Solutions L5P specification and GMC\'s 2026 Sierra HD pages rate this engine <b>470 hp at 2,800 rpm and 975 lb-ft at 1,600 rpm</b>, compression 16.0:1, common-rail direct injection, B20 compatible. <b>3500HD capability (GMC\'s own 3500 HD spec highlights, read first-hand this run):</b> with this engine in a <b>Regular Cab long-bed dual-rear-wheel</b> truck, max available gooseneck/fifth-wheel towing is <b>36,000 lb</b> and max available payload <b>7,290 lb</b>; Crew Cab DRW rates 31,440 lb gooseneck and 6,658 lb payload, Double Cab DRW 31,580 lb and 6,820 lb — configuration decides, and the truck\'s own labels govern. <b>Trap:</b> the same 6.6L displacement as the L8T gasoline V8 — a completely different engine. Grey rows.'
 }
 ], [19639,19817]);
-RPF_REGISTER("g|1953", [
+RPF_REGISTER("g|1951", [
 {
 partId: 'torque-converter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Torque Converter — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -878,7 +878,7 @@ rows: [
 companion: '<b>Held honestly:</b> a torque converter IS fitted inside the CVT transaxle on every form in this range; no converter number was verified in this build, so none is printed - a converter is condemned on proven lockup / shudder / stall-test evidence with fluid condition and CVT control causes ruled out first, because most converter complaints on this range trace to fluid or control, not the converter itself. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25898,26183,26335,26827,26981,27198,27407,28058,28249,28475,28712,28927,29415,29643,29883,30091,30312,30528,30716,30910,31079]);
-RPF_REGISTER("g|2048", [
+RPF_REGISTER("g|2044", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

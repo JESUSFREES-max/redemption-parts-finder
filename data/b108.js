@@ -376,7 +376,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Atlas was verified this run. The manifold feeds the turbocharger — order by VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20749,21011]);
-RPF_REGISTER("g|1951", [
+RPF_REGISTER("g|1949", [
 {
 partId: 'ac-condenser', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'A/C Condenser — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -628,7 +628,7 @@ rows: [
 companion: '<b>Held honestly:</b> an A/C condenser IS fitted at the front of every form in this range; no condenser number was verified in this build, so none is printed - a condenser is condemned on proven leak or restriction evidence, and A/C O-rings and desiccant are renewed whenever the system is opened. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25893,26243,26478,26554,26894,27111,27284,27493,27715,27927,28185,28388,28545,28769,28974,29186,29501,29736,29944,30161,30382,30579,30776,30963,30978]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2035", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range (mount and bearing form follows the strut fitted); no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracked rubber or play evidence with the strut loaded and unloaded, and mounts are renewed in axle pairs when struts are replaced. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26136,26395,29618,29843,31002]);
-RPF_REGISTER("g|2105", [
+RPF_REGISTER("g|2101", [
 {
 partId: 'battery-charger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Charger / Maintainer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

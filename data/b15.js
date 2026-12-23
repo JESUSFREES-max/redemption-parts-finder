@@ -1159,7 +1159,7 @@ rows: [
 companion: '<b>Held honestly:</b> the oil pan on both engines in this range is sealed at its rail (seal form follows the engine fitted - formed-in-place sealant joints are renewed with the correct sealant, not a cut gasket); no seal number or sealant specification was verified in this build, so none is printed - a pan leak is proven by cleaning and dye / visual trace evidence at the pan rail after the rear main and cover joints are ruled out. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1868-1870). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28822,29024,29218,29403,29553,29757,29970,30190,30423,30603,30803,31019,31160]);
-RPF_REGISTER("g|2037", [
+RPF_REGISTER("g|2033", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

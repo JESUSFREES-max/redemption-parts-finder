@@ -676,3 +676,25 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22515,22555,22595]);
+RPF_REGISTER("g|2147", [
+{
+partId: 'ev-system-coolant', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'EV System Coolant - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'EV System Coolant - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'EV System Coolant - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: the gasoline-only 2021-2025 Rogue has no EV / hybrid system coolant circuit; its engine coolant is catalogued under coolant-antifreeze. Confirm by VIN before ordering.'
+},
+{
+partId: 'ev-system-coolant', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'EV System Coolant - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'EV System Coolant - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'EV System Coolant - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: no electric-drive variant is catalogued in this range - there is no separate EV system coolant circuit; the only coolant circuit is the engine circuit catalogued under coolant-antifreeze. Confirm by VIN before ordering.'
+}
+], [31052,31189]);
