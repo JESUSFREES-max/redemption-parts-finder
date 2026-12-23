@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23T13:44:07.988512+00:00",
+ "generatedAt": "2026-12-23T21:37:50.885162+00:00",
  "source": "index.html + data/*.js ebay.com/sch/i.html _nkw values (510 files scanned)",
- "uniqueQueries": 240,
- "totalEbaySearchRowOccurrences": 649,
+ "uniqueQueries": 239,
+ "totalEbaySearchRowOccurrences": 647,
  "queries": [
   {
    "query": "FRAM CF12157 Cabin Air Filter",
@@ -542,10 +542,6 @@
   },
   {
    "query": "Kia 97133-F2000 Cabin Air Filter",
-   "rows": 2
-  },
-  {
-   "query": "MANN-FILTER CU 24 004 Cabin Air Filter",
    "rows": 2
   },
   {
