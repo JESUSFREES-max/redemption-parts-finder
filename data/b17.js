@@ -765,9 +765,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an alternator IS fitted on every form in this range; no alternator number was verified in this build, so none is printed - output rating follows the engine and electrical package fitted (towing and auxiliary loads differ), and an alternator is condemned on proven charge-output or diode evidence, never on a battery light alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Alternator - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the alternator on this car is engine-specific in output and mounting across the 2.4L, 1.5L turbo, and hybrid forms (the hybrid charging arrangement differs - confirm by VIN); an alternator is condemned on a tested charging failure - low or no output, failed diode ripple, or bearing noise - after the battery and cable connections are proven good, never on a dead battery alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26144,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28808,28902,29308,29626,29851,30052,30272,30677,31270,31439]);
-RPF_REGISTER("g|2061", [
+], [26144,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28808,28902,29308,29626,29851,30052,30272,30677,31270,31439,31753]);
+RPF_REGISTER("g|2058", [
 {
 partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

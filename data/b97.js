@@ -553,7 +553,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Toyota primary source read this run prints a 2026 filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>90915-YZZN1</b> is a SPIN-ON filter verified in this catalog for the Crown Hybrid MAX at 2023-2025 — the SAME filter as the 2.5L Hybrid, unlike the air filter and plugs, which split — with WIX WL10332 recorded there as the correct cross. It is not asserted for 2026 until a 2026 Toyota source is read. <b>Warnings carried from the live layer:</b> the 04152-YZZA1 cartridge does NOT fit this engine, and WIX 51394 is the WRONG WIX. Oil for this car is SAE 0W-20, 5.6 qt with filter (own entry, carried). Match the filter removed or confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
 }
 ], [23579,23609,24265]);
-RPF_REGISTER("g|2034", [
+RPF_REGISTER("g|2031", [
 {
 partId: 'wheel-hub-assembly', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Wheel Bearing & Hub Assembly - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -743,9 +743,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front wheel bearing and hub assemblies ARE fitted on every form in this range (rear bearings service separately in the axle); no hub number was verified in this build, so none is printed - hub form follows the drive fitted (2WD and 4WD hubs differ), and a hub is condemned on proven bearing play, roughness or ABS-signal evidence at that corner. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Wheel Bearing & Hub Assembly - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel hub assemblies on this car are bolt-on bearing/hub units, differing front to rear and by drive (FWD rear differs from AWD rear); a hub is condemned on roughness or growl that changes with load in turns, play at the wheel, or an ABS tone-ring/sensor fault traced to the hub - state the corner and the evidence (noise, play, or ABS) before ordering. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26589,26780,27024,27241,27450,27657,27870,28098,28300,28500,28692,28894,29091,30044,30264,30485,30669,30869,31431]);
-RPF_REGISTER("g|2083", [
+], [26589,26780,27024,27241,27450,27657,27870,28098,28300,28500,28692,28894,29091,30044,30264,30485,30669,30869,31431,31745]);
+RPF_REGISTER("g|2080", [
 {
 partId: 'differential-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Differential Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -767,7 +777,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the differential fluids on this car are covered in the front-differential-fluid and rear-differential-fluid entries - order from those entries. This general view exists so the fluids are findable under either tree name; nothing separate is bought. The fluid specification for the actual drivetrain is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29647,30095]);
-RPF_REGISTER("g|2115", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'intercooler-coolant', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Coolant - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

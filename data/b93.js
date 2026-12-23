@@ -1356,9 +1356,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted on every form in this range (electric power steering rack); no end number was verified in this build, so none is printed - end form follows the side fitted, and an end is condemned on proven play evidence at that joint, with an alignment after renewal. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Tie Rod End - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> outer tie rod ends on this car are handed left and right; an end is condemned on play at the joint (rock the wheel at the 3 and 9 positions), a torn or leaking boot, or bent threads/shank from impact - not on surface rust alone; tie rod ends are commonly replaced in pairs and a toe alignment is required afterwards. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25880,26132,26776,27020,27237,27446,27653,27866,28094,28296,28496,28688,28891,30260,30481,30665,30865,31099,31265,31427]);
-RPF_REGISTER("g|2058", [
+], [25880,26132,26776,27020,27237,27446,27653,27866,28094,28296,28496,28688,28891,30260,30481,30665,30865,31099,31265,31427,31741]);
+RPF_REGISTER("g|2055", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Lug Nuts - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

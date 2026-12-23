@@ -784,8 +784,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a starter motor IS fitted on every form in this range; no starter number was verified in this build, so none is printed - starter form follows the engine fitted, and a starter is condemned on proven draw, solenoid or engagement evidence at that starter. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Starter Motor - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the starter motor differs by engine form on this range (2.4L, 1.5L turbo, and hybrid starting arrangements differ - the hybrid starts the engine from the hybrid system, so confirm by VIN what the fitted car actually uses); a starter is condemned on a bench or in-car test showing a dead solenoid, worn brushes, or a dragging armature after battery, cables, and grounds are proven - never on a no-crank alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12155,20684,25536,25844,26296,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28903,29309,29852,30053,30273,30678,31271,31440]);
+], [12155,20684,25536,25844,26296,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28903,29309,29852,30053,30273,30678,31271,31440,31754]);
 RPF_REGISTER("g|1258", [
 {
 partId: 'valve-cover-gasket', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,
@@ -1052,7 +1062,7 @@ rows: [
 companion: 'HELD honestly for 2024: no primary source read this run prints a 2024 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2022, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24495,24645,24665]);
-RPF_REGISTER("g|2085", [
+RPF_REGISTER("g|2082", [
 {
 partId: 'oxygen-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Oxygen (O2) Sensor (general view) - 2018-2024 Toyota Camry (HELD)',

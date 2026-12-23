@@ -916,7 +916,7 @@ rows: [
 companion: '<b>Held honestly:</b> a tire mobility kit (compressor / sealant kit in place of a spare) applies only to a form factory-fitted without a spare; most forms in this range carry a fitted spare under the bed, so no mobility kit number was verified in this build and none is printed - the equipment on the actual truck is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26039,26910,27127,27340,27550,27763,27989,28201,28404,28608,28804,29008,29205,29394,29516,29748,29957,30177,30398,31142,31564]);
-RPF_REGISTER("g|2040", [
+RPF_REGISTER("g|2037", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Cables - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1156,5 +1156,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery cables ARE fitted on every form in this range; no cable number was verified in this build, so none is printed - cable form follows the engine and battery position fitted, and a cable is condemned on proven voltage-drop or corrosion evidence at that cable. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Battery Cables - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables on this car include the positive cable with its terminal and fusible protection and the negative ground cable; a cable is condemned on voltage drop measured under load, green corrosion creeping under the insulation, or a loose/damaged terminal that will not clamp - not on surface corrosion at the post alone, which cleaning and a terminal service answers first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28904,29100,29310,29459,29853,30054,30274,30493,30679,30877,31101,31272,31441]);
+], [26621,26790,27059,27295,27505,27726,27938,28108,28310,28563,28702,28904,29100,29310,29459,29853,30054,30274,30493,30679,30877,31101,31272,31441,31755]);

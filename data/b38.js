@@ -1087,7 +1087,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo oil feed line sealing rings ARE fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such rings; no ring number was verified in this build, so none is printed - feed-line seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25989,28442,28844,29785,30213,30446,30627,30827,31043,31381,31601]);
-RPF_REGISTER("g|2014", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Inner Tie Rod - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1297,5 +1297,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> inner tie rods ARE fitted on every form in this range inside the steering rack boots; no inner rod number was verified in this build, so none is printed - rod form follows the side and rack fitted, and a rod is condemned on proven play evidence at that joint, with an alignment after renewal. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Inner Tie Rod - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Inner Tie Rod - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the inner tie rod screws into the steering rack behind the bellows boot on each side; it is condemned on axial play felt at the joint with the boot moved aside, a clunk on steering input, or a damaged bellows that has let grit into the joint - confirm play is in the inner joint and not the rack itself before ordering; a toe alignment is required afterwards. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26392,26587,26777,27021,27238,27447,27654,27867,28095,28297,28497,28689,29088,29451,30041,30261,30482,30666,30866,31231,31428]);
+], [26392,26587,26777,27021,27238,27447,27654,27867,28095,28297,28497,28689,29088,29451,30041,30261,30482,30666,30866,31231,31428,31742]);

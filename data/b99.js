@@ -867,7 +867,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the wiper system itself is verified for 2026 — the subaru.com 2026 Compare Specs sheet (read first-hand this run) lists two-speed windshield wipers with variable-intermittent mode and mist feature as standard — but no source read this run prints 2026 blade sizes or numbers, so both are HELD. This catalog carries <b>22 in driver / 20 in passenger</b> at the <b>2025</b> scope from maker fit data recorded in the live 2022-2024 BRZ entry — that scope is pointed at, not stretched. There is no rear wiper on this coupe. Measure the old blades if in doubt, or confirm by VIN. Grey rows.'
 }
 ], [22662,22775]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'egr-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'EGR Valve - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1097,5 +1097,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust gas recirculation in this range is engine-specific: the 3.0L Power Stroke diesel carries a serviced EGR valve/cooler circuit, while the gasoline forms manage EGR internally through variable cam timing with no separate service EGR valve; no valve number was verified in this build, so none is printed - whether a valve exists at all follows the engine fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'EGR Valve - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry is held, not marked not equipped: EGR provision and valve form differ by engine and year on this range, so no equipped/not-equipped call is printed until a primary Honda source for the exact engine is read; where an EGR valve is fitted it is condemned on proven flow and electrical evidence, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26635,26821,27076,27281,27490,27712,27924,28138,28339,28542,28737,28963,29339,29682,29879,30085,30306,30523,30710,30904,31078,31238,31471]);
+], [26635,26821,27076,27281,27490,27712,27924,28138,28339,28542,28737,28963,29339,29682,29879,30085,30306,30523,30710,30904,31078,31238,31471,31786]);

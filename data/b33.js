@@ -864,7 +864,7 @@ rows: [
 companion: '<b>Held honestly:</b> cam adjuster / VVT sealing IS present on both engines in this range (form follows the engine fitted); no seal number was verified in this build, so none is printed - adjuster sealing is renewed when the adjuster or cover is disturbed, and a VVT fault is proven by commanded-versus-actual cam evidence first. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26090,29790,31039]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Control Arm - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1104,9 +1104,21 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front control arms ARE fitted on every form in this range (upper and lower, per side); no arm number was verified in this build, so none is printed - arm form follows the side, position and drive fitted, and an arm is condemned on proven bushing, ball-joint or damage evidence at that arm. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1934 entries - 2017-2022 Honda CR-V ONLY. CURRENT CAR continuation build. Grey only unless noted.
+
+{
+partId: 'front-control-arm', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Front Control Arm - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front lower control arms on this car are handed left and right; an arm is condemned on ball-joint play at its outer end, cracked/perished bushings with pry-bar movement, or bend damage - the fitted side and the failure evidence are stated before ordering, and an alignment follows replacement. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26591,26782,27026,27243,27452,27659,27872,28100,28302,28502,28694,28896,29092,29453,29620,29845,30046,30266,30487,30671,30871,31067,31267,31433]);
-RPF_REGISTER("g|2097", [
+], [26591,26782,27026,27243,27452,27659,27872,28100,28302,28502,28694,28896,29092,29453,29620,29845,30046,30266,30487,30671,30871,31067,31267,31433,31747]);
+RPF_REGISTER("g|2094", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Feed Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',

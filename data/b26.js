@@ -1591,7 +1591,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a buyable part: most chassis joints in this range are sealed for life, and any greaseable points follow the service schedule for the form fitted; no Ford specification line was verified first-hand in this build, so no grease spec is printed as settled - the owner manual for the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26021,26651,26856,27010,27227,27436,27675,27888,28146,28354,28529,28747,28950,29158,29348,29488,29703,29909,30122,30343,30548,30740,31125,31316,31510]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2019", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1753,7 +1753,7 @@ rows: [
 companion: '<b>Held honestly:</b> liftgate support differs between manual and power liftgate forms in this range (gas struts vs the power drive unit); no strut or drive number was verified for the full range in this build, so none is printed - struts are replaced in pairs on manual gates. Confirm gate type and VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26452,26656,26861,27015,27232,27680,27971,28151,28534,28750,29196,29353,29491,29912,30127,31129]);
-RPF_REGISTER("g|2033", [
+RPF_REGISTER("g|2030", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

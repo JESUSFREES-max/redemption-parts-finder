@@ -747,8 +747,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an air-flow metering sensor IS fitted on forms in this range (mass-air or speed-density strategy by engine); no sensor number was verified in this build, so none is printed - sensor form and whether a MAF element exists at all follow the engine fitted to the actual vehicle, which is the referee, and a sensor is condemned on proven signal evidence, never cleaned or condemned on a code alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Mass Air Flow (MAF) Sensor - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the mass air flow sensor sits in the intake tract ahead of the turbo on 1.5L forms and meters intake air for fueling; a contaminated element causes lean and drivability faults, and sensor forms differ by engine - match to the engine fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26007,26596,26806,27038,27255,27464,27687,27898,28123,28324,28514,28916,29135,29324,29472,29667,30291,30505,30695,30888,30999,31281,31456]);
+], [26007,26596,26806,27038,27255,27464,27687,27898,28123,28324,28514,28916,29135,29324,29472,29667,30291,30505,30695,30888,30999,31281,31456,31771]);
 RPF_REGISTER("g|2001", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -781,7 +791,7 @@ rows: [
 companion: '<b>Held honestly:</b> 12V battery cables ARE fitted (positive and negative forms differ, and Hybrid 12V battery location differs by model); their numbers were not verified in this build - cables are condemned on proven voltage-drop testing, and corroded ends are not hidden by cleaning alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26146,26399,29628]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'washer-reservoir', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Reservoir - 2016 Honda CR-V 2.4L K24W9 (HELD)',

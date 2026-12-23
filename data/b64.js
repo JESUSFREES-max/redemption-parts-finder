@@ -948,7 +948,7 @@ rows: [
 companion: '<b>Held honestly:</b> heater hose connectors and clips ARE fitted on every form in this range in the heater coolant run; no connector number was verified in this build, so none is printed - connector form follows the hose run fitted, and a connector is condemned on proven brittleness or leak evidence at that connector. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26005,26578,26760,26977,27194,27502,27628,27842,28054,28471,28674,28872,29075,29286,29442,29698,30024,30244,30512,31145,31411]);
-RPF_REGISTER("g|2005", [
+RPF_REGISTER("g|2003", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1158,9 +1158,21 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oxygen / air-fuel sensors ARE fitted in the exhaust in this range (upstream air-fuel and downstream oxygen sensors by bank); no sensor number was verified in this build, so none is printed - sensor form follows the position and engine fitted, and a sensor is condemned on proven signal evidence at that position. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1937 entries - 2017-2022 Honda CR-V ONLY. CURRENT CAR continuation build. Grey only unless noted.
+
+{
+partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Oxygen (O2) Sensor - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car uses an upstream air/fuel ratio sensor and a downstream oxygen sensor - they are not interchangeable; a sensor is condemned on proven signal evidence (live data, heater circuit and wiring checks), never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26171,26631,26815,27070,27275,27706,27918,28132,28333,28536,28731,28957,29144,29333,29475,30300,30519,30704,30896,31290,31465]);
-RPF_REGISTER("g|2077", [
+], [26171,26631,26815,27070,27275,27706,27918,28132,28333,28536,28731,28957,29144,29333,29475,30300,30519,30704,30896,31290,31465,31780]);
+RPF_REGISTER("g|2074", [
 {
 partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Radiator Hoses (general view) - 2018-2024 Toyota Camry (HELD)',

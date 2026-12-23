@@ -590,7 +590,7 @@ rows: [
 companion: '<b>Held honestly:</b> radiator hose joints in this range are sealed by the hose and its clamp at the radiator and engine necks (there is no separate replaceable hose seal catalogued apart from the hose joint); no separate seal number was verified in this build, so none is printed - a joint weep is proven by pressure test, and the neck surface and clamp are inspected before a hose is blamed. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26125,26385,29823,30853,31201]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2050", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

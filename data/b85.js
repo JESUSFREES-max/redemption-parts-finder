@@ -1217,9 +1217,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> shock absorbers ARE fitted front and rear on every form in this range (front coil-over design, rear separate shocks with leaf springs); no shock number was verified in this build, so none is printed - shock form follows the drive, cab and suspension package fitted, and a shock is condemned on proven damping, leak or mount evidence at that corner. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Shock Absorber - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this car the rear dampers are conventional shock absorbers (the front uses struts); a shock is condemned on oil leakage down the body, a bent rod, worn or torn bushings, or a failed bounce/rebound test - a light oil mist alone is not a condemnation; shocks are replaced in axle pairs to keep damping even side to side. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25878,26128,26389,26584,26772,27016,27233,27442,27649,27862,28090,28292,28492,28684,28887,29083,29297,30256,30477,30661,30861,31066,31229,31423]);
-RPF_REGISTER("g|2042", [
+], [25878,26128,26389,26584,26772,27016,27233,27442,27649,27862,28090,28292,28492,28684,28887,29083,29297,30256,30477,30661,30861,31066,31229,31423,31737]);
+RPF_REGISTER("g|2039", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

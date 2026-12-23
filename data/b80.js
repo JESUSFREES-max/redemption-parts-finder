@@ -985,8 +985,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ignition coils ARE fitted on every gasoline form in this range (one coil-on-plug coil per cylinder; the diesel form has no ignition coils); no coil number was verified in this build, so none is printed - coil form follows the engine fitted, and a coil is condemned on proven primary/secondary or swap-test evidence at that cylinder, never on a misfire code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Ignition Coils - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this range uses coil-on-plug ignition with one coil per cylinder (four coils), and coil forms differ between the 2.4L, 1.5L turbo and 2.0L hybrid engines - match the coil to the engine fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [21360,26152,26321,26627,26796,27065,27341,27558,27772,27951,28114,28315,28569,28708,28910,29315,29634,29859,30060,30281,30685,30901,31274,31454]);
+], [21360,26152,26321,26627,26796,27065,27341,27558,27772,27951,28114,28315,28569,28708,28910,29315,29634,29859,30060,30281,30685,30901,31274,31454,31761]);
 RPF_REGISTER("g|1879", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,
@@ -1041,7 +1051,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range has a single front cabin air filter behind the glove box - there is no separate rear cabin air filter fitted on this range to buy; the front filter is listed under its own cabin-air-filter entry. Confirm by VIN before ordering.'
 }
 ], [25965,31126,31312]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2063", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1143,7 +1153,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: coolant type and capacity follow the engine fitted, and the coolant colour/spec changed inside this range by model year; no Ford specification line was verified first-hand in this build, so no spec or colour is printed as settled - the owner manual and the coolant reservoir label on the actual vehicle are the referees. Never mix coolant types. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26849,27003,27220,27429,28347,29689,29904,30115,30336,31502]);
-RPF_REGISTER("g|2071", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',

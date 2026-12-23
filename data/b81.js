@@ -1471,5 +1471,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel filtration in this range differs by fuel: gasoline forms use an in-tank filter that is not a scheduled service item, while the 3.0L Power Stroke diesel (2018-2020) carries serviceable fuel filter elements; no filter number was verified first-hand in this build, so none is printed - the fuel system fitted to the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Fuel Filter - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel filter on this range is integrated in the in-tank fuel pump module rather than a separate inline canister, so it is serviced with the module, not as a routine standalone filter swap. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [18318,26158,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28912,29110,29320,29536,29663,29865,30066,30287,30691,31103,31218,31504]);
+], [18318,26158,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28912,29110,29320,29536,29663,29865,30066,30287,30691,31103,31218,31504,31767]);

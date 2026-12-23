@@ -1127,5 +1127,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front suspension in this range uses a coil-over shock design rather than a sedan-style MacPherson strut cartridge; a complete front coil-over assembly is serviced as a unit on these trucks, and no assembly number was verified in this build, so none is printed - assembly form follows the drive and suspension package fitted. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Strut Assembly - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front suspension on this car is MacPherson strut, left and right handed by side; a strut assembly is condemned on damper leakage or lost damping, a bent strut body, a worn upper mount or bearing (noise or notchiness on steering), or a sagging/broken spring on a loaded assembly - state which side and which failure before ordering, and an alignment follows any strut replacement. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26129,26390,26511,26773,27017,27234,27443,27650,27863,28091,28293,28493,28685,28888,29084,29298,30257,30478,30662,30862,31223,31424]);
+], [26129,26390,26511,26773,27017,27234,27443,27650,27863,28091,28293,28493,28685,28888,29084,29298,30257,30478,30662,30862,31223,31424,31738]);

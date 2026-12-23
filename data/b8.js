@@ -973,7 +973,7 @@ rows: [
 companion: '<b>Held honestly:</b> a water pump union O-ring IS fitted on engines in this range where the pump meets its union/pipe joint; no O-ring number was verified in this build, so none is printed - a disturbed union seal is renewed, never reused, and dielectric-appropriate coolant-side sealing practice applies at reassembly. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,28869,29072,29283,29695,29821,30021,30241,30469,30849,31063,31197,31408]);
-RPF_REGISTER("g|2027", [
+RPF_REGISTER("g|2024", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

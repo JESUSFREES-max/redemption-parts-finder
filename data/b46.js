@@ -1018,7 +1018,7 @@ rows: [
 companion: '<b>Held honestly:</b> A/C O-rings ARE fitted at every refrigerant joint on every form in this range and are sized by the joint they seal - there is no single O-ring number for the truck; no size was verified in this build, so none is printed, and O-rings are renewed whenever a joint is opened. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26034,26251,26562,26902,27119,27292,27557,27723,27935,28193,28396,28553,28776,28981,29194,29383,29743,29951,30169,30390,30586,30783,31138,31556]);
-RPF_REGISTER("g|2103", [
+RPF_REGISTER("g|2100", [
 {
 partId: 'inverter-coolant-hoses', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Coolant Hoses - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

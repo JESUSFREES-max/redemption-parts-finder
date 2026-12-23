@@ -822,7 +822,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22843,22921,22943,23181]);
-RPF_REGISTER("g|2064", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -966,7 +966,7 @@ rows: [
 companion: '<b>Held honestly:</b> front brake pads ARE fitted on every form in this range; no pad number was verified in this build, so none is printed - pad form follows the caliper fitted, and pads are condemned on proven thickness or uneven-wear evidence at that axle. This car calls for DOT 3 brake fluid; DOT 4 is the preferred pick (never the reverse). (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26761,27046,27263,27472,27695,27906,28076,29599,29824,30025,30245,30650,31412,31626]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2108", [
 {
 partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'e-LSD Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -988,7 +988,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: the rear differential lock and traction control on this range work through the standard differential and the brake system - there is no separate electronic limited-slip unit with its own fluid fitted on this range, so there is no e-LSD fluid to buy. Confirm by VIN before ordering.'
 }
 ], [31118,31305]);
-RPF_REGISTER("g|2112", [
+RPF_REGISTER("g|2109", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Reduction Gear Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

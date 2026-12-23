@@ -1098,7 +1098,7 @@ rows: [
 companion: '<b>Held honestly:</b> an automatic belt tensioner IS fitted on every form in this range; no tensioner number was verified in this build, so none is printed - a tensioner is condemned on proven weak spring, bearing noise or pulley wobble evidence at that tensioner. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25856,26216,26455,26675,26865,27082,27304,27514,27735,27945,28155,28575,28754,28969,29357,29710,29916,30131,30352,30749,30981,31322,31519]);
-RPF_REGISTER("g|2105", [
+RPF_REGISTER("g|2102", [
 {
 partId: 'hybrid-battery-pack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Pack - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

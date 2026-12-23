@@ -994,7 +994,7 @@ rows: [
 companion: '<b>Held honestly:</b> a water pump O-ring IS fitted on this car - American Honda TSB 17-063 for the 2013-16 CR-V directs installing the water pump (verified 19200-5A2-A01 for 2015-16, batch 1369) with a new O-ring and torquing the bolts to 12 N·m (9 lb-ft). The TSB names the pump and the drive belt but gives NO O-ring part number, and no Honda dealer catalog page confirming a separate pump union O-ring number for the 2016 car was read in this build, so no number is printed - the O-ring may be supplied with the pump or as the verified mounting gasket in this batch (19222-5LA-A01); confirm by VIN before ordering a separate O-ring. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26123,26383]);
-RPF_REGISTER("g|2086", [
+RPF_REGISTER("g|2083", [
 {
 partId: 'drive-belt', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt (general view) - 2018-2024 Toyota Camry (HELD)',

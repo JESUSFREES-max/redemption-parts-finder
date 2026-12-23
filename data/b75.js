@@ -1352,7 +1352,7 @@ rows: [
 companion: '<b>Held honestly:</b> cam position sensors ARE fitted on both engines in this range - this is the short-name view of the sensors catalogued under camshaft-position-sensor (the V6 carries sensors for its variable-valve-timing cams); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal evidence, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25910,31034,31173]);
-RPF_REGISTER("g|2057", [
+RPF_REGISTER("g|2054", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
