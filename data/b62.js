@@ -191,7 +191,7 @@ rows: [
 companion: '2025 manual p.392: <b>replace Air Conditioning Desiccant every seven years</b>; system requires maintenance every seven years, desiccant helps longevity/efficient operation, service can be complex, see dealer. Matters beyond cabin: A/C compressor also cools HV battery coolant (p.330). Location/number/seals HELD — no Hummer EV, Silverado EV or ICE Escalade part borrowed. Grey rows.'
 }
 ], [10935,11001,11045]);
-RPF_REGISTER("g|1387", [
+RPF_REGISTER("g|1388", [
 {
 partId: 'front-suspension-strut', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Front Struts — 2025 Volkswagen ID.4 (By Side/VIN) — HELD',
@@ -213,7 +213,7 @@ rows: [
 companion: 'The 2024 Venza Owner Manual prints <b>no strut, spring or mount number</b> — all HELD by VIN and side. Steering datum that is verified (p.487): steering free play <b>less than 1.2 in (30 mm)</b> — excess play is a rack/tie-rod diagnosis before struts are condemned. Replace struts in pairs and align the car afterwards. Grey rows.'
 }
 ], [14635,14842]);
-RPF_REGISTER("g|1426", [
+RPF_REGISTER("g|1427", [
 {
 partId: 'transmission-fluid', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Honda Passport (3.5L V6, ZF 9-Speed, Honda ATF Type 3.1, 3.5 US qt Change)',
@@ -235,7 +235,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>specified Honda ATF-TYPE 3.1 or higher, capacity change 3.7 US qt (3.5 L)</b>. The transmission-fluid page: have a dealer check the level and replace if necessary — do not attempt to check or change it yourself, and never mix Type 3.1 with other fluids. Transmission and transfer fluid are Maintenance Minder sub item 3; towing or low-speed mountain driving means a change every 30,000 miles or 2 years. <b>Trap:</b> 3.7 qt is this truck\'s figure — the Passport\'s 3.5 qt and the 2017-2019 Ridgeline\'s DW-1 6-speed fluid do NOT apply here. Grey rows.'
 }
 ], [15141,15173]);
-RPF_REGISTER("g|1555", [
+RPF_REGISTER("g|1556", [
 {
 partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Chevrolet Silverado 1500 5.3L V8 (DEXRON ULV — 10-Speed Automatic, Verified for 2026; Severe Service 45,000 mi)',
@@ -287,7 +287,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual\'s Recommended Fluids table names <b>DEXRON ULV Automatic Transmission Fluid</b> for this truck\'s 10-speed automatic — the only ATF the book names for it. <b>Traps:</b> DEXRON ULV is NOT interchangeable with DEXRON-VI or DEXRON-HP, and the manual prints <b>no transmission capacity</b>, so none is claimed — fill is by the transmission\'s own level procedure. Grey rows are placeholders only.'
 }
 ], [17490,17491,19097,19273,21245]);
-RPF_REGISTER("g|1592", [
+RPF_REGISTER("g|1593", [
 {
 partId: 'fuel-filler-cap', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Fuel Filler Cap — 2026 GMC Yukon (NONE — Capless Refueling System, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -319,7 +319,7 @@ rows: [
 companion: 'There is <b>no fuel cap to buy</b> on this truck, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual describes a <b>capless refueling system</b> with a funnel adapter for portable containers. A loose-cap warning or a missing cap is not a diagnosis this truck can have — an evaporative fault here is a filler-neck/valve diagnosis. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19108,19281,21257]);
-RPF_REGISTER("g|1615", [
+RPF_REGISTER("g|1616", [
 {
 partId: 'coolant-antifreeze', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Ram 2500 6.4L HEMI (Mopar OAT 10-Year MS.90032 — 18.5 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -341,7 +341,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual specifies <b>Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT</b> (p.348) conforming to <b>MS.90032</b>, and prints <b>Cooling System — 6.4L Engine: 18.5 qt (17.5 L)</b> (p.354). Flush and replace at <b>10 years or 150,000 miles</b> (gas Maintenance Plan, p.289). Never mix HOAT, \'global\' or propylene-glycol coolant into OAT. Bottle numbers (concentrate vs 50/50) are this catalog\'s older HD lines and are not headlined at 2026 scope. Grey rows.'
 }
 ], [19522,19564]);
-RPF_REGISTER("g|1878", [
+RPF_REGISTER("g|1879", [
 {
 partId: 'spark-plugs', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Mazda MX-5 Miata 2.0L (Number HELD For 2026 — Set Of 4, Order By VIN)',
@@ -453,255 +453,3 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 2.5T plug number, so none is headlined — the job quantity is the only headline (<b>set of 4</b>; this is a four-cylinder engine, and a single plug is never the job). There is no earlier-year 2.5T plug in this catalog to carry — the live layer held the 2.5T plugs in its Batch 213 research as well. <b>Warnings:</b> the live 2.0T plug (Hyundai 18857-09085 / NGK SILZKR8H9G, 2021-2023) belongs to the discontinued 2.0L engine and is NOT asserted for this car, and the 3.3T plug (own entry) is a different plug in a different quantity. Order by VIN and match the number on a plug removed from the car. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows are placeholders only.'
 }
 ], [23415,23445,23455,23525,23575,23605,23615,24267,24297,24307,24325]);
-RPF_REGISTER("g|1977", [
-{
-partId: 'rear-shock-mount', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Rear Shock Mount — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Rear Shock Mount — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Rear Shock Mount — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Rear Shock Mount — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shocks and their spec-table context were verified in batches 1336-1339, but no rear shock mount number was verified in a primary Ford source, so none is printed. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Rear Shock Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Rear Shock Mount — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Rear Shock Mount — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Rear Shock Mount — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an upper rear shock mounting IS fitted — on this torsion-beam rear suspension the top of each rear shock absorber bolts directly to the body (the MD service manual\'s Rear Suspension tightening torques list "Shock absorber to body" at 98.1 ~ 117.7 Nm, 10.0 ~ 12.0 kgf.m, 72.3 ~ 86.8 lb-ft), so the upper mount/bushing at that body joint is a real, wear-item part of the assembly, and it is NOT a front-style strut mount — the rear has no strut and no steering pivot bearing. But no source read in this build prints a part number for a separate rear shock mount, and whether Hyundai services the upper mount/bushing separately from the shock absorber itself was not primary-verified, so no separate mount is invented here and no number is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) — Electric Power Steering / MDPS, Ignition Switch, Battery and Fuses sections including both fuse-panel tables — the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and tightening torques, Electric Power Steering (EPS) Description and Operation, and Engine Electrical System general information — and Hyundai TSB 19-ST-001H on column-mounted MDPS, cited on the face of each entry where it applies) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Rear Shock Mount - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted - the rear suspension is a Reactive Link Double Wishbone design (Honda Newsroom 2016 CR-V Specifications & Features) with separate rear shock absorbers (the shocks themselves are held in batch 1375), and each rear shock mounts at the top through mounting rubbers on a mounting base. In Honda terminology those pieces are the RUBBER, SHOCK ABSORBER MOUNTING and the BASE, RR. SHOCK ABSORBER MOUNTING - there is no single rear \'strut mount\' on this car because the rear uses shocks, not struts. Honda parts catalog diagrams read in this build show those pieces for CR-V, but only on non-US model types, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Rear Shock Mount - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted at the top of the rear shocks (the rear shocks themselves are in batch 1402); the mount form and number for this car were not verified in this build - a clunking rear mount is confirmed by inspection before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Rear Shock Mount - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted at the tops of the rear shocks; their number was not verified in this build - a mount is condemned on noise/collapse evidence and renewed with the shock when it is out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Rear Shock Mount - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on cracking/collapse evidence and renewed when the rear unit is out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Rear Shock Mount - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on cracking/collapse evidence and renewed when the rear unit is out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Rear Shock Mount - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - condemned on noise/deterioration evidence, renewed with the rear shocks where the design requires. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Rear Shock Mount - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on cracking/noise evidence when the rear shocks are serviced. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Rear Shock Mount - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is replaced on proven cracking or separation, and is counted with any rear shock job. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Rear Shock Mount - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is replaced on proven cracking or noise. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Rear Shock Mount - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is replaced on proven collapse or damage and is counted with a rear shock job. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Rear Shock Mount - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - the form is matched to the mount removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Rear Shock Mount - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their number was not verified in this build - a mount is condemned on proven separation or cracking first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Rear Shock Mount - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on proven separation or cracking. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Rear Shock Mount — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on proven cracking, collapse or noise traced to it, and the removed mount is matched before buying. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Rear Shock Mount - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on proven noise/collapse evidence and ordered by position. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Rear Shock Mount - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted at the top of the rear dampers; their numbers were not verified in this build - mounts are renewed with the dampers when they show cracking, separation or noise on proven testing. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Rear Shock Mount - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted at the top of each rear shock; their numbers were not verified in this build - a mount is condemned on proven cracking or separation evidence and is normally renewed with the shock. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Rear Shock Mount - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on proven rubber cracking or separation evidence, and it is checked whenever the shock is out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Rear Shock Mount - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on proven cracking or separation evidence by side, and renewed with its shock. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Rear Shock Mount - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts ARE fitted (form follows the shock and frame on the actual truck); no mount number was verified in this build - a mount is condemned on proven wear, cracking or separation evidence, and is renewed whenever its shock is renewed and the mount shows age. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Rear Shock Mount - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts / bushings ARE fitted in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven separation or cracking evidence, inspected whenever a rear shock is replaced. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Rear Shock Mount - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounts / bushings apply on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven separation / bushing evidence, checked whenever the rear shocks are disturbed. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-shock-mount', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Rear Shock Mount - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Rear Shock Mount - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear shock mounting hardware IS fitted on every form in this range (upper mount form follows the shock type); no mount number was verified in this build, so none is printed - mounting hardware is renewed whenever a rear shock is replaced and the old hardware shows corrosion or thread damage. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25970,26140,26396,26619,26784,27028,27245,27454,27661,27874,28102,28304,28504,28696,28898,29094,29304,29455,29622,29847,30048,30268,30489,30673,30873]);

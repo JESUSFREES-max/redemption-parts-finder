@@ -352,7 +352,7 @@ rows: [
 companion: 'Manual Automatic Transmission Fluid section: <b>MERCON ULV, WSS-M2C949-A, XT-12-QULV</b>; only ULV where ULV required, other fluid could damage transmission. Capacity/drain amount NOT printed in table read and HELD — do not borrow F-150 quarts. Transfer case and steering are MERCON LV, a different fluid. Grey rows.'
 }
 ], [11702,11750]);
-RPF_REGISTER("g|1114", [
+RPF_REGISTER("g|1115", [
 // Batch 726: GMC Terrain 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'GMC', model: 'Terrain', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -376,7 +376,7 @@ rows: [
 companion: '2025 GM Chevrolet Equinox Owner Manual 18110620B (GMNA-Localizing-U.S./Canada-18110620, 2024 GM LLC, GM contentdelivery) p.308 lists <b>one engine only: 1.5L L4 Gas Engine (LSD), VIN code G, Automatic</b>, plug gap 0.60-0.70 mm. The tow chart p.229 settles the split the spec table hides: <b>1.5T CVT FWD (800 lb trailer) vs 1.5T 8 Speed Automatic AWD (1,500 lb)</b> — drivetrain decides the gearbox, fluids and several capacities. P.306: eighth VIN character is the engine code; service-parts barcode on the center pillar. This is the gas Equinox, not the Equinox EV book. Output and trim availability HELD; interchange with 2023-2024 LSD cars <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12221,12732]);
-RPF_REGISTER("g|1154", [
+RPF_REGISTER("g|1155", [
 {
 partId: 'headlight-assembly', make: 'Buick', model: 'Encore GX', y0: 2025, y1: 2025,
 title: 'Headlamp Assembly — 2025 Buick Encore GX (LED Assemblies; Headlamp Desiccant If Equipped)',
@@ -448,7 +448,7 @@ rows: [
 companion: 'Disclosure: the lamp context here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual pp.243-246: aim preset, <b>several LED lamps — dealer for any LED lighting assembly</b>, do not replace incandescent bulbs with aftermarket LED bulbs, headlamp moisture <b>desiccant if equipped</b>, and an uplevel-LED-taillamp vs base-serviceable-bulb split, so NOT every exterior lamp is LED) — carried, not re-verified for 2026. Trim/option and bulb serviceability <b>NEEDS CONFIRMATION</b> by VIN. All numbers HELD. Grey rows.'
 }
 ], [12425,12573,14312,14362,14447,14533,20645]);
-RPF_REGISTER("g|1218", [
+RPF_REGISTER("g|1219", [
 {
 partId: 'ac-refrigerant', make: 'Nissan', model: 'Frontier', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant \u2014 2025 Nissan Frontier (R-1234yf)',
@@ -470,7 +470,7 @@ rows: [
 companion: 'Manual pp.517, 522: <b>HFO-1234yf (R-1234yf) only</b>, other refrigerant/oil may severely damage system; certified technicians, new SAE J2842 evaporator only, never salvaged. Capacity dashes p.517; specification label under hood p.528 — weight HELD, read label. Grey rows.'
 }
 ], [13098,13266]);
-RPF_REGISTER("g|1352", [
+RPF_REGISTER("g|1353", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Oxygen Sensor (Upstream) — 2025 Chevrolet Equinox 1.5L Turbo LSD (By VIN)',
@@ -502,7 +502,7 @@ rows: [
 companion: '<b>Held honestly:</b> no primary source read this run prints an upstream oxygen sensor part number for the 2024 Sportage 2.5L, and no Kia or sensor-maker catalog line pinning one to the 2024 car was verified this run — the number stays HELD, exactly as this catalog\'s wider 2023-2024 upstream entry and the live 2025 entry both hold it. <b>Carried context, labelled:</b> the live 2025 Sportage entry records the 2025 owner book for this same NQ5 platform — the emission control system coverage and ch.1 prohibitions (no leaded fuel; silicone, MMT and metallic additives can damage emissions hardware) — carried across to the 2024 car and labelled as such; sensor count, position naming, thread and connector are not printed in either owner book. Upstream and downstream sensors are different parts, never interchanged on connector similarity; diagnose the code first and confirm by VIN at a Kia parts counter. Grey rows are placeholders only.'
 }
 ], [14190,14196,25581]);
-RPF_REGISTER("g|1408", [
+RPF_REGISTER("g|1409", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'ES', y0: 2025, y1: 2025,
 title: 'Fuses — 2025 Lexus ES (Engine A/B Boxes + Driver Panel; Type C Is Dealer-Only)',
@@ -534,7 +534,7 @@ rows: [
 companion: '<b>Held honestly:</b> the 2026 book carries a checking-and-replacing-fuses section (contents read this run), but its pages were not read this run, so no 2026 fuse location list or rating is printed. Carried as context from the 2025 book (pp.596-598): three locations — engine compartment, left side instrument panel, right side luggage compartment — only type A fuses come out with the pullout tool, and a blown fuse is replaced with the <b>amperage rating printed on the fuse box lid</b> — never a higher rating, never wire in place of a fuse. Confirm locations against YOUR car\'s lid diagrams. Grey rows.'
 }
 ], [14874,14987,19004]);
-RPF_REGISTER("g|1418", [
+RPF_REGISTER("g|1419", [
 {
 partId: 'ignition-coils', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Lexus GX 550 — HELD (No Lexus Coil Number Verified)',
@@ -556,7 +556,7 @@ rows: [
 companion: 'Held entry: no coil part number was verified for 2026, so none is printed. What is verified is the plug they fire — <b>Motorcraft SP-596, set of 6</b> (2026 Motorcraft Parts table; see spark-plugs entry). Price coils as a set of 6 when a verified number lands; counterfeit floor on any hunt. Grey rows are placeholders only.'
 }
 ], [15085,21524]);
-RPF_REGISTER("g|1546", [
+RPF_REGISTER("g|1547", [
 {
 partId: 'alternator', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2026, y1: 2026,
 title: 'Alternator — 2026 Honda Pilot 3.5L V6 J35Y8 (Number HELD)',
@@ -578,7 +578,7 @@ rows: [
 companion: '<b>Held honestly:</b> no alternator output, mounting or part number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed. Context verified for 2026: the engine has automatic stop/start (Chevrolet pressroom) and the 2026 manual prints the LSD belt routing at p.291, so charging demand is stop/start duty — diagnose battery (AGM, own entry), cables and grounds before condemning the alternator, and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17228,17931]);
-RPF_REGISTER("g|1749", [
+RPF_REGISTER("g|1750", [
 {
 partId: 'rear-shock-absorber', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Kia EV9 — HELD (No Numbers Verified for 2026)',
@@ -600,7 +600,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear shock number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Confirm by VIN/trim and replace in pairs. Grey rows are placeholders only.'
 }
 ], [21063,21234]);
-RPF_REGISTER("g|1811", [
+RPF_REGISTER("g|1812", [
 {
 partId: 'wiper-blades', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 Ford Mustang Mach-E (Rain-sensing; sizes HELD for 2026)',
@@ -642,7 +642,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 wiper blade lengths or numbers, and the live 2025 entries hold their lengths too (front pair and rear blade are separate entries at 2025 scope). Match the blades fitted to the car rather than borrowing a G01 size — the G45 glass and arms are a new generation. Grey rows are placeholders only.'
 }
 ], [22514,22554,22594,22636]);
-RPF_REGISTER("g|1843", [
+RPF_REGISTER("g|1844", [
 {
 partId: 'key-fob-battery', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Audi Q3 (2026 Cell Type HELD)',
@@ -664,7 +664,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 key battery type, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2020 A3 layer records that Audi printed no CR number for the 8V key either — read the cell fitted in the actual key before buying a replacement. Grey rows are placeholders only.'
 }
 ], [22858,23196]);
-RPF_REGISTER("g|1861", [
+RPF_REGISTER("g|1862", [
 {
 partId: 'cabin-air-filter', make: 'Lexus', model: 'NX 350', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Lexus NX 350 (Number HELD For 2026, See Companion)',

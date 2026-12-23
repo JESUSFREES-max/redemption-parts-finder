@@ -853,7 +853,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026, number held</b>: as at the front (2026 manual pp.227-228), rear pad life is its own percentage, reset per axle, the wear sensors are part of the job, and pads go on as complete axle sets only. The car has an <b>electric parking brake</b> (p.174) — the rear service mode/procedure is not in the owner book and must come from GM service information before the calipers are touched, never forced. The rear disc is a 288 x 12 mm solid rotor (Pressroom 2026 — rotor entry). Pad, sensor and caliper numbers and brake option by VIN HELD; interchange across brake options and years NEEDS CONFIRMATION. Grey rows.'
 }
 ], [12068,12214,12235,20453]);
-RPF_REGISTER("g|1282", [
+RPF_REGISTER("g|1283", [
 {
 partId: 'cooling-fan', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Electric Cooling Fan — 2025 Toyota Tacoma 2.4L Turbo (Can Run After Switch Off)',
@@ -885,7 +885,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fan assembly number for the 2026 truck was verified this run — the same hold as the live 2025 entry. Fan count, shroud, motor and control integration are held with the number; do not sell a bare motor until the integration on YOUR truck is confirmed. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13587,14366,17845]);
-RPF_REGISTER("g|1333", [
+RPF_REGISTER("g|1334", [
 {
 partId: 'thermostat', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Thermostat — 2025 Toyota Camry Hybrid (Number and Opening Temperature Held)',
@@ -1048,7 +1048,7 @@ rows: [
 companion: '<b>Held honestly:</b> no thermostat part number or opening temperature appears in the 2025 owner manual — its Motorcraft Parts table (p.416), read first-hand this run, lists no thermostat — and no Ford/Motorcraft catalog line pinning one to the 2025 Expedition was verified first-hand this run, so neither a number nor a temperature is printed; confirm whether the thermostat is serviced alone or as a housing assembly by VIN before ordering. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (Cooling System Capacity, p.405), read first-hand this run, splits the system this thermostat regulates by tow duty — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b> — filled with Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2 (p.406; the live 2025 coolant-antifreeze entry carries the full spec). <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same thermostat number on this same basis; carried as corroboration only. Do not borrow an F-150 EcoBoost thermostat number on engine-family resemblance. Grey rows are placeholders only.'
 }
 ], [14064,14160,14350,14485,14543,14544,14573,14819,18146,18188,18318,21103,21316,21916,22316,25648]);
-RPF_REGISTER("g|1820", [
+RPF_REGISTER("g|1821", [
 {
 partId: 'brake-fluid', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Volkswagen Golf GTI (2026 Spec HELD)',
@@ -1070,7 +1070,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 brake-fluid specification, so none is printed as 2026 verification — the 2026 Getting Started Guide (read first-hand this run) shows the brake fluid reservoir in the engine-compartment layout but prints no spec. This catalog verifies <b>FMVSS No.116 DOT 3 or DOT 4</b> in the 2025 BRZ manual Fluids table at the <b>2025</b> scope — that scope is pointed at, not stretched; confirm the 2026 spec from the car book or reservoir cap before buying. <b>Carried conflict, as a warning only:</b> the Toyota GR86 manual for the same hardware prints DOT 3 only — the Subaru book is the wider one, and the BRZ follows Subaru. Use only freshly opened fluid; never DOT 5 silicone. Grey rows are placeholders only.'
 }
 ], [22646,22767]);
-RPF_REGISTER("g|1903", [
+RPF_REGISTER("g|1904", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLC', y0: 2023, y1: 2023,
 title: 'Oil Filter — 2023 Mercedes-Benz GLC (Spec-Compliant Filter Only) — HELD',

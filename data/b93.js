@@ -864,7 +864,7 @@ rows: [
 companion: 'Spec entry — Recommended Fuel in the 2024 manual (GMNA 16898395, p.191): <b>regular unleaded gasoline meeting ASTM D4814 with posted octane (R+M)/2 of 87 or greater</b>; <b>do not use E85 or FlexFuel, and do not use gasoline with ethanol greater than 15% by volume</b>. Capacities: <b>fuel tank 50 L (13.2 gal)</b>, matching Chevrolet pressroom. GM recommends TOP TIER detergent gasoline. Turbo does not mean premium required in this scope. <b>Trap:</b> the 2025 1.2L LBP flex-fuel change is out of scope — do not back-apply E85 to 2023–2024. No verified specific listing — grey rows.'
 }
 ], [8844,9062]);
-RPF_REGISTER("g|1292", [
+RPF_REGISTER("g|1293", [
 {
 partId: 'turbocharger', make: 'Ford', model: 'Bronco', engine: '2.7L EcoBoost', y0: 2025, y1: 2025,
 title: 'Turbochargers — 2025 Ford Bronco 2.7L EcoBoost V6 (By Bank)',
@@ -896,7 +896,7 @@ rows: [
 companion: '<b>Held honestly:</b> no turbochargers part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> Ford\'s 2025 tech specs (batch 1311 run) describe this engine as <b>twin turbo</b> in both outputs (standard 400 hp / High-Output 440 hp) — turbo call splits by bank and output; confirm by bank, output and VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13662,13663,25693]);
-RPF_REGISTER("g|1317", [
+RPF_REGISTER("g|1318", [
 {
 partId: 'cabin-air-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Cabin / Air Conditioning Filter — 2025 Toyota Corolla Gas (Glove Box, P.326)',
@@ -918,7 +918,7 @@ rows: [
 companion: 'P.410: the air conditioning filter is changed through the <b>glove box</b> — remove the glove-box cover, unlock and remove the filter cover, remove the filter case, and fit the new filter with the <b>UP marks on the filter and case pointing up</b>; the same page sends the checking interval to the separate Scheduled Maintenance Guide or Owner Manual Supplement, so no interval is printed here. The older-generation cabin number in the live catalog is <b>not</b> extended to this car — HELD by VIN. Grey rows.'
 }
 ], [13789,14078]);
-RPF_REGISTER("g|1433", [
+RPF_REGISTER("g|1434", [
 {
 partId: 'headlight-bulb', make: 'Toyota', model: 'Grand Highlander', y0: 2025, y1: 2025,
 title: 'Headlights — 2025 Toyota Grand Highlander (LED, No Replaceable Bulb — Assembly by VIN)',
@@ -1030,7 +1030,7 @@ rows: [
 companion: 'Verified for 2026: Mercedes-Benz USA\'s own GLC SUV page (mbusa.com, read first-hand this run) — <b>LED headlamps and LED taillamps are this car\'s lighting, also available with DIGITAL LIGHT technology</b> — and the 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) carries a full DIGITAL LIGHT section of its own, so the LED fitment is a 2026 book fact, not a carry. Service is at the lamp-unit level, by side and equipment, confirmed by VIN. <b>Held:</b> the assembly number — no source read this run prints one. <b>Trap:</b> there is no replaceable halogen or HID bulb to buy for an LED lamp. This scope is new in the 2026 layer (the 2025 layer carried no lighting entry). Grey rows are placeholders only.'
 }
 ], [15262,15342,15611,15648,15764,15797,15876,20382,22868,22993,23066]);
-RPF_REGISTER("g|1746", [
+RPF_REGISTER("g|1747", [
 {
 partId: 'water-pump', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant Pump (Electric Water Pump) — 2026 Kia EV9 — HELD',
@@ -1062,7 +1062,7 @@ rows: [
 companion: '<b>Held honestly:</b> the Model Y has no belt-driven water pump — coolant is moved by electric pump(s) in the thermal system — but no Tesla catalog line pinning an electric coolant pump number to the Model Y was verified in any year, in either neighbouring layer or this run, so no number is printed. This partId is new to the 2025 Model Y layer in this catalog (it exists previously only in the 2026 layer, held the same way). System context verified for 2025 in batch 1257: one G-48 / HTF-LS coolant spec serves the thermal system (see the coolant entry — never mix the two, and the build plant decides which is in the car); Tesla directs owners not to open the coolant reservoir — pump diagnosis is scan-tool, professional work. Confirm any pump number by VIN. Grey rows are placeholders only.'
 }
 ], [21048,21192,25029]);
-RPF_REGISTER("g|1769", [
+RPF_REGISTER("g|1770", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Control Arms — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — Trim / Package Splits)',
@@ -1154,7 +1154,7 @@ rows: [
 companion: '<b>Held honestly:</b> no control arm part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Upper vs lower, left vs right and 2WD vs 4WD are separate parts, and whether a ball joint services separately from its arm is service-manual data held with the numbers. The 2025 truck\'s front suspension is an independent short/long-arm design with torsion bars (GMC Pressroom specifications, read first-hand this run). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Confirm by position, side and VIN. Grey rows are placeholders only.'
 }
 ], [22023,22055,22213,22252,22296,22328,25705,25751,25770]);
-RPF_REGISTER("g|1946", [
+RPF_REGISTER("g|1947", [
 {
 partId: 'tie-rod-end', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod End — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1336,7 +1336,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted on both sides in this range (thread and taper follow the steering rack fitted); no end number was verified in this build, so none is printed - an end is condemned on proven play evidence at the joint with the suspension loaded correctly, and toe is reset on an alignment after renewal. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25879,26131,26775,27019,27236,27445,27652,27865,28093,28295,28495,28687,28890,30259,30480,30664,30864,31098]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2099", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Lug Nuts - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

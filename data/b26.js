@@ -803,7 +803,7 @@ rows: [
 companion: '<b>Verified in the 2026 Crosstrek Owner\'s Manual A1630BE-B (North American model, edited 2025/8/28, 560 pp.; genuine book read first-hand this run via disclosed carmanuals2/manuals.ca mirrors, Subaru direct PDF not retrieved) differential table, p.512: front differential gear oil — factory fill SUBARU Extra MT, API classification GL-5 (75W-90), capacity 1.4 US qt (1.3 L)</b>; the book notes the quantity is a guideline and the level is checked after refilling. On the CVT car the front differential is serviced as its own unit — do not confuse its oil with CVT fluid (own entries). No verified specific listing yet — grey rows.'
 }
 ], [5975,6920,8190,16660]);
-RPF_REGISTER("g|1205", [
+RPF_REGISTER("g|1206", [
 {
 partId: 'rear-brake-rotors', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Buick Enclave (Pair, EPB)',
@@ -945,7 +945,7 @@ rows: [
 companion: 'Held entry — <b>no number printed</b>: same position as the front — no Escalade-specific rear rotor size is printed in the 2026 sources read, and no sibling figure is borrowed. EPB holding check per the book. Front/rear, L87/LT4 and prior-year interchange <b>NEEDS CONFIRMATION</b>. Sizes, minimum thickness and numbers HELD. Grey rows.'
 }
 ], [12969,13133,13135,13237,13303,13372,14307,14332,14377,14548,14577,18142,18927,19414]);
-RPF_REGISTER("g|1414", [
+RPF_REGISTER("g|1415", [
 {
 partId: 'spark-plugs', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Lexus GX 550 (DENSO EC22HPR-D7, Gap 0.028 in / 0.7 mm, Iridium)',
@@ -977,7 +977,7 @@ rows: [
 companion: 'Set of 6 — the quantity the job needs. <b>Verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1, OM0C085U, read first-hand): <b>DENSO EC22HPR-D7, gap 0.027 in (0.7 mm)</b>, iridium-tipped — use only iridium plugs and do not adjust the gap. The Toyota-box number 90919-01295 is <b>carried</b> from this catalog\'s live 2022-2024 Tundra entry, confirm by VIN. Plugs are due at 40,000-mile intervals per the 2026 maintenance-guide summaries read this run. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [15066,17561,17577]);
-RPF_REGISTER("g|1477", [
+RPF_REGISTER("g|1478", [
 {
 partId: 'alternator', make: 'Porsche', model: 'Cayenne', y0: 2025, y1: 2025,
 title: 'Alternator — 2025 Porsche Cayenne (All Gas Engines — Part Number HELD, Order by VIN)',
@@ -999,7 +999,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the alternator part number and output rating for the 2026 car — no Porsche primary source read this run publishes one for this year, so none is printed. Carried context from the 2025 layer, labelled as such: US specification data there lists a <b>regenerative alternator</b> working with the AGM battery and its registration requirement. Order by VIN, and test the battery and its registration before condemning the alternator. Grey rows are placeholders only.'
 }
 ], [15535,23112]);
-RPF_REGISTER("g|1517", [
+RPF_REGISTER("g|1518", [
 {
 partId: 'tire-repair-kit', make: 'Audi', model: 'A5', y0: 2025, y1: 2025,
 title: 'Tire Repair Kit — 2025 Audi A5 — HELD (Kit/Canister Number Not Verified)',
@@ -1241,7 +1241,7 @@ rows: [
 companion: '<b>Held honestly:</b> a tire repair (sealant) kit is fitted only on forms without a spare, and equipment differs by trim in this range; no kit number was verified in this build, so none is printed - check whether the actual vehicle carries a spare or a kit before ordering, and note sealant has an expiry date. Confirm by VIN / equipment before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [16439,26037,26670,26908,27125,27338,27548,27761,27987,28199,28402,28606,28802,29006,29203,29392,29514,29746,30175,30396,30588,30788,30974,31140]);
-RPF_REGISTER("g|1533", [
+RPF_REGISTER("g|1534", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Honda CR-V 1.5L Turbo (Set of 4 — NGK DILKAR8P8SY, Honda 12290-6A0-A01 — Verified in the 2026 Owner\'s Manual; Gap HELD)',
@@ -1263,7 +1263,7 @@ rows: [
 companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Accord owner manual Specifications (read first-hand this run) print <b>NGK DILKAR8P8SY</b>. The Honda number <b>12290-6A0-A01</b> is <b>carried</b> from this catalog\'s live 2023–2025 entry, where it is documented as that NGK type\'s Honda part — labelled carried for 2026, confirm by VIN. The job quantity is a <b>set of 4</b> (four-cylinder engine; order 4). Replaced on Maintenance Minder sub item 4. <b>Counterfeit caution:</b> iridium plugs are a known counterfeit target — buy from a traceable seller and check the floor was genuine before fitting. Grey rows.'
 }
 ], [17058,17794]);
-RPF_REGISTER("g|1552", [
+RPF_REGISTER("g|1553", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Chevrolet Traverse 2.5L Turbo (Set of 4 — Gap 0.026-0.030 in and 60,000-Mile Interval Verified for 2026; Plug Number HELD)',
@@ -1285,7 +1285,7 @@ rows: [
 companion: 'Set of 4 — the quantity the job needs. <b>Verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Engine Specifications table (p.402) gives the L3B plug gap as <b>0.65-0.75 mm (0.026-0.030 in), preset — re-gapping is not recommended and can damage the plug</b>, and the schedule (p.394) sets <b>replacement every 60,000 mi</b> for the 2.7L L4 Turbo only, inspecting wires and/or boots. <b>Number HELD, exactly as the live 2025 entry holds it:</b> no GM or ACDelco catalog line naming a plug number for the 2026 car was verified this run. <b>Carried, labelled carried:</b> the live 2019-2024 entry publishes ACDelco 41-106-IP for this engine — carried provenance, not re-verified for 2026, and not headlined. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Confirm by VIN. Grey rows.'
 }
 ], [17346,17482]);
-RPF_REGISTER("g|1752", [
+RPF_REGISTER("g|1753", [
 {
 partId: 'ac-compressor', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'A/C Compressor — 2026 Cadillac Lyriq (HELD — No Compressor Number Verified)',
@@ -1307,7 +1307,7 @@ rows: [
 companion: '<b>Held honestly: no A/C compressor part number was verified for the 2026 RZ in any source read this run, so none is printed.</b> This is an electric (high-voltage-driven) BEV compressor, not a belt-driven gas-car unit — no Lexus gas-model compressor number is borrowed, and the refrigerant itself is a hood-label item on this car (see this layer\'s refrigerant entry, which notes the book\'s flammable-refrigerant symbol). Compressor service is registered-technician work per the hood label. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [21593,21660]);
-RPF_REGISTER("g|1848", [
+RPF_REGISTER("g|1849", [
 {
 partId: 'wiper-blades', make: 'BMW', model: 'X7', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 BMW X7 (2026 Sizes and Numbers HELD)',
@@ -1329,259 +1329,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
 ], [22909,23174]);
-RPF_REGISTER("g|1974", [
-{
-partId: 'battery-terminal-ends', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Battery Terminal Ends — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Battery Terminal Ends — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Battery Terminal Ends — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Battery Terminal Ends — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the dual-battery diesel cable arrangement was context-verified in batches 1332-1335 (battery cables held there too), but no terminal-end number was verified in a primary Ford source, so none is printed. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Battery Terminal Ends - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted - the 12-volt battery cables clamp onto the positive and negative battery posts (the 2016 CR-V Owners Manual covers disconnecting/reconnecting the 12-volt battery, and Honda Newsroom 2016 CR-V Specifications & Features lists a 12-Volt Battery-Charging System Indicator on every trim), and on this generation the negative side is tied to the battery-sensor / cable assembly rather than a plain standalone clamp, so positive and negative ends are not interchangeable generic clamps. No Honda dealer catalog page tying a terminal-end number to the US 2016 CR-V 2.4L was read in this build - the AutoNation Parts terminal-end and battery-cable pages surfaced in this build were for other Honda models, other engines or other years - so no number is printed. Confirm positive vs negative and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Battery Terminal Ends - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> 12V battery terminal ends ARE fitted on the 12V battery (which is already in this catalog); their form and number for this car were not verified in this build - corroded or spread terminal ends are confirmed by inspection and voltage-drop test, and the high-voltage hybrid terminals are orange-jacketed dealer-level parts that are never ordered from a general listing. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Battery Terminal Ends - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V cables; their form was not verified in this build - terminals are replaced on corrosion/stretch evidence, matched off the removed terminals (never lead-terminal substitutions on a car whose terminals are not lead - match the material on the car). Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Battery Terminal Ends - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V cables; their form was not verified in this build - terminals are replaced on corrosion/stretch evidence, matched off the removed terminals (never lead-terminal substitutions on a car whose terminals are not lead - match the material on the car); when assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Battery Terminal Ends - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their numbers/form were not verified in this build - a terminal end is condemned on cracking, stretching or proven voltage-drop evidence; when assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Battery Terminal Ends - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their numbers/form were not verified in this build - a terminal end is condemned on cracking, stretching or proven voltage-drop evidence; when assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Battery Terminal Ends - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V battery cables; their numbers/form were not verified in this build - a terminal is condemned on proven cracking, stretching or voltage-drop evidence; when assembling any electrical connection, add dielectric grease to prevent corrosion. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Battery Terminal Ends - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their form was not verified in this build - a terminal fault is proven by voltage-drop testing, and the ends fitted to this car govern before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Battery Terminal Ends - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their form was not verified in this build - a terminal fault is proven by voltage-drop testing under load, and when assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Battery Terminal Ends - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their form was not verified in this build - a terminal fault is proven by voltage-drop testing under load, and when assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Battery Terminal Ends - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their form was not verified in this build - the terminal form is matched to the terminal removed before ordering, and corroded terminals are cleaned and protected with dielectric grease at fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Battery Terminal Ends - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their numbers were not verified in this build - a terminal end is condemned on proven voltage drop or corrosion that cleaning does not fix first, and a lead terminal is not the durable replacement choice. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Battery Terminal Ends - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted; their number was not verified in this build - a terminal is replaced on proven corrosion or looseness that cleaning and correct tightening cannot fix, and dielectric grease is added when the connection is assembled to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Battery Terminal Ends — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> 12V battery terminal ends ARE fitted; their numbers were not verified in this build - a terminal end is replaced on proven corrosion-through, cracking or looseness that cleaning cannot fix, and the removed end is matched before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Battery Terminal Ends - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this hybrid\'s 12V battery is integrated into the high-voltage battery pack (see the car-battery-12v entry), so conventional serviceable 12V terminal ends in the usual form were not verified in this build - no terminal form or number is printed; connections that are serviced are cleaned, proven tight, and protected on refit. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Battery Terminal Ends - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted (the battery lives in the trunk on this car, with a pyrotechnic disconnect on the positive side); their numbers/forms were not verified in this build - terminals are condemned on proven voltage-drop and clamp-integrity testing, never on appearance alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Battery Terminal Ends - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V battery cables; their numbers were not verified in this build - a terminal end is condemned on proven corrosion, cracking or looseness evidence (the terminal must clamp tight and stay tight), and the connection is cleaned and protected when it goes back together. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Battery Terminal Ends - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V cables (the positive terminal carries the battery sensor arrangement on this generation); their numbers were not verified in this build - a terminal end is condemned on proven voltage-drop or looseness evidence after it is cleaned and correctly tightened, and a stretched clamp that will not tighten is renewed, never shimmed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Battery Terminal Ends - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on the 12V battery cables (forms differ by powertrain and battery location); no terminal number was verified in this build - a terminal is condemned on proven corrosion, cracking or looseness evidence, renewed so the clamp tightens fully on the post, and protected after fitting. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Battery Terminal Ends - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends / clamps ARE fitted on every form in this range (terminal form follows the battery management sensor arrangement on the actual truck - the negative terminal carries the BMS sensor on these trucks and is never replaced with a plain clamp); no terminal number was verified in this build - a terminal is condemned on proven voltage-drop under load or spread / cracked clamp evidence, cleaned and protected with dielectric grease at assembly. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Battery Terminal Ends - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted on every form in this range (top-post form with the factory cable ends); no terminal number was verified in this build, so none is printed - a terminal is condemned on proven corrosion, cracking or looseness evidence that cleaning and correct torque do not cure, and cable condition is proven before ends alone are blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Battery Terminal Ends - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery terminal ends ARE fitted in this range (eTorque forms carry additional 48V cabling - the form fitted is the referee); no number was verified in this build, so none is printed - condemned on proven corrosion / looseness evidence that cleaning and tightening cannot cure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Battery Terminal Ends - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> battery cable terminal ends ARE fitted on every form in this range (the 12V battery cables terminate at the battery posts; end form follows the cable and battery fitted); no terminal number was verified in this build, so none is printed - a terminal is condemned on proven voltage-drop evidence under load after cleaning and torque are proven, never on surface corrosion alone, and a cable with corrosion wicked under the insulation is renewed as a cable, not an end. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-terminal-ends', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Battery Terminal Ends - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> 12V battery terminal ends ARE fitted on every form in this range (terminal form follows the battery and cable fitted, and the current-sensor-equipped negative cable is engine-management hardware, not a plain clamp); no terminal number was verified in this build, so none is printed - a terminal is condemned on proven voltage-drop evidence under load after cleaning and tightening are proven, and dielectric grease is added when assembling the connection. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25962,26470,26659,26888,27105,27327,27537,27750,27976,28179,28382,28596,28794,28998,29180,29371,29495,29730,29938,30155,30376,30573,30770,30957,31093]);
-RPF_REGISTER("g|2012", [
+RPF_REGISTER("g|2010", [
 {
 partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Chassis Lubrication (Spec) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1813,7 +1561,7 @@ rows: [
 companion: '<b>Held honestly:</b> chassis lubrication on this range is a specification, not a stocked part: the grease type follows the owner manual / factory service information for the actual vehicle (the 2025 single-year entry in this catalog carries its own verified grease spec); no product number was verified for the full range in this build, so none is printed. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26020,26650,26855,27009,27226,27435,27674,27887,28145,28353,28528,28746,28949,29157,29347,29487,29702,29908,30121,30342,30547,30739,31124]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2063", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1975,7 +1723,7 @@ rows: [
 companion: '<b>Held honestly:</b> liftgate support differs between manual and power liftgate forms in this range (gas struts vs the power drive unit); no strut or drive number was verified for the full range in this build, so none is printed - struts are replaced in pairs on manual gates. Confirm gate type and VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26451,26655,26860,27014,27231,27679,27970,28150,28533,28749,29195,29352,29490,29911,30126,31128]);
-RPF_REGISTER("g|2077", [
+RPF_REGISTER("g|2074", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

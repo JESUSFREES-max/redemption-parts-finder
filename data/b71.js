@@ -503,7 +503,29 @@ rows: [
 companion: 'Ford 2026: <b>12.1 in outer / 7.9 in inner rear rotor, single caliper 2.13 in diameter, 133 sq in swept area, rear integrated-caliper parking brake</b> (Technical Specifications). The Order Guide sharpens the parking-brake split for 2026: <b>Electric on SRW configurations only; Mechanical on 9,950 lb DRW GVWR; Push Down Mechanical on 11,000 lb GVWR</b> — know which brake the van carries before ordering or servicing, and use service mode where the brake is electric, never force pistons back. Axle set, HELD by VIN and SRW/DRW. Grey rows, hunts owed.'
 }
 ], [12083,12168,12336,22714]);
-RPF_REGISTER("g|1331", [
+RPF_REGISTER("g|1113", [
+{
+partId: 'ac-desiccant', make: 'GMC', model: 'Acadia', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'A/C Desiccant — 2025 GMC Acadia (Replace Every Seven Years; Number HELD)',
+oemBrand: 'GM spec', oemPart: 'A/C desiccant — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'A/C desiccant (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C desiccant (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.335: <b>replace Air Conditioning Desiccant and perform A/C system maintenance every seven years</b>, complex service, dealer. P.341 refrigerant type/charge only from under-hood label (existing entry). Whether desiccant is serviceable bag or condenser-integrated <b>NEEDS CONFIRMATION</b> in GM catalog; seals and oil HELD. Grey rows.'
+},
+{
+partId: 'ac-desiccant', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'A/C Desiccant - 2016-2023 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Desiccant - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Desiccant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Desiccant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C receiver-drier / desiccant element IS fitted in the air conditioning system in this range (form follows the condenser / drier fitted); no desiccant number was verified in this build, so none is printed - the desiccant is renewed whenever the system is opened for a major repair, and system faults are proven by pressures and leak evidence, never by guessing at the drier. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [12152,31239]);
+RPF_REGISTER("g|1332", [
 {
 partId: 'front-brake-pads', make: 'Hyundai', model: 'Elantra', motor: 'Gas', engine: '1.6L Turbo', y0: 2025, y1: 2025,
 title: 'Front Brake Pads — 2025 Hyundai Elantra N Line 1.6L Turbo (Number Held)',
@@ -535,7 +557,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Honda catalog or brake-maker (Brembo / Akebono / TRW) line pinning a front pad set number or FMSI shape to the Prologue was verified in any year. Regenerative braking does most of the slowing, so pads wear slowly — but wear is not a part number. Read the number off the old pads or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14020,21043,21215]);
-RPF_REGISTER("g|1481", [
+RPF_REGISTER("g|1482", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Audi SQ7 (VW 511 00, SAE 0W-40, 9.5 L With Filter)',
@@ -567,7 +589,7 @@ rows: [
 companion: 'V8 cars only. Disclosure: carried forward from this catalog\'s live SQ8 and RS Q8 entries, which verified for those cars by name: <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong. The same underhood-sticker rule from the 2025 manual applies: the sticker on your car is the final word. Grey rows.'
 }
 ], [15618,15728,15729]);
-RPF_REGISTER("g|1771", [
+RPF_REGISTER("g|1772", [
 {
 partId: 'wheel-hub-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Wheel Hub / Bearing Assemblies — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — No Toyota Catalog Line Verified)',
@@ -659,7 +681,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a hub or bearing number for the 2026 N car, which carries 400 mm front brakes and 275-section tires — loads no standard hub listing was verified against. Numbers HELD by corner and VIN. Grey rows are placeholders only.'
 }
 ], [22025,22058,22102,22182,22217,22256,22300,22335,22477]);
-RPF_REGISTER("g|1773", [
+RPF_REGISTER("g|1774", [
 {
 partId: 'side-mirror', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Side Mirrors — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — Feature Splits by Trim)',
@@ -781,7 +803,7 @@ rows: [
 companion: 'Volkswagen Newsroom 2026-lineup release (read this run): <b>S Plus models receive a factory-installed HomeLink mirror</b> — that is the INTERIOR rearview mirror, not a door mirror, and it is verified here only so the two are never confused on a parts order. <b>HELD:</b> no VW primary source read this run prints a 2026 door-mirror number; mirrors on this car can carry signal, camera and folding equipment, so they are bought by side, trim and VIN. Grey rows.'
 }
 ], [22036,22064,22115,22157,22277,22291,22319,22376,22406,22512,22552,22592]);
-RPF_REGISTER("g|1792", [
+RPF_REGISTER("g|1793", [
 {
 partId: 'key-fob', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Key Fob / Smart Key — 2026 Toyota Crown Signia (2.5L Hybrid)',
@@ -803,7 +825,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a smart-key or transmitter part number for the 2026 N car. Key numbers HELD by VIN; a new key is a programming job, not just a part sale. (The key-fob BATTERY is its own entry in this batch.) Grey rows are placeholders only.'
 }
 ], [22287,22465]);
-RPF_REGISTER("g|1858", [
+RPF_REGISTER("g|1859", [
 {
 partId: 'headlight-assembly', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Headlamp Assembly — 2026 BMW 5 Series (Each Side By VIN — Number HELD)',

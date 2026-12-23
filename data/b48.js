@@ -240,7 +240,7 @@ rows: [
 companion: 'Manual Front Axle tables in the shared Super Duty book: <b>80W-90 WSP-M2C197-A XY-80W90-QL</b> both; 9.25 <b>2.20 qt</b> (limited slip: 4.4 fl oz XL-3 included in total), 10.08 <b>2.75 qt</b>. HONEST SCOPE: pages read do not map either axle to a given F-250 trim — identify axle/VIN first, mapping HELD, do not assume the larger axle is yours. Grey rows.'
 }
 ], [11705,11753]);
-RPF_REGISTER("g|1197", [
+RPF_REGISTER("g|1198", [
 {
 partId: 'brake-fluid', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Brake Fluid — 2025 Volkswagen Tiguan (3 Years, Then Every 2 Years)',
@@ -272,7 +272,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.31 Additional Maintenance: <b>brake fluid changed 3 years after registration, then every 2 years, regardless of mileage</b>, all vehicles. <b>Fluid standard HELD</b> for the US car — VW 501 14 is verified here only through 2024, <b>NEEDS CONFIRMATION</b> before printing; never DOT 5 silicone. Grey rows.'
 }
 ], [12929,14270,21893]);
-RPF_REGISTER("g|1200", [
+RPF_REGISTER("g|1201", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Cabin (Dust and Pollen) Filter — 2025 Volkswagen Tiguan (40,000 Miles or 2 Years)',
@@ -304,7 +304,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.31: <b>dust and pollen filter every 40,000 miles or 2 years</b> — the 2-year clock usually wins. No number printed: <b>HELD</b> by VIN; previous-generation cabin filters <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12935,14267,21899]);
-RPF_REGISTER("g|1243", [
+RPF_REGISTER("g|1244", [
 {
 partId: 'catalytic-converter', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Catalytic Converter — 2025 Ford Explorer (By Engine And VIN)',
@@ -326,7 +326,7 @@ rows: [
 companion: 'Catalytic Converter p.170; fuel rules pp.164-165 ban leaded fuel and MMT that damage emissions hardware. Converter count, close-coupled/underfloor positions, 2.3L/2.7L/3.0L and emissions certification not printed in pages read — all HELD by VIN, both positions confirmed before selling one. Cross-engine interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13349,13664]);
-RPF_REGISTER("g|1307", [
+RPF_REGISTER("g|1308", [
 {
 partId: 'spare-tire', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spare Tire / Tire Mobility Kit — 2025 Hyundai Tucson Gas (If Equipped)',
@@ -358,7 +358,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, Tires and wheels table, read first-hand this run: <b>compact spare tire (steel wheel, if equipped) T135/90D17 on 4B x 17, LI 104, speed M, 60 psi</b>; the <b>compact spare (alloy wheel) size is based on the full-size tire equipped on the vehicle</b>. The same 2024 book carries both flat-tire procedures — with spare tire and with Tire Mobility Kit — so equipment varies by car: what YOUR car carries is read off the cargo floor, never guessed by trim. Spare wheel/tire and TMK part numbers are not printed in the owner book — HELD by VIN. Grey rows.'
 }
 ], [13718,13752,25576]);
-RPF_REGISTER("g|1887", [
+RPF_REGISTER("g|1888", [
 {
 partId: 'wiper-blades', make: 'MINI', model: 'Countryman SE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 MINI Countryman SE ALL4 (Sizes HELD For 2026)',
@@ -380,7 +380,7 @@ rows: [
 companion: 'HELD honestly for 2026 — blade lengths and part numbers are held, exactly as the live prior-year layer holds them. Carried context, labelled: the live 2022–2025 BMW i4 entry records the replacement procedure the i4 Owner\'s Manual verifies: bring the wipers into the <b>fold-out position</b>, fold out and hold the arm firmly, <b>squeeze the retaining spring and fold up the wiper blade</b>, remove it forward from the detent, and insert the new blade in reverse order until it locks in place — never fold in or switch on a wiper with no blade installed, and make sure folded-out wipers are back on the windshield before opening the hood. No BMW source behind the live layer publishes the blade lengths, and no 2026 primary source read this run does either, so wiper-size aggregator figures are NOT printed here as fact — measure the blades coming off the car before ordering. Grey rows are placeholders only.'
 }
 ], [23633,23968]);
-RPF_REGISTER("g|2019", [
+RPF_REGISTER("g|2017", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

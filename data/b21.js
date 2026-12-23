@@ -529,7 +529,7 @@ rows: [
 companion: 'Manual p.387: <b>8-speed TorqueFlite, only Mopar ATF 818</b> or equivalent — a different fluid from the gas ZF box in the same book, never substituted. Plan p.320 lists automatic transmission fluid change, chart column HELD; capacity/filter numbers HELD. Grey rows.'
 }
 ], [11935,12475]);
-RPF_REGISTER("g|1142", [
+RPF_REGISTER("g|1143", [
 {
 partId: 'transfer-case-fluid', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Transfer Case Fluid — 2025 Buick Envision AWD (See Your Dealer — Grade HELD)',
@@ -581,7 +581,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) Recommended Fluids table (p.324) prints no transfer case fluid grade or capacity, so neither is printed for 2026. Verified schedule context (p.320): at 150,000 mi normal service the manual pairs a rear axle fluid change (AWD) with the warning <b>do not directly power wash the transfer case and/or front/rear axle output seals</b> — high-pressure water can overcome the seals and contaminate the fluid. FWD cars have no transfer case. Confirm grade and capacity with a dealer by VIN before buying anything. Grey rows are placeholders only.'
 }
 ], [12351,12382,12656,20490,22815]);
-RPF_REGISTER("g|1238", [
+RPF_REGISTER("g|1239", [
 {
 partId: 'spare-tire', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
 title: 'Spare Tire — 2025 Cadillac Escalade (Full-Size If Equipped, 70 mph Temporary)',
@@ -613,7 +613,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 book Full-Size Spare Tire section (p.372) covers the <b>temporary-use full-size spare: 70 mph max, 55 mph towing</b>; a spare that differs in size is excluded from rotation and, on 4WD, drive only in two-wheel drive with a different-size spare fitted. Check the tire sealant expiration date if equipped (MPVI, p.393) — so the equipment split is <b>NEEDS CONFIRMATION</b> by VIN. Size HELD. Grey rows.'
 }
 ], [13314,14318,19425]);
-RPF_REGISTER("g|1344", [
+RPF_REGISTER("g|1345", [
 {
 partId: 'ignition-coils', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Chevrolet Equinox 1.5L Turbo LSD (Set Of 4, By VIN)',
@@ -695,7 +695,7 @@ rows: [
 companion: '<b>Held honestly — new partId for the Integra in this batch:</b> the 1.5T runs coil-on-plug ignition (four coils, one per cylinder, over the verified NGK DILKAR8P8SY plugs), but <b>no Honda/Acura coil part number was primary-verified for the Integra in any pass</b>, so no number is printed. The Civic Si shares this engine family, but its coil number was NOT transferred — platform sharing is not verification (twin trap, disclosed). Swap-test a suspect coil to another cylinder and confirm the misfire moves before replacing anything, and buy genuine Honda/NGK/Denso-channel coils only — counterfeit coils are common. Grey rows are placeholders only.'
 }
 ], [14168,14340,14475,14509,14537,17271,18180,21315]);
-RPF_REGISTER("g|1485", [
+RPF_REGISTER("g|1486", [
 {
 partId: 'tpms-sensor', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'TPMS Sensor — 2025 Land Rover Defender (Sensor Number HELD, Order by VIN)',
@@ -716,7 +716,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar handbook confirms the car runs a Tire Pressure Monitoring System and warns against rigid inflation wands on its valves, but no primary source read this run pins a sensor part number or frequency to the 2025 Velar, so none is headlined. Order by VIN and have the new sensor learned to the car. Grey rows are placeholders only.'
 }
 ], [15673,16513]);
-RPF_REGISTER("g|1492", [
+RPF_REGISTER("g|1493", [
 {
 partId: 'lug-nuts', make: 'BMW', model: 'X6', y0: 2025, y1: 2025,
 title: 'Wheel Bolts — 2025 BMW X6 (Bolts, Not Nuts; 140 Nm / 101 lb-ft, Book p.358)',
@@ -738,7 +738,7 @@ rows: [
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): the 7 Series fastens its wheels with <b>lug bolts</b>, and the wheel-change / lug-bolt-lock section states <b>the tightening torque is 101 lbs ft / 140 Nm</b> (the book also warns to use only a lug wrench, never an impact wrench, on the wheel lock bolt). This matches the live G-chassis BMW figures in this catalog — here verified in the 2025 7 Series book itself. The OE bolt part number is not printed in the book and stays held — order by VIN. Grey rows.'
 }
 ], [15712,16590]);
-RPF_REGISTER("g|1601", [
+RPF_REGISTER("g|1602", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Yukon (5.3L V8 L84 — DEX-COOL 50/50, 15.6 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -760,7 +760,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual\'s Recommended Fluids table specifies a <b>50/50 mixture of clean, drinkable water and only DEX-COOL coolant</b>, and its capacities table prints <b>5.3L V8 cooling system 15.6 US qt (14.8 L)</b> — by engine, not by wheelbase, so the XL takes the same fill as the short truck with the same engine, verified here rather than assumed. Drain and fill on the manual\'s schedule (six years). <b>Trap:</b> green conventional coolant is not interchangeable with DEX-COOL. Grey rows are placeholders only.'
 }
 ], [19124,21240]);
-RPF_REGISTER("g|1640", [
+RPF_REGISTER("g|1641", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Chevrolet Silverado 2500HD (GM Power Steering Fluid, 2.1 qt, Verified for 2026 in Both 2026 Books)',
@@ -782,7 +782,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.368) lists the <b>Hydraulic Power Steering System: GM Power Steering Fluid (see your dealer)</b> with a reservoir in the engine compartment (p.291), its Capacities table (p.372) prints <b>2.0 L / 2.1 qt</b>, and the 2026 Duramax supplement repeats the same fluid line and 2.1 qt (pp.61, 64) — both engines verified, so this entry is unscoped, following the Batch 931 convention. This is a hydraulic system, not electric steering. Do not substitute ATF on color alone; the exact GM fluid bottle number is HELD. Grey rows.'
 }
 ], [19615,19783]);
-RPF_REGISTER("g|1646", [
+RPF_REGISTER("g|1647", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 GMC Sierra 2500HD Duramax (SAE 15W-40 API CK-4/CJ-4, 10.0 qt With Filter, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -804,7 +804,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Engine Oil section (pp.46-48) specifies <b>SAE 15W-40</b> (SAE 5W-40 may be used to improve cold starting below freezing), its Recommended Fluids table (p.61) requires <b>engine oils with the letters CJ-4 or CK-4</b>, and its Capacities table (p.64) prints <b>Engine Oil with Filter 9.5 L / 10.0 qt</b>. Change on the Oil Life System, at least once a year. <b>Traps:</b> the gasoline L8T takes dexos1 5W-30 — a different oil entirely; dexosD is the 3.0L Duramax\'s specification, not this 6.6L\'s. Grey rows.'
 }
 ], [19640,19818]);
-RPF_REGISTER("g|1845", [
+RPF_REGISTER("g|1846", [
 {
 partId: 'wiper-blades', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 Audi Q3 (2026 Sizes and Numbers HELD)',
@@ -836,7 +836,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared wiper entry — no 2026 sizes or numbers were primary-verified this run, and the entry was HELD at the 2024–2025 scope as well. Secondary size guides spanning earlier years are not verification and are not printed. Measure the fitted blades (length per side, connector type, and the rear blade on this hatch) before ordering. Grey rows are placeholders only.'
 }
 ], [22873,22936,22956]);
-RPF_REGISTER("g|2067", [
+RPF_REGISTER("g|2064", [
 // Batches 1389-1391: 2016 Honda CR-V 2.4L K24W9 whole-car layer x22 (final) - built 2026-12-17.
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

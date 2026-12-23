@@ -328,7 +328,7 @@ rows: [
 companion: 'Manual p.643: <b>wheel bolt torque 103 ft-lbf (140 N·m, 14.3 kgf·m)</b> — the 2025 book says BOLT, so do not order lug nuts on older-LS habit or catalog category name. Thread, seat design, length and number were not on pages retrieved and are HELD; match the factory wheel design by VIN. Grey rows.'
 }
 ], [11419,11443,11569,11595,11616,11786]);
-RPF_REGISTER("g|1167", [
+RPF_REGISTER("g|1168", [
 {
 partId: 'cabin-air-filter', make: 'Ram', model: '3500', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Ram 3500 (Every 12,000 mi, Behind Glovebox)',
@@ -380,7 +380,7 @@ rows: [
 companion: '<b>Interval verified for 2026, number HELD:</b> the 2026 schedule (read this run) replaces the cabin filter every <b>30,000 mi / 24 months</b> (U.S. schedule). The number is not printed in any 2026 source read this run; BDGF-61-J6X from the 2020-2024 entry is not carried forward unverified, and the KD45-61-J6X CX-5 trap from that entry still stands. <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12473,12502,12841,18138,18715]);
-RPF_REGISTER("g|1221", [
+RPF_REGISTER("g|1222", [
 {
 partId: 'tire', make: 'Toyota', model: '4Runner', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
 title: 'Tires — 2025 Toyota 4Runner Hybrid (265/70R18 / 265/55R20, 33 psi)',
@@ -412,7 +412,7 @@ rows: [
 companion: 'Manual p.524: <b>205/60R16, 215/50R17, 215/45R18</b>; p.525 S/SV 16 in, SV 17 in, SR 18 in rows. Pressures on Tire and Loading label p.528 — not invented here. Specified size all four wheels p.401. Grey rows.'
 }
 ], [13127,13245,13278]);
-RPF_REGISTER("g|1236", [
+RPF_REGISTER("g|1237", [
 {
 partId: 'exterior-light-bulbs', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
 title: 'Exterior Lamps — 2025 Cadillac Escalade (ALL Exterior LED, No Bulbs)',
@@ -454,7 +454,7 @@ rows: [
 companion: 'Held entry — <b>no bulb numbers exist for this year</b>: the 2026 manual LED Lighting section states <b>this vehicle is equipped with LED light sources for all exterior lights; the light assemblies do not contain any serviceable light sources (e.g., incandescent bulbs); for replacement of any LED lighting assembly, contact your dealer</b>. Never sell a bulb list for this year. Assembly numbers by VIN/trim HELD. Grey rows.'
 }
 ], [13310,13375,14311,19421]);
-RPF_REGISTER("g|1312", [
+RPF_REGISTER("g|1313", [
 {
 partId: 'heater-hose', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Heater Hoses — 2025 Honda Pilot (Front And Rear Climate)',
@@ -496,7 +496,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — the 2025 Owner Manual p.8-17 directs checking the condition and connections of <b>all cooling system hoses and heater hoses</b>, replacing any that are swollen or deteriorated — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book heater-hose page was read first-hand this run</b>. Routing, diameters, quick-connect designs and numbers were not printed in that book — HELD by position and VIN here too. Heater hoses are part of the cooling job audit, not an afterthought: clamps, connectors and every disturbed seal join it. The coolant is verified for 2024 in the 2024 manual table read this run: <b>phosphate-based ethylene glycol</b> (system 9.62 US qt / 9.1 L). Grey rows.'
 }
 ], [13762,13966,14207,25553]);
-RPF_REGISTER("g|1422", [
+RPF_REGISTER("g|1423", [
 {
 partId: 'engine-oil', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Honda Passport (3.5L V6, 0W-20, 5.7 US qt With Filter / 5.4 US qt Without)',
@@ -518,7 +518,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>recommended Honda Genuine Motor Oil 0W-20, or API service SN or higher grade 0W-20</b>; capacity <b>change 5.4 US qt (5.1 L)</b>, <b>change including filter 5.7 US qt (5.4 L)</b>. The oil-change procedure (printed pp.479-480) repeats 5.7 US qt including filter. Maintenance Minder main item A is oil only, B is oil and filter; if no message appears within 12 months, change the oil every year. Grey rows.'
 }
 ], [15134,15170]);
-RPF_REGISTER("g|1536", [
+RPF_REGISTER("g|1537", [
 {
 partId: 'wiper-blades-rear', make: 'Hyundai', model: 'Santa Fe', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Hyundai Santa Fe (Rear Wiper With Washer Standard — Size HELD)',
@@ -540,7 +540,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear-blade sources for the 2026 car conflict — one fitment family lists a 14 in rear blade for a set it extends to 2026, while the 2020-2025 car\'s rear blade in this catalog\'s sources is 16 in — and no Subaru primary source settles the seventh-generation size, so none is printed. Measure the blade coming off YOUR liftgate before ordering. Grey rows are placeholders only.'
 }
 ], [17129,17169]);
-RPF_REGISTER("g|1914", [
+RPF_REGISTER("g|1915", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2023, y1: 2023,
 title: 'Engine Air Filter — 2023 Mercedes-Benz S-Class (Number HELD For 2023, By Engine/VIN — See Companion)',
@@ -562,7 +562,7 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read first-hand this run prints an air element number for either 2023 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2023; how many elements a 2023 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24635,24806]);
-RPF_REGISTER("g|1944", [
+RPF_REGISTER("g|1945", [
 {
 partId: 'cooling-fan', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Cooling Fan — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
