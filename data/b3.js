@@ -457,7 +457,7 @@ rows: [
 companion: 'Ford 2026 Transit Order Guide (Ford media site, fromtheroad.ford.com, 04/01/26 and 04/30/26 updates, read first-hand this run) Major Product Changes: <b>Keyless push button Start standard on all models</b> for 2026, and the standard-equipment pages list Push-Button Start on every series (Intelligent Access with push-button start on Passenger Van XLT). No 2026 fob or transmitter number was read first-hand this run, so none is printed. A replacement fob is a programming job, not just a part sale — budget the provisioning procedure and confirm by VIN. (The fob BATTERY is its own entry in this batch.) Grey rows, hunts owed.'
 }
 ], [22568,22655,22701]);
-RPF_REGISTER("g|1955", [
+RPF_REGISTER("g|1953", [
 {
 partId: 'wheel-hub-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wheel Hub Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -509,7 +509,7 @@ rows: [
 companion: '<b>Held honestly:</b> wheel hub/bearing assemblies ARE fitted (front and rear forms differ); their numbers were not verified in this build - a hub is condemned on proven play or roughness evidence by corner, after tire and brake causes are proven out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25882,26135,26394,29617,29842]);
-RPF_REGISTER("g|2067", [
+RPF_REGISTER("g|2060", [
 {
 partId: 'fuel-tank', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Tank — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -739,5 +739,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel tank applies on the forms in this range so equipped; no number was verified in this build, so none is printed - the form on the actual truck is proven before a part is ordered. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Fuel Tank - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted on every form in this range (capacity and sender/pump access follow the driveline fitted); no tank number was verified in this build, so none is printed - a tank is condemned on proven leak, damage or internal contamination evidence, never on a fuel-gauge complaint alone, because the sender and wiring are proven first. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26163,26409,26597,26807,27039,27256,27465,27688,27899,28124,28325,28515,28761,28917,29136,29325,29536,29668,29869,30071,30292,30506,30696]);
+], [26163,26409,26597,26807,27039,27256,27465,27688,27899,28124,28325,28515,28761,28917,29136,29325,29536,29668,29869,30071,30292,30506,30696,31015]);

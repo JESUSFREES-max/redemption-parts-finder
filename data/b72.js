@@ -896,7 +896,7 @@ rows: [
 companion: '<b>Held honestly:</b> no power steering pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (system data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>Steering, Recirculating Ball with smart flow power steering system</b> for this truck — a hydraulic system, not electric-only. <b>Carried, labelled:</b> the live 2025 layer\'s power-steering-fluid entry records <b>GM Power Steering Fluid, 2.0 L / 2.1 qt system capacity</b> from the 2025 manual, and the live 2026 layer repeats that same fluid and capacity in both its books, for the diesel as well as the gas truck — both carried as system context only, never as a 2025 pump source. Pump fitment follows steering and brake-assist configuration; confirm by VIN, and do not assume an electric-steering part by car habit. Grey rows are placeholders only.'
 }
 ], [25787,25805]);
-RPF_REGISTER("g|2032", [
+RPF_REGISTER("g|2027", [
 {
 partId: 'washer-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Windshield Washer Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1136,5 +1136,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield washer pump IS fitted on every form in this range (it mounts in the washer reservoir); no pump number was verified in this build, so none is printed - a pump is condemned on proven power and ground evidence with the hose off, because a blocked nozzle or a split hose impersonates a dead pump. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Windshield Washer Pump - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Windshield Washer Pump - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer pump IS fitted on every form in this range (a rear washer feed is fitted where a rear wiper is); no pump number was verified in this build, so none is printed - a pump is condemned on proven power, ground and command evidence at the pump with a known-good fluid supply, after clogged nozzles and split hoses are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26028,26231,26690,26882,27099,27321,27531,27767,27966,28172,28375,28591,28789,28992,29174,29366,29527,29725,29933,30148,30369,30568,30765,30951]);
+], [26028,26231,26690,26882,27099,27321,27531,27767,27966,28172,28375,28591,28789,28992,29174,29366,29527,29725,29933,30148,30369,30568,30765,30951,31010]);

@@ -207,7 +207,7 @@ rows: [
 companion: 'Held honestly — a genuine first-coverage gap proved by this run’s audit (no Golf R brake-hose entry exists at any year, and the partId is valid in PARTS): <b>no VW primary source read this run pins a brake hose or line number to the 2025 car</b>, so none is printed rather than borrowed. Inspect hoses for cracking, chafing, swelling and leaks at every brake service, and replace by position: front and rear hoses are different parts, left and right may differ, and a hose is ordered for its exact corner with its banjo and bracket fittings matched to the hose removed. Confirm by VIN. Grey rows are placeholders only.',
 }
 ], [25207,25234]);
-RPF_REGISTER("g|1945", [
+RPF_REGISTER("g|1944", [
 {
 partId: 'head-gasket-set', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Head Gasket Set — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -437,5 +437,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> head gaskets ARE fitted on every engine in this range (set contents follow the engine); no set number was verified in this build, so none is printed - a head gasket is condemned on proven combustion-leak, pressure and coolant-evidence testing, and the set contents are counted before teardown because head bolts on these engines are torque-to-yield and are never reused. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Head Gasket Set - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket IS fitted on both engines in this range (gasket form follows the engine fitted - the 3-cylinder KR15DDT and 4-cylinder PR25DD gaskets are not interchangeable); no gasket number was verified in this build, so none is printed - a head gasket is condemned on proven combustion-leak, cooling-system pressure and leak-down evidence, and head bolts are torque-to-yield one-time-use hardware renewed with the job. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622,28823,29025,29219,29404,29554,29754,29971,30191,30424,30604,30804]);
+], [25866,26053,26543,26707,26924,27141,27358,27575,27788,28003,28419,28622,28823,29025,29219,29404,29554,29754,29971,30191,30424,30604,30804,31016]);

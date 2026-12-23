@@ -952,7 +952,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; the gasoline engine headlined in this layer is a V6, and a single plug is never the job). This entry is scoped to the 2.9L V6 only, mirroring Batch 1173 and the live layer\'s engine-split plug entries; the live 2026 (972) layer holds the number too, so there is no 972 number to carry. The earlier-year pairing is named here only as do-not-carry context: <b>9A790560150, paired in the live layer with NGK 93560 / SILKGR9A7ES, Porsche schedule 30,000 miles / 4 years, 14 mm bi-hex thin-wall socket required</b>, verified in this catalog for the 971 V6 cars at 2017-2023. It is not asserted for 2025. <b>Fences:</b> the live layer\'s 4.0L V8 plug (NGK 96220, set of 8) belongs to the 971 V8 variants and is not carried here either — the 2025 GTS is a real 2025 car (see engine-specs), but no 2025 V8 plug source was read this run, so no V8 plug entry is built in this batch; and gap figures were not printed in the live layer (single-source), so none is printed here either. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24386,24417]);
-RPF_REGISTER("g|1981", [
+RPF_REGISTER("g|1977", [
 {
 partId: 'fog-light', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fog Light — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1172,5 +1172,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fog lights ARE fitted on many forms in this range (they are trim / package equipment, not universal - the bumper on the actual truck is the referee); no lamp number was verified in this build, so none is printed - a fog light fault is proven by power, ground and switch evidence before a lamp is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Fog Light - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fog lights are fitted on many trims in this range and absent on others - the trim fitted to the actual vehicle is the referee; no lamp number was verified in this build, so none is printed - a lamp is condemned on proven lens, housing or internal LED evidence after bulb (where serviceable), power and ground are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28986,29387,29520,29719,29925,30140,30361,30562,30758,30944]);
+], [25935,26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28986,29387,29520,29719,29925,30140,30361,30562,30758,30944,31009]);

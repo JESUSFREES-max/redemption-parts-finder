@@ -907,7 +907,7 @@ rows: [
 companion: '<b>Held honestly:</b> no engine mount part number, durometer or torque naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Mounts carry very different loads by engine — the <b>gas 6.6L and the Duramax 6.6L mounts are not assumed interchangeable</b> — hold by VIN, engine and position. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 manuals contain no mount specification — carried as corroboration only, never as a 2025 source. Grey rows are placeholders only.'
 }
 ], [25756,25775]);
-RPF_REGISTER("g|1944", [
+RPF_REGISTER("g|1943", [
 {
 partId: 'oil-pan-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Pan Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1137,9 +1137,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oil pan sealing IS fitted on every engine in this range (gasket vs sealant form follows the engine and pan material); no number was verified in this build, so none is printed - a pan leak is proven by cleaning and dye / trace evidence first, because rear-main and cover leaks run down and impersonate a pan leak. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Oil Pan Gasket - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan joint IS sealed on both engines in this range (formed gasket or formed-in-place sealant follows the engine fitted - the engine fitted is the referee); no gasket or sealant number was verified in this build, so none is printed - a pan leak is proven to the joint by dye / trace evidence after the drain plug, filter and sender causes are ruled out, because most "pan leaks" on these engines start higher and run down. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28822,29024,29218,29403,29553,29757,29970,30190,30423,30603,30803]);
-RPF_REGISTER("g|2055", [
+], [25865,26542,26706,26923,27140,27357,27574,27787,28002,28212,28418,28621,28822,29024,29218,29403,29553,29757,29970,30190,30423,30603,30803,31019]);
+RPF_REGISTER("g|2048", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

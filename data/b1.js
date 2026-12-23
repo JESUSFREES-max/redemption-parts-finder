@@ -357,7 +357,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this torque is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s wheel-change procedure states: slide the wheel onto the centering pin, tighten the bolts evenly in a diagonal pattern in the order 1 to 5, first to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This SUV uses wheel BOLTS, not lug nuts. Never oil or grease the threads; tighten fully only with the vehicle on the ground, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap carried from the live layer:</b> 150 Nm was verified in the EQE SUV\'s own manual — it was not assumed from the EQS SUV, even though the bigger SUV\'s book prints the same figure. <b>Held:</b> the bolt\'s own Mercedes-Benz part number — not published in the owner\'s literature, in the live layer or this run. Grey rows.'
 }
 ], [24098,24146]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2006", [
 {
 partId: 'thermostat-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Thermostat O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -580,7 +580,7 @@ rows: [
 companion: '<b>Held honestly:</b> thermostat housing sealing IS fitted on every engine in this range (seal form follows the housing); no seal size or number was verified in this build, so none is printed - a disturbed housing always gets a new seal, and a housing leak is proven by pressure test before the seal is blamed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26000,26121,26381,26573,26755,26972,27189,27497,27623,27837,28049,28241,28466,28669,28867,29070,29281,29693,30019,30239,30467,30847]);
-RPF_REGISTER("g|2064", [
+RPF_REGISTER("g|2057", [
 {
 partId: 'fuel-pump', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Pump — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

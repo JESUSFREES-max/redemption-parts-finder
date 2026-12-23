@@ -712,7 +712,7 @@ rows: [
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
 ], [23099,23100,23242]);
-RPF_REGISTER("g|2065", [
+RPF_REGISTER("g|2058", [
 {
 partId: 'fuel-injector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -952,5 +952,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel injectors ARE fitted on every engine in this range (direct injection on the gasoline engines and the diesel - high-pressure forms that are NOT interchangeable with port injectors); no injector number was verified in this build, so none is printed - an injector is condemned on proven balance / leak / electrical evidence, and disturbed direct injectors get new seals every time. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Fuel Injector - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted on both engines in this range (the 2.5L PR25DD uses port and direct injection hardware and the 1.5L KR15DDT is direct-injected - injector form follows the engine and rail position fitted); no injector number was verified in this build, so none is printed - an injector is condemned on proven flow, leak-down, resistance and scope evidence cylinder-by-cylinder, never on a misfire code alone, and seals are renewed whenever an injector is disturbed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26158,26404,26515,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28912,29110,29320,29468,29663,29865,30066,30287,30502,30691,30885]);
+], [26158,26404,26515,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28912,29110,29320,29468,29663,29865,30066,30287,30502,30691,30885,31006]);

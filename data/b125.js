@@ -772,7 +772,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints this for the 2026 car, and the 2026 Owner\'s Manual was not publicly accessible this run (BMW manuals are served by VIN / the My BMW app; only the 2019 G07 book surfaced in search and was NOT used), so no 2026 filter number is printed. Carried context: this catalog held the LCI B58 filter number at the 2025 scope too and orders it by VIN — a secondary database number for this engine was NOT used, as that source itself flags the figure as the 2025 one. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [22640,22883]);
-RPF_REGISTER("g|1948", [
+RPF_REGISTER("g|1947", [
 {
 partId: 'lower-radiator-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Lower Radiator Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1014,7 +1014,7 @@ rows: [
 companion: '<b>Held honestly:</b> a lower radiator hose IS fitted on every form in this range (routing follows the engine); no hose number was verified in this build, so none is printed - a hose is condemned on proven swelling, cracking or leak evidence, and a collapsed lower hose is checked against a weak spring / restriction before a pump is blamed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25870,26063,26315,26500,26733,26962,27179,27396,27613,27827,28039,28231,28456,28659,28859,29060,29437,29591,29802,30009,30229,30459,30642,30839]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2115", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Fan Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

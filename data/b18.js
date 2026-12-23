@@ -514,7 +514,7 @@ rows: [
 companion: 'Held honestly: the live 2025 Gas layer records that the 2025 owner book prints pedal and pad data only (<b>pad wear limit 0.04 in (1 mm)</b>) — <b>no rotor diameter, thickness, minimum-thickness limit or part number</b> — and no Toyota primary source read this run pins any of them to the 2025 Hybrid, so none is printed rather than borrowed. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records front rotor 43512-0E060; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle; wheel nut torque on refit is 76 ft·lbf per the live 2025 layer. Order by VIN and match the rotors removed. Grey rows are placeholders only.'
 }
 ], [25171,25231,25244]);
-RPF_REGISTER("g|1974", [
+RPF_REGISTER("g|1970", [
 {
 partId: 'ground-strap', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Ground Strap — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

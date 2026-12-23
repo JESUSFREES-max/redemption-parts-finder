@@ -748,7 +748,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear brake rotors ARE fitted on every form in this range; no rotor number was verified in this build, so none is printed - a rotor is condemned on proven thickness / runout evidence measured at the rotor. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25848,26113,26322,26503,26764,27049,27266,27475,27697,27909,28805,28878,29289,29602,29827,30028,30248,30653]);
-RPF_REGISTER("g|1950", [
+RPF_REGISTER("g|1949", [
 {
 partId: 'heater-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

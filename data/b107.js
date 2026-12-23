@@ -485,7 +485,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 wheel bolt torque, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2020 A3 layer verifies <b>120 Nm (90 ft lbs)</b> for the 8V car — do not assume it carries to 2026; confirm the torque for the actual car. These are bolts, not lug nuts, despite the partId name. Tighten crosswise and re-check with a torque wrench. Grey rows are placeholders only.'
 }
 ], [22520,22854,23191]);
-RPF_REGISTER("g|1964", [
+RPF_REGISTER("g|1961", [
 {
 partId: 'crankshaft-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crankshaft Seal (Front) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -505,9 +505,19 @@ rows: [
 { brand: 'Hyundai', part: 'Crankshaft Seal — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front crankshaft seal IS fitted — the MD service manual\'s Timing System procedure installs it as its own step, "Using the SST (09455-21200), reassemble the timing chain cover oil seal" — the seal pressed into the timing chain cover, around the front of the crankshaft behind the crankshaft pulley. That procedure prints the special-tool number but no seal part number, and no Hyundai catalog number was verified for the 2013 sedan 1.8L in this build. This entry is the front (timing-cover) crankshaft seal; the rear seal is covered separately under rear-main-seal in this same batch. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) emission-control section, the 2013 Elantra (MD) Hyundai service manual — Evaporative Emission Control System schematic diagrams, Fuel System specifications, Timing System and Cylinder Block repair procedures — and Hyundai TSB 13-FL-002 coverage cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Crankshaft Seal - 2021-2025 Nissan Rogue (HELD)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Crankshaft Seal - number HELD',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Crankshaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Crankshaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> crankshaft seals ARE fitted front (and rear, see the rear-main-seal entry) on both engines in this range; no seal number was verified in this build, so none is printed - a seal is condemned on proven leak evidence at the seal lip by dye / trace after PCV and overfill causes are ruled out, and the sealing surface is inspected before a new seal is blamed for a repeat leak. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25912,26087]);
-RPF_REGISTER("g|2015", [
+], [25912,26087,31022]);
+RPF_REGISTER("g|2011", [
 {
 partId: 'maf-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Mass Air Flow (MAF) Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -719,7 +729,7 @@ rows: [
 companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted on both engines in this range; no sensor number was verified in this build, so none is printed - a MAF sensor is condemned on proven signal evidence against intake, vacuum-leak and wiring checks, and cleaning is tried before replacement when contamination is the evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26006,26595,26805,27037,27254,27463,27686,27897,28122,28323,28513,28915,29134,29323,29471,29666,30290,30504,30694,30887,30998]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2055", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
