@@ -1282,8 +1282,18 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear door shells split by side; the shell is matched to the SJ form and the regulator, latch, glass and trim transfer or are counted with it. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Rear Door Shell - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Audi (OEM)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear door shells split by side and body form; the shell is matched to the side fitted before paint. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31667,32013,32121,32223,32325,32427]);
+], [31667,32013,32121,32223,32325,32427,32529]);
 RPF_REGISTER("g|2134", [
 {
 partId: 'door-handle-exterior', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1354,8 +1364,18 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> outside handles split by door, side and colour, and the front handles differ by keyless-entry equipment; a handle that pulls free is its linkage proven inside the door first. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Exterior Door Handle - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Audi (OEM)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exterior handles split by side/position and by keyless-entry (sensor) form; a dead keyless touch is the handle sensor proven by scan before the handle is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31668,31905,32014,32122,32224,32326,32428]);
+], [31668,31905,32014,32122,32224,32326,32428,32530]);
 RPF_REGISTER("g|2165", [
 {
 partId: 'headliner', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

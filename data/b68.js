@@ -955,8 +955,18 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the FB25 oil-gallery / timing-cover sealing is formed sealant and O-rings by position; a weep is the exact joint identified before any seal is ordered - covers are resealed, not gasket-swapped on a guess. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Oil Gallery Gasket - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Audi (OEM)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil gallery / filter bracket sealing on this engine is matched to the 2.0 TFSI block form; an oil weep is the filter bracket and cooler seals proven before gallery sealing is blamed. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [30956,31028,31160,31578,31950,32034,32090,32192,32296,32398]);
+], [30956,31028,31160,31578,31950,32034,32090,32192,32296,32398,32498]);
 RPF_REGISTER("g|2190", [
 {
 partId: 'seat-covers', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

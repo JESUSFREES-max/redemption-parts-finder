@@ -1016,5 +1016,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no active grille shutter was verified for this car in a primary Lexus source in this build, so this entry is held rather than declared - the grille on this generation is a fixed spindle form in the sources read. If a shutter fault is suspected, the bumper/grille area is inspected for an actuator first. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Grille Shutter (Active Air Flap) - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Audi (OEM)', oemPart: 'Grille Shutter (Active Air Flap) - number HELD',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an active grille shutter was not standard US B8 A4 equipment; if a car is fitted with one it is matched to the exact front-end form, and a shutter fault is the actuator and its wiring proven before parts are ordered. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31736,32193]);
+], [31736,32193,32499]);

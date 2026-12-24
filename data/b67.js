@@ -732,8 +732,18 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the liftgate is matched to the SJ wagon form and by rear-camera / wiper equipment; its struts, latch, glass and wiper transfer or are counted with it. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Liftgate / Hatch - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Audi (OEM)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the liftgate is the Avant wagon form only (US Avant 2009-2011; the sedan uses a trunk lid); power-liftgate cars add the drive units, counted separately. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31674,32020,32128,32230,32332,32434]);
+], [31674,32020,32128,32230,32332,32434,32536]);
 RPF_REGISTER("g|2201", [
 {
 partId: 'parking-brake-cable', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,

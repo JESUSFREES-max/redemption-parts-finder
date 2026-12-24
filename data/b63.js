@@ -754,8 +754,18 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> mirror glass splits by side and by heated form; the glass alone is replaceable on this car without the whole mirror when only the glass is broken. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Side Mirror Glass - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Audi (OEM)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> mirror glass splits by side, heating and auto-dimming forms; the glass alone clips in when only the glass is broken - matched to the mirror fitted. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31686,31923,32032,32140,32242,32344,32446]);
+], [31686,31923,32032,32140,32242,32344,32446,32548]);
 RPF_REGISTER("g|2193", [
 {
 partId: 'jump-starter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

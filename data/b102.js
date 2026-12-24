@@ -1582,5 +1582,15 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> the service brakes are discs at all four corners - there is no service brake drum; the parking brake is a small drum inside the rear rotor hat, serviced as shoes and hardware with the rotor, not as a service drum. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-drum', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Brake Drum - 2009-2016 Audi A4 (2.0T) (NOT EQUIPPED)',
+oemBrand: 'Audi (OEM)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this car has disc brakes front and rear with an electromechanical parking brake acting on the rear calipers - there is no service brake drum and no drum-in-hat parking brake on the B8 A4. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32294,32396]);
+], [32294,32396,32500]);

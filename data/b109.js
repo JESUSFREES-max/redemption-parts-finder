@@ -1130,3 +1130,25 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range is gasoline-only with no hybrid system fitted in the US range catalogued here - there is no hybrid traction battery pack fitted on this range to buy; the 12V battery is listed under its own car-battery entry. Confirm by VIN before ordering.'
 }
 ], [31054,31332]);
+RPF_REGISTER("g|2207", [
+{
+partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Parking Brake Cable - NOT EQUIPPED',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Parking Brake Cable - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Parking Brake Cable - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> the parking brake is electric (EPB) - actuators on the rear calipers replace the cable, so there is no parking-brake cable to replace; an EPB fault is the actuator and its wiring proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'parking-brake-cable', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Parking Brake Cable - 2009-2016 Audi A4 (2.0T) (NOT EQUIPPED)',
+oemBrand: 'Audi (OEM)', oemPart: 'Parking Brake Cable - NOT EQUIPPED',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Parking Brake Cable - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Parking Brake Cable - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> the B8 parking brake is electromechanical - electric motors on the rear calipers, switched from the console - so there is no parking brake cable to replace; a parking-brake fault is the caliper motors, their wiring and the switch proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [32297,32501]);

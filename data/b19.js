@@ -726,5 +726,15 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil pump is driven off the crankshaft inside the timing cover on the FB25; an oil-pressure fault is pressure proven with a gauge and the pickup/screen inspected before the pump is condemned. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pump', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Oil Pump - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Audi (OEM)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2.0 TFSI oil pump is a chain-driven unit integrated with the balance-shaft module at the rear of the block; low oil pressure is the pump drive, the pickup screen and the pressure switches proven before the pump itself is condemned. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31651,31888,32000,32089,32191,32295,32397]);
+], [31651,31888,32000,32089,32191,32295,32397,32497]);

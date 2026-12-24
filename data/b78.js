@@ -527,8 +527,20 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the CVT cars take a flexplate/drive plate and the manual cars a flywheel - the transmission fitted is the referee; ring-gear damage is proven at the starter engagement before either is ordered. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1997 entries - 2009-2016 Audi A4 ONLY. Taxonomy-expansion build (batches 1996-1999). Grey only - HELD/NOT EQUIPPED, no live rows.
+
+{
+partId: 'flywheel-flexplate', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Flywheel / Flexplate - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Audi (OEM)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this splits by gearbox: manual cars take a dual-mass flywheel, automatics take a flexplate/drive plate - order by the gearbox fitted, and a DMF is judged by its free-play and rattle at idle, not replaced on mileage alone. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31648,31997,32305,32407]);
+], [31648,31997,32305,32407,32510]);
 RPF_REGISTER("g|2192", [
 {
 partId: 'phone-mount', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

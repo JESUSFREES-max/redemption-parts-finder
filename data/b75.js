@@ -1594,5 +1594,17 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rocker panels split by side and are structural - rust or damage here is body work, matched to the SJ form and wheelbase. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch1999 entries - 2009-2016 Audi A4 ONLY. Taxonomy-expansion build (batches 1996-1999). Grey only - HELD/NOT EQUIPPED, no live rows.
+
+{
+partId: 'rocker-panel', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Rocker Panel - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Audi (OEM)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rocker panels split by side and body form and are structural weld-on panels on this chassis - matched to the side and body before cutting. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31676,31913,32022,32130,32232,32334,32436]);
+], [31676,31913,32022,32130,32232,32334,32436,32538]);

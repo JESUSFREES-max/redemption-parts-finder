@@ -1004,5 +1004,17 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this is a gasoline engine - it takes spark plugs, not glow plugs; glow plugs are diesel-only. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch1996 entries - 2009-2016 Audi A4 ONLY. Taxonomy-expansion build (batches 1996-1999). Grey only - HELD/NOT EQUIPPED, no live rows.
+
+{
+partId: 'glow-plugs', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Glow Plugs - 2009-2016 Audi A4 (2.0T) (NOT EQUIPPED)',
+oemBrand: 'Audi (OEM)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this is a gasoline TFSI engine - it takes spark plugs, not glow plugs; glow plugs are diesel-only, and the US B8 A4 was not sold with a diesel. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32292,32394]);
+], [32292,32394,32496]);
