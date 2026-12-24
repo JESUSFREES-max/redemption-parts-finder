@@ -1203,5 +1203,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fenders split by side and are matched by the 2024-2026 TX form and its trim/arch equipment. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Front Fender - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front fenders split by side; the panel is matched to the SJ form and the liner and clips are counted with the panel. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31664,31901,32010,32118,32220,32322]);
+], [31664,31901,32010,32118,32220,32322,32424]);

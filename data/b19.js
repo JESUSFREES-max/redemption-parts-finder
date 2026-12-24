@@ -716,5 +716,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil pump is internal to the T24A-FTS and is not a routine service item; low oil pressure is proven with a mechanical gauge before the pump is condemned. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pump', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Oil Pump - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pump is driven off the crankshaft inside the timing cover on the FB25; an oil-pressure fault is pressure proven with a gauge and the pickup/screen inspected before the pump is condemned. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31651,31888,32000,32089,32191,32295]);
+], [31651,31888,32000,32089,32191,32295,32397]);

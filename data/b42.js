@@ -855,8 +855,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the grille splits by trim and by camera/sensor equipment (the TX grille forms differ by grade); it is matched by the front camera and emblem/sensor equipment fitted. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Grille - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the grille splits by the 2014-2016 vs 2017-2018 facelift form and by trim finish; the grille fitted is the referee. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31672,31909,32018,32126,32228,32330]);
+], [31672,31909,32018,32126,32228,32330,32432]);
 RPF_REGISTER("g|2147", [
 {
 partId: 'window-regulator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -917,5 +927,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> regulators split by door and are matched with their motor form; a slow window is the regulator and its guides proven before the motor. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Window Regulator - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> regulators split by door and are cable-drive on this car; a window that tilts or drops is the regulator cables/guides proven with the trim off before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31683,31920,32029,32137,32239,32341]);
+], [31683,31920,32029,32137,32239,32341,32443]);

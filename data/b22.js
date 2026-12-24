@@ -1103,8 +1103,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> hinges split by door and upper/lower; a sagging door is hinge play proven with the door supported before hinges are ordered. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Door Hinge - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door hinges split by door and position (upper/lower); a sagging door is the hinge pins/bushings proven with the door lifted before hinges are ordered. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31670,31907,32016,32124,32226,32328]);
+], [31670,31907,32016,32124,32226,32328,32430]);
 RPF_REGISTER("g|2144", [
 {
 partId: 'rear-window-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1155,5 +1165,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the liftgate glass is matched by defroster/antenna equipment and is bonded - glass work is specialist work with the spoiler and wiper counted. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Rear Window Glass (Backlite) - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the liftgate glass is matched to the SJ form and carries the defroster grid and wiper form; it is a glass-specialist job. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31680,32026,32134,32236,32338]);
+], [31680,32026,32134,32236,32338,32440]);

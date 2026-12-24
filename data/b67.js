@@ -722,8 +722,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the power liftgate is matched by the 2024-2026 TX form and its glass/spoiler equipment; struts, latch and hinges are counted with panel work. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Liftgate / Hatch - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the liftgate is matched to the SJ wagon form and by rear-camera / wiper equipment; its struts, latch, glass and wiper transfer or are counted with it. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31674,32020,32128,32230,32332]);
+], [31674,32020,32128,32230,32332,32434]);
 RPF_REGISTER("g|2201", [
 {
 partId: 'parking-brake-cable', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
@@ -764,5 +774,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the parking brake is a foot-pedal system driving cables to the drum-in-disc rear brakes; cables split front (pedal to equaliser) and rear by side, and a stretched or seized cable shows as a pedal that travels too far or a rear brake that drags. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'parking-brake-cable', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Parking Brake Cable - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> parking brake cables split by side and run from the lever to the drum-in-hat rear brakes; a stretched or seized cable is proven at the equaliser and the rear mechanism before replacement. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31875,31987,32093,32195]);
+], [31875,31987,32093,32195,32399]);

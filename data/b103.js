@@ -922,8 +922,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> hinges split by side; a sprung hinge after a front impact is replaced, never bent back, and the hood is re-aligned on its latch and stops. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Hood Hinges - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood hinges split by side; a hood that sits high at the cowl is the hinge pivot worn, proven before the panel is adjusted. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31658,31895,32003,32111,32213,32315]);
+], [31658,31895,32003,32111,32213,32315,32417]);
 RPF_REGISTER("g|2156", [
 {
 partId: 'seat-belt-buckle', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

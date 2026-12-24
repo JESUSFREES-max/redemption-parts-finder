@@ -984,3 +984,25 @@ rows: [
 companion: '<b>Held honestly:</b> the downstream oxygen sensor on this car monitors catalyst efficiency behind the catalytic converter and is not interchangeable with the upstream air/fuel ratio sensor; it is condemned on proven signal evidence (live data compared with the upstream sensor, heater circuit and wiring checks), never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26173,26419,26817,27072,27277,27486,27708,27920,28134,28335,28538,28733,28959,29146,29335,29477,29678,29875,30081,30302,30706,30898,31217,31467,31782]);
+RPF_REGISTER("g|2204", [
+{
+partId: 'glow-plugs', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Glow Plugs - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this is a gasoline turbo engine - it takes spark plugs, not glow plugs; glow plugs are diesel-only. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'glow-plugs', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Glow Plugs - 2014-2018 Subaru Forester (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this is a gasoline engine - it takes spark plugs, not glow plugs; glow plugs are diesel-only. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [32292,32394]);

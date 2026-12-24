@@ -965,3 +965,25 @@ rows: [
 companion: '<b>Held honestly:</b> control arms on this car are handed left and right and differ front to rear; an arm is condemned on a worn or torn ball-joint boot with play, cracked or perished bushings with measurable movement, or accident/bend damage - bushing wear alone is judged by pry-bar movement and clunk evidence, not by surface cracking alone; an alignment follows replacement. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26130,26512,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28889,29085,29299,30258,30479,30663,30863,31263,31425,31739]);
+RPF_REGISTER("g|2205", [
+{
+partId: 'leaf-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Leaf Spring - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this SUV rides on coil springs front and rear - there is no leaf spring fitted at either end. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Leaf Spring - 2014-2018 Subaru Forester (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this wagon rides on coil springs front and rear (MacPherson struts front, double-wishbone rear) - there is no leaf spring fitted at either end. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [32293,32395]);
