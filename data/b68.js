@@ -905,8 +905,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> on the 2ZR-FXE the camshaft timing oil control valves and their screens / seals at the timing cover are the oil-gallery sealing points a reseal touches; Toyota catalogues those seals with the valve and cover groups rather than as one gallery-gasket part for this engine, and no standalone gallery gasket number was verified in a primary Toyota catalog in this build. An oil-control fault is proven at the valve and its screen before any seal is ordered. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oil Gallery Gasket - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil gallery / VTC oil passage sealing on the K24W9 is by formed gaskets and O-rings that split by location on the head and timing case; no gasket number was verified in a primary Honda catalog in this build. An oil seep at the gallery is traced to the exact joint before a gasket is ordered - a valve-cover or spool-valve seep mimics it. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [30956,31028,31160,31578,31950]);
+], [30956,31028,31160,31578,31950,32034]);
 RPF_REGISTER("g|2164", [
 {
 partId: 'seat-covers', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -927,5 +937,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> seat covers for this range must be seat-airbag compatible - the front seats carry side airbags in the seat backs, and a cover that does not have the airbag tear-seam blocks the bag. Covers split by front / rear and by the folding rear seat form. No cover number was verified in a primary Toyota catalog in this build, and no non-airbag-rated cover belongs on these front seats. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Seat Covers - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat covers for this car must be seat-airbag compatible - the front seats carry side airbags in the seat backs, and a cover without the airbag tear-seam blocks the bag; covers split by front/rear and by the folding rear seat form. No cover number was verified in a primary Honda catalog in this build, and no non-airbag-rated cover belongs on these front seats. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31726,31969]);
+], [31726,31969,32078]);

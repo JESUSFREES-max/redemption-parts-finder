@@ -1342,5 +1342,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> mud guards for this car were a Toyota accessory set (front and rear pairs, molded to this body) rather than standard fitment; no accessory set number was verified in a primary Toyota catalog in this build. A guard torn off by a curb is replaced as the matched pair for its axle so both sides age together. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mud-guards', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Mud Guards / Splash Guards - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Mud Guards / Splash Guards - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> splash guards were a Honda accessory set (front and rear pairs) for this car; no guard number was verified in a primary Honda catalog in this build. Guards are sold by axle position - the front and rear forms differ. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31712,31955]);
+], [31712,31955,32064]);

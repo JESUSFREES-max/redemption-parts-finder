@@ -1482,8 +1482,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> door trim panels split by door (front / rear), side, color code, and speaker / switch equipment, and the 2012 facelift changed them; no panel number was verified in a primary Toyota catalog in this build. Broken retaining clips are the usual casualty of removal and are replaced with the panel off, not glued. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Interior Door Panel - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Interior Door Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door trim panels split by door, side, trim level and upholstery; no panel number was verified in a primary Honda catalog in this build. A panel off for regulator or latch work gets its clips replaced as a set - reused clips are the rattle that comes back. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31699,31939]);
+], [31699,31939,32051]);
 RPF_REGISTER("g|2167", [
 {
 partId: 'front-bumper-bracket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,

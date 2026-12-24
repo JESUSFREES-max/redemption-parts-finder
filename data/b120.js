@@ -532,5 +532,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> floor mats for this car are floor-pan specific - the driver mat locks to the factory retention posts (a safety fitment: an unanchored mat is the pedal-entrapment hazard behind Toyota own recall history), and mat sets split by color and by standard vs Plug-in forms. No mat set number was verified in a primary Toyota catalog in this build. Only a mat that locks to this car retention posts belongs on the driver floor. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Floor Mats - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> floor mats for this car are floor-pan specific - the driver mat locks to the factory retention posts (a safety fitment: an unanchored mat is a pedal-entrapment hazard), and sets split by colour; no mat set number was verified in a primary Honda catalog in this build. Only a mat that locks to this car\'s retention posts belongs on the driver floor. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31725,31968]);
+], [31725,31968,32077]);

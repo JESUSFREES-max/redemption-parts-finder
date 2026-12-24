@@ -732,5 +732,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> airbag components on this car (driver, passenger, side, curtain units and the SRS control unit) are each separate, VIN- and equipment-specific safety parts with their own numbers, and none was verified in a primary Toyota catalog in this build. SRS parts are never guessed, never interchanged from another form, and a deployed or fault-coded system is diagnosed at the control unit before any inflator is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Airbag Module - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the SRS unit and the airbags themselves are collision-system parts splitting by position and by model year within this generation; no module number was verified in a primary Honda catalog in this build, and SRS parts are never sourced used or counterfeit-suspect - a deployed or fault-coded system is diagnosed with the SRS scan data first, and work follows the factory precautions with the battery disconnected. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31705,31945]);
+], [31705,31945,32057]);

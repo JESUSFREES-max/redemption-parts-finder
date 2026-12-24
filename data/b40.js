@@ -1192,5 +1192,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the glass run channels split by door and are what the door glass slides in - a slow, tilting or noisy window on this car is as often a hardened, dirty run channel as a tired motor, and the channel is cleaned and lubricated before any motor is ordered. No channel number was verified in a primary Toyota catalog in this build. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-channel-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Window Run Channel Seal - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Window Run Channel Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> run channels split by door and are the felt-lined channel the glass slides in; no channel number was verified in a primary Honda catalog in this build. A slow or tilting window is checked in a dry, dirty channel first (see Window Regulator) - silicone-free rubber care only on the channel. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31721,31964]);
+], [31721,31964,32073]);

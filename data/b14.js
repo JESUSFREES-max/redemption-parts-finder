@@ -769,5 +769,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> power seat adjustment was fitted only on the higher-trim forms of this range (most Gen 3 Prius seats are manual), the motor splits by seat position and function (slide, recline, height), and no motor number was verified in a primary Toyota catalog in this build. A dead power seat is tested for power, ground and switch output at the motor before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Power Seat Motor - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power seat motors (slide, recline, height) are fitted to the driver seat on higher trims only and split by function; no motor number was verified in a primary Honda catalog in this build. A dead function is tested for power and switch output at the motor before it is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31694,31934]);
+], [31694,31934,32046]);

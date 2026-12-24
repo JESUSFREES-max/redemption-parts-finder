@@ -1177,8 +1177,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> body side moldings for this range were a Toyota accessory / port-installed item rather than standard fitment, color-matched to the paint code, and no molding number was verified in a primary Toyota catalog in this build. The paint code from the door jamb is the referee - a molding ordered by color name alone arrives the wrong shade. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'body-side-molding', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Body Side Molding - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Body Side Molding - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> body side moldings were a Honda accessory / trim-fit item splitting by door position and by paint colour; no molding number was verified in a primary Honda catalog in this build. Moldings are adhesive-fit - the surface is fully de-waxed before a new molding is set. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31709,31952]);
+], [31709,31952,32061]);
 RPF_REGISTER("g|2150", [
 {
 partId: 'window-trim-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1199,5 +1209,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the belt moldings at the base of the door glass and the window surround trims split by door, side and finish, and the outer belt molding is also the glass run weather seal - a wind-noise or water complaint at the glass is often this molding hardened, not the door seal. No molding number was verified in a primary Toyota catalog in this build. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-trim-molding', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Window Surround / Belt Molding - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Window Surround / Belt Molding - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> belt moldings at the base of the door glass split by door and side and carry the outer glass wipe; no molding number was verified in a primary Honda catalog in this build. Wind noise and water past the belt molding is the wipe seal failing, checked before glass channels are blamed. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31710,31953]);
+], [31710,31953,32062]);

@@ -959,5 +959,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the steering wheel splits by trim (leather-wrapped forms differ), by switch equipment (audio / cruise / phone controls) and it is the mounting point for the driver airbag - the wheel is never interchanged across equipment forms by appearance alone. No wheel number was verified in a primary Toyota catalog in this build. Airbag precautions apply to every step of wheel service. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Steering Wheel - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> steering wheels split by trim (leather-wrapped forms with audio/cruise switches on higher trims) and the airbag module is a separate part (see that entry); no wheel number was verified in a primary Honda catalog in this build. Wheel removal is SRS work - battery disconnected, wheels straight, clock spring centred. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31704,31944]);
+], [31704,31944,32056]);

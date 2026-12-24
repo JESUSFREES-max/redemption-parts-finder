@@ -1091,5 +1091,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the spiral cable (clock spring) on this car is a documented wear item - its failure shows as a dead horn, dead steering-wheel switches or an SRS light, often at one steering angle first. Secondary sources name a spiral-cable assembly for this range, but no number was verified in a primary Toyota catalog in this build, so none is printed. The cable is installed centered (wheels straight, turns counted equally each way) or it tears on the first full lock. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Clock Spring (SRS) - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the cable reel (clock spring) behind the steering wheel carries the airbag, horn and wheel-switch circuits and is a known open-circuit source for an SRS light with a dead horn; no reel number was verified in a primary Honda catalog in this build. The reel is centred before fitting - a reel installed off-centre tears on the first full lock. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31706,31946]);
+], [31706,31946,32058]);

@@ -722,5 +722,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the windshield on this car is bonded (urethane-set) - its weatherstrip is the outer reveal molding, not a structural seal, and a windshield leak is a failed bond line, not a molding gap; the molding splits with the glass at replacement. No molding number was verified in a primary Toyota catalog in this build. Bonded glass is cut out and re-set to fix a bond leak - sealer smeared on the molding is not a repair. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Windshield Seal / Weatherstrip - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the windshield is bonded (urethane-set) - its weatherstrip is the reveal molding set around the glass, not a rubber gasket holding the glass in; no molding number was verified in a primary Honda catalog in this build. Glass replacement is a glass-shop urethane job; the moldings are replaced with the glass. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31722,31965]);
+], [31722,31965,32074]);

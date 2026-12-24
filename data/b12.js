@@ -619,8 +619,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the instrument panel on this car is a multi-piece assembly (upper pad, carrier, garnishes) that splits by color code, by year (the 2012 facelift changed trim pieces) and by equipment; no panel number was verified in a primary Toyota catalog in this build. Panel work on this car starts with the 12V and hybrid-system precautions for the airbag components mounted in it. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Dashboard / Instrument Panel - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the instrument panel is a major trim assembly splitting by colour and by passenger-airbag form (the bag deploys through the panel top); no panel number was verified in a primary Honda catalog in this build. Panel work starts with the battery disconnected and the SRS precautions in the Airbag Module entry observed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31696,31936]);
+], [31696,31936,32048]);
 RPF_REGISTER("g|2137", [
 {
 partId: 'instrument-cluster', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -641,5 +651,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the combination meter on this range is the upper-dash digital cluster, and it splits by year, by market units and by equipment (solar-roof and advanced-technology forms differ); a replacement meter carries the car mileage record with it, which is a legal-record change, not a plug swap. No cluster number was verified in a primary Toyota catalog in this build. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Instrument Cluster - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> clusters split by trim (the multi-information display forms differ) and mileage/odometer data lives in the cluster - a swapped cluster changes the displayed mileage and must be documented; no cluster number was verified in a primary Honda catalog in this build. A dead cluster is tested for power and grounds before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31697,31937]);
+], [31697,31937,32049]);

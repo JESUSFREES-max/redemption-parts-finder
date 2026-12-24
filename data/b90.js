@@ -229,5 +229,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sun visors split by side, by color, and by equipment (illuminated vanity mirror forms differ); no visor number was verified in a primary Toyota catalog in this build. A drooping visor is a failed pivot detent inside the visor, not an adjustment - the visor for the side and color fitted is the fix. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Sun Visor - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sun visors split by side and by vanity-mirror/light equipment; no visor number was verified in a primary Honda catalog in this build. A visor that will not stay up is a worn pivot clip or the visor itself - the side fitted is matched first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31702,31942]);
+], [31702,31942,32054]);

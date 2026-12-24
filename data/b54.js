@@ -644,8 +644,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this range has no factory roof rails; roof carrying on a Gen 3 Prius is a removable clip-fit cross-bar accessory system that clamps at the door frames (with a different fit note for Solar Roof cars, whose roof panel must not be loaded). No rack or cross-bar number was verified in a primary Toyota catalog in this build, and the roof fitted (standard vs Solar Roof) is identified before any rack is ordered. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roof-rack', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Roof Rails & Cross Bars - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> roof rails were fitted or offered as an accessory on this generation with cross bars as the separate load-carrying piece; no rail or bar number was verified in a primary Honda catalog in this build. Rails and cross bars are different parts - a load rating belongs to the bars fitted, checked before a carrier is priced. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31714,31957]);
+], [31714,31957,32066]);
 RPF_REGISTER("g|2162", [
 {
 partId: 'sunroof-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -666,5 +676,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a sunroof seal exists on this range only on Solar Roof cars (the solar panel roof option) - standard-roof cars have no sunroof and no seal. On Solar Roof cars the panel seal and its drains are the leak suspects when water appears at the headliner. No seal number was verified in a primary Toyota catalog in this build, and the option fitted is confirmed before this entry applies to a car. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Sunroof Seal - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Sunroof Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the moonroof glass seal (EX and above only) is the perimeter seal on the glass panel; no seal number was verified in a primary Honda catalog in this build. A moonroof leak is the drain tubes first (four corners, clogged drains flood the headliner) - the seal is condemned only after the drains run clear. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31724,31967]);
+], [31724,31967,32076]);

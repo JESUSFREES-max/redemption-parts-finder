@@ -892,5 +892,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the brake pedal pad on this range is a replaceable rubber pad and the accelerator is a pedal assembly with its surface formed on it - the two are not serviced the same way, and no pad number was verified in a primary Toyota catalog in this build. A worn-through brake pad is replaced, never driven on bare metal - a foot slipping off a wet metal pedal is the failure this cheap part prevents. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Pedal Pads - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> pedal pads are the rubber covers on the brake and accelerator pedals (brake pad is the wear/safety item - a worn-through pad is a slippery pedal); no pad number was verified in a primary Honda catalog in this build. Pads are matched by pedal - brake and accelerator pads are different forms. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31708,31948]);
+], [31708,31948,32060]);

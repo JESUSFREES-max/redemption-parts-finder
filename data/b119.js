@@ -1047,5 +1047,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear Spoiler - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> every Gen 3 Prius carries the rear spoiler at the top of the back door (it carries the high-mount stop lamp), and it splits by paint code and by year; no spoiler number was verified in a primary Toyota catalog in this build. A loose spoiler is checked at its clips and studs before the part is condemned - the spoiler itself rarely fails, its mountings do. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spoiler', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Spoiler - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Spoiler - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Spoiler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Spoiler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the tailgate spoiler at the top of the liftgate carries the high-mount stop lamp and splits by trim/paint form; no spoiler number was verified in a primary Honda catalog in this build. A dead high-mount lamp is checked at its connector before the spoiler is priced. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31718,31961]);
+], [31718,31961,32070]);

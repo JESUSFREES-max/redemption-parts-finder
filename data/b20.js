@@ -940,5 +940,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> driver and passenger wiper arms differ in length and park geometry, the rear hatch arm is a third part, and no arm number for a stated position was verified in a primary Toyota catalog in this build. An arm is ordered by position (driver / passenger / rear) for the car fitted - a bent arm is not interchanged between positions. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Wiper Arm - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wiper arms split by side (driver vs passenger, different lengths and park positions); no arm number was verified in a primary Honda catalog in this build. Chatter is the blade or a bent arm - arm spring tension is checked before an arm is ordered. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31653,31890]);
+], [31653,31890,32038]);

@@ -1535,5 +1535,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the roof antenna on this range splits by equipment: the standard mast form and the shark-fin / satellite-radio forms (navigation and SiriusXM-equipped cars) are different parts with different bases, and color matching applies to the fin forms. No antenna number was verified in a primary Toyota catalog in this build. A reception complaint is tested at the base amplifier and cable before the mast is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Antenna Mast - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car uses a roof-mounted short mast / fin-form antenna at the rear of the roof for AM/FM (satellite and telematics forms differ by trim); no antenna number was verified in a primary Honda catalog in this build. Dead reception is the mast, its base seal or the coax - tested before the audio unit is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31716,31959]);
+], [31716,31959,32068]);

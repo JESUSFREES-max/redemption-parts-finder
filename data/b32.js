@@ -1173,5 +1173,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the floor carpet is a one-piece molded liner that splits by color code and by form (the Prius Plug-in carpet differs around its equipment); no carpet number was verified in a primary Toyota catalog in this build. A wet carpet on this car is investigated for the leak source (A/C drain, windshield seal, hatch seals) before the liner is replaced, or the new liner rots the same way. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'carpet', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Carpet / Floor Liner - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the floor carpet is a one-piece molded liner splitting by colour and by FWD vs AWD floor form; no carpet number was verified in a primary Honda catalog in this build. Wet carpet is a leak diagnosis first (cowl, door membranes, A/C drain) - new carpet over an active leak rots the same way. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31700,31940]);
+], [31700,31940,32052]);
