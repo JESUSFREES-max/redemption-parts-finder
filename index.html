@@ -204,6 +204,31 @@ table.compare tr.search-row td { background: #eff6ff; }
 .search-key { display: inline-block; width: 11px; height: 11px; border-radius: 3px; background: #dbeafe; border: 1.5px solid #0f766e; vertical-align: -1px; margin-right: 5px; }
 table.compare td.where .ebay-price { display: block; margin-top: 6px; font-size: 12.5px; font-weight: 700; color: #9fd3a8; }
 table.compare td.where a.order-btn.best-price { outline:3px solid #5b21b6; outline-offset:2px; box-shadow:0 0 12px 2px rgba(139,92,246,.65), 0 0 3px 1px rgba(196,181,253,.9); background-image:linear-gradient(135deg, rgba(255,255,255,.28), rgba(255,255,255,0) 45%); }
+/* H-SCROLL BASELINE + PHONE BUTTONS-FIRST (De, 2026-12-23): De found the
+compare table clipped on his phone — the result card hides overflow, the
+Part # column crushed into a tower and the Order column sat off-screen
+with no way to scroll to it. Two layers of fix. (1) BASELINE, all widths:
+the table always sits in a horizontally scrollable wrapper, so no column
+can ever be clipped unreachable. (2) PHONE (<=640px), De's steer — money
+first, information second: each row becomes a flex strip whose Order
+cell (the Order/Save buttons) LEADS as a sticky left column, permanently
+in view and tappable, while the brand and part-# cells scroll sideways
+beside it inside the wrapper. Desktop/tablet rendering is untouched. */
+.compare-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+@media (max-width: 640px) {
+table.compare { display: block; width: auto; }
+table.compare thead { display: none; }
+table.compare tbody { display: block; }
+table.compare tr { display: flex; align-items: stretch; width: max-content; min-width: 100%; }
+table.compare td { display: block; flex-shrink: 0; }
+table.compare td:nth-child(1) { flex-basis: 6em; }
+table.compare td:nth-child(2) { flex-basis: 16em; overflow-wrap: anywhere; }
+table.compare td.where { order: -1; flex-basis: 8.5em; position: sticky; left: 0; z-index: 2; background: #ffffff; box-shadow: 2px 0 4px rgba(15,36,57,.14); }
+table.compare tr.search-row td.where { background: #eff6ff; }
+table.compare tr.gold-pick td.where { background: #fff6d5; }
+table.compare tr.nolisting td.where { background: #f8fafc; }
+table.compare td.where a.order-btn { display: block; text-align: center; white-space: normal; }
+}
 .order-hint { font-size: 13.5px; color: #92400e; font-weight: 700; margin: 10px 0 0; }
 .order-note { font-size: 12.5px; color: #64748b; margin: 8px 0 0; }
 .affiliate-disclosure { font-size: 14px; line-height: 1.5; color: #1c2b3a; background: #f3e7cd; border: 1px solid #b48327; border-radius: 10px; padding: 10px 14px; margin: 0 0 12px; }
@@ -2097,7 +2122,7 @@ h += '<p class="order-hint">🛒 Tap a button to open that part\'s listing and o
 if (anyListing || anyTeal) {
 h += '<p class="affiliate-disclosure"><strong>Affiliate disclosure:</strong> The order buttons below are affiliate links to Amazon, CarParts.com, ECS Tuning and eBay. If you buy through one, Redemption Mobile Service may earn a commission on the qualifying purchase — at no extra cost to you.</p>';
 }
-h += '<table class="compare"><thead><tr><th>Brand</th><th>Part #</th><th>Order</th></tr></thead><tbody>';
+h += '<div class="compare-wrap"><table class="compare"><thead><tr><th>Brand</th><th>Part #</th><th>Order</th></tr></thead><tbody>';
 for (var i = 0; i < rows.length; i++) {
 var r = rows[i];
 var teal = tealUrlFor(r, partName);
@@ -2136,7 +2161,7 @@ h += '<tr' + (gold ? ' class="gold-pick"' : '') + '><td>' + esc(r.brand) +
 'Order on ' + esc(r.where) + ' →</a>' + ebayPriceSpan(r) + '</td></tr>';
 }
 }
-h += '</tbody></table>';
+h += '</tbody></table></div>';
 var anyBest = false;
 for (var k = 0; k < rows.length; k++) { if (rows[k].bestPrice) anyBest = true; }
 if (anyBest) {
