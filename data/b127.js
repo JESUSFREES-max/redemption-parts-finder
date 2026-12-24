@@ -1506,8 +1506,18 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coil springs split front (strut) vs rear and by body form; a sagging or broken spring is replaced in axle pairs and the ride height is checked after. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Coil Spring - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front suspension splits by drive form on this truck - 2WD trucks ride on front coil springs, 4WD trucks ride on front leaf springs; the spring is matched to the drive form and spring code fitted, never assumed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31641,31878,31990,32096,32198,32300,32402,32504,32606,32708,32810]);
+], [31641,31878,31990,32096,32198,32300,32402,32504,32606,32708,32810,32912]);
 RPF_REGISTER("g|2123", [
 // Batch1926 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
@@ -1620,8 +1630,18 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the hood is matched to the MD sedan/coupe form; hinge, latch and alignment are counted with a hood swap, and a hood is never closed on a misaligned latch. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Hood - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood is the 1999-2007 Super Duty form; a replacement hood is matched to that form and the hinges, latch and safety catch are counted with it before paint. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31657,31894,32002,32110,32212,32314,32416,32518,32620,32722,32824]);
+], [31657,31894,32002,32110,32212,32314,32416,32518,32620,32722,32824,32926]);
 RPF_REGISTER("g|2163", [
 {
 partId: 'door-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1928,5 +1948,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> bumper brackets/guides split by side and position; a cover that sags or gaps is the brackets and clips proven before the cover is blamed. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Front Bumper Bracket - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front bumper brackets split by side and bend in even light hits - a bumper sitting crooked is the brackets proven before the bumper itself is blamed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31949,31980,32008,32116,32218,32320,32422,32524,32626,32728,32830]);
+], [31949,31980,32008,32116,32218,32320,32422,32524,32626,32728,32830,32933]);

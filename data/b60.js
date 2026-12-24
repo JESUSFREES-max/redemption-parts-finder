@@ -981,8 +981,18 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the cowl panel sits at the windshield base over the wiper linkage and the cabin-air intake; a cowl-area water leak is the cowl drains and the panel seal proven before the windshield seal is blamed. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Cowl Panel - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the cowl panel at the windshield base carries the wiper pivots and the washer nozzles; a cowl-area water leak is the cowl drains and the panel seals proven before the panel is blamed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31679,31916,32025,32133,32235,32337,32439,32541,32643,32745,32847]);
+], [31679,31916,32025,32133,32235,32337,32439,32541,32643,32745,32847,32950]);
 RPF_REGISTER("g|2175", [
 {
 partId: 'wheel-arch-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

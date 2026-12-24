@@ -1322,8 +1322,18 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear door shells are sedan-only on this platform (the coupe has no rear doors) and split by side; the regulator, glass, latch and trim transfer or are counted with the shell. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Rear Door Shell - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear doors split by cab form - SuperCab rear doors are the reverse-opening clamshell form, Crew Cab rear doors are full conventional doors; the cab fitted is the referee, and the two forms never interchange. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31667,32013,32121,32223,32325,32427,32529,32631,32733,32835]);
+], [31667,32013,32121,32223,32325,32427,32529,32631,32733,32835,32938]);
 RPF_REGISTER("g|2134", [
 {
 partId: 'door-handle-exterior', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1434,8 +1444,18 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exterior handles split by door, side and by keyless-entry button form; a handle that pulls free is its carrier proven before the handle alone is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Exterior Door Handle - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exterior handles split by door and by keyed vs keyless form; a handle that pulls free is the handle and its linkage rod clips proven together before a handle is ordered. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31668,31905,32014,32122,32224,32326,32428,32530,32632,32734,32836]);
+], [31668,31905,32014,32122,32224,32326,32428,32530,32632,32734,32836,32939]);
 RPF_REGISTER("g|2165", [
 {
 partId: 'headliner', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

@@ -1411,8 +1411,18 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> emblems split by position and model/trim script; they are adhesive-mounted and are renewed with fresh tape - a badge is matched to the trim fitted. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Emblems & Nameplates - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> emblems split by position (fender, grille, tailgate) and by trim/engine badging - a 7.3L Power Stroke truck carries its own fender badges; emblems are matched to position and trim before ordering. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31677,32023,32131,32233,32335,32437,32539,32641,32743,32845]);
+], [31677,32023,32131,32233,32335,32437,32539,32641,32743,32845,32948]);
 RPF_REGISTER("g|2211", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
@@ -1443,5 +1453,15 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this is an SUV with a liftgate - there is no trunk lid on this vehicle; the closing panel is the liftgate entry. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Trunk Lid - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> a pickup truck has no trunk lid - cargo rides in the open bed under the tailgate entry; no trunk lid exists for this vehicle in any form. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32331,32433,32739]);
+], [32331,32433,32739,32944]);

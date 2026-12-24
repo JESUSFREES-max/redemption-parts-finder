@@ -836,8 +836,18 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> interior bulbs split by position (map, dome, trunk) and base; the LED upgrade is De\'s Pick where a verified LED listing exists - the stock bulb stays listed below it, and bulb-out warnings are checked after any LED swap. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Interior Light Bulbs - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> interior bulbs split by position (dome, map, courtesy, glove box) and each position takes its own verified size. <b>LED upgrade is De\'s Pick direction for every bulb position</b> - the LED row leads once a verified, gate-passing LED listing for the exact size is stocked; the stock bulb stays listed below it. No LED number or listing is printed here until that hunt verifies one. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31652,32001,32105,32207,32308,32410,32513,32615,32717,32819]);
+], [31652,32001,32105,32207,32308,32410,32513,32615,32717,32819,32921]);
 RPF_REGISTER("g|2177", [
 // Batch1931 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 

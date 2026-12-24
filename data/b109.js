@@ -1172,5 +1172,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> the Elantra sedan and coupe close with a trunk lid, not a liftgate - the hatch form is the separate Elantra GT model, catalogued under its own entry. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'liftgate', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Liftgate / Hatch - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Liftgate / Hatch - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> a pickup truck has no liftgate or hatch - the bed closes with a tailgate (see the Tailgate entry); no liftgate exists for this vehicle in any form. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32638,32842]);
+], [32638,32842,32945]);

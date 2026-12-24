@@ -701,5 +701,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> the 2013 MD Elantra has a fixed open grille - no active air flap / grille shutter was fitted to this generation; the active-flap system belongs to later hybrid models. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'grille-shutter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Grille Shutter (Active Air Flap) - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM)', oemPart: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> the 2000 Super Duty has a fixed open grille - no active air flap / grille shutter was fitted to this generation; active grille shutters arrived on Ford trucks more than a decade later. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32415,32805]);
+], [32415,32805,32907]);

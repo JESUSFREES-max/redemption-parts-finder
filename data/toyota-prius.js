@@ -2819,6 +2819,8 @@ partId: 'tie-rod-inner', make: 'Toyota', model: 'Prius', submodel: 'Prius', moto
 title: 'Tie Rod Inner (Rack End) — 2010–2015 Toyota Prius (1.8L Hybrid — Toyota Number HELD, No Separate Factory Listing)',
 oemBrand: 'Toyota spec', oemPart: 'Tie rod inner / rack end (each, by VIN) — number HELD, see companion',
 rows: [
+{ brand: 'Moog', part: 'EV801607 (each, front inner, per side - WITHOUT 17-inch wheels only; cars on 17-inch wheels are not covered by this row)', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fcatalog%2F2013%2Ftoyota%2Fprius%2Fsteering%2Ftie_rod_end.html' },
 { brand: 'Toyota spec', part: 'Tie rod inner / rack end (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota spec', part: 'Tie rod inner / rack end (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
@@ -2859,6 +2861,10 @@ partId: 'strut-mount', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor:
 title: 'Strut Mount (Front) — 2010–2015 Toyota Prius (1.8L Hybrid, Per Side)',
 oemBrand: 'Toyota (OEM)', oemPart: '48609-47040 (2011-12 onward) / 48609-47030 (to 2011-12)',
 rows: [
+{ brand: 'KYB', part: 'SM5665 (each, front, per side - strut mount kit, mount + bearing included; job takes 2)', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fcatalog%2F2013%2Ftoyota%2Fprius%2Fsuspension%2Fstrut_mount.html' },
+{ brand: 'Monroe', part: '906987 (each, front, per side - Strut-Mate mounting kit, bearing + hardware included; crosses Toyota 48609-47030 / 48609-47040; job takes 2)', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fcatalog%2F2013%2Ftoyota%2Fprius%2Fsuspension%2Fstrut_mount.html' },
 { brand: 'Toyota (OEM)', part: '48609-47040 (2011-12 onward) / 48609-47030 (to 2011-12)', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota (OEM)', part: '48609-47040 (2011-12 onward) / 48609-47030 (to 2011-12)', price: '—', where: 'eBay', nolisting: true },
 ],
