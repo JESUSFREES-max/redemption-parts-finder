@@ -832,5 +832,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> Intuitive Parking Assist (front/rear sonar sensors) was an option on this car - a standalone option and part of the Luxury/Ultra Premium packages - not standard equipment, so a car without bumper sensors has no system to repair. On fitted cars the sensors split by corner/centre position and by paint colour. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Park Assist Sensor - 2011-2017 Lexus CT 200h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> parking sensors (where fitted - an option on this car) sit in the front and rear bumper covers and split by position and paint colour; a single dead sensor is swapped corner-to-corner to prove it before ordering, and a system-wide fault is the module/wiring first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31645,31882,31994,32100]);
+], [31645,31882,31994,32100,32202]);

@@ -1564,5 +1564,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rocker panels are the structure below the doors, splitting by side, with trim covers over them on this car. Damage or rust is assessed from the pinch weld and inner structure - a trim cover alone hides, not fixes, a crushed rocker. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rocker-panel', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Rocker Panel - 2011-2017 Lexus CT 200h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rocker/sill panels split by side and are structural at the pinch weld; rust or crush damage here is body work assessed in person, not a bolt-on. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31676,31913,32022,32130]);
+], [31676,31913,32022,32130,32232]);

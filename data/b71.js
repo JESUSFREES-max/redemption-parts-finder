@@ -877,5 +877,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the hard brake lines run from the ECB actuator/master area to each corner with flex hoses at the wheels; lines split by position and a corroded or damaged section is replaced in kind with correctly flared steel line - never a compression fitting on a brake line. Fluid spec is DOT 3 from the factory; DOT 4 is the preferred upgrade pick (never the reverse). (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Steel Brake Line / Line Kit - 2011-2017 Lexus CT 200h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hard lines split by run (front/rear, left/right) and rust at clips and low points first; a line is replaced in the correct flare and material, never compression-fitted. Factory fill is DOT 3 brake fluid - DOT 4 is Redemption\'s preferred fill on cars that call for DOT 3 (one-way rule: never DOT 3 where DOT 4 is specified). (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31639,31988,32094]);
+], [31639,31988,32094,32196]);

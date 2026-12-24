@@ -1165,8 +1165,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front reinforcement is the steel beam behind the cover on the absorber foam - a bent beam is crash damage, replaced not straightened, and the absorber and cover clips are counted with it. Beam mounting is checked square to the rails before the cover goes back on. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Front Bumper Reinforcement - 2011-2017 Lexus CT 200h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the reinforcement bar behind the front cover is a crash part - a bent bar is replaced, never straightened for reuse, and the absorber foam and brackets are counted with it. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31662,31899,32007,32115]);
+], [31662,31899,32007,32115,32217]);
 RPF_REGISTER("g|2171", [
 {
 partId: 'body-side-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

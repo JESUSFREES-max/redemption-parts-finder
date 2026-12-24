@@ -902,8 +902,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> hood hinges split by side and set the panel\'s rear height and gap; a bent hinge from a front impact shows as a hood that sits high at the cowl on one side. Hinges are replaced in the side fitted, marked before removal so the panel returns to its gaps. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Hood Hinges - 2011-2017 Lexus CT 200h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood hinges split by side; a hood that sits high or shifts at the rear is a bent hinge, usually from the hood being forced or lifted by wind - the hinge is matched by side before ordering. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31658,31895,32003,32111]);
+], [31658,31895,32003,32111,32213]);
 RPF_REGISTER("g|2154", [
 {
 partId: 'seat-belt-buckle', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

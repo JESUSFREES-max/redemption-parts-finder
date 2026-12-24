@@ -994,3 +994,27 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: every engine in this range is timing-CHAIN driven - there is no timing belt fitted on this range to buy; the chain and its kit are listed under their own timing-chain entries. Confirm by VIN before ordering.'
 }
 ], [31025,31147,31344]);
+RPF_REGISTER("g|2198", [
+// Batch1933 entries - 2017-2022 Honda CR-V ONLY. CURRENT CAR continuation build. Grey only unless noted.
+
+{
+partId: 'grille-shutter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Grille Shutter (Active Air Flap) - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Grille Shutter (Active Air Flap) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the active grille shutter on this car sits behind the front grille and opens and closes to manage airflow and warm-up; it is condemned on shutter-motor or shutter-position faults, a shutter stuck closed (overheating risk) or stuck open, or physical damage to the vanes and frame - not on appearance alone; the shutter is serviced as a front-grille-area assembly on this range, so confirm the exact form by VIN. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Grille Shutter (Active Air Flap) - 2011-2017 Lexus CT 200h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Grille Shutter (Active Air Flap) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no active grille shutter was verified for this car in a primary Lexus source in this build, so this entry is held rather than declared - the grille on this generation is a fixed spindle form in the sources read. If a shutter fault is suspected, the bumper/grille area is inspected for an actuator first. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31736,32193]);
