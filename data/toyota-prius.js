@@ -1129,10 +1129,14 @@ partId: 'pcv-valve', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor:
 title: 'PCV Valve — 2012–2017 Toyota Prius v (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '12204-37010',
 rows: [
-{ brand: 'Toyota (OEM)', part: '12204-37010', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '12204-37010', price: '—', where: 'eBay', nolisting: true }
+{ brand: 'Standard Motor Products', part: 'V512', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B009B4A19Q?tag=redemptionm06-20' },
+{ brand: 'Standard Motor Products', part: 'V512', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius_V%2FStandard%2FPCV_Valve%2F2012%2FSIV512.html' },
+{ brand: 'Toyota', part: '12204-37010', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/315240577489?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
-companion: 'Toyota <b>12204-37010</b> — EPC PNC 12204 for the ZVW41, verified in this car\'s own EPC (the same number as the Gen3 liftback, but confirmed here, not assumed). A sticking PCV feeds this engine family\'s oil-use and EGR carbon problems, so it is cheap insurance on a high-mile car. No verified specific listing yet — grey rows.'
+companion: 'Toyota <b>12204-37010</b> — EPC PNC 12204 for the ZVW41: Toyota\'s catalogue 225410 for this car lists this number, and only this number, for the whole production run (2011-09 → 2018-11) — the same number as the Gen3 liftback, but confirmed in this car\'s own catalogue, not assumed. It screws into the valve-cover ventilation case under the intake manifold — easiest to reach with the manifold off (the EGR-service moment); 20 N·m with thread adhesive. A sticking PCV feeds this engine family\'s oil-use and EGR carbon problems, so it is cheap insurance on a high-mile car. The same valve is sold as <b>Standard Motor Products V512</b>, <b>Beck/Arnley 045-0433</b> and <b>Gates EMH930</b>; GM\'s number for it is <b>19185487</b>.'
 },
 {
 partId: 'transmission-fluid', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
