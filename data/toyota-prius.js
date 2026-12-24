@@ -241,11 +241,14 @@ partId: 'pcv-valve', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: '
 title: 'PCV Valve — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '12204-37010',
 rows: [
+{ brand: 'Standard Motor Products', part: 'V512', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B009B4A19Q?tag=redemptionm06-20' },
+{ brand: 'Standard Motor Products', part: 'V512', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FStandard%2FPCV_Valve%2F2010%2FSIV512.html' },
 { brand: 'Toyota', part: '12204-37010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+12204-37010+PCV+Valve&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Toyota', part: '12204-37010', price: '—', where: 'Amazon', nolisting: true }
+url: 'https://www.ebay.com/itm/315240577489?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
-companion: 'Toyota <b>12204-37010</b>. It screws into the valve-cover ventilation case under the intake manifold — easiest to reach with the manifold off (the EGR-service moment); 20 N·m with thread adhesive. A sticking PCV feeds this engine\'s known oil-use and EGR carbon problems, so it is cheap insurance on a high-mile car.'
+companion: 'Toyota <b>12204-37010</b>. It screws into the valve-cover ventilation case under the intake manifold — easiest to reach with the manifold off (the EGR-service moment); 20 N·m with thread adhesive. A sticking PCV feeds this engine\'s known oil-use and EGR carbon problems, so it is cheap insurance on a high-mile car. The same valve is sold as <b>Standard Motor Products V512</b>, <b>Beck/Arnley 045-0433</b> and <b>Gates EMH930</b>; GM\'s number for it is <b>19185487</b>.'
 },
 {
 partId: 'water-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
