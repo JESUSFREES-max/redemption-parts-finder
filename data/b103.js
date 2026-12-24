@@ -1084,5 +1084,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> buckles split by seat position and side and carry the belt-warning switch on front forms; a buckle that will not latch or that falsely reports unbuckled is the buckle and its switch wiring proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt-buckle', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Seat Belt Buckle - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Seat Belt Buckle - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> buckles split by seating position and cab form; a buckle that will not latch or releases falsely is replaced, never repaired - buckles are life-safety parts. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31692,32044,32146,32248,32347,32452,32554,32656,32758,32857]);
+], [31692,32044,32146,32248,32347,32452,32554,32656,32758,32857,32963]);

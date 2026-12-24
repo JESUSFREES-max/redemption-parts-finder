@@ -1522,5 +1522,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> mirror caps split by side and by turn-signal form; the cap is matched to the mirror fitted and is paint-to-match on most forms. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mirror-cap', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Side Mirror Cover / Cap - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Side Mirror Cover / Cap - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> mirror caps split by mirror form (standard vs telescoping trailer-tow) and by finish; a cap is matched to the mirror fitted, never by outline alone. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31717,31960,32069,32171,32273,32372,32477,32579,32681,32783,32882]);
+], [31717,31960,32069,32171,32273,32372,32477,32579,32681,32783,32882,32988]);

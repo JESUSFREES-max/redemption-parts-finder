@@ -1432,5 +1432,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> mud guards split by corner and body form and are fitted as sets per axle on equipped cars; the guard is matched to the fender/liner form fitted. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mud-guards', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Mud Guards / Splash Guards - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Mud Guards / Splash Guards - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> mud guards split by front vs rear and by single vs dual rear wheel; guards are matched to the wheel form fitted. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31712,31955,32064,32166,32268,32367,32472,32574,32676,32778,32877]);
+], [31712,31955,32064,32166,32268,32367,32472,32574,32676,32778,32877,32983]);

@@ -1288,5 +1288,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a sunshade is matched to the MD windshield size/form; a fitted shade protects the dash and wheel - it is sized to this windshield, not a universal guess. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunshade', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Windshield Sunshade - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Windshield Sunshade - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a sunshade is a universal accessory matched to the windshield size of this cab; no Ford OE part number exists for a sunshade for this truck. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31727,32181,32283,32487,32589,32691,32793,32895]);
+], [31727,32181,32283,32487,32589,32691,32793,32895,32998]);

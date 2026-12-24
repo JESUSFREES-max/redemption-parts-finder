@@ -930,5 +930,15 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> running boards split by board form and bracket build for this generation; the brackets fitted are the referee, and boards are fitted in pairs by side kit. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2018). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Running Boards / Side Steps - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Running Boards / Side Steps - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> factory running boards / side steps split by cab form (regular, SuperCab, Crew Cab lengths) and by board vs tube-step form; a loose step is the brackets and mounts proven before the step is blamed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31713,32065,32167,32368,32473,32575,32677,32779]);
+], [31713,32065,32167,32368,32473,32575,32677,32779,32984]);

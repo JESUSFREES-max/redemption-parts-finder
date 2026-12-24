@@ -1705,5 +1705,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the antenna splits by form (roof mast vs fin) and equipment (satellite/navigation forms); poor reception is the mast/base and its cable proven before the head unit is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Antenna Mast - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the antenna mast is the fender-mounted fixed mast form; poor reception is the mast, the cable and the radio ground proven in that order before a mast is blamed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31716,31959,32068,32170,32272,32371,32476,32578,32680,32782,32881]);
+], [31716,31959,32068,32170,32272,32371,32476,32578,32680,32782,32881,32987]);

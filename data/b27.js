@@ -907,5 +907,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the interior mirror splits by manual vs electrochromic form and by any compass/display equipment; a mirror that will not stay set is its mount proven before the mirror is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rearview-mirror', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Interior Rearview Mirror - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Interior Rearview Mirror - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the interior mirror splits by plain vs electrochromic/auto-dim form and by mount; a mirror that will not stay set is the mount and the set screw proven before the mirror is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31687,32033,32141,32243,32345,32447,32549,32651,32753,32855]);
+], [31687,32033,32141,32243,32345,32447,32549,32651,32753,32855,32958]);

@@ -886,5 +886,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a portable jump starter for this 1.8L gasoline car is sized by cranking output for a small gasoline engine and kept charged; it is a get-home tool - a car that repeatedly needs it has a battery/charging fault to diagnose, not a bigger booster to buy. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'jump-starter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Portable Jump Starter - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Portable Jump Starter - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a portable jump starter is a universal 12V accessory - on this diesel the starter draw is high (two batteries, glow plugs), so the unit must be rated for large diesel cranking; the truck jump-starts at its 12V batteries, never at any other point. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31729,32183,32285,32489,32591,32693,32795,32897]);
+], [31729,32183,32285,32489,32591,32693,32795,32897,33000]);

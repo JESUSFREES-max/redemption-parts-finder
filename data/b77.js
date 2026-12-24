@@ -822,5 +822,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the SRS module is matched exactly to the vehicle equipment and must be programmed/coded to the car; any deployed system counts every deployed device and the module together - this is specialist safety work, never a used-module shortcut. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Airbag Module - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the airbag (SRS) module is matched to the truck\'s exact SRS form and is never swapped between trucks as a test; SRS faults are proven by code and wiring before a module is condemned - modules are life-safety parts. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31705,31945,32057,32159,32261,32360,32465,32567,32669,32771,32870]);
+], [31705,31945,32057,32159,32261,32360,32465,32567,32669,32771,32870,32976]);
