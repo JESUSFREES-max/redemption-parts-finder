@@ -559,8 +559,18 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> all US cars of this generation are automatic - the part is a flexplate, split by engine (2.4/2.0T vs 3.3 V6); ring-gear damage is the starter and its engagement proven before the plate is condemned. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2013). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Flywheel / Flexplate - 2013 Hyundai Elantra (HELD)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> automatic cars take a flexplate and manual cars take a flywheel - the transmission fitted is the referee; a cracked flexplate or a worn ring gear is proven with the transmission out before parts are ordered. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31648,31997,32305,32407,32510,32612,32714]);
+], [31648,31997,32305,32407,32510,32612,32714,32816]);
 RPF_REGISTER("g|2192", [
 {
 partId: 'phone-mount', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

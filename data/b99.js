@@ -1209,8 +1209,18 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear bar is matched to the UM form; tow-hitch fitment changes the bar on some cars - the bar fitted is the referee. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2014). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Rear Bumper Reinforcement - 2013 Hyundai Elantra (HELD)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear reinforcement is matched to the body form and is crash structure - replaced, never straightened, after an impact. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31663,31900,32009,32117,32219,32321,32423,32525,32627,32729]);
+], [31663,31900,32009,32117,32219,32321,32423,32525,32627,32729,32831]);
 RPF_REGISTER("g|2195", [
 {
 partId: 'cargo-organizer', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

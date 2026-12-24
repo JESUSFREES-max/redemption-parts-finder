@@ -784,8 +784,18 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> mirror glass splits by side and by heated/blind-spot fitment; the glass fitted is matched by side and options before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2015). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Side Mirror Glass - 2013 Hyundai Elantra (HELD)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> mirror glass splits by side and by heated vs unheated form; the glass alone is replaceable when only the glass is broken - it is matched to the mirror fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31686,31923,32032,32140,32242,32344,32446,32548,32650,32752]);
+], [31686,31923,32032,32140,32242,32344,32446,32548,32650,32752,32854]);
 RPF_REGISTER("g|2193", [
 {
 partId: 'jump-starter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

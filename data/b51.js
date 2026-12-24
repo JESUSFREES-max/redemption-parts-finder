@@ -632,5 +632,15 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this is an SUV, not a pickup - there is no tailgate on this vehicle; the rear closing panel is the liftgate entry. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tailgate', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Tailgate (Truck) - 2013 Hyundai Elantra (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this is a passenger car - it has no truck tailgate; the sedan/coupe close with a trunk lid and the hatch form is the separate Elantra GT. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32333,32435,32537,32639,32741]);
+], [32333,32435,32537,32639,32741,32843]);

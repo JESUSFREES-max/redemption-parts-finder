@@ -681,3 +681,25 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: rear axle fluid on this car is covered in the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29652,30100]);
+RPF_REGISTER("g|2214", [
+{
+partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Grille Shutter (Active Air Flap) - 2014-2018 Subaru Forester (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> the SJ Forester has a fixed open grille - there is no active grille shutter / air flap fitted on this generation. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'grille-shutter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Grille Shutter (Active Air Flap) - 2013 Hyundai Elantra (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> the 2013 MD Elantra has a fixed open grille - no active air flap / grille shutter was fitted to this generation; the active-flap system belongs to later hybrid models. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [32415,32805]);

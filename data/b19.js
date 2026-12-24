@@ -756,5 +756,15 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil pump is chain-driven at the front of the block (2.4/2.0T) or in the V6 sump drive; low oil pressure is the pickup screen, the pressure switch and bearing wear proven before the pump is condemned. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2012). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pump', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Oil Pump - 2013 Hyundai Elantra (HELD)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pump is driven off the crank on the Nu engine and is replaced as part of front-cover work; low oil pressure is the pressure, the pickup screen and the oil itself proven before the pump is condemned. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31651,31888,32000,32089,32191,32295,32397,32497,32599,32701]);
+], [31651,31888,32000,32089,32191,32295,32397,32497,32599,32701,32803]);

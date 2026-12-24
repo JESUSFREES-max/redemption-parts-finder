@@ -1036,5 +1036,15 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this generation was sold in the US with gasoline engines only (2.4 GDI, 2.0 turbo, 3.3 V6) - gasoline engines take spark plugs, not glow plugs; glow plugs are diesel-only. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'glow-plugs', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Glow Plugs - 2013 Hyundai Elantra (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> the 2013 US Elantra was sold with gasoline engines only (1.8L Nu MPI) - gasoline engines take spark plugs, not glow plugs; glow plugs are diesel-only. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32292,32394,32496,32598,32700]);
+], [32292,32394,32496,32598,32700,32802]);
