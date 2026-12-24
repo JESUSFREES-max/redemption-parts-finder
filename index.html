@@ -346,6 +346,11 @@ background: #ffffff; color: #0f2439; cursor: pointer;
 margin-top: 12px; border: 1.5px solid #b45309; background: #fffbeb;
 border-radius: 10px; padding: 11px 14px; font-size: 13.5px; color: #78350f;
 }
+.split-warn {
+margin-top: 12px; border: 2px solid #dc2626; background: #fef2f2;
+border-radius: 10px; padding: 11px 14px; font-size: 14px; color: #7f1d1d;
+}
+.nic-search a.order-btn { margin: 0 6px 8px 0; }
 .fits-banner {
 margin-top: 12px; border: 1.5px solid #059669; background: #ecfdf5;
 border-radius: 10px; padding: 11px 14px; font-size: 13.5px; color: #065f46;
@@ -758,7 +763,7 @@ var CATEGORIES = [
 // First user: C-HR rear brake pads (build-date split, both pads verified
 // from Toyota's Fast Moving Parts Catalog: 04466-10010 to 05/2018
 // production, 04466-F4010 from 06/2018, Japan-built ZGX10).
-var RPF_BUILD = '5eb405830b51';
+var RPF_BUILD = '811ccc11e4ce';
 var VERIFIED = [];
 // ================= ON-DEMAND CATALOG (page split, 2026-12-17) =================
 // The catalog no longer rides inside this page. Each vehicle's entries
@@ -2401,12 +2406,26 @@ var p = researchPageFor(e);
 if (!p) return '';
 return '<a class="research-btn" href="' + p.url + '">\u{1F4D6} FULL RESEARCH \u2192</a>';
 }
+// PRODUCTION-SPLIT WARNING (De, 2026-12-23 — "I don't see a warning in
+// red about buying part at the cut off date"): an entry whose part
+// splits mid-production (a build-date cutoff) carries a `splitWarning`
+// field, and it renders as a RED banner at the top of the entry's
+// part-number/options area — where the buyer decides — never as fine
+// print down in the companion. First applications: the Ioniq
+// grille-shutter (May 2018 split) and the C-HR rear brake pads
+// (June 2018 split). Any future split entry gets the same treatment
+// by adding the field.
+function splitWarnHtml(e) {
+if (!e.splitWarning) return '';
+return '<div class="split-warn">⚠️ ' + e.splitWarning + '</div>';
+}
 function renderVerified(e) {
 var h = e.demo ? '<p style="margin:12px 0 0;"><span class="demo-badge">Demo entry — the finished format</span></p>' : '';
 h += '<div style="font-size:14.5px; font-weight:800; color:#0f2439; margin-top:8px;">' + esc(e.title) + '</div>';
 h += pickBoxHtml(e);
 h += fitVerdictHtml(e);
 h += verifyLineHtml(e);
+h += splitWarnHtml(e);
 if (!e.qualifier) {
 h += variantHtml(e, null);
 } else {
@@ -2481,6 +2500,53 @@ h += renderVerified(entries[k]);
 fitVerdictScopeOnly = false;
 return h;
 }
+// NOT-IN-CATALOG PARTNER SEARCHES (De, 2026-12-23 — "it could at
+// least have it so it's search bar ready in our monetized partners"
+// / "Light blue why isn't it there?!!!!"): the not-in-catalog panel
+// is not a dead end. It carries the same LIGHT-BLUE prefilled search
+// buttons the no-listing rows carry, built by tealSearchUrl() from
+// the visitor's selected vehicle + this part's name, so each search
+// lands prefilled at a monetized partner: Amazon (tag
+// redemptionm06-20), CarParts.com (Rakuten deeplink), eBay (campid
+// 5339257663). Labelled as searches, never dressed as listings. ECS
+// Tuning has no fabricable tracked search URL (see the teal
+// standard), so it is not offered here.
+function nicSearchHtml(part) {
+var veh = ((vehicle.year ? vehicle.year + ' ' : '') + (vehicle.make || '') + ' ' + (vehicle.model || '')).replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
+var stores = ['Amazon', 'CarParts.com', 'eBay'];
+var btns = '';
+for (var i = 0; i < stores.length; i++) {
+var u = tealSearchUrl({ brand: '', part: veh, where: stores[i] }, part ? part.name : '');
+if (u) btns += '<a class="order-btn search" href="' + u + '" target="_blank" rel="noopener sponsored">Search ' + stores[i] + ' for this part →</a>';
+}
+if (!btns) return '';
+return '<br><b>Or search our partner stores for it right now</b> — each button opens the store with your vehicle and this part already filled in:<br><br>' +
+'<span class="nic-search">' + btns + '</span>' +
+'<p class="order-note"><span class="search-key"></span><strong>Light-blue button (teal edge)</strong> = a prefilled search at that store — it opens the store with this exact part already searched (your vehicle + the part name), so you can check the live results yourself. It is a search, not a listing — only a green button means a verified live listing.</p>' +
+'<p class="affiliate-disclosure"><strong>Affiliate disclosure:</strong> These search buttons are affiliate links to Amazon, CarParts.com and eBay. If you buy through one, Redemption Mobile Service may earn a commission on the qualifying purchase — at no extra cost to you.</p>';
+}
+// SPLIT-LOAD GUARD (2026-12-23): the catalog loads per model, on
+// demand. A render that lands before the picked vehicle's data file
+// has arrived must say "loading" — never "not in the catalog" — and
+// must re-render when the file lands (see the guard in renderResult).
+// Returns the pending model key, or '' when nothing is pending (or
+// when there is no loader at all — the monolith, where this is
+// inert). A model with no file in the manifest is never pending:
+// rpfLoadKey registers it loaded-empty on first ask.
+function pendingModelKey() {
+if (typeof RPF_LOADED === 'undefined' || typeof RPF_MANIFEST === 'undefined' ||
+typeof rpfLoadModel !== 'function' || typeof rpfKey !== 'function') return '';
+var mk = vehicle.make, md = vehicle.model;
+if (!mk || !md) {
+var sm = document.getElementById('selMake'), so = document.getElementById('selModel');
+if (sm && so && sm.value && so.value) { mk = sm.value; md = so.value; }
+}
+if (!mk || !md) return '';
+var key = rpfKey(mk, md);
+if (RPF_LOADED[key]) return '';
+if (!RPF_MANIFEST[key]) return '';
+return key;
+}
 function renderResult(scroll) {
 saveRpfState();
 ixShownKeys = {};
@@ -2494,14 +2560,30 @@ h += '<p style="font-size:13px; color:#475569; margin:4px 0 0;">Category: ' + es
 if (currentEntries.length) {
 h += renderEntrySet(currentEntries);
 } else {
-if (currentPartId === 'car-battery-12v') {
+var pKey = pendingModelKey();
+if (pKey) {
+var pMk = vehicle.make || (document.getElementById('selMake') || {}).value || '';
+var pMd = vehicle.model || (document.getElementById('selModel') || {}).value || '';
+var pPid = currentPartId;
+h += '<div class="building-box"><b>Loading your vehicle\'s catalog — one moment…</b><br><br>' +
+'The parts for your ' + esc(vehicle.label || (pMk + ' ' + pMd)) + ' are still loading, so it is too early to say whether this part is in the catalog. This updates by itself the moment the catalog arrives — no need to tap again.</div>';
+rpfLoadModel(pMk, pMd, function () {
+if (currentPartId !== pPid) return;
+if ((!vehicle.make || !vehicle.model) && typeof onYmmChangeNow === 'function') onYmmChangeNow();
+if (currentPartId !== pPid) return;
+currentEntries = findPartEntries(pPid);
+currentEntry = currentEntries[0] || null;
+renderResult(false);
+});
+} else if (currentPartId === 'car-battery-12v') {
 h += '<div class="building-box"><b>Find your battery\'s group size first \u2014 it\'s printed on the battery you already have.</b><br><br>' +
 'Every car battery carries a <b>group size</b> code on its top label \u2014 that code is the battery\'s shape, size and terminal layout, and it\'s the one thing that has to match exactly. Common ones: <b>24F</b> and <b>35</b> (many Toyotas, Nissans and Subarus) \u00b7 <b>51R</b> (smaller Hondas) \u00b7 <b>H5 (47)</b> and <b>H6 (48)</b> (many newer cars, GM and Ford) \u00b7 <b>94R (H7)</b> (trucks and bigger SUVs) \u00b7 <b>25</b> (Subaru Outback).<br><br>' +
 'Pick your vehicle in Step 1 and we\'ll look up the verified size for it \u2014 battery lookups already in the catalog are marked <b>\u2713 In catalog</b> in Step 2. Not sure what yours says? Text De a photo of the battery\'s top label at <a href="sms:13607728205">360-772-8205</a> and he\'ll read it for you \u2014 or book a battery service call and he\'ll bring the right one.</div>';
 } else if (vehicle.label) {
 h += '<div class="building-box"><b>This part isn\'t in the catalog for your ' + esc(vehicle.label) + ' yet.</b><br><br>' +
 'Every number on this page is verified against the manufacturer\'s catalog before it\'s published, and this one hasn\'t been verified for your vehicle yet \u2014 De is adding verified parts every day. Parts that <i>are</i> verified for your vehicle are marked <b>\u2713 In catalog</b> in Step 2.<br><br>' +
-'<b>Fastest way to the exact number:</b> text a photo of the part \u2014 or of the VIN sticker on your driver\'s door jamb \u2014 to De at <a href="sms:13607728205">360-772-8205</a> and he\'ll get you the exact part number for your vehicle.</div>';
+'<b>Fastest way to the exact number:</b> text a photo of the part \u2014 or of the VIN sticker on your driver\'s door jamb \u2014 to De at <a href="sms:13607728205">360-772-8205</a> and he\'ll get you the exact part number for your vehicle.' +
+nicSearchHtml(part) + '</div>';
 } else {
 h += '<div class="building-box"><b>Pick your vehicle in Step 1 first</b> \u2014 parts with a verified entry for it are marked <b>\u2713 In catalog</b> in Step 2.<br><br>' +
 'If this part isn\'t marked for your vehicle, it hasn\'t been verified for it yet \u2014 every number here is checked against the manufacturer\'s catalog before it\'s published, and De is adding verified parts every day.<br><br>' +

@@ -15,6 +15,7 @@ companion: 'The engine radiator — the big one in the cooling stack. Hyundai nu
 partId: 'grille-shutter', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
 title: 'Grille Shutter / Active Air Flap — 2017–2022 Hyundai Ioniq Hybrid',
 oemBrand: 'Hyundai (OEM)', oemPart: '86951-G2050 / 86952-G2050 (flaps) · 86967-G2000 / 86967-G2050 (LH actuator) · 86968-G2000 / 86968-G2050 (RH actuator)',
+splitWarning: '<b>PRODUCTION SPLIT — MAY 2018.</b> Check the build date on your driver-door jamb <b>BEFORE</b> you order. Built before 05/2018 → <b>G2000</b> flaps (86951 / 86952) and actuators (86967 LH / 86968 RH). Built 05/2018 or later → <b>G2050</b>. The wrong side of this split does not fit.',
 rows: [
 { brand: 'Hyundai (OEM)', part: '86952-G2000EB (RH flap assembly, glossy black — GENUINE Hyundai part, eBay item 305986372612; $142.50 + shipping when checked 2026-12-23)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/305986372612?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },

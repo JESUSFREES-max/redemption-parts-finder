@@ -3,6 +3,7 @@ RPF_REGISTER("toyota|c-hr", [
 partId: 'rear-brake-pads', make: 'Toyota', model: 'C-HR', y0: 2019, y1: 2022,
 title: 'Rear Brake Pads — 2019–2022 Toyota C-HR (2.0L)',
 oemBrand: 'Toyota (OEM)', oemPart: '04466-F4010',
+splitWarning: '<b>PRODUCTION SPLIT — JUNE 2018.</b> Check the build date on your driver-door jamb <b>BEFORE</b> you order. US C-HRs are Japan-built, and Toyota changed the rear pad shape in June 2018 production. Built June 2018 or later → <b>04466-F4010</b> (the entry below). Built before June 2018 → <b>04466-10010</b>. The two pads look similar but do <b>not</b> interchange.',
 rows: [
 { brand: 'Toyota (OEM)', part: '04466-F4010', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327071579523?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
