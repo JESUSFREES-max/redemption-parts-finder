@@ -973,3 +973,35 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a sway (stabilizer) bar link number for the 2026 car, or separates link part numbers by axle. Verified architecture only: double-joint spring strut front / five-link rear (press release) — links are bought by axle and VIN, and M50 chassis tuning is not assumed to share the 30 link. Grey rows are placeholders only.'
 }
 ], [20605,22504,22544,22584,22627]);
+RPF_REGISTER("g|2147", [
+{
+partId: 'window-switch', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Power Window Switch - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power window switches ARE fitted on every form in this range (master switch on the driver door, single switches at the other doors); no switch number was verified in this build, so none is printed - a switch is condemned on proven signal evidence at that switch. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Power Window Switch - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the master switch on the driver door and the individual door switches are separate parts that split by trim and auto-function; no switch number was verified in a primary Honda catalog in this build. Switch failure is proven by swapping the command test at the motor (power and ground present with a known-good switch command) before a switch is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Power Window Switch - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the master switch on the driver door commands all windows; a single dead window from both switches is downstream (motor/regulator), while all-dead from the master with working individual switches is the master switch or its lock button. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31685,32031,32139]);

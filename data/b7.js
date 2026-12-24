@@ -736,3 +736,35 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971819429</b> (later forms 971819429B / 976819429 / 9A7819429) is verified in this catalog for the 971 at 2017-2024, with MANN-FILTER FP 32 007 (FreciousPlus) recorded there as the maker cross for the biofunctional carbon element. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s cabin filter (97057362300, MANN CUK 22 005) is a different size and does not fit the 971. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23123,23225,23242,23584,24267,24307,24317]);
+RPF_REGISTER("g|2116", [
+{
+partId: 'interior-light-bulb', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Interior Light Bulbs - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> interior bulbs ARE fitted on every form in this range (map, dome and cargo positions); no bulb number was verified in this build, so none is printed. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matched to this car\'s verified bulb size is owed as the De\'s Pick row for this entry, ahead of the stock bulb - the LED hunt is owed behind the best-value gate. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Interior Light Bulbs - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> interior bulbs on this car (map, dome, cargo and vanity positions) split by position and socket, and no bulb number was verified in a primary Honda source in this build. An LED upgrade is the house pick for this slot once a listing is verified to the best-value gate - the LED row is owed, and the stock bulb for the position fitted is matched by the bulb removed, never by appearance alone. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Interior Light Bulbs - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> interior lamps split by position - front map lights, front and rear dome/room lamps, vanity, door courtesy/stepwell and luggage-compartment lamps use different small wedge and festoon bulbs, and the LED upgrade pick for this entry must match the bulb fitted, position by position. Published aftermarket charts for this car conflict on the dome and vanity sizes, so the bulb is read off the old bulb before ordering - the LED pick leads once its size is verified, the stock bulb stays listed below it. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31652,32001,32105]);

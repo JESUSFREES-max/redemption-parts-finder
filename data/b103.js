@@ -862,7 +862,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range is a conventional front-engine truck with a separate rear differential - there is no rear transaxle or e-motor fitted on this range, so there is no rear transaxle / e-motor fluid to buy; the rear axle uses rear differential fluid, listed under its own entry. Confirm by VIN before ordering.'
 }
 ], [31115,31301]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2122", [
 {
 partId: 'hood-hinges', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Hinges - 2017-2022 Honda CR-V (HELD)',
@@ -892,5 +892,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> hood hinges split by side and bend in even light front impacts - a hood that sits high or shifted at the cowl is a hinge, not an adjustment; no hinge number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Hood Hinges - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood hinges split by side and set the panel\'s rear height and gap; a bent hinge from a front impact shows as a hood that sits high at the cowl on one side. Hinges are replaced in the side fitted, marked before removal so the panel returns to its gaps. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31658,31895,32003]);
+], [31658,31895,32003,32111]);

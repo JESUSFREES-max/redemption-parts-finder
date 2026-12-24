@@ -2346,5 +2346,545 @@ rows: [
 { brand: 'Lexus', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> side mirrors ARE fitted (left and right are different assemblies, with turn-signal, heating and memory variants on this generation); no mirror assembly number for either side was verified in this build - a damaged mirror is matched by side and by the car\'s mirror equipment, then ordered by VIN. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glow-plugs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Glow Plugs - 2011 Lexus RX 450h (NOT EQUIPPED)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Glow Plugs - NOT EQUIPPED on 2011 Lexus RX 450h',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Glow Plugs - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Glow Plugs - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car is a gasoline spark-ignition hybrid (3.5L 2GR-FXE V6) - it has spark plugs, not glow plugs; glow plugs are diesel-only and no diesel version of this car exists. There is no glow plug, glow relay or wait-to-start lamp to order. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1963-1966): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'oil-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Oil Pump - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the engine oil pump is driven inside the timing case on the 2GR-FXE; a low-oil-pressure diagnosis on this engine starts with oil level, the correct 0W-20 and the filter, and oil pressure is measured with a gauge before the pump is condemned - pump failure is rare next to a clogged pickup or a worn engine. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Oil Gallery Gasket - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil gallery and VVT oil passage sealing on the 2GR-FXE is by formed gaskets and O-rings that split by location on the heads and timing case. An oil seep is traced to the exact joint before a gasket is ordered - a valve-cover or timing-cover seep mimics a gallery leak. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Grille Shutter (Active Air Flap) - 2011 Lexus RX 450h (NOT EQUIPPED)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED on 2011 Lexus RX 450h',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the grille on this generation is fixed - no active air flap, shutter or shutter actuator is fitted to the 2011 RX 450h in any Lexus release, brochure or option list for this car. An overheating or A/C complaint is never a shutter fault here; start with coolant level, fans and the hybrid inverter cooling circuit. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1963-1966): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'brake-drum', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Brake Drum - 2011 Lexus RX 450h (NOT EQUIPPED)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Brake Drum - NOT EQUIPPED on 2011 Lexus RX 450h',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Brake Drum - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Brake Drum - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> service brakes are discs at all four wheels (ventilated front, solid rear) - no service brake drum is fitted and no drum should ever be sold for this car. The only drum surface is the small parking-brake drum cast into the inside of the rear rotor hat (drum-in-disc), serviced with the parking-brake shoes, not as a brake drum. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1963-1966): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'parking-brake-cable', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Parking Brake Cable - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the parking brake is a foot pedal (press to set, press again to release) acting by cable on drum-in-disc shoes inside the rear rotor hats - it is not an electric parking brake, so there is no EPB motor or switch pack. Pedal travel spec is 5-8 clicks and shoe lining wear limit is 1.0 mm; cables split by side and a stretched or seized cable shows as uneven shoe drag. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Steel Brake Line / Line Kit - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hard brake lines run from the ECB actuator/master area to each corner with flex hoses at the wheels; lines split by position and a corroded or damaged section is replaced in kind with correctly flared steel line - never a compression fitting on a brake line. Fluid spec is DOT 3 from the factory; DOT 4 is the preferred upgrade pick (never the reverse). (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Intermediate Steering Shaft - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> steering is electric power steering (rack-and-pinion with electric assist) - there is no hydraulic pump, fluid reservoir or pressure hose on this car. The column connects to the rack through an intermediate shaft, and a clunk/rattle from that shaft on this generation is a known complaint (Lexus TSB L-SB-0026-11) - check the shaft before condemning the rack or the EPS motor. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Coil Spring - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil springs are fitted front and rear - inversely wound coils on the front MacPherson struts and coils on the rear double-wishbone suspension, splitting front vs rear and by drive form. A broken or sagging spring is matched by corner and side before ordering. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'leaf-spring', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Leaf Spring - 2011 Lexus RX 450h (NOT EQUIPPED)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Leaf Spring - NOT EQUIPPED on 2011 Lexus RX 450h',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Leaf Spring - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Leaf Spring - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> suspension is coil springs at all four corners - MacPherson struts in front and a double-wishbone rear - so no leaf spring is fitted front or rear. A sagging corner is a coil spring, strut/shock or rear control-arm bushing diagnosis, not a leaf. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1963-1966): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'horn', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Horn - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the horn is sounded from the steering-wheel pad and a dead horn is tested for power and ground at the horn, then the clock spring and relay, before parts are ordered. The horn count/tone arrangement was not verified in a primary Lexus source in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear View Camera - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a backup camera was available on the 2011 car in two forms - a display in the inside rearview mirror, or the wide-view camera on the centre display with the Navigation Package - and was not fitted to every car, so the camera form fitted is confirmed first. A dead image is the camera, its harness at the liftgate hinge, or the display, tested in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Park Assist Sensor - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Intuitive Parking Assist (front/rear sonar sensors) was an option on this car - a standalone option and part of the Luxury/Ultra Premium packages - not standard equipment, so a car without bumper sensors has no system to repair. On fitted cars the sensors split by corner/centre position and by paint colour. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-hanger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Exhaust Hanger / Insulator - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the exhaust hangs on rubber insulators at set points along the system, splitting by position. A sagging or drumming exhaust is a torn insulator - the position fitted is matched before ordering, and a hanger is never welded solid. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Flywheel / Flexplate - 2011 Lexus RX 450h (NOT EQUIPPED)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Flywheel / Flexplate - NOT EQUIPPED on 2011 Lexus RX 450h',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Flywheel / Flexplate - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Flywheel / Flexplate - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no conventional flywheel or flexplate is fitted - a flexplate exists to bolt an engine to a torque converter, and this hybrid has no torque converter; the engine couples to the hybrid transaxle through a two-step flywheel damper that absorbs start/stop vibration. A rattle at engine start/stop is the damper or transaxle input, diagnosed as hybrid-transaxle work. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1963-1966): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'driveshaft', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Driveshaft / Prop Shaft - 2011 Lexus RX 450h (NOT EQUIPPED)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Driveshaft / Prop Shaft - NOT EQUIPPED on 2011 Lexus RX 450h',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Driveshaft / Prop Shaft - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Driveshaft / Prop Shaft - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no propeller shaft on this car in either drive form - the AWD car drives its rear wheels with a separate rear electric motor-generator (MGR), which Lexus states eliminates the need for a driveshaft from the front, and the FWD car has no rear drive at all. Front CV half-shafts are a different part (see CV Axle); a rear-end driveline noise on an AWD car is the rear motor unit, not a shaft or U-joint. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1963-1966): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'hood-support-strut', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Hood Support Strut - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Hood Support Strut - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Hood Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Hood Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood is held open by twin gas lift struts - there is no prop rod on this car. A hood that sinks is a weak strut; struts are replaced in pairs so the hood lifts evenly. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Interior Light Bulbs - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> interior lamps split by position - front map lights, front and rear dome/room lamps, vanity, door courtesy/stepwell and luggage-compartment lamps use different small wedge and festoon bulbs, and the LED upgrade pick for this entry must match the bulb fitted, position by position. Published aftermarket charts for this car conflict on the dome and vanity sizes, so the bulb is read off the old bulb before ordering - the LED pick leads once its size is verified, the stock bulb stays listed below it. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Wiper Arm - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wiper arms split by side (driver vs passenger, different lengths and park positions). Chatter is the blade or a bent arm - arm spring tension is checked before an arm is ordered. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C Evaporator Core - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the evaporator sits in the HVAC case behind the dash with the expansion valve at the firewall; an evaporator leak is proven with UV dye or an electronic sniffer at the drain tube before the dash comes out - the case-out job is priced whole (seals and valve with it) before teardown. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C Expansion Valve / Orifice Tube - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this system meters refrigerant with an expansion valve at the evaporator inlet, not a fixed orifice tube - a valve stuck or hunting shows as frost at the valve and pressures that swing. The valve is replaced with the evaporator seals whenever the case is open. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Wheel Center Cap - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> center caps split by wheel (18-inch standard and 19-inch optional split-five-spoke forms differ). The wheel fitted is matched by its cap bore before ordering - a loose cap is a broken clip ring, not tape. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Hood - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood is the aluminium panel over the engine bay, held by twin gas struts (see Hood Support Strut); panel fit splits by this generation only. A replacement panel is test-fit and gapped before paint - hinge and latch alignment set the gaps, not the panel alone. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Hood Hinges - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood hinges split by side and set the panel\'s rear height and gap; a bent hinge from a front impact shows as a hood that sits high at the cowl on one side. Hinges are replaced in the side fitted, marked before removal so the panel returns to its gaps. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Hood Latch - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Hood Latch - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood latch and its release cable split as separate parts; a hood that will not release is the cable or the latch lever first, tested from the release handle before the latch is condemned. The latch is lubricated and its striker aligned - a slamming hood is an adjustment, not a latch. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Front Bumper Cover - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front bumper cover is the painted fascia over the reinforcement, splitting by park-assist sensor holes (Intuitive Parking Assist cars) and by headlamp-washer equipment. The sensor/washer equipment fitted is confirmed before a cover is ordered - an unpainted cover is test-fit before paint. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear Bumper Cover - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear bumper cover splits by park-assist sensor holes and by exhaust cutout form. The sensor equipment fitted is confirmed before ordering, and the cover is test-fit before paint. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Front Bumper Reinforcement - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front reinforcement is the steel beam behind the cover on the absorber foam - a bent beam is crash damage, replaced not straightened, and the absorber and cover clips are counted with it. Beam mounting is checked square to the rails before the cover goes back on. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Front Bumper Bracket - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the bumper brackets and retainers locate the cover edges at the fenders and under the lamps, splitting by side and position. Most cover fit complaints are a broken retainer clip set, replaced with the bracket - not a new cover. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear Bumper Reinforcement - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear reinforcement is the steel beam behind the rear cover - a bent beam is crash damage, replaced not straightened, with its absorber counted in the job. A rear impact that reached the beam gets the floor and liftgate gaps checked too. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Front Fender - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front fenders split by side and carry the side marker/trim fitments of this generation. A replacement fender is test-fit and gapped to the door and hood before paint. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear Quarter Panel - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear quarter panels are welded structure, not bolt-on panels - damage here is a body-shop cut-and-weld repair or a section, and the fuel door sits in the right quarter on this car. Rust or damage assessment starts from inside the cargo area trim. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Front Door Shell - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Front Door Shell - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Front Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Front Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front door shells split by side; the shell is the bare panel - regulator, glass, latch, handle, trim and harness transfer over or are counted separately. A used shell is checked at the hinge mounts and the check-strap mount before paint. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear Door Shell - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear door shells split by side; the shell is the bare panel - regulator, glass, latch, handle, trim and harness transfer over or are counted separately. Child-lock and latch function are set before the trim panel goes on. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Exterior Door Handle - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exterior handles split by door, side and by smart-entry sensor equipment (front handles carry the lock/unlock touch sensors on smart-key cars). The handle form fitted is matched by its connector before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Door Latch - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door latches split by door and side and carry the lock actuator and ajar switch functions. A door that will not latch is the latch mechanism or a misaligned striker - the striker is checked before the latch is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Door Hinge - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door hinges split by door, side and upper/lower position; a sagging door is a worn hinge pin/bushing set or a bent hinge, proven by lifting the door at the latch edge before parts are ordered. Hinges are marked before removal so the door returns to its gaps. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Door Check Strap - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Door Check Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Door Check Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the door check holds the door at its detents; a popping or groaning door on opening is a worn check, replaced from inside the door with the trim panel off. Checks split by door and side. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Grille - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the grille on this generation is the fixed upper grille panel carrying the Lexus emblem - there is no active shutter behind it (see Grille Shutter). Grille finish splits by this generation\'s facelift years, so the year fitted is matched before ordering. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Trunk Lid - 2011 Lexus RX 450h (NOT EQUIPPED)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Trunk Lid - NOT EQUIPPED on 2011 Lexus RX 450h',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Trunk Lid - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Trunk Lid - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate trunk on this car - the cargo area sits behind the rear seats and is reached through the liftgate, so no trunk lid, trunk hinges or trunk latch exist to order. See the Liftgate entries for the rear closure. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1963-1966): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'liftgate', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Liftgate / Hatch - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear closure is a one-piece power liftgate hinging at the roof (power rear door) - its panel, struts, latch and power unit are the rear-closure parts for this car. A power gate that stalls is the struts, the latch or the drive unit, tested in that order before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Tailgate (Truck) - 2011 Lexus RX 450h (NOT EQUIPPED)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED on 2011 Lexus RX 450h',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Tailgate (Truck) - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Tailgate (Truck) - NOT EQUIPPED on 2011 Lexus RX 450h', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a liftgate wagon - the rear opening is a one-piece power liftgate that hinges at the roof, not a drop-down tailgate. The panel, struts and latch for the rear opening live in the Liftgate entries. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1963-1966): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'rocker-panel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rocker Panel - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rocker panels are the structure below the doors, splitting by side, with trim covers over them on this car. Damage or rust is assessed from the pinch weld and inner structure - a trim cover alone hides, not fixes, a crushed rocker. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Emblems & Nameplates - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> emblems split by position - the front grille emblem, the rear RX 450h and Lexus nameplates, and the hybrid side badges are different parts. The front emblem\'s form depends on the equipment behind the grille, so the emblem fitted is matched before ordering. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Fuel Filler Door - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Fuel Filler Door - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel filler door sits in the right rear quarter and releases from inside the car; a door that will not open is the release cable/actuator or a bent hinge spring before the door panel itself. The door is paint-matched - its inside label carries the paint code used for matching. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Cowl Panel - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the cowl panel at the base of the windshield covers the wiper linkage and the cabin-air intake; leaves and debris under it are the wet-floor and blower-noise complaint on this car. The panel and its seals are refit carefully - a leaking cowl seal puts water on the passenger floor. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear Window Glass (Backlite) - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear glass is bonded into the liftgate and carries the defroster grid and wiper - glass replacement is a glass-shop urethane job and the defroster connections are tested before the trim closes. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Door Window Glass - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Door Window Glass - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Door Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door glass splits by door and side and by laminated vs tempered form across positions. The glass form fitted is matched from the etched bug on the old glass before ordering. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Quarter Window Glass - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Quarter Window Glass - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear quarter glass is the fixed bonded glass behind the rear doors, splitting by side. Replacement is a urethane-set glass job - the interior trim comes out first and the new glass is set with the correct primer system. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Window Regulator - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> window regulators split by door and side and carry the motor on power windows (all positions on this car). A slow or tilting window is the regulator or a dry run channel first - see Window Run Channel Seal - before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Window Motor - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> window motors split by door and side and carry the auto up/down and jam-protection functions, which need initialization after replacement or battery disconnect. A dead window is tested for power and switch output at the motor before it is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Power Window Switch - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the master switch on the driver door commands all windows; a single dead window from both switches is downstream (motor/regulator), while all-dead from the master with working individual switches is the master switch or its lock button. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Side Mirror Glass - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> mirror glass splits by side and by heating/auto-dimming equipment - the glass form fitted is matched by its backing plate and connector before ordering. A glass-only replacement keeps a working housing and motor. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rearview-mirror', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Interior Rearview Mirror - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Interior Rearview Mirror - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the interior mirror on camera-equipped cars carries the backup-camera display in the mirror itself - the mirror form fitted (plain auto-dimming vs camera display) is confirmed before ordering, because the two are not interchangeable. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [633,634,635,1287,1288,1289,1290,1291,1292,1293,1294,1295,1296,1297,1298,1299,26484,26485,26486,26487,26488,26489,26490,26491,26492,26493,26494,26495,26496,26497,26498,26499,26500,26501,26502,26503,26504,26505,26506,26507,26508,26509,26510,26511,26512,26513,26514,26515,26516,26517,26518,26519,26520,26521,26522,26523,26524,26525,26526,26527,26528,26529,26530,26531,26532,26533,26534,26535,26536,26537,26538,26539,26540,26541,26542,26543,26544,26545,26546,26547,26548,26549,26550,26551,26552,26553,26554,26555,26556,26557,26558,26559,26560,26561,26562,26563,26564,26565,26566,26567,26568,26569,26570,26571,26572,26573,26574,26575,26576,26577,26578,26579,26580,26581,26582,26583,26584,26585,26586,26587,26588,26589,26590,26591,26592,26593,26594,26595,26596,26597,26598,26599,26600,26601,26602,26603,26604,26605,26606,26607,26608,26609,26610,26611,26612,26613,26614,26615,26616,26617,26618,26619,26620,26621,26622,26623,26624,26625,26626,26627,26628,26629,26630,26631,26632,26633,26634,26635,26636,26637,26638,26639,26640,26641,26642,26643,26644,26645,26646,26647,26648,26649,26650,26651,26652,26653,26654,26655,26656,26657,26658,26659,26660,26661,26662,26663,26664,26665,26666,26667,26668,26669,26670,26671,26672,26673,26674,26675,26676,26677,26678,26679,26680,26681,26682,26683,26684,26685,26686,26687,26688,26689,26690,26691,26692,26693]);
+], [633,634,635,1287,1288,1289,1290,1291,1292,1293,1294,1295,1296,1297,1298,1299,26484,26485,26486,26487,26488,26489,26490,26491,26492,26493,26494,26495,26496,26497,26498,26499,26500,26501,26502,26503,26504,26505,26506,26507,26508,26509,26510,26511,26512,26513,26514,26515,26516,26517,26518,26519,26520,26521,26522,26523,26524,26525,26526,26527,26528,26529,26530,26531,26532,26533,26534,26535,26536,26537,26538,26539,26540,26541,26542,26543,26544,26545,26546,26547,26548,26549,26550,26551,26552,26553,26554,26555,26556,26557,26558,26559,26560,26561,26562,26563,26564,26565,26566,26567,26568,26569,26570,26571,26572,26573,26574,26575,26576,26577,26578,26579,26580,26581,26582,26583,26584,26585,26586,26587,26588,26589,26590,26591,26592,26593,26594,26595,26596,26597,26598,26599,26600,26601,26602,26603,26604,26605,26606,26607,26608,26609,26610,26611,26612,26613,26614,26615,26616,26617,26618,26619,26620,26621,26622,26623,26624,26625,26626,26627,26628,26629,26630,26631,26632,26633,26634,26635,26636,26637,26638,26639,26640,26641,26642,26643,26644,26645,26646,26647,26648,26649,26650,26651,26652,26653,26654,26655,26656,26657,26658,26659,26660,26661,26662,26663,26664,26665,26666,26667,26668,26669,26670,26671,26672,26673,26674,26675,26676,26677,26678,26679,26680,26681,26682,26683,26684,26685,26686,26687,26688,26689,26690,26691,26692,26693,32088,32089,32090,32091,32092,32093,32094,32095,32096,32097,32098,32099,32100,32101,32102,32103,32104,32105,32106,32107,32108,32109,32110,32111,32112,32113,32114,32115,32116,32117,32118,32119,32120,32121,32122,32123,32124,32125,32126,32127,32128,32129,32130,32131,32132,32133,32134,32135,32136,32137,32138,32139,32140,32141]);

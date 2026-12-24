@@ -1412,7 +1412,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the dampers on this car are covered in the front-suspension-strut and rear-shock-absorber entries - order from those entries. This general view exists so the dampers are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29610,29835,30036]);
-RPF_REGISTER("g|2156", [
+RPF_REGISTER("g|2172", [
 {
 partId: 'mirror-cap', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Side Mirror Cover / Cap - 2017-2022 Honda CR-V (HELD)',

@@ -854,7 +854,7 @@ rows: [
 companion: '<b>Held honestly:</b> held, not marked not equipped: the IPU module fan on the 2020-2022 CR-V Hybrid is verified to exist, but no Honda source read in this build lists a serviceable battery-fan filter part, replacement item or service interval for this car (unlike Toyota hybrids, which do carry serviceable fan filters). No filter number is printed until a Honda catalog shows one; the service action Honda does publish is keeping the IPU air intake clear of obstruction. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26663,29184,29375,29734,30159,30380,30774,31855]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2113", [
 // Batch1925 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -886,5 +886,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the evaporator core sits in the HVAC case under the dash and is a dash-out job on this car; no core number was verified in a primary Honda catalog in this build. An evaporator leak is proven (dye / electronic leak detection at the drain) before the dash comes out - the expansion valve and its seals are replaced with the core while the case is open. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C Evaporator Core - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the evaporator sits in the HVAC case behind the dash with the expansion valve at the firewall; an evaporator leak is proven with UV dye or an electronic sniffer at the drain tube before the dash comes out - the case-out job is priced whole (seals and valve with it) before teardown. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31646,31883,31995]);
+], [31646,31883,31995,32107]);

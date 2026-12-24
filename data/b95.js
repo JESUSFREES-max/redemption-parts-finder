@@ -757,7 +757,7 @@ rows: [
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints a PHEV oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 CX-70 layer headlines the smaller spin-on <b>1WPY-14-302</b> for the 2.5L PHEV, assigned by the Mazda-authorized CX-70 listing in explicit contrast to the six-cylinder\'s filter — confirm by VIN before buying for a 2026 car. <b>Traps:</b> SH01-14-302A is the six-cylinder\'s filter, not this car\'s; older Skyactiv 2.5L filter numbers (PE01-14-302 family) are not headlined — no CX-70 PHEV source names them for this car. Grey rows are placeholders only.'
 }
 ], [23121,23221,23222]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2129", [
 {
 partId: 'rear-quarter-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Quarter Panel - 2017-2022 Honda CR-V (HELD)',
@@ -787,5 +787,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear quarter is a welded structural panel, not a bolt-on part - replacement is a body-shop cut-and-weld job; no panel number was verified in a primary Honda catalog in this build. Rust or damage at the quarter is assessed for the inner structure before an outer panel is priced. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear Quarter Panel - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear quarter panels are welded structure, not bolt-on panels - damage here is a body-shop cut-and-weld repair or a section, and the fuel door sits in the right quarter on this car. Rust or damage assessment starts from inside the cargo area trim. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31665,31902,32011]);
+], [31665,31902,32011,32119]);

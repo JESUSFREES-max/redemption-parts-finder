@@ -864,7 +864,7 @@ rows: [
 companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted on forms in this range that carry a conventional dipstick tube; no O-ring number was verified in this build, so none is printed - O-ring form follows the engine fitted, and a disturbed tube O-ring is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25987,26360,26612,26746,26943,27160,27377,27594,27808,28020,28275,28438,28641,28840,29044,29238,29573,29990,30209,30442,30623,30823,31180,31377,31598]);
-RPF_REGISTER("g|2125", [
+RPF_REGISTER("g|2133", [
 // Batch1927 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -896,5 +896,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> door latches carry the power lock actuator in the latch assembly on this car and split by door and side; no latch number was verified in a primary Honda catalog in this build. A dead lock is tested for power and ground at the latch before the assembly is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Door Latch - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door latches split by door and side and carry the lock actuator and ajar switch functions. A door that will not latch is the latch mechanism or a misaligned striker - the striker is checked before the latch is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31669,31906,32015]);
+], [31669,31906,32015,32123]);

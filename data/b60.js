@@ -871,7 +871,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong; the underhood sticker on the individual car is the final word on the standard. The 2026 car keeps the same 4.0L twin-turbo V8 at the Performance tune (verified for 2026 in the engine-specs entry), but the oil standard and capacity are still carried, not 2026-verified. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
 }
 ], [24124,24134,24164]);
-RPF_REGISTER("g|2129", [
+RPF_REGISTER("g|2141", [
 {
 partId: 'cowl-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Cowl Panel - 2017-2022 Honda CR-V (HELD)',
@@ -901,9 +901,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the cowl panel at the base of the windshield carries the wiper pivots and the cabin air intake - leaves and debris here are a water-leak and cabin-filter contamination route; no panel number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Cowl Panel - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the cowl panel at the base of the windshield covers the wiper linkage and the cabin-air intake; leaves and debris under it are the wet-floor and blower-noise complaint on this car. The panel and its seals are refit carefully - a leaking cowl seal puts water on the passenger floor. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31679,31916,32025]);
-RPF_REGISTER("g|2151", [
+], [31679,31916,32025,32133]);
+RPF_REGISTER("g|2167", [
 {
 partId: 'wheel-arch-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Fender / Wheel Arch Molding - 2017-2022 Honda CR-V (HELD)',
@@ -935,7 +945,7 @@ rows: [
 companion: '<b>Held honestly:</b> wheel arch moldings (the black cladding over each arch) split by corner and are a signature trim piece of this generation; no molding number was verified in a primary Honda catalog in this build. They are clip-and-adhesive fit - broken clips are replaced with the molding. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31711,31954,32063]);
-RPF_REGISTER("g|2161", [
+RPF_REGISTER("g|2177", [
 {
 partId: 'hood-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Seal - 2017-2022 Honda CR-V (HELD)',

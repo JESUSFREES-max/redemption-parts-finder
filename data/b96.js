@@ -1223,3 +1223,25 @@ rows: [
 companion: '<b>Held honestly:</b> the front strut mount carries the upper bearing the steering turns on; a mount is condemned on bearing notchiness or grinding felt through the spring on steering, cracked or separated rubber, or clunking over bumps traced to the mount - state front or rear and left or right, and a worn mount found during a strut job is replaced with the strut rather than reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25970,26590,26781,27025,27242,27451,27658,27871,28099,28301,28501,28693,28895,29302,30045,30265,30486,30670,30870,31432,31746]);
+RPF_REGISTER("g|2120", [
+{
+partId: 'hood-support-strut', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Hood Support Strut - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hood Support Strut - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hood Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hood Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood support on this range is by prop rod on the forms verified in this build and no gas hood strut number was verified, so none is printed - if the actual car carries gas struts, the strut is condemned on proven failure to hold the hood at that strut. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-support-strut', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Hood Support Strut - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Hood Support Strut - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Hood Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Hood Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood is held open by twin gas lift struts - there is no prop rod on this car. A hood that sinks is a weak strut; struts are replaced in pairs so the hood lifts evenly. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31656,32104]);

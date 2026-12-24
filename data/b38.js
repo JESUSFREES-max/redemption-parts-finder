@@ -1309,7 +1309,7 @@ rows: [
 companion: '<b>Held honestly:</b> the inner tie rod screws into the steering rack behind the bellows boot on each side; it is condemned on axial play felt at the joint with the boot moved aside, a clunk on steering input, or a damaged bellows that has let grit into the joint - confirm play is in the inner joint and not the rack itself before ordering; a toe alignment is required afterwards. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26392,26587,26777,27021,27238,27447,27654,27867,28095,28297,28497,28689,29088,29451,30041,30261,30482,30666,30866,31231,31428,31742]);
-RPF_REGISTER("g|2108", [
+RPF_REGISTER("g|2110", [
 {
 partId: 'horn', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Horn - 2017-2022 Honda CR-V (HELD)',
@@ -1339,5 +1339,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this car carries high and low tone horns behind the front bumper, each with its own number, and neither was verified in a primary Honda catalog in this build. A dead horn is tested for power, ground and relay output at the horn before it is condemned - the clock spring and the horn switch are the other suspects. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'horn', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Horn - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the horn is sounded from the steering-wheel pad and a dead horn is tested for power and ground at the horn, then the clock spring and relay, before parts are ordered. The horn count/tone arrangement was not verified in a primary Lexus source in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31643,31880,31992]);
+], [31643,31880,31992,32098]);

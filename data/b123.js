@@ -984,7 +984,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: no hybrid form exists in this 2015-2020 range - there is no traction inverter and no inverter water pump fitted on this range to buy; the hybrid PowerBoost form arrives for 2021 under its own entry. Confirm by VIN before ordering.'
 }
 ], [31050,31249,31393]);
-RPF_REGISTER("g|2138", [
+RPF_REGISTER("g|2154", [
 {
 partId: 'center-console', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Center Console - 2017-2022 Honda CR-V (HELD)',

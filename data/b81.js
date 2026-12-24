@@ -1483,7 +1483,7 @@ rows: [
 companion: '<b>Held honestly:</b> the fuel filter on this range is integrated in the in-tank fuel pump module rather than a separate inline canister, so it is serviced with the module, not as a routine standalone filter swap. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [18318,26158,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28912,29110,29320,29536,29663,29865,30066,30287,30691,31103,31218,31504,31767]);
-RPF_REGISTER("g|2109", [
+RPF_REGISTER("g|2111", [
 {
 partId: 'backup-camera', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear View Camera - 2017-2022 Honda CR-V (HELD)',
@@ -1513,9 +1513,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rearview camera on this car is the tailgate-mounted multi-angle camera fitted to most trims of this year, and it splits by trim/equipment; no camera number was verified in a primary Honda catalog in this build. A foggy image is usually the lens or moisture in the housing - the picture is checked before the camera is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear View Camera - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a backup camera was available on the 2011 car in two forms - a display in the inside rearview mirror, or the wide-view camera on the centre display with the Navigation Package - and was not fitted to every car, so the camera form fitted is confirmed first. A dead image is the camera, its harness at the liftgate hinge, or the display, tested in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31644,31881,31993]);
-RPF_REGISTER("g|2155", [
+], [31644,31881,31993,32099]);
+RPF_REGISTER("g|2171", [
 {
 partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Antenna Mast - 2017-2022 Honda CR-V (HELD)',

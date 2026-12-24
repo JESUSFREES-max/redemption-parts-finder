@@ -1396,7 +1396,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: automatic transmission fluid specification follows the transmission fitted (6R80 vs 10R80 take different specifications - they are NOT interchangeable); no Ford specification line was verified first-hand in this build, so no spec is printed as settled - the owner manual and the transmission dipstick/tag on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26851,27005,27222,27431,27670,27883,28349,29690,30117,30338,31505]);
-RPF_REGISTER("g|2107", [
+RPF_REGISTER("g|2109", [
 {
 partId: 'coil-spring', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Coil Spring - 2017-2022 Honda CR-V (HELD)',
@@ -1426,9 +1426,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coil springs on this car split by position (front strut springs vs rear springs), by drive (FWD vs AWD) and by trim weight, and no spring number was verified in a primary Honda catalog in this build. A sagging corner or a cracked coil is replaced in axle pairs so ride height matches side to side. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Coil Spring - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil springs are fitted front and rear - inversely wound coils on the front MacPherson struts and coils on the rear double-wishbone suspension, splitting front vs rear and by drive form. A broken or sagging spring is matched by corner and side before ordering. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31641,31878,31990]);
-RPF_REGISTER("g|2116", [
+], [31641,31878,31990,32096]);
+RPF_REGISTER("g|2121", [
 // Batch1926 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1460,9 +1470,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the hood is a steel panel specific to the 2015-2016 facelift form of this generation (the 2012-2014 hood differs at the grille and headlamp lines); no hood number was verified in a primary Honda catalog in this build. Panels ship in primer - the paint code from the door jamb is the referee for finishing. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Hood - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood is the aluminium panel over the engine bay, held by twin gas struts (see Hood Support Strut); panel fit splits by this generation only. A replacement panel is test-fit and gapped before paint - hinge and latch alignment set the gaps, not the panel alone. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31657,31894,32002]);
-RPF_REGISTER("g|2139", [
+], [31657,31894,32002,32110]);
+RPF_REGISTER("g|2155", [
 {
 partId: 'door-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Interior Door Panel - 2017-2022 Honda CR-V (HELD)',
@@ -1494,7 +1514,7 @@ rows: [
 companion: '<b>Held honestly:</b> door trim panels split by door, side, trim level and upholstery; no panel number was verified in a primary Honda catalog in this build. A panel off for regulator or latch work gets its clips replaced as a set - reused clips are the rattle that comes back. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31699,31939,32051]);
-RPF_REGISTER("g|2167", [
+RPF_REGISTER("g|2183", [
 {
 partId: 'front-bumper-bracket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Front Bumper Bracket - 2010-2015 Toyota Prius (HELD)',
@@ -1524,5 +1544,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front cover hangs on side retainer brackets (left and right differ) plus upper retainers, specific to the facelift cover; no bracket number was verified in a primary Honda catalog in this build. A cover that will not sit flush is usually a torn side bracket, not a bent cover. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Front Bumper Bracket - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the bumper brackets and retainers locate the cover edges at the fenders and under the lamps, splitting by side and position. Most cover fit complaints are a broken retainer clip set, replaced with the bracket - not a new cover. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31949,31980,32008]);
+], [31949,31980,32008,32116]);

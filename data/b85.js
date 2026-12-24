@@ -1361,7 +1361,7 @@ rows: [
 companion: '<b>Held honestly:</b> ignition control on both engines in this range is handled by the ECM driving coil-on-plug coils (a separate module, where the catalog splits one out, follows the engine fitted); no module number was verified in this build, so none is printed - a module is condemned on proven coil-driver / signal evidence after coils, wiring and grounds are ruled out, never on a misfire code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26630,26799,27068,27344,27561,27775,27954,28117,28317,29318,30688,30884,31075]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2118", [
 {
 partId: 'exhaust-hanger', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Exhaust Hanger / Insulator - 2017-2022 Honda CR-V (HELD)',
@@ -1391,5 +1391,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the exhaust hangs on rubber insulators at set points along the system, splitting by position; no hanger number was verified in a primary Honda catalog in this build. A sagging or drumming exhaust is a torn insulator - the position fitted is matched before ordering. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-hanger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Exhaust Hanger / Insulator - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the exhaust hangs on rubber insulators at set points along the system, splitting by position. A sagging or drumming exhaust is a torn insulator - the position fitted is matched before ordering, and a hanger is never welded solid. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31654,31891,32036]);
+], [31654,31891,32036,32101]);

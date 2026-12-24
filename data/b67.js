@@ -672,7 +672,39 @@ rows: [
 companion: '<b>Held honestly:</b> a high-voltage hybrid traction battery pack of the hybrid-car form is NOT fitted in this range; eTorque forms carry a small 48V battery module for the belt starter-generator system only - no number for either was verified in this build, so none is printed. The system fitted to the actual truck is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26661,29182,29373,29732,30157,30378,30772]);
-RPF_REGISTER("g|2166", [
+RPF_REGISTER("g|2137", [
+{
+partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Liftgate / Hatch - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a liftgate IS fitted on every form in this range (power on the higher forms); no liftgate number was verified in this build, so none is printed - a liftgate is replaced on proven collision or corrosion damage. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Liftgate / Hatch - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear liftgate is a one-piece upward-opening hatch (power liftgate on Touring forms, with its own drive parts); no liftgate shell number was verified in a primary Honda catalog in this build. Glass, wiper, latch and struts are serviced separately - see those entries. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Liftgate / Hatch - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear closure is a one-piece power liftgate hinging at the roof (power rear door) - its panel, struts, latch and power unit are the rear-closure parts for this car. A power gate that stalls is the struts, the latch or the drive unit, tested in that order before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31674,32020,32128]);
+RPF_REGISTER("g|2182", [
 {
 partId: 'parking-brake-cable', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Parking Brake Cable - 2010-2015 Toyota Prius (HELD)',
@@ -692,5 +724,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the parking brake on this car is a pedal-actuated cable system (front cable plus left and right rear cables to the drum-in-hat rear brakes), and no cable number was verified in a primary Honda catalog in this build. A stretched or seized cable is proven by movement at the rear lever before the cable is condemned - a frozen rear caliper bracket mimics a bad cable. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'parking-brake-cable', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Parking Brake Cable - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the parking brake is a foot pedal (press to set, press again to release) acting by cable on drum-in-disc shoes inside the rear rotor hats - it is not an electric parking brake, so there is no EPB motor or switch pack. Pedal travel spec is 5-8 clicks and shoe lining wear limit is 1.0 mm; cables split by side and a stretched or seized cable shows as uneven shoe drag. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31875,31987]);
+], [31875,31987,32093]);

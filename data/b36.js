@@ -1143,7 +1143,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: no hybrid form exists in this 2015-2020 range - there is no traction inverter and no separate inverter cooling circuit or radiator fitted on this range to buy; the hybrid PowerBoost form arrives for 2021 under its own entry. Confirm by VIN before ordering.'
 }
 ], [31049,31246,31388]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2128", [
 {
 partId: 'front-fender', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Front Fender - 2017-2022 Honda CR-V (HELD)',
@@ -1173,5 +1173,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front fenders split by side and are specific to this generation (facelift cars keep the same fender as 2012-2014 - the facelift changed lamps and grille, the fender check is by VIN); no fender number was verified in a primary Honda catalog in this build. Panels ship in primer. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Front Fender - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front fenders split by side and carry the side marker/trim fitments of this generation. A replacement fender is test-fit and gapped to the door and hood before paint. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31664,31901,32010]);
+], [31664,31901,32010,32118]);

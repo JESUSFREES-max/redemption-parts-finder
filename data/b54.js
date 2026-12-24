@@ -624,7 +624,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a coil number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. One pencil coil per cylinder (4 total), each on its plug; there are no plug wires. Confirm by VIN in the Subaru parts catalog and match against the part removed before ordering; swap a suspect coil to another cylinder to see whether the misfire follows it before buying anything. Grey rows are placeholders only.'
 }
 ], [22645,22725,22766]);
-RPF_REGISTER("g|2153", [
+RPF_REGISTER("g|2169", [
 {
 partId: 'roof-rack', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Roof Rails & Cross Bars - 2017-2022 Honda CR-V (HELD)',
@@ -656,7 +656,7 @@ rows: [
 companion: '<b>Held honestly:</b> roof rails were fitted or offered as an accessory on this generation with cross bars as the separate load-carrying piece; no rail or bar number was verified in a primary Honda catalog in this build. Rails and cross bars are different parts - a load rating belongs to the bars fitted, checked before a carrier is priced. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31714,31957,32066]);
-RPF_REGISTER("g|2162", [
+RPF_REGISTER("g|2178", [
 {
 partId: 'sunroof-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Seal - 2017-2022 Honda CR-V (HELD)',

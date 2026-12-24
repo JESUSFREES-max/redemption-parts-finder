@@ -656,7 +656,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive axles on this car are covered in the cv-axle entry - order from that entry. This general view exists so the axles are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29641,29881,30089]);
-RPF_REGISTER("g|2112", [
+RPF_REGISTER("g|2115", [
 {
 partId: 'oil-pump', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Oil Pump - 2017-2022 Honda CR-V (HELD)',
@@ -686,5 +686,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil pump on the K24W9 is driven in the crankcase / balance-shaft assembly area and is not a routine service part; no pump number was verified in a primary Honda catalog in this build. Low oil pressure is proven with a mechanical gauge and the pressure switch checked before a pump is ever condemned - a failed switch is the common fault, the pump is the rare one. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Oil Pump - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the engine oil pump is driven inside the timing case on the 2GR-FXE; a low-oil-pressure diagnosis on this engine starts with oil level, the correct 0W-20 and the filter, and oil pressure is measured with a gauge before the pump is condemned - pump failure is rare next to a clogged pickup or a worn engine. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31651,31888,32000]);
+], [31651,31888,32000,32089]);
