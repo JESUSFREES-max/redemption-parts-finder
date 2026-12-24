@@ -1356,5 +1356,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the headliner splits by moonroof form (fitted on this car) and interior colour and carries the overhead console and grab handles; a sagging liner is the foam backing failing, and a stained liner at a corner is a moonroof drain or roof-rail leak traced first. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Headliner - 2011-2017 Lexus CT 200h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Headliner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the headliner splits by moonroof or no-moonroof form and by colour; a sagging liner is the foam backing failed - the liner form fitted is matched before ordering. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31701,31941,32053,32155]);
+], [31701,31941,32053,32155,32257]);

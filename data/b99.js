@@ -1201,5 +1201,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a cargo organizer/net is a worthwhile accessory for the flat hybrid cargo floor; the net form uses the cargo-area tie-down points fitted to this car - the organizer is secured so it cannot slide into the liftgate seal. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Accessory fit is matched to this car (cargo area form, seat airbag seams, fob form) before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Cargo Organizer / Net - 2011-2017 Lexus CT 200h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cargo organizer or net is a worthwhile accessory for this hatchback - the net form is matched to the cargo-area hooks fitted; loose cargo over the rear seat back is secured, not left to slide. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31731,31974,32083,32185]);
+], [31731,31974,32083,32185,32287]);

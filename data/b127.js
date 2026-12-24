@@ -1542,8 +1542,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> door trim panels split by door, side and interior colour and carry the switch packs, speaker and courtesy lamp; a panel is removed with its clip set counted - broken clips are the rattle afterwards. Panel leather/trim form is matched to the car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Interior Door Panel - 2011-2017 Lexus CT 200h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Interior Door Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door trim panels split by door and by trim/speaker equipment; a panel is matched by door and trim, and its clips are counted with every removal - broken clips are why a refitted panel rattles. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31699,31939,32051,32153]);
+], [31699,31939,32051,32153,32255]);
 RPF_REGISTER("g|2196", [
 {
 partId: 'roadside-kit', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1564,8 +1574,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a roadside emergency kit is a worthwhile accessory - warning triangle/reflective vest, gloves, torch and basic tools; on this hybrid the kit never includes anything for opening the hybrid battery system - orange-cable components are not roadside work. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Accessory fit is matched to this car (cargo area form, seat airbag seams, fob form) before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roadside-kit', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Roadside Emergency Kit - 2011-2017 Lexus CT 200h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Roadside Emergency Kit - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a roadside kit is a worthwhile accessory for this car - warning triangle/reflectors, gloves, a light and basic tools sized to the cargo area; the kit complements, and does not replace, the car\'s own jack and tire kit where fitted. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31734,32188]);
+], [31734,32188,32290]);
 RPF_REGISTER("g|2200", [
 {
 partId: 'front-bumper-bracket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
