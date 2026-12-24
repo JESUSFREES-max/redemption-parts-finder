@@ -581,5 +581,15 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a phone mount is fitted where it cannot block the driver\'s view, an airbag path, or the EyeSight camera field; a vent/dash mount that holds the phone solid is the worthwhile form. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Accessory fit is matched to this car before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Phone Mount - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Audi (OEM)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Phone Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a phone mount is fitted where it cannot block the driver\'s view or an airbag path; a vent/dash mount that holds the phone solid is the worthwhile form. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Accessory fit is matched to this car before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31728,32182,32284,32488]);
+], [31728,32182,32284,32488,32590]);

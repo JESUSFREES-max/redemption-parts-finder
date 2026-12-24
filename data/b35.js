@@ -1009,5 +1009,15 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the wheel carries the airbag and the cruise/audio switches and splits by trim and switch equipment - SRS work is safety work, with the battery disconnected and the clock spring position protected. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Steering Wheel - 2009-2016 Audi A4 (2.0T) (HELD)',
+oemBrand: 'Audi (OEM)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'Audi (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the wheel carries the airbag and the cruise/audio switches and splits by trim, switch equipment and shifter-paddle form - SRS work is safety work, with the battery disconnected and the clock spring position protected. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31704,31944,32056,32158,32260,32359,32464]);
+], [31704,31944,32056,32158,32260,32359,32464,32566]);
