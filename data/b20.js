@@ -920,3 +920,25 @@ rows: [
 companion: '<b>Held honestly:</b> fuel specification for this range is unleaded gasoline - regular 87 octane is the specified grade for the gasoline and hybrid forms catalogued here; use the grade on the fuel-filler label on the vehicle fitted. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26594,26800,27032,27249,27681,27892,28318,28508,28759,29535,29661,29863,30064,30285,30689,31765]);
+RPF_REGISTER("g|2113", [
+{
+partId: 'wiper-arm', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Wiper Arm - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> windshield wiper arms ARE fitted on every form in this range, plus a rear arm on the liftgate; no arm number was verified in this build, so none is printed - arms are ordered by position, and an arm is condemned on proven spring-tension or spline evidence at that arm. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Wiper Arm - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> driver and passenger wiper arms differ in length and park geometry, the rear hatch arm is a third part, and no arm number for a stated position was verified in a primary Toyota catalog in this build. An arm is ordered by position (driver / passenger / rear) for the car fitted - a bent arm is not interchanged between positions. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31653,31890]);

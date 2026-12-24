@@ -1309,3 +1309,25 @@ rows: [
 companion: '<b>Held honestly:</b> the inner tie rod screws into the steering rack behind the bellows boot on each side; it is condemned on axial play felt at the joint with the boot moved aside, a clunk on steering input, or a damaged bellows that has let grit into the joint - confirm play is in the inner joint and not the rack itself before ordering; a toe alignment is required afterwards. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26392,26587,26777,27021,27238,27447,27654,27867,28095,28297,28497,28689,29088,29451,30041,30261,30482,30666,30866,31231,31428,31742]);
+RPF_REGISTER("g|2108", [
+{
+partId: 'horn', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Horn - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> horns ARE fitted on every form in this range; no horn number was verified in this build, so none is printed - a horn is condemned on proven no-sound evidence with power and ground proven at that horn first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'horn', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Horn - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car carries two horns (a high-pitched and a low-pitched unit behind the front grille), each with its own number, and the numbers circulating in secondary guides (the 86510 / 86520 families) were not verified for this exact car in a primary Toyota catalog in this build - the Toyota official parts site pages read were for other applications. No horn number is printed until the high or low unit for the car fitted is verified by VIN. A dead horn on this car is as often the spiral cable (clock spring) as the horn itself - test before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31643,31880]);

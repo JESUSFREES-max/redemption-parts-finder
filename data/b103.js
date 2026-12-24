@@ -862,3 +862,25 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range is a conventional front-engine truck with a separate rear differential - there is no rear transaxle or e-motor fitted on this range, so there is no rear transaxle / e-motor fluid to buy; the rear axle uses rear differential fluid, listed under its own entry. Confirm by VIN before ordering.'
 }
 ], [31115,31301]);
+RPF_REGISTER("g|2117", [
+{
+partId: 'hood-hinges', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Hood Hinges - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood hinges ARE fitted on every form in this range; no hinge number was verified in this build, so none is printed - hinges are handed by side and condemned on proven bend or play evidence at that hinge. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Hood Hinges - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood hinges split by side - left and right hinges are different parts and are not interchangeable - so there is no single hinge number for this car. Toyota\'s parts site catalogues this car under a Hood Lock & Hinge group, but no side-specific hinge number was pinned in a primary Toyota source read in this build; a secondary listing citing 53410-47070 for the right side is discovery only and is NOT printed. Order the hinge for the side fitted, by VIN. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31658,31895]);

@@ -795,3 +795,47 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22868,23188]);
+RPF_REGISTER("g|2127", [
+{
+partId: 'grille', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Grille - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front grille IS fitted on every form in this range; grille form follows the trim fitted; no grille number was verified in this build, so none is printed. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Grille - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota carries a Radiator Grill group for this car on its own Prius parts index (autoparts.toyota.com) and a Radiator Grille group (5301) in the ZVW30 Toyota parts catalogue, but the grille is not one number across 2010-2015: the car was facelifted for 2012, so the 2010-2011 front end and the 2012-2015 front end take different grille pieces, and each splits further into upper and lower grille pieces with fog-lamp opening variants. Secondary sources circulate lower-grille numbers in the 53102-470 family for the facelift cars, but no grille number was read on a primary Toyota product page in this build, so none is printed - year and piece (upper vs lower) are matched by VIN first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31672,31909]);
+RPF_REGISTER("g|2131", [
+{
+partId: 'window-regulator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Window Regulator - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power window regulators ARE fitted on every form in this range; no regulator number was verified in this build, so none is printed - regulators are ordered by door and condemned on proven lift failure at that door after its motor and switch are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Window Regulator - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the regulator is split by door - front LH, front RH, rear LH and rear RH are four different assemblies (Toyota catalogues Front Door Window Regulator & Hinge and Rear Door Window Regulator & Hinge as separate groups for this car), and Toyota sells the regulator with and without the motor depending on the door - diagnose which has failed (a dropped glass or a snapped cable is the regulator; a dead motor with a sound mechanism is the motor entry) before ordering either. Regulator numbers circulating in used/aftermarket listings for earlier Prius generations (e.g. the 69801-/69803-47010 family listed for a 2003 car) are NOT verified for the 2010-2015 ZVW30 car and are NOT printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and door position before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31683,31920]);

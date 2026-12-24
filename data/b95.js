@@ -757,3 +757,25 @@ rows: [
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints a PHEV oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 CX-70 layer headlines the smaller spin-on <b>1WPY-14-302</b> for the 2.5L PHEV, assigned by the Mazda-authorized CX-70 listing in explicit contrast to the six-cylinder\'s filter — confirm by VIN before buying for a 2026 car. <b>Traps:</b> SH01-14-302A is the six-cylinder\'s filter, not this car\'s; older Skyactiv 2.5L filter numbers (PE01-14-302 family) are not headlined — no CX-70 PHEV source names them for this car. Grey rows are placeholders only.'
 }
 ], [23121,23221,23222]);
+RPF_REGISTER("g|2123", [
+{
+partId: 'rear-quarter-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Rear Quarter Panel - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear quarter panels ARE fitted on every form in this range (welded body panels); no panel number was verified in this build, so none is printed - quarters are handed by side and are sectioned or replaced on proven collision or corrosion damage. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Rear Quarter Panel - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this hatchback the rear quarter is a welded structural body-side panel, not a bolt-on part - Toyota\'s parts site catalogues it under Rear Body Side Panel - and it splits by side, left and right being different stampings. Replacement is cut-and-weld body-shop work, and the panel ships unpainted in primer/e-coat for painting to the car\'s colour code. No side-specific number was verified in a primary Toyota source read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31665,31902]);

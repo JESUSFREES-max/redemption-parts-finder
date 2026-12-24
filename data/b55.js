@@ -1222,3 +1222,25 @@ rows: [
 companion: '<b>Held honestly:</b> turbo outlet sealing IS fitted on the KR15DDT (2022-2025) and does not exist on the PR25DD (2021); no O-ring number was verified in this build, so none is printed - an outlet leak is proven by boost / soot / whistle evidence at the joint before the turbo is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29788,30450,30831,31047]);
+RPF_REGISTER("g|2124", [
+{
+partId: 'door-handle-exterior', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Exterior Door Handle - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exterior door handles ARE fitted on every form in this range; handle form follows the door and the smart-entry fitment of the actual car; no handle number was verified in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Exterior Door Handle - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exterior handles split four ways at once - by door (front vs rear), by side (left vs right), by colour (Toyota handle numbers carry a colour-code suffix, so the same handle exists in many numbers, one per paint colour), and by equipment (front handles on smart-key cars carry the lock/unlock touch sensor, plain handles do not). Secondary citations conflict and mix generations (69211-74020 family parts shared with other Toyotas, 69204-47020 / 69227-47010 in a used listing), and no position-, colour- and equipment-specific number was pinned in a primary Toyota source read in this build, so no number is printed. Match the handle to the door, side, paint code and smart-key equipment of the car fitted, by VIN. When assembling any electrical connection on a smart-key handle, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31668,31905]);

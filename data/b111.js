@@ -864,3 +864,27 @@ rows: [
 companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted on forms in this range that carry a conventional dipstick tube; no O-ring number was verified in this build, so none is printed - O-ring form follows the engine fitted, and a disturbed tube O-ring is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25987,26360,26612,26746,26943,27160,27377,27594,27808,28020,28275,28438,28641,28840,29044,29238,29573,29990,30209,30442,30623,30823,31180,31377,31598]);
+RPF_REGISTER("g|2125", [
+// Batch1927 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
+
+{
+partId: 'door-latch', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Door Latch - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door latches ARE fitted on every form in this range; no latch number was verified in this build, so none is printed - latches are ordered by door, and a latch is condemned on proven failure to catch or release at that door after its actuator is proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Door Latch - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota catalogues this car by door position - its own Prius parts index (autoparts.toyota.com) lists separate Front Door Lock & Handle and Rear Door Lock & Handle groups, and the ZVW30 Toyota parts catalogue carries separate Front Door Lock & Handle (6703) and Rear Door Lock & Handle (6706) groups - so there is no single latch number for this range: the latch is door- and side-specific and on this car the power lock actuator is serviced with the latch assembly, so a dead power lock and a failed latch are the same assembly for that door. Secondary sources circulate rear-door numbers in the 69050 / 69060 family for this generation, but no latch number was read on a primary Toyota product page in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31669,31906]);

@@ -328,3 +328,25 @@ rows: [
 companion: '<b>Held honestly:</b> injector seal kits ARE fitted (the direct-injected turbo engines use high-pressure injector seals that are one-time-use; the port-injected 2.0L uses conventional O-rings); no kit number was verified in this build - seals are renewed every time an injector comes out, never reused. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25930,29795]);
+RPF_REGISTER("g|2132", [
+{
+partId: 'window-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Window Motor - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power window motors ARE fitted on every form in this range; no motor number was verified in this build, so none is printed - motors are ordered by door and condemned on proven no-drive evidence with power and ground proven at that motor first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Window Motor - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the power window motor is split by door (front LH/RH and rear LH/RH are different motors, in Toyota\'s Power Window Motor & Door Lock Solenoid group for this car), and the driver-door motor works with the multiplex door control system - a completely dead driver window with dead locks/mirror is a door-module or door-jamb wiring diagnosis first, not a motor. Motor numbers in secondary guides (e.g. 85720-47140) are cross-references spanning several Toyota models and generations and were NOT verified for this exact car in a primary Toyota source in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and door position before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31684,31921]);

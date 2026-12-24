@@ -656,3 +656,25 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive axles on this car are covered in the cv-axle entry - order from that entry. This general view exists so the axles are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29641,29881,30089]);
+RPF_REGISTER("g|2112", [
+{
+partId: 'oil-pump', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Oil Pump - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine oil pump IS fitted on every form in this range; no pump number was verified in this build, so none is printed - a pump is condemned on proven oil-pressure evidence measured with a mechanical gauge at that engine, never on a warning lamp alone. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pump', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Oil Pump - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2ZR-FXE runs a conventional crank-driven trochoid oil pump at the timing cover (Toyota repair-manual and EPC references for the ZVW30 confirm the pump exists as the Engine Oil Pump group), and a 15100-37010 assembly number circulates in secondary catalog summaries - but that number was not read in a primary Toyota source in this build (the Toyota official parts page read was an oil pump for a different application), so it is NOT printed here. The pump for the engine fitted is verified by VIN before this entry carries a number. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31651,31888]);

@@ -1361,3 +1361,25 @@ rows: [
 companion: '<b>Held honestly:</b> ignition control on both engines in this range is handled by the ECM driving coil-on-plug coils (a separate module, where the catalog splits one out, follows the engine fitted); no module number was verified in this build, so none is printed - a module is condemned on proven coil-driver / signal evidence after coils, wiring and grounds are ruled out, never on a misfire code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26630,26799,27068,27344,27561,27775,27954,28117,28317,29318,30688,30884,31075]);
+RPF_REGISTER("g|2114", [
+{
+partId: 'exhaust-hanger', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Exhaust Hanger / Insulator - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rubber exhaust hangers / insulators ARE fitted on every form in this range; no hanger number was verified in this build, so none is printed - hangers are condemned on proven torn or stretched evidence at that hanger. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-hanger', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Exhaust Hanger / Insulator - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the exhaust on this car hangs on multiple rubber insulators at different points (front pipe, center pipe, and muffler), which are catalogued as separate supports with different shapes - there is no single hanger number for the range, and none was verified in a primary Toyota catalog in this build. A sagging or buzzing exhaust is matched to the failed insulator by position under the car before ordering. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31654,31891]);

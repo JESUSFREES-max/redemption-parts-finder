@@ -1109,3 +1109,25 @@ rows: [
 companion: '<b>Held honestly:</b> this entry is held, not marked not equipped: EGR provision and valve form differ by engine and year on this range, so no equipped/not-equipped call is printed until a primary Honda source for the exact engine is read; where an EGR valve is fitted it is condemned on proven flow and electrical evidence, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26635,26821,27076,27281,27490,27712,27924,28138,28339,28542,28737,28963,29339,29682,29879,30085,30306,30523,30710,30904,31078,31238,31471,31786]);
+RPF_REGISTER("g|2121", [
+{
+partId: 'rear-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Rear Bumper Reinforcement - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear bumper reinforcement beam IS fitted behind the cover on every form in this range; no beam number was verified in this build, so none is printed - a beam is replaced on proven bend or crush evidence, never straightened. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Rear Bumper Reinforcement - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the reinforcement is the structural bar behind the rear cover, serviced with its foam absorber - a crash part, replaced after impact damage rather than straightened. The only number found in this build (52023-47010, in a secondary used-parts listing for a 2010 car, paired there with absorber 52615-47050) was not verified in a primary Toyota source, so no number is printed on a single secondary citation. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31663,31900]);

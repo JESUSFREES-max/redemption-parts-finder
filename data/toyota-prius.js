@@ -4085,5 +4085,575 @@ rows: [
 { brand: 'Toyota spec', part: 'HFC-134a (R-134a) — charge 470 g (16.6 oz)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Factory spec, read first-hand in the 2010 Toyota Prius Repair Manual (Air Conditioning — Refrigerant Replacement): charge with <b>refrigerant HFC-134a (R-134a), 470 g (16.6 oz)</b>, and the manual directs that the charge be checked <b>by quantity, not with the sight glass</b>. The underhood A/C label on the individual car governs if it differs. This car’s compressor is <b>electrically driven</b> and its oil is <b>ND-OIL 11 only</b> (see the A/C Compressor Oil entry) — refrigerant or oil products blended for belt-drive compressors do not belong in this system. Grey rows.'
+},
+{
+partId: 'brake-drum', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Brake Drum - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Drum - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Gen 3 Prius service brake is four-wheel disc (ventilated front, solid rear), and the rear rotor incorporates a small drum-in-hat surface that the parking-brake shoes work against - so there IS a drum surface, but it is machined into the rear brake rotor and is serviced as the rotor, not as a standalone brake drum. No standalone drum number is printed until a Toyota catalog is read showing a separate drum for this car; if the parking shoes are worn, the parts in play are the rear rotor and the parking-brake shoe set, each on its own entry. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'parking-brake-cable', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Parking Brake Cable - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the foot-operated parking brake on this car runs through multiple cables (No. 1, No. 2 and No. 3 cable assemblies in the Toyota repair manual for the 2010 Prius, the No. 3 cables running to each rear disc brake cylinder assembly), split by position and side - there is no single parking-brake-cable number for the range. Secondary sources cross a 46430-47060 number for one rear cable, but no cable number was verified for the exact position and side in a primary Toyota catalog in this build, so none is printed. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Steel Brake Lines / Line Kit - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Steel Brake Lines / Line Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Steel Brake Lines / Line Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Steel Brake Lines / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota catalogues the rigid brake lines on this car as individual tubes by position (master cylinder to actuator, actuator to each wheel, and the rear axle runs), each with its own number - there is no single factory line-kit number for the range, and no individual tube number was verified in a primary Toyota catalog in this build. A corroded line is matched by position and routing on the car fitted before any number is printed. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Intermediate Steering Shaft - 2010-2015 Toyota Prius',
+oemBrand: 'Toyota (OEM)', oemPart: '45260-12710',
+rows: [
+{ brand: 'Toyota (OEM)', part: '45260-12710', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '45260-12710', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified:</b> Toyota intermediate steering shaft assembly 45260-12710, verified in the Toyota dealer catalog listing at ToyotaPartsDeal (Genuine Toyota 45260-12710, Intermediate Shaft, fits 2010-2015 Toyota Prius) read in this build (2026-12-23). This is the intermediate shaft between the steering column and the rack; clunk or notchiness on this car is checked at its U-joints before the rack is condemned. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Coil Spring - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car is coil-sprung at all four corners (front MacPherson struts, rear torsion beam with separate coils), but front and rear springs differ, spring rates and part numbers split by trim and equipment (including the solar-roof and 17-inch-wheel forms, which ride differently), and no spring number for a stated position was verified in a primary Toyota catalog in this build. A spring is ordered by position, side where applicable, and VIN - never as a generic range number. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'leaf-spring', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Leaf Spring - 2010-2015 Toyota Prius (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Leaf Spring - NOT EQUIPPED on 2010-2015 Toyota Prius',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Leaf Spring - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Leaf Spring - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the Gen 3 Prius rear suspension is a torsion-beam axle located on coil springs, and the front is a MacPherson strut with coil springs - there are no leaf springs anywhere on this car. Rear ride or sag complaints are coil spring, shock absorber, or bushing work, on those entries. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Verified negative for the 2010-2015 Toyota Prius range catalogued here (the 2026-12-23 research for batch 1947, Toyota sources as noted in the research note): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'horn', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Horn - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car carries two horns (a high-pitched and a low-pitched unit behind the front grille), each with its own number, and the numbers circulating in secondary guides (the 86510 / 86520 families) were not verified for this exact car in a primary Toyota catalog in this build - the Toyota official parts site pages read were for other applications. No horn number is printed until the high or low unit for the car fitted is verified by VIN. A dead horn on this car is as often the spiral cable (clock spring) as the horn itself - test before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Rear View Camera - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear television camera on this range was equipment-dependent - tied to the navigation / display-audio packages on most 2010-2014 forms and broader fitment by 2015 - and the camera number splits by year and display system. A salvage cross-reference for an 86790-47040 camera on a 2010 Prius appeared in secondary sources only; no camera number was verified in a primary Toyota source for the exact year and display fitted in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Park Assist Sensor - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ultrasonic park-assist sensors (the Toyota 89341 family) were fitted only on forms equipped with Intelligent Parking Assist / intuitive parking assist, the sensor number carries a paint-color suffix that must match the bumper, and front and rear positions differ. The Toyota official parts pages read in this build were ultrasonic sensors for other applications, and no color-coded sensor number was verified for this car and its paint code, so none is printed - an unpainted or wrong-color sensor is the usual failure of a guessed order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'A/C Evaporator Core - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the evaporator sits inside the heater/A/C unit case behind the dash and is catalogued with the cooling unit assembly; its number splits with the unit by production period, and no evaporator number was verified in a primary Toyota catalog in this build. Dash-out labor makes a guessed core the most expensive kind of wrong on this system - the number is matched to the unit fitted by VIN first. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'A/C Expansion Valve - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Expansion Valve - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Expansion Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Expansion Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this system meters refrigerant with a thermal expansion valve at the evaporator (not a fixed orifice tube), catalogued with the cooler refrigerant liquid pipe / valve assembly at the firewall; no valve number was verified in a primary Toyota catalog in this build, so none is printed. Valve faults on this car are confirmed by gauge readings and superheat before the valve is condemned - the electric compressor and its control are checked first. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Flywheel / Flexplate - 2010-2015 Toyota Prius (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Flywheel / Flexplate - NOT EQUIPPED on 2010-2015 Toyota Prius',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Flywheel / Flexplate - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Flywheel / Flexplate - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the 2ZR-FXE in this car does not drive through a conventional flywheel or flexplate and has no starter ring gear - the engine is cranked by MG1 through the hybrid transaxle, and the engine connects to the P410 transaxle through an input damper assembly (a torsional damper disc), not a flexplate with a torque converter. Damper wear shows as a rattle or shudder on engine start/stop transitions and is serviced as the transaxle input damper, confirmed on the car fitted. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Verified negative for the 2010-2015 Toyota Prius range catalogued here (the 2026-12-23 research for batch 1947, Toyota sources as noted in the research note): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'driveshaft', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Driveshaft / Prop Shaft - 2010-2015 Toyota Prius (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Driveshaft / Prop Shaft - NOT EQUIPPED on 2010-2015 Toyota Prius',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Driveshaft / Prop Shaft - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Driveshaft / Prop Shaft - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the Gen 3 Prius is front-wheel drive only - the hybrid transaxle sits beside the engine at the front and drives the front wheels through two CV half-shafts (drive shafts in Toyota wording, on their own axle entries). There is no longitudinal propeller shaft, no center bearing, and no rear differential on any 2010-2015 Prius form catalogued here. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Verified negative for the 2010-2015 Toyota Prius range catalogued here (the 2026-12-23 research for batch 1947, Toyota sources as noted in the research note): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'glow-plugs', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Glow Plugs - 2010-2015 Toyota Prius (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Glow Plugs - NOT EQUIPPED on 2010-2015 Toyota Prius',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Glow Plugs - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Glow Plugs - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the 2ZR-FXE is a gasoline, spark-ignition engine - it has spark plugs (on the ignition entries) and no glow plugs, no glow-plug relay, and no pre-heat system of any kind. Cold-start complaints on this car are spark, fuel, 12V battery, or hybrid-system work, never glow-plug work. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Verified negative for the 2010-2015 Toyota Prius range catalogued here (the 2026-12-23 research for batch 1947, Toyota sources as noted in the research note): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'oil-pump', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Oil Pump - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2ZR-FXE runs a conventional crank-driven trochoid oil pump at the timing cover (Toyota repair-manual and EPC references for the ZVW30 confirm the pump exists as the Engine Oil Pump group), and a 15100-37010 assembly number circulates in secondary catalog summaries - but that number was not read in a primary Toyota source in this build (the Toyota official parts page read was an oil pump for a different application), so it is NOT printed here. The pump for the engine fitted is verified by VIN before this entry carries a number. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Interior Light Bulbs - 2010-2015 Toyota Prius',
+oemBrand: 'Toyota (OEM)', oemPart: 'Interior bulbs per Toyota owner\'s manual: personal/interior W5W 5W wedge (type C), rear interior 8W double-end (type E), door courtesy W5W 5W (type C), vanity 8W (type C), luggage 5W double-end (type E) - no single Toyota bulb part number',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Interior bulbs per Toyota owner\'s manual: personal/interior W5W 5W wedge (type C), rear interior 8W double-end (type E), door courtesy W5W 5W (type C), vanity 8W (type C), luggage 5W double-end (type E) - no single Toyota bulb part number', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Interior bulbs per Toyota owner\'s manual: personal/interior W5W 5W wedge (type C), rear interior 8W double-end (type E), door courtesy W5W 5W (type C), vanity 8W (type C), luggage 5W double-end (type E) - no single Toyota bulb part number', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> verified in the 2010 Toyota Prius owner\'s manual (PRIUS_U OM47668U, Specifications - Light bulbs, p.567, read in this build): interior positions are personal/interior lights 5W wedge base (type C, the W5W form), rear interior light 8W double-end (type E), door courtesy lights 5W type C, vanity lights 8W type C, and luggage compartment light 5W type E. Toyota prints wattage and base type, not a single bulb part number, for these positions - so this entry carries the verified specification and no invented number. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED upgrade owed: this bulb entry carries the standing LED-everything standard - a verified LED upgrade row presented as De\'s Pick leads this entry once a verified, best-value-gated LED listing for the verified bulb sizes above is hunted; the stock bulbs stay listed below it. No LED listing is printed until that hunt verifies one. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Wiper Arm - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> driver and passenger wiper arms differ in length and park geometry, the rear hatch arm is a third part, and no arm number for a stated position was verified in a primary Toyota catalog in this build. An arm is ordered by position (driver / passenger / rear) for the car fitted - a bent arm is not interchanged between positions. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-hanger', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Exhaust Hanger / Insulator - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the exhaust on this car hangs on multiple rubber insulators at different points (front pipe, center pipe, and muffler), which are catalogued as separate supports with different shapes - there is no single hanger number for the range, and none was verified in a primary Toyota catalog in this build. A sagging or buzzing exhaust is matched to the failed insulator by position under the car before ordering. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Wheel Center Cap - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> center treatment splits by wheel on this range: most forms wear 15-inch alloys with a full wheel cover (the cover, not a small cap, is the service part), while the 17-inch alloy forms take a small center cap - and no cap or cover number was verified in a primary Toyota catalog in this build. The wheel fitted (15-inch cover or 17-inch cap) is identified first; the two are not interchangeable. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-support-strut', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Hood Support Strut - 2010-2015 Toyota Prius (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood Support Strut - NOT EQUIPPED on 2010-2015 Toyota Prius',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood Support Strut - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood Support Strut - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the Gen 3 Prius hood is held open by a manual support rod, not a gas strut - the 2010 Prius owner\'s manual (Do-it-yourself maintenance) instructs the owner to install the support rod into its slot and to return the rod to its clip before closing the hood. No hood lift support or gas strut is fitted from the factory, so there is no strut to replace; a hood that will not stay up is a bent rod, a missing clip, or hinge damage. (The rear hatch lift supports are a separate, existing entry and are not this part.) (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Verified negative for the 2010-2015 Toyota Prius range catalogued here (the 2026-12-23 research for batch 1947, Toyota sources as noted in the research note): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'hood', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Hood - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood is a single panel with no left/right split, and Toyota\'s own newsroom releases for this generation state the hood is aluminum (weight saving on the hybrid). Secondary sources conflict on the number itself - 53301-47050 is cited for 2010-2012 cars and 53301-47060 for 2010-2015 in different aftermarket listings - and neither was pinned in a primary Toyota source read in this build, so no number is printed rather than choosing between conflicting secondary numbers. A genuine hood sub-assembly ships unpainted and must be painted to the car\'s colour code. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Hood Hinges - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood hinges split by side - left and right hinges are different parts and are not interchangeable - so there is no single hinge number for this car. Toyota\'s parts site catalogues this car under a Hood Lock & Hinge group, but no side-specific hinge number was pinned in a primary Toyota source read in this build; a secondary listing citing 53410-47070 for the right side is discovery only and is NOT printed. Order the hinge for the side fitted, by VIN. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Hood Latch / Hood Lock - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood Latch / Hood Lock - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood Latch / Hood Lock - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood Latch / Hood Lock - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota catalogues this part as the hood lock assembly (the latch the hood striker engages, worked by the release cable). A number circulating in secondary sources (53510-47102, via a manuals mirror) was not verified in a primary Toyota source read in this build - Toyota\'s own parts pages read in this build showed hood lock assemblies for other models only - so no number is printed. When assembling any electrical connection on the release/sensor wiring, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Front Bumper Cover - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this cover splits by year sub-range: Toyota\'s newsroom release for the 2012 Prius (Toyota USA Newsroom, 2011-09-16) states the car gains a new front fascia and bumper for 2012, so 2010-2011 and 2012-2015 covers are different parts and one number cannot cover the whole range. Secondary sources conflict within each sub-range as well (52119-47917 cited for 2010-2012, 52119-47934 and 52119-47935 both cited for 2012-2015), and none was pinned in a primary Toyota source read in this build. Covers ship unpainted in primer and must be painted to the car\'s colour code; sensor and fog-lamp openings differ by trim. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Rear Bumper Cover - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> secondary sources conflict on this cover - 52159-47916 is cited for 2010-2015 cars with spoiler holes in aftermarket references while 52159-47905 is cited for the same ZVW30 range by other suppliers - and neither was pinned in a primary Toyota source read in this build, so no number is printed. Covers differ by spoiler, parking-sensor and tow-hook openings, and ship unpainted (aftermarket versions are commonly primed) for painting to the car\'s colour code. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Front Bumper Reinforcement - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the reinforcement is the structural bar behind the front cover - a crash part, replaced after impact damage rather than straightened. Secondary sources conflict (52021-47011 in a used-parts listing for a 2010 car, 52021-47012 and 52021-47023 in supplier listings for the same range), which points to a supersession or production split that only the Toyota catalog by VIN can resolve; no number was pinned in a primary Toyota source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Rear Bumper Reinforcement - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the reinforcement is the structural bar behind the rear cover, serviced with its foam absorber - a crash part, replaced after impact damage rather than straightened. The only number found in this build (52023-47010, in a secondary used-parts listing for a 2010 car, paired there with absorber 52615-47050) was not verified in a primary Toyota source, so no number is printed on a single secondary citation. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Front Fender - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front fenders split by side - left and right are different panels - so there is no single fender number for this car. Secondary sources also conflict within a side (53802-47050 cited for a left fender on a 2013 car in one used listing, 53801-47040 / 53802-47040 cited for 2010-2015 in supplier listings), and no side-specific number was pinned in a primary Toyota source read in this build. Fenders ship unpainted and must be painted to the car\'s colour code. Prius V and Prius c fenders are different panels and do not interchange with this liftback. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Rear Quarter Panel - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this hatchback the rear quarter is a welded structural body-side panel, not a bolt-on part - Toyota\'s parts site catalogues it under Rear Body Side Panel - and it splits by side, left and right being different stampings. Replacement is cut-and-weld body-shop work, and the panel ships unpainted in primer/e-coat for painting to the car\'s colour code. No side-specific number was verified in a primary Toyota source read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Front Door - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Door - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Door - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Door - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front door is serviced as a bare door shell (panel) that splits by side - left and right are different parts - and the shell takes the car\'s existing glass, regulator, latch and trim. Secondary references for 2010-2011 cars alone list multiple numbers per side with supersessions (left 67002-47070 superseded by -47071 / -47080, right 67001-47070 / -47080 in one collision guide), nothing was verified for the full 2010-2015 range in a primary Toyota source read in this build, and the 2012 facelift years are not covered by that reference at all - so no number is printed. Shells ship unpainted and must be painted to the car\'s colour code. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Rear Door - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Door - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Door - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Door - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear door is likewise serviced as a bare door shell (panel) splitting by side - left and right are different parts - taking the car\'s existing glass, regulator, latch and trim; Toyota\'s parts site catalogues this car under Rear Door Panel & Glass. No side-specific rear door shell number was found in a primary Toyota source read in this build, and secondary references read in this build covered front doors only, so no number is printed rather than extending a front-door pattern to the rear. Shells ship unpainted and must be painted to the car\'s colour code. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Exterior Door Handle - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exterior handles split four ways at once - by door (front vs rear), by side (left vs right), by colour (Toyota handle numbers carry a colour-code suffix, so the same handle exists in many numbers, one per paint colour), and by equipment (front handles on smart-key cars carry the lock/unlock touch sensor, plain handles do not). Secondary citations conflict and mix generations (69211-74020 family parts shared with other Toyotas, 69204-47020 / 69227-47010 in a used listing), and no position-, colour- and equipment-specific number was pinned in a primary Toyota source read in this build, so no number is printed. Match the handle to the door, side, paint code and smart-key equipment of the car fitted, by VIN. When assembling any electrical connection on a smart-key handle, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Door Latch - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota catalogues this car by door position - its own Prius parts index (autoparts.toyota.com) lists separate Front Door Lock & Handle and Rear Door Lock & Handle groups, and the ZVW30 Toyota parts catalogue carries separate Front Door Lock & Handle (6703) and Rear Door Lock & Handle (6706) groups - so there is no single latch number for this range: the latch is door- and side-specific and on this car the power lock actuator is serviced with the latch assembly, so a dead power lock and a failed latch are the same assembly for that door. Secondary sources circulate rear-door numbers in the 69050 / 69060 family for this generation, but no latch number was read on a primary Toyota product page in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Door Hinge - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota lists the hinges inside its Front Door Window Regulator And Door Hinge and Rear Door Window Regulator & Hinge groups on its own Prius parts index (autoparts.toyota.com), with a Front Door Window Regulator & Hinge group (6704) in the ZVW30 Toyota parts catalogue - each door carries an upper and a lower hinge and the hinges split by door and by side, so there is no single hinge number for this range, and a sagging door is matched to the exact hinge position before ordering. No hinge number was read on a primary Toyota product page in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Door Check - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Check - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Check - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Check - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the door check (the check strap between the hinges that holds the door at its detents and stops it swinging into the fender) is a separate small part from the hinges on this car, one per door, and it splits by door and by side - a worn check shows as a door that will not stay open or that pops and creaks through its travel. No check number was read on a primary Toyota product page in this build, so none is printed; the check for the door fitted is matched by VIN in the Toyota catalogue before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Grille - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota carries a Radiator Grill group for this car on its own Prius parts index (autoparts.toyota.com) and a Radiator Grille group (5301) in the ZVW30 Toyota parts catalogue, but the grille is not one number across 2010-2015: the car was facelifted for 2012, so the 2010-2011 front end and the 2012-2015 front end take different grille pieces, and each splits further into upper and lower grille pieces with fog-lamp opening variants. Secondary sources circulate lower-grille numbers in the 53102-470 family for the facelift cars, but no grille number was read on a primary Toyota product page in this build, so none is printed - year and piece (upper vs lower) are matched by VIN first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Trunk Lid - 2010-2015 Toyota Prius (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Trunk Lid - NOT EQUIPPED on 2010-2015 Toyota Prius',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Trunk Lid - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Trunk Lid - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the Gen 3 Prius is a hatchback (liftback) - there is no separate trunk lid and no separate trunk. Toyota\'s own Prius parts index (autoparts.toyota.com) catalogues the rear closure as Back Door Lock & Hinge / Back Door Panel & Glass - a one-piece liftgate - and the cargo area opens with that liftgate; see the liftgate entry on this car for the panel that does this job. Verified negative for the 2010-2015 Toyota Prius range catalogued here (the 2026-12-23 research for batch 1949, Toyota sources as noted in the note): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Liftgate / Back Door - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Liftgate / Back Door - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Liftgate / Back Door - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Liftgate / Back Door - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this hatchback\'s rear closure is the liftgate, which Toyota names the Back Door: its own Prius parts index (autoparts.toyota.com) lists Back Door Lock & Hinge and Back Door Panel & Glass groups, and the ZVW30 Toyota parts catalogue carries Back Door Panel & Glass (6708) and Back Door Lock & Handle (6709) groups. The bare panel number splits by equipment carried on it (glass, spoiler and trim variants) and is a painted panel matched to the car, so no panel number is printed until the exact form is verified by VIN in a primary Toyota source. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Tailgate - 2010-2015 Toyota Prius (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tailgate - NOT EQUIPPED on 2010-2015 Toyota Prius',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tailgate - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tailgate - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> a tailgate is a truck / cargo-bed closure and the Gen 3 Prius is a hatchback car with no bed - it has no tailgate. Its rear opening is the upward-hinged liftgate that Toyota names the Back Door (see the liftgate entry on this car); Toyota\'s own Prius parts index (autoparts.toyota.com) lists Back Door groups for this car and no tailgate group. Verified negative for the 2010-2015 Toyota Prius range catalogued here (the 2026-12-23 research for batch 1949, Toyota sources as noted in the note): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rocker-panel', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Rocker Panel - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota catalogues the sill structure for this car under its Side Sheet Metal group on its own Prius parts index (autoparts.toyota.com) - and two different things are called a rocker panel on this car: the structural welded sill (a body-shop cut-and-weld repair, side-specific) and the outer rocker trim/moulding that clips over it (painted, side-specific). They carry different numbers and are not interchangeable, so no number is printed until which piece is needed, and its side, are settled and verified by VIN in a primary Toyota source. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Emblems - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Emblems - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Emblems - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Emblems - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota carries an Emblem & Name Plate group for this car on its own Prius parts index (autoparts.toyota.com) and an Emblem & Name Plate group (7501) in the ZVW30 Toyota parts catalogue - but emblems are a family, not a part: the front grille emblem, the liftgate emblem, the PRIUS and HYBRID name plates and the fender badges are each their own number, and the front emblem also sits over the radar area on cars so equipped, so the emblem wanted is named and matched individually. No single emblem number was read on a primary Toyota product page in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Fuel Door - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Door - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Door - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Door - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel filler lid on this car is a painted, body-colour panel on the rear quarter, released from inside the car, and Toyota supplies it in primer/paint-code forms - so the lid number is not settled until the paint form for the car fitted is matched, and the lid, its hinge/spring and the release cable/actuator are separate parts that are often confused with each other. The ZVW30 Toyota parts catalogue carries the fuel system under its Fuel Tank & Tube group (7701). No fuel-door number was read on a primary Toyota product page in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Cowl Panel - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota catalogues this area two ways on this car: a Cowl Ventilator group on its own Prius parts index (autoparts.toyota.com) and a Cowl Panel & Windshield Glass group (5503) in the ZVW30 Toyota parts catalogue - and cowl panel names more than one piece here: the outer cowl top panel under the wipers, the cowl side/ventilator louvre pieces and the water guard plate are separate parts with separate numbers, and the outer cowl panel must come off for wiper motor and several engine-top jobs, so bent or cracked cowl pieces are common on this generation. No cowl number was read on a primary Toyota product page in this build, so none is printed - the exact piece is matched by VIN first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Rear Window Glass / Back Door Glass - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Window Glass / Back Door Glass - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Window Glass / Back Door Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Window Glass / Back Door Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this hatchback the rear window is the glass in the liftgate - Toyota names it the Back Door Glass: its own Prius parts index (autoparts.toyota.com) lists a Back Door Panel & Glass group, and Toyota service information for this car names the part BACK DOOR GLASS with the REAR WINDOW DEFOGGER WIRE printed on it, so the glass carries the defroster grid and its two electrical connectors - a dead rear defroster is checked at those connectors and the grid before the glass itself is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. No back-glass number was read on a primary Toyota product page in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Door Glass - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Glass - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota lists separate Front Door Panel & Glass and Rear Door Panel & Glass groups for this car on its own Prius parts index (autoparts.toyota.com), with Front Door Panel & Glass (6701) and Rear Door Panel & Glass (6705) groups in the ZVW30 Toyota parts catalogue - the door glass splits four ways (front/rear by left/right) before any option split, and secondary sources report a further standard vs water-repellent split on the front door glass by trim on the early cars, which is exactly why no number is printed from a secondary table: the glass for the door fitted is read from the etching (bug) in the corner of the original glass or matched by VIN in the Toyota catalogue. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Quarter Window Glass - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Quarter Window Glass - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car has two different fixed quarter glasses and they are not interchangeable: the small front-door vent/quarter glass and the fixed glass in the rear door, plus the bonded body quarter window assembly behind it - each side (LH/RH) is its own number, and the glass is bonded with adhesive (Toyota Genuine Windshield Glass Adhesive or equivalent, per the 2010 Prius repair manual quarter-window procedure read in this build). The number 68124-47030 seen on Toyota\'s own parts site is the REAR DOOR quarter glass for the NEXT generation (2016-2022 Prius, confirmed in generation tables read in this build) and is NOT printed here for the 2010-2015 car - printing a Gen 4 number on a Gen 3 entry is exactly the error this hold prevents. No Gen 3 quarter-glass number was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and by side/position before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Window Regulator - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the regulator is split by door - front LH, front RH, rear LH and rear RH are four different assemblies (Toyota catalogues Front Door Window Regulator & Hinge and Rear Door Window Regulator & Hinge as separate groups for this car), and Toyota sells the regulator with and without the motor depending on the door - diagnose which has failed (a dropped glass or a snapped cable is the regulator; a dead motor with a sound mechanism is the motor entry) before ordering either. Regulator numbers circulating in used/aftermarket listings for earlier Prius generations (e.g. the 69801-/69803-47010 family listed for a 2003 car) are NOT verified for the 2010-2015 ZVW30 car and are NOT printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and door position before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Window Motor - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the power window motor is split by door (front LH/RH and rear LH/RH are different motors, in Toyota\'s Power Window Motor & Door Lock Solenoid group for this car), and the driver-door motor works with the multiplex door control system - a completely dead driver window with dead locks/mirror is a door-module or door-jamb wiring diagnosis first, not a motor. Motor numbers in secondary guides (e.g. 85720-47140) are cross-references spanning several Toyota models and generations and were NOT verified for this exact car in a primary Toyota source in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and door position before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Window Switch - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Window Switch - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Window Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> there is no single window switch number for this car: the driver-door MASTER switch (which controls all four windows) is a different part from the single switches on the other three doors, and the master switch on 2010-2011 cars was the subject of Toyota Safety Recall C0M (insufficient switch lubricant could short-circuit, overheat and melt - check by VIN whether the recall was done before condemning any other window part). The master-switch number 84040-33100 appears across many Toyota models in secondary sources and was NOT verified for this exact car in a primary Toyota source read in this build, so no switch number is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN, door and switch position before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Side Mirror Glass - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the mirror glass alone (not the whole mirror assembly) splits by side - LH and RH glass differ - and by equipment: heated glass (with the defogger element and its connector) is not the same part as unheated glass, and later trims add the turn-signal lamp in the housing (the glass itself is still side-specific). Glass numbers in secondary/aftermarket guides for this range conflict with each other (different 87931-/87961- numbers are quoted for the same side) and none was verified in a primary Toyota source read in this build, so none is printed - a conflicting secondary number is worse than a hold. If only the glass is cracked and the motor/heater work, glass-only replacement is the right scope; a dead adjuster or heater is the assembly diagnosis. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN, side and heated/unheated equipment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rearview-mirror', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Rearview Mirror (Interior) - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rearview Mirror (Interior) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rearview Mirror (Interior) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rearview Mirror (Interior) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the interior rearview mirror splits by equipment on this car: base cars carry a manual day/night mirror with no wiring, while higher trims (Prius IV in 2010; Four/Five in later years, per Toyota USA Newsroom equipment lists read in this build) carry an auto-dimming mirror with HomeLink - the two are not interchangeable without the wiring the auto-dimming mirror needs, so the mirror fitted is the referee. The manual-mirror number 87810-06080 quoted in secondary guides is a multi-model Toyota number and was NOT verified for this exact car in a primary Toyota source read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and by manual vs auto-dimming equipment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Sunroof / Moonroof Glass - 2010-2015 Toyota Prius (HELD - option-dependent)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Sunroof / Moonroof Glass - number HELD (Solar Roof option only)',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Sunroof / Moonroof Glass - number HELD (Solar Roof option only)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Sunroof / Moonroof Glass - number HELD (Solar Roof option only)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held - option-dependent, NOT not-equipped:</b> a sliding glass moonroof WAS offered on this car, verified in Toyota USA Newsroom releases read in this build: the Solar Roof Package (available on Prius Three and Four) packaged a power tilt/slide moonroof with solar panels over the rear seating area that power a ventilation system, plus remote air conditioning. Cars without that package have NO sunroof glass at all - so this entry applies only to Solar-Roof cars, and the roof fitted is the referee. On Solar-Roof cars the roof has TWO panels - the front sliding glass and the rear fixed solar panel - which are different parts. The sliding-glass number 63201-47010 quoted in secondary guides was NOT verified in a primary Toyota source read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and by Solar Roof equipment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Sunroof / Moonroof Motor - 2010-2015 Toyota Prius (HELD - option-dependent)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Sunroof / Moonroof Motor - number HELD (Solar Roof option only)',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Sunroof / Moonroof Motor - number HELD (Solar Roof option only)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Sunroof / Moonroof Motor - number HELD (Solar Roof option only)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held - option-dependent, NOT not-equipped:</b> the moonroof motor exists only on cars fitted with the optional Solar Roof Package (power tilt/slide moonroof, verified as an option on Prius Three and Four in Toyota USA Newsroom releases read in this build); cars without the package have no sunroof motor. A dead roof on a Solar-Roof car is diagnosed in order - fuse/power, the roof switch, then the motor/drive cables - and a roof that tilts but will not slide (or grinds) is usually the drive mechanism, not the motor. No motor number was verified in a primary Toyota source read in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and by Solar Roof equipment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-nozzles', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Washer Nozzles - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Washer Nozzles - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Washer Nozzles - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Washer Nozzles - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the windshield washer nozzles on this car are the spray-type nozzle sub-assembly: per the Toyota owner\'s manual and repair manual material read in this build, a blocked nozzle is NOT cleared with a pin or other object (the resin tip is damaged and the spray pattern is ruined), the spray-type nozzle needs no adjustment, and the nozzle sub-assembly is a non-reusable part once removed - replacement, not cleaning, is the service. The headlight-cleaner nozzles (only on cars with headlight washers) are a different part from the windshield nozzles. Nozzle numbers in secondary/aftermarket sources span many Toyota models and generations and none was verified for this exact car in a primary Toyota source read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and by windshield vs headlight position before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Seat Belt - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Seat Belt - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Seat Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Seat Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly - safety part:</b> there is no single seat belt number for this car: every seating position (front LH/RH outer, rear LH/RH outer, rear centre) is its own assembly, the part number carries a colour code suffix for the interior trim colour, and cars with the Pre-Collision System use a different front belt (the system retracts the front belts) from cars without it - position, colour and PCS equipment must all match. The front belts carry pyrotechnic pretensioners (the pretensioner retracts the belt in a severe frontal collision, per the owner\'s manual read in this build). SAFETY: a belt that has deployed its pretensioner or taken crash load is REPLACED, never repaired, and the owner\'s manual directs replacing the seat assembly including the belts after a serious accident. When assembling any electrical connection (the pretensioner connector), add dielectric grease to prevent corrosion - and SRS work follows the factory precautions. A rear-belt number quoted in secondary sources (73360-47061-B0, grey) was NOT verified in a primary Toyota source read in this build, so no belt number is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Confirm by VIN, position, colour code and PCS equipment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt-buckle', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Seat Belt Buckle (Inner Belt) - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Seat Belt Buckle (Inner Belt) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Seat Belt Buckle (Inner Belt) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Seat Belt Buckle (Inner Belt) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly - safety part:</b> Toyota calls this part the FRONT SEAT INNER BELT ASSEMBLY - driver side and front passenger side are different assemblies (part-name codes 73240 and 73230 respectively in the Toyota service information read in this build), the buckle carries the seat-belt warning switch wiring, and rear buckles are separate parts again - side and row must match, and the full number carries the interior colour code. SAFETY: a buckle that has taken crash load, or whose latch no longer holds and releases cleanly every time, is REPLACED, never repaired or lubricated into working. When assembling any electrical connection (the buckle switch connector), add dielectric grease to prevent corrosion. Held honestly: no full number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950) - the 73230/73240 codes above are Toyota part-name codes, not orderable full part numbers, and are labelled as such. Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN, side, row and colour code before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-track', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Seat Track - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Seat Track - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Seat Track - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Seat Track - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front seat track splits three ways on this car: driver vs passenger side, and manual vs power adjustment - most cars carry manual tracks, while the power driver seat (8-way/10-way power on Prius Four/Five in later years, per Toyota USA Newsroom equipment lists read in this build) uses a powered track/adjuster assembly with motors, and the upper seat track rail is serviced as a sub-assembly on power seats per the Toyota service information read in this build. A rocking seat is checked at its four floor mounting bolts first before any track is condemned - a loose seat is a safety issue, addressed immediately. No track number was verified in a primary Toyota source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN, side and manual vs power equipment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [0,6,7,8,20,126,127,335,336,337,338,339,340,341,342,343,344,345,346,347,348,1812,1813,1814,1815,1816,1817,1818,1819,1820,1821,1822,1823,1824,1825,1826,1827,1828,1829,1830,1831,1832,1833,1842,1843,1844,1845,1846,1847,1848,1849,1850,1851,1852,1853,1854,1855,1856,1857,1858,1859,1860,1861,1862,1863,1864,1865,1866,1867,1868,1869,1870,1871,1872,1904,1905,1906,1907,1908,1909,1910,1911,1912,1913,1914,1915,1916,1917,1918,1919,1950,1951,1997,1998,1999,2000,2001,2002,2003,2004,2005,2330,2331,2332,2333,2334,2335,2336,2337,2338,2339,2340,2341,2959,2960,2961,2962,2963,2964,2965,2966,2967,2968,2969,2970,2971,2972,2973,2974,2975,2976,2977,2978,2979,2980,2981,2982,4241,4242,4243,4244,4245,4246,4247,4248,4249,4250,4251,4252,4253,4254,4255,4256,4257,4258,25252,25253,25254,25255,25256,25257,25258,25259,25260,25261,25262,25263,25264,25265,25266,25267,25268,25269,25270,25271,25272,25273,25274,25275,25276,25277,25278,25279,25280,25281,25282,25283,25284,25285,25286,25287,25288,25289,25290,25291,25292,25293,25294,25295,25296,25297,25298,25299,25300,25301,25302,25303,25304,25305,25306,25307,25308,25309,25310,25311,25312,25313,25314,25315,25316,25317,25318,25319,25320,25321,25322,25323,25324,25325,25326,25327,25328,25329,25330,25331,25332,25333,25334,25335,25336,25337,25338,25339,25340,25341,25342,25343,25344,25345,25346,25347,25348,25349,25350,25351,25352,25353,25354,25355,25356,25357,25358,25359,25360,25361,25362,25363,25364,25365,25366,25367,25368,25369,25370,25371,25372,25373,25374,25375,25376,25377,25378,25379,25380,25381,25382,25383,25384,25385,25386,25387,25388,25389,25390,25391,25392,25393,25394,25395,25396,25397,25398,25399,25400,25401,25402,25403,25404,25405,25406,25407,25408,25409,25410,25411,25412,25413,25414,25415,25416,25417,25418,25419,25420,25421,25422,25423,25424,25425,25426,25427,25428,25429,25430,25431,25432,25433,25434,25435,25436,25437,25438,25439,25440,25441,25442,25443,25444,25445,25446,25447,25448,25449,25450,25451,25452,25453,25454,25455,25456]);
+], [0,6,7,8,20,126,127,335,336,337,338,339,340,341,342,343,344,345,346,347,348,1812,1813,1814,1815,1816,1817,1818,1819,1820,1821,1822,1823,1824,1825,1826,1827,1828,1829,1830,1831,1832,1833,1842,1843,1844,1845,1846,1847,1848,1849,1850,1851,1852,1853,1854,1855,1856,1857,1858,1859,1860,1861,1862,1863,1864,1865,1866,1867,1868,1869,1870,1871,1872,1904,1905,1906,1907,1908,1909,1910,1911,1912,1913,1914,1915,1916,1917,1918,1919,1950,1951,1997,1998,1999,2000,2001,2002,2003,2004,2005,2330,2331,2332,2333,2334,2335,2336,2337,2338,2339,2340,2341,2959,2960,2961,2962,2963,2964,2965,2966,2967,2968,2969,2970,2971,2972,2973,2974,2975,2976,2977,2978,2979,2980,2981,2982,4241,4242,4243,4244,4245,4246,4247,4248,4249,4250,4251,4252,4253,4254,4255,4256,4257,4258,25252,25253,25254,25255,25256,25257,25258,25259,25260,25261,25262,25263,25264,25265,25266,25267,25268,25269,25270,25271,25272,25273,25274,25275,25276,25277,25278,25279,25280,25281,25282,25283,25284,25285,25286,25287,25288,25289,25290,25291,25292,25293,25294,25295,25296,25297,25298,25299,25300,25301,25302,25303,25304,25305,25306,25307,25308,25309,25310,25311,25312,25313,25314,25315,25316,25317,25318,25319,25320,25321,25322,25323,25324,25325,25326,25327,25328,25329,25330,25331,25332,25333,25334,25335,25336,25337,25338,25339,25340,25341,25342,25343,25344,25345,25346,25347,25348,25349,25350,25351,25352,25353,25354,25355,25356,25357,25358,25359,25360,25361,25362,25363,25364,25365,25366,25367,25368,25369,25370,25371,25372,25373,25374,25375,25376,25377,25378,25379,25380,25381,25382,25383,25384,25385,25386,25387,25388,25389,25390,25391,25392,25393,25394,25395,25396,25397,25398,25399,25400,25401,25402,25403,25404,25405,25406,25407,25408,25409,25410,25411,25412,25413,25414,25415,25416,25417,25418,25419,25420,25421,25422,25423,25424,25425,25426,25427,25428,25429,25430,25431,25432,25433,25434,25435,25436,25437,25438,25439,25440,25441,25442,25443,25444,25445,25446,25447,25448,25449,25450,25451,25452,25453,25454,25455,25456,31874,31875,31876,31877,31878,31879,31880,31881,31882,31883,31884,31885,31886,31887,31888,31889,31890,31891,31892,31893,31894,31895,31896,31897,31898,31899,31900,31901,31902,31903,31904,31905,31906,31907,31908,31909,31910,31911,31912,31913,31914,31915,31916,31917,31918,31919,31920,31921,31922,31923,31924,31925,31926,31927,31928,31929,31930]);

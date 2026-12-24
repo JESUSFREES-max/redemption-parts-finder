@@ -1143,3 +1143,25 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: no hybrid form exists in this 2015-2020 range - there is no traction inverter and no separate inverter cooling circuit or radiator fitted on this range to buy; the hybrid PowerBoost form arrives for 2021 under its own entry. Confirm by VIN before ordering.'
 }
 ], [31049,31246,31388]);
+RPF_REGISTER("g|2122", [
+{
+partId: 'front-fender', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Front Fender - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front fenders ARE fitted on every form in this range; no fender number was verified in this build, so none is printed - fenders are handed by side. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Front Fender - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front fenders split by side - left and right are different panels - so there is no single fender number for this car. Secondary sources also conflict within a side (53802-47050 cited for a left fender on a 2013 car in one used listing, 53801-47040 / 53802-47040 cited for 2010-2015 in supplier listings), and no side-specific number was pinned in a primary Toyota source read in this build. Fenders ship unpainted and must be painted to the car\'s colour code. Prius V and Prius c fenders are different panels and do not interchange with this liftback. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31664,31901]);

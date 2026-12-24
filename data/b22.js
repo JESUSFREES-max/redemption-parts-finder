@@ -1043,3 +1043,25 @@ rows: [
 companion: '<b>Held honestly:</b> the half shaft / drive axle arrangement on this car differs by side, engine/transmission form and FWD/AWD driveline - including the intermediate shaft arrangement where fitted; length, splines and support bearing form must match the vehicle fitted before ordering. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26181,26425,26525,26825,26979,27196,27405,27630,27844,28056,28247,28473,28710,28925,29113,29249,29414,30310,30527,30714,30908,31110,31225,31475,31790]);
+RPF_REGISTER("g|2126", [
+{
+partId: 'door-hinge', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Door Hinge - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door hinges ARE fitted on every form in this range; no hinge number was verified in this build, so none is printed - hinges are ordered by door and position and condemned on proven sag or play evidence at that hinge. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Door Hinge - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota lists the hinges inside its Front Door Window Regulator And Door Hinge and Rear Door Window Regulator & Hinge groups on its own Prius parts index (autoparts.toyota.com), with a Front Door Window Regulator & Hinge group (6704) in the ZVW30 Toyota parts catalogue - each door carries an upper and a lower hinge and the hinges split by door and by side, so there is no single hinge number for this range, and a sagging door is matched to the exact hinge position before ordering. No hinge number was read on a primary Toyota product page in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31670,31907]);

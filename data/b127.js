@@ -1396,3 +1396,49 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: automatic transmission fluid specification follows the transmission fitted (6R80 vs 10R80 take different specifications - they are NOT interchangeable); no Ford specification line was verified first-hand in this build, so no spec is printed as settled - the owner manual and the transmission dipstick/tag on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26851,27005,27222,27431,27670,27883,28349,29690,30117,30338,31505]);
+RPF_REGISTER("g|2107", [
+{
+partId: 'coil-spring', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Coil Spring - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil springs ARE fitted on every form in this range, front (on the struts) and rear; no spring number was verified in this build, so none is printed - springs are handed by axle and side where the catalog splits them, and a spring is condemned on proven sag, crack or ride-height evidence at that corner. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Coil Spring - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car is coil-sprung at all four corners (front MacPherson struts, rear torsion beam with separate coils), but front and rear springs differ, spring rates and part numbers split by trim and equipment (including the solar-roof and 17-inch-wheel forms, which ride differently), and no spring number for a stated position was verified in a primary Toyota catalog in this build. A spring is ordered by position, side where applicable, and VIN - never as a generic range number. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31641,31878]);
+RPF_REGISTER("g|2116", [
+// Batch1926 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
+
+{
+partId: 'hood', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Hood - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a hood IS fitted on every form in this range; no hood number was verified in this build, so none is printed - a hood is replaced on proven collision or corrosion damage, and panel fit follows the body dimensions for the actual vehicle. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Hood - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood is a single panel with no left/right split, and Toyota\'s own newsroom releases for this generation state the hood is aluminum (weight saving on the hybrid). Secondary sources conflict on the number itself - 53301-47050 is cited for 2010-2012 cars and 53301-47060 for 2010-2015 in different aftermarket listings - and neither was pinned in a primary Toyota source read in this build, so no number is printed rather than choosing between conflicting secondary numbers. A genuine hood sub-assembly ships unpainted and must be painted to the car\'s colour code. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31657,31894]);

@@ -1125,3 +1125,25 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: the front (4WD) and rear differentials in this range take gear fluid whose grade and any friction-modifier need follow the axle fitted (the electronic locking rear axle has its own guidance); no Ford specification line was verified first-hand in this build, so no grade figure is printed as settled - the owner manual and the axle tag on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26534,26831,26985,27202,27411,27635,27848,28062,28253,28716,29255,30316,31112,31481]);
+RPF_REGISTER("g|2120", [
+{
+partId: 'front-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Front Bumper Reinforcement - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front bumper reinforcement beam IS fitted behind the cover on every form in this range; no beam number was verified in this build, so none is printed - a beam is replaced on proven bend or crush evidence, never straightened. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Front Bumper Reinforcement - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the reinforcement is the structural bar behind the front cover - a crash part, replaced after impact damage rather than straightened. Secondary sources conflict (52021-47011 in a used-parts listing for a 2010 car, 52021-47012 and 52021-47023 in supplier listings for the same range), which points to a supersession or production split that only the Toyota catalog by VIN can resolve; no number was pinned in a primary Toyota source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31662,31899]);
