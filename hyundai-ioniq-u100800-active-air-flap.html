@@ -1,0 +1,556 @@
+<!-- PUBLISHED LIVE as a draft page 2026-12-23 under De's standing rule of the same day (car-related diagnosis/procedure draft pages publish on completion, with star ratings + comments open — no per-page approval; reader grades drive revisions). Diagnosis Manual #002 (library: ~/workspace/business-assets/diagnosis-procedures/). Four-AI audit NOT yet run on this page — owed as a follow-up, per the library standard. Live home: the Finder repo, alongside the Elantra page (hyundai-elantra-2013-crank-no-start.html); assets/ paths match that home. -->
+<!-- VEHICLE PHOTO: 2017 Hyundai Ioniq Hybrid photographed at the Montreal International Auto Show — Bull-Doser, via Wikimedia Commons, released into the public domain. Representative of the 2017–2022 AE generation, captioned as such, NOT the customer's car. Local copy at assets/hyundai-ioniq-2017-2022-vehicle.jpg. -->
+<!-- SOURCE RECONCILIATION (Dec 2026 record vs Dec 23 record): the early December thread described the connector by wire colors on a 6-position shell and named the feeds MEMORY 2 (7.5A) / MODULE 8. The Dec 23 record, taken from the factory Cooling Fan diagram (LEMON Manuals), supersedes it: 5 terminals (BATTERY VOLT, MEMORY PWR, P-CAN HIGH, P-CAN LOW, GND), fuses MEMORY 2 10A + MODULE 4 10A, shared ground GE01. This page follows the factory record. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Hyundai Ioniq Hybrid U100800 — lost communication with the radiator shutter / active air flap: the documented common causes, the READY-mode test order that found it, the side-split test, the May 2018 production-split warning, the actuator repair — and the scanner coverage gap that makes the meter, not the scan tool, do this diagnosis." />
+    <link rel="icon" href="data:," />
+    <title>Hyundai Ioniq Hybrid U100800 — Active Air Flap Diagnosis &amp; Repair (2017–2022) | Redemption Parts Finder</title>
+    <style>
+      :root {
+        --navy: #0f2439;
+        --navy-deep: #0b1a2b;
+        --gold: #b48327;
+        --gold-dark: #966c1f;
+        --gold-soft: #f3e7cd;
+        --bg: #f1f5f9;
+        --card: #ffffff;
+        --border: #d3dce4;
+        --border-soft: #e2e8f0;
+        --text: #1c2b3a;
+        --muted: #4b5d6e;
+        --faint: #64748b;
+        --sky: #0277bd;
+        --pill-bg: #e8edf2;
+        --pill-text: #526272;
+        --radius: 10px;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.6;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      a { color: var(--navy); }
+      .site-header {
+        background: var(--navy);
+        border-bottom: 4px solid var(--gold);
+        padding: 20px 20px 18px;
+      }
+      .site-header-inner { max-width: 880px; margin: 0 auto; }
+      .brand {
+        margin: 0;
+        color: #ffffff;
+        font-weight: 800;
+        font-size: clamp(1.3rem, 5.2vw, 1.75rem);
+        letter-spacing: 0.04em;
+        line-height: 1.2;
+      }
+      .brand-sub {
+        margin: 5px 0 0;
+        color: #d9a94a;
+        font-weight: 700;
+        font-size: clamp(0.92rem, 3.6vw, 1.02rem);
+        letter-spacing: 0.02em;
+      }
+      .scripture {
+        background: var(--card);
+        border-bottom: 1px solid var(--border);
+        padding: 13px 20px;
+      }
+      .scripture p {
+        max-width: 880px;
+        margin: 0 auto;
+        font-size: 0.98rem;
+        line-height: 1.55;
+        color: var(--text);
+      }
+      .scripture .name { color: var(--sky); font-weight: 800; }
+      .scripture .ref { white-space: nowrap; font-weight: 600; }
+      main { max-width: 880px; margin: 0 auto; padding: 22px 16px 8px; }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 24px 22px;
+        margin-bottom: 18px;
+      }
+      h1 {
+        margin: 0 0 14px;
+        font-size: clamp(1.45rem, 5.6vw, 2rem);
+        line-height: 1.25;
+        color: var(--navy);
+        font-weight: 800;
+        letter-spacing: -0.01em;
+      }
+      h2 {
+        margin: 0 0 6px;
+        font-size: 1.28rem;
+        line-height: 1.3;
+        color: var(--navy);
+        font-weight: 800;
+      }
+      .h2-rule { width: 52px; height: 3px; background: var(--gold); border-radius: 2px; margin: 0 0 16px; }
+      p { margin: 0 0 12px; }
+      p:last-child { margin-bottom: 0; }
+      .intro { font-size: 1.03rem; }
+      .note { margin-top: 14px; font-size: 0.95rem; color: var(--muted); }
+      .note strong { color: var(--text); }
+      .warn-box {
+        background: #fef2f2;
+        border: 2px solid #b91c1c;
+        border-radius: var(--radius);
+        padding: 20px 22px;
+        margin-bottom: 18px;
+        color: #7f1d1d;
+      }
+      .warn-box h2 { color: #991b1b; }
+      .warn-box p { margin: 0 0 12px; }
+      .warn-box p:last-child { margin-bottom: 0; }
+      .warn-badge {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: #b91c1c;
+        color: #ffffff;
+        font-size: 0.82rem;
+        font-weight: 900;
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+        margin-bottom: 10px;
+      }
+      .callout {
+        background: #eef4fb;
+        border: 1.5px solid var(--navy);
+        border-radius: var(--radius);
+        padding: 20px 22px;
+        margin-bottom: 18px;
+      }
+      .callout h2 { color: var(--navy); }
+      .callout p { margin: 0 0 12px; }
+      .callout p:last-child { margin-bottom: 0; }
+      .table-wrap { width: 100%; }
+      table { width: 100%; border-collapse: collapse; font-size: 0.98rem; }
+      thead th {
+        background: var(--navy);
+        color: #ffffff;
+        text-align: left;
+        font-weight: 700;
+        padding: 10px 14px;
+        font-size: 0.92rem;
+        letter-spacing: 0.02em;
+      }
+      thead th:first-child { border-radius: 6px 0 0 0; }
+      thead th:last-child { border-radius: 0 6px 0 0; }
+      tbody td { padding: 13px 14px; border-bottom: 1px solid var(--border-soft); vertical-align: middle; }
+      tbody tr:last-child td { border-bottom: none; }
+      tbody tr:nth-child(even) td { background: #f8fafc; }
+      td.part-num, td .part-num { font-weight: 700; color: var(--navy); white-space: nowrap; }
+      .buy-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        background: #2e7d32;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 0.97rem;
+        text-decoration: none;
+        padding: 10px 18px;
+        border-radius: 7px;
+        border: 1px solid #1b5e20;
+        line-height: 1.3;
+        text-align: center;
+      }
+      .buy-btn:hover, .buy-btn:focus-visible { background: #1b5e20; }
+      .buy-btn:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+      .search-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        background: #dbeafe;
+        color: #0f2439;
+        font-weight: 700;
+        font-size: 0.97rem;
+        text-decoration: none;
+        padding: 10px 18px;
+        border-radius: 7px;
+        border: 1.5px solid #0f766e;
+        line-height: 1.3;
+        text-align: center;
+        margin: 0 8px 8px 0;
+      }
+      .search-btn:hover, .search-btn:focus-visible { background: #bfdbfe; }
+      .affiliate-disclosure { font-size: 1rem; line-height: 1.55; color: var(--text); background: var(--gold-soft); border: 1px solid var(--gold); border-radius: var(--radius); padding: 0.75rem 1rem; margin: 0 0 1rem; }
+      .steps { margin: 0; padding-left: 1.35rem; }
+      .steps li { margin-bottom: 10px; }
+      .steps li:last-child { margin-bottom: 0; }
+      .fits-list { list-style: none; margin: 0; padding: 0; }
+      .fits-list li {
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+        padding: 10px 12px;
+        background: #f8fafc;
+        border: 1px solid var(--border-soft);
+        border-radius: 7px;
+        font-weight: 600;
+        color: var(--navy);
+        margin-bottom: 8px;
+      }
+      .fits-list li:last-child { margin-bottom: 0; }
+      .fits-list .check { color: var(--gold-dark); font-weight: 900; flex: none; }
+      .finder-line { padding: 2px 4px 20px; font-size: 1.02rem; }
+      .finder-line a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
+        font-weight: 700;
+        color: var(--navy);
+        text-decoration-color: var(--gold);
+        text-decoration-thickness: 2px;
+        text-underline-offset: 4px;
+      }
+      .finder-line a:hover { color: var(--gold-dark); }
+      .install {
+        background: var(--navy);
+        border-radius: var(--radius);
+        padding: 24px 22px;
+        margin-bottom: 18px;
+        color: #ffffff;
+      }
+      .install p { margin: 0; font-size: 1.05rem; line-height: 1.6; }
+      .install .lead { font-weight: 800; }
+      .install a {
+        color: #e9bc5f;
+        font-weight: 800;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        white-space: nowrap;
+        display: inline-block;
+        padding: 4px 2px;
+        margin: -4px -2px;
+      }
+      .install a:hover { color: #f3d489; }
+      .vehicle-fig { margin: 0 0 18px; }
+      .vehicle-fig img { display: block; width: 100%; height: auto; border-radius: 7px; border: 1px solid var(--border); }
+      .vehicle-fig figcaption { margin-top: 8px; font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
+      footer { max-width: 880px; margin: 0 auto; padding: 4px 20px 34px; }
+      .disclosure { font-size: 0.85rem; line-height: 1.55; color: var(--faint); margin: 0; }
+      .faith-band {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        background: #0f2439;
+        border-radius: var(--radius);
+        padding: 22px;
+        margin-bottom: 14px;
+      }
+      .faith-band img { display: block; }
+      .faith-band .fb-crest { width: 168px; height: 168px; object-fit: contain; flex: none; }
+      .faith-band .fb-acts { width: 168px; height: 168px; object-fit: cover; border-radius: 6px; flex: none; }
+      .faith-band .fb-mid { flex: 1; min-width: 220px; text-align: center; }
+      .faith-band .fb-name { color: #38bdf8; font-weight: 800; margin: 0 0 6px; font-size: 1.05rem; }
+      .faith-band .fb-verse { color: #e2e8f0; margin: 0 0 10px; font-size: 0.98rem; line-height: 1.55; }
+      .faith-band .fb-back { color: #e8b64c; font-weight: 700; text-decoration: none; }
+      .faith-band .fb-back:hover { text-decoration: underline; }
+      @media (max-width: 640px) {
+        body { font-size: 16.5px; }
+        .card { padding: 20px 16px; }
+        .warn-box { padding: 18px 16px; }
+        .callout { padding: 18px 16px; }
+        .install { padding: 20px 16px; }
+        .install a { white-space: normal; overflow-wrap: anywhere; }
+        .faith-band { flex-direction: column; text-align: center; }
+        table, thead, tbody, tr, td { display: block; width: 100%; }
+        thead { display: none; }
+        tbody tr { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 12px; overflow: hidden; }
+        tbody tr:last-child { margin-bottom: 0; }
+        tbody td { border-bottom: 1px solid var(--border-soft); padding: 11px 14px; }
+        tbody tr td:last-child { border-bottom: none; }
+      }
+    </style>
+    <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9Z3N8G4D63"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-9Z3N8G4D63');
+  </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px;">
+        <a href="https://jesusfrees-max.github.io/?home=1"><img src="assets/acts-4-12-artwork.jpg" alt="Acts 4:12 artwork" style="width:72px;height:72px;object-fit:cover;border-radius:6px;"></a>
+        <a href="https://jesusfrees-max.github.io/?home=1"><img src="assets/crest.jpg" alt="Redemption Mobile Service crest" style="width:72px;height:72px;object-fit:contain;"></a>
+        <a href="https://jesusfrees-max.github.io/?home=1"><img src="assets/qr.png" alt="QR code to the Redemption website" style="width:72px;height:72px;background:#fff;border-radius:6px;padding:3px;"></a>
+      </div>
+      <div class="site-header-inner">
+        <p class="brand">REDEMPTION PARTS FINDER</p>
+        <p class="brand-sub">Redemption Mobile Service LLC — mobile mechanic, Clackamas, Oregon</p>
+      </div>
+    </header>
+    <div style="background:#4169E1;color:#ffffff;font-weight:700;text-align:center;padding:12px 16px;font-size:1.02rem;line-height:1.45;">📖 FULL RESEARCH PAGE — verified specs, interchange, diagrams, and the honest limits, all in one place.</div>
+    <div class="scripture">
+      <p><span class="name">Jesus Christ</span><br />&ldquo;Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.&rdquo; <span class="ref">— Acts 4:12 (KJV)</span></p>
+    </div>
+    <main>
+      <section class="card">
+        <figure class="vehicle-fig">
+          <a href="https://www.ebay.com/itm/305986372612?mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339257663&amp;toolid=10001&amp;mkevt=1"><img src="assets/hyundai-ioniq-2017-2022-vehicle.jpg" alt="2017–2022 Hyundai Ioniq Hybrid hatchback (AE generation), front three-quarter view" /></a>
+          <figcaption>The car this procedure covers: the <strong>2017–2022 Hyundai Ioniq Hybrid</strong> (AE generation). If your Ioniq looks like this one, you are in the right place. Representative photo of the model — not the customer's car. Photo: Bull-Doser, via Wikimedia Commons (public domain).</figcaption>
+        </figure>
+        <h1>Hyundai Ioniq Hybrid U100800 — lost communication with the active air flap: the causes, the test order, and the test that cracked it</h1>
+        <p class="intro">This page is a working diagnosis guide for <strong>U100800 — Lost Communication with Radiator Shutter (Active Air Flap)</strong> on the <strong>2017–2022 Hyundai Ioniq Hybrid</strong>, built from a real diagnostic Redemption Mobile Service ran on a customer's 2018 Ioniq Hybrid SEL in December 2026. It gives you the documented common causes for this fault on this exact car, the test order that separates them, and the ending that job actually had: one flap swept, the other didn't — and that single observation condemned the driver's-side actuator circuit without a single part being guessed.</p>
+        <p>The short version, before the detail: <strong>on this hybrid, do the circuit tests in READY mode, watch both flaps on the wake-up sweep, and let the side that works acquit everything the two sides share.</strong> And know before you start that on this car your scan tool may show you <em>nothing</em> for this system — there is a whole section on that below, because the meter does this diagnosis, not the scanner.</p>
+      </section>
+
+      <section class="card" aria-labelledby="causes-h">
+        <h2 id="causes-h">Common causes, ranked for this car</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <p>These are the documented causes of U100800 on the Ioniq Hybrid (AE), looked up for this exact car before any test order — the order below tests them cheapest-first, but this is the list the fault actually comes from:</p>
+        <ol class="steps">
+          <li><strong>Actuator failure</strong> — the flap actuator motor itself is the documented common failure on this fault. Each side has its own actuator (they are separate parts, left and right — not one assembly), and a dead one simply never answers when the network wakes. Factory spec for the actuator: operating voltage DC 9–16V, rated current 300mA or less, no load. [FACTORY — Hyundai Ioniq (AE) service manual, Active Air Flap section]</li>
+          <li><strong>A broken wire inside the connector</strong> — a documented field case on this exact fault: the wire breaks inside the actuator's connector while the outside of the plug looks fine. It passes a glance and fails a wiggle test. [FIELD — documented case on this fault]</li>
+          <li><strong>Corrosion inside the plug</strong> — the actuator lives low behind the front bumper, in the weather and the road spray. Green pins and a poor terminal grip give you a communication fault that comes and goes with temperature and moisture. [FIELD]</li>
+          <li><strong>Blown or tired fuse feeds</strong> — the actuator runs on two feeds: <strong>MEMORY 2, 10A</strong> (hot at all times) and <strong>MODULE 4, 10A</strong> (hot in run/start). A popped fuse is the cheapest cause on this list and the first thing to check — but a fuse that pops <em>again</em> is a short announcing itself, not a fuse problem. [FACTORY — factory Cooling Fan / AAF circuit diagram]</li>
+          <li><strong>The shared ground, GE01</strong> — both actuators ground through GE01, behind the left front bumper. A corroded or loose GE01 takes the communication down; note that if <em>one</em> side still works, GE01 has just proven itself — see the side-split test below. [FACTORY]</li>
+          <li><strong>Harness damage between the connector and the bus</strong> — chafed or pinched wiring on the run from the bumper area back into the car. This is the cause you land on when the bus is alive everywhere except at this connector's pins. [FIELD]</li>
+        </ol>
+      </section>
+
+      <section class="card" aria-labelledby="wake-h">
+        <h2 id="wake-h">The wake-up signature — read the freeze frame first</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <p>U100800 on this car has a signature, and the freeze frame from our job shows it plainly:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Freeze-frame item</th>
+                <th scope="col">Value when the code set</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Engine speed</td><td class="part-num">0 rpm</td></tr>
+              <tr><td>Vehicle speed</td><td class="part-num">0 mph</td></tr>
+              <tr><td>Time since engine start</td><td class="part-num">0 seconds</td></tr>
+              <tr><td>Calculated load</td><td class="part-num">0%</td></tr>
+              <tr><td>Coolant temperature</td><td class="part-num">57&deg;C</td></tr>
+              <tr><td>Ambient temperature</td><td class="part-num">4&deg;C</td></tr>
+              <tr><td>Battery voltage (freeze frame)</td><td class="part-num">12.8V — system voltage in READY was 13.6V</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:14px;">Read what that says: the engine was <strong>off</strong>, the car was <strong>stationary</strong>, and the code set at the instant the car woke up. The flap system is checked at wake-up — when the car goes to READY, the network calls the roll and the actuator is expected to answer and run its sweep. On our car it never answered. Battery voltage was healthy (12.8V in the frame, 13.6V in READY), so this was not a low-voltage module dropout — the flap simply wasn't there when its name was called.</p>
+        <p><strong>Why this matters to your test order:</strong> a fault that sets at wake-up, with the engine off, is a communication/power fault at rest — not a load fault, not a heat fault, not something that only happens at speed. Your whole diagnosis can be done standing still in the driveway, and the wake-up itself becomes your test bench (step 3 below).</p>
+      </section>
+
+      <section class="callout" aria-labelledby="ready-h">
+        <h2 id="ready-h">The READY-mode rule for hybrids</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <p><strong>On a hybrid, circuit and communication tests are done in READY mode — never in ON alone.</strong></p>
+        <p>This rule was earned on this job. The first power checks at the flap connector were made with the car in ON, and they read fine — and they were <em>not the verdict</em>. In ON, the modules and the CAN bus are not fully awake; a feed can look present and a bus can look quiet for reasons that have nothing to do with the fault. In READY the car is fully awake, the bus is carrying its real traffic, and the readings mean what they say. If you condemn — or clear — a hybrid communication fault from ON-position readings, you are guessing with extra steps.</p>
+        <p>Every voltage and bus reading in the test order below is a READY-mode reading unless it is specifically called out as a power-off test.</p>
+      </section>
+
+      <section class="card" aria-labelledby="connector-h">
+        <h2 id="connector-h">The connector map — what you're testing</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <p>Each flap actuator has a 5-terminal connector. The terminal functions, from the factory circuit diagram:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Terminal</th>
+                <th scope="col">What it is</th>
+                <th scope="col">Fed / carried by</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="part-num">BATTERY VOLT</td><td>Constant battery feed</td><td>MEMORY 2 fuse, 10A (hot at all times)</td></tr>
+              <tr><td class="part-num">MEMORY PWR</td><td>Memory / keep-alive power</td><td>MEMORY circuit (hot at all times)</td></tr>
+              <tr><td class="part-num">P-CAN HIGH</td><td>CAN bus, high side</td><td>P-CAN bus</td></tr>
+              <tr><td class="part-num">P-CAN LOW</td><td>CAN bus, low side</td><td>P-CAN bus</td></tr>
+              <tr><td class="part-num">GND</td><td>Ground</td><td>GE01, behind the left front bumper (shared)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:14px;">The second feed to prove is <strong>MODULE 4, 10A</strong> (hot in run/start). The actuator takes its information from the EMS, FATC, TCU, MCU and LDC over CAN — it is a networked actuator, not a dumb motor, which is why a communication code, not a circuit code, is what sets.</p>
+        <p><strong>Expected CAN readings at the connector, car in READY:</strong> about <strong>2.5V at rest on each line</strong>; with bus traffic, <strong>CAN High bounces roughly 2.5–3.5V</strong> and <strong>CAN Low roughly 1.5–2.5V</strong>. Powered off, resistance across High and Low should read about <strong>60&Omega;</strong> — the two 120&Omega; bus terminators in parallel. Readings far from those numbers are the fault talking; readings on those numbers mean the bus reached the connector alive.</p>
+      </section>
+
+      <section class="card" aria-labelledby="test-h">
+        <h2 id="test-h">The test order</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <ol class="steps">
+          <li><strong>Scan everything, clear nothing — yet.</strong> Record the code and the freeze frame first. On this fault the freeze frame is half the diagnosis (see the wake-up signature above): if it set at 0 rpm / 0 mph / 0 seconds, you already know the flap failed its wake-up roll call.</li>
+          <li><strong>Prove the fuses (two minutes, before anything comes apart).</strong> Check <strong>MEMORY 2 (10A)</strong> and <strong>MODULE 4 (10A)</strong>. A popped one is cause #4 — replace it and re-test. One shop note: this car's fuse panel uses <strong>Micro2 (ATR) fuses</strong>, smaller than the mini-blade fuses most assortment kits lead with — match the format and the rating on the panel cover, never uprate. And if the new fuse pops again, stop feeding it fuses: a repeat pop is a short to find, and the connector in step 5 is the first place to look.</li>
+          <li><strong>The clear-and-cycle test — is it hard or intermittent?</strong> Now clear the code, cycle the car off, and bring it back to READY. On our car, U100800 returned on <strong>every</strong> wake-up, twice in a row. A code that re-sets at every wake-up is a hard, present-tense fault — something in that circuit is down full-time, not a glitch, not a low-voltage ghost. A code that stays away is intermittent, and your hunt changes (corrosion and the broken-wire case move up the list).</li>
+          <li><strong>The wake-up sweep — the side-split test that cracked it.</strong> The two flaps are commanded <em>together</em>; there is no mode where one side works and the other sits by design. So stand at the grille on the next wake-up and watch. On our car: <strong>the passenger-side flap swept; the driver's side never moved.</strong> That one observation acquits everything the two sides share — the EMS command, the CAN bus, the shared feeds, and the GE01 ground are all proven good by the side that works. The fault is local to the dead side: <strong>its actuator, its connector, or its branch of wiring.</strong> Nothing upstream is suspect anymore. If <em>neither</em> side sweeps, go the other way: the shared items (feeds, ground, bus) are back on trial, and step 4 starts at the fuses and GE01.</li>
+          <li><strong>Pin checks at the dead side — in READY.</strong> At the dead actuator's connector, prove the two power feeds, the ground, and the bus against the numbers in the connector map above. Then do the same at the <em>working</em> side — you have a known-good reference on the same car, on the other side of the grille, which is a gift most electrical diagnoses don't give you. <strong>Wiggle the dead side's connector while you watch your readings</strong> — the documented broken-wire-inside-the-connector case shows up exactly here, as a reading that comes and goes with the harness.</li>
+          <li><strong>Make the call.</strong> Powers, ground, and CAN all alive at the dead side's pins, matching the good side → the <strong>actuator</strong> is condemned (cause #1, the documented failure — go to the split warning and the repair, below). Bus dead at the pins while it lives elsewhere → <strong>harness or connector</strong> (causes #2 and #6): open the plug, inspect for the broken wire and for corrosion before any part is ordered. A feed missing at the pins → work back toward its fuse and the shared ground GE01.</li>
+        </ol>
+      </section>
+
+      <section class="warn-box" aria-labelledby="split-h">
+        <span class="warn-badge">⚠ Production split — read before ordering</span>
+        <h2 id="split-h">May 2018 split: the wrong side of this date does not fit</h2>
+        <p><strong>PRODUCTION SPLIT — MAY 2018.</strong> Check the build date on your driver-door jamb <strong>BEFORE</strong> you order. This split applies to the flaps <em>and</em> the actuators — both families changed at the same date, and neither number supersedes the other. They are different parts for different build dates, not an old number and a new number.</p>
+        <ul class="fits-list">
+          <li><span class="check" aria-hidden="true">✓</span><span><strong>Built BEFORE May 2018 → G2000 actuators:</strong> LH actuator <strong>86967-G2000</strong> · RH actuator <strong>86968-G2000</strong>. Flaps: the early LH flap numbers (86951-G2100 family, incl. -G2000-CR chrome and -G2000-EB glossy black) — confirm the exact flap number for your trim on the Finder entry.</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span><strong>Built May 2018 or later (19MY) → G2050 parts:</strong> LH actuator <strong>86967-G2050</strong> · RH actuator <strong>86968-G2050</strong> · LH flap <strong>86951-G2050</strong> · RH flap <strong>86952-G2050</strong>.</span></li>
+        </ul>
+        <p style="margin-top:12px;">The car this page was built on was built <strong>October 28, 2017</strong>, and the failed actuator's own label read <strong>86967-G2000</strong> — the build date and the part agreed, two ways. Let yours agree before money moves: jamb plate first, order second.</p>
+      </section>
+
+      <section class="card" aria-labelledby="scanner-h">
+        <h2 id="scanner-h">Scanner limitations — read this before you trust the scan tool</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <p>This is the section we most want the next technician to find, because it cost real time on this job and it is nobody's fault but the coverage charts':</p>
+        <p><strong>On this car, a widely used professional aftermarket scanner — the XTOOL D7 running Hyundai software V15.33 — exposes no active-air-flap data at all.</strong> There is no flap PID in Engine Control, and no flap actuation test. That is not a claim from one frustrated afternoon; it was verified three ways:</p>
+        <ol class="steps">
+          <li><strong>In the tool, on the car:</strong> Engine Control's full data list is 29 generic PIDs. Searching the data stream for &ldquo;flap&rdquo; and &ldquo;AAF&rdquo; returns nothing; &ldquo;air&rdquo; returns only ambient temperature and intake air temperature/voltage. The actuator tests list (injectors, cooling fan, ETC, O<sub>2</sub> heaters, relays, coils, purge, oil valves) contains no flap test.</li>
+          <li><strong>In the maker's own published material:</strong> XTOOL's published Hyundai function/system lists and its December coverage newsletter (Hyundai V15.00 additions) name no AAF or grille-shutter PID or actuation test for any Hyundai.</li>
+          <li><strong>In the factory manual:</strong> the data exists — in the factory tool. The Ioniq (AE) service manual places the Active Air Flap data in <strong>GDS, under EMS / Engine Control</strong>. The car reports this system; the aftermarket tool simply doesn't carry the window into it.</li>
+        </ol>
+        <p><strong>What that means in the field:</strong> the meter and the car's own wake-up sweep do this diagnosis. Powers, ground, and bus voltages at the pins; the 60&Omega; termination check; and the sweep test in step 4 — those are the instruments here, and they are enough: this fault was localized to one side of one grille with a multimeter and a pair of eyes.</p>
+        <p>And the general lesson, worth more than this one code: <strong>a scanner that shows no PID for a system has a coverage gap — which is not the same as the system being fine.</strong> Absence of data is not data of absence. When the tool goes quiet on a system the car plainly has, check the maker's coverage for that system on that car before you conclude anything — and be ready to diagnose the way this page does, at the connector, in READY.</p>
+      </section>
+
+      <section class="card" aria-labelledby="repair-h">
+        <h2 id="repair-h">The repair — replacing the actuator</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <ol class="steps">
+          <li><strong>Before the bumper comes off:</strong> check for foreign objects caught in the flap and linkage, and <strong>disconnect the battery negative terminal</strong>. [FACTORY procedure]</li>
+          <li><strong>Access is through the front bumper cover — there is no grille-only shortcut.</strong> Air duct off, then the bumper cover, separating the front bumper wiring on the way; the shutter assembly sits behind the bumper/grille stack. Disconnect the connectors in the way (horns, VESS speaker, smart-cruise where fitted), and the bumper beam and air guard as needed for access.</li>
+          <li><strong>The actuator is serviced separately from the flap assembly</strong> — you are not buying or fitting a whole shutter unit to change a motor. Unbolt the shutter assembly (7.8–9.8 N&middot;m), then on the bench the actuator comes off the assembly on its own screws: <strong>1.5–2.5 N&middot;m — small screws; do not lean on them.</strong> Verify the new part is the correct side (LH/RH) <em>and</em> the correct side of the May 2018 split before it goes on.</li>
+          <li><strong>Inspect the connector before the new motor goes in.</strong> Broken wire inside the plug and corrosion in the pins are documented causes of this exact fault — a new actuator plugged into a broken connector is the same code back at the next wake-up. Pins clean and tight, wires sound under a tug and a wiggle.</li>
+          <li><strong>Dielectric grease, every time:</strong> coat the connector terminals with dielectric grease as the connection is assembled. It keeps the corrosion out of the joint — and corrosion at this joint is one of the ways this fault starts. That is Redemption's standing workmanship standard on every electrical connection we assemble. Replace any damaged bumper clips on the way back together.</li>
+          <li><strong>No relearn. No programming.</strong> Neither the factory procedure for this car nor the sister-car procedure lists any initialization, relearn, or programming step after actuator replacement — installation is the reverse of removal. The proof is the one you have been using all along: <strong>clear U100800, cycle to READY, and watch both flaps sweep together.</strong> Both sides moving, code staying cleared — that is the repair verified.</li>
+        </ol>
+      </section>
+
+      <section class="card" aria-labelledby="found-h">
+        <h2 id="found-h">What it was on the Ioniq we diagnosed</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <p>The car: a 2018 Ioniq Hybrid SEL, built October 28, 2017. The code set at every wake-up with the engine off, and clearing it changed nothing — a hard fault. The wake-up sweep split the car in half: passenger flap sweeping, driver's flap still. Everything shared stood acquitted by the working side, and the fault sat in the driver's-side actuator circuit — actuator, connector, or its branch. The failed unit's own label read <strong>86967-G2000</strong>, the pre-split number its build date predicts.</p>
+        <p>The lesson the job teaches, and why the test order above is written the way it is: on a two-sided system, <strong>the working side is a test instrument</strong>. Before you meter a single pin, watch both sides do their wake-up sweep — the car may hand you the split for free.</p>
+      </section>
+
+      <section class="card" aria-labelledby="parts-h">
+        <h2 id="parts-h">Parts at each diagnosis branch</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <p class="affiliate-disclosure"><strong>Affiliate disclosure:</strong> Some buy links below are affiliate links to eBay. If you buy through one, De and Redemption Mobile Service may earn a commission on the qualifying purchase — at no extra cost to you. Dealer prices are printed as reference only and are not buy links.</p>
+        <p><strong>Actuator branch</strong> (step 6 call — the part this job most often lands on). This actuator is an OE-only part in practice: no quality aftermarket brand catalogs it. The verified routes, checked December 23, 2026:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Part</th>
+                <th scope="col">Route</th>
+                <th scope="col">Price basis</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Part"><span class="part-num">Hyundai 86967-G2000</span><br />LH (driver) actuator — cars built <strong>before</strong> 05/2018</td>
+                <td data-label="Route">HyundaiPartsDeal (dealer)</td>
+                <td data-label="Price basis"><strong>$214.07</strong> + shipping at checkout — dealer reference price, checked 2026-12-23. Reference only, not a buy link.</td>
+              </tr>
+              <tr>
+                <td data-label="Part"><span class="part-num">Hyundai 86967-G2050</span><br />LH (driver) actuator — cars built 05/2018 and later (19MY)</td>
+                <td data-label="Route">HyundaiPartsDeal (dealer)</td>
+                <td data-label="Price basis"><strong>$214.07</strong> + shipping at checkout — dealer reference price, checked 2026-12-23. The only route that lists the late-build number.</td>
+              </tr>
+              <tr>
+                <td data-label="Part"><span class="part-num">Hyundai 86968-G2000 / 86968-G2050</span><br />RH (passenger) actuator — before / from 05/2018</td>
+                <td data-label="Route">HyundaiPartsDeal (dealer)</td>
+                <td data-label="Price basis"><strong>$214.80 / $209.66</strong> + shipping at checkout — dealer reference prices, checked 2026-12-23.</td>
+              </tr>
+              <tr>
+                <td data-label="Part"><span class="part-num">Hyundai 86967-G2000</span><br />LH actuator, Korea-direct route</td>
+                <td data-label="Route">CRDI.online (exporter)</td>
+                <td data-label="Price basis"><strong>$50.84 part price</strong> — new genuine. Shipping quotes only at checkout, so the delivered total is unverified; not called the best route until a delivered total exists. Reference only, not a buy link.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:14px;">No verified listing for the genuine actuator is pinned at Amazon or CarParts.com — so these buttons are honest <strong>searches</strong>, opening each store with the part number already entered. Search the number <em>your</em> build date calls for (the buttons below carry the pre-split G2000):</p>
+        <p>
+          <a class="search-btn" href="https://www.amazon.com/s?k=Hyundai%2086967-G2000%20Active%20Air%20Flap%20Actuator&amp;tag=redemptionm06-20" target="_blank" rel="noopener sponsored">Search Amazon for 86967-G2000 →</a>
+          <a class="search-btn" href="https://www.ebay.com/sch/i.html?_nkw=Hyundai+86967-G2000+Actuator&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339257663&amp;toolid=10001&amp;mkevt=1" target="_blank" rel="noopener sponsored">Search eBay for 86967-G2000 →</a>
+          <a class="search-btn" href="https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&amp;mid=53571&amp;murl=https%3A%2F%2Fwww.carparts.com%2Fsearch%3Fq%3DHyundai%252086967-G2000%2520Active%2520Air%2520Flap%2520Actuator" target="_blank" rel="noopener sponsored">Search CarParts.com for 86967-G2000 →</a>
+        </p>
+        <p><strong>Flap branch</strong> (the flap itself is damaged, not the motor): the one verified tracked listing in our research is the genuine RH flap assembly:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Part</th>
+                <th scope="col">Store</th>
+                <th scope="col">Order</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Part"><span class="part-num">Hyundai 86952-G2000EB</span><br />RH flap assembly, glossy black — GENUINE Hyundai part. $142.50 + shipping when checked 2026-12-23.</td>
+                <td data-label="Store">eBay</td>
+                <td data-label="Order"><a class="buy-btn" href="https://www.ebay.com/itm/305986372612?mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339257663&amp;toolid=10001&amp;mkevt=1">See today's price on eBay →</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Fuse branch</strong> (step 2): MEMORY 2 (10A) and MODULE 4 (10A), Micro2 (ATR) format — a parts-store item; match the panel cover's rating exactly.</p>
+        <p><strong>Connector branch</strong> (step 6, bus dead at the pins): the repair is in the plug and the harness — terminals, a pigtail repair, or the broken section of wire — proven by the wiggle test before any part is ordered.</p>
+        <p class="finder-line" style="padding:0;">The whole shutter family — flaps, actuators, both sides of the split — lives on one Finder entry:<br /><a href="https://jesusfrees-max.github.io/redemption-parts-finder/">Open the Redemption Parts Finder →</a> (pick Hyundai → Ioniq Hybrid → Cooling → Grille Shutter (Active Air Flap))</p>
+      </section>
+
+      <section class="card" aria-labelledby="dont-h">
+        <h2 id="dont-h">What NOT to do</h2>
+        <div class="h2-rule" aria-hidden="true"></div>
+        <ul class="fits-list">
+          <li><span class="check" aria-hidden="true">✓</span><span>Don't test this circuit in ON and call it a verdict — READY mode, every time, on a hybrid.</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span>Don't clear the code before recording the freeze frame — on this fault the freeze frame is the first witness.</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span>Don't order an actuator before the door-jamb build date picks the number — G2000 and G2050 do not interchange.</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span>Don't buy the PartsGeek &ldquo;Autopart Premium APBDA0604&rdquo; for this job — it is catalogued as an Ioniq air flap actuator, but it is an HVAC blend-door actuator. It is not this part.</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span>Don't try to hot-wire the actuator to test it — it is a networked CAN actuator; power and ground alone won't sweep it. The 300mA no-load current spec is the only bench number that means anything.</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span>Don't conclude the system is fine because your scanner shows nothing for it — that is a coverage gap, not a clean bill of health.</span></li>
+        </ul>
+      </section>
+
+      <section class="install">
+        <p><span class="lead">Rather have a mechanic run the diagnosis?</span> Redemption Mobile Service — we come to you in Clackamas, Beaverton, Gresham, Vancouver and about 30 miles around. Call or text <a href="tel:+13607728205">360-772-8205</a>, or book on our main site: <a href="https://jesusfrees-max.github.io/?home=1">Redemption Mobile Service — mobile mechanic, we come to you</a></p>
+      </section>
+    </main>
+
+    <!-- RMS ENGAGE: comments + star rating — standard block (Google sign-in required to rate or comment; profanity and explicit content are automatically deleted) -->
+    <div id="rms-engage"></div>
+    <script src="assets/firebase-config.js"></script>
+    <script src="assets/engage.js" defer></script>
+
+    <footer>
+      <div class="faith-band">
+        <a href="https://jesusfrees-max.github.io/?home=1" aria-label="Redemption Mobile Service LLC — home"><img class="fb-crest" src="assets/crest.jpg" alt="Redemption Mobile Service crest" /></a>
+        <div class="fb-mid">
+          <p class="fb-name">Jesus Christ</p>
+          <p class="fb-verse">&ldquo;Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.&rdquo; — Acts 4:12 (KJV)</p>
+          <a class="fb-back" href="https://jesusfrees-max.github.io/?home=1">&#8592; Back to Home</a>
+        </div>
+        <a href="https://jesusfrees-max.github.io/?home=1" aria-label="Redemption Mobile Service LLC — home"><img class="fb-acts" src="assets/acts-4-12-artwork.jpg" alt="Acts 4:12 artwork" /></a>
+      </div>
+      <p class="disclosure">Disclosure: Some links in our posts are affiliate links. If you buy through one, Redemption Mobile Service may earn a small commission — at no extra cost to you. It helps keep Redemption Mobile Service on the road. Thank you for the support! 🙏</p>
+    </footer>
+  </body>
+</html>
