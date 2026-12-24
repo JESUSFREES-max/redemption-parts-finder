@@ -189,13 +189,18 @@ font-size: 15px; font-weight: 800; letter-spacing: 0.02em;
 .promise-strip { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
 .promise-strip span { flex: 1 1 200px; background: #fffbeb; border: 1px solid #d4af37; color: #713f12; border-radius: 8px; padding: 8px 10px; font-size: 12.5px; font-weight: 700; }
 table.compare td.where a.order-btn { display: inline-block; font-weight: 900; padding: 8px 14px; border-radius: 9px; text-decoration: none; font-size: 13.5px; white-space: nowrap; }
-/* ORDER BUTTONS (De, 2026-12-23): GREEN IS GO — every verified-listing
-order button is the verified green (pale fill #f0fdf4, border #16a34a,
-dark-green text), whatever the store. Gold NEVER colors a button: gold
-is only the gold-pick row tint + Personal Pick badge on a part De
-bought, installed and proved. The old tan/gold Amazon button (#e0a966)
-falsely read as Gold Pick on every Amazon row — De caught it live on
-the Ioniq bulbs, parts he never bought. Gate: ORDERBTN-GREEN. */
+/* ORDER BUTTONS (De, 2026-12-23 — the three-state key, corrected by De
+the same evening): GREEN = a verified listing was found (pale fill
+#f0fdf4, border #16a34a, dark-green text). PURPLE = the best has been
+found and checked — the search is over: a De's Pick row wears a purple
+order button inside the purple brilliant band (.pick-row / .pick
+below), and a best-price-checked ordinary listing keeps its GREEN
+button wrapped in the purple band (.best-price outline). Gold NEVER
+colors a button: gold is only the gold-pick row tint + Personal Pick
+badge on a part De bought, installed and proved. The old tan/gold
+Amazon button (#e0a966) falsely read as Gold Pick on every Amazon
+row — De caught it live on the Ioniq bulbs, parts he never bought.
+Gate: ORDERBTN-GREEN. Battery: (h) PICK-PURPLE. */
 table.compare td.where a.order-btn.amz { background: #f0fdf4; color: #14532d; border: 1.5px solid #16a34a; }
 table.compare td.where a.order-btn.ebay { background: #f0fdf4; color: #14532d; border: 1.5px solid #16a34a; }
 table.compare td.where a.order-btn.search { background: #dbeafe; color: #0f2439; border: 1.5px solid #0f766e; }
@@ -204,6 +209,19 @@ table.compare tr.search-row td { background: #eff6ff; }
 .search-key { display: inline-block; width: 11px; height: 11px; border-radius: 3px; background: #dbeafe; border: 1.5px solid #0f766e; vertical-align: -1px; margin-right: 5px; }
 table.compare td.where .ebay-price { display: block; margin-top: 6px; font-size: 12.5px; font-weight: 700; color: #9fd3a8; }
 table.compare td.where a.order-btn.best-price { outline:3px solid #5b21b6; outline-offset:2px; box-shadow:0 0 12px 2px rgba(139,92,246,.65), 0 0 3px 1px rgba(196,181,253,.9); background-image:linear-gradient(135deg, rgba(255,255,255,.28), rgba(255,255,255,0) 45%); }
+/* DE'S PICK (De, 2026-12-23): a De's Pick row wears the PURPLE
+BRILLIANT BAND around the row and a PURPLE order button — purple is
+De's claim of best price on his pick: anywhere a customer sees purple,
+the search is over. An ordinary verified listing keeps the green
+button (found, not best-price-checked); a best-price-checked ordinary
+listing keeps its green button inside the purple band (the .best-price
+outline above). Gold markers (row tint + Personal Pick badge) are
+untouched. Battery check (h) PICK-PURPLE. */
+table.compare tr.pick-row td { border-top: 2px solid #5b21b6; border-bottom: 2px solid #5b21b6; }
+table.compare tr.pick-row td:first-child { border-left: 2px solid #5b21b6; }
+table.compare tr.pick-row td:last-child { border-right: 2px solid #5b21b6; }
+table.compare tr.pick-row:not(.gold-pick) td { background: #f1eafd; }
+table.compare td.where a.order-btn.pick { background: #5b21b6; color: #ffffff; border: 1.5px solid #5b21b6; box-shadow: 0 0 12px 2px rgba(139,92,246,.65), 0 0 3px 1px rgba(196,181,253,.9); }
 /* H-SCROLL BASELINE + PHONE BUTTONS-FIRST (De, 2026-12-23): De found the
 compare table clipped on his phone — the result card hides overflow, the
 Part # column crushed into a tower and the Order column sat off-screen
@@ -2151,9 +2169,17 @@ h += '<tr class="nolisting"><td>' + esc(r.brand) +
 '</td><td class="where"><span>' + esc(r.where) + ' — No Listing Yet</span></td></tr>';
 } else {
 var gold = isGoldPick(r);
+// DE'S PICK (De, 2026-12-23): a pick row (dePick, or a Gold Pick —
+// De's Personal Pick) wears the purple brilliant band + purple order
+// button: purple is his best-price claim on the pick, the search is
+// over. Ordinary rows keep the green button; a best-price-checked
+// ordinary row keeps green inside the purple band (.best-price).
+var pick = gold || !!r.dePick;
 var cls = (r.where === 'Amazon') ? 'order-btn amz' : 'order-btn ebay';
 if (r.bestPrice) cls += ' best-price';
-h += '<tr' + (gold ? ' class="gold-pick"' : '') + '><td>' + esc(r.brand) +
+if (pick) cls += ' pick';
+var trCls = (gold ? 'gold-pick' : '') + (pick ? (gold ? ' ' : '') + 'pick-row' : '');
+h += '<tr' + (trCls ? ' class="' + trCls + '"' : '') + '><td>' + esc(r.brand) +
 (gold ? '<br><span class="gold-badge">★ De\'s Personal Pick — I buy this one myself</span>' : '') +
 (r.dePick ? '<br><span class="pick-badge">\u2605 De\'s Pick</span>' : '') +
 '</td><td>' + esc(r.part) +
@@ -2162,10 +2188,13 @@ h += '<tr' + (gold ? ' class="gold-pick"' : '') + '><td>' + esc(r.brand) +
 }
 }
 h += '</tbody></table></div>';
-var anyBest = false;
-for (var k = 0; k < rows.length; k++) { if (rows[k].bestPrice) anyBest = true; }
-if (anyBest) {
-h += '<p class="order-note">\u{1F49C} <strong>Purple outline + glow</strong> = the best verified price we found across these stores \u2014 price first, best shipping breaks a tie.</p>';
+var anyBest = false, anyPick = false;
+for (var k = 0; k < rows.length; k++) {
+if (rows[k].bestPrice) anyBest = true;
+if ((rows[k].dePick || isGoldPick(rows[k])) && !rows[k].nolisting && !tealUrlFor(rows[k], partName)) anyPick = true;
+}
+if (anyBest || anyPick) {
+h += '<p class="order-note">\u{1F49C} <strong>Purple means the search is over</strong> \u2014 it\u2019s De\u2019s checked best price. A De\u2019s Pick wears the purple button; a best-price-checked listing keeps its green button inside the purple band.</p>';
 }
 if (anyTeal) {
 h += '<p class="order-note"><span class="search-key"></span><strong>Light-blue button (teal edge)</strong> = we have not verified a listing at that store yet — it opens the store with this exact part already searched (part number + description), so you can check the live results yourself. It is a search, not a listing — only a green button means a verified live listing.</p>';
