@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23T21:37:51.020698+00:00",
+ "generatedAt": "2026-12-24T06:47:08.345835+00:00",
  "source": "index.html + data/*.js ebay.com/itm/<id> row URLs (510 files scanned)",
- "uniqueItems": 662,
- "totalEbayItemRowOccurrences": 3374,
+ "uniqueItems": 667,
+ "totalEbayItemRowOccurrences": 3379,
  "items": [
   {
    "itemId": "306776942129",
@@ -1477,10 +1477,6 @@
    "rows": 2
   },
   {
-   "itemId": "335736697774",
-   "rows": 2
-  },
-  {
    "itemId": "267782601536",
    "rows": 2
   },
@@ -1858,6 +1854,10 @@
   },
   {
    "itemId": "356299641621",
+   "rows": 2
+  },
+  {
+   "itemId": "315240577489",
    "rows": 2
   },
   {
@@ -2265,6 +2265,10 @@
    "rows": 1
   },
   {
+   "itemId": "305986372612",
+   "rows": 1
+  },
+  {
    "itemId": "198609190100",
    "rows": 1
   },
@@ -2274,6 +2278,22 @@
   },
   {
    "itemId": "920195339724",
+   "rows": 1
+  },
+  {
+   "itemId": "335736697774",
+   "rows": 1
+  },
+  {
+   "itemId": "176169768431",
+   "rows": 1
+  },
+  {
+   "itemId": "177704901287",
+   "rows": 1
+  },
+  {
+   "itemId": "305901970018",
    "rows": 1
   },
   {

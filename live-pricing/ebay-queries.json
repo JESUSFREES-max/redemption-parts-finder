@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23T21:37:50.885162+00:00",
+ "generatedAt": "2026-12-24T06:47:08.197021+00:00",
  "source": "index.html + data/*.js ebay.com/sch/i.html _nkw values (510 files scanned)",
- "uniqueQueries": 239,
- "totalEbaySearchRowOccurrences": 647,
+ "uniqueQueries": 238,
+ "totalEbaySearchRowOccurrences": 646,
  "queries": [
   {
    "query": "FRAM CF12157 Cabin Air Filter",
@@ -914,10 +914,6 @@
   },
   {
    "query": "Sylvania H11 Headlight Bulb",
-   "rows": 1
-  },
-  {
-   "query": "Toyota 12204-37010 PCV Valve",
    "rows": 1
   },
   {
