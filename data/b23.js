@@ -713,3 +713,25 @@ rows: [
 companion: '<b>Held honestly:</b> an oil filter housing sealing arrangement IS fitted in this range - the 3.5L V6 uses a cartridge filter housing whose seals are renewed with the element, and housing-to-engine sealing follows the engine fitted; no gasket number was verified in this build, so none is printed - a housing leak is proven by cleaning and re-checking the leak path before parts are ordered, because a pinched element O-ring mimics a housing gasket failure. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26086,29792,30436,30817,31036,31175]);
+RPF_REGISTER("g|2135", [
+{
+partId: 'headrest', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Headrest - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Headrest - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Headrest - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Headrest - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headrests ARE fitted at the seating positions on every form in this range; no headrest number was verified in this build, so none is printed - headrests are ordered by position and trim colour/material of the actual car. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headrest', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Headrest - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Headrest - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Headrest - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Headrest - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headrests split by seat position (front / rear outboard / rear center), by trim material and color, and the front units on this range are active headrests with a safety function - a replacement must match the seat, material and color code of the car fitted, and no headrest number was verified in a primary Toyota catalog in this build. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31695,31935]);

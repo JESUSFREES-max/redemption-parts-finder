@@ -1244,3 +1244,25 @@ rows: [
 companion: '<b>Held honestly:</b> exterior handles split four ways at once - by door (front vs rear), by side (left vs right), by colour (Toyota handle numbers carry a colour-code suffix, so the same handle exists in many numbers, one per paint colour), and by equipment (front handles on smart-key cars carry the lock/unlock touch sensor, plain handles do not). Secondary citations conflict and mix generations (69211-74020 family parts shared with other Toyotas, 69204-47020 / 69227-47010 in a used listing), and no position-, colour- and equipment-specific number was pinned in a primary Toyota source read in this build, so no number is printed. Match the handle to the door, side, paint code and smart-key equipment of the car fitted, by VIN. When assembling any electrical connection on a smart-key handle, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31668,31905]);
+RPF_REGISTER("g|2141", [
+{
+partId: 'headliner', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Headliner - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Headliner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a headliner IS fitted on every form in this range (sunroof forms are cut for the opening); no headliner number was verified in this build, so none is printed. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Headliner - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Headliner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the roof headliner splits decisively on this range: cars with the Solar Roof option carry a different headliner (solar panel and ventilation equipment in the roof) from standard-roof cars, and color codes differ; no headliner number was verified in a primary Toyota catalog in this build. The roof fitted is identified first - the two liners are not interchangeable. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31701,31941]);

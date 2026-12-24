@@ -913,3 +913,25 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2020–2024 Audi RS Q8 layer (the live RS Q8 layer has no separate 2025 cabin-air-filter entry), where the record states: activated-charcoal element <b>MANN CUK 31 003</b>, below the glove compartment, <b>311 x 220 x 31 mm</b>; Audi OE family <b>4M0819439</b> (A/B/C suffixes in cross data — exact current US suffix held there, so the verified MANN numbers lead); the basic <b>CU 31 003</b> is the other verified option in the live entry and the premium FP 31 003 fits the same housing. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24137,24167]);
+RPF_REGISTER("g|2158", [
+{
+partId: 'door-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Door Weatherstrip Seal - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Door Weatherstrip Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door weatherstrip seals ARE fitted on every form in this range; no seal number was verified in this build, so none is printed - seals are ordered by door and condemned on proven water-leak or wind-noise evidence at that seal. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-weatherstrip', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Door Weatherstrip Seal - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Weatherstrip Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door weatherstrips split by door, side and by seal (the body-mounted seal and the door-mounted seal are different parts), and they are the first suspects in wind noise and door water leaks on this range; no weatherstrip number was verified in a primary Toyota catalog in this build. A seal is proven by the paper-pull test around the closed door before it is replaced. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31719,31962]);

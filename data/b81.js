@@ -1505,3 +1505,25 @@ rows: [
 companion: '<b>Held honestly:</b> the rear television camera on this range was equipment-dependent - tied to the navigation / display-audio packages on most 2010-2014 forms and broader fitment by 2015 - and the camera number splits by year and display system. A salvage cross-reference for an 86790-47040 camera on a 2010 Prius appeared in secondary sources only; no camera number was verified in a primary Toyota source for the exact year and display fitted in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31644,31881]);
+RPF_REGISTER("g|2155", [
+{
+partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Antenna Mast - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a roof antenna (shark-fin form) IS fitted on every form in this range; no antenna number was verified in this build, so none is printed - an antenna is condemned on proven reception evidence at that antenna after its cable is proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Antenna Mast - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the roof antenna on this range splits by equipment: the standard mast form and the shark-fin / satellite-radio forms (navigation and SiriusXM-equipped cars) are different parts with different bases, and color matching applies to the fin forms. No antenna number was verified in a primary Toyota catalog in this build. A reception complaint is tested at the base amplifier and cable before the mast is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31716,31959]);

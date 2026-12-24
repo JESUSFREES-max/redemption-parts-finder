@@ -739,3 +739,25 @@ rows: [
 companion: '<b>Held honestly:</b> this cover splits by year sub-range: Toyota\'s newsroom release for the 2012 Prius (Toyota USA Newsroom, 2011-09-16) states the car gains a new front fascia and bumper for 2012, so 2010-2011 and 2012-2015 covers are different parts and one number cannot cover the whole range. Secondary sources conflict within each sub-range as well (52119-47917 cited for 2010-2012, 52119-47934 and 52119-47935 both cited for 2012-2015), and none was pinned in a primary Toyota source read in this build. Covers ship unpainted in primer and must be painted to the car\'s colour code; sensor and fog-lamp openings differ by trim. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31660,31897]);
+RPF_REGISTER("g|2134", [
+{
+partId: 'seat-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Power Seat Motor - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power seat motors are fitted on the power-seat forms in this range only; no motor number was verified in this build, so none is printed - a motor is condemned on proven no-drive evidence with power and ground proven at that motor first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Power Seat Motor - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power seat adjustment was fitted only on the higher-trim forms of this range (most Gen 3 Prius seats are manual), the motor splits by seat position and function (slide, recline, height), and no motor number was verified in a primary Toyota catalog in this build. A dead power seat is tested for power, ground and switch output at the motor before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31694,31934]);

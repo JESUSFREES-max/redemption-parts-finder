@@ -939,3 +939,25 @@ rows: [
 companion: '<b>Held honestly:</b> an oil drain plug with a crush washer IS fitted on every form in this range, and the washer is renewed at every oil change; no plug or washer number was verified in this build, so none is printed - a plug is condemned on proven thread or hex damage, and a reused crush washer is the most common cause of a drain-plug weep. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26613,26747,26944,27161,27378,27595,27809,28021,28276,28439,28642,28841,29045,29239,29574,29991,30210,30624,31243,31378,31599]);
+RPF_REGISTER("g|2144", [
+{
+partId: 'steering-wheel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Steering Wheel - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a steering wheel IS fitted on every form in this range (leather-wrapped on the higher forms); no wheel number was verified in this build, so none is printed - SRS/airbag work follows the maker safety procedure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Steering Wheel - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the steering wheel splits by trim (leather-wrapped forms differ), by switch equipment (audio / cruise / phone controls) and it is the mounting point for the driver airbag - the wheel is never interchanged across equipment forms by appearance alone. No wheel number was verified in a primary Toyota catalog in this build. Airbag precautions apply to every step of wheel service. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31704,31944]);

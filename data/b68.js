@@ -895,5 +895,37 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oil gallery and VTEC spool-valve gaskets ARE fitted on forms in this range (the spool valve and its filter gasket are a documented oil-leak point on these engines); no gasket number was verified in this build, so none is printed - gasket form follows the engine fitted, and a leaking spool gasket is renewed as a gasket, not by replacing the whole valve without evidence. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Oil Gallery Gasket - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on the 2ZR-FXE the camshaft timing oil control valves and their screens / seals at the timing cover are the oil-gallery sealing points a reseal touches; Toyota catalogues those seals with the valve and cover groups rather than as one gallery-gasket part for this engine, and no standalone gallery gasket number was verified in a primary Toyota catalog in this build. An oil-control fault is proven at the valve and its screen before any seal is ordered. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [30956,31028,31160,31578]);
+], [30956,31028,31160,31578,31950]);
+RPF_REGISTER("g|2164", [
+{
+partId: 'seat-covers', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Seat Covers - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat covers for this car are a worthwhile accessory only where they are airbag-compatible (seat side-airbag seams) - a cover that blocks a seat airbag is never the pick; no cover number was verified in this build, so none is printed. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Seat Covers - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat covers for this range must be seat-airbag compatible - the front seats carry side airbags in the seat backs, and a cover that does not have the airbag tear-seam blocks the bag. Covers split by front / rear and by the folding rear seat form. No cover number was verified in a primary Toyota catalog in this build, and no non-airbag-rated cover belongs on these front seats. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31726,31969]);

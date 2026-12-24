@@ -4659,5 +4659,455 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Seat Track - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front seat track splits three ways on this car: driver vs passenger side, and manual vs power adjustment - most cars carry manual tracks, while the power driver seat (8-way/10-way power on Prius Four/Five in later years, per Toyota USA Newsroom equipment lists read in this build) uses a powered track/adjuster assembly with motors, and the upper seat track rail is serviced as a sub-assembly on power seats per the Toyota service information read in this build. A rocking seat is checked at its four floor mounting bolts first before any track is condemned - a loose seat is a safety issue, addressed immediately. No track number was verified in a primary Toyota source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN, side and manual vs power equipment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Power Seat Motor - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power seat adjustment was fitted only on the higher-trim forms of this range (most Gen 3 Prius seats are manual), the motor splits by seat position and function (slide, recline, height), and no motor number was verified in a primary Toyota catalog in this build. A dead power seat is tested for power, ground and switch output at the motor before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headrest', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Headrest - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Headrest - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Headrest - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Headrest - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headrests split by seat position (front / rear outboard / rear center), by trim material and color, and the front units on this range are active headrests with a safety function - a replacement must match the seat, material and color code of the car fitted, and no headrest number was verified in a primary Toyota catalog in this build. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Dashboard / Instrument Panel - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the instrument panel on this car is a multi-piece assembly (upper pad, carrier, garnishes) that splits by color code, by year (the 2012 facelift changed trim pieces) and by equipment; no panel number was verified in a primary Toyota catalog in this build. Panel work on this car starts with the 12V and hybrid-system precautions for the airbag components mounted in it. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Instrument Cluster - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the combination meter on this range is the upper-dash digital cluster, and it splits by year, by market units and by equipment (solar-roof and advanced-technology forms differ); a replacement meter carries the car mileage record with it, which is a legal-record change, not a plug swap. No cluster number was verified in a primary Toyota catalog in this build. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'center-console', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Center Console - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Center Console - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Center Console - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Center Console - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the console on this range changed at the 2012 facelift (the early floating-bridge console and the later form are different assemblies), and its pieces split by color and equipment; no console number was verified in a primary Toyota catalog in this build. The piece fitted is matched by year and color code before any number is printed. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Interior Door Panel - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Interior Door Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door trim panels split by door (front / rear), side, color code, and speaker / switch equipment, and the 2012 facelift changed them; no panel number was verified in a primary Toyota catalog in this build. Broken retaining clips are the usual casualty of removal and are replaced with the panel off, not glued. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'carpet', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Carpet / Floor Liner - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the floor carpet is a one-piece molded liner that splits by color code and by form (the Prius Plug-in carpet differs around its equipment); no carpet number was verified in a primary Toyota catalog in this build. A wet carpet on this car is investigated for the leak source (A/C drain, windshield seal, hatch seals) before the liner is replaced, or the new liner rots the same way. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Headliner - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Headliner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the roof headliner splits decisively on this range: cars with the Solar Roof option carry a different headliner (solar panel and ventilation equipment in the roof) from standard-roof cars, and color codes differ; no headliner number was verified in a primary Toyota catalog in this build. The roof fitted is identified first - the two liners are not interchangeable. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Sun Visor - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sun visors split by side, by color, and by equipment (illuminated vanity mirror forms differ); no visor number was verified in a primary Toyota catalog in this build. A drooping visor is a failed pivot detent inside the visor, not an adjustment - the visor for the side and color fitted is the fix. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glove-box', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Glove Box Door / Assembly - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Glove Box Door / Assembly - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this range carries an upper and a lower glove compartment, each with its own door and damper, and the pieces split by color code; no glove box number was verified in a primary Toyota catalog in this build. A sagging lower door is usually the damper or its string, serviced separately from the door itself. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Steering Wheel - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the steering wheel splits by trim (leather-wrapped forms differ), by switch equipment (audio / cruise / phone controls) and it is the mounting point for the driver airbag - the wheel is never interchanged across equipment forms by appearance alone. No wheel number was verified in a primary Toyota catalog in this build. Airbag precautions apply to every step of wheel service. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Airbag Module - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> airbag components on this car (driver, passenger, side, curtain units and the SRS control unit) are each separate, VIN- and equipment-specific safety parts with their own numbers, and none was verified in a primary Toyota catalog in this build. SRS parts are never guessed, never interchanged from another form, and a deployed or fault-coded system is diagnosed at the control unit before any inflator is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Clock Spring (SRS) - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the spiral cable (clock spring) on this car is a documented wear item - its failure shows as a dead horn, dead steering-wheel switches or an SRS light, often at one steering angle first. Secondary sources name a spiral-cable assembly for this range, but no number was verified in a primary Toyota catalog in this build, so none is printed. The cable is installed centered (wheels straight, turns counted equally each way) or it tears on the first full lock. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-knob', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Shift Knob - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Shift Knob - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Shift Knob - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Shift Knob - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car shifts by wire through the small dash-mounted joystick selector, not a conventional console lever - the knob / selector piece is specific to that assembly and to the Plug-in form, and no number was verified in a primary Toyota catalog in this build. A selector complaint is diagnosed electronically first; the knob itself is trim, not the shift mechanism. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Pedal Pads - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the brake pedal pad on this range is a replaceable rubber pad and the accelerator is a pedal assembly with its surface formed on it - the two are not serviced the same way, and no pad number was verified in a primary Toyota catalog in this build. A worn-through brake pad is replaced, never driven on bare metal - a foot slipping off a wet metal pedal is the failure this cheap part prevents. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Front Bumper Bracket - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front bumper cover on this car hangs on side retainer brackets (left and right differ) plus upper retainers, and the brackets changed at the 2012 facelift with the cover; no bracket number was verified in a primary Toyota catalog in this build. A cover that will not sit flush after a tap is usually a torn side bracket, not a bent cover - the side and year fitted are matched before ordering. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Oil Gallery Gasket - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on the 2ZR-FXE the camshaft timing oil control valves and their screens / seals at the timing cover are the oil-gallery sealing points a reseal touches; Toyota catalogues those seals with the valve and cover groups rather than as one gallery-gasket part for this engine, and no standalone gallery gasket number was verified in a primary Toyota catalog in this build. An oil-control fault is proven at the valve and its screen before any seal is ordered. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Grille Shutter (Active Air Flap) - 2010-2015 Toyota Prius (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED on 2010-2015 Toyota Prius',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the Gen 3 Prius grille openings are fixed - this range fits no active grille shutter, no shutter actuator and no shutter control of any kind (active shutters arrive on later Toyota hybrids, not this car). Airflow to the radiator and inverter radiator is managed by the fans alone. A front-end airflow complaint on this car is a fan, blockage or debris problem, never a shutter problem. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Verified negative for the 2010-2015 Toyota Prius range catalogued here (the 2026-12-23 research for batches 1951-1954): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'body-side-molding', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Body Side Molding - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Body Side Molding - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> body side moldings for this range were a Toyota accessory / port-installed item rather than standard fitment, color-matched to the paint code, and no molding number was verified in a primary Toyota catalog in this build. The paint code from the door jamb is the referee - a molding ordered by color name alone arrives the wrong shade. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-trim-molding', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Window Surround / Belt Molding - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Window Surround / Belt Molding - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the belt moldings at the base of the door glass and the window surround trims split by door, side and finish, and the outer belt molding is also the glass run weather seal - a wind-noise or water complaint at the glass is often this molding hardened, not the door seal. No molding number was verified in a primary Toyota catalog in this build. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-arch-molding', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Fender / Wheel Arch Molding - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fender / Wheel Arch Molding - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel-arch trim on this range is limited trim / accessory fitment rather than a standard part on every form, and it splits by corner and side; no arch molding number was verified in a primary Toyota catalog in this build. The corner fitted is identified first - front and rear arch shapes are not interchangeable. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mud-guards', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Mud Guards / Splash Guards - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Mud Guards / Splash Guards - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> mud guards for this car were a Toyota accessory set (front and rear pairs, molded to this body) rather than standard fitment; no accessory set number was verified in a primary Toyota catalog in this build. A guard torn off by a curb is replaced as the matched pair for its axle so both sides age together. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Running Boards / Side Steps - 2010-2015 Toyota Prius (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Running Boards / Side Steps - NOT EQUIPPED on 2010-2015 Toyota Prius',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Running Boards / Side Steps - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Running Boards / Side Steps - NOT EQUIPPED on 2010-2015 Toyota Prius', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no running board or side step is fitted to any form of this car - it is a low unibody hatchback with no step mounting structure, and Toyota offered no step accessory for the range. Slips getting in are a door-sill condition issue, not a missing step; no step part exists for this car to order. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Verified negative for the 2010-2015 Toyota Prius range catalogued here (the 2026-12-23 research for batches 1951-1954): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'roof-rack', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Roof Rails & Cross Bars - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this range has no factory roof rails; roof carrying on a Gen 3 Prius is a removable clip-fit cross-bar accessory system that clamps at the door frames (with a different fit note for Solar Roof cars, whose roof panel must not be loaded). No rack or cross-bar number was verified in a primary Toyota catalog in this build, and the roof fitted (standard vs Solar Roof) is identified before any rack is ordered. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bracket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'License Plate Bracket - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front plate bracket for this range is a Toyota accessory / dealer-fit item molded to the front bumper cover (the cover changed at the 2012 facelift, and so did the bracket fit); no bracket number was verified in a primary Toyota catalog in this build. The rear plate mounts to the back door directly with lamp illumination - there is no rear bracket part. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Antenna Mast - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the roof antenna on this range splits by equipment: the standard mast form and the shark-fin / satellite-radio forms (navigation and SiriusXM-equipped cars) are different parts with different bases, and color matching applies to the fin forms. No antenna number was verified in a primary Toyota catalog in this build. A reception complaint is tested at the base amplifier and cable before the mast is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mirror-cap', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Side Mirror Cover / Cap - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Side Mirror Cover / Cap - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the mirror cap (scalp) on this range is a separate, paint-coded cover over the mirror housing, splits by side, and changed with the mirror at the facelift; no cap number was verified in a primary Toyota catalog in this build. The paint code and side fitted are the referees - caps are sold in color or primer, never as a universal black part for a color car. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spoiler', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Rear Spoiler - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Spoiler - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Spoiler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Spoiler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> every Gen 3 Prius carries the rear spoiler at the top of the back door (it carries the high-mount stop lamp), and it splits by paint code and by year; no spoiler number was verified in a primary Toyota catalog in this build. A loose spoiler is checked at its clips and studs before the part is condemned - the spoiler itself rarely fails, its mountings do. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-weatherstrip', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Door Weatherstrip Seal - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Weatherstrip Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door weatherstrips split by door, side and by seal (the body-mounted seal and the door-mounted seal are different parts), and they are the first suspects in wind noise and door water leaks on this range; no weatherstrip number was verified in a primary Toyota catalog in this build. A seal is proven by the paper-pull test around the closed door before it is replaced. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-weatherstrip', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Trunk / Liftgate Weatherstrip - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Trunk / Liftgate Weatherstrip - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Trunk / Liftgate Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Trunk / Liftgate Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this hatchback the rear closure seal is the back-door weatherstrip - one continuous seal around the hatch opening, and it is the usual source of water in the spare-tire well and the 12V / hybrid-battery area beneath it, which makes its condition a battery-health item on this car, not just a leak. No weatherstrip number was verified in a primary Toyota catalog in this build. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-channel-seal', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Window Run Channel Seal - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Window Run Channel Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the glass run channels split by door and are what the door glass slides in - a slow, tilting or noisy window on this car is as often a hardened, dirty run channel as a tired motor, and the channel is cleaned and lubricated before any motor is ordered. No channel number was verified in a primary Toyota catalog in this build. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Windshield Seal / Weatherstrip - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the windshield on this car is bonded (urethane-set) - its weatherstrip is the outer reveal molding, not a structural seal, and a windshield leak is a failed bond line, not a molding gap; the molding splits with the glass at replacement. No molding number was verified in a primary Toyota catalog in this build. Bonded glass is cut out and re-set to fix a bond leak - sealer smeared on the molding is not a repair. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-seal', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Hood Seal - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood seals on this range are the cowl-side and hood-edge rubber seals that keep water and debris out of the engine bay and off the cowl intake; they split by position and no seal number was verified in a primary Toyota catalog in this build. Water at the cowl on this car is checked here first, because the cowl drains and the cabin filter sit directly behind these seals. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Sunroof Seal - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Sunroof Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a sunroof seal exists on this range only on Solar Roof cars (the solar panel roof option) - standard-roof cars have no sunroof and no seal. On Solar Roof cars the panel seal and its drains are the leak suspects when water appears at the headliner. No seal number was verified in a primary Toyota catalog in this build, and the option fitted is confirmed before this entry applies to a car. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Floor Mats - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> floor mats for this car are floor-pan specific - the driver mat locks to the factory retention posts (a safety fitment: an unanchored mat is the pedal-entrapment hazard behind Toyota own recall history), and mat sets split by color and by standard vs Plug-in forms. No mat set number was verified in a primary Toyota catalog in this build. Only a mat that locks to this car retention posts belongs on the driver floor. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Seat Covers - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat covers for this range must be seat-airbag compatible - the front seats carry side airbags in the seat backs, and a cover that does not have the airbag tear-seam blocks the bag. Covers split by front / rear and by the folding rear seat form. No cover number was verified in a primary Toyota catalog in this build, and no non-airbag-rated cover belongs on these front seats. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunshade', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Windshield Sunshade - 2010-2015 Toyota Prius',
+oemBrand: 'Toyota (OEM)', oemPart: 'Universal / custom-fit accessory - no Toyota Prius OE part number exists for a windshield sunshade',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Universal / custom-fit accessory - no Toyota Prius OE part number exists for a windshield sunshade', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Universal / custom-fit accessory - no Toyota Prius OE part number exists for a windshield sunshade', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> this is a universal-accessory entry, labelled as such: a sunshade for this car is either a generic folding shade or a custom-fit shade cut to the Gen 3 Prius windshield - there is no Toyota part number for one. On Solar Roof cars a shade also cuts the cabin heat the solar ventilation fan has to clear. Fit is by windshield shape, not by a part number. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Phone Mount - 2010-2015 Toyota Prius',
+oemBrand: 'Toyota (OEM)', oemPart: 'Universal accessory - no Toyota Prius OE part number exists for a phone mount',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Universal accessory - no Toyota Prius OE part number exists for a phone mount', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Universal accessory - no Toyota Prius OE part number exists for a phone mount', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> this is a universal-accessory entry, labelled as such: no Toyota phone mount exists for this car. The honest fit notes for this cabin: the dash top is the display shelf, vent fins are light, and a windshield mount must sit below the mirror line to stay out of the driver view. Mount type (dash / vent / windshield) is the choice, not a part number. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'jump-starter', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Portable Jump Starter - 2010-2015 Toyota Prius',
+oemBrand: 'Toyota (OEM)', oemPart: 'Universal 12V accessory - no Toyota Prius OE part number exists; this car jump-starts from the engine-bay jump terminal, never at the hybrid battery',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Universal 12V accessory - no Toyota Prius OE part number exists; this car jump-starts from the engine-bay jump terminal, never at the hybrid battery', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Universal 12V accessory - no Toyota Prius OE part number exists; this car jump-starts from the engine-bay jump terminal, never at the hybrid battery', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> this is a universal-accessory entry, labelled as such - and the Prius-specific fact that matters: the 12V battery on this car lives under the cargo floor, but jump-starting is done at the dedicated jump terminal in the engine-bay fuse box per the owner manual, never by connecting anything to the hybrid traction battery. A compact lithium pack is ample - the 12V system only has to wake the computers, the hybrid system cranks the engine. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-inflator', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Portable Tire Inflator - 2010-2015 Toyota Prius',
+oemBrand: 'Toyota (OEM)', oemPart: 'Universal 12V accessory - no Toyota Prius OE part number exists for a portable inflator',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Universal 12V accessory - no Toyota Prius OE part number exists for a portable inflator', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Universal 12V accessory - no Toyota Prius OE part number exists for a portable inflator', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> this is a universal-accessory entry, labelled as such: this range carries a full spare (see the Spare Tire entry), so an inflator is a top-up and slow-leak tool on this car, not the flat-tire plan. A 12V compressor sized for passenger tires is the class; the gauge on the unit is checked against a known gauge before it is trusted. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Cargo Organizer / Net - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the cargo net for this range was a Toyota accessory (envelope net at the hatch opening) and the under-floor cargo area differs on Plug-in forms; no organizer or net number was verified in a primary Toyota catalog in this build. The form fitted (standard vs Plug-in) decides what fits the cargo floor. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel-cover', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Steering Wheel Cover - 2010-2015 Toyota Prius',
+oemBrand: 'Toyota (OEM)', oemPart: 'Universal accessory - no Toyota Prius OE part number exists for a steering wheel cover',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Universal accessory - no Toyota Prius OE part number exists for a steering wheel cover', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Universal accessory - no Toyota Prius OE part number exists for a steering wheel cover', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> this is a universal-accessory entry, labelled as such: fit is by wheel diameter class for this car wheel, and the cover must grip without slipping - a cover that rotates on the rim is removed, not tolerated. No Toyota number exists for this item. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-cover', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Key Fob Cover / Case - 2010-2015 Toyota Prius',
+oemBrand: 'Toyota (OEM)', oemPart: 'Universal accessory case for this car smart key - no Toyota OE part number exists for a fob cover',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Universal accessory case for this car smart key - no Toyota OE part number exists for a fob cover', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Universal accessory case for this car smart key - no Toyota OE part number exists for a fob cover', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> this is a universal-accessory entry, labelled as such: the cover must match this range smart-key button layout (the fob form changed across the range and the Plug-in fob differs) and must not block the mechanical key release or the signal - the fob for the car fitted is matched by its button layout before a cover is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roadside-kit', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Roadside Emergency Kit - 2010-2015 Toyota Prius',
+oemBrand: 'Toyota (OEM)', oemPart: 'Universal accessory kit - Toyota offered an emergency assistance kit as an accessory; contents, not a vehicle part number, are the specification',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Universal accessory kit - Toyota offered an emergency assistance kit as an accessory; contents, not a vehicle part number, are the specification', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Universal accessory kit - Toyota offered an emergency assistance kit as an accessory; contents, not a vehicle part number, are the specification', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> this is a universal-accessory entry, labelled as such: the useful contents for this car are jumper provision for the 12V system (see the Jump Starter entry for the correct terminal), a warning triangle / reflective vest, a flashlight, gloves and a tire gauge. Kit contents are the specification - there is no Prius-specific part number to verify. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Car Cover - 2010-2015 Toyota Prius',
+oemBrand: 'Toyota (OEM)', oemPart: 'Universal / custom-fit accessory - no Toyota Prius OE part number exists for a car cover',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Universal / custom-fit accessory - no Toyota Prius OE part number exists for a car cover', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Universal / custom-fit accessory - no Toyota Prius OE part number exists for a car cover', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> this is a universal-accessory entry, labelled as such: a cover for this car is a generic size class or a custom-fit cover cut to the Gen 3 hatchback shape (mirror pockets and the rear spoiler / antenna are the fit points). Indoor dust cover and outdoor weather cover are different products - the use decides the class, not a part number. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [0,6,7,8,20,126,127,335,336,337,338,339,340,341,342,343,344,345,346,347,348,1812,1813,1814,1815,1816,1817,1818,1819,1820,1821,1822,1823,1824,1825,1826,1827,1828,1829,1830,1831,1832,1833,1842,1843,1844,1845,1846,1847,1848,1849,1850,1851,1852,1853,1854,1855,1856,1857,1858,1859,1860,1861,1862,1863,1864,1865,1866,1867,1868,1869,1870,1871,1872,1904,1905,1906,1907,1908,1909,1910,1911,1912,1913,1914,1915,1916,1917,1918,1919,1950,1951,1997,1998,1999,2000,2001,2002,2003,2004,2005,2330,2331,2332,2333,2334,2335,2336,2337,2338,2339,2340,2341,2959,2960,2961,2962,2963,2964,2965,2966,2967,2968,2969,2970,2971,2972,2973,2974,2975,2976,2977,2978,2979,2980,2981,2982,4241,4242,4243,4244,4245,4246,4247,4248,4249,4250,4251,4252,4253,4254,4255,4256,4257,4258,25252,25253,25254,25255,25256,25257,25258,25259,25260,25261,25262,25263,25264,25265,25266,25267,25268,25269,25270,25271,25272,25273,25274,25275,25276,25277,25278,25279,25280,25281,25282,25283,25284,25285,25286,25287,25288,25289,25290,25291,25292,25293,25294,25295,25296,25297,25298,25299,25300,25301,25302,25303,25304,25305,25306,25307,25308,25309,25310,25311,25312,25313,25314,25315,25316,25317,25318,25319,25320,25321,25322,25323,25324,25325,25326,25327,25328,25329,25330,25331,25332,25333,25334,25335,25336,25337,25338,25339,25340,25341,25342,25343,25344,25345,25346,25347,25348,25349,25350,25351,25352,25353,25354,25355,25356,25357,25358,25359,25360,25361,25362,25363,25364,25365,25366,25367,25368,25369,25370,25371,25372,25373,25374,25375,25376,25377,25378,25379,25380,25381,25382,25383,25384,25385,25386,25387,25388,25389,25390,25391,25392,25393,25394,25395,25396,25397,25398,25399,25400,25401,25402,25403,25404,25405,25406,25407,25408,25409,25410,25411,25412,25413,25414,25415,25416,25417,25418,25419,25420,25421,25422,25423,25424,25425,25426,25427,25428,25429,25430,25431,25432,25433,25434,25435,25436,25437,25438,25439,25440,25441,25442,25443,25444,25445,25446,25447,25448,25449,25450,25451,25452,25453,25454,25455,25456,31874,31875,31876,31877,31878,31879,31880,31881,31882,31883,31884,31885,31886,31887,31888,31889,31890,31891,31892,31893,31894,31895,31896,31897,31898,31899,31900,31901,31902,31903,31904,31905,31906,31907,31908,31909,31910,31911,31912,31913,31914,31915,31916,31917,31918,31919,31920,31921,31922,31923,31924,31925,31926,31927,31928,31929,31930]);
+], [0,6,7,8,20,126,127,335,336,337,338,339,340,341,342,343,344,345,346,347,348,1812,1813,1814,1815,1816,1817,1818,1819,1820,1821,1822,1823,1824,1825,1826,1827,1828,1829,1830,1831,1832,1833,1842,1843,1844,1845,1846,1847,1848,1849,1850,1851,1852,1853,1854,1855,1856,1857,1858,1859,1860,1861,1862,1863,1864,1865,1866,1867,1868,1869,1870,1871,1872,1904,1905,1906,1907,1908,1909,1910,1911,1912,1913,1914,1915,1916,1917,1918,1919,1950,1951,1997,1998,1999,2000,2001,2002,2003,2004,2005,2330,2331,2332,2333,2334,2335,2336,2337,2338,2339,2340,2341,2959,2960,2961,2962,2963,2964,2965,2966,2967,2968,2969,2970,2971,2972,2973,2974,2975,2976,2977,2978,2979,2980,2981,2982,4241,4242,4243,4244,4245,4246,4247,4248,4249,4250,4251,4252,4253,4254,4255,4256,4257,4258,25252,25253,25254,25255,25256,25257,25258,25259,25260,25261,25262,25263,25264,25265,25266,25267,25268,25269,25270,25271,25272,25273,25274,25275,25276,25277,25278,25279,25280,25281,25282,25283,25284,25285,25286,25287,25288,25289,25290,25291,25292,25293,25294,25295,25296,25297,25298,25299,25300,25301,25302,25303,25304,25305,25306,25307,25308,25309,25310,25311,25312,25313,25314,25315,25316,25317,25318,25319,25320,25321,25322,25323,25324,25325,25326,25327,25328,25329,25330,25331,25332,25333,25334,25335,25336,25337,25338,25339,25340,25341,25342,25343,25344,25345,25346,25347,25348,25349,25350,25351,25352,25353,25354,25355,25356,25357,25358,25359,25360,25361,25362,25363,25364,25365,25366,25367,25368,25369,25370,25371,25372,25373,25374,25375,25376,25377,25378,25379,25380,25381,25382,25383,25384,25385,25386,25387,25388,25389,25390,25391,25392,25393,25394,25395,25396,25397,25398,25399,25400,25401,25402,25403,25404,25405,25406,25407,25408,25409,25410,25411,25412,25413,25414,25415,25416,25417,25418,25419,25420,25421,25422,25423,25424,25425,25426,25427,25428,25429,25430,25431,25432,25433,25434,25435,25436,25437,25438,25439,25440,25441,25442,25443,25444,25445,25446,25447,25448,25449,25450,25451,25452,25453,25454,25455,25456,31874,31875,31876,31877,31878,31879,31880,31881,31882,31883,31884,31885,31886,31887,31888,31889,31890,31891,31892,31893,31894,31895,31896,31897,31898,31899,31900,31901,31902,31903,31904,31905,31906,31907,31908,31909,31910,31911,31912,31913,31914,31915,31916,31917,31918,31919,31920,31921,31922,31923,31924,31925,31926,31927,31928,31929,31930,31934,31935,31936,31937,31938,31939,31940,31941,31942,31943,31944,31945,31946,31947,31948,31949,31950,31951,31952,31953,31954,31955,31956,31957,31958,31959,31960,31961,31962,31963,31964,31965,31966,31967,31968,31969,31970,31971,31972,31973,31974,31975,31976,31977,31978]);
