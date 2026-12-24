@@ -946,5 +946,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the evaporator lives in the HVAC case behind the dash; a leak is proven by dye / electronic detection at the drain and case before dash-out work is quoted. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2005). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'A/C Evaporator Core - 2016-2020 Kia Sorento (HELD)',
+oemBrand: 'Kia (OEM)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Kia (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the evaporator is inside the dash HVAC case; a leak proven by dye/electronic detector at the drain is the core - dash-out work, so the expansion valve and seals are renewed while the case is open. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2013). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31646,31883,31995,32107,32209,32310,32412,32515,32617]);
+], [31646,31883,31995,32107,32209,32310,32412,32515,32617,32719]);

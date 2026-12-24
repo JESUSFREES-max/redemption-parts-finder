@@ -885,8 +885,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the grille splits sharply by facelift: 2013-2015 and 2016-2017 grilles do not interchange, and sedan vs coupe differ; the year and body fitted are the referee. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2006). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Grille - 2016-2020 Kia Sorento (HELD)',
+oemBrand: 'Kia (OEM)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> grilles split by pre-facelift vs facelift form and by camera/sensor fitment; the grille fitted is the referee. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2014). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31672,31909,32018,32126,32228,32330,32432,32534,32636]);
+], [31672,31909,32018,32126,32228,32330,32432,32534,32636,32738]);
 RPF_REGISTER("g|2147", [
 {
 partId: 'window-regulator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -977,8 +987,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> regulators split by door and by sedan vs coupe, with the motor separate on most forms; a slow or dropped window is the regulator cables/guides and the motor proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2007). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Window Regulator - 2016-2020 Kia Sorento (HELD)',
+oemBrand: 'Kia (OEM)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> regulators split by door and by motor-integrated vs separate build; a slow window is the channel seals and motor proven before the regulator is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2015). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31683,31920,32029,32137,32239,32341,32443,32545,32647]);
+], [31683,31920,32029,32137,32239,32341,32443,32545,32647,32749]);
 RPF_REGISTER("g|2201", [
 {
 partId: 'brake-drum', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
@@ -999,5 +1019,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear service brakes on this car are discs, with a drum-in-hat parking brake inside the rear rotor on most trims; a parking-brake hold fault is the shoes, cables and the drum surface inside the rotor proven in that order. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2004). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Brake Drum - 2016-2020 Kia Sorento (HELD)',
+oemBrand: 'Kia (OEM)', oemPart: 'Brake Drum - number HELD',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the service rear brake on this generation is a disc; the drum form on this car is the drum-in-hat parking brake inside the rear rotor - a parking-brake complaint is the shoes, hardware and cable proven before the rotor/drum is condemned. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2012). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31874,32602]);
+], [31874,32602,32704]);

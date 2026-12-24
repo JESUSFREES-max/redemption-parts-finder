@@ -1302,8 +1302,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear door shells are sedan-only and split by side; coupe cars have no rear doors - for a coupe this slot is the quarter/side panel instead. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2006). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Rear Door Shell - 2016-2020 Kia Sorento (HELD)',
+oemBrand: 'Kia (OEM)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shells split by side; the shell fitted is matched by side before ordering. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2014). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31667,32013,32121,32223,32325,32427,32529,32631]);
+], [31667,32013,32121,32223,32325,32427,32529,32631,32733]);
 RPF_REGISTER("g|2134", [
 {
 partId: 'door-handle-exterior', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1394,8 +1404,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exterior handles split by door, colour and by smart-entry sensor fitment on higher trims; a handle that will not open is the handle, rod/cable and latch proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2006). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Exterior Door Handle - 2016-2020 Kia Sorento (HELD)',
+oemBrand: 'Kia (OEM)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> handles split by door, side and by smart-key button fitment on front handles; a dead button is the handle switch and wiring proven before the handle is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2014). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31668,31905,32014,32122,32224,32326,32428,32530,32632]);
+], [31668,31905,32014,32122,32224,32326,32428,32530,32632,32734]);
 RPF_REGISTER("g|2165", [
 {
 partId: 'headliner', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

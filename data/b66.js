@@ -1005,5 +1005,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this car uses independent coil-spring suspension front and rear - there are no leaf springs fitted in any form. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Leaf Spring - 2016-2020 Kia Sorento (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this SUV is coil-sprung front and rear (MacPherson front, multi-link rear) - there are no leaf springs on this vehicle in any trim. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32293,32395,32505,32607]);
+], [32293,32395,32505,32607,32709]);

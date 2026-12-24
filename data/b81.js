@@ -1573,8 +1573,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear camera is fitted to most trims on this generation and lives in the trunk-lid / garnish area; a blank or distorted image is power, ground and the display input proven before the camera is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2004). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Rear View Camera - 2016-2020 Kia Sorento (HELD)',
+oemBrand: 'Kia (OEM)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the camera is in the liftgate, split by trim/display fitment; a blank or distorted image is the camera, its wiring at the gate hinge and the head unit proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2012). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31644,31881,31993,32099,32201,32302,32404,32507,32609]);
+], [31644,31881,31993,32099,32201,32302,32404,32507,32609,32711]);
 RPF_REGISTER("g|2180", [
 {
 partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

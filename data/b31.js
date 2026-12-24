@@ -1026,5 +1026,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this is a gasoline engine - it takes spark plugs, not glow plugs; glow plugs are diesel-only, and the US 9th-generation Accord was not sold with a diesel. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'glow-plugs', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Glow Plugs - 2016-2020 Kia Sorento (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this generation was sold in the US with gasoline engines only (2.4 GDI, 2.0 turbo, 3.3 V6) - gasoline engines take spark plugs, not glow plugs; glow plugs are diesel-only. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32292,32394,32496,32598]);
+], [32292,32394,32496,32598,32700]);
