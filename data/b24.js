@@ -1322,7 +1322,7 @@ rows: [
 companion: '<b>Held honestly:</b> headlight bulb type differs by form on this range - halogen projector forms and full-LED headlamp forms do not take the same bulb, and LED forms may service the lamp as an assembly; the bulb call is confirmed against the lamp fitted before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED upgrade owed: this bulb entry carries the standing LED-everything standard - a verified LED upgrade row presented as De\'s Pick leads this entry once a verified, best-value-gated LED listing for the verified bulb size is hunted; the stock bulb stays listed below it. No LED listing is printed until that hunt verifies one. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26870,27087,27309,27519,27740,27955,28160,28366,28580,28779,28982,29715,29921,30136,30357,30558,30754,30940,31088,31211,31524,31832]);
-RPF_REGISTER("g|2168", [
+RPF_REGISTER("g|2174", [
 {
 partId: 'mud-guards', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Mud Guards / Splash Guards - 2017-2022 Honda CR-V (HELD)',
@@ -1352,5 +1352,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> splash guards were a Honda accessory set (front and rear pairs) for this car; no guard number was verified in a primary Honda catalog in this build. Guards are sold by axle position - the front and rear forms differ. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mud-guards', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Mud Guards / Splash Guards - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Mud Guards / Splash Guards - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front and rear splash guards were listed equipment on this car in Lexus release material; guards split by front/rear and side, and a torn guard is matched by its mounting form before ordering. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31712,31955,32064]);
+], [31712,31955,32064,32166]);

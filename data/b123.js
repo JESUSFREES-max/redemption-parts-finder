@@ -984,7 +984,39 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: no hybrid form exists in this 2015-2020 range - there is no traction inverter and no inverter water pump fitted on this range to buy; the hybrid PowerBoost form arrives for 2021 under its own entry. Confirm by VIN before ordering.'
 }
 ], [31050,31249,31393]);
-RPF_REGISTER("g|2154", [
+RPF_REGISTER("g|2155", [
+{
+partId: 'seat-track', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Seat Track / Adjuster - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Seat Track / Adjuster - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat tracks / adjusters ARE fitted on every form in this range (manual on the lower forms, power on the higher forms); no track number was verified in this build, so none is printed - tracks are ordered by seat and condemned on proven binding or play evidence at that seat. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-track', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Seat Track / Adjuster - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Seat Track / Adjuster - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the driver seat on higher trims is power-adjusting (track, recline and height motors on one frame) while the passenger seat is manual - the track assembly splits by side and by power vs manual form; no track number was verified in a primary Honda catalog in this build. The seat form fitted is confirmed first. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-track', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Seat Track / Adjuster - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Seat Track / Adjuster - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front seats are power-adjusting (8-way driver with memory, power passenger in Lexus release material) on tracks that split by side and by memory equipment; a seat that moves on one side only is a track/drive fault, proven by watching both rails before the motor is condemned. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31693,32045,32147]);
+RPF_REGISTER("g|2160", [
 {
 partId: 'center-console', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Center Console - 2017-2022 Honda CR-V (HELD)',
@@ -1014,5 +1046,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Center Console - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the center console splits by trim and by armrest/storage form across this generation; no console number was verified in a primary Honda catalog in this build. Most console complaints are the lid, latch or armrest - serviced separately from the console body. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'center-console', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Center Console - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Center Console - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Center Console - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Center Console - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the floor console houses the shifter, cupholders and storage, and the overhead console carries the map lights and moonroof controls; the console form splits by port layout (USB/AUX), seat-heater switches and interior colour, and the armrest lid hinge posts are the known weak point on this generation - the form fitted is matched before ordering. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31698,31938,32050]);
+], [31698,31938,32050,32152]);

@@ -1167,7 +1167,7 @@ rows: [
 companion: '<b>Held honestly:</b> the front reinforcement is the steel beam behind the cover on the absorber foam - a bent beam is crash damage, replaced not straightened, and the absorber and cover clips are counted with it. Beam mounting is checked square to the rails before the cover goes back on. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31662,31899,32007,32115]);
-RPF_REGISTER("g|2165", [
+RPF_REGISTER("g|2171", [
 {
 partId: 'body-side-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Body Side Molding - 2017-2022 Honda CR-V (HELD)',
@@ -1197,9 +1197,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> body side moldings were a Honda accessory / trim-fit item splitting by door position and by paint colour; no molding number was verified in a primary Honda catalog in this build. Moldings are adhesive-fit - the surface is fully de-waxed before a new molding is set. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'body-side-molding', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Body Side Molding - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Body Side Molding - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> body side mouldings split by door/side and are paint-matched trim; a loose moulding is its clip/tape set, and a replacement is test-fit and painted before fitting - the moulding form follows this generation only. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31709,31952,32061]);
-RPF_REGISTER("g|2166", [
+], [31709,31952,32061,32163]);
+RPF_REGISTER("g|2172", [
 {
 partId: 'window-trim-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Surround / Belt Molding - 2017-2022 Honda CR-V (HELD)',
@@ -1229,5 +1239,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> belt moldings at the base of the door glass split by door and side and carry the outer glass wipe; no molding number was verified in a primary Honda catalog in this build. Wind noise and water past the belt molding is the wipe seal failing, checked before glass channels are blamed. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-trim-molding', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Window Surround / Belt Molding - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Window Surround / Belt Molding - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the belt mouldings at the window base and the surround trim split by door/position and carry the outer weatherstrip lip; a wind whistle or water past the belt is the moulding seal first - see also Window Run Channel Seal. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31710,31953,32062]);
+], [31710,31953,32062,32164]);

@@ -768,3 +768,37 @@ rows: [
 companion: '<b>Held honestly:</b> rear brake rotors ARE fitted on every form in this range; no rotor number was verified in this build, so none is printed - a rotor is condemned on proven thickness, runout or scoring evidence measured at that rotor. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25849,26114,26323,26504,26765,27050,27267,27476,27698,27910,28806,28879,29290,29603,29828,30029,30249,30654,31416,31630]);
+RPF_REGISTER("g|2153", [
+// Batch1929 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
+
+{
+partId: 'seat-belt', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Seat Belt Assembly - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat belt assemblies ARE fitted at every seating position on every form in this range; no belt number was verified in this build, so none is printed - belts are ordered by position and colour, and a belt is condemned on proven webbing, retractor or crash evidence at that position; SRS work follows the maker safety procedure. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Seat Belt Assembly - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat belt assemblies split by seating position, side and by belt colour, and carry the pretensioner on the front positions - a fired or locked pretensioner after a collision is a replace-the-assembly event, never a repair; no belt number was verified in a primary Honda catalog in this build. The position and colour fitted are matched before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Seat Belt Assembly - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> all seating positions carry three-point lap/shoulder belts, with pretensioners and force limiters on the front and outside rear positions and adjustable B-pillar shoulder anchors in front (Lexus 2011 release). Belts split by position and interior colour; a belt that has loaded in a crash, or webbing that is cut/frayed, is replaced - never repaired - and its pretensioner is handled as SRS work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31691,32043,32145]);

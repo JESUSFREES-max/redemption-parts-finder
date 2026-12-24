@@ -759,7 +759,7 @@ rows: [
 companion: '<b>Held honestly:</b> the front bumper cover is the painted fascia over the reinforcement, splitting by park-assist sensor holes (Intuitive Parking Assist cars) and by headlamp-washer equipment. The sensor/washer equipment fitted is confirmed before a cover is ordered - an unpainted cover is test-fit before paint. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31660,31897,32005,32113]);
-RPF_REGISTER("g|2150", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'seat-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Power Seat Motor - 2017-2022 Honda CR-V (HELD)',
@@ -789,5 +789,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> power seat motors (slide, recline, height) are fitted to the driver seat on higher trims only and split by function; no motor number was verified in a primary Honda catalog in this build. A dead function is tested for power and switch output at the motor before it is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Power Seat Motor - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat motors split by function (slide, recline, front/rear height, lumbar) and by seat; a single dead function is that function motor or its switch, tested for power at the motor before ordering. Memory seats are re-initialized after motor work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31694,31934,32046]);
+], [31694,31934,32046,32148]);

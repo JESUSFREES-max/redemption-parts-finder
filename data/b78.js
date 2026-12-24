@@ -487,3 +487,25 @@ rows: [
 companion: '<b>Held honestly:</b> no rear shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that rear shocks differ SRW vs DRW and by rear axle and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, wheel configuration and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25794,25811]);
+RPF_REGISTER("g|2190", [
+{
+partId: 'phone-mount', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Phone Mount - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Phone Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a phone mount for this car is a worthwhile accessory only in a form that does not block the driver view or a vent the HVAC needs; no mount number was verified in this build, so none is printed. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Phone Mount - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Phone Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a phone mount is a worthwhile accessory when it holds the phone without blocking the driver airbag, vents in use, or the driver view; vent-clip and dash forms split by preference - the mount is fitted clear of all controls. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Accessory fit is matched to this car (cargo area form, seat airbag seams, fob form) before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31728,32182]);

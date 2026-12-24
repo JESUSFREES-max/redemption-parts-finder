@@ -599,7 +599,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Nissan primary source read this run prints a dry-fill capacity for the 2026 car, so none is published. What is verified for 2026, from the press kit: the thermal system serves a <b>liquid-cooled 75 kWh pack</b> (a circuit the ZE1 did not have), captures waste heat from the drive motor and on-board charger to warm the battery, and works with a standard heat pump and a battery heater. <b>Do-not-carry context, labelled:</b> the ZE1\'s 5.3 L with-reservoir figure in this catalog\'s live layer is that car\'s motor/inverter/heater loop only, per its manual — it is not a dry-fill figure for a car with a battery cooling circuit, and it is not carried here even as an estimate. A repair fill follows the Nissan service procedure for this car, never a guessed jug count. Grey rows are placeholders only.'
 }
 ], [23551,23591,23641]);
-RPF_REGISTER("g|2152", [
+RPF_REGISTER("g|2158", [
 {
 partId: 'dashboard', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Dashboard / Instrument Panel - 2017-2022 Honda CR-V (HELD)',
@@ -629,9 +629,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the instrument panel is a major trim assembly splitting by colour and by passenger-airbag form (the bag deploys through the panel top); no panel number was verified in a primary Honda catalog in this build. Panel work starts with the battery disconnected and the SRS precautions in the Airbag Module entry observed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Dashboard / Instrument Panel - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the instrument panel is the full dash structure and padded cover in one system, splitting by interior colour and by navigation/speaker equipment; a cracked cover is cosmetic, while panel removal for HVAC or airbag work is the labour driver - every SRS connector in it is handled as airbag work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31696,31936,32048]);
-RPF_REGISTER("g|2153", [
+], [31696,31936,32048,32150]);
+RPF_REGISTER("g|2159", [
 {
 partId: 'instrument-cluster', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Instrument Cluster - 2017-2022 Honda CR-V (HELD)',
@@ -661,5 +671,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> clusters split by trim (the multi-information display forms differ) and mileage/odometer data lives in the cluster - a swapped cluster changes the displayed mileage and must be documented; no cluster number was verified in a primary Honda catalog in this build. A dead cluster is tested for power and grounds before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Instrument Cluster - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the cluster on this hybrid carries the hybrid system indicator in place of a tachometer and splits by market/units; a dead cluster is tested for power, ground and network signal before it is condemned, and mileage/odometer handling on a replacement follows the legal disclosure rules. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31697,31937,32049]);
+], [31697,31937,32049,32151]);

@@ -244,3 +244,35 @@ rows: [
 companion: '<b>Held honestly:</b> the hood latch and its release cable split as separate parts; a hood that will not release is the cable or the latch lever first, tested from the release handle before the latch is condemned. The latch is lubricated and its striker aligned - a slamming hood is an adjustment, not a latch. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31659,32004,32112]);
+RPF_REGISTER("g|2150", [
+{
+partId: 'sunroof-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Sunroof Glass Panel - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a sunroof (moonroof) glass panel is fitted on the EX and above forms in this range and is NOT fitted on the LX - whether this car has one follows the trim fitted; no glass number was verified in this build, so none is printed. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Sunroof Glass Panel - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a power moonroof was fitted on EX and above trims of this year (LX cars have no roof opening); its glass panel and seal split from the solid-roof form, and no glass number was verified in a primary Honda catalog in this build. The trim fitted is confirmed first - an LX has no sunroof glass to replace. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Sunroof Glass Panel - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a power moonroof was standard equipment on the 2011 RX 450h in Lexus release material, so a glass panel is fitted - the panel is the sliding glass over the front seats. A cracked panel or a leaking one is the glass and its seal together (see Sunroof Seal); a panel that binds is the track/motor first, not the glass. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31688,32040,32142]);

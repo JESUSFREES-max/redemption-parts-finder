@@ -1402,7 +1402,7 @@ rows: [
 companion: '<b>Held honestly:</b> on this car the front differential is integral with the transmission, so its fluid is the transmission fluid of the unit fitted (CVT fluid on gasoline forms, e-CVT fluid on the Hybrid) rather than a separate gear oil; no separate front-differential fluid is printed until the unit fitted is confirmed. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26535,26832,26986,27203,27412,27636,27849,28063,28254,28479,28717,28931,29256,29419,29648,30096,30317,30532,30720,30913,31299,31482,31800]);
-RPF_REGISTER("g|2159", [
+RPF_REGISTER("g|2165", [
 {
 partId: 'glove-box', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Glove Box Door / Assembly - 2017-2022 Honda CR-V (HELD)',
@@ -1432,5 +1432,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the glove box door and its damper split across this generation; no glove box number was verified in a primary Honda catalog in this build. A door that drops hard is the damper string, checked before the door is priced. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glove-box', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Glove Box Door / Assembly - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Glove Box Door / Assembly - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the glove box door and bin split by interior colour, with the damper strut that lowers it slowly as a separate small part; a door that drops open is the damper or latch, not the whole box. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31703,31943,32055]);
+], [31703,31943,32055,32157]);

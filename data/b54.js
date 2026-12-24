@@ -624,7 +624,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a coil number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. One pencil coil per cylinder (4 total), each on its plug; there are no plug wires. Confirm by VIN in the Subaru parts catalog and match against the part removed before ordering; swap a suspect coil to another cylinder to see whether the misfire follows it before buying anything. Grey rows are placeholders only.'
 }
 ], [22645,22725,22766]);
-RPF_REGISTER("g|2169", [
+RPF_REGISTER("g|2176", [
 {
 partId: 'roof-rack', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Roof Rails & Cross Bars - 2017-2022 Honda CR-V (HELD)',
@@ -654,9 +654,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> roof rails were fitted or offered as an accessory on this generation with cross bars as the separate load-carrying piece; no rail or bar number was verified in a primary Honda catalog in this build. Rails and cross bars are different parts - a load rating belongs to the bars fitted, checked before a carrier is priced. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roof-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Roof Rails & Cross Bars - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> roof rails were listed equipment on this car (Lexus release material) and cross bars are the accessory that locks into them; rails split by side, bars are a pair - a roof leak at a rail is the rail seal/gasket under the mounting feet, traced before the headliner is blamed. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31714,31957,32066]);
-RPF_REGISTER("g|2178", [
+], [31714,31957,32066,32168]);
+RPF_REGISTER("g|2186", [
 {
 partId: 'sunroof-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Seal - 2017-2022 Honda CR-V (HELD)',
@@ -686,5 +696,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the moonroof glass seal (EX and above only) is the perimeter seal on the glass panel; no seal number was verified in a primary Honda catalog in this build. A moonroof leak is the drain tubes first (four corners, clogged drains flood the headliner) - the seal is condemned only after the drains run clear. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Sunroof Seal - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Sunroof Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the moonroof glass seal seals the fitted power moonroof panel; a roof leak is the seal or a blocked drain hose at a corner - drains are cleared and tested before a seal is ordered, and a stained headliner corner is the drain on that corner first. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31724,31967,32076]);
+], [31724,31967,32076,32178]);

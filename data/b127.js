@@ -1482,7 +1482,7 @@ rows: [
 companion: '<b>Held honestly:</b> the hood is the aluminium panel over the engine bay, held by twin gas struts (see Hood Support Strut); panel fit splits by this generation only. A replacement panel is test-fit and gapped before paint - hinge and latch alignment set the gaps, not the panel alone. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31657,31894,32002,32110]);
-RPF_REGISTER("g|2155", [
+RPF_REGISTER("g|2161", [
 {
 partId: 'door-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Interior Door Panel - 2017-2022 Honda CR-V (HELD)',
@@ -1512,9 +1512,41 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> door trim panels split by door, side, trim level and upholstery; no panel number was verified in a primary Honda catalog in this build. A panel off for regulator or latch work gets its clips replaced as a set - reused clips are the rattle that comes back. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Interior Door Panel - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Interior Door Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door trim panels split by door, side and interior colour and carry the switch packs, speaker and courtesy lamp; a panel is removed with its clip set counted - broken clips are the rattle afterwards. Panel leather/trim form is matched to the car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31699,31939,32051]);
-RPF_REGISTER("g|2183", [
+], [31699,31939,32051,32153]);
+RPF_REGISTER("g|2196", [
+{
+partId: 'roadside-kit', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Roadside Emergency Kit - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Roadside Emergency Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a roadside emergency kit is a worthwhile accessory for this car; no kit number was verified in this build, so none is printed - a kit earns its place on real contents (warning triangle, first aid, tow strap, gloves), never filler. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roadside-kit', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Roadside Emergency Kit - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Roadside Emergency Kit - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a roadside emergency kit is a worthwhile accessory - warning triangle/reflective vest, gloves, torch and basic tools; on this hybrid the kit never includes anything for opening the hybrid battery system - orange-cable components are not roadside work. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Accessory fit is matched to this car (cargo area form, seat airbag seams, fob form) before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31734,32188]);
+RPF_REGISTER("g|2199", [
 {
 partId: 'front-bumper-bracket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Front Bumper Bracket - 2010-2015 Toyota Prius (HELD)',

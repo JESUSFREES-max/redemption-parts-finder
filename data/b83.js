@@ -872,7 +872,7 @@ rows: [
 companion: '<b>Held honestly:</b> the serpentine belt length and routing differ by engine and accessory layout on this range; a belt is condemned on proven cracking, glazing, chunking or noise evidence - and the tensioner and idlers are checked before a new belt is blamed for a repeat noise. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25855,26213,26862,27079,27301,27511,27732,27942,28152,28751,28966,29354,29707,29913,30128,30349,30746,31516,31824]);
-RPF_REGISTER("g|2164", [
+RPF_REGISTER("g|2170", [
 {
 partId: 'pedal-pads', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Pedal Pads - 2017-2022 Honda CR-V (HELD)',
@@ -902,5 +902,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> pedal pads are the rubber covers on the brake and accelerator pedals (brake pad is the wear/safety item - a worn-through pad is a slippery pedal); no pad number was verified in a primary Honda catalog in this build. Pads are matched by pedal - brake and accelerator pads are different forms. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Pedal Pads - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> pedal pads are the rubber covers on the brake and parking-brake pedals (the accelerator is a formed pedal); a worn-smooth brake pad is a slip hazard replaced in minutes - pads split by pedal, and the pad fitted is matched by its moulded form. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31708,31948,32060]);
+], [31708,31948,32060,32162]);

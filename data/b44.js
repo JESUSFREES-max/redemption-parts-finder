@@ -1221,7 +1221,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric parking brake actuator IS fitted on the rear calipers of every form in this range; no actuator number was verified in this build, so none is printed - an actuator is condemned on proven motor or gear evidence at that corner, and the EPB service mode is used before rear pad work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26771,27056,27273,27482,27704,27916,28560,28886,29296,29449,29609,29834,30035,30255,30513,30660,31098,31422,31636]);
-RPF_REGISTER("g|2170", [
+RPF_REGISTER("g|2177", [
 {
 partId: 'license-plate-bracket', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'License Plate Bracket - 2017-2022 Honda CR-V (HELD)',
@@ -1251,5 +1251,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front license plate bracket is the state-requirement bracket mounted to the front bumper cover (rear plate mounts to the liftgate); no bracket number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bracket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'License Plate Bracket - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front plate bracket is the moulded mount on the front bumper cover (fitted where a front plate is required) and the rear plate mounts to the liftgate; a bracket is matched by its bumper form - drilling a cover for a wrong bracket is not a fix. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31715,31958,32067]);
+], [31715,31958,32067,32169]);

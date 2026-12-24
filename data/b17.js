@@ -777,7 +777,7 @@ rows: [
 companion: '<b>Held honestly:</b> the alternator on this car is engine-specific in output and mounting across the 2.4L, 1.5L turbo, and hybrid forms (the hybrid charging arrangement differs - confirm by VIN); an alternator is condemned on a tested charging failure - low or no output, failed diode ripple, or bearing noise - after the battery and cable connections are proven good, never on a dead battery alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26144,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28808,28902,29308,29626,29851,30052,30272,30677,31270,31439,31753]);
-RPF_REGISTER("g|2163", [
+RPF_REGISTER("g|2169", [
 {
 partId: 'shift-knob', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Shift Knob - 2017-2022 Honda CR-V (HELD)',
@@ -807,5 +807,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Shift Knob - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the shift knob on this CVT car is the gated shifter knob with the release button, splitting by trim finish; no knob number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-knob', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Shift Knob - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Shift Knob - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Shift Knob - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Shift Knob - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the shift knob is the gated shifter grip for the e-CVT, splitting by trim material (leather/wood forms); a loose knob is its clip/set fit, and the knob is trim - a shifting complaint is never the knob. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31707,31947,32059]);
+], [31707,31947,32059,32161]);

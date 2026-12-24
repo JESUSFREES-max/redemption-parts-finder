@@ -704,7 +704,7 @@ rows: [
 companion: '<b>Held honestly:</b> the rear closure is a one-piece power liftgate hinging at the roof (power rear door) - its panel, struts, latch and power unit are the rear-closure parts for this car. A power gate that stalls is the struts, the latch or the drive unit, tested in that order before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31674,32020,32128]);
-RPF_REGISTER("g|2182", [
+RPF_REGISTER("g|2198", [
 {
 partId: 'parking-brake-cable', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Parking Brake Cable - 2010-2015 Toyota Prius (HELD)',

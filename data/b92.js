@@ -1071,7 +1071,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric auxiliary water pump IS fitted on the Hybrid forms in this range for the inverter / heater circuits; whether one exists on a gasoline form follows the trim fitted; no pump number was verified in this build, so none is printed - the powertrain fitted to the actual vehicle is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25953,26102,28033,28450,28653,28852,29056,29270,29431,29585,30003,30223,30454,30636,30834,31052,31390,31611]);
-RPF_REGISTER("g|2162", [
+RPF_REGISTER("g|2168", [
 {
 partId: 'clock-spring', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Clock Spring (SRS) - 2017-2022 Honda CR-V (HELD)',
@@ -1101,5 +1101,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the cable reel (clock spring) behind the steering wheel carries the airbag, horn and wheel-switch circuits and is a known open-circuit source for an SRS light with a dead horn; no reel number was verified in a primary Honda catalog in this build. The reel is centred before fitting - a reel installed off-centre tears on the first full lock. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Clock Spring (SRS) - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the clock spring carries the airbag, horn and wheel-switch circuits through the turning wheel; a clicking wheel, dead horn or SRS lamp after steering work is the clock spring centred wrong or damaged - it is centred exactly per the factory marks before fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31706,31946,32058]);
+], [31706,31946,32058,32160]);

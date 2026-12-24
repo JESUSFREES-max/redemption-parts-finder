@@ -939,7 +939,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil drain plug with a crush washer IS fitted on every form in this range, and the washer is renewed at every oil change; no plug or washer number was verified in this build, so none is printed - a plug is condemned on proven thread or hex damage, and a reused crush washer is the most common cause of a drain-plug weep. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26613,26747,26944,27161,27378,27595,27809,28021,28276,28439,28642,28841,29045,29239,29574,29991,30210,30624,31243,31378,31599]);
-RPF_REGISTER("g|2160", [
+RPF_REGISTER("g|2166", [
 {
 partId: 'steering-wheel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Steering Wheel - 2017-2022 Honda CR-V (HELD)',
@@ -969,5 +969,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> steering wheels split by trim (leather-wrapped forms with audio/cruise switches on higher trims) and the airbag module is a separate part (see that entry); no wheel number was verified in a primary Honda catalog in this build. Wheel removal is SRS work - battery disconnected, wheels straight, clock spring centred. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Steering Wheel - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the steering wheel carries the airbag, audio/cruise switches and on equipped cars heating; the wheel form (leather/wood trim, switch set) fitted is matched before ordering, and any wheel work is SRS work - the airbag and clock spring are handled together. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31704,31944,32056]);
+], [31704,31944,32056,32158]);

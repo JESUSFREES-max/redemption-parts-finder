@@ -1296,7 +1296,7 @@ rows: [
 companion: '<b>Held honestly:</b> exterior handles split by door, side and by smart-entry sensor equipment (front handles carry the lock/unlock touch sensors on smart-key cars). The handle form fitted is matched by its connector before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31668,31905,32014,32122]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2163", [
 {
 partId: 'headliner', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Headliner - 2017-2022 Honda CR-V (HELD)',
@@ -1326,5 +1326,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headliners split by moonroof vs solid-roof form and by colour; no headliner number was verified in a primary Honda catalog in this build. A sagging liner on this age of car is failing foam backing - the roof form fitted decides the panel. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Headliner - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Headliner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the headliner splits by moonroof form (fitted on this car) and interior colour and carries the overhead console and grab handles; a sagging liner is the foam backing failing, and a stained liner at a corner is a moonroof drain or roof-rail leak traced first. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31701,31941,32053]);
+], [31701,31941,32053,32155]);

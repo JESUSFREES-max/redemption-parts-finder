@@ -1153,7 +1153,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear brake pads ARE fitted on every form in this range (rear discs with an electric parking brake); no pad number was verified in this build, so none is printed - the EPB must be put in service mode before the rear pistons are wound back, and pads are condemned on proven thickness evidence at that axle. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26069,26762,27047,27264,27473,27696,27907,28077,28878,29287,29600,29825,30026,30246,30651,31413,31627]);
-RPF_REGISTER("g|2156", [
+RPF_REGISTER("g|2162", [
 {
 partId: 'carpet', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Carpet / Floor Liner - 2017-2022 Honda CR-V (HELD)',
@@ -1183,5 +1183,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the floor carpet is a one-piece molded liner splitting by colour and by FWD vs AWD floor form; no carpet number was verified in a primary Honda catalog in this build. Wet carpet is a leak diagnosis first (cowl, door membranes, A/C drain) - new carpet over an active leak rots the same way. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'carpet', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Carpet / Floor Liner - 2011 Lexus RX 450h (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the cabin carpet is a moulded one-piece liner splitting by interior colour and drive form (the AWD rear-motor hump differs); a wet carpet is a leak diagnosis first (cowl, moonroof drains, A/C drain) - the carpet is the victim, not the cause. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31700,31940,32052]);
+], [31700,31940,32052,32154]);
