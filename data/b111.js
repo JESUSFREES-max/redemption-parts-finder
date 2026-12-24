@@ -886,5 +886,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> Toyota catalogues this car by door position - its own Prius parts index (autoparts.toyota.com) lists separate Front Door Lock & Handle and Rear Door Lock & Handle groups, and the ZVW30 Toyota parts catalogue carries separate Front Door Lock & Handle (6703) and Rear Door Lock & Handle (6706) groups - so there is no single latch number for this range: the latch is door- and side-specific and on this car the power lock actuator is serviced with the latch assembly, so a dead power lock and a failed latch are the same assembly for that door. Secondary sources circulate rear-door numbers in the 69050 / 69060 family for this generation, but no latch number was read on a primary Toyota product page in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Door Latch - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door latches carry the power lock actuator in the latch assembly on this car and split by door and side; no latch number was verified in a primary Honda catalog in this build. A dead lock is tested for power and ground at the latch before the assembly is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31669,31906]);
+], [31669,31906,32015]);

@@ -1503,8 +1503,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear television camera on this range was equipment-dependent - tied to the navigation / display-audio packages on most 2010-2014 forms and broader fitment by 2015 - and the camera number splits by year and display system. A salvage cross-reference for an 86790-47040 camera on a 2010 Prius appeared in secondary sources only; no camera number was verified in a primary Toyota source for the exact year and display fitted in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear View Camera - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rearview camera on this car is the tailgate-mounted multi-angle camera fitted to most trims of this year, and it splits by trim/equipment; no camera number was verified in a primary Honda catalog in this build. A foggy image is usually the lens or moisture in the housing - the picture is checked before the camera is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31644,31881]);
+], [31644,31881,31993]);
 RPF_REGISTER("g|2155", [
 {
 partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

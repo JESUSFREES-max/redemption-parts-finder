@@ -561,5 +561,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this car has two different fixed quarter glasses and they are not interchangeable: the small front-door vent/quarter glass and the fixed glass in the rear door, plus the bonded body quarter window assembly behind it - each side (LH/RH) is its own number, and the glass is bonded with adhesive (Toyota Genuine Windshield Glass Adhesive or equivalent, per the 2010 Prius repair manual quarter-window procedure read in this build). The number 68124-47030 seen on Toyota\'s own parts site is the REAR DOOR quarter glass for the NEXT generation (2016-2022 Prius, confirmed in generation tables read in this build) and is NOT printed here for the 2010-2015 car - printing a Gen 4 number on a Gen 3 entry is exactly the error this hold prevents. No Gen 3 quarter-glass number was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and by side/position before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Quarter Window Glass - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Quarter Window Glass - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear quarter glass is a fixed bonded glass in the D-pillar area, split by side; no glass number was verified in a primary Honda catalog in this build. Bonded glass is cut out and re-set by a glass shop - it is not a bolt-in part. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31682,31919]);
+], [31682,31919,32028]);

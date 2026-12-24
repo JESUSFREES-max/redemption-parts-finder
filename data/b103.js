@@ -882,5 +882,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> hood hinges split by side - left and right hinges are different parts and are not interchangeable - so there is no single hinge number for this car. Toyota\'s parts site catalogues this car under a Hood Lock & Hinge group, but no side-specific hinge number was pinned in a primary Toyota source read in this build; a secondary listing citing 53410-47070 for the right side is discovery only and is NOT printed. Order the hinge for the side fitted, by VIN. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Hood Hinges - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood hinges split by side and bend in even light front impacts - a hood that sits high or shifted at the cowl is a hinge, not an adjustment; no hinge number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31658,31895]);
+], [31658,31895,32003]);

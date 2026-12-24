@@ -7329,5 +7329,555 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this entry covers the 2021-2022 gap in this car\'s spark plug coverage: the 2017-2020 1.5L turbo plug is verified and stocked on its own entry, but no primary Honda source read in this build confirms the plug number carries unchanged into 2021-2022, so no number is printed here rather than extending the earlier entry by assumption. Confirm by VIN before ordering - a turbo direct-injection plug is heat-range and gap specific, and the wrong plug costs an engine, not a re-order. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Coolant Pipe - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant pipes and crossover passages on these engines differ between the 2.4L and the 1.5L turbo (the turbo engine also carries turbo coolant plumbing), and no pipe number was verified in a primary Honda catalog in this build. A coolant leak is pressure-tested and traced to the exact pipe before any pipe is ordered - O-ring seepage at a pipe joint is a seal, not a pipe. (2017-2022 Honda CR-V, 5th generation - 2.4L K24W9 on 2017-2019 LX, 1.5L turbo on other trims and all 2020-2022 gas cars; the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Front Bumper Bracket - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front bumper cover hangs on side spacer/bracket pieces (left and right differ) plus upper retainers, and the brackets changed at the 2020 facelift with the cover and grille. Secondary sources name TLA-code bracket numbers for this range, but no bracket number was verified in a primary Honda catalog in this build, so none is printed. A cover that will not sit flush after a tap is usually a torn side bracket, not a bent cover - the side and year fitted are matched before ordering. (2017-2022 Honda CR-V, 5th generation - 2.4L K24W9 on 2017-2019 LX, 1.5L turbo on other trims and all 2020-2022 gas cars; the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Heater Hose Connector - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Heater Hose Connector - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Heater Hose Connector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Heater Hose Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hose connections on this car are molded hose assemblies and joint pieces that split by engine (2.4L vs 1.5L turbo) and no connector number was verified in a primary Honda catalog in this build. A brittle plastic connector is replaced with the hose section it serves, never re-glued - a connector that crumbles on removal was already at end of life. (2017-2022 Honda CR-V, 5th generation - 2.4L K24W9 on 2017-2019 LX, 1.5L turbo on other trims and all 2020-2022 gas cars; the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Radiator Hose Seal - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Radiator Hose Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Radiator Hose Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Radiator Hose Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hose joints on this car seal by the hose and clamp on the neck, with O-ring seals only at specific quick-connect joints that split by engine and position; no seal number was verified in a primary Honda catalog in this build. A seep at a hose neck is checked for a cracked neck and a tired clamp before a seal is assumed. (2017-2022 Honda CR-V, 5th generation - 2.4L K24W9 on 2017-2019 LX, 1.5L turbo on other trims and all 2020-2022 gas cars; the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Hybrid Battery Fan - 2017-2022 Honda CR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hybrid Battery Fan - NOT EQUIPPED on 2017-2022 Honda CR-V',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hybrid Battery Fan - NOT EQUIPPED on 2017-2022 Honda CR-V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hybrid Battery Fan - NOT EQUIPPED on 2017-2022 Honda CR-V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the gas 2017-2022 CR-V catalogued here carries no hybrid traction battery and no battery cooling fan. A hybrid CR-V exists only for 2020-2022 and is catalogued as its own model (CR-V Hybrid) - hybrid battery cooling parts belong to that entry, not this one. (2017-2022 Honda CR-V, 5th generation - 2.4L K24W9 on 2017-2019 LX, 1.5L turbo on other trims and all 2020-2022 gas cars; the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1955-1958): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Hybrid Battery Fan Filter - 2017-2022 Honda CR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED on 2017-2022 Honda CR-V',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED on 2017-2022 Honda CR-V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED on 2017-2022 Honda CR-V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the gas 2017-2022 CR-V catalogued here carries no hybrid traction battery, so it has no hybrid battery fan and no fan filter. Hybrid CR-V (2020-2022) is catalogued as its own model. (2017-2022 Honda CR-V, 5th generation - 2.4L K24W9 on 2017-2019 LX, 1.5L turbo on other trims and all 2020-2022 gas cars; the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1955-1958): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Hybrid Battery Pack - 2017-2022 Honda CR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED on 2017-2022 Honda CR-V',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hybrid Battery Pack - NOT EQUIPPED on 2017-2022 Honda CR-V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hybrid Battery Pack - NOT EQUIPPED on 2017-2022 Honda CR-V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the gas 2017-2022 CR-V catalogued here has no hybrid traction battery pack - its only battery is the 12V starting battery (see the Car Battery entry). Hybrid CR-V (2020-2022) is catalogued as its own model. (2017-2022 Honda CR-V, 5th generation - 2.4L K24W9 on 2017-2019 LX, 1.5L turbo on other trims and all 2020-2022 gas cars; the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1955-1958): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'brake-drum', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Brake Drum - 2016 Honda CR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Brake Drum - NOT EQUIPPED on 2016 Honda CR-V',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Brake Drum - NOT EQUIPPED on 2016 Honda CR-V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Brake Drum - NOT EQUIPPED on 2016 Honda CR-V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car stops with four-wheel disc brakes - the rear brakes are discs, and the parking brake is a drum-in-hat inside the rear rotor, not a service brake drum. There is no brake drum part to order for this car; rear parking-brake shoes and rear rotors are the service parts (see those entries). (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1955-1958): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'parking-brake-cable', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Parking Brake Cable - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the parking brake on this car is a pedal-actuated cable system (front cable plus left and right rear cables to the drum-in-hat rear brakes), and no cable number was verified in a primary Honda catalog in this build. A stretched or seized cable is proven by movement at the rear lever before the cable is condemned - a frozen rear caliper bracket mimics a bad cable. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Steel Brake Line / Line Kit - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the steel brake lines on this car are Honda pre-formed line sections that split by position and by AWD vs FWD routing, and no line number was verified in a primary Honda catalog in this build. A rusted line is replaced as the full section to the next sound joint, never spliced with a compression fitting - compression fittings are not a brake-line repair. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Intermediate Steering Shaft - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the intermediate shaft joins the steering column to the electric power steering rack and carries a universal joint that is a known clunk source on this generation; no shaft number was verified in a primary Honda catalog in this build. A clunk is proven at the joint (felt in the wheel over bumps at low speed) before the shaft is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Coil Spring - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil springs on this car split by position (front strut springs vs rear springs), by drive (FWD vs AWD) and by trim weight, and no spring number was verified in a primary Honda catalog in this build. A sagging corner or a cracked coil is replaced in axle pairs so ride height matches side to side. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'leaf-spring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Leaf Spring - 2016 Honda CR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Leaf Spring - NOT EQUIPPED on 2016 Honda CR-V',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Leaf Spring - NOT EQUIPPED on 2016 Honda CR-V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Leaf Spring - NOT EQUIPPED on 2016 Honda CR-V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car rides on independent coil-spring suspension front and rear - no leaf spring is fitted at either axle on any form of this car. A sagging rear is a coil spring or strut condition (see the Coil Spring entry), never a leaf. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1955-1958): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'horn', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Horn - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car carries high and low tone horns behind the front bumper, each with its own number, and neither was verified in a primary Honda catalog in this build. A dead horn is tested for power, ground and relay output at the horn before it is condemned - the clock spring and the horn switch are the other suspects. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear View Camera - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rearview camera on this car is the tailgate-mounted multi-angle camera fitted to most trims of this year, and it splits by trim/equipment; no camera number was verified in a primary Honda catalog in this build. A foggy image is usually the lens or moisture in the housing - the picture is checked before the camera is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Park Assist Sensor - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> parking sensors were fitted only on higher-trim forms of this year (Touring), split by position in the bumper and by paint finish, and no sensor number was verified in a primary Honda catalog in this build. The trim fitted is confirmed first - most 2016 CR-Vs have no park sensors to replace. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'A/C Evaporator Core - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the evaporator core sits in the HVAC case under the dash and is a dash-out job on this car; no core number was verified in a primary Honda catalog in this build. An evaporator leak is proven (dye / electronic leak detection at the drain) before the dash comes out - the expansion valve and its seals are replaced with the core while the case is open. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'A/C Expansion Valve / Orifice Tube - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car meters refrigerant with a thermal expansion valve at the evaporator (there is no orifice tube), and no valve number was verified in a primary Honda catalog in this build. A valve fault is proven by gauge pressures and superheat behaviour before it is ordered - a low charge mimics a stuck valve. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Flywheel / Flexplate - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car is CVT-only - it carries a flexplate (drive plate) between the engine and the torque converter, not a manual-transmission flywheel, and no drive plate number was verified in a primary Honda catalog in this build. A cracked flexplate shows as a ticking or knocking at idle that changes with load, proven at the inspection opening before the transmission comes out. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'driveshaft', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Driveshaft / Prop Shaft - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Driveshaft / Prop Shaft - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on AWD cars the propeller shaft runs from the transfer assembly to the rear differential (Real Time AWD) and is serviced as a shaft assembly with center bearing; FWD cars have no driveshaft at all. No shaft number was verified in a primary Honda catalog in this build, and the drive fitted (AWD vs FWD) is confirmed first. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glow-plugs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Glow Plugs - 2016 Honda CR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Glow Plugs - NOT EQUIPPED on 2016 Honda CR-V',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Glow Plugs - NOT EQUIPPED on 2016 Honda CR-V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Glow Plugs - NOT EQUIPPED on 2016 Honda CR-V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline engine - it has spark plugs, not glow plugs, and no diesel form of this car was sold in the US market. Ignition parts for this car are in the Spark Plugs and Ignition Coils entries. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1955-1958): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'oil-pump', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oil Pump - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pump on the K24W9 is driven in the crankcase / balance-shaft assembly area and is not a routine service part; no pump number was verified in a primary Honda catalog in this build. Low oil pressure is proven with a mechanical gauge and the pressure switch checked before a pump is ever condemned - a failed switch is the common fault, the pump is the rare one. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Interior Light Bulbs - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> interior bulbs on this car (map, dome, cargo and vanity positions) split by position and socket, and no bulb number was verified in a primary Honda source in this build. An LED upgrade is the house pick for this slot once a listing is verified to the best-value gate - the LED row is owed, and the stock bulb for the position fitted is matched by the bulb removed, never by appearance alone. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Hood - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood is a steel panel specific to the 2015-2016 facelift form of this generation (the 2012-2014 hood differs at the grille and headlamp lines); no hood number was verified in a primary Honda catalog in this build. Panels ship in primer - the paint code from the door jamb is the referee for finishing. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Hood Hinges - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood hinges split by side and bend in even light front impacts - a hood that sits high or shifted at the cowl is a hinge, not an adjustment; no hinge number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Hood Latch - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hood Latch - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood latch and its release cable split across this generation and no latch number was verified in a primary Honda catalog in this build. A hood that will not latch is checked for a stretched cable and latch alignment before the latch is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Bumper Cover - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front cover is specific to the 2015-2016 facelift (fog lamp and lower grille forms split by trim, with and without sensor/parking trims); no cover number was verified in a primary Honda catalog in this build. Covers ship in primer - paint code from the door jamb is the referee. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Bumper Cover - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear cover splits by trim and by the 2015-2016 facelift form; no cover number was verified in a primary Honda catalog in this build. Covers ship in primer - paint code from the door jamb is the referee. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Bumper Reinforcement - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front impact bar behind the cover is a replaceable bolt-on beam; no beam number was verified in a primary Honda catalog in this build. A bent beam is replaced, never pulled straight - its crush behaviour is the safety function. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Bumper Bracket - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front cover hangs on side retainer brackets (left and right differ) plus upper retainers, specific to the facelift cover; no bracket number was verified in a primary Honda catalog in this build. A cover that will not sit flush is usually a torn side bracket, not a bent cover. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Bumper Reinforcement - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear impact bar behind the rear cover is a replaceable bolt-on beam; no beam number was verified in a primary Honda catalog in this build. A bent beam is replaced, never pulled straight. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Fender - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front fenders split by side and are specific to this generation (facelift cars keep the same fender as 2012-2014 - the facelift changed lamps and grille, the fender check is by VIN); no fender number was verified in a primary Honda catalog in this build. Panels ship in primer. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Quarter Panel - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear quarter is a welded structural panel, not a bolt-on part - replacement is a body-shop cut-and-weld job; no panel number was verified in a primary Honda catalog in this build. Rust or damage at the quarter is assessed for the inner structure before an outer panel is priced. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Door Shell - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Door Shell - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front door shells split by side and ship as a bare shell (glass, regulator, latch, trim and wiring all transfer or are serviced separately - see those entries); no shell number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Door Shell - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear door shells split by side and ship as a bare shell (glass, regulator, latch and trim transfer or are serviced separately); no shell number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Exterior Door Handle - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exterior handles split by door, side, by keyless/smart entry equipment (Touring and EX-L forms differ) and by paint finish; no handle number was verified in a primary Honda catalog in this build. The trim and finish fitted are matched before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Door Latch - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door latches carry the power lock actuator in the latch assembly on this car and split by door and side; no latch number was verified in a primary Honda catalog in this build. A dead lock is tested for power and ground at the latch before the assembly is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Door Hinge - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door hinges split by door, side and position (upper / lower) - a sagging door is a worn hinge pin/bushing, proven by lift play at the open door; no hinge number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Door Check Strap - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Door Check Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Door Check Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the door checker (detent strap) is what holds the door at its stops - a door that swings free or pops loudly at the detents is a worn checker; they split by door and side, and no checker number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Grille - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the grille is specific to the 2015-2016 facelift (the 2012-2014 grille does not fit the facelift bumper and lamps) and splits by trim finish; no grille number was verified in a primary Honda catalog in this build. The year fitted is the referee - facelift parts do not interchange with pre-facelift by appearance. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Trunk Lid - 2016 Honda CR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Trunk Lid - NOT EQUIPPED on 2016 Honda CR-V',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Trunk Lid - NOT EQUIPPED on 2016 Honda CR-V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Trunk Lid - NOT EQUIPPED on 2016 Honda CR-V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is an SUV with a rear liftgate - it has no trunk lid. The rear closure for this car is the Liftgate entry. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1955-1958): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Liftgate / Hatch - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear liftgate is a one-piece upward-opening hatch (power liftgate on Touring forms, with its own drive parts); no liftgate shell number was verified in a primary Honda catalog in this build. Glass, wiper, latch and struts are serviced separately - see those entries. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Tailgate (Truck) - 2016 Honda CR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED on 2016 Honda CR-V',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Tailgate (Truck) - NOT EQUIPPED on 2016 Honda CR-V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Tailgate (Truck) - NOT EQUIPPED on 2016 Honda CR-V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this unibody SUV has no truck tailgate - its rear closure is the upward-opening liftgate (see the Liftgate entry). No tailgate part exists for this car. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Verified negative for the range catalogued here (the 2026-12-23 research for batches 1955-1958): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'rocker-panel', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rocker Panel - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rocker panels split by side and are welded structure under the door sill trim; no panel number was verified in a primary Honda catalog in this build. Rust at the rocker is structural, assessed before cosmetic covers are priced. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Emblems & Nameplates - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> emblems split by position (front H, rear H, CR-V and AWD nameplates, trim badges) and by the facelift grille form; no emblem number was verified in a primary Honda catalog in this build. Emblems are adhesive-fit - the old adhesive is fully removed before a new emblem is set. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Filler Door - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel Filler Door - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel filler door is a paint-matched hinged door on the left rear quarter; no door number was verified in a primary Honda catalog in this build. A door that will not open is usually the release cable or the door spring, checked before the door itself. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Cowl Panel - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the cowl panel at the base of the windshield carries the wiper pivots and the cabin air intake - leaves and debris here are a water-leak and cabin-filter contamination route; no panel number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Window Glass (Backlite) - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the liftgate glass is bonded into the liftgate and carries the defroster grid and the rear wiper pivot opening; no glass number was verified in a primary Honda catalog in this build. A dead defroster is checked for broken grid lines and its power feed before glass is priced. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Door Window Glass - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Door Window Glass - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Door Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door glass splits by door, side and by tint/privacy specification (rear privacy glass forms differ); no glass number was verified in a primary Honda catalog in this build. The door and tint fitted are matched before ordering. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Quarter Window Glass - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Quarter Window Glass - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear quarter glass is a fixed bonded glass in the D-pillar area, split by side; no glass number was verified in a primary Honda catalog in this build. Bonded glass is cut out and re-set by a glass shop - it is not a bolt-in part. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Window Regulator - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> window regulators split by door (front regulators carry the auto up/down function on higher trims) and are serviced with or without the motor depending on the failure; no regulator number was verified in a primary Honda catalog in this build. A slow window is checked in the run channel first (see Window Run Channel Seal) before a regulator is ordered. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Window Motor - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> window motors split by door and by auto-function equipment, and no motor number was verified in a primary Honda catalog in this build. A dead window is tested for power, ground and switch output at the motor before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Power Window Switch - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the master switch on the driver door and the individual door switches are separate parts that split by trim and auto-function; no switch number was verified in a primary Honda catalog in this build. Switch failure is proven by swapping the command test at the motor (power and ground present with a known-good switch command) before a switch is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Side Mirror Glass - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> mirror glass splits by side, by heated vs non-heated form and by the turn-signal mirror housing; no glass number was verified in a primary Honda catalog in this build. The glass fitted (heated or not) is matched by its connector before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rearview-mirror', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Interior Rearview Mirror - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Interior Rearview Mirror - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> interior mirrors split by equipment (manual day/night vs auto-dimming with compass / HomeLink forms on higher trims); no mirror number was verified in a primary Honda catalog in this build. The equipment fitted is confirmed before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29,30,44,46,141,424,425,426,427,4114,4115,4116,4117,4118,4119,4120,4121,4122,4123,4335,4336,4337,4338,4339,4340,4341,4342,4343,4344,4345,4346,4347,4348,4349,4350,5502,5503,5504,5505,5506,5507,5508,5509,5510,5511,6812,6813,6814,6815,6816,6817,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,6831,7431,7432,7433,7434,7435,7436,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7450,7901,7902,7903,7904,7905,7906,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,7920,13519,13520,13521,13522,13523,13524,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,13552,17054,17055,17056,17057,17058,17059,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,17095,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380,26381,26382,26383,26384,26385,26386,26387,26388,26389,26390,26391,26392,26393,26394,26395,26396,26397,26398,26399,26400,26401,26402,26403,26404,26405,26406,26407,26408,26409,26410,26411,26412,26413,26414,26415,26416,26417,26418,26419,26420,26421,26422,26423,26424,26425,26426,26427,26428,26429,26430,26431,26432,26433,26434,26435,26436,26437,26438,26439,26440,26441,26442,26443,26444,26445,26446,26447,26448,26449,26450,26451,26452,26453,26454,26455,26456,26457,26458,26459,26460,26461,26462,26463,26464,26465,26466,26467,26468,26469,26470,26471,26472,26473,26474,26475,26476,26477,26478,26479,26480,26481,26482,26483,31565,31566,31567,31568,31569,31570,31571,31572,31573,31574,31575,31576,31577,31578,31579,31580,31581,31582,31583,31584,31585,31586,31587,31588,31589,31590,31591,31592,31593,31594,31595,31596,31597,31598,31599,31600,31601,31602,31603,31604,31605,31606,31607,31608,31609,31610,31611,31612,31613,31614,31615,31616,31617,31618,31619,31620,31621,31622,31623,31624,31625,31626,31627,31628,31629,31630,31631,31632,31633,31634,31635,31636,31637,31638,31639,31640,31641,31642,31643,31644,31645,31646,31647,31648,31649,31650,31651,31652,31653,31654,31655,31656,31657,31658,31659,31660,31661,31662,31663,31664,31665,31666,31667,31668,31669,31670,31671,31672,31673,31674,31675,31676,31677,31678,31679,31680,31681,31682,31683,31684,31685,31686,31687,31688,31689,31690,31691,31692,31693,31694,31695,31696,31697,31698,31699,31700,31701,31702,31703,31704,31705,31706,31707,31708,31709,31710,31711,31712,31713,31714,31715,31716,31717,31718,31719,31720,31721,31722,31723,31724,31725,31726,31727,31728,31729,31730,31731,31732,31733,31734,31735,31736,31737,31738,31739,31740,31741,31742,31743,31744,31745,31746,31747,31748,31749,31750,31751,31752,31753,31754,31755,31756,31757,31758,31759,31760,31761,31762,31763,31764,31765,31766,31767,31768,31769,31770,31771,31772,31773,31774,31775,31776,31777,31778,31779,31780,31781,31782,31783,31784,31785,31786,31787,31788,31789,31790,31791,31792,31793,31794,31795,31796,31797,31798,31799,31800,31801,31802,31803,31804,31805,31806,31807,31808,31809,31810,31811,31812,31813,31814,31815,31816,31817,31818,31819,31820,31821,31822,31823,31824,31825,31826,31827,31828,31829,31830,31831,31832,31833,31834,31835,31836,31837,31838,31839,31840,31841,31842,31843,31844,31845,31846,31847,31848,31849,31850,31851,31852,31853,31854,31855,31856,31857,31858,31859,31860,31861,31862,31863,31864,31865,31866,31867,31868,31869,31870,31871,31872,31873]);
+], [29,30,44,46,141,424,425,426,427,4114,4115,4116,4117,4118,4119,4120,4121,4122,4123,4335,4336,4337,4338,4339,4340,4341,4342,4343,4344,4345,4346,4347,4348,4349,4350,5502,5503,5504,5505,5506,5507,5508,5509,5510,5511,6812,6813,6814,6815,6816,6817,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,6831,7431,7432,7433,7434,7435,7436,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7450,7901,7902,7903,7904,7905,7906,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,7920,13519,13520,13521,13522,13523,13524,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,13552,17054,17055,17056,17057,17058,17059,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,17095,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380,26381,26382,26383,26384,26385,26386,26387,26388,26389,26390,26391,26392,26393,26394,26395,26396,26397,26398,26399,26400,26401,26402,26403,26404,26405,26406,26407,26408,26409,26410,26411,26412,26413,26414,26415,26416,26417,26418,26419,26420,26421,26422,26423,26424,26425,26426,26427,26428,26429,26430,26431,26432,26433,26434,26435,26436,26437,26438,26439,26440,26441,26442,26443,26444,26445,26446,26447,26448,26449,26450,26451,26452,26453,26454,26455,26456,26457,26458,26459,26460,26461,26462,26463,26464,26465,26466,26467,26468,26469,26470,26471,26472,26473,26474,26475,26476,26477,26478,26479,26480,26481,26482,26483,31565,31566,31567,31568,31569,31570,31571,31572,31573,31574,31575,31576,31577,31578,31579,31580,31581,31582,31583,31584,31585,31586,31587,31588,31589,31590,31591,31592,31593,31594,31595,31596,31597,31598,31599,31600,31601,31602,31603,31604,31605,31606,31607,31608,31609,31610,31611,31612,31613,31614,31615,31616,31617,31618,31619,31620,31621,31622,31623,31624,31625,31626,31627,31628,31629,31630,31631,31632,31633,31634,31635,31636,31637,31638,31639,31640,31641,31642,31643,31644,31645,31646,31647,31648,31649,31650,31651,31652,31653,31654,31655,31656,31657,31658,31659,31660,31661,31662,31663,31664,31665,31666,31667,31668,31669,31670,31671,31672,31673,31674,31675,31676,31677,31678,31679,31680,31681,31682,31683,31684,31685,31686,31687,31688,31689,31690,31691,31692,31693,31694,31695,31696,31697,31698,31699,31700,31701,31702,31703,31704,31705,31706,31707,31708,31709,31710,31711,31712,31713,31714,31715,31716,31717,31718,31719,31720,31721,31722,31723,31724,31725,31726,31727,31728,31729,31730,31731,31732,31733,31734,31735,31736,31737,31738,31739,31740,31741,31742,31743,31744,31745,31746,31747,31748,31749,31750,31751,31752,31753,31754,31755,31756,31757,31758,31759,31760,31761,31762,31763,31764,31765,31766,31767,31768,31769,31770,31771,31772,31773,31774,31775,31776,31777,31778,31779,31780,31781,31782,31783,31784,31785,31786,31787,31788,31789,31790,31791,31792,31793,31794,31795,31796,31797,31798,31799,31800,31801,31802,31803,31804,31805,31806,31807,31808,31809,31810,31811,31812,31813,31814,31815,31816,31817,31818,31819,31820,31821,31822,31823,31824,31825,31826,31827,31828,31829,31830,31831,31832,31833,31834,31835,31836,31837,31838,31839,31840,31841,31842,31843,31844,31845,31846,31847,31848,31849,31850,31851,31852,31853,31854,31855,31856,31857,31858,31859,31860,31861,31862,31863,31864,31865,31866,31867,31868,31869,31870,31871,31872,31873,31979,31980,31981,31982,31983,31984,31985,31986,31987,31988,31989,31990,31991,31992,31993,31994,31995,31996,31997,31998,31999,32000,32001,32002,32003,32004,32005,32006,32007,32008,32009,32010,32011,32012,32013,32014,32015,32016,32017,32018,32019,32020,32021,32022,32023,32024,32025,32026,32027,32028,32029,32030,32031,32032,32033]);

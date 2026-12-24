@@ -1416,8 +1416,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this car is coil-sprung at all four corners (front MacPherson struts, rear torsion beam with separate coils), but front and rear springs differ, spring rates and part numbers split by trim and equipment (including the solar-roof and 17-inch-wheel forms, which ride differently), and no spring number for a stated position was verified in a primary Toyota catalog in this build. A spring is ordered by position, side where applicable, and VIN - never as a generic range number. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Coil Spring - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil springs on this car split by position (front strut springs vs rear springs), by drive (FWD vs AWD) and by trim weight, and no spring number was verified in a primary Honda catalog in this build. A sagging corner or a cracked coil is replaced in axle pairs so ride height matches side to side. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31641,31878]);
+], [31641,31878,31990]);
 RPF_REGISTER("g|2116", [
 // Batch1926 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
@@ -1440,8 +1450,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the hood is a single panel with no left/right split, and Toyota\'s own newsroom releases for this generation state the hood is aluminum (weight saving on the hybrid). Secondary sources conflict on the number itself - 53301-47050 is cited for 2010-2012 cars and 53301-47060 for 2010-2015 in different aftermarket listings - and neither was pinned in a primary Toyota source read in this build, so no number is printed rather than choosing between conflicting secondary numbers. A genuine hood sub-assembly ships unpainted and must be painted to the car\'s colour code. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Hood - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood is a steel panel specific to the 2015-2016 facelift form of this generation (the 2012-2014 hood differs at the grille and headlamp lines); no hood number was verified in a primary Honda catalog in this build. Panels ship in primer - the paint code from the door jamb is the referee for finishing. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31657,31894]);
+], [31657,31894,32002]);
 RPF_REGISTER("g|2139", [
 {
 partId: 'door-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1464,3 +1484,35 @@ rows: [
 companion: '<b>Held honestly:</b> door trim panels split by door (front / rear), side, color code, and speaker / switch equipment, and the 2012 facelift changed them; no panel number was verified in a primary Toyota catalog in this build. Broken retaining clips are the usual casualty of removal and are replaced with the panel off, not glued. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31699,31939]);
+RPF_REGISTER("g|2167", [
+{
+partId: 'front-bumper-bracket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Front Bumper Bracket - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front bumper cover on this car hangs on side retainer brackets (left and right differ) plus upper retainers, and the brackets changed at the 2012 facelift with the cover; no bracket number was verified in a primary Toyota catalog in this build. A cover that will not sit flush after a tap is usually a torn side bracket, not a bent cover - the side and year fitted are matched before ordering. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Front Bumper Bracket - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front bumper cover hangs on side spacer/bracket pieces (left and right differ) plus upper retainers, and the brackets changed at the 2020 facelift with the cover and grille. Secondary sources name TLA-code bracket numbers for this range, but no bracket number was verified in a primary Honda catalog in this build, so none is printed. A cover that will not sit flush after a tap is usually a torn side bracket, not a bent cover - the side and year fitted are matched before ordering. (2017-2022 Honda CR-V, 5th generation - 2.4L K24W9 on 2017-2019 LX, 1.5L turbo on other trims and all 2020-2022 gas cars; the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Bumper Bracket - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front cover hangs on side retainer brackets (left and right differ) plus upper retainers, specific to the facelift cover; no bracket number was verified in a primary Honda catalog in this build. A cover that will not sit flush is usually a torn side bracket, not a bent cover. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31949,31980,32008]);

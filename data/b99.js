@@ -1129,8 +1129,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the reinforcement is the structural bar behind the rear cover, serviced with its foam absorber - a crash part, replaced after impact damage rather than straightened. The only number found in this build (52023-47010, in a secondary used-parts listing for a 2010 car, paired there with absorber 52615-47050) was not verified in a primary Toyota source, so no number is printed on a single secondary citation. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Bumper Reinforcement - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear impact bar behind the rear cover is a replaceable bolt-on beam; no beam number was verified in a primary Honda catalog in this build. A bent beam is replaced, never pulled straight. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31663,31900]);
+], [31663,31900,32009]);
 RPF_REGISTER("g|2165", [
 {
 partId: 'cargo-organizer', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

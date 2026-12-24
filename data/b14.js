@@ -737,8 +737,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this cover splits by year sub-range: Toyota\'s newsroom release for the 2012 Prius (Toyota USA Newsroom, 2011-09-16) states the car gains a new front fascia and bumper for 2012, so 2010-2011 and 2012-2015 covers are different parts and one number cannot cover the whole range. Secondary sources conflict within each sub-range as well (52119-47917 cited for 2010-2012, 52119-47934 and 52119-47935 both cited for 2012-2015), and none was pinned in a primary Toyota source read in this build. Covers ship unpainted in primer and must be painted to the car\'s colour code; sensor and fog-lamp openings differ by trim. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Bumper Cover - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front cover is specific to the 2015-2016 facelift (fog lamp and lower grille forms split by trim, with and without sensor/parking trims); no cover number was verified in a primary Honda catalog in this build. Covers ship in primer - paint code from the door jamb is the referee. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31660,31897]);
+], [31660,31897,32005]);
 RPF_REGISTER("g|2134", [
 {
 partId: 'seat-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

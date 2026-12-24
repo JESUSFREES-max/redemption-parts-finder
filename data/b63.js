@@ -704,5 +704,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the mirror glass alone (not the whole mirror assembly) splits by side - LH and RH glass differ - and by equipment: heated glass (with the defogger element and its connector) is not the same part as unheated glass, and later trims add the turn-signal lamp in the housing (the glass itself is still side-specific). Glass numbers in secondary/aftermarket guides for this range conflict with each other (different 87931-/87961- numbers are quoted for the same side) and none was verified in a primary Toyota source read in this build, so none is printed - a conflicting secondary number is worse than a hold. If only the glass is cracked and the motor/heater work, glass-only replacement is the right scope; a dead adjuster or heater is the assembly diagnosis. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN, side and heated/unheated equipment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Side Mirror Glass - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> mirror glass splits by side, by heated vs non-heated form and by the turn-signal mirror housing; no glass number was verified in a primary Honda catalog in this build. The glass fitted (heated or not) is matched by its connector before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31686,31923]);
+], [31686,31923,32032]);

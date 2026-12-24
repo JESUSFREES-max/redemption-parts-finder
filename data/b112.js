@@ -780,8 +780,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Heater Hose Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hose connectors / tees ARE fitted in the heater hose runs in this range (connector form follows the hose run fitted); no connector number was verified in this build, so none is printed - a plastic connector is condemned on proven cracking or leakage, and a metal replacement is preferred where a verified one exists. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Heater Hose Connector - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Heater Hose Connector - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Heater Hose Connector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Heater Hose Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hose connections on this car are molded hose assemblies and joint pieces that split by engine (2.4L vs 1.5L turbo) and no connector number was verified in a primary Honda catalog in this build. A brittle plastic connector is replaced with the hose section it serves, never re-glued - a connector that crumbles on removal was already at end of life. (2017-2022 Honda CR-V, 5th generation - 2.4L K24W9 on 2017-2019 LX, 1.5L turbo on other trims and all 2020-2022 gas cars; the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26126,26386,29808,30854,31203]);
+], [26126,26386,29808,30854,31203,31981]);
 RPF_REGISTER("g|2110", [
 {
 partId: 'park-assist-sensor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -802,5 +812,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ultrasonic park-assist sensors (the Toyota 89341 family) were fitted only on forms equipped with Intelligent Parking Assist / intuitive parking assist, the sensor number carries a paint-color suffix that must match the bumper, and front and rear positions differ. The Toyota official parts pages read in this build were ultrasonic sensors for other applications, and no color-coded sensor number was verified for this car and its paint code, so none is printed - an unpainted or wrong-color sensor is the usual failure of a guessed order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Park Assist Sensor - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> parking sensors were fitted only on higher-trim forms of this year (Touring), split by position in the bumper and by paint finish, and no sensor number was verified in a primary Honda catalog in this build. The trim fitted is confirmed first - most 2016 CR-Vs have no park sensors to replace. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31645,31882]);
+], [31645,31882,31994]);

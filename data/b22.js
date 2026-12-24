@@ -1063,5 +1063,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> Toyota lists the hinges inside its Front Door Window Regulator And Door Hinge and Rear Door Window Regulator & Hinge groups on its own Prius parts index (autoparts.toyota.com), with a Front Door Window Regulator & Hinge group (6704) in the ZVW30 Toyota parts catalogue - each door carries an upper and a lower hinge and the hinges split by door and by side, so there is no single hinge number for this range, and a sagging door is matched to the exact hinge position before ordering. No hinge number was read on a primary Toyota product page in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Door Hinge - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door hinges split by door, side and position (upper / lower) - a sagging door is a worn hinge pin/bushing, proven by lift play at the open door; no hinge number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31670,31907]);
+], [31670,31907,32016]);

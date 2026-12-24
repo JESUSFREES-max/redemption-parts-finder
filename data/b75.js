@@ -1544,5 +1544,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> Toyota catalogues the sill structure for this car under its Side Sheet Metal group on its own Prius parts index (autoparts.toyota.com) - and two different things are called a rocker panel on this car: the structural welded sill (a body-shop cut-and-weld repair, side-specific) and the outer rocker trim/moulding that clips over it (painted, side-specific). They carry different numbers and are not interchangeable, so no number is printed until which piece is needed, and its side, are settled and verified by VIN in a primary Toyota source. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rocker-panel', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rocker Panel - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rocker panels split by side and are welded structure under the door sill trim; no panel number was verified in a primary Honda catalog in this build. Rust at the rocker is structural, assessed before cosmetic covers are priced. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31676,31913]);
+], [31676,31913,32022]);

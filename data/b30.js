@@ -348,5 +348,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the power window motor is split by door (front LH/RH and rear LH/RH are different motors, in Toyota\'s Power Window Motor & Door Lock Solenoid group for this car), and the driver-door motor works with the multiplex door control system - a completely dead driver window with dead locks/mirror is a door-module or door-jamb wiring diagnosis first, not a motor. Motor numbers in secondary guides (e.g. 85720-47140) are cross-references spanning several Toyota models and generations and were NOT verified for this exact car in a primary Toyota source in this build, so none is printed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and door position before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Window Motor - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> window motors split by door and by auto-function equipment, and no motor number was verified in a primary Honda catalog in this build. A dead window is tested for power, ground and switch output at the motor before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31684,31921]);
+], [31684,31921,32030]);

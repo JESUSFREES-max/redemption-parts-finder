@@ -1163,5 +1163,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front fenders split by side - left and right are different panels - so there is no single fender number for this car. Secondary sources also conflict within a side (53802-47050 cited for a left fender on a 2013 car in one used listing, 53801-47040 / 53802-47040 cited for 2010-2015 in supplier listings), and no side-specific number was pinned in a primary Toyota source read in this build. Fenders ship unpainted and must be painted to the car\'s colour code. Prius V and Prius c fenders are different panels and do not interchange with this liftback. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Fender - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front fenders split by side and are specific to this generation (facelift cars keep the same fender as 2012-2014 - the facelift changed lamps and grille, the fender check is by VIN); no fender number was verified in a primary Honda catalog in this build. Panels ship in primer. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31664,31901]);
+], [31664,31901,32010]);

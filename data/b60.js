@@ -891,8 +891,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> Toyota catalogues this area two ways on this car: a Cowl Ventilator group on its own Prius parts index (autoparts.toyota.com) and a Cowl Panel & Windshield Glass group (5503) in the ZVW30 Toyota parts catalogue - and cowl panel names more than one piece here: the outer cowl top panel under the wipers, the cowl side/ventilator louvre pieces and the water guard plate are separate parts with separate numbers, and the outer cowl panel must come off for wiper motor and several engine-top jobs, so bent or cracked cowl pieces are common on this generation. No cowl number was read on a primary Toyota product page in this build, so none is printed - the exact piece is matched by VIN first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Cowl Panel - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the cowl panel at the base of the windshield carries the wiper pivots and the cabin air intake - leaves and debris here are a water-leak and cabin-filter contamination route; no panel number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31679,31916]);
+], [31679,31916,32025]);
 RPF_REGISTER("g|2151", [
 {
 partId: 'wheel-arch-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

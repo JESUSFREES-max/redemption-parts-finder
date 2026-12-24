@@ -1242,8 +1242,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exterior handles split four ways at once - by door (front vs rear), by side (left vs right), by colour (Toyota handle numbers carry a colour-code suffix, so the same handle exists in many numbers, one per paint colour), and by equipment (front handles on smart-key cars carry the lock/unlock touch sensor, plain handles do not). Secondary citations conflict and mix generations (69211-74020 family parts shared with other Toyotas, 69204-47020 / 69227-47010 in a used listing), and no position-, colour- and equipment-specific number was pinned in a primary Toyota source read in this build, so no number is printed. Match the handle to the door, side, paint code and smart-key equipment of the car fitted, by VIN. When assembling any electrical connection on a smart-key handle, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Exterior Door Handle - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exterior handles split by door, side, by keyless/smart entry equipment (Touring and EX-L forms differ) and by paint finish; no handle number was verified in a primary Honda catalog in this build. The trim and finish fitted are matched before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31668,31905]);
+], [31668,31905,32014]);
 RPF_REGISTER("g|2141", [
 {
 partId: 'headliner', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

@@ -1145,8 +1145,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the reinforcement is the structural bar behind the front cover - a crash part, replaced after impact damage rather than straightened. Secondary sources conflict (52021-47011 in a used-parts listing for a 2010 car, 52021-47012 and 52021-47023 in supplier listings for the same range), which points to a supersession or production split that only the Toyota catalog by VIN can resolve; no number was pinned in a primary Toyota source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Bumper Reinforcement - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front impact bar behind the cover is a replaceable bolt-on beam; no beam number was verified in a primary Honda catalog in this build. A bent beam is replaced, never pulled straight - its crush behaviour is the safety function. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31662,31899]);
+], [31662,31899,32007]);
 RPF_REGISTER("g|2149", [
 {
 partId: 'body-side-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

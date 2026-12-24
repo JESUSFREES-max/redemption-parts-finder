@@ -777,5 +777,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> on this hatchback the rear quarter is a welded structural body-side panel, not a bolt-on part - Toyota\'s parts site catalogues it under Rear Body Side Panel - and it splits by side, left and right being different stampings. Replacement is cut-and-weld body-shop work, and the panel ships unpainted in primer/e-coat for painting to the car\'s colour code. No side-specific number was verified in a primary Toyota source read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Quarter Panel - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear quarter is a welded structural panel, not a bolt-on part - replacement is a body-shop cut-and-weld job; no panel number was verified in a primary Honda catalog in this build. Rust or damage at the quarter is assessed for the inner structure before an outer panel is priced. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31665,31902]);
+], [31665,31902,32011]);

@@ -815,8 +815,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> Toyota carries a Radiator Grill group for this car on its own Prius parts index (autoparts.toyota.com) and a Radiator Grille group (5301) in the ZVW30 Toyota parts catalogue, but the grille is not one number across 2010-2015: the car was facelifted for 2012, so the 2010-2011 front end and the 2012-2015 front end take different grille pieces, and each splits further into upper and lower grille pieces with fog-lamp opening variants. Secondary sources circulate lower-grille numbers in the 53102-470 family for the facelift cars, but no grille number was read on a primary Toyota product page in this build, so none is printed - year and piece (upper vs lower) are matched by VIN first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Grille - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the grille is specific to the 2015-2016 facelift (the 2012-2014 grille does not fit the facelift bumper and lamps) and splits by trim finish; no grille number was verified in a primary Honda catalog in this build. The year fitted is the referee - facelift parts do not interchange with pre-facelift by appearance. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31672,31909]);
+], [31672,31909,32018]);
 RPF_REGISTER("g|2131", [
 {
 partId: 'window-regulator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -837,5 +847,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the regulator is split by door - front LH, front RH, rear LH and rear RH are four different assemblies (Toyota catalogues Front Door Window Regulator & Hinge and Rear Door Window Regulator & Hinge as separate groups for this car), and Toyota sells the regulator with and without the motor depending on the door - diagnose which has failed (a dropped glass or a snapped cable is the regulator; a dead motor with a sound mechanism is the motor entry) before ordering either. Regulator numbers circulating in used/aftermarket listings for earlier Prius generations (e.g. the 69801-/69803-47010 family listed for a 2003 car) are NOT verified for the 2010-2015 ZVW30 car and are NOT printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and door position before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Window Regulator - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> window regulators split by door (front regulators carry the auto up/down function on higher trims) and are serviced with or without the motor depending on the failure; no regulator number was verified in a primary Honda catalog in this build. A slow window is checked in the run channel first (see Window Run Channel Seal) before a regulator is ordered. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31683,31920]);
+], [31683,31920,32029]);

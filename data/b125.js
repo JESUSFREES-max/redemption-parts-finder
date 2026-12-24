@@ -876,5 +876,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the evaporator sits inside the heater/A/C unit case behind the dash and is catalogued with the cooling unit assembly; its number splits with the unit by production period, and no evaporator number was verified in a primary Toyota catalog in this build. Dash-out labor makes a guessed core the most expensive kind of wrong on this system - the number is matched to the unit fitted by VIN first. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'A/C Evaporator Core - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the evaporator core sits in the HVAC case under the dash and is a dash-out job on this car; no core number was verified in a primary Honda catalog in this build. An evaporator leak is proven (dye / electronic leak detection at the drain) before the dash comes out - the expansion valve and its seals are replaced with the core while the case is open. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31646,31883]);
+], [31646,31883,31995]);

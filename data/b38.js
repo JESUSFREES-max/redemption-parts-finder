@@ -1329,5 +1329,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this car carries two horns (a high-pitched and a low-pitched unit behind the front grille), each with its own number, and the numbers circulating in secondary guides (the 86510 / 86520 families) were not verified for this exact car in a primary Toyota catalog in this build - the Toyota official parts site pages read were for other applications. No horn number is printed until the high or low unit for the car fitted is verified by VIN. A dead horn on this car is as often the spiral cable (clock spring) as the horn itself - test before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'horn', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Horn - 2016 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car carries high and low tone horns behind the front bumper, each with its own number, and neither was verified in a primary Honda catalog in this build. A dead horn is tested for power, ground and relay output at the horn before it is condemned - the clock spring and the horn switch are the other suspects. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31643,31880]);
+], [31643,31880,31992]);
