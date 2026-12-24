@@ -942,8 +942,18 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> hood hinges split by side and include the pedestrian-protection form on later cars; a sprung hinge is matched to the side and generation fitted. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Hood Hinges - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood hinges split left/right; a hood that sits crooked is the hinges and the latch alignment proven before hinges are replaced. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2005). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31658,31895,32003,32111,32213,32315,32417,32519]);
+], [31658,31895,32003,32111,32213,32315,32417,32519,32621]);
 RPF_REGISTER("g|2156", [
 {
 partId: 'seat-belt-buckle', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

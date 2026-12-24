@@ -1563,8 +1563,18 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear view camera was an option tied to the MMI / parking-system fit; where fitted it is matched to the trunk-lid handle form, and a dead picture is the camera wiring at the lid hinge proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Rear View Camera - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear camera is fitted to most trims on this generation and lives in the trunk-lid / garnish area; a blank or distorted image is power, ground and the display input proven before the camera is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2004). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31644,31881,31993,32099,32201,32302,32404,32507]);
+], [31644,31881,31993,32099,32201,32302,32404,32507,32609]);
 RPF_REGISTER("g|2180", [
 {
 partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

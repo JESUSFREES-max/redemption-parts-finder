@@ -984,7 +984,7 @@ rows: [
 companion: '<b>Held honestly:</b> the downstream oxygen sensor on this car monitors catalyst efficiency behind the catalytic converter and is not interchangeable with the upstream air/fuel ratio sensor; it is condemned on proven signal evidence (live data compared with the upstream sensor, heater circuit and wiring checks), never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26173,26419,26817,27072,27277,27486,27708,27920,28134,28335,28538,28733,28959,29146,29335,29477,29678,29875,30081,30302,30706,30898,31217,31467,31782]);
-RPF_REGISTER("g|2204", [
+RPF_REGISTER("g|2206", [
 {
 partId: 'glow-plugs', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Glow Plugs - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1016,5 +1016,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this is a gasoline TFSI engine - it takes spark plugs, not glow plugs; glow plugs are diesel-only, and the US B8 A4 was not sold with a diesel. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'glow-plugs', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Glow Plugs - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this is a gasoline engine - it takes spark plugs, not glow plugs; glow plugs are diesel-only, and the US 9th-generation Accord was not sold with a diesel. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32292,32394,32496]);
+], [32292,32394,32496,32598]);

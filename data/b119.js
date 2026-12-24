@@ -1097,8 +1097,18 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the fuel filler door is matched to the B8 rear quarter form and its actuator; a door that will not open is the actuator proven before the door is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Fuel Filler Door - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Fuel Filler Door - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel door is matched to body style and colour; a door that will not open is the release actuator/cable proven before the door is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2007). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31678,32024,32132,32234,32336,32438,32540]);
+], [31678,32024,32132,32234,32336,32438,32540,32642]);
 RPF_REGISTER("g|2145", [
 // Batch1928 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
@@ -1171,8 +1181,18 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> door glass splits by door, side and the acoustic/laminated option; the glass is matched to the door and option fitted. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Door Window Glass - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Door Window Glass - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Door Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door glass splits by door, side and by sedan vs coupe; the glass fitted is matched by position before ordering. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2007). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31681,32027,32135,32237,32339,32441,32543]);
+], [31681,32027,32135,32237,32339,32441,32543,32645]);
 RPF_REGISTER("g|2182", [
 {
 partId: 'spoiler', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

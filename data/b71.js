@@ -919,7 +919,7 @@ rows: [
 companion: '<b>Held honestly:</b> hard brake lines are matched to the B8 chassis routing and flare form; a corroded section is cut out and re-flared to the factory form, never compression-fitted. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31639,31988,32094,32196,32298,32400,32502]);
-RPF_REGISTER("g|2203", [
+RPF_REGISTER("g|2205", [
 {
 partId: 'trunk-weatherstrip', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Trunk / Liftgate Weatherstrip - 2010-2015 Toyota Prius (HELD)',

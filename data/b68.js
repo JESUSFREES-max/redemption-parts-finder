@@ -965,8 +965,18 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil gallery / filter bracket sealing on this engine is matched to the 2.0 TFSI block form; an oil weep is the filter bracket and cooler seals proven before gallery sealing is blamed. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Oil Gallery Gasket - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil gallery / filter-housing sealing on this engine splits by the exact casting fitted; an oil weep is traced to the gallery plate, filter housing and pressure switch in that order before any gasket is ordered. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2004). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [30956,31028,31160,31578,31950,32034,32090,32192,32296,32398,32498]);
+], [30956,31028,31160,31578,31950,32034,32090,32192,32296,32398,32498,32600]);
 RPF_REGISTER("g|2190", [
 {
 partId: 'seat-covers', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

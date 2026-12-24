@@ -1130,7 +1130,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range is gasoline-only with no hybrid system fitted in the US range catalogued here - there is no hybrid traction battery pack fitted on this range to buy; the 12V battery is listed under its own car-battery entry. Confirm by VIN before ordering.'
 }
 ], [31054,31332]);
-RPF_REGISTER("g|2207", [
+RPF_REGISTER("g|2209", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',

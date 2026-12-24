@@ -744,7 +744,7 @@ rows: [
 companion: '<b>Held honestly:</b> the liftgate is the Avant wagon form only (US Avant 2009-2011; the sedan uses a trunk lid); power-liftgate cars add the drive units, counted separately. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31674,32020,32128,32230,32332,32434,32536]);
-RPF_REGISTER("g|2201", [
+RPF_REGISTER("g|2202", [
 {
 partId: 'parking-brake-cable', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Parking Brake Cable - 2010-2015 Toyota Prius (HELD)',
@@ -794,5 +794,15 @@ rows: [
 { brand: 'Subaru (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> parking brake cables split by side and run from the lever to the drum-in-hat rear brakes; a stretched or seized cable is proven at the equaliser and the rear mechanism before replacement. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'parking-brake-cable', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Parking Brake Cable - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> parking brake cables split left/right and by sedan vs coupe routing; a stretched or seized cable is proven by movement at the caliper/hat lever before a cable is ordered. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2004). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31875,31987,32093,32195,32399]);
+], [31875,31987,32093,32195,32399,32603]);

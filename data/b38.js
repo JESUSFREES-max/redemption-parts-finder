@@ -1389,5 +1389,37 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the horn set is a dual-tone pair matched to the B8 front-end mounting; a silent horn is the fuse, relay and the horn wiring proven before the horns themselves. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'horn', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Horn - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the horns split by high/low tone and mounting position; a silent horn is power, ground and the relay proven before the horn itself is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2004). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31643,31880,31992,32098,32200,32301,32403,32506]);
+], [31643,31880,31992,32098,32200,32301,32403,32506,32608]);
+RPF_REGISTER("g|2203", [
+{
+partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Steel Brake Lines / Line Kit - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Steel Brake Lines / Line Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Steel Brake Lines / Line Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Steel Brake Lines / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota catalogues the rigid brake lines on this car as individual tubes by position (master cylinder to actuator, actuator to each wheel, and the rear axle runs), each with its own number - there is no single factory line-kit number for the range, and no individual tube number was verified in a primary Toyota catalog in this build. A corroded line is matched by position and routing on the car fitted before any number is printed. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1947). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Steel Brake Lines / Line Kit - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Steel Brake Lines / Line Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Steel Brake Lines / Line Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Steel Brake Lines / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Honda catalogues the rigid brake lines as individual tubes by position, each with its own number - there is no single factory line-kit number for the range; a corroded line is matched by position and routing on the car fitted before any number is printed. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2004). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31876,32604]);

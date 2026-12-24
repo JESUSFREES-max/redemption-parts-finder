@@ -872,5 +872,37 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> park assist sensors were option-fit in the bumper covers and split by position and paint; a clicking/dead sensor is identified by the park-system scan before any sensor is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Park Assist Sensor - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> parking sensors were fitted only on higher trims / accessory installs on this generation; a sensor fault is the sensor, its retainer and the wiring at the bumper proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2004). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31645,31882,31994,32100,32202,32303,32405,32508]);
+], [31645,31882,31994,32100,32202,32303,32405,32508,32610]);
+RPF_REGISTER("g|2213", [
+{
+partId: 'hood-support-strut', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Hood Support Strut - 2014-2018 Subaru Forester (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Hood Support Strut - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Hood Support Strut - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Hood Support Strut - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> the SJ Forester hood is held by a manual prop rod - there is no gas hood strut fitted; a rod clip that lets the rod flop is the part that gets renewed. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hood-support-strut', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Hood Support Strut - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hood Support Strut - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hood Support Strut - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hood Support Strut - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this car holds its hood with a manual prop rod - no gas hood support struts are fitted in factory form. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [32409,32614]);

@@ -965,7 +965,7 @@ rows: [
 companion: '<b>Held honestly:</b> control arms on this car are handed left and right and differ front to rear; an arm is condemned on a worn or torn ball-joint boot with play, cracked or perished bushings with measurable movement, or accident/bend damage - bushing wear alone is judged by pry-bar movement and clunk evidence, not by surface cracking alone; an alignment follows replacement. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26130,26512,26774,27018,27235,27444,27651,27864,28092,28294,28494,28686,28889,29085,29299,30258,30479,30663,30863,31263,31425,31739]);
-RPF_REGISTER("g|2205", [
+RPF_REGISTER("g|2207", [
 {
 partId: 'leaf-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Leaf Spring - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -995,5 +995,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this car uses coil springs at all four corners on a multilink suspension - there are no leaf springs anywhere on the B8 A4. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Leaf Spring - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this car uses independent coil-spring suspension front and rear - there are no leaf springs fitted in any form. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32293,32395,32505]);
+], [32293,32395,32505,32607]);
