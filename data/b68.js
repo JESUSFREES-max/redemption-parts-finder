@@ -1047,5 +1047,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> seat covers must be seat-airbag compatible - the B8 front seats carry side airbags in the seat, so only covers with airbag seams for this seat are fitted; a cover that blocks the airbag seam is never fitted. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Accessory fit is matched to this car before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Seat Covers - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat covers are an accessory fit matched to the seat form, side-airbag seams and trim; covers that block seat airbag deployment seams are never fitted. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2010). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31726,31969,32078,32180,32282,32486,32588]);
+], [31726,31969,32078,32180,32282,32486,32588,32690]);

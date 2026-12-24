@@ -864,5 +864,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the windshield seal/moulding is matched to the B8 glass form and is renewed with a glass replacement - it is a glass-specialist job and a leak is the seal vs the plenum/cowl drains proven first. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Windshield Seal / Weatherstrip - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the windshield seal/molding splits by sedan vs coupe glass form; a leak at the glass edge is the seal and the cowl drains proven before glass work is quoted. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2010). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31722,31965,32074,32176,32278,32377,32482,32584]);
+], [31722,31965,32074,32176,32278,32377,32482,32584,32686]);

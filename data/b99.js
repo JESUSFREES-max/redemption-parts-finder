@@ -1281,5 +1281,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> cargo gear is matched to the trunk (sedan) or cargo area (Avant) form and its factory tie-down points; a net/organizer that uses the car\'s own anchors is the worthwhile form. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Accessory fit is matched to this car before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Cargo Organizer / Net - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> cargo nets/organizers are accessory fits matched to the trunk form (sedan vs coupe); the trunk fitted is the referee. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2011). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31731,31974,32083,32185,32287,32389,32491,32593]);
+], [31731,31974,32083,32185,32287,32389,32491,32593,32695]);

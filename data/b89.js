@@ -840,5 +840,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> seat belts split by seat position and colour, and the front belts carry pyrotechnic pretensioners - a belt that will not retract or a pretensioner fault is safety work, diagnosed before any belt is ordered, never repaired with used SRS parts. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Seat Belt Assembly - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat belts split by position, side and colour, and carry the pretensioner on front seats; a belt that will not retract or a pretensioner fault is the belt, its buckle switch and the SRS unit proven in that order - SRS work is safety-critical and belts are never repaired, only replaced. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2008). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31691,32043,32145,32247,32346,32451,32553]);
+], [31691,32043,32145,32247,32346,32451,32553,32655]);

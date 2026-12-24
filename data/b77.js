@@ -792,5 +792,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> airbag modules and bags are VIN/equipment-specific SRS parts - this is safety work diagnosed from the SRS codes first; used or unverified SRS parts are never fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Airbag Module - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> airbag modules and the SRS unit are VIN-matched safety parts; a stored SRS fault is diagnosed to the component before any module is ordered - modules are never swapped on a guess. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2009). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31705,31945,32057,32159,32261,32360,32465,32567]);
+], [31705,31945,32057,32159,32261,32360,32465,32567,32669]);

@@ -1273,5 +1273,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Rear Spoiler - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear spoiler is the trunk-lid lip form on the sedan (Avant cars carry a roof-edge form) matched to trim colour; its mounts and any lamp form are counted with it. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spoiler', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Rear Spoiler - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Spoiler - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Spoiler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Spoiler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear spoilers split by sedan lip vs coupe forms and by colour; the spoiler fitted is matched by body style before ordering. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2010). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31718,31961,32070,32172,32274,32373,32478,32580]);
+], [31718,31961,32070,32172,32274,32373,32478,32580,32682]);

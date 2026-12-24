@@ -1655,5 +1655,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the antenna is a roof/shark-fin form on this chassis and it carries radio plus (where fitted) satellite/GPS/telematics functions - the antenna fitted is the referee, and a reception fault is the cable and base proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Antenna Mast - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the antenna on this generation is a roof/shark-fin or glass-integrated form split by trim and by satellite/navigation fitment; weak reception is the antenna amplifier and its feed proven before the antenna is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2010). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31716,31959,32068,32170,32272,32371,32476,32578]);
+], [31716,31959,32068,32170,32272,32371,32476,32578,32680]);

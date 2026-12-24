@@ -949,5 +949,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Trunk / Liftgate Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the liftgate weatherstrip is the perimeter seal for the rear opening; a cargo-area water leak is the seal, the liftgate alignment and the tail-lamp seals checked in that order. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1984-1987). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-weatherstrip', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Trunk / Liftgate Weatherstrip - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Trunk / Liftgate Weatherstrip - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Trunk / Liftgate Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Trunk / Liftgate Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the trunk seal is one form for the sedan/coupe trunk opening; water in the trunk is the seal, the lid adjustment and the tail-light seals proven in that order. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2010). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31963,32276,32375]);
+], [31963,32276,32375,32684]);

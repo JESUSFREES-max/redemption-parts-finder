@@ -674,5 +674,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> floor mats for this car are a worthwhile accessory (all-weather and carpet forms); mats are ordered by the exact B8 floor form, sedan vs Avant cargo area differing, and the driver mat must anchor on the factory retention posts - a mat that can slide under the pedals is never fitted. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Accessory fit is matched to this car before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Floor Mats - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> floor mats are an accessory set split by sedan vs coupe floor form and by colour; the mats fitted are matched by body style before ordering. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2010). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31725,31968,32077,32179,32281,32383,32485,32587]);
+], [31725,31968,32077,32179,32281,32383,32485,32587,32689]);

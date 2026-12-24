@@ -952,5 +952,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> pedal pads split by pedal and transmission form (the manual cars add a clutch pad); a worn-through pad is replaced - a bare metal pedal is a slip hazard, not a cosmetic issue. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Pedal Pads - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> pedal pads split by brake/clutch vs accelerator and by CVT (no clutch pedal) vs manual; a worn pad is matched by pedal before ordering. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2009). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31708,31948,32060,32162,32264,32363,32468,32570]);
+], [31708,31948,32060,32162,32264,32363,32468,32570,32672]);

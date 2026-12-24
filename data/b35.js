@@ -1019,5 +1019,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the wheel carries the airbag and the cruise/audio switches and splits by trim, switch equipment and shifter-paddle form - SRS work is safety work, with the battery disconnected and the clock spring position protected. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Steering Wheel - 2013-2017 Honda Accord (2.4L) (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> steering wheels split by trim (leather vs urethane) and by switch/cruise fitment, and carry the airbag - the wheel fitted is matched by trim before ordering, and SRS precautions apply to any wheel work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2009). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31704,31944,32056,32158,32260,32359,32464,32566]);
+], [31704,31944,32056,32158,32260,32359,32464,32566,32668]);
