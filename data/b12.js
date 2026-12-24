@@ -659,8 +659,18 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the instrument panel is trim-, colour- and equipment-specific (HUD and speaker forms differ) and carries the passenger airbag behind it; it is matched by VIN and interior code. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1984-1987). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Dashboard / Instrument Panel - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the dash panel is matched to the SJ form and trim colour; dash-out work counts the airbag, cluster, HVAC case and harness that come out with it. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31696,31936,32048,32150,32252,32351]);
+], [31696,31936,32048,32150,32252,32351,32456]);
 RPF_REGISTER("g|2161", [
 {
 partId: 'instrument-cluster', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -721,5 +731,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the cluster splits by display form and equipment and is programmed/matched to the car; a cluster swap is never a first guess for a gauge fault - power, ground and network are proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1984-1987). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Instrument Cluster - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> clusters split by trim and transmission display form and carry the car\'s mileage record; a cluster fault is power, grounds and the network proven before the cluster is condemned, and mileage/legal handling is confirmed before a swap. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31697,31937,32049,32151,32253,32352]);
+], [31697,31937,32049,32151,32253,32352,32457]);

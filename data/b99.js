@@ -1241,5 +1241,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the cargo net and organizer are Lexus accessories matched to this 3-row cargo opening and its anchor points; no organizer or net number was verified in a primary Lexus catalog in this build. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1984-1987). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Cargo Organizer / Net - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> cargo gear is matched to the SJ cargo area form and its factory tie-down points; a net/organizer that uses the car\'s own anchors is the worthwhile form. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Accessory fit is matched to this car before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31731,31974,32083,32185,32287,32389]);
+], [31731,31974,32083,32185,32287,32389,32491]);

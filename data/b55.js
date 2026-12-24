@@ -1416,5 +1416,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the headliner splits by roof form - the panoramic moonroof cars take a different headliner from the standard roof - and by colour; a sagging liner on this new a car is a mounting/clip fault looked for first. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1984-1987). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Headliner - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Headliner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the headliner splits by sunroof vs solid-roof form and trim colour; a sagging liner is the board and its foam backing failed - it is recovered or replaced as a board, not glued in place. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31701,31941,32053,32155,32257,32356]);
+], [31701,31941,32053,32155,32257,32356,32461]);

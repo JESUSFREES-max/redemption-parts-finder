@@ -849,5 +849,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> seat motors split by function (slide, recline, lift, lumbar) and side; a dead function is power and switch input at the motor proven before replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1984-1987). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Power Seat Motor - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power seat motors are fitted only on power-seat trims and split by movement (slide, recline, height); a dead movement is power at the motor and the switch proven before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31694,31934,32046,32148,32250,32349]);
+], [31694,31934,32046,32148,32250,32349,32454]);

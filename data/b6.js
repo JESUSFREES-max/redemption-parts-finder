@@ -1102,5 +1102,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Car Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a car cover is a worthwhile accessory for this car - the fitted form follows the hatchback silhouette and antenna fin; a cover is fitted to a clean car only, so grit under the cover does not mark the paint. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Car Cover - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Car Cover - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Car Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Car Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a car cover is matched to the SJ wagon form (mirror and antenna pockets) in a breathable outdoor fabric; a non-breathable cover traps moisture against the paint and is never the pick. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Accessory fit is matched to this car before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31735,32189,32291]);
+], [31735,32189,32291,32495]);

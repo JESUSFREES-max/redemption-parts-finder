@@ -1213,5 +1213,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the carpet is floor-pan and colour specific to this 3-row cabin and is a cut-and-fit interior job; a wet carpet is a leak traced (sunroof drains, A/C drain, seals) before the carpet is replaced. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1984-1987). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'carpet', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Carpet / Floor Liner - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the carpet is a one-piece moulded form matched to the SJ floor and trim colour; a wet carpet is the leak source (cowl, sunroof drains, A/C drain) found and fixed before new carpet goes in. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31700,31940,32052,32154,32256,32355]);
+], [31700,31940,32052,32154,32256,32355,32460]);

@@ -1232,5 +1232,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> run channels split by door; a window that slows or tilts in its travel is the channel proven (clean and lubricate first) before the regulator is condemned. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1984-1987). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-channel-seal', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Window Run Channel Seal - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Window Run Channel Seal - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> run channels split by door; glass that slows, tilts or whistles at speed is the channel, the regulator and the glass adjustment proven in that order. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31721,31964,32073,32175,32277,32376]);
+], [31721,31964,32073,32175,32277,32376,32481]);

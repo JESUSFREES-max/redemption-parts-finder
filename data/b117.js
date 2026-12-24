@@ -1188,5 +1188,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield sunshade is a worthwhile accessory for this car - the fitted form follows the windshield shape and the mirror/sensor area at the glass top; a shade that fouls the mirror mount is the wrong form. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunshade', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Windshield Sunshade - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Windshield Sunshade - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a sunshade is matched to the SJ windshield form (and the EyeSight camera area where fitted - the shade must not press on the camera housing); a custom-fit shade is the worthwhile form, not a generic card. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Accessory fit is matched to this car before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31727,32181,32283]);
+], [31727,32181,32283,32487]);

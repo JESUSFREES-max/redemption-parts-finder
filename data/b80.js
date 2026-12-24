@@ -1225,5 +1225,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a steering wheel cover is a worthwhile accessory for this car - the cover size is matched to the wheel diameter fitted and must grip without slipping; a loose cover is removed, not driven with. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel-cover', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Steering Wheel Cover - 2014-2018 Subaru Forester (HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Steering Wheel Cover - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a wheel cover is matched to the SJ wheel diameter and must not foul the wheel\'s switches or the airbag seam; a loose cover that can slip in the hands is never fitted. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Accessory fit is matched to this car before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31732,32186,32288]);
+], [31732,32186,32288,32492]);
